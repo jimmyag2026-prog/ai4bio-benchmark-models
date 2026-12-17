@@ -1,0 +1,443 @@
+{
+ "id": "model-c2s-scale",
+ "kind": "model",
+ "short_slug": "c2s-scale",
+ "names": {
+  "display": {
+   "zh": "C2S-Scale",
+   "en": "C2S-Scale"
+  },
+  "full": {
+   "zh": "Cell2Sentence-Scale",
+   "en": "Cell2Sentence-Scale"
+  },
+  "aliases": [
+   "C2S-Scale",
+   "Cell2Sentence"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": "Cell2Sentence",
+ "family_null_reason": null,
+ "domain": "single-cell",
+ "domains_secondary": [
+  "text-agents"
+ ],
+ "one_liner": {
+  "zh": "把细胞表达排序转成「细胞句子」后微调通用 LLM 的单细胞模型（4.1 亿至 270 亿参数）",
+  "en": "Single-cell model that turns ranked expression into \"cell sentences\" and fine-tunes general LLMs from 410M to 27B parameters"
+ },
+ "org": {
+  "names": [
+   "Yale University",
+   "Google Research",
+   "Google DeepMind"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "单细胞语言模型",
+  "en": "Single-cell language model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "CC-BY-4.0",
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "代码在公开仓库，权重在模型托管站，模型卡标注一种知识共享许可；代码许可证本轮未复核",
+   "en": "Code is in a public repository and weights on the model hub with a Creative Commons licence on the model card; the code licence was not re-checked this round"
+  }
+ },
+ "first_release": {
+  "date": "2025-04-17",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v1",
+   "en": "Preprint v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.14.648850",
+  "verification": "verified",
+  "note": {
+   "zh": "站上原写 2025-04（月份级）",
+   "en": "The site recorded 2025-04, month level only"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-04-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.14.648850",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-04-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.14.648850",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": {
+   "date": "2025-10",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "最大档权重在模型托管站发布，同期有官方博客",
+    "en": "Largest-size weights released on the model hub alongside an official blog post"
+   },
+   "event_kind": "weights-release",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/vandijklab/C2S-Scale-Gemma-2-27B",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-01-01",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v4",
+   "en": "Preprint v4"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.14.648850",
+  "verification": "verified",
+  "description": {
+   "zh": "预印本修订至 v4（v2 2025-10-11、v3 2025-10-26）；更早的事件是 2025-10 的最大档权重发布。未检出期刊发表版本；代码仓库 2026 年只有两次说明文件修改（2026-10-06 加入专利与商业咨询声明），模型托管站上的权重最后改动于 2025-10-31",
+   "en": "The preprint was revised to v4 (v2 on 2025-10-11, v3 on 2025-10-26); the earlier event is the 2025-10 release of the largest size. No journal version was found; the code repository's only 2026 changes are two README edits (a patent and commercial-inquiry notice added on 2026-10-06), and the weights on the model hub were last changed on 2025-10-31"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近一次实质更新是 2025-10 的最大档权重发布；2026 年只有预印本修订和仓库说明文件里的专利声明",
+  "en": "The last substantive update was the 2025-10 release of the largest size; 2026 brought only a preprint revision and a patent notice in the repository README"
+ },
+ "what_it_does": {
+  "zh": "把每个细胞表达最高的若干基因排成文本序列，用通用语言模型处理细胞类型注释、条件生成与问答，并扩展到空间邻域与扰动响应；沿用通用 LLM 架构而不做单细胞专用结构，这一点与 [[m:model-transcriptformer|TranscriptFormer]] 相反。开发方称部分依赖上下文的推理只在最大参数档出现。",
+  "en": "Ranks each cell's most expressed genes into a text sequence and uses a general language model for cell-type annotation, conditional generation and question answering, extending to spatial neighbourhoods and perturbation response; it keeps the general LLM architecture rather than a single-cell-specific one, the opposite of [[m:model-transcriptformer|TranscriptFormer]]. The developers report that some context-dependent reasoning appears only at the largest size."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "超过 5,000 万人和小鼠细胞（来自公开细胞图谱等）加生物文本与元数据，组成约 10 亿 token 的语料与 1.5 亿条训练样本",
+    "en": "Over 50 million human and mouse cells from public cell atlases and other sources plus biological text and metadata, about 1 billion tokens and 150 million training samples"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v1.full"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v1.full"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v1.full"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "一个药物假说在实验室中检验，属验证而非训练",
+    "en": "One drug hypothesis was tested in the lab, as validation rather than training"
+   },
+   "source_url": "https://blog.google/technology/ai/google-gemma-ai-cancer-therapy-discovery/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "单个药物假说的实验验证",
+    "en": "Experimental test of a single drug hypothesis"
+   },
+   "targets": 1,
+   "designs_tested": 1,
+   "hits": 1,
+   "denominator_basis": {
+    "zh": "从 4,000 余种药物的计算筛选中取 1 个假说送检；批次与重复数未公开，命中率无法计算",
+    "en": "One hypothesis taken forward from a computational screen of over 4,000 drugs; batch and replicate counts are not public, so no hit rate can be computed"
+   },
+   "success_rate": "1/1 hypothesis tested",
+   "affinity_best": null,
+   "version": "2025-10 and later preprint versions",
+   "source_type": "self",
+   "source_url": "https://blog.google/technology/ai/google-gemma-ai-cancer-therapy-discovery/",
+   "date": {
+    "date": "2025-10",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+     "zh": "官方博客与同期预印本版本",
+     "en": "Official blog and contemporaneous preprint version"
+    },
+    "event_kind": "product-update",
+    "timestamp_utc": null,
+    "source_url": "https://blog.google/technology/ai/google-gemma-ai-cancer-therapy-discovery/",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "partial",
+   "executor": {
+    "zh": "由合作的学术实验室执行，非独立复现",
+    "en": "Run by the collaborating academic lab; not an independent reproduction"
+   },
+   "unverified_marker": {
+    "zh": "重复次数与执行方归属未核实，不给重复数",
+    "en": "Replicate counts and executor attribution are unverified; no replicate figure is given"
+   },
+   "note": {
+    "zh": "模型预测某激酶抑制剂只在低干扰素条件下增强抗原提呈，在一种此前未见的人细胞模型中观察到增强；该结果只存在于 2025-10 及之后的预印本版本，引用须指向当前版本",
+    "en": "The model predicted that a kinase inhibitor would raise antigen presentation only under low-interferon conditions, and an increase was seen in a previously unseen human cell model; the result exists only in the 2025-10 and later preprint versions, so citations must point at the current version"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-24-vcc",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v1.full",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "扰动预测用自选数据集与自建指标，对比三个同类方法，不是该评测的官方赛道",
+    "en": "Perturbation prediction uses self-chosen datasets and self-defined metrics against three comparable methods; it is not that evaluation's official track"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "细胞类型注释对比",
+    "en": "Cell-type annotation comparison"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "与两个单细胞基础模型在注释任务上作者自报相当，属对照而非公共口径评测",
+    "en": "Self-reported parity with two single-cell foundation models on annotation; a comparison rather than a public-protocol evaluation"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "整合任务的自选指标",
+    "en": "Self-chosen metric for integration"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "预印本未用通用整合评测指标，改用另一种对齐度量，与站内整合评测不可并列",
+    "en": "The preprint does not use the common integration metrics and substitutes another alignment measure, which cannot be listed beside the site's integration evaluation"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：用通用语言模型处理单细胞数据可随规模提升表现，并能提出可在实验中检验的生物学假说。",
+  "en": "Developers report that handling single-cell data with a general language model improves with scale and can produce biological hypotheses testable in the lab."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "预印本未经同行评议，未检出第三方对其扰动或注释结果的独立评测",
+  "en": "The preprint is not peer reviewed and no third-party evaluation of its perturbation or annotation results was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "由耶鲁大学的实验室与 Google Research、Google DeepMind 合作完成，基座为 Google 的开放模型系列 Gemma。",
+   "en": "A collaboration between a Yale University lab, Google Research and Google DeepMind, built on Google's open Gemma model family."
+  },
+  "funding": {
+   "zh": "Google 提供模型与算力；该工作的基金编号在论文页与博客中均未列出。",
+   "en": "Google supplied the models and compute; no grant numbers are listed on the paper page or the blog."
+  },
+  "products_partnerships": {
+   "zh": "2025-04-17 发布 C2S-Scale 系列模型；2025-10-15 发布 27B 参数版（模型名显示基于 Gemma 2）并配 Google 官方博客；Google DeepMind 在基因组侧的工作见 [[m:model-alphagenome|AlphaGenome]]。",
+   "en": "The C2S-Scale family was released on 2025-04-17 and the 27B-parameter version (its model name indicates Gemma 2) on 2025-10-15 with an official Google blog post; Google DeepMind's genomics work is [[m:model-alphagenome|AlphaGenome]]."
+  },
+  "related_models": [
+   "model-transcriptformer",
+   "model-alphagenome",
+   "model-scgpt-geneformer"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "对比结论为作者自报，正文多给方向性结论，逐项数值在补充材料。",
+   "en": "Comparisons are self-reported, with the main text giving directional conclusions and per-item values left to the supplement."
+  },
+  {
+   "zh": "药物假说验证是单个案例，不是系统性湿实验背书。",
+   "en": "The drug-hypothesis test is a single case, not systematic wet-lab backing."
+  },
+  {
+   "zh": "它没有报公共整合口径，和用该口径的单细胞模型不能直接比。",
+   "en": "It reports no public integration protocol, so it cannot be compared directly with single-cell models that do."
+  },
+  {
+   "zh": "湿实验结果只在 2025-10 及之后的版本中，引用旧版本会落空。",
+   "en": "The wet-lab result appears only from the 2025-10 version onward, so citing the earlier version misses it"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "站上原链接指向预印本首版，而湿实验结果不在该版本中，链接须改到当前版本。",
+   "en": "The site linked the first preprint version, which does not contain the wet-lab result; the link must point at the current version."
+  },
+  {
+   "zh": "重复次数与实验执行方归属未核实，不给重复数。",
+   "en": "Replicate counts and executor attribution are unverified; no replicate figure is given."
+  },
+  {
+   "zh": "预印本未经同行评议，所有对比数值都属作者口径。",
+   "en": "The preprint is not peer reviewed, so all comparison values are the authors' own."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v1.full",
+   "title": {
+    "zh": "预印本全文",
+    "en": "Preprint full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.14.648850",
+   "title": {
+    "zh": "预印本版本记录",
+    "en": "Preprint version record"
+   },
+   "kind": "registry",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/vandijklab/C2S-Scale-Gemma-2-27B",
+   "title": {
+    "zh": "模型托管站权重页",
+    "en": "Model hub weights page"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://blog.google/technology/ai/google-gemma-ai-cancer-therapy-discovery/",
+   "title": {
+    "zh": "官方博客（湿实验结果）",
+    "en": "Official blog (wet-lab result)"
+   },
+   "kind": "blog",
+   "date": null
+  },
+  {
+   "url": "https://github.com/vandijklab/cell2sentence",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/vandijklab/cell2sentence/commits/master",
+   "title": {
+    "zh": "代码仓库提交记录",
+    "en": "Code repository commit history"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2025-04",
+   "now": "2025-04-17（预印本 v1 posted）",
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.14.648850",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": "2025-10-15（权重发布，记为新权重）",
+   "now": "2026-01-01（预印本 v4，类型为论文修订），权重发布改记为更早事件",
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.14.648850",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": "引用预印本首版链接",
+   "now": "改引 2025-10 及之后的版本，首版不含该结果",
+   "source_url": "https://blog.google/technology/ai/google-gemma-ai-cancer-therapy-discovery/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "status",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "活跃状态改为停更：2026 年只有预印本修订与说明文件改动，没有新版本、新权重或期刊版",
+    "en": "Status changed from active to no substantive update: 2026 brought only a preprint revision and README edits, with no new version, weights or journal paper"
+   },
+   "source_url": "https://github.com/vandijklab/cell2sentence/commits/master",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "wetlab_validation[0]",
+  "open_status.code_license"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-c2s-scale/",
+  "en": "/bio/benchmark/models/c2s-scale/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

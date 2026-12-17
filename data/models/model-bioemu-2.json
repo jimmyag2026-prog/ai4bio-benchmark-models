@@ -1,0 +1,389 @@
+{
+ "id": "model-bioemu-2",
+ "kind": "model",
+ "short_slug": "bioemu-2",
+ "names": {
+  "display": {
+   "zh": "BioEmu-2",
+   "en": "BioEmu-2"
+  },
+  "full": null,
+  "aliases": [
+   "BioEmu-2",
+   "bioemu2",
+   "bioemu2-preview"
+  ],
+  "ambiguous_aliases": [
+   "BioEmu"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "BioEmu-1",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025",
+     "precision": "year",
+     "year_hint": null,
+     "basis": {
+      "zh": "期刊发表年份",
+      "en": "Year of journal publication"
+     },
+     "event_kind": "journal-publication",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1126/science.adv9817",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "BioEmu-2",
+    "id_or_null": "model-bioemu-2",
+    "first_release": {
+     "date": "2026-10",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "模型卡标注的发布月份",
+      "en": "Release month stated on the model card"
+     },
+     "event_kind": "new-weights",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/microsoft/bioemu2",
+     "verification": "partial",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "本记录只写第二代；一代仅单体蛋白，其结果不得套用到二代",
+   "en": "This record covers the second generation only; the first handles single proteins and its results may not be carried over"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "structure",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "全原子扩散模型，采样复合物与核酸的构象系综",
+  "en": "All-atom diffusion model sampling structural ensembles of complexes and nucleic acids"
+ },
+ "org": {
+  "names": [
+   "Microsoft Research AI for Science"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "DE",
+  "GB",
+  "NL"
+ ],
+ "model_class": {
+  "zh": "构象系综（全原子扩散）",
+  "en": "Structural ensembles (all-atom diffusion)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "权重与代码 MIT；开发方声明仅供研究，未经进一步测试不建议用于商业或真实场景",
+   "en": "Weights and code under MIT, with the developer stating research use only and advising against commercial or real-world use without further testing"
+  }
+ },
+ "first_release": {
+  "date": "2026-10",
+  "precision": "month",
+  "year_hint": null,
+  "basis": {
+   "zh": "模型卡标注的发布月份（训练在同年 8–9 月）",
+   "en": "Release month on the model card, with training in August and September that year"
+  },
+  "event_kind": "new-weights",
+  "timestamp_utc": null,
+  "source_url": "https://huggingface.co/microsoft/bioemu2",
+  "verification": "partial",
+  "note": {
+   "zh": "具体日未见一手来源",
+   "en": "No primary source gives the exact day"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-10",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "模型卡发布月份",
+    "en": "Release month on the model card"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/microsoft/bioemu2",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-10-20",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预发布标签 v0.1.0rc0",
+    "en": "Pre-release tag v0.1.0rc0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/microsoft/bioemu2",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2026-10",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "权重随公开预览发布",
+    "en": "Weights published with the public preview"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/microsoft/bioemu2",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-10-20",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预发布标签发布",
+   "en": "Pre-release tag published"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/microsoft/bioemu2",
+  "verification": "verified",
+  "description": {
+   "zh": "2026-10-20 发布预发布标签 v0.1.0rc0（模型库最后修改日为前一日）；此后至 2026-11-16 的仓库活动只是自动化依赖升级。",
+   "en": "Pre-release tag v0.1.0rc0 on 20 October 2026, with the model hub last modified the day before; repository activity through 16 November 2026 is automated dependency bumps."
+  },
+  "note": {
+   "zh": "站上原记「无发布与标签」，与发布页不符",
+   "en": "The site previously recorded no releases or tags, which the releases page contradicts"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内公开预览并发预发布标签",
+  "en": "Public preview and a pre-release tag within 12 months"
+ },
+ "what_it_does": {
+  "zh": "采样生物分子的平衡构象系综并可预测折叠结构，在一代只处理单体蛋白的基础上新增多链复合物、配体与核酸；输入可为结构文件、序列或多序列比对。模型卡写明它不生成序列、不预测亲和力，采样频率不是校准过的概率，输出是假设而非测量。与 [[m:model-opencomplex2|OpenComplex2]] 同属系综路线，与 [[m:model-alphafold3|AlphaFold3]] 这类共折叠模型的差别是输出分布而非单一结构。",
+  "en": "Samples equilibrium structural ensembles of biomolecules and can predict folded structures, extending the first generation from single proteins to multi-chain complexes, ligands and nucleic acids, taking structure files, sequences or multiple sequence alignments as input. The model card states it does not generate sequences or predict affinity, that sampling frequencies are not calibrated probabilities and that outputs are hypotheses rather than measurements. It shares the ensemble route with [[m:model-opencomplex2|OpenComplex2]] and differs from co-folding models such as [[m:model-alphafold3|AlphaFold3]] in returning a distribution rather than one structure."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开结构库约 18.97 万个体系，以及公开预测结构库的单体、同源与异源二聚体条目和一个多聚体集合",
+    "en": "About 189,700 systems from a public structure archive, plus monomer, homodimer and heterodimer entries from a public predicted-structure archive and one multimer set"
+   },
+   "source_url": "https://huggingface.co/microsoft/bioemu2"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "模型卡称只用公开数据与开发方自产数据",
+    "en": "The model card states only public data and the developer's own data are used"
+   },
+   "source_url": "https://huggingface.co/microsoft/bioemu2"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "自产数据是分子动力学轨迹，属计算生成，不是湿实验",
+    "en": "The in-house data are molecular dynamics trajectories, computationally generated rather than wet-lab"
+   },
+   "source_url": "https://huggingface.co/microsoft/bioemu2"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "模型卡列出的评测方向",
+    "en": "Evaluation areas listed on the model card"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "列出折叠、多构象采样、动力学仿真留出集与大体系四个方向及指标名称，未报告任何数值",
+    "en": "Lists folding, multi-conformation sampling, a dynamics-emulation holdout and large systems, with metric names but no reported values"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：面向复合物、配体与核酸的结构与系综基础模型；模型卡未给任何定量结果，并自述局限未经定量刻画。",
+  "en": "Developers report: a foundation model for structures and ensembles of complexes, ligands and nucleic acids; the model card gives no quantitative results and states the limitations are not quantitatively characterised."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "站内 44 个 benchmark 上无成绩，也未检出第三方评测",
+  "en": "It has no result among the 44 benchmarks here and no third-party evaluation was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方为 Microsoft Research AI for Science，2022 年在微软（Nasdaq: MSFT）研究院内组建的科学 AI 团队；实验室官网现列英国、荷兰、德国三处所在地。资金来自微软研究预算。",
+   "en": "The developer is Microsoft Research AI for Science, a science-AI team formed in 2022 within the research arm of Microsoft (Nasdaq: MSFT); the lab's site now lists locations in the United Kingdom, the Netherlands and Germany. It is funded from Microsoft's research budget."
+  },
+  "funding": {
+   "zh": "无独立融资，属微软内部研发。",
+   "en": "No separate funding; it is internal Microsoft research."
+  },
+  "products_partnerships": {
+   "zh": "一代 BioEmu 2025 年发表于 Science 并以 MIT 许可开放，经 Microsoft Foundry 提供；微软 2026-07-20 客户案例称 Astellas Pharma 通过该平台用 BioEmu 评估蛋白突变。二代是否上平台未见官方说明。",
+   "en": "The first-generation BioEmu was published in Science in 2025, released under MIT and offered through Microsoft Foundry; a Microsoft customer story of 2026-07-20 describes Astellas Pharma using BioEmu there to assess protein mutations. Whether the second generation is on the platform is not officially stated."
+  },
+  "related_models": [
+   "model-opencomplex2",
+   "model-alphafold3",
+   "model-boltz-2"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "目前是「有模型、无数字」：没有任何评测值，既不能说优于一代，也不能说不如同类。",
+   "en": "For now there is a model but no numbers: with no reported values it cannot be called better or worse than its predecessor or its peers."
+  },
+  {
+   "zh": "新增的复合物与核酸能力没有公开评测；站内现有姿态类 benchmark 测单一结构，口径也不匹配。",
+   "en": "The new complex and nucleic-acid capability has no public evaluation, and the pose benchmarks here score single structures, which does not match its goal."
+  },
+  {
+   "zh": "训练中的动力学轨迹由开发方自产，体系覆盖是其上限，模型卡自称训练集偏向研究充分的蛋白家族。",
+   "en": "The dynamics trajectories are produced in-house, so their coverage is the ceiling, and the model card itself says the training set leans towards well-studied protein families."
+  },
+  {
+   "zh": "采样频率不是校准概率，不能直接当自由能用，下游使用须自行验证。",
+   "en": "Sampling frequencies are not calibrated probabilities, so they cannot be read as free energies and downstream use needs its own validation."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "模型卡与仓库未报告任何评测数值。",
+   "en": "Neither model card nor repository reports any evaluation value."
+  },
+  {
+   "zh": "首发只精确到月，无一手日级来源。",
+   "en": "First release is month-level, with no primary day-level source."
+  },
+  {
+   "zh": "权重开放但开发方限定仅研究用途。",
+   "en": "Weights are open but the developer limits them to research use."
+  },
+  {
+   "zh": "自产训练数据是计算轨迹，不是湿实验数据。",
+   "en": "The in-house training data are computed trajectories, not wet-lab data."
+  },
+  {
+   "zh": "一代的结果不能套用到本代；例如 UNICORNE 多构象基准评测的是一代软件包的默认检查点，不是本模型。",
+   "en": "Results from the first generation may not be carried over to this one; for example, the UNICORNE multi-conformation benchmark evaluated the first-generation package's default checkpoint, not this model."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://huggingface.co/microsoft/bioemu2",
+   "title": {
+    "zh": "模型卡",
+    "en": "Model card"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/microsoft/bioemu2",
+   "title": {
+    "zh": "代码仓库与发布页",
+    "en": "Code repository and releases page"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1126/science.adv9817",
+   "title": {
+    "zh": "一代期刊论文 2025",
+    "en": "First-generation journal paper 2025"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2026-11-16（自动化依赖升级提交）",
+   "now": "2026-10-20（预发布标签 v0.1.0rc0）",
+   "source_url": "https://github.com/microsoft/bioemu2",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.microsoft.com/en-us/research/?p=856401",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "release_milestones.first_public_evidence",
+  "release_milestones.weights_release"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-bioemu-2/",
+  "en": "/bio/benchmark/models/bioemu-2/"
+ },
+ "names_full_null_reason": {
+  "zh": "名称为产品名加代数，仓库未给展开全名",
+  "en": "A product name plus generation, with no expanded form in the repository"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {}
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

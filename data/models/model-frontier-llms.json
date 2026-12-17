@@ -1,0 +1,421 @@
+{
+ "id": "model-frontier-llms",
+ "kind": "model",
+ "short_slug": "frontier-llms",
+ "names": {
+  "display": {
+   "zh": "前沿通用大模型",
+   "en": "Frontier general-purpose LLMs"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "前沿 LLM",
+   "前沿 LLM（通用大模型群体）"
+  ],
+  "ambiguous_aliases": [
+   "Claude",
+   "GPT",
+   "Gemini"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "Claude 3.5 Sonnet",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-06",
+     "precision": "month",
+     "event_kind": "new-version",
+     "basis": {
+      "zh": "LAB-Bench 时期被引用的最早成员之一（未逐一复核）",
+      "en": "One of the earliest members cited in the LAB-Bench era (not individually re-checked)"
+     },
+     "timestamp_utc": null,
+     "source_url": null,
+     "verification": "unverified",
+     "note": null
+    }
+   },
+   {
+    "name": "GPT-4o",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-05",
+     "precision": "month",
+     "event_kind": "new-version",
+     "basis": {
+      "zh": "LAB-Bench 时期被引用的最早成员之一（未逐一复核）",
+      "en": "One of the earliest members cited in the LAB-Bench era (not individually re-checked)"
+     },
+     "timestamp_utc": null,
+     "source_url": null,
+     "verification": "unverified",
+     "note": null
+    }
+   },
+   {
+    "name": "Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5",
+    "id_or_null": null,
+    "first_release": {
+     "date": null,
+     "precision": null,
+     "event_kind": "successor-model",
+     "basis": {
+      "zh": "开发方模型页列为当前模型，未写发布日",
+      "en": "Listed as current on the developer model page; no release date stated"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+     "verification": "partial",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "Anthropic、OpenAI、Google 的通用闭源大模型作为被测对象的类别条目，不是单一模型，无统一首发日",
+   "en": "Category entry for general closed LLMs from Anthropic, OpenAI and Google as test subjects; not one model, no single first release"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "text-agents",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "在生物 benchmark 上被测的通用前沿大模型（Claude、GPT、Gemini）类别条目",
+  "en": "Category entry for general frontier LLMs (Claude, GPT, Gemini) tested on bio benchmarks"
+ },
+ "org": {
+  "names": [
+   "Anthropic",
+   "OpenAI",
+   "Google DeepMind"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "GB"
+ ],
+ "model_class": {
+  "zh": "通用大语言模型",
+  "en": "General-purpose LLM"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "专有模型，通过 API 使用",
+   "en": "Proprietary models accessed through APIs"
+  }
+ },
+ "first_release": {
+  "date": null,
+  "precision": null,
+  "event_kind": "new-version",
+  "basis": {
+   "zh": "家族条目不给统一首发日；最早被引成员约在 2024-05/06（未核实）",
+   "en": "No single first release for a family entry; earliest cited members c. 2024-05/06 (unverified)"
+  },
+  "timestamp_utc": null,
+  "source_url": null,
+  "verification": "unverified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": null,
+  "precision": null,
+  "event_kind": "successor-model",
+  "basis": {
+   "zh": "开发方模型页列出的当前模型",
+   "en": "Current models listed on the developer model page"
+  },
+  "description": {
+   "zh": "开发方页面列 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 为当前模型，未写发布日；OpenAI 与 Google 日期未核实",
+   "en": "Developer page lists Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5 as current, with no release dates; OpenAI and Google dates unverified"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+  "verification": "unverified",
+  "note": {
+   "zh": "原记录 2026-11-09 由退役下限倒推，不是发布日；四个退役下限各不相同，并非同日发布",
+   "en": "The earlier 2026-11-09 was back-derived from a retirement floor, not a release date; the four floors differ, so not one release day"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "各厂商持续发布新模型",
+  "en": "Vendors keep releasing new models"
+ },
+ "what_it_does": {
+  "zh": "站上把 Claude、GPT、Gemini 等通用前沿大模型作为一个类别条目，记录它们在生物 benchmark（如 [[b:bench-18-labbench|LAB-Bench]]、[[b:bench-29-bixbench|BixBench]]）上的表现。它们是被测对象，不是生物专用模型。",
+  "en": "This site treats general frontier LLMs such as Claude, GPT and Gemini as one category entry, recording how they fare on bio benchmarks such as [[b:bench-18-labbench|LAB-Bench]] and [[b:bench-29-bixbench|BixBench]]. They are test subjects, not biology-specific models."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-14-pubmedqa",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": null,
+   "source_url": "https://arxiv.org/html/2604.05081",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "Google 在 MedGemma 1.5 报告中自报 Gemini 3 数字；无官方榜，Claude/GPT 无厂商数字",
+    "en": "Google self-reports Gemini 3 numbers in the MedGemma 1.5 report; no official board; no vendor Claude/GPT numbers"
+   }
+  },
+  {
+   "benchmark_id": "bench-18-labbench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "LABBench2",
+   "source_url": "https://futurehouse.org/articles/lab-bench-measuring-capabilities-of-language-models-for-biology-research",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "LABBench2 官方榜收录（家族格）",
+    "en": "Entries on the LABBench2 official board (family cell)"
+   }
+  },
+  {
+   "benchmark_id": "bench-23-bioasq",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "counted": false,
+   "eval_set": null,
+   "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+   "confidence": "high",
+   "verification": "unverified",
+   "note": {
+    "zh": "BioASQ 综述只排系统，不排基座模型",
+    "en": "The BioASQ overview ranks systems, not base models"
+   }
+  },
+  {
+   "benchmark_id": "bench-29-bixbench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "BixBench3",
+   "source_url": "https://arxiv.org/html/2503.00096v3",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "BixBench3 官方榜收录（家族格），题集与原版不同",
+    "en": "Entries on the BixBench3 official board (family cell); question set differs from the original"
+   }
+  },
+  {
+   "benchmark_id": "bench-42-biomysterybench",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": null,
+   "source_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "Anthropic 在自建的 BioMysteryBench 上自报；另有 Vals AI 第三方榜",
+    "en": "Anthropic self-reports on its own BioMysteryBench; Vals AI runs a third-party board"
+   }
+  },
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": null,
+   "source_url": null,
+   "confidence": "low",
+   "verification": "unverified",
+   "note": {
+    "zh": "仅二手聚合的分数，家族条目而非单模型；依据仅为本站页面，未核实",
+    "en": "Second-hand aggregator scores only; family entry, not a model; basis is only this site's own page, unverified"
+   }
+  }
+ ],
+ "other_evaluations": [],
+ "claimed_advantage": null,
+ "claimed_advantage_null_reason": {
+  "zh": "来源未给出开发方优势表述",
+  "en": "Source states no developer claim"
+ },
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出独立证据",
+  "en": "No independent evidence found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Anthropic 2021-01 成立于旧金山，2026-11-19 在纳斯达克上市（ANT）；OpenAI 2015-12-11 以非营利机构成立，2025-10-28 重组后营利实体为 OpenAI Group PBC，由非营利 OpenAI Foundation 控制；Google DeepMind 2023-04 由 DeepMind 与 Google Brain 合并而成，属 Alphabet。",
+   "en": "Anthropic was founded in San Francisco in January 2021 and listed on Nasdaq (ANT) on 2026-11-19. OpenAI was founded as a nonprofit on 2015-12-11; since its 2025-10-28 recapitalization the for-profit OpenAI Group PBC is controlled by the nonprofit OpenAI Foundation. Google DeepMind was formed in April 2023 by merging DeepMind and Google Brain and belongs to Alphabet."
+  },
+  "funding": {
+   "zh": "Anthropic 2026-05-28 宣布 650 亿美元 Series H（投后估值 9650 亿美元），2026-11 IPO 公司募资约 916 亿美元；OpenAI 2026-03-31 宣布完成 1220 亿美元承诺融资（投后估值 8520 亿美元），Amazon、NVIDIA、SoftBank 为 anchor 投资方；Google DeepMind 由 Alphabet 内部预算支持，无独立融资。",
+   "en": "Anthropic announced a $65B Series H at a $965B post-money valuation on 2026-05-28 and raised about $91.6B for the company in its November 2026 IPO. OpenAI announced $122B in committed capital at an $852B post-money valuation on 2026-03-31, anchored by Amazon, NVIDIA and SoftBank. Google DeepMind is funded within Alphabet with no separate financing."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "Anthropic 2025-10-20 发布 Claude for Life Sciences，新增 Benchling、BioRender、PubMed、Wiley Scholar Gateway、Synapse.org 与 10x Genomics 连接器；OpenAI 2026-04-16 发布生命科学模型 [[m:model-gpt-rosalind|GPT-Rosalind]]；Google 的相关系统见 [[m:model-co-scientist|Co-Scientist]]。",
+   "en": "Anthropic launched Claude for Life Sciences on 2025-10-20 with new connectors to Benchling, BioRender, PubMed, Wiley Scholar Gateway, Synapse.org and 10x Genomics; OpenAI launched the life-sciences model [[m:model-gpt-rosalind|GPT-Rosalind]] on 2026-04-16; Google's related system is [[m:model-co-scientist|Co-Scientist]]."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-medgemma-med-gemini",
+   "model-gpt-rosalind",
+   "model-co-scientist",
+   "model-claude-protein-design"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "LAB-Bench 与 BixBench 由 Edison 制作，Edison 同时是竞争方",
+   "en": "LAB-Bench and BixBench come from Edison, itself a competitor"
+  },
+  {
+   "zh": "同一模型的分数随思考模式与工具设置变化，跨来源不可比",
+   "en": "Scores shift with thinking and tool settings; not comparable across sources"
+  },
+  {
+   "zh": "其中 Claude 型号参与的一项蛋白设计研究另有专页，那一页记录的是研究配置，不是模型本身。见 [[m:model-claude-protein-design|Claude 蛋白设计研究（通用模型 + 公开工具）]]。",
+   "en": "A protein-design study using Claude models has its own page; that page records a study set-up, not a model. See [[m:model-claude-protein-design|Claude protein-design study (general model + public tools)]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "不是单一模型：首发与最近更新都只能按成员看",
+   "en": "Not a single model: first release and latest update only make sense per member"
+  },
+  {
+   "zh": "OpenAI 与 Google 的模型名与日期未从一手页面核实",
+   "en": "OpenAI and Google model names and dates not verified from primary pages"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+   "title": {
+    "zh": "官方页面 platform.claude.com",
+    "en": "Official page platform.claude.com"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://advances.edisonscientific.com/benchmarks/",
+   "title": {
+    "zh": "官方页面 advances.edisonscientific.com",
+    "en": "Official page advances.edisonscientific.com"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2604.09554",
+   "title": {
+    "zh": "arXiv 预印本 2604.09554",
+    "en": "arXiv preprint 2604.09554"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+   "title": {
+    "zh": "Anthropic BioMysteryBench 文章",
+    "en": "Anthropic BioMysteryBench article"
+   },
+   "kind": "company-blog",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update.description",
+   "was": {
+    "zh": "Claude Fable 5.2 与 Opus 5.5 等\"同期\"发布，日期 2026-11-09",
+    "en": "Claude Fable 5.2 released \"alongside\" Opus 5.5 etc., dated 2026-11-09"
+   },
+   "now": {
+    "zh": "开发方页面未写发布日；2026-11-09 由退役下限倒推，四个模型并非同日发布",
+    "en": "No release date on the developer page; 2026-11-09 was back-derived from a retirement floor and the four models were not released on one day"
+   },
+   "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "latest_update",
+  "family.members",
+  "benchmarks_reported[2]",
+  "benchmarks_reported[5]"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-frontier-llms/",
+  "en": "/bio/benchmark/models/frontier-llms/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

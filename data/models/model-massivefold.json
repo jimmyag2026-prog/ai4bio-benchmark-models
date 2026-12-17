@@ -1,0 +1,414 @@
+{
+ "id": "model-massivefold",
+ "kind": "model",
+ "short_slug": "massivefold",
+ "names": {
+  "display": {
+   "zh": "MassiveFold",
+   "en": "MassiveFold"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方只用 MassiveFold，无展开全名",
+   "en": "Official materials use MassiveFold only; no expanded name"
+  },
+  "aliases": [
+   "MassiveFold",
+   "AFmassive"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一工具，两个推理后端不是独立模型",
+  "en": "A single tool; its two inference back ends are not separate models"
+ },
+ "domain": "structure",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "基于 AF2 的大规模采样与并行化框架，不是新模型，难界面收益最大",
+  "en": "Large-scale sampling and parallelisation around AF2, not a new model; hard interfaces gain most"
+ },
+ "org": {
+  "names": [
+   "UGSF (UMR 8576, CNRS / Université de Lille)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "FR"
+ ],
+ "model_class": {
+  "zh": "采样 / 并行化框架",
+  "en": "Sampling and parallelisation framework"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "No weights of its own: AF2 engines use DeepMind AF2 parameters (CC BY 4.0); the AlphaFold3 engine needs separately obtained AF3 weights under the AF3 Terms of Use (non-commercial)",
+  "code_license": "CeCILL-2.1",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 CeCILL v2.1；自身不含权重：AF2 引擎用 CC BY 4.0 参数，AF3 引擎须另取非商用权重",
+   "en": "Code is CeCILL v2.1; it ships no weights of its own: AF2 engines use CC BY 4.0 parameters, and the AF3 engine needs separately obtained non-commercial weights"
+  }
+ },
+ "first_release": {
+  "date": "2024-04-30",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "工具论文的预印本（期刊版 2024-11-11）",
+   "en": "Preprint of the tool paper (journal version 2024-11-11)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s43588-024-00714-4",
+  "verification": "verified",
+  "note": {
+   "zh": "站上原把 2025-05 当首发，那是 CASP16-CAPRI 数据论文",
+   "en": "The site had treated 2025-05 as the first release; that is the CASP16-CAPRI data paper"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2024-04-30",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "工具论文预印本",
+    "en": "Preprint of the tool paper"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s43588-024-00714-4",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2024-04-30",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "工具论文预印本 v1",
+    "en": "Tool paper preprint v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s43588-024-00714-4",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2024-11-11",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "工具论文期刊发表",
+    "en": "Tool paper journal publication"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s43588-024-00714-4",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": null,
+   "precision": null,
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "首个标签版本的日期无出处",
+    "en": "No sourced date for the first tagged release"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/GBLille/MassiveFold/releases",
+   "verification": "unverified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-11-12",
+  "precision": "day",
+  "event_kind": "code-release",
+  "basis": {
+   "zh": "GitHub release v1.8.5",
+   "en": "GitHub release v1.8.5"
+  },
+  "description": {
+   "zh": "v1.8.5 适配新版推理后端并更新安装文件与文档；v1.8.x 系列自 2026-05 起；CASP16-CAPRI 数据论文 2025-08-28 发表",
+   "en": "v1.8.5 tracks the new inference back end and refreshes install files and docs; the v1.8.x series began 2026-05, and the CASP16-CAPRI data paper appeared 2025-08-28"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/GBLille/MassiveFold/releases",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-11 仍在发版",
+  "en": "Still releasing as of 2026-11"
+ },
+ "what_it_does": {
+  "zh": "对同一靶点用多套参数集反复运行 [[m:model-af2-multimer|AF2-Multimer]]，每靶最多生成 8,040 个结构，再按置信度挑选少数提交。它是采样与并行化工具而非新模型，不能与共折叠模型直接排名。",
+  "en": "Runs [[m:model-af2-multimer|AF2-Multimer]] repeatedly with many parameter sets, generating up to 8,040 structures per target and then selecting a few by confidence. It is a sampling and parallelisation tool rather than a new model, so it cannot be ranked against co-folding models."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "直接用 AF2 官方权重（PDB、UniRef 等），无新训练",
+    "en": "Uses the official AF2 weights (PDB, UniRef and others); no new training"
+   },
+   "source_url": "https://doi.org/10.1038/s43588-024-00714-4"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-22-capri",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "CASP16-CAPRI Round 57 (Round 58 data also released)",
+   "source_url": "https://doi.org/10.1101/2025.05.26.653955",
+   "confidence": "medium",
+   "verification": "verified",
+   "note": {
+    "zh": "参赛成立，但官方评估名次论文与汇报均未报告",
+    "en": "Participation holds, but neither the paper nor the presentation reports an official placing"
+   }
+  },
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "CASP16, five models per target selected by confidence",
+   "source_url": null,
+   "confidence": "medium",
+   "verification": "unverified",
+   "note": {
+    "zh": "依据只是本站自己的页面（未核实 / unverified）；官方名次未报告",
+    "en": "The basis is the site's own page (unverified), and no official placing is reported"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "采样量消融",
+    "en": "Sampling-volume ablation"
+   },
+   "category": "self-report",
+   "detail": {
+    "zh": "论文自报把每靶预测数大幅缩减后精度损失很小，难度可由常规置信度预判，因此可只对难例启用（不给数值）",
+    "en": "The paper self-reports that cutting the per-target prediction count sharply costs little accuracy, and that difficulty can be predicted from ordinary confidence, so the tool can be reserved for hard cases (no figures)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "选优环节的失效",
+    "en": "Failure of the selection step"
+   },
+   "category": "self-report",
+   "detail": {
+    "zh": "论文的结论是好模型存在于采样集中，但置信度无法把它们排到前面，这是产出瓶颈",
+    "en": "The paper concludes good models are present in the sampled set but confidence cannot rank them to the top, which is the output bottleneck"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "算力口径",
+    "en": "Compute footprint"
+   },
+   "category": "resource-use",
+   "detail": {
+    "zh": "项目起于 2023 年的一次黑客松，大规模采样使用国家超算 30 万 GPU 小时配额（论文口径）",
+    "en": "The project began at a 2023 hackathon and its large-scale sampling used a 300,000 GPU-hour national supercomputer allocation (per the paper)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称大规模采样对最难界面增益最大，且难度可由常规置信度预判，因此可只对难例启用（自报）。",
+  "en": "Developers report that large-scale sampling helps hardest interfaces most and that difficulty is predictable from ordinary confidence, so it can be used selectively (self-reported)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "官方评估名次未报告，也未见第三方复算",
+  "en": "No official placing is reported and no third-party rerun was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "学术团队，无公司：开发方为 UGSF（结构与功能糖生物学研究单位，UMR 8576）的 GBLille 团队，该单位由 CNRS 与 Université de Lille 共建，不是斯特拉斯堡；合作者来自瑞典 NBIS 与 Linköping University、法国 IDRIS 与法国生物信息研究所（IFB）。",
+   "en": "An academic team with no company: the GBLille team of UGSF (Unité de Glycobiologie Structurale et Fonctionnelle, UMR 8576), a joint unit of CNRS and Université de Lille, not Strasbourg; co-authors come from NBIS and Linköping University in Sweden and from IDRIS and the French Bioinformatics Institute (IFB)."
+  },
+  "funding": {
+   "zh": "未公开资金数额；仓库称工作属于 IFB 牵头的 MUDIS4LS 项目第 4 工作包，起源于 IDRIS Open Hackathon，并得到 OpenACC-Standard.org 支持；CASP16 的大规模采样使用国家超算 30 万 GPU 小时配额（论文口径）。",
+   "en": "No funding amount is public; the repository places the work in Work Package 4 of the IFB-led MUDIS4LS project, started at the IDRIS Open Hackathon with support from OpenACC-Standard.org; its CASP16 sampling used a 300,000 GPU-hour national supercomputer allocation (per the paper)."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "工具建立在 [[m:model-af2-multimer|AF2-Multimer]] 之上，配套 CASP16-CAPRI 数据集公开发布；走算力换精度的路线，与共折叠模型不同。",
+   "en": "The tool is built on [[m:model-af2-multimer|AF2-Multimer]] and publishes its CASP16-CAPRI dataset; it trades compute for accuracy rather than changing the model."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-af2-multimer",
+   "model-alphafold3"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "它证明采样规模能抬高最难界面的上限，瓶颈在选优。",
+   "en": "It shows sampling volume raises the ceiling on the hardest interfaces; the bottleneck is selection."
+  },
+  {
+   "zh": "采样工具不是新模型，不要与共折叠模型并列排名。",
+   "en": "A sampling tool is not a new model; do not rank it alongside co-folding models."
+  },
+  {
+   "zh": "每靶数千个结构的算力开销远高于单次预测。",
+   "en": "Thousands of structures per target cost far more compute than a single prediction."
+  },
+  {
+   "zh": "官方名次未报告，参赛本身是现有的最强证据。",
+   "en": "No official placing is reported; participation itself is the strongest evidence available."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "CASP 一项的依据只是本站页面，显示为未核实 / unverified。",
+   "en": "The CASP line rests on the site's own page and is shown as unverified."
+  },
+  {
+   "zh": "首发曾被记成数据论文的日期，已订正为工具论文预印本。",
+   "en": "The first release had been recorded as the data paper's date and is corrected to the tool preprint."
+  },
+  {
+   "zh": "推理用 AF2 官方权重，精度上限受底层模型约束。",
+   "en": "Inference uses the official AF2 weights, so accuracy is capped by the underlying model."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/s43588-024-00714-4",
+   "title": {
+    "zh": "MassiveFold 工具论文",
+    "en": "MassiveFold tool paper"
+   },
+   "kind": "journal",
+   "date": {
+    "date": "2024-11-11",
+    "precision": "day",
+    "event_kind": "journal-publication",
+    "basis": {
+     "zh": "期刊上线",
+     "en": "Journal publication"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s43588-024-00714-4",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://doi.org/10.1101/2025.05.26.653955",
+   "title": {
+    "zh": "CASP16-CAPRI 数据论文预印本",
+    "en": "CASP16-CAPRI data paper preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1002/prot.70040",
+   "title": {
+    "zh": "CASP16-CAPRI 数据论文期刊版",
+    "en": "CASP16-CAPRI data paper, journal version"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/GBLille/MassiveFold/releases",
+   "title": {
+    "zh": "MassiveFold GitHub 版本页",
+    "en": "MassiveFold GitHub releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://b2find.eudat.eu/dataset/00cc1668-0a62-5aed-8696-17cf75645a09",
+   "title": {
+    "zh": "CASP16-CAPRI 数据集",
+    "en": "CASP16-CAPRI dataset"
+   },
+   "kind": "archive",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": {
+    "zh": "2025-05（数据论文预印本）",
+    "en": "2025-05 (the data paper preprint)"
+   },
+   "now": {
+    "zh": "2024-04-30：工具论文预印本；2025-05 是 CASP16-CAPRI 数据论文",
+    "en": "2024-04-30, the tool paper preprint; 2025-05 is the CASP16-CAPRI data paper"
+   },
+   "source_url": "https://doi.org/10.1038/s43588-024-00714-4",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "许可空缺，权重记为开放",
+    "en": "Licence blank, weights recorded as open"
+   },
+   "now": {
+    "zh": "代码为 CeCILL v2.1；自身不含权重，权重条款随所调用的 AF2 或 AF3 引擎",
+    "en": "Code is CeCILL v2.1; it has no weights of its own and the weights terms follow the AF2 or AF3 engine it calls"
+   },
+   "source_url": "https://github.com/GBLille/MassiveFold/blob/main/LICENSE",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "benchmarks_reported[1].source_url",
+  "release_milestones.code_release.date"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-massivefold/",
+  "en": "/bio/benchmark/models/massivefold/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

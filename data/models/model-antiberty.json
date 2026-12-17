@@ -1,0 +1,323 @@
+{
+ "id": "model-antiberty",
+ "kind": "model",
+ "short_slug": "antiberty",
+ "names": {
+  "display": {
+   "zh": "AntiBERTy",
+   "en": "AntiBERTy"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "模型名，无展开全名",
+   "en": "Model name with no expanded form"
+  },
+  "aliases": [
+   "AntiBERTy",
+   "antiberty"
+  ],
+  "ambiguous_aliases": [
+   "AntiBERTa",
+   "AntiBERTa2"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖 AntiBERTy；IgFold 用它作序列特征，但是另一个模型",
+  "en": "Covers AntiBERTy only; IgFold uses it for sequence features but is a separate model"
+ },
+ "domain": "antibody",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "在 5.58 亿条天然抗体序列上预训练的抗体专用 BERT 语言模型",
+  "en": "Antibody-specific BERT language model pre-trained on 558M natural antibody sequences"
+ },
+ "org": {
+  "names": [
+   "Johns Hopkins University"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "抗体语言模型（掩码语言模型）",
+  "en": "Antibody masked language model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (Hugging Face model card)",
+  "code_license": "MIT (licence detected by GitHub; PyPI also MIT)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT；权重在 Hugging Face（许可标 MIT），1.0.0 起首次使用时自动下载",
+   "en": "Code is MIT; weights are on Hugging Face under an MIT tag and download automatically on first use from 1.0.0"
+  }
+ },
+ "first_release": {
+  "date": "2021-12-14",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 预印本 v1 提交（NeurIPS 2021 MLSB 研讨会稿）",
+   "en": "arXiv preprint v1 submitted (NeurIPS 2021 MLSB workshop paper)"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2112.07782",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2021-12-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1 提交（NeurIPS 2021 MLSB 研讨会稿）",
+    "en": "arXiv preprint v1 submitted (NeurIPS 2021 MLSB workshop paper)"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2112.07782",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2022-04-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "PyPI 发布 antiberty 0.0.3（最早的包）",
+    "en": "PyPI release antiberty 0.0.3, the earliest package"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://pypi.org/project/antiberty/",
+   "verification": "verified",
+   "note": {
+    "zh": "包注册表的最早版本，早于 2023 年的重发",
+    "en": "Earliest version in the package registry"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-09-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "PyPI 发布 antiberty 1.0.0",
+   "en": "PyPI release antiberty 1.0.0"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://pypi.org/project/antiberty/",
+  "verification": "verified",
+  "description": {
+   "zh": "兼容新版 PyTorch 与 transformers，权重改用 safetensors 由 Hugging Face 提供，新增命令行；未见重新训练",
+   "en": "Supports current PyTorch and transformers, serves weights as safetensors from Hugging Face and adds a CLI; no retraining found"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "2026-09 的 1.0.0 为兼容与分发更新，未见重新训练",
+  "en": "The 2026-09 1.0.0 is a compatibility and distribution update; no retraining found"
+ },
+ "what_it_does": {
+  "zh": "8 层 BERT 编码器（约 2,600 万参数），在抗体可变域序列上做掩码语言建模，并带物种、链类型与 CDR 嫁接分类头；输出序列嵌入与残基概率，被 IgFold 用作序列特征。",
+  "en": "An 8-layer BERT encoder (about 26M parameters) trained with masked language modelling on antibody variable domains, plus heads for species, chain type and CDR grafting; it outputs sequence embeddings and residue probabilities and supplies sequence features to IgFold."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "Observed Antibody Space 序列经 95% 聚类，约 5.58 亿条用于训练",
+    "en": "Observed Antibody Space sequences clustered at 95% identity; about 558M used for training"
+   },
+   "source_url": "https://arxiv.org/abs/2112.07782"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文未提及私有或授权数据",
+    "en": "The paper mentions no private or licensed data"
+   },
+   "source_url": "https://arxiv.org/abs/2112.07782"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2112.07782"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2112.07782"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-34-abbibench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "AbBiBench zero-shot binding scoring, 16 assays (34a)",
+   "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单列出其 16 个实验的 Spearman，均值 -0.10；数值取自论文图 3a，非重跑",
+    "en": "Leaderboard lists its Spearman for 16 assays with mean -0.10; values come from paper Figure 3a, not a rerun"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "FLAb2 抗体适应度基准",
+    "en": "FLAb2 antibody fitness benchmark"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "FLAb2 零样本评测含它，正文无具体数值；该基准论文与其开发组同属一课题组，未登记配对",
+    "en": "FLAb2 zero-shot evaluation includes it with no value in the text; that paper comes from the same lab as the model, so no pairing is registered"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：模型能把库内抗体聚成类似亲和力成熟的轨迹，并在弱监督下识别关键结合残基。",
+  "en": "Developers report: the model groups repertoire antibodies into trajectories resembling affinity maturation and identifies key binding residues under weak supervision."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "AbBiBench 榜单（第三方团队）列出其均值 -0.10，16 个实验中 7 个为负；该基准用其零样本打分。",
+  "en": "The AbBiBench leaderboard (a third-party team) lists a mean of -0.10, with 7 of 16 assays negative, using its zero-shot scores."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "美国约翰斯·霍普金斯大学（论文只署校名；同组 IgFold 论文署化学与生物分子工程系、分子生物物理项目）。",
+   "en": "Johns Hopkins University, USA; the paper lists the university only, while the same group's IgFold paper lists the Department of Chemical and Biomolecular Engineering and the Program in Molecular Biophysics."
+  },
+  "funding": {
+   "zh": "论文致谢列 NIH 的 R01 与 T32 资助、思科研究资助和阿斯利康；计算资源来自马里兰先进计算集群。",
+   "en": "The acknowledgments list NIH R01 and T32 grants, a Cisco research grant and AstraZeneca; compute came from the Maryland Advanced Research Computing Cluster."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "其嵌入是同组 IgFold 的语言模型部分；2026-09 前后发布了 PyPI 与 Hugging Face 新版本。",
+   "en": "Its embeddings are the language-model part of the same group's IgFold; new PyPI and Hugging Face releases appeared in 2026-09."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-igfold"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "AbBiBench 上它是通用掩码语言模型对照，用零样本打分，不是为结合亲和力训练的。",
+   "en": "On AbBiBench it is a general masked-language-model baseline scored zero-shot, not trained for binding affinity."
+  },
+  {
+   "zh": "榜单数值来自论文图 3a 的两位小数，不是重跑。",
+   "en": "Leaderboard values are two-decimal figures from paper Figure 3a, not a rerun."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "1.0.0 为兼容与分发更新；README 与 PyPI 说明未提重新训练，故记为仅维护。",
+   "en": "1.0.0 is a compatibility and distribution update; neither README nor PyPI mentions retraining, so status is maintained only."
+  },
+  {
+   "zh": "同组的 FLAb2 论文评过它但无数值，且非独立评测，未登记 35a。",
+   "en": "The same group's FLAb2 paper evaluates it without values and is not independent, so 35a is not registered."
+  },
+  {
+   "zh": "首发日取预印本 v1；PyPI 0.0.3 为最早的包，2023 年有重发。",
+   "en": "First release uses preprint v1; PyPI 0.0.3 is the earliest package, with re-releases in 2023."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2112.07782",
+   "title": {
+    "zh": "AntiBERTy 论文（arXiv）",
+    "en": "AntiBERTy paper (arXiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/jeffreyruffolo/AntiBERTy",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/jeffruffolo/AntiBERTy",
+   "title": {
+    "zh": "权重（Hugging Face）",
+    "en": "Weights (Hugging Face)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/antiberty/",
+   "title": {
+    "zh": "PyPI 包页面",
+    "en": "PyPI package page"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+   "title": {
+    "zh": "AbBiBench 官方仓库与榜单",
+    "en": "AbBiBench official repository and leaderboard"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "open_status.weights_license (model-card tag only)",
+  "background.org_profile (department for this paper)"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-antiberty/",
+  "en": "/bio/benchmark/models/antiberty/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

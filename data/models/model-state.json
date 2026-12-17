@@ -1,0 +1,499 @@
+{
+ "id": "model-state",
+ "kind": "model",
+ "short_slug": "state",
+ "names": {
+  "display": {
+   "zh": "STATE",
+   "en": "STATE"
+  },
+  "full": {
+   "zh": "State Transition + State Embedding",
+   "en": "State Transition + State Embedding"
+  },
+  "aliases": [
+   "STATE model"
+  ],
+  "ambiguous_aliases": [
+   "STATE",
+   "State"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "开发方称下一代在研但未发布，不建家族条目",
+  "en": "The developers say a next generation is in development but unreleased; no family entry"
+ },
+ "domain": "single-cell",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "虚拟细胞模型，跨细胞系预测药物或基因扰动后的转录响应",
+  "en": "Virtual cell model predicting transcriptional response to drug or genetic perturbation across cell lines"
+ },
+ "org": {
+  "names": [
+   "Arc Institute"
+  ],
+  "global_entity_ids": [
+   "arc-institute"
+  ]
+ },
+ "org_type": "nonprofit-institute",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "单细胞扰动预测 / 虚拟细胞",
+  "en": "Single-cell perturbation prediction / virtual cell"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "non-commercial",
+  "weights_license": "Arc Research Institute State Model Non-Commercial License (last updated 2025-06-23) plus Acceptable Use Policy; commercial use needs a separate Arc licence",
+  "code_license": "CC BY-NC-SA 4.0 (repository LICENSE)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 CC BY-NC-SA 4.0，权重另用 Arc 非商业许可；商业使用须另行授权；模型库无门槛",
+   "en": "Code is CC BY-NC-SA 4.0 and weights use a separate Arc non-commercial licence; commercial use needs a separate licence; no access gate on the model hub"
+  }
+ },
+ "first_release": {
+  "date": "2025-06-26",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本（10.1101/2025.06.26.661135）与开发方发布页",
+   "en": "Preprint (10.1101/2025.06.26.661135) and the developer's launch page"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arcinstitute.org/news/virtual-cell-model-state",
+  "verification": "partial",
+  "note": {
+   "zh": "站上另记 posted 2025-06-27，日级差异未定论",
+   "en": "The site also records a 2025-06-27 posting; the day-level difference is unresolved"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-06-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本与发布页同期",
+    "en": "Preprint and launch page in the same window"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arcinstitute.org/news/virtual-cell-model-state",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-06-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2025.06.26.661135",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-09",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊卷期（登记只有月级，未找到在线首发日）",
+    "en": "Journal issue (registration is month-level; no online-first day found)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1016/j.cell.2026.07.052",
+   "verification": "partial",
+   "note": {
+    "zh": "不补日期",
+    "en": "Not padded to a day"
+   }
+  },
+  "code_release": {
+   "date": "2026-07",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "代码仓库 v0.11.x 系列发布（2026-06 至 07）",
+    "en": "Repository v0.11.x releases (2026-06 to 07)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/ArcInstitute/state/releases",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-06-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方发布页",
+    "en": "Developer launch page"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://arcinstitute.org/news/virtual-cell-model-state",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-09",
+  "precision": "month",
+  "year_hint": null,
+  "basis": {
+   "zh": "期刊发表（卷期为月级）",
+   "en": "Journal publication (issue is month-level)"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://api.crossref.org/works/10.1016/j.cell.2026.07.052",
+  "verification": "partial",
+  "description": {
+   "zh": "期刊版发表；此前代码仓库 v0.11.x（2026-06 至 07）为代码发布。开发方称下一代在研，尚未发布",
+   "en": "Journal version published; the repository's v0.11.x releases (2026-06 to 07) are code releases. The developers say a next generation is in development but unreleased"
+  },
+  "note": {
+   "zh": "在线首发日未找到，只有月级证据",
+   "en": "No online-first day was found; only month-level evidence"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有期刊发表与代码发布",
+  "en": "Journal publication and code releases within 12 months"
+ },
+ "what_it_does": {
+  "zh": "学习细胞在扰动前后的状态转移，跨细胞系预测药物或基因扰动后的转录响应，并配有开发方自建的评测工具。与同机构的 [[m:model-stack|Stack]] 的区别是本模型在扰动数据上训练、面向响应预测，后者用上下文学习做提示式预测；与 [[m:model-tahoe-x1|Tahoe-x1]] 共用同一套第三方扰动数据。",
+  "en": "Learns state transitions between pre- and post-perturbation cells to predict transcriptional response to drugs or genetic perturbation across cell lines, with a developer-built evaluation tool alongside. Unlike the institute's [[m:model-stack|Stack]], which does prompt-style prediction by in-context learning, this model trains on perturbation data for response prediction; it shares the same third-party perturbation corpus as [[m:model-tahoe-x1|Tahoe-x1]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "观测数据约 1.67 亿细胞（含机构自建图谱与公开计数集），扰动数据逾 1 亿细胞、70 个细胞系，另有一套公开 Perturb-seq",
+    "en": "About 167 million observational cells (including the institute's atlas and a public count collection), over 100 million perturbed cells across 70 cell lines, plus a public Perturb-seq dataset"
+   },
+   "source_url": "https://arcinstitute.org/news/virtual-cell-model-state"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "对开发方而言无：主要扰动数据由 Tahoe Therapeutics（原 Vevo Therapeutics）产出后捐入 Arc Virtual Cell Atlas（约 1 亿细胞、50 个癌细胞系、1,100 个扰动），另一套由 Parse Biosciences 产出；Arc Institute 自产的挑战赛数据只用于评测。为防泄漏，训练只用其中 20 个细胞系、留 5 个测试",
+    "en": "None for the developer: the main perturbation corpus was produced by Tahoe Therapeutics (formerly Vevo Therapeutics) and donated to the Arc Virtual Cell Atlas (about 100 million cells, 50 cancer cell lines, 1,100 perturbations) and another set came from Parse Biosciences; Arc Institute's own challenge data is used only for evaluation. To avoid leakage, training used 20 of the cell lines with 5 held out"
+   },
+   "source_url": "https://arcinstitute.org/news/arc-vevo"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://doi.org/10.1016/j.cell.2026.07.052"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "扰动数据规模说明（非自做实验）",
+    "en": "Perturbation data description (not an own experiment)"
+   },
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "同一套第三方扰动语料；扰动数按本轮裁定统一为 1,100（新闻稿的约 1,200 不采用）",
+    "en": "The same third-party perturbation corpus; the perturbation count is unified to 1,100 this round (the press release's ~1,200 is not used)"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "primary paper",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.02.20.639398",
+   "date": {
+    "date": "2025-06-26",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "本模型预印本同期的数据描述",
+     "en": "Data description alongside this model's preprint"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.02.20.639398",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "数据由第三方公司产出，不是开发方自做的湿实验",
+    "en": "Data produced by a third-party company, not a wet-lab campaign by the developer"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "本条只用于订正已发布的扰动数口径，不构成模型自己的湿实验验证",
+    "en": "This item exists only to correct the published perturbation count and is not wet-lab validation of the model"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-24-vcc",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arcinstitute.org/news/virtual-cell-model-state",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "在第三方扰动语料上用开发方自建指标评测；挑战赛的盲测得分未公布，是否按盲测协议评过无公开材料可证，该部分按未证实处理",
+    "en": "Evaluated on the third-party perturbation corpus with the developer's own metric; no blind challenge score is published and nothing public shows the blind protocol was followed, so that part stays unconfirmed"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "开发方自建评测工具",
+    "en": "Developer-built evaluation tool"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "官方页与论文摘要对同一结论给出两种口径（约 50% 与超过 30%），并称是首个稳定胜过线性基线的模型",
+    "en": "The official page and the paper abstract frame the same result two ways (about 50% and over 30%) and claim it is the first model to beat linear baselines consistently"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "独立评测文献中的线性基线结论",
+    "en": "Linear-baseline findings in independent evaluations"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "若干独立评测与挑战赛总结普遍显示简单基线很难被超过，与开发方的自报结论方向相反",
+    "en": "Several independent evaluations and a challenge wrap-up find simple baselines hard to beat, cutting against the developer's claim"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "[[b:bench-09-scib|scIB]]",
+    "en": "[[b:bench-09-scib|scIB]]"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "确认不成立：论文与官方页均无该 benchmark 结果",
+    "en": "Confirmed not a pairing: neither the paper nor the official page reports that benchmark"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：学习状态转移使模型在扰动效应区分与真实差异表达基因识别上大幅优于既有方法，并首次稳定胜过线性基线。",
+  "en": "Developers report: learning state transitions substantially improves separation of perturbation effects and recovery of truly differential genes, and beats linear baselines consistently for the first time."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "未检出针对本模型的独立复现；相关独立评测与 [[b:bench-24-vcc|扰动预测挑战]]总结的总体结论是简单基线难以被超过。",
+  "en": "No independent replication of this model was found; related independent evaluations and the [[b:bench-24-vcc|perturbation-prediction challenge]] wrap-up conclude that simple baselines are hard to beat."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "开发方 Arc Institute 是总部在加州 Palo Alto 的独立非营利研究机构，2021-12-15 启动，与 Stanford、UC Berkeley、UCSF 三校合作；核心研究员享有多年可续资助并可与大学教职并任。员工数无可引用官方口径。",
+   "en": "Arc Institute, the developer, is an independent non-profit research organisation headquartered in Palo Alto, California, launched on 2021-12-15 in partnership with Stanford, UC Berkeley and UCSF; its core investigators hold multi-year renewable funding alongside university appointments. No citable official headcount exists."
+  },
+  "funding": {
+   "zh": "非营利，由创始捐赠人长期资助；UC Berkeley 新闻稿称 Arc 启动时已从创始捐赠人处募得逾 6.5 亿美元。2024 年预算各来源口径不一，不给单一数字。",
+   "en": "Non-profit and funded long-term by founding donors; UC Berkeley's announcement says Arc had raised more than USD 650 million from them at launch. 2024 budget figures differ between sources, so no single number is given."
+  },
+  "products_partnerships": {
+   "zh": "Arc 的虚拟细胞计划含 Virtual Cell Atlas 与年度 Virtual Cell Challenge（首届 2025-06-26 启动，第二届 2026-08-20 开启，大奖均为 10 万美元，赞助方为 NVIDIA、10x Genomics 与 Ultima Genomics）；Atlas 首个数据集是 Tahoe Therapeutics 开源的 Tahoe-100M，该公司自有 [[m:model-tahoe-x1|Tahoe-x1]]；同门有 [[m:model-stack|Stack]] 与 [[m:model-evo-2|Evo 2]]。",
+   "en": "Arc's virtual-cell initiative includes the Virtual Cell Atlas and the annual Virtual Cell Challenge (first launched 2025-06-26, second opened 2026-08-20, each with a USD 100,000 grand prize and sponsored by NVIDIA, 10x Genomics and Ultima Genomics); the Atlas's first dataset is Tahoe-100M, open-sourced by Tahoe Therapeutics, which also builds [[m:model-tahoe-x1|Tahoe-x1]]; sibling models are [[m:model-stack|Stack]] and [[m:model-evo-2|Evo 2]]."
+  },
+  "related_models": [
+   "model-stack",
+   "model-tahoe-x1",
+   "model-evo-2"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "同一结论在官方页与论文摘要有两种口径，引用必须说明用的是哪一套。",
+   "en": "The same result is framed two ways on the official page and in the abstract; always say which framing is cited."
+  },
+  {
+   "zh": "训练与评测共用同一套扰动语料，虽做了细胞系留出，仍是同一数据分布内的比较。",
+   "en": "Training and evaluation share one perturbation corpus; even with held-out cell lines this stays a within-distribution comparison."
+  },
+  {
+   "zh": "主要湿实验数据来自第三方公司，归因时不能写成开发方自产。",
+   "en": "The main wet-lab data came from a third-party company and must not be attributed to the developer."
+  },
+  {
+   "zh": "[[b:bench-24-vcc|挑战赛]]没有公布本模型的盲测得分，无法判断盲测名次。",
+   "en": "No blind score for this model is published for the [[b:bench-24-vcc|challenge]], so its blind-test standing is unknown."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "唯一站内配对为改协议自报，挑战赛盲测部分未证实。",
+   "en": "The only site pairing is self-reported under a modified protocol, and the blind-challenge part is unconfirmed."
+  },
+  {
+   "zh": "期刊在线首发日只有月级证据。",
+   "en": "The journal online date has month-level evidence only."
+  },
+  {
+   "zh": "扰动数在不同来源冲突，本轮统一取较低口径。",
+   "en": "The perturbation count conflicts between sources; the lower framing is adopted this round."
+  },
+  {
+   "zh": "权重为非商业许可。",
+   "en": "Weights carry a non-commercial licence."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1016/j.cell.2026.07.052",
+   "title": {
+    "zh": "期刊论文 2026",
+    "en": "Journal paper 2026"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2025.06.26.661135",
+   "title": {
+    "zh": "预印本",
+    "en": "Preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arcinstitute.org/news/virtual-cell-model-state",
+   "title": {
+    "zh": "开发方发布页",
+    "en": "Developer launch page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/ArcInstitute/state/releases",
+   "title": {
+    "zh": "代码仓库 releases",
+    "en": "Code repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+   "title": {
+    "zh": "挑战赛总结",
+    "en": "Challenge wrap-up"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arcinstitute.org/news/arc-vevo",
+   "title": {
+    "zh": "扰动数据捐赠公告",
+    "en": "Perturbation data donation announcement"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "training_data.c_own_wetlab_for_training",
+   "was": "扰动数据约 1,200 个药物",
+   "now": "1,100 个扰动（约 1,200 仅见新闻稿）",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.02.20.639398",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": "挑战赛成绩（按榜处理）",
+   "now": "改协议自报；挑战赛盲测得分未公布，标未证实",
+   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+   "date_found": "2026-12-09"
+  },
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "代码公开，许可证全文本轮未取到，只记权重为非商业许可",
+    "en": "Code was listed as public with the licence text not retrieved, and only the weights were recorded as non-commercial"
+   },
+   "now": {
+    "zh": "代码为 CC BY-NC-SA 4.0；权重为 Arc 非商业许可加可接受使用政策，商用须另行授权",
+    "en": "The code is CC BY-NC-SA 4.0, and the weights are under the Arc non-commercial licence plus an acceptable use policy, with commercial use needing a separate licence"
+   },
+   "source_url": "https://github.com/ArcInstitute/state",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "latest_update",
+  "release_milestones.journal_online",
+  "benchmarks_reported[0]",
+  "open_status.code_license"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-state/",
+  "en": "/bio/benchmark/models/state/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库有开发机构页，但无该模型自身的实体页",
+  "en": "The site-wide entity library has a page for the developing institute but none for the model itself"
+ },
+ "status_head": null
+}

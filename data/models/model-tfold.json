@@ -1,0 +1,394 @@
+{
+ "id": "model-tfold",
+ "kind": "model",
+ "short_slug": "tfold",
+ "names": {
+  "display": {
+   "zh": "tFold",
+   "en": "tFold"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "tFold",
+   "tFold-Ab",
+   "tFold-Ag"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型条目，非家族",
+  "en": "Single-model entry, not a family"
+ },
+ "domain": "antibody",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "抗体结构与设计系统：免 MSA 的结构预测加表位特异的从头设计",
+  "en": "Antibody structure and design system: MSA-free structure prediction plus epitope-specific de novo design"
+ },
+ "org": {
+  "names": [
+   "Tencent AI for Life Sciences Lab"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "抗体结构与设计系统",
+  "en": "Antibody structure and design system"
+ },
+ "open_status": {
+  "code": "partial",
+  "weights": "open",
+  "weights_license": "CC-BY-4.0 (Zenodo record 12602915 metadata only; repository LICENSE and README make no separate weights statement)",
+  "code_license": "PolyForm Noncommercial 1.0.0 (repository LICENSE; GitHub shows NOASSERTION)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码按 PolyForm 非商业许可公开；权重在 Zenodo 公开下载并标 CC BY 4.0，两者不一致",
+   "en": "Code is public under the PolyForm Noncommercial licence; weights download openly from Zenodo tagged CC BY 4.0, so the two terms disagree"
+  }
+ },
+ "first_release": {
+  "date": "2024-02-08",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "bioRxiv v1 预印本（仓库创建日不作首发）",
+   "en": "bioRxiv v1 preprint (repository creation date not used)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.02.05.578892",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-02-08",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "bioRxiv v1",
+    "en": "bioRxiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.02.05.578892",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-12-10",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "期刊在线发表（设计流程）",
+    "en": "Journal online publication (design pipeline)"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1038/s41467-025-67361-9",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2025-03-14",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "GitHub v1.0 打包发布",
+    "en": "GitHub v1.0 packaging release"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/TencentAI4S/tfold",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-12-10",
+  "precision": "day",
+  "event_kind": "journal-publication",
+  "basis": {
+   "zh": "设计流程论文期刊在线发表",
+   "en": "Journal online publication of the design pipeline"
+  },
+  "description": {
+   "zh": "设计流程论文正式发表；GitHub 最后一次推送为 2025-03-14 的打包发布",
+   "en": "The design-pipeline paper was published; the last GitHub push is the 2025-03-14 packaging release"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.crossref.org/works/10.1038/s41467-025-67361-9",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有期刊发表",
+  "en": "Journal publication within 12 months"
+ },
+ "what_it_does": {
+  "zh": "抗体结构与设计系统：免 MSA 预测抗体结构，预测抗体-抗原复合物，再结合虚拟筛选与表位特异的从头设计；线上服务挂在公司的药物研发平台上。",
+  "en": "An antibody structure and design system: predicts antibody structure without MSA, predicts antibody-antigen complexes, and combines virtual screening with epitope-specific de novo design; the online service sits on the company's drug-discovery platform."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开抗体结构库（按 2022-07 时间划分）与公开序列用于语言模型",
+    "en": "Public antibody structure data (2022-07 time split) and public sequences for the language model"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "自产训练用湿实验数据未披露",
+    "en": "Own wet-lab training data not disclosed"
+   },
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "噬菌体展示与 SPR 在四个靶点上验证",
+    "en": "Phage display and SPR validated four targets"
+   },
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "四靶点从头设计",
+    "en": "De novo design, four targets"
+   },
+   "modality": "Fab",
+   "targets": 4,
+   "designs_tested": 10,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "每个靶点合成 10,000 对 Fab，最终以 SPR 测定 10 个 Fc 融合抗体；成功率约 1.5%–4.4%，无逐靶点拆分",
+    "en": "10,000 Fab pairs synthesised per target, with 10 Fc-fusion antibodies finally measured by SPR; success about 1.5%–4.4% with no per-target breakdown"
+   },
+   "success_rate": "approximate success rate 1.5-4.4% (no per-target breakdown)",
+   "affinity_best": "最佳 PD-L1 KD 45 pM；最佳 PD-1 KD 81.6 nM / best PD-L1 KD 45 pM; best PD-1 KD 81.6 nM",
+   "version": "Nature Communications paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12815924/",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "已在期刊正文核实，原未核实标记解除；站上旧写法\"约 82 nM\"应为 81.6 nM。此前被当作 tFold 来源的预印本其实属 [[m:model-iggm|IgGM]]，其数字不得归给本模型",
+    "en": "Verified in the published paper, lifting the earlier unverified flag; the site's old \"~82 nM\" should read 81.6 nM. The preprint previously cited as a tFold source actually belongs to [[m:model-iggm|IgGM]], whose figures must not be attributed here"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "抗体结构时间划分测试",
+    "en": "Time-split antibody structure test"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "169 个时间划分抗体结构，与多个通用折叠与抗体专用模型比较",
+    "en": "169 time-split antibody structures compared with general folding and antibody-specific models"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "抗体-抗原对接测试",
+    "en": "Antibody-antigen docking test"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "99 个复合物的对接成功率；单独使用时低于通用共折叠模型，加集成或表位输入后更高",
+    "en": "Docking success on 99 complexes; alone it trails a general co-folding model, and improves with ensembling or epitope input"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "虚拟筛选",
+    "en": "Virtual screening"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "对两个候选池排序，开发方报告富集指标",
+    "en": "Candidate pools for two targets ranked, with enrichment metrics reported by the developers"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称免 MSA 的抗体结构预测在抗体区域优于通用折叠模型，且设计流程在四个靶点上得到 SPR 确认的从头结合体",
+  "en": "Developers report MSA-free antibody structure prediction better than general folding models on antibody regions, and SPR-confirmed de novo binders on four targets"
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出独立评测",
+  "en": "No independent evaluation found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方 Tencent AI for Life Sciences Lab（腾讯生命科学实验室，深圳）是腾讯的内部实验室；tFold 设计流程论文 2025-12-10 发表于 Nature Communications，全部作者单位均为该实验室。",
+   "en": "The developer, Tencent AI for Life Sciences Lab in Shenzhen, is an in-house Tencent lab; all authors of the tFold design-pipeline paper, published in Nature Communications on 2025-12-10, list this lab as their affiliation."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "腾讯内部实验室，论文未见资助声明，无独立融资",
+   "en": "An in-house Tencent lab; the paper has no funding statement and there is no separate financing"
+  },
+  "products_partnerships": {
+   "zh": "线上服务挂在腾讯生命科学实验室的药物研发平台 iDrug（drug.ai.tencent.com）；姊妹系统 [[m:model-iggm|IgGM]] 共享作者。",
+   "en": "The online service sits on the lab's drug-discovery platform iDrug (drug.ai.tencent.com); the sister system [[m:model-iggm|IgGM]] shares authors."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-iggm",
+   "model-rfantibody",
+   "model-alphafold3"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "站上曾把 [[m:model-iggm|IgGM]] 的预印本列为本模型来源，数字必须分开",
+   "en": "The site once listed the [[m:model-iggm|IgGM]] preprint as a source here; the figures must be kept apart"
+  },
+  {
+   "zh": "成功率只有 1.5%–4.4% 的总体区间，无逐靶点数字",
+   "en": "Only the overall 1.5%–4.4% range exists, with no per-target numbers"
+  },
+  {
+   "zh": "未在 44 项 benchmark 上报告结果",
+   "en": "No results reported on any of the 44 benchmarks"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "未声明标准开源许可，权重使用条件不明",
+   "en": "No standard open-source licence is declared and the weight terms are unclear"
+  },
+  {
+   "zh": "结构与对接评测均为自建时间划分集",
+   "en": "Structure and docking evaluations are self-built time-split sets"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12815924/",
+   "title": {
+    "zh": "PubMed/PMC 全文",
+    "en": "PubMed/PMC record"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.02.05.578892",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1038/s41467-025-67361-9",
+   "title": {
+    "zh": "Crossref 记录 10.1038/s41467-025-67361-9",
+    "en": "Crossref record 10.1038/s41467-025-67361-9"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/TencentAI4S/tfold",
+   "title": {
+    "zh": "GitHub 仓库 TencentAI4S/tfold",
+    "en": "GitHub repository TencentAI4S/tfold"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41467-025-67361-9",
+   "title": {
+    "zh": "期刊论文 DOI 10.1038/s41467-025-67361-9",
+    "en": "Journal article DOI 10.1038/s41467-025-67361-9"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "sources",
+   "was": {
+    "zh": "列出 [[m:model-iggm|IgGM]] 预印本作为 tFold 来源",
+    "en": "Listed the [[m:model-iggm|IgGM]] preprint as a tFold source"
+   },
+   "now": {
+    "zh": "改为本模型的期刊论文；IgGM 的数字不得归给本模型",
+    "en": "Changed to this model's journal paper; IgGM figures must not be attributed here"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12815924/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "最佳 PD-1 KD 约 82 nM",
+    "en": "Best PD-1 KD about 82 nM"
+   },
+   "now": {
+    "zh": "81.6 nM（期刊正文）",
+    "en": "81.6 nM (published paper)"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12815924/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "权重记为按请求提供，代码未声明标准开源许可",
+    "en": "Weights were listed as on request and the code as having no standard open-source licence"
+   },
+   "now": {
+    "zh": "权重在 Zenodo 公开下载（标 CC BY 4.0），代码会自动从该处拉取；代码许可为 PolyForm 非商业 1.0.0",
+    "en": "Weights download openly from Zenodo (tagged CC BY 4.0) and the code fetches them from there automatically; the code licence is PolyForm Noncommercial 1.0.0"
+   },
+   "source_url": "https://zenodo.org/records/12602915",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-tfold/",
+  "en": "/bio/benchmark/models/tfold/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

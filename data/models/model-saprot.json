@@ -1,0 +1,420 @@
+{
+ "id": "model-saprot",
+ "kind": "model",
+ "short_slug": "saprot",
+ "names": {
+  "display": {
+   "zh": "SaProt",
+   "en": "SaProt"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "只有缩写名，论文与仓库均无展开全名",
+   "en": "Short name only; neither paper nor repository gives an expanded name"
+  },
+  "aliases": [
+   "SaProt",
+   "SaProt 650M",
+   "SaProt 35M",
+   "SaProt 1.3B"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "35M 与 650M 是同一模型的两个规模，不单列家族成员",
+  "en": "35M and 650M are two sizes of one model, not family members"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "结构感知蛋白语言模型，把结构 token 与氨基酸联合输入做零样本突变打分",
+  "en": "Structure-aware protein language model pairing structure tokens with amino acids"
+ },
+ "org": {
+  "names": [
+   "Westlake University (Westlake Representation Learning Lab)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "蛋白语言模型（结构感知）",
+  "en": "Protein language model (structure-aware)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与七个权重库均为 MIT，Hugging Face 无门槛",
+   "en": "Code and all seven weight repositories are MIT, ungated on Hugging Face"
+  }
+ },
+ "first_release": {
+  "date": "2023-10-02",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "bioRxiv 预印本首次公开",
+   "en": "First public bioRxiv preprint"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/westlake-repl/SaProt",
+  "verification": "partial",
+  "note": {
+   "zh": "预印本 DOI 未经 Crossref 确认，日期取自同日的权重仓库与 README 记事（未核实）",
+   "en": "The preprint DOI is not Crossref-confirmed; the date comes from the same-day weights repository and README notes (unverified)"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2023-10-02",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "预印本公开",
+    "en": "Preprint posted"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/westlake-repl/SaProt",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2023-10-02",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/westlake-repl/SaProt",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-10-24",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "Nature Biotechnology 刊出 SaProt/SaprotHub",
+    "en": "SaProt/SaprotHub published in Nature Biotechnology"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41587-025-02859-7",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": {
+   "date": "2024-12-09",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "README 记事中的 1.3B 权重发布",
+    "en": "1.3B weights noted in the README news"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/westlake-repl/SaProt_650M_AF2",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-10-24",
+  "precision": "day",
+  "event_kind": "journal-publication",
+  "basis": {
+   "zh": "Nature Biotechnology 期刊发表",
+   "en": "Journal publication in Nature Biotechnology"
+  },
+  "description": {
+   "zh": "SaProt/SaprotHub 期刊发表；此前 1.3B 权重 2024-12-09，仓库 README 2026-03 有改动",
+   "en": "SaProt/SaprotHub published in a journal; 1.3B weights earlier on 2024-12-09, README touched in 2026-03"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s41587-025-02859-7",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "有期刊发表与仓库维护，未见新一代模型",
+  "en": "Journal publication and repository upkeep, no new generation"
+ },
+ "what_it_does": {
+  "zh": "把每个残基的氨基酸与其局部结构 token 拼成「结构感知词表」，在公开预测结构库上预训练，用于零样本突变效应打分与下游微调，不需要额外 MSA。它是 [[m:model-prosst|ProSST]]、[[m:model-venusrem|VenusREM]] 这类结构增强零样本模型的前身，思路更简单。",
+  "en": "Combines each residue's amino acid with a local structure token into a structure-aware vocabulary, pretrained on a public predicted-structure database, for zero-shot mutation-effect scoring and fine-tuning, with no extra MSA. It is the simpler predecessor of structure-enhanced zero-shot models such as [[m:model-prosst|ProSST]] and [[m:model-venusrem|VenusREM]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "约 4000 万条公开预测结构与序列，用结构比对工具编码成结构 token",
+    "en": "About 40M public predicted structures and sequences, encoded into structure tokens with a structure-alignment tool"
+   },
+   "source_url": "https://github.com/westlake-repl/SaProt"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "未见私有或授权数据",
+    "en": "No private or licensed data reported"
+   },
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "零样本替换 DMS 官方汇总 / zero-shot substitution DMS summary",
+   "source_url": "https://github.com/OATML-Markslab/ProteinGym",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "官方榜条目；仓库记 2024-04 曾居首位，现已不在头部，位次随版本变动",
+    "en": "Official board entry; the repository notes it once led in 2024-04 and no longer sits at the top, with position moving between versions"
+   }
+  },
+  {
+   "benchmark_id": "bench-26-flip",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "Meltome human-cell（论文称 Thermostability）；AAV 2-vs-rest / Meltome human-cell (called Thermostability in the paper); AAV 2-vs-rest",
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1c42513b8895ab11fbbb5b7e8e6b6b02-Paper-Conference.pdf",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "作者按官方切分自报；另有第三方在 GB1 外推切分上的重评估，结论不一致",
+    "en": "Developer report on the official splits; a separate third-party re-evaluation on the GB1 extrapolation split disagrees"
+   }
+  },
+  {
+   "benchmark_id": "bench-34-abbibench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "抗体结合亲和力相关性，结构感知语言模型一类 / antibody binding-affinity correlation, structure-aware LM category",
+   "source_url": null,
+   "confidence": "medium",
+   "verification": "unverified",
+   "note": {
+    "zh": "该条配对的依据只是本站自己的页面，未打开一手材料（未核实）",
+    "en": "This pairing rests only on the site's own page; no primary document was opened (unverified)"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "第三方 FLIP GB1 外推重评估",
+    "en": "Third-party FLIP GB1 extrapolation re-evaluation"
+   },
+   "category": "third-party-re-evaluation",
+   "detail": {
+    "zh": "第三方论文在 low-vs-high 切分上重跑，结论是不优于单序列基线（本页不引数值）",
+    "en": "A third-party paper re-ran the low-vs-high split and found it no better than a single-sequence baseline (figures not quoted here)"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "官方榜位次的时点性",
+    "en": "Time-dependence of the board position"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "维护方博文把它作为「结构 token 路线」的样本讨论规模与增益的关系",
+    "en": "A maintainer blog post discusses it as an example of the structure-token route when weighing scale against gains"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：把结构 token 并入词表后，中小规模模型在零样本突变效应上胜过同规模纯序列模型，且不需要额外 MSA。",
+  "en": "Developers report that adding structure tokens to the vocabulary lets a mid-sized model beat same-size sequence-only models on zero-shot mutation effects without extra MSA."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "第三方论文在 FLIP 外推切分上独立重跑，未复现其优势（无湿实验、无独立复现）。",
+  "en": "A third-party paper independently re-ran it on a FLIP extrapolation split and did not reproduce the advantage; no wet lab, no independent replication."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "学术实验室，无独立公司：西湖大学（杭州）表示学习实验室（GitHub 组织 westlake-repl），方向为 AI 加生命科学与深度学习检索推荐；模型发表于 ICLR 2024，论文另有浙江大学作者；配套平台论文 2025-10-24 刊于 Nature Biotechnology。",
+   "en": "An academic lab with no separate company: the Westlake Representation Learning Lab (GitHub: westlake-repl) at Westlake University, Hangzhou, working on AI for life science and deep learning for retrieval and recommendation. The model appeared at ICLR 2024 with a Zhejiang University co-author; the companion platform paper was published in Nature Biotechnology on 2025-10-24."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "论文致谢未取得，不写资金来源",
+   "en": "Paper acknowledgements not retrieved; funding left blank"
+  },
+  "products_partnerships": {
+   "zh": "配套的模型托管与微调平台 SaprotHub 与 Nature Biotechnology 论文同期发布；结构 token 的做法被 [[m:model-prosst|ProSST]]、[[m:model-venusrem|VenusREM]] 当作同类基线。",
+   "en": "The companion hosting and fine-tuning platform SaprotHub shipped with the Nature Biotechnology paper; the structure-token approach is treated as a peer baseline by [[m:model-prosst|ProSST]] and [[m:model-venusrem|VenusREM]]."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-prosst",
+   "model-venusrem",
+   "model-esm3",
+   "model-esm-c"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "「曾排第一」是 2024 年的时点快照，官方榜位次随版本与新模型变动，不能当现状读。",
+   "en": "The \"once first\" claim is a 2024 snapshot; board position shifts with versions and newcomers and is not a current statement."
+  },
+  {
+   "zh": "结构输入依赖公开预测结构，对无结构或低置信度区域弱。",
+   "en": "Structure inputs come from public predicted structures, so regions without structure or with low confidence are weak spots."
+  },
+  {
+   "zh": "第三方在外推切分上的重评估说明结构 token 不保证外推更好。",
+   "en": "A third-party re-evaluation on an extrapolation split shows structure tokens do not guarantee better extrapolation."
+  },
+  {
+   "zh": "只有计算评测，无湿实验，能说明打分排序，不能说明可设计。",
+   "en": "Computational evaluation only, no wet lab: it speaks to ranking, not to designability."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "[[b:bench-34-abbibench|AbBiBench]] 这条配对的依据只是本站页面（未核实）。",
+   "en": "The [[b:bench-34-abbibench|AbBiBench]] pairing rests only on this site's page (unverified)."
+  },
+  {
+   "zh": "首发日期的一手凭证不足，取自同日的权重仓库与 README（未核实）。",
+   "en": "First-release evidence is thin, taken from the same-day weights repository and README (unverified)."
+  },
+  {
+   "zh": "未见湿实验验证，也未见独立复现其榜单位次。",
+   "en": "No wet-lab validation, and no independent replication of its board position."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1c42513b8895ab11fbbb5b7e8e6b6b02-Paper-Conference.pdf",
+   "title": {
+    "zh": "SaProt 会议论文（2024）",
+    "en": "SaProt conference paper (2024)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/westlake-repl/SaProt",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41587-025-02859-7",
+   "title": {
+    "zh": "SaProt/SaprotHub 期刊版",
+    "en": "SaProt/SaprotHub journal version"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/westlake-repl/SaProt_650M_AF2",
+   "title": {
+    "zh": "权重仓库",
+    "en": "Weights repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OATML-Markslab/ProteinGym",
+   "title": {
+    "zh": "ProteinGym 官方仓库与榜单",
+    "en": "ProteinGym official repository and board"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2501.18223v1",
+   "title": {
+    "zh": "第三方 FLIP 重评估论文",
+    "en": "Third-party FLIP re-evaluation paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://pascalnotin.substack.com/p/have-we-hit-the-scaling-wall-for",
+   "title": {
+    "zh": "榜单维护方博文（二手）",
+    "en": "Board maintainer blog post (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "open_status.weights_license",
+   "was": {
+    "zh": "代码与权重许可留空，称未取到许可证文本",
+    "en": "Code and weights licences were left empty because the licence text had not been retrieved"
+   },
+   "now": {
+    "zh": "代码与七个 Hugging Face 权重库许可均为 MIT",
+    "en": "Code and all seven Hugging Face weight repositories are under MIT"
+   },
+   "source_url": "https://github.com/westlake-repl/SaProt/blob/main/LICENSE",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "benchmarks_reported[2]",
+  "release_milestones.weights_release",
+  "open_status.code_license"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-saprot/",
+  "en": "/bio/benchmark/models/saprot/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

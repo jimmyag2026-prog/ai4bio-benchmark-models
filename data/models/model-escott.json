@@ -1,0 +1,365 @@
+{
+ "id": "model-escott",
+ "kind": "model",
+ "short_slug": "escott",
+ "names": {
+  "display": {
+   "zh": "ESCOTT",
+   "en": "ESCOTT"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文只给出 PRESCOTT 的展开；ESCOTT 是其不含人群频率的核心模型",
+   "en": "The paper expands only PRESCOTT; ESCOTT is its core model without population frequencies"
+  },
+  "aliases": [
+   "ESCOTT"
+  ],
+  "ambiguous_aliases": [
+   "PRESCOTT"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "PRESCOTT 在 ESCOTT 之上叠加人群等位基因频率，是另一个模型；ProteinGym 榜上只有 ESCOTT",
+  "en": "PRESCOTT adds population allele frequencies on top of ESCOTT and is a separate model; only ESCOTT is on the ProteinGym board"
+ },
+ "domain": "protein",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "结合进化保守、上位性项与结构特征预测错义突变效应",
+  "en": "Predicts missense effects from conservation, an epistatic term and structural features"
+ },
+ "org": {
+  "names": [
+   "Sorbonne Université (CNRS, IBPS, Computational, Quantitative and Synthetic Biology department)",
+   "Centre International de Recherche en Infectiologie (Inserm, Université Claude Bernard Lyon 1, CNRS, ENS de Lyon)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "FR"
+ ],
+ "model_class": {
+  "zh": "进化+结构错义效应模型",
+  "en": "Evolution+structure missense model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": "GPL-3.0-or-later (Zenodo record 14506196, PRESCOTT v1.6.0 package containing escott; Docker image badge GPLv3)",
+  "license_changed": null,
+  "note": {
+   "zh": "软件 GPL-3.0+，Zenodo 与 Docker 公开；无自有权重；人类蛋白组预测数据为 CC BY-NC",
+   "en": "Software is GPL-3.0-or-later, public on Zenodo and Docker; no own trained weights; precomputed human-proteome predictions are CC BY-NC 4.0"
+  }
+ },
+ "first_release": {
+  "date": "2024-02-06",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "medRxiv 预印本 v1（题名 PRESCOTT）",
+   "en": "medRxiv preprint v1 (titled PRESCOTT)"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.medrxiv.org/details/medrxiv/10.1101/2024.02.03.24302219",
+  "verification": "verified",
+  "note": {
+   "zh": "ProteinGym 榜单以该预印本作为 ESCOTT 的出处",
+   "en": "ProteinGym cites this preprint as the reference for ESCOTT"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-02-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "medRxiv 预印本 v1（题名 PRESCOTT）",
+    "en": "medRxiv preprint v1 (titled PRESCOTT)"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.medrxiv.org/details/medrxiv/10.1101/2024.02.03.24302219",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-05-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Genome Biology 在线发表",
+    "en": "Genome Biology online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1186/s13059-025-03581-y",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 在线日",
+    "en": "Crossref online date"
+   }
+  },
+  "code_release": {
+   "date": "2025-01-02",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Docker Hub 镜像标签 v1.6.0（论文引用的源码版本）",
+    "en": "Docker Hub image tag v1.6.0 (the source version the paper cites)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2025-01-02T20:20:29Z",
+   "source_url": "https://hub.docker.com/r/tekpinar/prescott-docker",
+   "verification": "partial",
+   "note": {
+    "zh": "取自镜像标签时间；GitLab 提交记录无法访问",
+    "en": "Taken from the image tag time; GitLab history unreachable"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-05-06",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Genome Biology 期刊版发表",
+   "en": "Journal version published in Genome Biology"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1186/s13059-025-03581-y",
+  "verification": "verified",
+  "description": {
+   "zh": "此后未检出新版本、新论文或更新的镜像；GitLab 提交时间未能核实",
+   "en": "No newer version, paper or image found since; GitLab commit times could not be checked"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近事件 2025-05；GitLab 活动未核实",
+  "en": "Latest event 2025-05; GitLab activity unchecked"
+ },
+ "what_it_does": {
+  "zh": "核心模型把进化保守度（TJET）、结构特征（环形方差与理化倾向）和借自 GEMME 的上位性项合并，给出错义突变效应分数；输入为 ColabFold 比对与 AlphaFold 结构。扩展模型 PRESCOTT 再用 gnomAD 等位基因频率校正。",
+  "en": "The core model combines evolutionary conservation (TJET), structural features (circular variance and physico-chemical propensity) and an epistatic term adapted from GEMME into a missense-effect score, using ColabFold alignments and AlphaFold structures. The extension PRESCOTT further adjusts scores with gnomAD allele frequencies."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "用 AlphaFold 结构与 ColabFold 比对；论文称 ESCOTT 不使用已分类变异标注",
+    "en": "Uses AlphaFold structures and ColabFold alignments; the paper says ESCOTT uses no classified variant labels"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054230/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054230/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054230/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "无湿实验；评估用 ProteinGym、ClinVar 等既有数据",
+    "en": "No wet lab; evaluation uses existing ProteinGym and ClinVar data"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054230/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "ProteinGym zero-shot substitutions, 217 DMS assays; board entry ESCOTT (model type Structure & MSA), average Spearman 0.476, bootstrap SE 0.005 (02c)",
+   "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "条目由 ProteinGym 仓库集成，README 致谢提到各团队自行集成；榜上无 PRESCOTT",
+    "en": "Integrated into the ProteinGym repository, which thanks the teams for integrating their models; PRESCOTT is not on the board"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "ClinVar 与 ACMG 临床变异分类",
+    "en": "ClinVar and ACMG clinical variant classification"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "PRESCOTT 论文在 ClinVar、ACMG 基因集与人类蛋白数据集上评估",
+    "en": "The PRESCOTT paper evaluates on ClinVar, the ACMG gene set and a human-protein dataset"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：扩展模型 PRESCOTT 在 ClinVar、ACMG 数据集与 1800 余个人类蛋白上优于现有方法，仅用序列与结构信息。",
+  "en": "Developers report: the extension PRESCOTT surpasses existing methods on ClinVar, the ACMG set and over 1,800 human proteins using only sequence and structure information."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "ProteinGym 官方榜单收录 ESCOTT（217 个 assay 平均 Spearman 0.476）；条目由开发团队按仓库接口集成。",
+  "en": "The official ProteinGym board lists ESCOTT (mean Spearman 0.476 over 217 assays); the entry was integrated by its own developers."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "索邦大学计算、定量与合成生物学系（UMR 7238，隶属 CNRS 与 IBPS）与里昂国际感染病研究中心（CIRI，Inserm U1111）的学术团队。",
+   "en": "An academic team from Sorbonne Université's Computational, Quantitative and Synthetic Biology department (UMR 7238, CNRS and IBPS) and the Lyon International Centre for Infectiology Research (CIRI, Inserm U1111)."
+  },
+  "funding": {
+   "zh": "法国国家研究署 ANR-21-CE17-0046（SolvingMEFVariants）；GENCI 分配的 IDRIS Jean Zay 算力。",
+   "en": "French National Research Agency grant ANR-21-CE17-0046 (SolvingMEFVariants); Jean Zay computing at IDRIS allocated by GENCI."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "提供 PRESCOTT 在线服务器及覆盖 19,295 个人类蛋白的数据库；全蛋白组预测文件发布在 Zenodo。",
+   "en": "Offers the PRESCOTT web server and a database of 19,295 human proteins; proteome-wide predictions are deposited on Zenodo."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-gemme"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "榜上的 ESCOTT 是不含人群频率的核心模型，引用的是 PRESCOTT 预印本，不要与 PRESCOTT 混为一谈。",
+   "en": "The board's ESCOTT is the core model without population frequencies and cites the PRESCOTT preprint; it is not PRESCOTT."
+  },
+  {
+   "zh": "论文中的 ProteinGym 对比范围与榜单的 217 个 assay 口径不同，数值不能直接互比。",
+   "en": "The paper's ProteinGym comparison uses a different scope from the board's 217 assays, so numbers are not directly comparable."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "源码仓库 GitLab 与在线服务器页本次无法访问，许可与版本信息取自论文和 Docker Hub。",
+   "en": "The GitLab repository and web-server pages were unreachable here; licence and version come from the paper and Docker Hub."
+  },
+  {
+   "zh": "GPLv3 是论文中的陈述，未在源码文件中核对。",
+   "en": "GPLv3 is the paper's statement and was not checked in the source files."
+  },
+  {
+   "zh": "榜单 CSV 末次提交 2025-06-13，之后的榜单变动未核。",
+   "en": "The board CSV was last committed 2025-06-13; later changes were not checked."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12054230/",
+   "title": {
+    "zh": "Genome Biology 论文全文（公共存档）",
+    "en": "Genome Biology full text (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1186/s13059-025-03581-y",
+   "title": {
+    "zh": "Genome Biology 论文（DOI）",
+    "en": "Genome Biology paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.medrxiv.org/details/medrxiv/10.1101/2024.02.03.24302219",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://hub.docker.com/r/tekpinar/prescott-docker",
+   "title": {
+    "zh": "Docker Hub 镜像页（标签 v1.6.0）",
+    "en": "Docker Hub image page (tag v1.6.0)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "http://gitlab.lcqb.upmc.fr/tekpinar/PRESCOTT/",
+   "title": {
+    "zh": "源码仓库（GitLab，本次未能访问）",
+    "en": "Source repository (GitLab, unreachable here)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "title": {
+    "zh": "ProteinGym 零样本替换榜单 CSV",
+    "en": "ProteinGym zero-shot substitutions board CSV"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "代码许可只依据论文写为 GPL-3.0",
+    "en": "The code licence was GPL-3.0 as stated in the paper only"
+   },
+   "now": {
+    "zh": "代码许可按 Zenodo 软件记录写为 GPL-3.0 或更高版本，并注明预计算预测数据为非商业许可",
+    "en": "The code licence is GPL-3.0-or-later per the Zenodo software record, and the precomputed prediction data is noted as non-commercial"
+   },
+   "source_url": "https://zenodo.org/records/14506196",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "open_status.code_license (paper statement only)",
+  "latest_update (GitLab activity)",
+  "release_milestones.code_release (image tag time)",
+  "other_evaluations[0] scope"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-escott/",
+  "en": "/bio/benchmark/models/escott/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

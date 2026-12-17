@@ -1,0 +1,679 @@
+{
+ "id": "model-rfdiffusion2-3",
+ "kind": "model",
+ "short_slug": "rfdiffusion2-3",
+ "names": {
+  "display": {
+   "zh": "RFdiffusion2/3",
+   "en": "RFdiffusion2 / RFdiffusion3"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "两个模型合并为一条记录，无单一全名",
+   "en": "Two models in one record, so there is no single full name"
+  },
+  "aliases": [
+   "RFdiffusion2",
+   "RFdiffusion3",
+   "RFD2",
+   "RFD3"
+  ],
+  "ambiguous_aliases": [
+   "RFdiffusion"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "RFdiffusion2",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-04-10",
+     "precision": "day",
+     "event_kind": "preprint-posted",
+     "basis": {
+      "zh": "预印本（期刊版 2025-12-03 上线）",
+      "en": "Preprint (journal version online 2025-12-03)"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1038/s41592-025-02975-x",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "RFdiffusion3",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-09-18",
+     "precision": "day",
+     "event_kind": "preprint-posted",
+     "basis": {
+      "zh": "预印本 v1（v2 2025-11-19；开源 2025-12-03）",
+      "en": "Preprint v1 (v2 2025-11-19; open source 2025-12-03)"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1101/2025.09.18.676967",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "只含 RFD2 与 RFD3；抗体微调线与 2026-10 的潜变量后继分支、同门结构预测模型各自单列。",
+   "en": "Covers RFD2 and RFD3 only; the antibody fine-tuned line, the 2026-10 latent-reasoning successor branch and the sibling structure predictor are each recorded separately."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "protein",
+ "domains_secondary": [
+  "generation",
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "原子级扩散设计模型族：RFD2 做酶活性位点，RFD3 做全原子界面",
+  "en": "Atomic-level diffusion design family: RFD2 scaffolds enzyme active sites, RFD3 designs all-atom interfaces"
+ },
+ "org": {
+  "names": [
+   "University of Washington Institute for Protein Design",
+   "Rosetta Commons"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "设计（扩散，原子级）",
+  "en": "Design (diffusion, atomic level)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "RFD3: BSD-3-Clause (Foundry LICENSE explicitly covers weights); RFD2: repository BSD-3-Clause, weights not named",
+  "code_license": "BSD-3-Clause (Foundry and RFdiffusion2)",
+  "license_changed": null,
+  "note": {
+   "zh": "RFD3 经 Foundry 以 BSD-3-Clause 发布，明写含权重；RFD2 仓库同为 BSD-3",
+   "en": "RFD3 ships via Foundry under BSD-3-Clause covering code and weights; RFD2's repository is also BSD-3-Clause without naming weights"
+  }
+ },
+ "first_release": {
+  "date": "2025-04-10",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "RFD2 预印本（日期沿用既有记录）；RFD3 预印本 2025-09-18、开源 2025-12-03 另列",
+   "en": "RFD2 preprint (date carried from the existing note); the RFD3 preprint 2025-09-18 and open-source release 2025-12-03 are listed separately"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1101/2025.09.18.676967",
+  "verification": "partial",
+  "note": {
+   "zh": "未核实：首发只覆盖 RFD2，家族边界见 family 字段",
+   "en": "Unverified: the first release covers RFD2 only; see the family field for the boundary"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-04-10",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "RFD2 预印本（日期沿用既有记录）；RFD3 预印本 2025-09-18、开源 2025-12-03 另列",
+    "en": "RFD2 preprint (date carried from the existing note); the RFD3 preprint 2025-09-18 and open-source release 2025-12-03 are listed separately"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2025.09.18.676967",
+   "verification": "partial",
+   "note": {
+    "zh": "未核实：首发只覆盖 RFD2，家族边界见 family 字段",
+    "en": "Unverified: the first release covers RFD2 only; see the family field for the boundary"
+   }
+  },
+  "paper_v1": {
+   "date": "2025-04-10",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "RFD2 预印本（日期沿用既有记录）；RFD3 预印本 2025-09-18、开源 2025-12-03 另列",
+    "en": "RFD2 preprint (date carried from the existing note); the RFD3 preprint 2025-09-18 and open-source release 2025-12-03 are listed separately"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2025.09.18.676967",
+   "verification": "partial",
+   "note": {
+    "zh": "未核实：首发只覆盖 RFD2，家族边界见 family 字段",
+    "en": "Unverified: the first release covers RFD2 only; see the family field for the boundary"
+   }
+  },
+  "journal_online": {
+   "date": "2026-10-15",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "RFD3 期刊发表（Crossref issued）；RFD2 期刊版 2025-12-03 上线",
+    "en": "RFD3 journal publication (Crossref issued); the RFD2 journal version went online 2025-12-03"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1126/science.aeh2982",
+   "verification": "verified",
+   "note": {
+    "zh": "订正站上「RFD3 截至 2026-11-16 仍是预印本」的说法",
+    "en": "Corrects the site's claim that RFD3 was still preprint-only as of 2026-11-16"
+   }
+  },
+  "code_release": {
+   "date": "2025-12-03",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "RFD3 开源（含训练代码），经社区 Foundry 发布",
+    "en": "RFD3 open-sourced with training code through the community Foundry"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2025-12-03",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "RFD3 权重随开源发布",
+    "en": "RFD3 weights released with the open-source drop"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-12-03",
+   "precision": "day",
+   "event_kind": "official-announcement",
+   "basis": {
+    "zh": "研究所发布页",
+    "en": "Institute release page"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-11-25",
+  "precision": "day",
+  "event_kind": "new-version",
+  "basis": {
+   "zh": "GitHub 发布记录",
+   "en": "GitHub release record"
+  },
+  "description": {
+   "zh": "Foundry v1.0.0 发布（2026-11-25），含 RFD3；此前 RFD3 期刊版于 2026-10-15 发表。",
+   "en": "Foundry v1.0.0 was released on 2026-11-25 and includes RFD3; the RFD3 journal paper appeared on 2026-10-15."
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/RosettaCommons/foundry/releases",
+  "verification": "verified",
+  "note": {
+   "zh": "原记录的「Foundry 1.0 已发布」无该标签，已删",
+   "en": "The earlier 'Foundry 1.0 released' claim has no such tag and is removed"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有期刊发表、版本发布与持续提交",
+  "en": "Journal publication, a tagged release and ongoing commits within 12 months"
+ },
+ "what_it_does": {
+  "zh": "RFD2 在给定催化残基几何的条件下生成酶骨架；RFD3 改用共折叠式架构，在全原子层面生成能与蛋白、DNA、小分子互作的设计，并自报计算成本更低。与 [[m:model-bindcraft|BindCraft]] 的反传路线不同，它是训练出来的生成模型；与 [[m:model-boltzgen|BoltzGen]] 相比偏酶与全原子界面。",
+  "en": "RFD2 generates enzyme backbones conditioned on catalytic-residue geometry; RFD3 moves to a co-folding-style architecture and generates all-atom designs that interact with proteins, DNA and small molecules, with self-reported lower compute cost. Unlike the backpropagation route of [[m:model-bindcraft|BindCraft]] it is a trained generative model, and compared with [[m:model-boltzgen|BoltzGen]] it leans toward enzymes and all-atom interfaces."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB 与结构数据库蒸馏",
+    "en": "Distilled PDB and structure-database data"
+   },
+   "source_url": "https://doi.org/10.1101/2025.09.18.676967"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "无私有或授权数据",
+    "en": "No private or licensed data"
+   },
+   "source_url": "https://doi.org/10.1101/2025.09.18.676967"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "无自产训练数据",
+    "en": "No own training data"
+   },
+   "source_url": "https://doi.org/10.1101/2025.09.18.676967"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "有，少量酶与 DNA 结合蛋白验证，规模小",
+    "en": "Yes: small-scale enzyme and DNA-binding-protein validation"
+   },
+   "source_url": "https://doi.org/10.1038/s41592-025-02975-x"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "RFD2 酶设计（自报）",
+    "en": "RFD2 enzyme design (self-reported)"
+   },
+   "modality": "enzyme",
+   "targets": 41,
+   "designs_tested": 96,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "41 个活性位点全部生成出骨架（计算口径，对照方法 16 个）；三种催化机制各在测试不足 96 条序列时找到有活性的候选",
+    "en": "Backbones were generated for all 41 active sites (in silico; the comparator managed 16), and for each of three catalytic mechanisms an active candidate appeared within fewer than 96 tested sequences"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "期刊版 / journal version",
+   "source_type": "self",
+   "source_url": "https://doi.org/10.1038/s41592-025-02975-x",
+   "date": {
+    "date": "2025-12-03",
+    "precision": "day",
+    "event_kind": "journal-online",
+    "basis": {
+     "zh": "RFD2 期刊版上线",
+     "en": "RFD2 journal version online"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41592-025-02975-x",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "只核到摘要层面，未读全文动力学；「可生成」不等于「有活性」",
+    "en": "Verified at abstract level only, without reading full-text kinetics; scaffolding is not activity"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "RFD3 湿实验表征（自报）",
+    "en": "RFD3 wet-lab characterisation (self-reported)"
+   },
+   "modality": "DNA-binding protein; hydrolase",
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "预印本只在摘要层面描述 DNA 结合蛋白与半胱氨酸水解酶的表征，未给计数",
+    "en": "The preprint describes characterisation of a DNA-binding protein and a cysteine hydrolase at abstract level only, with no counts"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "预印本 v2 / preprint v2",
+   "source_type": "self",
+   "source_url": "https://doi.org/10.1101/2025.09.18.676967",
+   "date": {
+    "date": "2025-11-19",
+    "precision": "day",
+    "event_kind": "paper-revision",
+    "basis": {
+     "zh": "预印本 v2",
+     "en": "Preprint v2"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1101/2025.09.18.676967",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "摘要层面核实，不给数字；开发方自做，非独立复现",
+    "en": "Verified at abstract level with no figures published; developer-run, not independent replication"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "后继分支的酶测试（新闻稿）",
+    "en": "Successor-branch enzyme test (press release)"
+   },
+   "modality": "enzyme",
+   "targets": 1,
+   "designs_tested": 67,
+   "hits": 4,
+   "denominator_basis": {
+    "zh": "67 个设计送测；为 2026-10 的潜变量后继分支，不是 RFD2/RFD3 本体",
+    "en": "67 designs were tested; this belongs to the 2026-10 latent-reasoning successor branch, not to RFD2 or RFD3 themselves"
+   },
+   "success_rate": "4/67 个设计有明确活性；最佳者把 79% 的底物胺转化为目标产物 | 4 of 67 designs showed clear activity, the best converting 79% of the substrate amine",
+   "affinity_best": null,
+   "version": "机构新闻稿 / institutional press release",
+   "source_type": "partner-lab",
+   "source_url": "https://www.manchester.ac.uk/about/news/ai-designed-enzyme-for-drug-synthesis/",
+   "date": {
+    "date": "2026-10-22",
+    "precision": "day",
+    "event_kind": "results-published",
+    "basis": {
+     "zh": "合作大学新闻稿",
+     "en": "Partner university news release"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://www.manchester.ac.uk/about/news/ai-designed-enzyme-for-drug-synthesis/",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "未经同行评议，活性是酶催化转化率而非结合；合作实验室执行，不是独立复现",
+    "en": "Not peer reviewed, and the activity is catalytic conversion rather than binding; partner-lab executed, not independent replication"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-40-motifbench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "官方榜单条目（RFdiffusion3，2026-08 快照） / official board entry (RFdiffusion3, 2026-08 snapshot)",
+   "source_url": "https://github.com/blt2114/MotifBench",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "RFD3 是该榜的正式条目；中文模型页原写「未检出条目」是错的，本记录按榜单口径更正，不引数值",
+    "en": "RFD3 is an official entry on that board; the Chinese model page's 'no entry found' was wrong and is corrected here, with no score quoted"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "41 个活性位点自建集",
+    "en": "Own 41-active-site set"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "作者自建的酶活性位点集，报告可生成骨架的位点数与对照方法的差距（自报）",
+    "en": "An author-built set of enzyme active sites reporting how many could be scaffolded versus the comparator (self-reported)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "锌金属水解酶设计",
+    "en": "Metallohydrolase design"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "RFD2 设计的金属水解酶经两轮测试，晶体结构与设计模型接近（期刊论文）",
+    "en": "RFD2-designed metallohydrolases were tested in two rounds and the crystal structures match the design models (journal paper)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "后继分支的采样效率对比",
+    "en": "Successor-branch sampling-efficiency comparison"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "厂商技术博客称后继分支采样步数更少、显存更省；非同行评议，未核实",
+    "en": "A vendor blog claims the successor branch needs fewer sampling steps and less memory; not peer reviewed and unverified"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：RFD3 在一系列计算评测上优于此前方法、算力成本约为十分之一，并已用湿实验表征 DNA 结合蛋白与水解酶（自报）。",
+  "en": "Developers report that RFD3 beats prior methods across in silico evaluations at about one tenth of the compute cost, with wet-lab characterisation of a DNA-binding protein and a hydrolase (self-reported)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "[[b:bench-40-motifbench|MotifBench]] 官方榜列有 RFD3 条目（本记录不引数值）。",
+  "en": "The [[b:bench-40-motifbench|MotifBench]] board lists an RFD3 entry (no score quoted here)."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "华盛顿大学医学院下属蛋白质设计研究所（IPD，2012 年成立）的学术成果，IPD 经费来自政府科研基金与慈善捐赠（2019 年 Audacious Project 承诺初始 4,500 万美元）。RFdiffusion3 代码经 Rosetta Commons（百余实验室组成的蛋白科学开源社区）的 Foundry 仓库开源，不由单一公司运营。",
+   "en": "Academic work from the Institute for Protein Design (IPD, founded 2012) at the University of Washington School of Medicine, funded by government research grants and philanthropy (the Audacious Project committed an initial US$45M in 2019). RFdiffusion3 code is released through the Foundry repository of Rosetta Commons, an open-source protein-science community of over 100 labs, not run by any one company."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "机构资助，无模型层面的融资轮次",
+   "en": "Institutionally funded; no funding rounds at model level"
+  },
+  "products_partnerships": {
+   "zh": "是 IPD 同门 RoseTTAFold 系列与早期 RFdiffusion 的后继，Rosetta Commons 2025-12-22 公告 RFdiffusion3 训练与推理代码在 Foundry 开放；IPD 称已孵化十余家衍生公司，与本模型无直接产品绑定。",
+   "en": "It succeeds IPD's RoseTTAFold line and the earlier RFdiffusion; Rosetta Commons announced on 2025-12-22 that RFdiffusion3 training and inference code is available in Foundry. IPD says it has launched more than ten spinouts, none tied to this model as a product."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-rf3",
+   "model-rfantibody",
+   "model-proteina-complexa",
+   "model-bindcraft",
+   "model-boltzgen",
+   "model-rfd4-proteina",
+   "model-rfdiffusion-v1"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "酶位点评测集是作者自建，且「可生成骨架」不等于「有催化活性」。",
+   "en": "The active-site set is author-built, and scaffolding a backbone is not the same as catalytic activity."
+  },
+  {
+   "zh": "湿实验量很小，不足以支持「酶设计已成熟」的结论。",
+   "en": "The wet-lab volume is small and cannot support a claim that enzyme design is mature."
+  },
+  {
+   "zh": "RFD3 开源且含训练代码，是少数可复现的全原子设计路线。",
+   "en": "RFD3 is open and ships training code, making it one of the few reproducible all-atom design routes."
+  },
+  {
+   "zh": "[[b:bench-40-motifbench|MotifBench]] 是它唯一的站内榜单关系，其余评测都在自建集上。",
+   "en": "[[b:bench-40-motifbench|MotifBench]] is its only site board relation; every other evaluation sits on author-built sets."
+  },
+  {
+   "zh": "同研究所与 NVIDIA 合作的 RFD4-Proteina 是 RFdiffusion 系列中更新的模型，官方未称其直接沿用 RFD3 代码。见 [[m:model-rfd4-proteina|RFD4-Proteina]]。",
+   "en": "RFD4-Proteina, built by the same institute with NVIDIA, is a newer model in the RFdiffusion line; official pages do not say it reuses RFD3 code. See [[m:model-rfd4-proteina|RFD4-Proteina]]."
+  },
+  {
+   "zh": "官方把第一代 RFdiffusion 列为前代；RFdiffusion3 与前两代不共享代码。见 [[m:model-rfdiffusion-v1|RFdiffusion (v1)]]。",
+   "en": "The institute lists first-generation RFdiffusion as a predecessor; RFdiffusion3 shares no code with either earlier version. See [[m:model-rfdiffusion-v1|RFdiffusion (v1)]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "一条记录覆盖两个模型，读数时必须分清 RFD2 与 RFD3。",
+   "en": "One record covers two models, so RFD2 and RFD3 must be told apart when reading figures."
+  },
+  {
+   "zh": "后继分支的酶测试只来自机构新闻稿，未经同行评议。",
+   "en": "The successor branch's enzyme test comes only from an institutional press release and is not peer reviewed."
+  },
+  {
+   "zh": "原记录的「Foundry 1.0 已发布」无此标签，已删；最新标签为 v0.2.0（2026-06-05）。",
+   "en": "The earlier 'Foundry 1.0 released' claim has no such tag and is removed; the latest tag is v0.2.0 (2026-06-05)."
+  },
+  {
+   "zh": "首发日期只覆盖 RFD2，已标未核实。",
+   "en": "The first-release date covers RFD2 only and is marked unverified."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available",
+   "title": {
+    "zh": "研究所发布页：RFD3 开放下载",
+    "en": "Institute release page: RFD3 now available"
+   },
+   "kind": "official-site",
+   "date": {
+    "date": "2025-12-03",
+    "precision": "day",
+    "event_kind": "official-announcement",
+    "basis": {
+     "zh": "发布页上线",
+     "en": "Release page published"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://doi.org/10.1101/2025.09.18.676967",
+   "title": {
+    "zh": "RFD3 预印本",
+    "en": "RFD3 preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41592-025-02975-x",
+   "title": {
+    "zh": "RFD2 期刊论文",
+    "en": "RFD2 journal paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1126/science.aeh2982",
+   "title": {
+    "zh": "RFD3 期刊记录（Crossref）",
+    "en": "RFD3 journal record (Crossref)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://github.com/RosettaCommons/foundry",
+   "title": {
+    "zh": "Foundry 仓库（标签与版本）",
+    "en": "Foundry repository (tags and versions)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/blt2114/MotifBench",
+   "title": {
+    "zh": "MotifBench 官方仓库榜单",
+    "en": "MotifBench official repository board"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://www.manchester.ac.uk/about/news/ai-designed-enzyme-for-drug-synthesis/",
+   "title": {
+    "zh": "合作大学新闻稿（后继分支）",
+    "en": "Partner university news release (successor branch)"
+   },
+   "kind": "press",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update.description",
+   "was": {
+    "zh": "记有「Foundry 1.0 已发布」",
+    "en": "The record stated that Foundry 1.0 had been released"
+   },
+   "now": {
+    "zh": "无该标签，已删；最新标签与包发布为 v0.2.0（2026-06-05）",
+    "en": "No such tag exists and the claim is removed; the latest tag and package release is v0.2.0 (2026-06-05)"
+   },
+   "source_url": "https://github.com/RosettaCommons/foundry",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": {
+    "zh": "中文模型页写 MotifBench「未检出条目」",
+    "en": "The Chinese model page said no MotifBench entry was found"
+   },
+   "now": {
+    "zh": "RFD3 是该榜官方条目（2026-08 快照），关系为官方参赛",
+    "en": "RFD3 is an official entry on that board (2026-08 snapshot) and the relation is official participation"
+   },
+   "source_url": "https://github.com/blt2114/MotifBench",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "release_milestones.journal_online",
+   "was": {
+    "zh": "站上写 RFD3 截至 2026-11-16 仍只有预印本",
+    "en": "The site said RFD3 was still preprint-only as of 2026-11-16"
+   },
+   "now": {
+    "zh": "RFD3 期刊版 2026-10-15 发表，单列为里程碑",
+    "en": "RFD3's journal version appeared 2026-10-15 and is listed as its own milestone"
+   },
+   "source_url": "https://api.crossref.org/works/10.1126/science.aeh2982",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights_license",
+   "was": {
+    "zh": "许可文本未取到，代码与权重条款留空",
+    "en": "Licence text was not retrieved, so code and weights terms were empty"
+   },
+   "now": {
+    "zh": "RFD3 代码与权重为 BSD-3-Clause（许可正文明确涵盖权重），RFD2 仓库为 BSD-3-Clause",
+    "en": "RFD3 code and weights are BSD-3-Clause, with the licence text explicitly covering weights; the RFD2 repository is BSD-3-Clause"
+   },
+   "source_url": "https://github.com/RosettaCommons/foundry/blob/production/LICENSE.md",
+   "date_found": "2026-12-13"
+  },
+  {
+   "field": "latest_update",
+   "was": {
+    "zh": "写 Foundry 无 1.0 标签",
+    "en": "Said Foundry had no 1.0 tag"
+   },
+   "now": {
+    "zh": "Foundry v1.0.0 已于 2026-11-25 发布",
+    "en": "Foundry v1.0.0 was released on 2026-11-25"
+   },
+   "source_url": "https://github.com/RosettaCommons/foundry/releases",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "other_evaluations[2]",
+  "open_status.code_license"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-rfdiffusion2-3/",
+  "en": "/bio/benchmark/models/rfdiffusion2-3/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

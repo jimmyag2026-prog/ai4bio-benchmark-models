@@ -1,0 +1,402 @@
+{
+ "id": "model-poet-2",
+ "kind": "model",
+ "short_slug": "poet-2",
+ "names": {
+  "display": {
+   "zh": "PoET-2",
+   "en": "PoET-2"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文只用型号名，无展开全名",
+   "en": "The paper uses the model name only, with no expanded form"
+  },
+  "aliases": [
+   "PoET-2"
+  ],
+  "ambiguous_aliases": [
+   "PoET"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "前作 PoET 为独立模型，本记录只覆盖 PoET-2",
+  "en": "The earlier PoET is a separate model; this record covers PoET-2 only"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "1.82 亿参数的多模态检索增强蛋白基础模型，用家族上下文做零样本与小样本预测",
+  "en": "182M-parameter multimodal retrieval-augmented protein foundation model using family context"
+ },
+ "org": {
+  "names": [
+   "OpenProtein.AI"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "platform-company",
+ "org_type_note": null,
+ "country": [
+  "SG"
+ ],
+ "model_class": {
+  "zh": "蛋白语言模型（上下文学习）",
+  "en": "Protein language model (in-context learning)"
+ },
+ "open_status": {
+  "code": "partial",
+  "weights": "non-commercial",
+  "weights_license": "PoET Non-Commercial License Agreement (incorporates CC BY-NC-SA 4.0; non-commercial entities only; commercial use needs a separate written licence)",
+  "code_license": "Apache-2.0 (inference code; excludes model weights)",
+  "license_changed": null,
+  "note": {
+   "zh": "推理代码 Apache-2.0；权重在 Zenodo 直接下载，仅限非商业实体的非商业用途，商用须另签许可",
+   "en": "Inference code is Apache-2.0; weights download directly from Zenodo for non-commercial use by non-commercial entities only; commercial use needs a separate licence"
+  }
+ },
+ "first_release": {
+  "date": "2025-08-05",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "预印本 v1 提交",
+   "en": "Preprint v1 submission"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2508.04724",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-08-05",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2508.04724",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-08-05",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2508.04724",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-08-05",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "公司出版物页同期挂出该工作",
+    "en": "The company publications page carries the work from the same period"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://openprotein.ai/publications/multimodal-foundation-model-controllable-protein-generation/",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-02-26",
+  "precision": "day",
+  "event_kind": "paper-revision",
+  "basis": {
+   "zh": "预印本 v2 修订",
+   "en": "Preprint v2 revision"
+  },
+  "description": {
+   "zh": "论文 v2 修订（v1 为 2025-08-05）；未见新权重或新产品层级",
+   "en": "Paper revised to v2 (v1 was 2025-08-05); no new weights or product tier found"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2508.04724v2",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有论文修订，平台仍在商业运营",
+  "en": "Paper revised within 12 months and the platform is still sold"
+ },
+ "what_it_does": {
+  "zh": "在前作基础上加入结构等多模态输入，用一组同源序列作上下文，直接对新序列打分或生成，主打小模型加少数据。与 [[m:model-profluent-e1|Profluent-E1]] 同属检索增强路线，后者把其前作当对比对象；与 [[m:model-venusrem|VenusREM]] 的检索增强思路相近但面向平台产品。",
+  "en": "Adds multimodal inputs such as structure on top of its predecessor and uses a set of homologous sequences as context to score or generate new sequences, pitched as a small model needing little data. It shares the retrieval-augmented route with [[m:model-profluent-e1|Profluent-E1]], which uses its predecessor as a comparison, and resembles [[m:model-venusrem|VenusREM]] but is built around a platform product."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开序列库的 6,200 万组同源序列，并用公开预测结构做结构条件，不用实验结构",
+    "en": "62 million homolog sets from a public sequence database, with public predicted structures for structure conditioning rather than experimental ones"
+   },
+   "source_url": "https://arxiv.org/abs/2508.04724"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "未见私有或授权训练数据",
+    "en": "No private or licensed training data reported"
+   },
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "零样本（替换、indel、高阶突变、临床）与监督设定 / zero-shot (substitutions, indels, higher-order, clinical) plus supervised settings",
+   "source_url": "https://arxiv.org/html/2508.04724v1",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "作者按官方协议在论文表格中自报，未在官方榜单上单独确认（自报）",
+    "en": "Developer-reported in a paper table under the official protocol, not separately confirmed on the official board (self-reported)"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "厂商「少数据」口径",
+    "en": "Vendor low-data claim"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "营销材料称所需实验数据少约 30 倍，无公开评测协议，属厂商口径（未核实）",
+    "en": "Marketing material claims about 30x less experimental data with no public protocol, a vendor figure (unverified)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "与前作的集成设置",
+    "en": "Ensemble with another model"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "论文另报与一个检索增强模型集成后的设置，属作者自建对照",
+    "en": "The paper also reports an ensemble setting with a retrieval-augmented model, a developer-built control"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：多模态检索增强与家族上下文使 1.82 亿参数模型在零样本（尤其多突变与 indel）领先，所需实验数据少约 30 倍（厂商口径）。",
+  "en": "Developers report that multimodal retrieval augmentation and family in-context learning let a 182M model lead zero-shot tasks, especially indels and higher-order mutants, and claim about 30x less experimental data (a vendor figure, not an independent evaluation)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "自报结果未在官方榜单或第三方评测中确认",
+  "en": "Self-reported results are not confirmed on the official board or by third parties"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "OpenProtein.AI 的法人主体为 NE47 Bio Inc.，官网地址在新加坡 Biopolis 生物医药园区（2026-03 新闻稿落款纽约），创始团队来自 MIT；2021 年成立只见商业数据库。提供无代码蛋白设计平台，高校免费、药企商业授权，员工数未公开。",
+   "en": "OpenProtein.AI's legal entity is NE47 Bio Inc.; its website address is in Singapore's Biopolis biomedical park (a 2026-03 release is datelined New York), and its founders come from MIT. A 2021 founding date appears only in commercial databases. It offers a no-code protein design platform, free for academics and licensed to pharma; headcount is not public."
+  },
+  "funding": {
+   "zh": "未见公司公布的股权融资；商业数据库记载 E14 Fund 与 NSG Ventures 参与 2024-01 一轮早期投资，金额未披露（二手）。2026-03 起作为 DARPA NODES 项目执行方开发下一代蛋白基础模型，属政府研发资助，2026-05-06 公告，金额未披露。",
+   "en": "The company has announced no equity round; commercial databases list E14 Fund and NSG Ventures in an early round logged in 2024-01, amount undisclosed (second-hand). Since 2026-03 it has been a performer on DARPA's NODES programme, building next-generation protein foundation models; this government R&D award was announced on 2026-05-06 with no amount."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "前作 PoET 为 2023 年会议论文，PoET-2 于 2025 年发布。Boehringer Ingelheim 自 2025 年初使用其平台，2026-03-31 宣布扩大战略合作、由其投资开发定制抗体能力，财务条款未披露。竞争对手含 [[m:model-profluent-e1|Profluent-E1]]。",
+   "en": "The earlier PoET was a 2023 conference paper and PoET-2 followed in 2025. Boehringer Ingelheim has used the platform since early 2025 and on 2026-03-31 announced an expanded strategic collaboration in which it funds custom antibody capabilities; terms undisclosed. Competitors include [[m:model-profluent-e1|Profluent-E1]]."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-profluent-e1",
+   "model-venusrem",
+   "model-prosst"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "自报结果不在官方榜单上单独确认，也没有公开的提交记录。",
+   "en": "The self-reported results are not separately confirmed on the official board and there is no public submission record."
+  },
+  {
+   "zh": "检索增强模型与单序列模型的同一 benchmark 分数不可直接对比。",
+   "en": "Scores on the same benchmark are not directly comparable between retrieval-augmented and sequence-only models."
+  },
+  {
+   "zh": "1.82 亿参数即进入头部说明参数不是唯一因素，但这不是跨家族结论。",
+   "en": "Reaching the top tier at 182M parameters shows parameters are not the only factor, but that is not a cross-family conclusion."
+  },
+  {
+   "zh": "厂商「少数据 30 倍」是营销口径，不是独立评测。",
+   "en": "The vendor's \"30x less data\" is marketing, not an independent evaluation."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "开放程度未核实：摘要称权重公开，仓库与许可条款本轮未核到。",
+   "en": "Openness unverified: the abstract claims public weights, but neither repository nor licence terms were checked this round."
+  },
+  {
+   "zh": "无湿实验验证，评测全部为计算指标。",
+   "en": "No wet-lab validation; all evaluation is computational."
+  },
+  {
+   "zh": "商业平台与开源权重两条口径并存，引用时须分开。",
+   "en": "A commercial platform and open weights are claimed side by side and must be cited separately."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2508.04724",
+   "title": {
+    "zh": "PoET-2 预印本",
+    "en": "PoET-2 preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2508.04724v1",
+   "title": {
+    "zh": "预印本 v1 全文（自报结果表）",
+    "en": "Preprint v1 full text with the self-reported table"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://openprotein.ai/publications/multimodal-foundation-model-controllable-protein-generation/",
+   "title": {
+    "zh": "公司出版物页",
+    "en": "Company publications page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://news.mit.edu/2026/bringing-ai-driven-protein-design-tools-everywhere-0417",
+   "title": {
+    "zh": "高校新闻稿（平台定位）",
+    "en": "University news story on the platform"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://pitchbook.com/profiles/company/527579-74",
+   "title": {
+    "zh": "商业数据库融资条目（二手）",
+    "en": "Commercial database funding entry (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  },
+  {
+   "url": "https://www.openprotein.ai/openprotein-ai-selected-for-darpa-program",
+   "title": {
+    "zh": "公司公告：入选政府研究计划",
+    "en": "Company announcement: selected for a government program"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OATML-Markslab/ProteinGym",
+   "title": {
+    "zh": "ProteinGym 官方仓库",
+    "en": "ProteinGym official repository"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update.event_kind",
+   "was": {
+    "zh": "标为新版本",
+    "en": "Recorded as a new version"
+   },
+   "now": {
+    "zh": "改为论文修订：2026-02-26 是预印本 v2，说明本身也写明无新权重",
+    "en": "Changed to a paper revision: 2026-02-26 is preprint v2 and the description itself says there are no new weights"
+   },
+   "source_url": "https://arxiv.org/abs/2508.04724",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.description",
+   "was": {
+    "zh": "只写「v2 修订，无新权重或产品层级」，未标日期对应关系",
+    "en": "Said only \"v2 revision, no new weights or product tier\" without tying the dates together"
+   },
+   "now": {
+    "zh": "补齐 v1 与 v2 的日期对应关系，并保留「无新权重」",
+    "en": "Adds the v1 and v2 dates alongside the unchanged \"no new weights\" statement"
+   },
+   "source_url": "https://arxiv.org/abs/2508.04724",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "权重记为不明，备注称仓库与条款均未核到",
+    "en": "Weights were listed as unclear, with a note that neither the repository nor the terms had been verified"
+   },
+   "now": {
+    "zh": "推理代码公开（Apache-2.0）；权重在 Zenodo 公开下载，按非商业许可，仅限非商业实体使用",
+    "en": "Inference code is public (Apache-2.0); weights are a public Zenodo download under a non-commercial licence limited to non-commercial entities"
+   },
+   "source_url": "https://github.com/OpenProteinAI/PoET-2#license",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "open_status.code",
+  "open_status.weights",
+  "open_status.code_license",
+  "background.funding",
+  "other_evaluations[0]"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-poet-2/",
+  "en": "/bio/benchmark/models/poet-2/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

@@ -1,0 +1,379 @@
+{
+ "id": "model-odesign",
+ "kind": "model",
+ "short_slug": "odesign",
+ "names": {
+  "display": {
+   "zh": "ODesign",
+   "en": "ODesign"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "技术报告题名为 ODesign: A World Model for Biomolecular Interaction Design；无展开全名",
+   "en": "The technical report is titled ODesign: A World Model for Biomolecular Interaction Design; there is no expanded name"
+  },
+  "aliases": [
+   "ODesign",
+   "ODesign-rigid",
+   "ODesign-flex"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "蛋白刚性与柔性受体、配体、核酸等检查点合并记录；榜上 rigid 与 flex 为两个条目",
+  "en": "Checkpoints for protein rigid and flexible receptors, ligands and nucleic acids are recorded together; rigid and flex are two leaderboard entries"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "small-molecule",
+  "genomics-rna"
+ ],
+ "one_liner": {
+  "zh": "全原子生成式世界模型，设计蛋白、核酸与小分子对各类靶标的结合伙伴",
+  "en": "All-atom generative world model designing protein, nucleic-acid and small-molecule binding partners for diverse targets"
+ },
+ "org": {
+  "names": [
+   "Lingang Laboratory",
+   "Zhejiang University",
+   "The Chinese University of Hong Kong",
+   "Shanghai Artificial Intelligence Laboratory"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "国家实验室、高校与 AI 实验室联合；论文另有 MIT、哈佛、华盛顿大学与麦吉尔大学作者",
+  "en": "A national laboratory, universities and an AI laboratory; the paper also has authors from MIT, Harvard, the University of Washington and McGill"
+ },
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "全原子多模态结合伙伴设计",
+  "en": "All-atom multi-modal binder design"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Apache-2.0 (README and Hugging Face tag)",
+  "code_license": "Apache-2.0 (README and LICENSE)",
+  "license_changed": null,
+  "note": {
+   "zh": "README 称源码与模型参数均为 Apache-2.0；GitHub 因许可头为自定义而显示未识别",
+   "en": "The README says source code and model parameters are both Apache-2.0; GitHub shows no SPDX id because the licence header is customised"
+  }
+ },
+ "first_release": {
+  "date": "2025-10-25",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 预印本 v1 提交",
+   "en": "arXiv preprint v1 submitted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2510.22304",
+  "verification": "verified",
+  "note": {
+   "zh": "v2 于 2025-10-28 提交",
+   "en": "v2 followed on 2025-10-28"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-10-25",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1 提交",
+    "en": "arXiv preprint v1 submitted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2510.22304",
+   "verification": "verified",
+   "note": {
+    "zh": "v2 于 2025-10-28 提交",
+    "en": "v2 followed on 2025-10-28"
+   }
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-12-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 v0.1.0（推理与训练管线开源）",
+    "en": "GitHub release v0.1.0 with inference and training pipelines"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/OTeam-AI4S/ODesign/releases/tag/v0.1.0",
+   "verification": "verified",
+   "note": {
+    "zh": "发布说明提到此前有初次发布，日期未核；仓库创建日不作依据",
+    "en": "The notes mention an earlier initial release whose date was not found; repository creation is not used"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-12-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布 v0.1.2（新增部分扩散模式）",
+   "en": "GitHub release v0.1.2 adding partial diffusion"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/OTeam-AI4S/ODesign/releases/tag/v0.1.2",
+  "verification": "verified",
+  "description": {
+   "zh": "此后提交（至 2026-07-01）把逆折叠模块换为 ProteinMPNN/LigandMPNN 与 GRNADE 并更新检查点链接；无新标签或论文",
+   "en": "Later commits (to 2026-07-01) switch the inverse-folding module to ProteinMPNN/LigandMPNN and GRNADE and update checkpoint links; no new tag or paper"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "最近标签 2025-12-29，在 12 个月内；提交至 2026-07-01",
+  "en": "Latest tag 2025-12-29, within 12 months; commits to 2026-07-01"
+ },
+ "what_it_does": {
+  "zh": "以 AlphaFold3 式架构为底、把结构预测作为预训练的全原子生成模型：给定靶标与表位，设计蛋白、核酸（含适配体）与小分子等结合伙伴；蛋白设计有刚性与柔性受体两种模式，含逆折叠模块 OInvFold，另有在线服务器。",
+  "en": "An all-atom generative model on an AlphaFold3-style architecture with structure prediction as pre-training: given a target and epitope it designs protein, nucleic-acid (including aptamer) and small-molecule binding partners; protein design has rigid and flexible receptor modes and an inverse-folding module, OInvFold; a web server is also offered."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB 2021-09-30 前的实验结构，加 AlphaFold2 与 OpenFold 的蒸馏结构",
+    "en": "Experimental PDB structures before 2021-09-30 plus distilled AlphaFold2 and OpenFold structures"
+   },
+   "source_url": "https://arxiv.org/html/2510.22304"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "已读论文页未提及私有数据",
+    "en": "The paper pages read mention no private data"
+   },
+   "source_url": "https://arxiv.org/html/2510.22304"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/html/2510.22304"
+  },
+  "d_wetlab_validation_only": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "已读部分未报告湿实验；附录后半未读",
+    "en": "No wet-lab work in the part read; the latter appendix was not read"
+   },
+   "source_url": "https://arxiv.org/html/2510.22304"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-40-motifbench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "MotifBench 30 problems, entries \"ODesign-rigid\" and \"ODesign-flex\" (40a)",
+   "source_url": "https://github.com/blt2114/MotifBench",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单两个条目分数 29.39 与 25.01（2025-11）；均由开发团队提交",
+    "en": "Two leaderboard entries scoring 29.39 and 25.01 (2025-11), both submitted by the developing team"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "多模态设计基准",
+    "en": "Multi-modal design benchmarks"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "论文在蛋白、小分子、RNA、DNA 的多项设计基准上与专用模型比较（开发方自报）",
+    "en": "The paper compares with specialist models on design benchmarks across proteins, small molecules, RNA and DNA (self-reported)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "ProtDBench 蛋白结合体设计基准",
+    "en": "ProtDBench protein-binder design benchmark"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "第三方基准把 ODesign 与 RFdiffusion-3、BoltzGen 等一起评测",
+    "en": "A third-party benchmark evaluates ODesign alongside RFdiffusion-3, BoltzGen and others"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在跨蛋白、小分子、RNA、DNA 的多项设计基准上优于各模态的专用模型，并统一设计多类结合伙伴。",
+  "en": "Developers report: better than modality-specific models across design benchmarks for proteins, small molecules, RNA and DNA, with one model designing many kinds of binding partners."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "第三方 ProtDBench（阿姆斯特丹大学与字节跳动 Seed，arXiv 2026-05）把 ODesign 纳入结合体设计评测；本记录不转引名次。",
+  "en": "The third-party ProtDBench (University of Amsterdam and ByteDance Seed, arXiv 2026-05) includes ODesign in binder-design evaluation; its rankings are not quoted."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "ODesign 团队：上海临港实验室、浙江大学药学院、香港中文大学计算机科学与工程系、上海人工智能实验室等；论文另有美加高校作者。",
+   "en": "The ODesign team: Lingang Laboratory in Shanghai, Zhejiang University's College of Pharmaceutical Sciences, CUHK's Department of Computer Science and Engineering, Shanghai AI Laboratory and others, with some authors at US and Canadian universities."
+  },
+  "funding": {
+   "zh": "README 称由临港实验室、浙江大学、香港中文大学与上海人工智能实验室支持；完整资助名单在技术报告中，未核。",
+   "en": "The README says it is supported by Lingang Laboratory, Zhejiang University, CUHK and Shanghai AI Laboratory; the full funding list is in the technical report and was not checked."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "提供在线服务器；代码部分借鉴 Protenix 与 OpenFold；GitHub 组织曾名 The-Institute-for-AI-Molecular-Design，现仓库在 OTeam-AI4S 下。",
+   "en": "Offers a web server; code draws in part on Protenix and OpenFold; the GitHub organisation was named The-Institute-for-AI-Molecular-Design and the repository now sits under OTeam-AI4S."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-protenix"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "MotifBench 条目由开发团队自行提交，同一团队也为 Proteina 等榜上条目做了评测。",
+   "en": "The MotifBench entries were submitted by the developing team, which also ran evaluations for other leaderboard entries such as Proteina."
+  },
+  {
+   "zh": "论文未报告湿实验验证，所有结果是计算指标。",
+   "en": "The paper reports no wet-lab validation; all results are computational metrics."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "技术报告 v2（2025-10-28）为最新版，已读页面未见同行评审版本。",
+   "en": "Technical report v2 (2025-10-28) is the latest and no peer-reviewed version appears on the pages read."
+  },
+  {
+   "zh": "Hugging Face 上另有名为 odesign-* 的第三方复现，不是官方发布，本记录不采用。",
+   "en": "Hugging Face hosts third-party odesign-* reimplementations that are not official releases and are not used here."
+  },
+  {
+   "zh": "论文附录后半、致谢与资助章节未读到；训练集规模未核。",
+   "en": "The latter appendix, acknowledgments and funding sections were not read, and training-set sizes were not checked."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2510.22304",
+   "title": {
+    "zh": "ODesign 技术报告（arXiv 摘要页）",
+    "en": "ODesign technical report (arXiv abstract)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2510.22304",
+   "title": {
+    "zh": "ODesign 技术报告（arXiv 全文）",
+    "en": "ODesign technical report (arXiv full text)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OTeam-AI4S/ODesign",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OTeam-AI4S/ODesign/releases",
+   "title": {
+    "zh": "发布页",
+    "en": "Releases page"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/The-Institute-for-AI-Molecular-Design/ODesign",
+   "title": {
+    "zh": "检查点（Hugging Face）",
+    "en": "Checkpoints (Hugging Face)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://odesign1.github.io/",
+   "title": {
+    "zh": "项目页",
+    "en": "Project page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/blt2114/MotifBench",
+   "title": {
+    "zh": "MotifBench 官方榜单",
+    "en": "MotifBench official leaderboard"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2605.04118",
+   "title": {
+    "zh": "ProtDBench 第三方基准论文",
+    "en": "ProtDBench third-party benchmark paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "release_milestones.first_public_evidence",
+  "background.funding (full list)",
+  "training_data (dataset sizes)"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-odesign/",
+  "en": "/bio/benchmark/models/odesign/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

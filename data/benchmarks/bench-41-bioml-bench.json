@@ -1,0 +1,598 @@
+{
+ "id": "bench-41-bioml-bench",
+ "kind": "benchmark",
+ "nn": "41",
+ "short_slug": "bioml-bench",
+ "names": {
+  "display": {
+   "zh": "BioML-bench",
+   "en": "BioML-bench"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "名称即全称，来源未给展开形式。",
+   "en": "The name is the full name; sources give no expanded form."
+  },
+  "aliases": [
+   "BioML-bench",
+   "BioML-Bench",
+   "biomlbench"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一任务集，无家族成员；BioXArena 是独立后续基准。",
+  "en": "One task set with no family members; BioXArena is a separate follow-up benchmark."
+ },
+ "domain": "text-agents",
+ "domains_secondary": [],
+ "inclusion": "supplementary",
+ "type": "E",
+ "type_note": {
+  "zh": "agent 端到端任务环境",
+  "en": "End-to-end agent task environment"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "真值对 agent 隐藏，但数据来自已公开竞赛",
+   "en": "Truth hidden from the agent, but data come from already public competitions"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "ScienceMachine",
+   "University of Cambridge",
+   "Shift Bioscience",
+   "University of Toronto",
+   "Vector Institute"
+  ],
+  "org_type": "mixed"
+ },
+ "one_liner": {
+  "zh": "让 agent 端到端跑生物医学 ML 流水线，与人类公开榜单成绩比较；被测 agent 平均低于人类基线。",
+  "en": "Agents build and run biomedical ML pipelines end to end, scored against human public-leaderboard results; tested agents average below the human baseline."
+ },
+ "first_release": {
+  "date": "2025-09-04",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1（仓库首个提交 2025-05-19 早于论文，仅作注）",
+   "en": "bioRxiv preprint v1 (the 2025-05-19 first repository commit predates the paper and is a note only)"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.01.673319",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-09-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "最早可证公开证据为预印本 v1；仓库创建与首个提交不作首发",
+    "en": "Earliest sourced public evidence is preprint v1; repository creation and first commit are not used as a first release"
+   },
+   "event_kind": "first-public-evidence",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/science-machine/biomlbench",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-09-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv v1（DOI 10.1101/2025.09.01.673319）",
+    "en": "bioRxiv v1 (DOI 10.1101/2025.09.01.673319)"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.01.673319",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-09-28",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 版本元数据",
+   "en": "bioRxiv version metadata"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.01.673319",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "预印本 v3；仓库最后提交 2025-09-14（文档修订），此后仅维护。",
+   "en": "Preprint v3; last repository commit 2025-09-14 (documentation fixes), maintenance only since."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "维护方未公告下一版本或新一轮评测。",
+  "en": "The maintainers have announced no next version or new round."
+ },
+ "status": "frozen",
+ "status_note": {
+  "zh": "2026 年内无实质更新：仓库 2025-09 后只有文档修正",
+  "en": "No substantive update in 2026: only documentation fixes after 2025-09"
+ },
+ "scale": {
+  "summary": {
+   "zh": "四个领域；任务取自公开竞赛与数据集，一份后续报告称 24 个任务。",
+   "en": "Four domains; tasks taken from public competitions and datasets, with a follow-up report citing 24 tasks."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "领域数",
+     "en": "Domains"
+    },
+    "value": "4",
+    "unit": null,
+    "version": "preprint v3"
+   },
+   {
+    "label": {
+     "zh": "任务来源",
+     "en": "Task sources"
+    },
+    "value": "PolarisHub, Kaggle, ProteinGym, OpenProblems",
+    "unit": null,
+    "version": "preprint v3"
+   },
+   {
+    "label": {
+     "zh": "任务数（后续报告口径）",
+     "en": "Tasks (follow-up report)"
+    },
+    "value": "24",
+    "unit": null,
+    "version": "third-party report 2026-05"
+   },
+   {
+    "label": {
+     "zh": "每 agent 每任务运行次数",
+     "en": "Runs per agent per task"
+    },
+    "value": "4",
+    "unit": null,
+    "version": "preprint v3"
+   },
+   {
+    "label": {
+     "zh": "失败运行数",
+     "en": "Failed runs"
+    },
+    "value": "41",
+    "unit": null,
+    "version": "preprint v3"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不产生新实验数据；任务与真值均来自既有公开竞赛与数据集。",
+  "en": "Produces no new experimental data; tasks and truth come from existing public competitions and datasets."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "给定任务描述、训练数据与提交样例，agent 自行建模并提交预测。",
+   "en": "Given a task description, training data and a submission example, the agent builds a model and submits predictions."
+  },
+  "truth": {
+   "zh": "隐藏的测试标签，来自公开竞赛与数据集；人类基线取自公开榜单。",
+   "en": "Hidden test labels from public competitions and datasets; human baselines come from public leaderboards."
+  },
+  "metric_primary": {
+   "zh": "相对人类榜单的百分位（失败运行有惩罚）",
+   "en": "Percentile against human leaderboards, with failed runs penalized"
+  },
+  "metric_secondary": [
+   {
+    "zh": "各任务原生指标（AUROC、Spearman 等）",
+    "en": "Each task's native metric (AUROC, Spearman and others)"
+   },
+   {
+    "zh": "平均名次",
+    "en": "Mean rank"
+   },
+   {
+    "zh": "失败运行数",
+    "en": "Number of failed runs"
+   }
+  ],
+  "version_traps": {
+   "zh": "须注明带或不带失败惩罚、任务集版本、LLM 底座、预算与时间限制。",
+   "en": "State whether failure penalties are applied, which task-set version, which LLM backbone, and the budget and time limits."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "self-reported",
+  "metric": {
+   "zh": "相对人类公开榜单的平均百分位（失败运行有惩罚）",
+   "en": "Mean leaderboard percentile against human public-leaderboard baselines, failed runs penalized"
+  },
+  "eval_set": "BioML-bench tasks across 4 domains (24 tasks in the follow-up report), 4 runs per agent per task",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "Biomni",
+    "model_id": "model-biomni",
+    "site_model": true,
+    "score": "34.45 ± 5.36 (leaderboard percentile)",
+    "score_unit": null,
+    "metric": {
+     "zh": "相对人类公开榜单的平均百分位（失败运行有惩罚）",
+     "en": "Mean leaderboard percentile against human public-leaderboard baselines, failed runs penalized"
+    },
+    "eval_set": "BioML-bench tasks across 4 domains (24 tasks in the follow-up report), 4 runs per agent per task",
+    "source_type": "self",
+    "date": {
+     "date": "2025-09",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "预印本给出的月份",
+      "en": "Month given by the preprint"
+     },
+     "event_kind": "results-published",
+     "timestamp_utc": null,
+     "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319v1.full",
+     "verification": "partial",
+     "note": {
+      "zh": "预印本未给具体评测日。",
+      "en": "The preprint gives no exact evaluation date."
+     }
+    },
+    "url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319v1.full",
+    "note": {
+     "zh": "基准原作者复跑的四个 agent 中最好；平均名次 1.88 ± 0.18，无失败任务。",
+     "en": "Best of the four agents re-run by the benchmark authors; mean rank 1.88 +/- 0.18, no failed tasks."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "AutoScientists",
+    "model_id": null,
+    "site_model": false,
+    "score": "74.4% (mean leaderboard percentile, 24 tasks)",
+    "score_unit": null,
+    "metric": {
+     "zh": "相对人类公开榜单的平均百分位（失败运行有惩罚）",
+     "en": "Mean leaderboard percentile against human public-leaderboard baselines, failed runs penalized"
+    },
+    "eval_set": "BioML-bench tasks across 4 domains (24 tasks in the follow-up report), 4 runs per agent per task",
+    "source_type": "self",
+    "date": {
+     "date": "2026-05-27",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "后续报告的预印本日期",
+      "en": "Preprint date of the follow-up report"
+     },
+     "event_kind": "results-published",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2605.28655",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2605.28655",
+    "note": {
+     "zh": "非本站模型；开发方自报，硬件与协议部分不同，与上一行是否同协议未说明。",
+     "en": "Not a site model; developer-reported with partly different hardware and protocol, and the report does not say whether the protocol matches the row above."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "来源无 rank-1 条目：条目均无名次或限定于各自协议，按不可比方式显示 caveat。",
+   "en": "The source has no rank-1 entry: entries are unranked or protocol-specific, so the caveat is shown as for a not-comparable cell."
+  },
+  "caveat": {
+   "zh": "无官方实时榜；数值来自不同论文与协议，不相互排名。多个 agent 类模型未检出本基准数值。",
+   "en": "No official live leaderboard; numbers come from different papers and protocols and are not ranked against each other. Several agent models have no sourced number here."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-biomni",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "由基准原作者复跑，非开发方自报；中文矩阵标为自报，按本轮口径应为第三方，列为待处理不一致。",
+    "en": "Re-run by the benchmark authors rather than reported by the developer; the Chinese matrix marks it self-reported, which under this round's definition should be third-party and is recorded as an open inconsistency."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-co-scientist",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://arxiv.org/abs/2502.18864",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出本基准的报告。",
+    "en": "No report on this benchmark found in official materials."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-gpt-rosalind",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "未检出报告；证据仅为本站页面，显示为未证实。",
+    "en": "No report found; the only evidence is a site page, so it is shown as unconfirmed."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-intern-s",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://github.com/InternLM/Intern-S1",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出本基准的报告。",
+    "en": "No report on this benchmark found in official materials."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-quine",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出本基准的报告。",
+    "en": "No report on this benchmark found in official materials."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-verid",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "未检出报告；证据仅为本站页面，显示为未证实。",
+    "en": "No report found; the only evidence is a site page, so it is shown as unconfirmed."
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 1,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 5
+  }
+ },
+ "how_to_use": {
+  "zh": "安装官方包，按各任务的数据准备脚本取数，每个任务至少多次独立运行（原文 4 次）。报告须同时给带与不带失败惩罚两种口径、LLM 底座、预算与时限，不要把专用 agent 与裸底座加通用脚手架并入同一张表。任务源自公开竞赛，须评估训练数据污染。",
+  "en": "Install the official package, prepare data with the per-task scripts, and run each task several times independently (four in the paper). Report both the penalized and unpenalized protocols, the LLM backbone, the budget and the time limit, and do not mix specialised agents with a bare backbone plus generic scaffolding in one table. Because tasks come from public competitions, assess training-data contamination."
+ },
+ "pairs_with": [
+  "bench-18-labbench",
+  "bench-29-bixbench",
+  "bench-42-biomysterybench"
+ ],
+ "caveats": [
+  {
+   "zh": "结果混合了 agent 设计与 LLM 底座差异，作者未分离两者。",
+   "en": "Results mix agent design with LLM backbone; the authors do not separate them."
+  },
+  {
+   "zh": "41 次失败运行多数源于脚手架问题，而非模型能力。",
+   "en": "Most of the 41 failed runs came from scaffolding problems, not model capability."
+  },
+  {
+   "zh": "人类榜单成绩混合参与者水平、投入与算力，只是粗略参照。",
+   "en": "Human leaderboard scores mix participant skill, effort and compute, so they are a rough reference only."
+  },
+  {
+   "zh": "部分作者隶属维护该评测包的机构。",
+   "en": "Some authors are affiliated with the organization that maintains the evaluation package."
+  },
+  {
+   "zh": "任务取自公开竞赛，存在训练数据污染可能。",
+   "en": "Tasks are taken from public competitions, so training-data contamination is possible."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319v1.full",
+   "title": {
+    "zh": "BioML-bench 预印本全文",
+    "en": "BioML-bench preprint, full text"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2025-09-04",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv v1",
+     "en": "bioRxiv v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.01.673319",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.01.673319",
+   "title": {
+    "zh": "bioRxiv 版本元数据",
+    "en": "bioRxiv version metadata"
+   },
+   "kind": "official-site",
+   "date": {
+    "date": "2025-09-28",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "预印本 v3",
+     "en": "preprint v3"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": null,
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://github.com/science-machine/biomlbench",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2605.28655",
+   "title": {
+    "zh": "独立后续报告（24 个任务）",
+    "en": "Independent follow-up report (24 tasks)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2605.15766",
+   "title": {
+    "zh": "另一后续基准，自称与本基准互补",
+    "en": "Another follow-up benchmark, described by its authors as complementary"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "ranking.headline",
+   "was": "a headline percentile was shown for this benchmark",
+   "now": "no headline number; the caveat text is displayed instead",
+   "reason": {
+    "zh": "来源无 rank-1 条目，按变更集 5.3 不给头条数字。",
+    "en": "The source has no rank-1 entry, so per CHANGESET 5.3 no headline number is given."
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319v1.full",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported[model-biomni].relation_type",
+   "was": "self-reported (Chinese matrix cell)",
+   "now": "benchmark-owner / third-party run, recorded as retrospective dataset use pending the matrix fix",
+   "reason": {
+    "zh": "复跑由基准原作者执行，不是开发方自报（变更集 4.2 待处理项）。",
+    "en": "The re-run was done by the benchmark authors, not the developer (CHANGESET 4.2 open item)."
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319v1.full",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported.5",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "删除 SciReasoner 配对：该模型两代论文的正文都没有在本基准上报分",
+    "en": "SciReasoner pairing removed: neither generation's paper reports a result on this benchmark"
+   },
+   "source_url": "https://arxiv.org/abs/2607.07708",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "ranking.entries[0].date",
+  "scale.items[2]",
+  "models_reported[model-gpt-rosalind]",
+  "models_reported[model-verid]",
+  "models_reported[model-co-scientist]",
+  "models_reported[model-intern-s]",
+  "models_reported[model-quine]"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-41-bioml-bench/",
+  "en": "/bio/benchmark/benchmarks/bioml-bench/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

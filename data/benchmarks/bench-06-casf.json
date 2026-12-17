@@ -1,0 +1,577 @@
+{
+ "id": "bench-06-casf",
+ "kind": "benchmark",
+ "nn": "06",
+ "short_slug": "casf",
+ "names": {
+  "display": {
+   "zh": "CASF-2016",
+   "en": "CASF-2016"
+  },
+  "full": {
+   "zh": "打分函数比较评估 2016 版",
+   "en": "Comparative Assessment of Scoring Functions 2016"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "CASF-2016",
+   "CASF-2013",
+   "CASF-2007",
+   "CASF-07",
+   "Comparative Assessment of Scoring Functions"
+  ],
+  "ambiguous_aliases": [
+   "CASF",
+   "PDBbind core set"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "CASF-2007/2013/2016 是同一评测的先后版本，记为里程碑，不作家族。",
+  "en": "CASF-2007, 2013 and 2016 are successive versions of one benchmark, recorded as milestones, not a family."
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "B",
+ "type_note": {
+  "zh": "静态数据集套件，带官方评测脚本",
+  "en": "Static dataset suite with official scoring scripts"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "回顾性，非盲测；训练-测试重叠严重",
+   "en": "Retrospective, not blind; heavy train-test overlap"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Shanghai Institute of Organic Chemistry, CAS (PDBbind-CN team)"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "蛋白-配体打分函数的十年默认口径，拆为打分、排序、对接、筛选四项能力；数据冻结且与训练集高度重叠",
+  "en": "Decade-old default test of protein-ligand scoring functions across four powers; frozen and heavily overlapping with training data."
+ },
+ "first_release": {
+  "date": "2009-04-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "CASF-2007 论文 JCIM 在线日；该基准以'CASF-2007'命名，但首次发表在 2009 年",
+   "en": "CASF-2007 paper online in JCIM; the benchmark is named 'CASF-2007' but was first published in 2009"
+  },
+  "event_kind": "journal-online",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1021/ci9000053",
+  "verification": "verified",
+  "note": {
+   "zh": "2007 是版本标签，不是首发日",
+   "en": "2007 is the version label, not the release date"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2009-04-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "CASF-2007 论文 JCIM 在线",
+    "en": "CASF-2007 paper online in JCIM"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1021/ci9000053",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2018-11-27",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "CASF-2016 更新论文 JCIM 在线（当前版本）",
+    "en": "CASF-2016 update paper online in JCIM (current version)"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1021/acs.jcim.8b00545",
+   "verification": "verified",
+   "note": {
+    "zh": "CASF-2013 论文 2014-06-02 在线",
+    "en": "CASF-2013 papers went online 2014-06-02"
+   }
+  }
+ },
+ "latest_update": {
+  "date": "2018-11-27",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "CASF-2016 论文 JCIM 在线日；更新版本的缺失仅凭网络检索，官方站点未抓取",
+   "en": "CASF-2016 paper online date in JCIM; absence of a newer version rests on web search, the official site was not fetched"
+  },
+  "event_kind": "none-since-release",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1021/acs.jcim.8b00545",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "CASF-2016 更新论文在 JCIM 在线发表；此后未检出新的 CASF 版本。",
+   "en": "CASF-2016 update paper published online in JCIM; no later CASF version found."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "发布方未宣布 CASF-2016 之后的版本。",
+  "en": "The publisher has announced no version after CASF-2016."
+ },
+ "status": "frozen",
+ "status_note": {
+  "zh": "2016 版起冻结；正被去泄漏切分取代",
+  "en": "Frozen since 2016; being replaced by leakage-controlled splits"
+ },
+ "scale": {
+  "summary": {
+   "zh": "285 个复合物（57 个靶点簇 × 5 个配体），每个复合物约 100 个对接 decoy",
+   "en": "285 complexes (57 target clusters x 5 ligands), about 100 docking decoys per complex."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "复合物",
+     "en": "Complexes"
+    },
+    "value": "285",
+    "unit": null,
+    "version": "CASF-2016"
+   },
+   {
+    "label": {
+     "zh": "靶点簇",
+     "en": "Target clusters"
+    },
+    "value": "57",
+    "unit": null,
+    "version": "CASF-2016"
+   },
+   {
+    "label": {
+     "zh": "每簇配体",
+     "en": "Ligands per cluster"
+    },
+    "value": "5",
+    "unit": null,
+    "version": "CASF-2016"
+   },
+   {
+    "label": {
+     "zh": "每复合物对接 decoy",
+     "en": "Docking decoys per complex"
+    },
+    "value": "~100",
+    "unit": null,
+    "version": "CASF-2016"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不新增实验；复用 PDBbind 晶体结构与文献 Kd/Ki",
+  "en": "None; reuses PDBbind crystal structures and literature Kd/Ki."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "在 PDBbind core set 上评测打分函数的打分、排序、对接与筛选四项能力",
+   "en": "Scoring, ranking, docking and screening power of protein-ligand scoring functions on the PDBbind core set."
+  },
+  "truth": {
+   "zh": "PDBbind 晶体结构加文献 Kd/Ki，跨实验室与 assay 混合；筛选负样本为假设",
+   "en": "PDBbind crystal structures and literature Kd/Ki mixed across labs and assays; screening negatives are assumed."
+  },
+  "metric_primary": {
+   "zh": "打分能力：Pearson R、RMSE",
+   "en": "Scoring power: Pearson R, RMSE"
+  },
+  "metric_secondary": [
+   {
+    "zh": "排序能力：簇内 Spearman ρ",
+    "en": "Ranking power: within-cluster Spearman ρ"
+   },
+   {
+    "zh": "对接能力：top-1 成功率（RMSD<2Å）",
+    "en": "Docking power: top-1 success (RMSD<2Å)"
+   },
+   {
+    "zh": "筛选能力：EF1%、成功率",
+    "en": "Screening power: EF1%, success rate"
+   }
+  ],
+  "version_traps": {
+   "zh": "只规定测试集，不规定训练集版本；须写明 PDBbind 版本与是否用 CleanSplit/LP-PDBBind，CASF-2013 与 2016 不可混报",
+   "en": "Only the test set is fixed; state the PDBbind version and whether CleanSplit or LP-PDBBind was used; never mix CASF-2013 and 2016."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "打分能力 Pearson R / RMSE",
+   "en": "Scoring power Pearson R / RMSE"
+  },
+  "eval_set": "CASF-2016 core set (285)",
+  "snapshot_date": {
+   "date": "2025-10-21",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "GEMS (trained on PDBbind CleanSplit)",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "打分能力 Pearson R / RMSE",
+     "en": "Scoring power Pearson R / RMSE"
+    },
+    "eval_set": "CASF-2016 core set (285)",
+    "source_type": "self",
+    "date": {
+     "date": "2025-10-21",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+    "note": {
+     "zh": "非本站模型；作者自报，用 CleanSplit 训练",
+     "en": "Not a site model; self-reported, trained on CleanSplit"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "不可比：各论文协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+     "en": "not-comparable: protocols/subsets differ, so no score is displayed in the ranking row; the per-protocol values live on the entity page."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "GenScore (CleanSplit retrain)",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "打分能力 Pearson R / RMSE",
+     "en": "Scoring power Pearson R / RMSE"
+    },
+    "eval_set": "CASF-2016 core set (285)",
+    "source_type": "third",
+    "date": {
+     "date": "2025-10-21",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+    "note": {
+     "zh": "非本站模型；去泄漏评估中用 CleanSplit 重训",
+     "en": "Not a site model; retrained on CleanSplit in a leakage assessment"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "不可比：各论文协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+     "en": "not-comparable: protocols/subsets differ, so no score is displayed in the ranking row; the per-protocol values live on the entity page."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "Pafnucy (CleanSplit retrain)",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "打分能力 Pearson R / RMSE",
+     "en": "Scoring power Pearson R / RMSE"
+    },
+    "eval_set": "CASF-2016 core set (285)",
+    "source_type": "third",
+    "date": {
+     "date": "2025-10-21",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+    "note": {
+     "zh": "非本站模型；去泄漏评估中用 CleanSplit 重训",
+     "en": "Not a site model; retrained on CleanSplit in a leakage assessment"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "不可比：各论文协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+     "en": "not-comparable: protocols/subsets differ, so no score is displayed in the ranking row; the per-protocol values live on the entity page."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "5-nearest-neighbour search baseline (no training)",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "打分能力 Pearson R / RMSE",
+     "en": "Scoring power Pearson R / RMSE"
+    },
+    "eval_set": "CASF-2016 core set (285)",
+    "source_type": "third",
+    "date": {
+     "date": "2025-10-21",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+    "note": {
+     "zh": "非模型：取最相似训练复合物均值的检索基线",
+     "en": "Not a model: retrieval baseline averaging the most similar training complexes"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "不可比：各论文协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+     "en": "not-comparable: protocols/subsets differ, so no score is displayed in the ranking row; the per-protocol values live on the entity page."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "不可比：无官方榜单，分数主要取决于训练集划分，不给头条数字。",
+   "en": "Not comparable: no official board and scores depend mainly on the training split, so no headline number."
+  },
+  "caveat": {
+   "zh": "无本站模型报 CASF-2016；无官方榜单；约 49% 测试复合物有相似训练对，分数更取决于训练划分；早期高分出自泄漏划分，未复核",
+   "en": "No site model reports CASF-2016; no official board; ~49% of test complexes have similar training pairs, so splits dominate; older high scores used leaky splits, unverified."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-planet",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/pdf/2601.07415",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "数值取自论文对照表中 v2.0 一行；论文另报 ranking 与 docking power",
+    "en": "Values are the v2.0 row of the paper's comparison table; the paper also reports ranking and docking power"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 1,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "在 PDBbind 官方站注册下载 CASF-2016 包，用官方脚本跑四项能力，无需湿实验，结论属回顾性。训练用 CleanSplit 或 LP-PDBBind，同报相似度检索基线与时间外集，写明训练集版本；新靶点泛化须换外部集或自补数据。可搭配 [[b:bench-05-posebusters|PoseBusters]]、[[b:bench-30-plinder|PLINDER]]、[[b:bench-12-dude|DUD-E]] 与 [[b:bench-20-cache|CACHE]]。",
+  "en": "Register on the PDBbind site, download the CASF-2016 package and run the four powers with official scripts; no wet lab, retrospective only. Train on CleanSplit or LP-PDBBind, add a retrieval baseline and a time-split set, state the training version. Pair with [[b:bench-05-posebusters|PoseBusters]], [[b:bench-30-plinder|PLINDER]], [[b:bench-12-dude|DUD-E]], [[b:bench-20-cache|CACHE]]."
+ },
+ "pairs_with": [
+  "bench-05-posebusters",
+  "bench-30-plinder",
+  "bench-12-dude",
+  "bench-20-cache"
+ ],
+ "caveats": [
+  {
+   "zh": "测试集与 PDBbind 训练集高度重叠：不训练的相似度检索基线即可接近早期深度模型；对接能力已饱和，筛选负样本为未实测的交叉配对",
+   "en": "Test and PDBbind training sets overlap heavily: a no-training retrieval baseline approaches older deep models; docking power is saturated and screening negatives are unmeasured cross-pairs."
+  },
+  {
+   "zh": "2025 年去泄漏研究称约 49% 的测试复合物在训练集中有相似对；去泄漏后多数模型掉分",
+   "en": "A 2025 leakage study reports similar training pairs for about 49% of test complexes; most models drop after de-leaking."
+  },
+  {
+   "zh": "排序能力只有 57 组 5 配体、筛选池仅 285 个配体，统计噪声大；无官方置信区间，不查姿态物理有效性",
+   "en": "Ranking uses only 57 five-ligand groups and screening only 285 ligands, so noise is large; no official intervals or pose-validity checks."
+  },
+  {
+   "zh": "[[m:model-boltz-2|Boltz-2]] 官方评测文档未列 CASF；本轮未检出近一年 AI 模型在其上报分",
+   "en": "[[m:model-boltz-2|Boltz-2]] official evaluation docs do not list CASF; no recent AI model report on it was found this round."
+  },
+  {
+   "zh": "PDBbind 数据已设授权门槛，具体条款未从官方页面核实",
+   "en": "PDBbind data now sits behind a licence gate whose terms were not verified on official pages."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1021/acs.jcim.8b00545",
+   "title": {
+    "zh": "CASF-2016 论文（JCIM 2019）",
+    "en": "CASF-2016 paper (JCIM 2019)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1021/ci9000053",
+   "title": {
+    "zh": "CASF-2007 论文（JCIM 2009）",
+    "en": "CASF-2007 paper (JCIM 2009)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1021/ci500080q",
+   "title": {
+    "zh": "CASF-2013 论文（JCIM 2014）",
+    "en": "CASF-2013 paper (JCIM 2014)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/nprot.2017.114",
+   "title": {
+    "zh": "PDBbind/CASF 使用协议（Nature Protocols 2018）",
+    "en": "PDBbind/CASF protocol (Nature Protocols 2018)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+   "title": {
+    "zh": "PDBbind CleanSplit 去泄漏研究（Nat Mach Intell 2025）",
+    "en": "PDBbind CleanSplit leakage study (Nat Mach Intell 2025)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2308.09639",
+   "title": {
+    "zh": "LP-PDBBind 重划分（arXiv 2308.09639）",
+    "en": "LP-PDBBind re-split (arXiv 2308.09639)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/jwohlwend/boltz/blob/main/docs/evaluation.md",
+   "title": {
+    "zh": "Boltz 官方评测说明",
+    "en": "Boltz official evaluation docs"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2411.01223",
+   "title": {
+    "zh": "PDBbind 授权相关讨论（arXiv 2411.01223）",
+    "en": "PDBbind licensing discussion (arXiv 2411.01223)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2007 (start year)",
+   "now": "2009-04-09",
+   "reason": {
+    "zh": "'2007' 是版本标签；首次发表为 2009-04-09 的 JCIM 论文（变更集 §0.7）。",
+    "en": "'2007' is the version label; the first publication is the JCIM paper online 2009-04-09 (CHANGESET §0.7)."
+   },
+   "source_url": "https://doi.org/10.1021/ci9000053",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-06-casf/",
+  "en": "/bio/benchmark/benchmarks/casf/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

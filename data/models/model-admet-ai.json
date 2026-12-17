@@ -1,0 +1,421 @@
+{
+ "id": "model-admet-ai",
+ "kind": "model",
+ "short_slug": "admet-ai",
+ "names": {
+  "display": {
+   "zh": "ADMET-AI",
+   "en": "ADMET-AI"
+  },
+  "full": null,
+  "aliases": [
+   "ADMET-AI",
+   "admet_ai"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一平台，v1/v2 为同一记录内的版本轴",
+  "en": "A single platform; v1 and v2 are version axes inside one record"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "ADMET 预测平台，一次给出 41 个端点并与已批准药物分布对比",
+  "en": "ADMET prediction platform returning 41 endpoints per molecule against approved-drug distributions"
+ },
+ "org": {
+  "names": [
+   "Stanford University (Department of Computer Science)",
+   "Greenstone Biosciences"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "斯坦福大学课题组与初创公司 Greenstone Biosciences 联合署名",
+  "en": "Joint work of a Stanford University group and the start-up Greenstone Biosciences"
+ },
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "性质预测（ADMET 多任务集成）",
+  "en": "Property prediction (multitask ADMET ensemble)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (repository licence; no separate weights terms)",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重随 GitHub 仓库及 PyPI 包发布，仓库许可 MIT；网页服务仍为 v1，与 v2 预测不同",
+   "en": "Code and weights ship in the GitHub repository and PyPI package under MIT; the web service still runs v1, so predictions differ from v2"
+  }
+ },
+ "first_release": {
+  "date": "2023-12-28",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 posted（登记机构记录）",
+   "en": "Preprint posted (registry record)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.crossref.org/works/10.1101/2023.12.28.573531",
+  "verification": "verified",
+  "note": {
+   "zh": "站上原写 2024（期刊年）",
+   "en": "The site recorded 2024, the journal year"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2023-12-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 posted",
+    "en": "Preprint posted"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1101/2023.12.28.573531",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2023-12-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1101/2023.12.28.573531",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2024-06-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊发表（登记机构记录）",
+    "en": "Journal publication (registry record)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1093/bioinformatics/btae416",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2026-02-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "v2.0.0 发布（模型全部重训）",
+    "en": "v2.0.0 release (all models retrained)"
+   },
+   "event_kind": "new-version",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/swansonk14/admet_ai/releases",
+   "verification": "verified",
+   "note": {
+    "zh": "v2.0.0 的 release notes 文本未取到，说明来自 README",
+    "en": "No release-notes text was retrieved for v2.0.0; the description comes from the README"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-02-22",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "v2.0.1 补丁（最新 tag）",
+   "en": "v2.0.1 patch (latest tag)"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/swansonk14/admet_ai/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "v2.0.0（2026-02-17）把模型全部从头重训，预测与 v1 网页服务不同；v2.0.1 修 MPS/CPU 并移除对一个数据集库的依赖。网页服务按包说明仍基于 v1",
+   "en": "v2.0.0 (2026-02-17) retrained all models from scratch so predictions differ from the v1 web service; v2.0.1 fixed MPS/CPU handling and dropped a dataset-library dependency. Per the package README the web service still runs v1"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有大版本与补丁发布",
+  "en": "Major version and patch released within 12 months"
+ },
+ "what_it_does": {
+  "zh": "对一个分子同时输出吸收、分布、代谢、排泄与毒性共 41 个端点的预测，并与已批准药物的分布作对比，面向大规模库筛选（论文称本地百万分子约数小时）。模型本身不新：底层是 [[m:model-chemprop-v2|Chemprop]] 前代的描述符增强版多任务集成，价值在工程化与覆盖面；相比 [[m:model-mole|MolE]]、[[m:model-minimol|MiniMol]] 这类预训练基础模型，它没有大规模预训练。",
+  "en": "Returns predictions for 41 absorption, distribution, metabolism, excretion and toxicity endpoints per molecule and compares them with the distribution of approved drugs, aimed at large-scale library screening (the paper reports a few hours for a million molecules locally). The model itself is not new: it is a descriptor-augmented multitask ensemble of the previous [[m:model-chemprop-v2|Chemprop]] generation, and its value is engineering and coverage; unlike pretrained foundation models such as [[m:model-mole|MolE]] and [[m:model-minimol|MiniMol]] it does no large-scale pretraining."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "一个公开治疗数据集库的 41 个 ADMET 数据集（10 回归 + 31 分类），其中 22 个构成该库的官方 ADMET 榜；每数据集训练 5 个模型做集成",
+    "en": "41 ADMET datasets (10 regression, 31 classification) from a public therapeutics dataset library, 22 of which form its official ADMET leaderboard; five models per dataset as an ensemble"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-04-tdc",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "向该库的 ADMET 分组榜提交；论文自报平均排名最好，但 2026-11-16 全量扫榜时，榜上唯一标注本模型的提交只覆盖 1 个任务且位于末位（数值约为最优的 25 倍，疑单位错误），「22 个数据集平均排名最佳」在现榜上没有对应条目",
+    "en": "Submitted to that library's ADMET group board; the paper reports the best average rank, but a full sweep on 2026-11-16 found only one submission labelled with this model, covering a single task and placed last (value about 25x the best, a suspected unit error), so \"best average rank across 22 datasets\" has no counterpart on the current board"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "大规模推理吞吐自测",
+    "en": "Own throughput measurement"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "论文报告本地批量预测百万分子的耗时，属工程指标，不是精度评测",
+    "en": "The paper reports the time to predict a million molecules locally; an engineering figure, not an accuracy evaluation"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "与已批准药物分布对比",
+    "en": "Comparison with approved-drug distributions"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "把预测值放到已批准药物的分布上给出百分位，属解释性输出",
+    "en": "Places predictions on the distribution of approved drugs as percentiles; an interpretive output"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：免费网页加开源本地推理，一次覆盖 41 个 ADMET 端点，并在公开 ADMET 分组榜上取得最好的平均排名（论文发表时的榜面）。",
+  "en": "Developers report: a free web service plus open local inference covering 41 ADMET endpoints at once, with the best average rank on the public ADMET group board as it stood at publication."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方对该平台的独立评测；现榜上也没有支持「平均排名最佳」的条目",
+  "en": "No third-party evaluation of the platform was found, and the current board holds no entry supporting the best-average-rank claim"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "作者来自斯坦福大学计算机系等院系，并联合署名帕洛阿尔托的初创公司 Greenstone Biosciences；论文利益声明称一位作者是该公司联合创始人。该公司官网与 SEC Form D 均记 2021 年成立，主营诱导多能干细胞（iPSC）与类器官，结合机器学习做药物发现与安全性预测。",
+   "en": "Authors are from Stanford University's Department of Computer Science and other units, jointly with Palo Alto start-up Greenstone Biosciences; the paper's conflict statement says one author co-founded the company. Its website and SEC Form D date it to 2021; it works on induced pluripotent stem cells (iPSC) and organoids, using machine learning for drug discovery and safety prediction."
+  },
+  "funding": {
+   "zh": "论文致谢 Knight-Hennessy 奖学金与美国国立卫生研究院（NIH）两项 R01 资助。Greenstone 由 Walden Catalyst、Mayfield 与 Prosperity7 Ventures 等风投支持（公司稿口径），另获加州再生医学研究院（CIRM）与 NIH 的非稀释资助。",
+   "en": "The paper acknowledges a Knight-Hennessy Scholarship and two US National Institutes of Health (NIH) R01 grants. Greenstone is backed by venture investors including Walden Catalyst, Mayfield and Prosperity7 Ventures (per its press releases) and has received non-dilutive grants from the California Institute for Regenerative Medicine (CIRM) and NIH."
+  },
+  "products_partnerships": {
+   "zh": "ADMET-AI 提供由 Greenstone 托管的免费网页服务与开源本地推理。Greenstone 于 2025-10-24 与 Illumina 宣布合作，结合其 iPSC 样本库与单细胞、空间基因组学技术；2026-06-19 与 Intel 宣布战略合作，用 Intel 算力扩展样本库数据处理。两项合作均未披露金额。",
+   "en": "ADMET-AI is offered as a free web service hosted by Greenstone plus open local inference. On 2025-10-24 Greenstone and Illumina announced a collaboration combining its iPSC biobank with single-cell and spatial genomics; on 2026-06-19 Greenstone and Intel announced a strategic collaboration using Intel compute to scale biobank data processing. Neither deal's value was disclosed."
+  },
+  "related_models": [
+   "model-chemprop-v2",
+   "model-minimol",
+   "model-mole"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "「平均排名最佳」是论文发表时 22 个数据集的汇总，不代表每个端点第一；现榜上找不到对应条目，引用须加时点与来源限定。",
+   "en": "\"Best average rank\" aggregates 22 datasets as of publication and does not mean first on each endpoint; no matching entry exists on the current board, so any citation needs a date and source qualifier."
+  },
+  {
+   "zh": "现榜上唯一标注该模型的提交只覆盖 1 个任务、位于末位，且数值疑有单位错误，不能当作现状位次。",
+   "en": "The only submission on the current board labelled with this model covers one task, sits last and carries a suspected unit error; it cannot be read as its present standing."
+  },
+  {
+   "zh": "它说明「调好的图神经网络集成加描述符」在 ADMET 上仍很强，预训练基础模型的优势并不稳定。",
+   "en": "It shows a well-tuned graph-network ensemble with descriptors remains strong on ADMET, so pretrained foundation models do not hold a stable edge."
+  },
+  {
+   "zh": "v2.0.0 起模型全部重训，网页服务仍为 v1，两处预测不同，比较时要写明版本。",
+   "en": "From v2.0.0 all models were retrained while the web service still runs v1, so the two give different predictions and comparisons must state the version."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "论文的榜单位次与 2026-11-16 的现榜不一致，站上原陈述已订正。",
+   "en": "The paper's board standing does not match the board as of 2026-11-16; the published statement is corrected."
+  },
+  {
+   "zh": "公开 ADMET 榜为公开测试集，过拟合与提交口径差异需留意。",
+   "en": "The public ADMET board uses public test sets, so overfitting and differing submission protocols matter."
+  },
+  {
+   "zh": "无湿实验、无私有数据，全部训练数据来自公开库。",
+   "en": "No wet lab and no private data; all training data is public."
+  },
+  {
+   "zh": "v2.0.0 的 release notes 文本未取到，版本说明来自包文档。",
+   "en": "No release-notes text was retrieved for v2.0.0; the version description comes from the package documentation."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/",
+   "title": {
+    "zh": "期刊全文（公开库）",
+    "en": "Journal full text (public archive)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1093/bioinformatics/btae416",
+   "title": {
+    "zh": "期刊论文 2024",
+    "en": "Journal paper 2024"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/swansonk14/admet_ai/releases",
+   "title": {
+    "zh": "版本发布列表",
+    "en": "Release list"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/admet-ai",
+   "title": {
+    "zh": "包登记页",
+    "en": "Package registry page"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+   "title": {
+    "zh": "公开 ADMET 分组榜总览（2026-11-16 查）",
+    "en": "Public ADMET group board overview (checked 2026-11-16)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "benchmarks_reported",
+   "was": "在 22 个数据集上平均排名最佳",
+   "now": "该说法只属论文发表时；现榜上唯一标注本模型的提交只在 1 个任务且位于末位（疑单位错误），无对应条目",
+   "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "first_release",
+   "was": "2024",
+   "now": "2023-12-28（预印本 posted）",
+   "source_url": "https://api.crossref.org/works/10.1101/2023.12.28.573531",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": "2026-02-17（v2.0.0）",
+   "now": "2026-02-22（v2.0.1，最新 tag），并补记 v2 全量重训",
+   "source_url": "https://github.com/swansonk14/admet_ai/releases",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://academic.oup.com/bioinformatics/article/40/7/btae416/7698030",
+   "date_found": "2026-12-09"
+  },
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "许可证文本未取到，代码与权重许可均为空",
+    "en": "Licence text not retrieved; code and weights licences were blank"
+   },
+   "now": {
+    "zh": "代码与权重按仓库许可 MIT 记录",
+    "en": "Code and weights recorded under the repository MIT licence"
+   },
+   "source_url": "https://github.com/swansonk14/admet_ai/blob/main/LICENSE.txt",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.code_release",
+  "open_status.code_license",
+  "background.funding"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-admet-ai/",
+  "en": "/bio/benchmark/models/admet-ai/"
+ },
+ "names_full_null_reason": {
+  "zh": "名称本身即缩写组合，论文未给展开全名",
+  "en": "The name is itself an acronym compound; the paper gives no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

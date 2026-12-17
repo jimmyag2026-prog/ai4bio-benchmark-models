@@ -1,0 +1,455 @@
+{
+ "id": "model-stella",
+ "kind": "model",
+ "short_slug": "stella",
+ "names": {
+  "display": {
+   "zh": "STELLA",
+   "en": "STELLA"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文与仓库只用 STELLA 这一名称，未给展开",
+   "en": "Papers and repository use only the name STELLA and give no expansion"
+  },
+  "aliases": [
+   "STELLA",
+   "stella-agent"
+  ],
+  "ambiguous_aliases": [
+   "STELLA-RSI",
+   "Stella"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "作者主页版论文改题名（Self-Evolving LLM Agent 到 Biomedical World Model）与仓库多个版本号是同一系统；STELLA-RSI 是其训练管线与发布的权重",
+  "en": "The retitling of the author-hosted version (Self-Evolving LLM Agent to Biomedical World Model) and the several repository version numbers are one system; STELLA-RSI is its training pipeline and released weights"
+ },
+ "domain": "text-agents",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "围绕经验模板与可扩充工具库自我演进的生物医学多智能体系统",
+  "en": "Self-evolving biomedical multi-agent system built around experience templates and a growing tool library"
+ },
+ "org": {
+  "names": [
+   "Princeton University",
+   "Stanford University",
+   "University of Michigan",
+   "The First Affiliated Hospital of the University of Science and Technology of China",
+   "University of California, Los Angeles",
+   "Shanghai Jiao Tong University",
+   "Nanjing University",
+   "Tianjin University of Science and Technology",
+   "Peking University",
+   "The University of Hong Kong",
+   "Microcyto (Beijing)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "以大学与医院为主；署名单位 Microcyto（北京）很可能是北京合成生物企业微元合成（MicroCyto），法定名称未经一手来源确认",
+  "en": "Mostly universities and hospitals; the listed affiliation Microcyto (Beijing) is very likely the Beijing synthetic-biology company known as MicroCyto, but its legal name is not confirmed by a first-hand source"
+ },
+ "country": [
+  "US",
+  "CN",
+  "HK"
+ ],
+ "model_class": {
+  "zh": "自进化多智能体系统",
+  "en": "Self-evolving multi-agent system"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Apache-2.0 (STELLA-RSI-27b model card and LICENSE; fine-tuned from Qwen/Qwen3.8-27B)",
+  "code_license": "Apache-2.0 (LICENSE, confirmed by the GitHub API and PyPI)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0；智能体本身调用外部大模型，只有 STELLA-RSI-27b 是自发布权重（Apache-2.0）",
+   "en": "Code is Apache-2.0; the agent calls external LLMs, and only STELLA-RSI-27b is released weights of its own (Apache-2.0)"
+  }
+ },
+ "first_release": {
+  "date": "2025-07-01",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv v1",
+   "en": "arXiv v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": "2025-07-01T20:52:01Z",
+  "source_url": "https://arxiv.org/abs/2507.02004",
+  "verification": "verified",
+  "note": {
+   "zh": "bioRxiv v1 为 2025-07-05；v2 为 2026-01-25（版本记录登记的题名未变）；作者主页版论文题名改为 Towards a Biomedical World Model with Self-Evolving Multimodal Agents",
+   "en": "bioRxiv v1 is 2025-07-05; v2 is 2026-01-25 (the version record keeps the original title); the author-hosted version is retitled Towards a Biomedical World Model with Self-Evolving Multimodal Agents"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-07-01",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": "2025-07-01T20:52:01Z",
+   "source_url": "https://arxiv.org/abs/2507.02004",
+   "verification": "verified",
+   "note": {
+    "zh": "bioRxiv v1 为 2025-07-05；v2 为 2026-01-25（版本记录登记的题名未变）；作者主页版论文题名改为 Towards a Biomedical World Model with Self-Evolving Multimodal Agents",
+    "en": "bioRxiv v1 is 2025-07-05; v2 is 2026-01-25 (the version record keeps the original title); the author-hosted version is retitled Towards a Biomedical World Model with Self-Evolving Multimodal Agents"
+   }
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-02-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 首个发布 v1.0.0",
+    "en": "First GitHub release v1.0.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2026-02-14T19:02:13Z",
+   "source_url": "https://github.com/zaixizhang/STELLA/releases",
+   "verification": "verified",
+   "note": {
+    "zh": "仓库 2025-07-04 创建，不作依据",
+    "en": "The repository was created on 2025-07-04, which is not used"
+   }
+  },
+  "weights_release": {
+   "date": "2026-11-13",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Hugging Face 上 STELLA-RSI-27b 权重创建日，仓库同日加入对应训练管线",
+    "en": "Creation date of the STELLA-RSI-27b weights on Hugging Face; the repository added the training pipeline the same day"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": "2026-11-13T12:54:49Z",
+   "source_url": "https://huggingface.co/Zaixi/STELLA-RSI-27b",
+   "verification": "partial",
+   "note": {
+    "zh": "HF 仓库创建日，不是公告日；GitHub 提交至 2026-11-14",
+    "en": "HF repository creation date, not an announcement date; GitHub commits run to 2026-11-14"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-11-13",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Hugging Face 上 STELLA-RSI-27b 权重创建日，仓库同日加入对应训练管线",
+   "en": "Creation date of the STELLA-RSI-27b weights on Hugging Face; the repository added the training pipeline the same day"
+  },
+  "event_kind": "new-weights",
+  "timestamp_utc": "2026-11-13T12:54:49Z",
+  "source_url": "https://huggingface.co/Zaixi/STELLA-RSI-27b",
+  "verification": "partial",
+  "description": {
+   "zh": "发布 STELLA-RSI-27b 权重与 SFT 加 GRPO 的参数级自进化训练管线；仓库提交到 2026-11-14",
+   "en": "Released the STELLA-RSI-27b weights and an SFT plus GRPO parameter-level self-evolution pipeline; repository commits run to 2026-11-14"
+  },
+  "note": {
+   "zh": "HF 仓库创建日，不是公告日；GitHub 提交至 2026-11-14",
+   "en": "HF repository creation date, not an announcement date; GitHub commits run to 2026-11-14"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-11 仍发布新权重与管线",
+  "en": "New weights and pipeline were still released in 2026-11"
+ },
+ "what_it_does": {
+  "zh": "由管理、开发、评审与工具创建四类智能体组成：把成功的推理流程存成可检索的模板，并不断扩充“工具海”（60 多个预置与自动创建的文献、数据库与分析工具）。可经网页界面或代码调用；新版称加入多模态与实验自动化接口，并提供用已验证轨迹后训练开源模型的管线。",
+  "en": "Four kinds of agents (manager, developer, critic and tool creation): successful reasoning workflows are stored as retrievable templates and a Tool Ocean of 60+ predefined and self-created literature, database and analysis tools keeps growing. It runs through a web interface or code; newer versions add multimodal and lab-automation interfaces and a pipeline that post-trains an open model on verified trajectories."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "智能体编排外部大模型；STELLA-RSI 的底座与后训练数据细节未披露",
+    "en": "The agent orchestrates external LLMs; details of the STELLA-RSI base and post-training data are not disclosed"
+   },
+   "source_url": "https://github.com/zaixizhang/STELLA"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "README 称 STELLA-RSI 用 STELLA 用户交互轨迹后训练，来源与授权未说明",
+    "en": "The README says STELLA-RSI is post-trained on STELLA user-interaction trajectories; their source and terms are not stated"
+   },
+   "source_url": "https://github.com/zaixizhang/STELLA"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://zaixizhang.github.io/ZaixiZhang_files/STELLA_latest.pdf"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "论文报告了细胞实验、酶活测定与机器人操作的验证",
+    "en": "The paper reports cell-based, enzyme-activity and robotic-operation validations"
+   },
+   "source_url": "https://zaixizhang.github.io/ZaixiZhang_files/STELLA_latest.pdf"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "LAB-Bench DBQA 与 LitQA（12.5% 抽样）",
+    "en": "LAB-Bench DBQA and LitQA (12.5% sample)"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "最新版约 61% 与 65%，v1 约 54% 与 63%；三次均值，非整份公开题，未登记配对",
+    "en": "Latest version about 61% and 65%, v1 about 54% and 63%; three-run mean on a sample, not the full public set, no pairing registered"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "HLE 生物医学子集",
+    "en": "HLE biomedicine subset"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "最新版 50 题子集上准确率 32%，高于所比较的大模型与 Biomni",
+    "en": "Latest version: 32% accuracy on a 50-question subset, above the compared LLMs and Biomni"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "工具创建基准（论文自建）",
+    "en": "Tool Creation Benchmark (built in the paper)"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "47 个任务：STELLA 4.01/5、完成率 100%，Biomni 3.33/5；仓库 README 写 117 个任务",
+    "en": "47 tasks: STELLA 4.01/5 with 100% completion versus 3.33/5 for Biomni; the repository README says 117 tasks"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "BioML-Bench 24 个任务（第三方重跑）",
+    "en": "BioML-Bench, 24 tasks (third-party re-run)"
+   },
+   "category": "third-party-evaluation",
+   "detail": {
+    "zh": "20 个任务按统一算力重跑、4 个影像任务引用已发表结果，24 个任务平均榜单百分位 34.57（SE 7.86），Biomni 60.87；该基准已停更，未登记配对",
+    "en": "Mean leaderboard percentile 34.57 (SE 7.86) over 24 tasks, 20 re-run under matched compute and 4 imaging tasks quoted from published results versus 60.87 for Biomni; the benchmark is frozen, no pairing registered"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在自建工具创建基准上得分 4.01/5、完成率 100%，高于所比较的通用大模型与 Biomni。",
+  "en": "Developers report: 4.01/5 with 100% completion on their own Tool Creation Benchmark, above the compared general LLMs and Biomni."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "AutoScientists 论文在统一算力下对 STELLA 重跑了 BioML-Bench 的 20 个任务，另 4 个影像任务引用已发表结果：24 个任务合计平均榜单百分位 34.57，Biomni 为 60.87。",
+  "en": "The AutoScientists paper re-ran STELLA under matched compute on 20 BioML-Bench tasks and quoted published results for the 4 imaging tasks: mean leaderboard percentile 34.57 over all 24 tasks, against 60.87 for Biomni."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "普林斯顿大学与斯坦福大学领衔（arXiv v1 与作者主页版论文），署名单位另含密歇根大学、中国科学技术大学附属第一医院、加州大学洛杉矶分校、上海交通大学、北京大学、香港大学等。署名单位随版本变化：arXiv v1 只署这两所大学，在线版页面上较新的作者表另列浙江大学、香港科技大学等单位。",
+   "en": "Led from Princeton University and Stanford University (arXiv v1 and the author-hosted version), with affiliations also including the University of Michigan, the First Affiliated Hospital of USTC, UCLA, Shanghai Jiao Tong University, Peking University and the University of Hong Kong. Affiliations change between versions: arXiv v1 lists only these two universities, and a newer author list on the online page adds Zhejiang University, the Hong Kong University of Science and Technology and others."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "已读的论文版本与 README 未见资助致谢",
+   "en": "No funding acknowledgement was found in the paper version and README read"
+  },
+  "products_partnerships": {
+   "zh": "在线版 stella-agent.app（页面称由 BioClaw 提供、基于 STELLA）；PyPI 包 stella-agent；README 另列基于 STELLA 的 LabOS 项目。",
+   "en": "An online version at stella-agent.app (the page says it is powered by BioClaw and built on STELLA), the PyPI package stella-agent, and the README lists the LabOS project built on STELLA."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-biomni"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "LAB-Bench 成绩来自 12.5% 抽样的 DBQA 与 LitQA 子集，按官方多选与可弃答口径，不是整份公开题，所以未登记配对。",
+   "en": "The LAB-Bench scores come from a 12.5% sample of DBQA and LitQA under the official multiple-choice, abstention-allowed format, not the full public set, so no pairing is registered."
+  },
+  {
+   "zh": "最新版与 v1 的数字不同（LAB-Bench 54%/63% 到 61%/65%），引用须写明版本。",
+   "en": "The latest version and v1 differ (LAB-Bench 54%/63% versus 61%/65%), so cite numbers with the version."
+  },
+  {
+   "zh": "工具创建基准由论文作者自建，论文写 47 个任务，仓库 README 写 117 个任务。",
+   "en": "The Tool Creation Benchmark is the authors' own; the paper says 47 tasks and the repository README says 117."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "版本号不一致：README 写 2.0.0，pyproject 与 PyPI 为 0.1.0，GitHub Release 为 v1.0.0。",
+   "en": "Version numbers disagree: the README says 2.0.0, pyproject and PyPI say 0.1.0, and the GitHub Release is v1.0.0."
+  },
+  {
+   "zh": "首发取 arXiv v1；bioRxiv v2（2026-01-25）的版本记录题名未变，arXiv 页仍停在 v1；作者主页版论文题名改为 Towards a Biomedical World Model with Self-Evolving Multimodal Agents，在线版页面又用 A Self-Evolving Agentic System for Biomedical Discovery。",
+   "en": "First release uses arXiv v1; the bioRxiv v2 record (2026-01-25) keeps the original title and the arXiv page stays at v1; the author-hosted version is titled Towards a Biomedical World Model with Self-Evolving Multimodal Agents, and the online page uses A Self-Evolving Agentic System for Biomedical Discovery."
+  },
+  {
+   "zh": "智能体默认经 OpenRouter 调外部大模型（论文用 Claude 4 Sonnet 与 Gemini 2.5 Pro），其条款另计。",
+   "en": "The agent calls external LLMs through OpenRouter by default (the paper uses Claude 4 Sonnet and Gemini 2.5 Pro), and their terms apply separately."
+  },
+  {
+   "zh": "最新版数字读自作者主页托管的 PDF，与 bioRxiv v2 的对应关系未核；bioRxiv 页面本轮只用了版本记录接口。",
+   "en": "Latest-version numbers were read from a PDF hosted on an author page, whose match to bioRxiv v2 is unchecked; only the bioRxiv version-record API was used, not the page."
+  },
+  {
+   "zh": "在线版的运营方与计费页面未写明；Microcyto 的法定名称未经一手来源确认（依据为论文所列单位与邮箱域名，以及融资报道将同一团队的 PoseX 列为该公司成果；公司官网未能打开），资助致谢未见。",
+   "en": "The operator and pricing of the online version are not stated; Microcyto's legal name is not confirmed by a first-hand source (the basis is the affiliation and email domain in the paper, and a funding report that lists the same team's PoseX as the company's work; the company website could not be opened), and no funding acknowledgement was found."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2507.02004",
+   "title": {
+    "zh": "STELLA 论文（arXiv 摘要页，v1 日期）",
+    "en": "STELLA paper (arXiv abstract page, v1 date)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2507.02004v1",
+   "title": {
+    "zh": "STELLA 论文 v1 全文",
+    "en": "STELLA paper v1 full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.07.01.662467",
+   "title": {
+    "zh": "bioRxiv 版本记录（API，v1 与 v2 日期）",
+    "en": "bioRxiv version record (API, v1 and v2 dates)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://zaixizhang.github.io/ZaixiZhang_files/STELLA_latest.pdf",
+   "title": {
+    "zh": "STELLA 最新版论文 PDF（作者主页托管）",
+    "en": "Latest STELLA paper PDF (hosted on an author page)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/zaixizhang/STELLA",
+   "title": {
+    "zh": "官方仓库（README、Apache-2.0、提交记录）",
+    "en": "Official repository (README, Apache-2.0, commit history)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/zaixizhang/STELLA/releases",
+   "title": {
+    "zh": "官方仓库发布页（v1.0.0）",
+    "en": "Official repository releases (v1.0.0)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/stella-agent/",
+   "title": {
+    "zh": "PyPI 包 stella-agent 0.1.0",
+    "en": "PyPI package stella-agent 0.1.0"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/Zaixi/STELLA-RSI-27b",
+   "title": {
+    "zh": "Hugging Face：STELLA-RSI-27b 权重（Apache-2.0）",
+    "en": "Hugging Face: STELLA-RSI-27b weights (Apache-2.0)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://stella-agent.app/",
+   "title": {
+    "zh": "在线版页面",
+    "en": "Online version page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2605.28655",
+   "title": {
+    "zh": "AutoScientists 论文（表 S9：第三方重跑 STELLA）",
+    "en": "AutoScientists paper (Table S9: third-party re-run of STELLA)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "independent_evidence.zh",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "更正两处：AutoScientists 的 34.57 中只有 20 个任务是统一算力重跑、4 个影像任务引用已发表结果；bioRxiv v2 版本记录题名未变，新题名只见于作者主页版论文。",
+    "en": "Two corrections: of the AutoScientists figure of 34.57, only 20 tasks were re-run under matched compute and 4 imaging tasks quote published results; the bioRxiv v2 record keeps the original title, and the new title appears only in the author-hosted version."
+   },
+   "source_url": "https://arxiv.org/pdf/2605.28655",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "background.funding (no acknowledgement found)",
+  "wetlab_validation (reported in the paper; not transcribed in this round)",
+  "latest_update (HF creation date used as the weights date)",
+  "org_type_note (legal name of Microcyto not confirmed by a first-hand source)",
+  "other_evaluations[0..2] (latest-version numbers from an author-hosted PDF)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-stella/",
+  "en": "/bio/benchmark/models/stella/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

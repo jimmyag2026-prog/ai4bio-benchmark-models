@@ -1,0 +1,457 @@
+{
+ "id": "bench-44-fsmol",
+ "kind": "benchmark",
+ "nn": "44",
+ "short_slug": "fsmol",
+ "names": {
+  "display": {
+   "zh": "FS-Mol",
+   "en": "FS-Mol"
+  },
+  "full": {
+   "zh": "FS-Mol：少样本分子活性预测基准",
+   "en": "FS-Mol: a few-shot molecular activity prediction benchmark"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "FS-Mol",
+   "fsmol-0.1"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只有一个数据版本 fsmol-0.1，仓库与论文是同一条目的里程碑，非家族。",
+  "en": "Only one data version, fsmol-0.1; the repository and the paper are milestones of one entry, not a family."
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "inclusion": "supplementary",
+ "type": "B",
+ "type_note": {
+  "zh": "固定任务划分加评测协议",
+  "en": "Fixed task split plus an evaluation protocol"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L3",
+  "range": null,
+  "qualifier": {
+   "zh": "按靶点 assay 划分的跨 assay 迁移，无盲测",
+   "en": "Cross-assay transfer split by target assay, with no blind test"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Microsoft Research",
+   "Novartis"
+  ],
+  "org_type": "mixed"
+ },
+ "one_liner": {
+  "zh": "在全新 assay 上只给 16–256 个标签，预测其余分子活性；填补少样本适配场景。",
+  "en": "With only 16-256 labels on a brand-new assay, predict the rest; it fills the few-shot adaptation gap."
+ },
+ "first_release": {
+  "date": "2021-12",
+  "precision": "month",
+  "year_hint": null,
+  "basis": {
+   "zh": "NeurIPS 2021 Datasets and Benchmarks 论文，2021-12（月级；未找到 arXiv 版本）。仓库首个提交 2021-08-13 仅作注。",
+   "en": "NeurIPS 2021 Datasets and Benchmarks paper, 2021-12 (month precision; no arXiv version found). The 2021-08-13 first repository commit is a note only."
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/8d3bba7425e7c98c50f52ca1b52d3735-Paper-round2.pdf",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2021-08",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库首个提交 2021-08-13（含数据与代码），按口径不作首发，仅记为更早的公开痕迹",
+    "en": "First repository commit 2021-08-13 with data and code; by policy not a first release, recorded only as earlier public evidence"
+   },
+   "event_kind": "first-public-evidence",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/microsoft/FS-Mol",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2021-12",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "NeurIPS 2021 Datasets and Benchmarks 论文集",
+    "en": "NeurIPS 2021 Datasets and Benchmarks proceedings"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/8d3bba7425e7c98c50f52ca1b52d3735-Paper-round2.pdf",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-10-21",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "仓库归档状态（归档日取自既有记录，接口受限未复核）",
+   "en": "Repository archive status (the archive date comes from an existing record; the API was rate-limited and it was not re-verified)"
+  },
+  "event_kind": "repository-archived",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/microsoft/FS-Mol",
+  "verification": "partial",
+  "note": {
+   "zh": "归档日未独立复核。",
+   "en": "The archive date was not independently re-verified."
+  },
+  "description": {
+   "zh": "仓库归档为只读；最后一次代码提交 2021-12-08（类型标注修复），此后仅维护。",
+   "en": "Repository archived read-only; last code commit 2021-12-08 (a typing fix), maintenance only since."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "维护方未公告后续版本，仓库已归档。",
+  "en": "The maintainers have announced no further version and the repository is archived."
+ },
+ "status": "frozen",
+ "status_note": {
+  "zh": "已归档：仓库只读；方法论文仍在引用",
+  "en": "Archived: repository read-only; still cited by method papers"
+ },
+ "scale": {
+  "summary": {
+   "zh": "5,120 个 assay、233,786 个化合物、489,133 次测量；训练 4,938、验证 40、测试 157 个任务。",
+   "en": "5,120 assays, 233,786 compounds, 489,133 measurements; 4,938 training, 40 validation and 157 test tasks."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "assay 数",
+     "en": "Assays"
+    },
+    "value": "5,120",
+    "unit": null,
+    "version": "fsmol-0.1"
+   },
+   {
+    "label": {
+     "zh": "化合物数",
+     "en": "Compounds"
+    },
+    "value": "233,786",
+    "unit": null,
+    "version": "fsmol-0.1"
+   },
+   {
+    "label": {
+     "zh": "测量次数",
+     "en": "Measurements"
+    },
+    "value": "489,133",
+    "unit": null,
+    "version": "fsmol-0.1"
+   },
+   {
+    "label": {
+     "zh": "训练 / 验证 / 测试任务",
+     "en": "Training / validation / test tasks"
+    },
+    "value": "4,938 / 40 / 157",
+    "unit": null,
+    "version": "fsmol-0.1"
+   },
+   {
+    "label": {
+     "zh": "测试任务中的激酶任务",
+     "en": "Kinase tasks among the test tasks"
+    },
+    "value": "125",
+    "unit": null,
+    "version": "fsmol-0.1"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不新增实验数据；取自 ChEMBL27，官方未发布后续版本。",
+  "en": "No new experimental data; built from ChEMBL27, with no later release by the maintainers."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "先在训练任务上预训练，再用新 assay 的 16–256 个标签分子预测查询集活性。",
+   "en": "Pre-train on training tasks, then use 16-256 labelled molecules from a new assay to predict the query set's activity."
+  },
+  "truth": {
+   "zh": "ChEMBL27 中各 assay 的活性测量，按该 assay 中位数二值化。",
+   "en": "Activity measurements per assay in ChEMBL27, binarized at that assay's median."
+  },
+  "metric_primary": {
+   "zh": "ΔAUPRC（查询集 AUPRC 减阳性比例）",
+   "en": "Delta AUPRC: query AUPRC minus the positive rate"
+  },
+  "metric_secondary": [
+   {
+    "zh": "平均秩",
+    "en": "Mean rank"
+   },
+   {
+    "zh": "按靶点类别分层的分数",
+    "en": "Scores stratified by target class"
+   }
+  ],
+  "version_traps": {
+   "zh": "须写明支持集大小、是否加 ECFP 或理化特征、合格任务数，以及额外预训练数据。",
+   "en": "State the support-set size, whether ECFP or physicochemical features were added, how many tasks qualified, and any extra pre-training data."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "ΔAUPRC（支持集 16–256）",
+   "en": "Delta AUPRC (support set 16-256)"
+  },
+  "eval_set": "157 test tasks (fsmol-0.1, ChEMBL27)",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "PN (prototypical network)",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "ΔAUPRC（支持集 16–256）",
+     "en": "Delta AUPRC (support set 16-256)"
+    },
+    "eval_set": "157 test tasks (fsmol-0.1, ChEMBL27)",
+    "source_type": "self",
+    "date": {
+     "date": "2021",
+     "precision": "year",
+     "year_hint": null,
+     "basis": {
+      "zh": "论文发表年（论文集未给具体日）",
+      "en": "Publication year of the paper (the proceedings give no day)"
+     },
+     "event_kind": "results-published",
+     "timestamp_utc": null,
+     "source_url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/8d3bba7425e7c98c50f52ca1b52d3735-Paper-round2.pdf",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/8d3bba7425e7c98c50f52ca1b52d3735-Paper-round2.pdf",
+    "note": {
+     "zh": "非本站模型；原论文基线表中最好的基线，支持集 16。",
+     "en": "Not a site model; the best baseline in the original paper's table at support size 16."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "不可比：协议与子集不同，排名行不显示分数；逐协议数值只留在实体页。",
+     "en": "Not comparable: protocols and subsets differ, so no score is shown in the ranking row; per-protocol values stay on the entity page."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "不可比：各来源的支持集与特征不同，不给头条数字，按 caveat 文字显示。",
+   "en": "Not comparable: support sizes and features differ across sources, so no headline number is given and the caveat text is shown instead."
+  },
+  "caveat": {
+   "zh": "无实时榜单，仓库已归档；后续方法论文在不同支持集与特征下自报，互不可比；无本站模型报告本基准。",
+   "en": "No live leaderboard and the repository is archived; later method papers self-report under different support sizes and features, which are not comparable; no site model reports this benchmark."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 0,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从官方仓库取数据与评测代码，用官方评测脚本在 157 个测试任务上运行，40 个验证任务用于调参。ΔAUPRC 按支持集大小 16 至 256 分列，并同时给随机森林基线；不同支持集下合格任务数不同，须写明任务覆盖。使用额外预训练数据须声明与测试 assay 的潜在重叠。更强的泛化主张需按靶点家族或化学骨架严格切分。",
+  "en": "Take the data and evaluation code from the official repository, run the official evaluation on the 157 test tasks and tune on the 40 validation tasks. Report delta AUPRC separately for support sizes 16 to 256 and include a random-forest baseline; the number of qualifying tasks varies with support size, so state task coverage. Declare any extra pre-training data and its possible overlap with the test assays. Stronger generalization claims need strict target-family or scaffold splits."
+ },
+ "pairs_with": [
+  "bench-03-moleculenet",
+  "bench-04-tdc",
+  "bench-27-polaris"
+ ],
+ "caveats": [
+  {
+   "zh": "测试任务仅酶靶点，157 个中 125 个是激酶，其他类别只有 1–20 个任务。",
+   "en": "Test tasks are enzyme targets only: 125 of 157 are kinases, with 1-20 tasks per other class."
+  },
+  {
+   "zh": "按靶点划分，但蛋白家族与化学系列未全面断开，更近邻域插值而非真正分布外。",
+   "en": "Split by target, yet protein families and chemical series are not fully separated, so it is closer to neighbourhood interpolation than true out-of-distribution."
+  },
+  {
+   "zh": "标签按 assay 中位数二值化且活性比例限定在 0.30–0.70，不代表真实筛选的稀有阳性。",
+   "en": "Labels are median-binarized and the positive rate is constrained to 0.30-0.70, unlike the rare positives of real screening."
+  },
+  {
+   "zh": "各论文使用的支持集大小与特征不同，数值常不可直接比较。",
+   "en": "Papers use different support-set sizes and features, so numbers are often not directly comparable."
+  },
+  {
+   "zh": "官方仓库已归档只读，数据不随 ChEMBL 新版更新。",
+   "en": "The official repository is archived read-only and the data do not follow newer ChEMBL releases."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/8d3bba7425e7c98c50f52ca1b52d3735-Paper-round2.pdf",
+   "title": {
+    "zh": "FS-Mol 论文（NeurIPS 2021 Datasets and Benchmarks）",
+    "en": "FS-Mol paper (NeurIPS 2021 Datasets and Benchmarks)"
+   },
+   "kind": "paper",
+   "date": {
+    "date": "2021-12",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+     "zh": "论文集",
+     "en": "Proceedings"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": null,
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://github.com/microsoft/FS-Mol",
+   "title": {
+    "zh": "官方仓库（已归档只读）",
+    "en": "Official repository (archived read-only)"
+   },
+   "kind": "repository",
+   "date": {
+    "date": "2026-10-21",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "归档日（未独立复核）",
+     "en": "Archive date (not independently re-verified)"
+    },
+    "event_kind": "repository-archived",
+    "timestamp_utc": null,
+    "source_url": null,
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12076497/",
+   "title": {
+    "zh": "少样本方法论文（期刊版，2025）",
+    "en": "Few-shot method paper (journal version, 2025)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2502.12453",
+   "title": {
+    "zh": "同时在本基准与分子性质集上报告的方法论文",
+    "en": "Method paper reporting on this benchmark and on molecular property sets"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2021-08-13",
+   "now": "2021-12",
+   "reason": {
+    "zh": "2021-08-13 是仓库首个提交，按口径不得作首发证据；可证的公开里程碑是 NeurIPS 2021 Datasets and Benchmarks 论文（月级）。",
+    "en": "2021-08-13 is the repository's initial commit, which the policy excludes as first-release evidence; the sourced public milestone is the NeurIPS 2021 Datasets and Benchmarks paper, at month precision."
+   },
+   "source_url": "https://github.com/microsoft/FS-Mol",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "first_release_basis",
+   "was": "GitHub repo microsoft/FS-Mol initial commit (data + code); NeurIPS 2021 D&B paper Dec 2021; no arXiv version found",
+   "now": "NeurIPS 2021 Datasets & Benchmarks paper, 2021-12 (month precision; no arXiv version found). Repo initial commit 2021-08-13 kept as a note only.",
+   "reason": {
+    "zh": "依据与口径对齐，仓库首个提交降为注。",
+    "en": "Basis aligned with the policy; the first repository commit is demoted to a note."
+   },
+   "source_url": "https://github.com/microsoft/FS-Mol",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "ranking",
+   "was": "baseline delta AUPRC values shown as a ranking",
+   "now": "status not-comparable: no score or rank is displayed in the ranking row",
+   "reason": {
+    "zh": "按排名文件的显示规则，不可比条目不给分数与名次。",
+    "en": "Under the ranking file's display rules, not-comparable entries carry no score and no rank."
+   },
+   "source_url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/8d3bba7425e7c98c50f52ca1b52d3735-Paper-round2.pdf",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "release_milestones.first_public_evidence",
+  "ranking.entries[0]"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-44-fsmol/",
+  "en": "/bio/benchmark/benchmarks/fsmol/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

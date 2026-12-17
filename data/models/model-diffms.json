@@ -1,0 +1,388 @@
+{
+ "id": "model-diffms",
+ "kind": "model",
+ "short_slug": "diffms",
+ "names": {
+  "display": {
+   "zh": "DiffMS",
+   "en": "DiffMS"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "名称取自论文标题 DiffMS: Diffusion Generation of Molecules Conditioned on Mass Spectra，未另给缩写展开",
+   "en": "The name comes from the paper title DiffMS: Diffusion Generation of Molecules Conditioned on Mass Spectra; no letter-by-letter expansion is given"
+  },
+  "aliases": [
+   "DiffMS"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "端到端检查点与仅解码器检查点同属一个模型；MIST 编码器是另一个模型",
+  "en": "The end-to-end and decoder-only checkpoints belong to one model; the MIST encoder is a separate model"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "以化学式为约束、由串联质谱生成候选分子结构的离散图扩散编码器-解码器",
+  "en": "Formula-constrained encoder-decoder that generates candidate molecular structures from tandem mass spectra with discrete graph diffusion"
+ },
+ "org": {
+  "names": [
+   "Massachusetts Institute of Technology",
+   "Texas A&M University"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "质谱条件的图扩散分子生成",
+  "en": "Spectrum-conditioned graph-diffusion molecule generator"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (Zenodo record metadata)",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT；端到端与解码器检查点在 Zenodo（标 MIT），2026-10 更新为 v3",
+   "en": "Code is MIT; end-to-end and decoder checkpoints are on Zenodo (tagged MIT) and were updated to v3 in 2026-10"
+  }
+ },
+ "first_release": {
+  "date": "2025-02-13",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv v1",
+   "en": "arXiv v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": "2025-02-13T18:29:48Z",
+  "source_url": "https://arxiv.org/abs/2502.09571",
+  "verification": "verified",
+  "note": {
+   "zh": "取自 arXiv 接口 v1 提交时间；仓库同日创建不作依据",
+   "en": "From the arXiv API v1 submission time; the repository created the same day is not used"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-02-13",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": "2025-02-13T18:29:48Z",
+   "source_url": "https://arxiv.org/abs/2502.09571",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-10-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "PMLR 第 267 卷（ICML 2025 论文集）发布日",
+    "en": "Publication date of PMLR volume 267 (ICML 2025 proceedings)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://proceedings.mlr.press/v267/bohde25a.html",
+   "verification": "verified",
+   "note": {
+    "zh": "会期为 2025-07-13 至 19",
+    "en": "The conference ran 13-19 July 2025"
+   }
+  },
+  "code_release": null,
+  "weights_release": {
+   "date": "2025-04-02",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Zenodo 记录（含检查点的版本）创建日",
+    "en": "Creation date of the Zenodo record version that holds the checkpoints"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": "2025-04-02T02:03:27Z",
+   "source_url": "https://zenodo.org/records/15122968",
+   "verification": "verified",
+   "note": {
+    "zh": "记录的“出版日期”字段写 2025-02-13，以创建时间为准",
+    "en": "The record's publication-date field reads 2025-02-13; the creation time is used"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-10-21",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Zenodo v3 检查点与预处理数据发布",
+   "en": "Zenodo v3 checkpoints and preprocessed data released"
+  },
+  "event_kind": "new-weights",
+  "timestamp_utc": "2026-10-21T18:55:53Z",
+  "source_url": "https://zenodo.org/records/23542112",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "Zenodo v3 检查点与数据发布；仓库同日改下载链接并加入 MIST EMA 检查点支持",
+   "en": "Zenodo v3 checkpoints and data released; the repository switched its download links and added MIST EMA checkpoint support the same day"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-10 发布 Zenodo v3 检查点并更新仓库",
+  "en": "Zenodo v3 checkpoints released and the repository updated in 2026-10"
+ },
+ "what_it_does": {
+  "zh": "以化学式为约束的编码器-解码器：谱编码器处理含中性丢失信息的串联质谱，离散图扩散解码器在给定重原子组成下生成分子图。解码器先在 280 万对指纹-结构数据上预训练，再在 NPLIB1 与 MassSpecGym 上微调。",
+  "en": "A formula-restricted encoder-decoder: a spectrum encoder handles tandem spectra with neutral-loss information and a discrete graph-diffusion decoder generates molecular graphs under the given heavy-atom composition. The decoder is pretrained on 2.8M fingerprint-structure pairs, then fine-tuned on NPLIB1 and MassSpecGym."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "解码器预训练用 280 万对指纹-结构（DSSTox、HMDB、COCONUT、MOSES）；微调用 NPLIB1 与 MassSpecGym",
+    "en": "Decoder pretraining on 2.8M fingerprint-structure pairs (DSSTox, HMDB, COCONUT, MOSES); fine-tuning on NPLIB1 and MassSpecGym"
+   },
+   "source_url": "https://arxiv.org/html/2502.09571v2"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/html/2502.09571v2"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/html/2502.09571v2"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "评测用公开谱库，无自产湿实验",
+    "en": "Evaluation uses public spectral libraries; no wet lab of its own"
+   },
+   "source_url": "https://arxiv.org/html/2502.09571v2"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-66-massspecgym",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "MassSpecGym official de novo bonus track (molecular formula given), entry dated 2025-05-27 (66a): Top-1 accuracy 0.0230, Top-1 MCES 18.45, Top-1 Tanimoto 0.28; Top-10 accuracy 0.0425, Top-10 MCES 14.73, Top-10 Tanimoto 0.39; confidence-interval columns empty",
+   "source_url": "https://github.com/pluskal-lab/MassSpecGym/blob/main/results/de_novo_bonus.csv",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "只有 bonus 赛道（给定化学式）的行；标准从头赛道表无 DiffMS；数值由投稿方提交、组织方合并，置信区间为空",
+    "en": "Only a bonus-track row (formula given); the standard de novo table has no DiffMS row; values are submitted by the authors and merged by the organizers, with empty confidence intervals"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "原论文：NPLIB1（CANOPUS）数据集",
+    "en": "Original paper: NPLIB1 (CANOPUS) dataset"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "Top-1 准确率 8.34%、MCES 11.95、Tanimoto 0.35；Top-10 15.44%、9.23、0.47（论文表）",
+    "en": "Top-1 accuracy 8.34%, MCES 11.95, Tanimoto 0.35; Top-10 15.44%, 9.23, 0.47 (paper table)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": null,
+ "claimed_advantage_null_reason": {
+  "zh": "已读页面未取到可原样引用的优势表述；论文表中的数值见 other_evaluations 与配对",
+  "en": "No quotable advantage statement was captured from the pages read; the paper's table values are under other_evaluations and the pairing"
+ },
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "榜单数值由投稿方提交，未检出第三方复跑",
+  "en": "Board values are submitted by the authors and no third-party rerun was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "美国麻省理工学院与德州农工大学的学术团队合作；arXiv 页只列到大学一级，未列院系。",
+   "en": "An academic collaboration between the Massachusetts Institute of Technology and Texas A&M University; the arXiv page lists universities only, without departments."
+  },
+  "funding": {
+   "zh": "论文致谢：新加坡 DSO 国家实验室、MIT 暑期研究计划、美国国家科学基金会 IIS-2243850、ARPA-H 1AY1AX000053；训练用 NVIDIA 2080Ti（12 GB）。",
+   "en": "The paper acknowledges DSO National Laboratories (Singapore), the MIT Summer Research Program, NSF IIS-2243850 and ARPA-H 1AY1AX000053; training used NVIDIA 2080Ti GPUs (12 GB)."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "MIST 谱编码器的检查点与训练代码由同一 GitHub 组织另库发布（MIT），DiffMS 可加载；MassSpecGym 官方榜收录其 bonus 赛道成绩。",
+   "en": "Checkpoints and training code of the MIST spectrum encoder are released in a separate repository of the same GitHub organisation (MIT) and DiffMS can load them; the MassSpecGym board lists its bonus-track entry."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "榜上只有 bonus 赛道（给定化学式）的成绩；引用 Top-1 或 Top-10 时须注明赛道，不能写成标准从头赛道。",
+   "en": "The board holds only a bonus-track (formula given) result; any Top-1 or Top-10 citation must name the track and not pass as the standard de novo track."
+  },
+  {
+   "zh": "NPLIB1 与 MassSpecGym 的数值来自同一论文的两个数据集，不能互比。",
+   "en": "NPLIB1 and MassSpecGym values come from two datasets of one paper and cannot be compared."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "榜上成绩仅在 bonus 赛道（给定化学式）；表中无置信区间，数值由投稿方提交、组织方合并。",
+   "en": "The board result is on the bonus track (formula given) only; the table has no confidence intervals and values are submitted by authors and merged by organizers."
+  },
+  {
+   "zh": "2026-10 检查点换成 Zenodo v3（压缩包由约 940 MB 降到约 796 MB）；2025-05 的榜上成绩对应哪一版权重未核。",
+   "en": "In 2026-10 the checkpoints moved to Zenodo v3 (the archive shrank from about 940 MB to about 796 MB); which weights the 2025-05 board entry used is unchecked."
+  },
+  {
+   "zh": "五位作者的单位均可确认到大学一级（MIT、Texas A&M）；论文未列院系。",
+   "en": "All five authors' affiliations are confirmed at university level (MIT, Texas A&M); the paper lists no departments."
+  },
+  {
+   "zh": "arXiv 页标注的 CC BY-NC-SA 4.0 是论文许可，不是代码或权重许可。",
+   "en": "The CC BY-NC-SA 4.0 shown on the arXiv page is the paper's licence, not the code or weights licence."
+  },
+  {
+   "zh": "ICML 2025 会期在 2025-07，论文集（PMLR 第 267 卷）于 2025-10-06 发布。",
+   "en": "ICML 2025 took place in 2025-07, and the proceedings (PMLR volume 267) were published on 2025-10-06."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2502.09571",
+   "title": {
+    "zh": "DiffMS 论文摘要页（arXiv）",
+    "en": "DiffMS paper abstract page (arXiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2502.09571v2",
+   "title": {
+    "zh": "DiffMS 论文全文（arXiv v2：单位、训练数据、结果表、致谢）",
+    "en": "DiffMS paper full text (arXiv v2: affiliations, training data, results table, acknowledgements)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://proceedings.mlr.press/v267/bohde25a.html",
+   "title": {
+    "zh": "ICML 2025 论文集页（PMLR 267）",
+    "en": "ICML 2025 proceedings page (PMLR 267)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/coleygroup/DiffMS",
+   "title": {
+    "zh": "官方仓库（README、MIT 许可、提交记录）",
+    "en": "Official repository (README, MIT licence, commit history)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/pluskal-lab/MassSpecGym/blob/main/results/de_novo_bonus.csv",
+   "title": {
+    "zh": "MassSpecGym 官方榜：de novo bonus 赛道结果表",
+    "en": "MassSpecGym official board: de novo bonus-track result table"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/23542112",
+   "title": {
+    "zh": "Zenodo 检查点与预处理数据（v3，2026-10-21）",
+    "en": "Zenodo checkpoints and preprocessed data (v3, 2026-10-21)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/15122968",
+   "title": {
+    "zh": "Zenodo 检查点（v2，2025-04-02）",
+    "en": "Zenodo checkpoints (v2, 2025-04-02)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/23303289",
+   "title": {
+    "zh": "MIST 编码器检查点与数据（Zenodo）",
+    "en": "MIST encoder checkpoints and data (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "release_milestones.journal_online.date",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "期刊（论文集）上线日由 2025-07 改为 PMLR 第 267 卷发布日 2025-10-06。",
+    "en": "The proceedings date changes from 2025-07 to 2025-10-06, the publication date of PMLR volume 267."
+   },
+   "source_url": "https://proceedings.mlr.press/v267/",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "org.names (departments not listed on the arXiv page)",
+  "other_evaluations[0] (values read through a page-level table)",
+  "benchmarks_reported[0] (which weights version produced the 2025-05 board entry)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-diffms/",
+  "en": "/bio/benchmark/models/diffms/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

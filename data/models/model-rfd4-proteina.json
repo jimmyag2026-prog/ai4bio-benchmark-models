@@ -1,0 +1,581 @@
+{
+ "id": "model-rfd4-proteina",
+ "kind": "model",
+ "short_slug": "rfd4-proteina",
+ "names": {
+  "display": {
+   "zh": "RFD4-Proteina",
+   "en": "RFD4-Proteina"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "名称取自 IPD 的 RFdiffusion 系列与 NVIDIA 的 Proteina-Complexa（GEN 报道），非正式展开",
+   "en": "The name derives from IPD's RFdiffusion line and NVIDIA's Proteina-Complexa (GEN report), not a formal expansion"
+  },
+  "aliases": [
+   "RFD4-Proteina",
+   "RFD4-Proteína"
+  ],
+  "ambiguous_aliases": [
+   "RFD4",
+   "RFdiffusion",
+   "Proteina",
+   "La-Proteina",
+   "Proteina-Complexa"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖 RFD4-Proteina；与 Proteina、La-Proteina、Proteina-Complexa 和 RFdiffusion 系列都是不同的模型",
+  "en": "Covers RFD4-Proteina only; it is distinct from Proteina, La-Proteina, Proteina-Complexa and the RFdiffusion line"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "structure",
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "流匹配的序列与全原子结构联合设计模型，覆盖蛋白、核酸、小分子与糖",
+  "en": "Flow-matching model for joint sequence and all-atom structure design across proteins, nucleic acids, small molecules and glycans"
+ },
+ "org": {
+  "names": [
+   "Institute for Protein Design, University of Washington",
+   "NVIDIA"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "高校研究所与 NVIDIA 研究组合作；项目页另列多所高校与机构的贡献者",
+  "en": "A university institute and an NVIDIA research group; the project page also lists contributors from several universities and institutes"
+ },
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "蛋白与生物分子联合设计（流匹配）",
+  "en": "Joint biomolecular design (flow matching)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "BSD 3-Clause (model card)",
+  "code_license": "BSD 3-Clause (repository LICENSE)",
+  "license_changed": null,
+  "note": {
+   "zh": "模型与权重为 BSD 3-Clause，可商用；训练数据集许可 CC BY 4.0，可选第三方组件另有条款",
+   "en": "Model and weights are BSD 3-Clause, including commercial use; the training dataset is CC BY 4.0 and optional third-party assets have their own terms"
+  }
+ },
+ "first_release": {
+  "date": "2026-10-19",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Hugging Face 模型卡标注的当前发布版（2026-10-19）",
+   "en": "Current release dated 2026-10-19 on the Hugging Face model card"
+  },
+  "event_kind": "new-weights",
+  "timestamp_utc": null,
+  "source_url": "https://huggingface.co/nvidia/RFD4-Proteina",
+  "verification": "partial",
+  "note": {
+   "zh": "卡片还提到 2026-10-15 的前一对检查点；首次公开日期未核",
+   "en": "The card also mentions an earlier 2026-10-15 checkpoint pair; first public date not established"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2026-11-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1 发布",
+    "en": "bioRxiv preprint v1 posted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766037",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": {
+   "date": "2026-10-19",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Hugging Face 模型卡标注的当前发布版（2026-10-19）",
+    "en": "Current release dated 2026-10-19 on the Hugging Face model card"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/nvidia/RFD4-Proteina",
+   "verification": "partial",
+   "note": {
+    "zh": "卡片还提到 2026-10-15 的前一对检查点；首次公开日期未核",
+    "en": "The card also mentions an earlier 2026-10-15 checkpoint pair; first public date not established"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-10-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GEN 报道华盛顿大学蛋白设计研究所与 NVIDIA 发布该开源模型",
+    "en": "GEN report of the UW Institute for Protein Design and NVIDIA releasing the open model"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://www.genengnews.com/topics/artificial-intelligence/nvidia-uw-institute-for-protein-design-unveil-open-source-protein-design-ai-model/",
+   "verification": "partial",
+   "note": {
+    "zh": "二手报道日期；官方发布日约 2026-10-20 未直接核到",
+    "en": "Trade-press date; the official release around 2026-10-20 was not seen directly"
+   }
+  }
+ },
+ "latest_update": {
+  "date": "2026-11-15",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1 发布",
+   "en": "bioRxiv preprint v1 posted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766037",
+  "verification": "verified",
+  "description": {
+   "zh": "2026-10-30 另新增抗体设计检查点，2026-11-13 补充重折叠评估权重；代码提交至 2026-11-25",
+   "en": "An antibody-design checkpoint was added on 2026-10-30 and refolding-oracle weights on 2026-11-13; code commits continued to 2026-11-25"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-10 至 2026-11 持续发布权重与预印本",
+  "en": "Weights and the preprint kept appearing from 2026-10 to 2026-11"
+ },
+ "what_it_does": {
+  "zh": "在共享的化学与构象潜空间里同时生成序列与全原子结构的流匹配模型，覆盖标准与修饰氨基酸、糖、DNA、RNA；以递归精修做内部推理，并用能量或几何标准引导外部搜索，可做结合体、基序支架、酶、抗体与逆折叠等任务。",
+  "en": "A flow-matching model that generates sequence and all-atom structure together in a shared chemical and conformational latent space covering standard and modified amino acids, sugars, DNA and RNA; recurrent refinement provides internal reasoning and energetic or geometric criteria guide external search, for binders, motif scaffolding, enzymes, antibodies and inverse folding."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB（截至 2024-01-01 的界面）、AFDB 单体（Genie3 子集）、PLINDER、OMol25 及多种预测结构蒸馏集",
+    "en": "PDB interfaces (before 2024-01-01), AFDB monomers (Genie3 subset), PLINDER, OMol25 and several predicted-structure distillation sets"
+   },
+   "source_url": "https://huggingface.co/datasets/nvidia/RFD4-Proteina"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "数据集卡片未提及私有或自有实验数据",
+    "en": "The dataset card mentions no private or in-house experimental data"
+   },
+   "source_url": "https://huggingface.co/datasets/nvidia/RFD4-Proteina"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://huggingface.co/datasets/nvidia/RFD4-Proteina"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "项目页报告多项湿实验：结合体、磷酸酶与连接酶等",
+    "en": "The project page reports wet-lab campaigns on binders, phosphotriesterases and a ligase"
+   },
+   "source_url": "https://rfd4-proteina.org/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "钙调蛋白钙依赖结合体",
+    "en": "Calmodulin calcium-dependent binders"
+   },
+   "modality": "protein binder",
+   "targets": 1,
+   "designs_tested": 18,
+   "hits": 12,
+   "denominator_basis": {
+    "zh": "18 个设计中 12 个低于 1 µM，无钙时不结合；表观 KD 69 pM 至 37.0 nM",
+    "en": "12 of 18 designs below 1 uM with no binding without calcium; apparent KD 69 pM to 37.0 nM"
+   },
+   "success_rate": "12/18 below 1 uM",
+   "affinity_best": "KD 69 pM (apparent)",
+   "version": "preprint v1 (project page)",
+   "source_type": "self",
+   "source_url": "https://rfd4-proteina.org/",
+   "date": {
+    "date": "2026-11-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv 预印本 v1 发布",
+     "en": "bioRxiv preprint v1 posted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766037",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": null
+  },
+  {
+   "campaign": {
+    "zh": "TrkA 结合体设计",
+    "en": "TrkA binder design"
+   },
+   "modality": "protein binder",
+   "targets": 1,
+   "designs_tested": 188,
+   "hits": 158,
+   "denominator_basis": {
+    "zh": "188 个无约束 hTrkA 设计中 158 个亚微摩尔（84%）；对照项目页称次优活动为 18/60",
+    "en": "158 of 188 unconstrained hTrkA designs sub-micromolar (84%); the page contrasts 18 of 60 for the next most successful campaign"
+   },
+   "success_rate": "158/188 sub-micromolar",
+   "affinity_best": null,
+   "version": "preprint v1 (project page)",
+   "source_type": "self",
+   "source_url": "https://rfd4-proteina.org/",
+   "date": {
+    "date": "2026-11-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv 预印本 v1 发布",
+     "en": "bioRxiv preprint v1 posted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766037",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": null
+  },
+  {
+   "campaign": {
+    "zh": "糖基化控制（寡甘露糖）",
+    "en": "Glycan control (oligomannose)"
+   },
+   "modality": "glycosylated protein",
+   "targets": null,
+   "designs_tested": 9,
+   "hits": 8,
+   "denominator_basis": {
+    "zh": "9 个设计中 8 个在占据位点上寡甘露糖超过 90%",
+    "en": "8 of 9 designs above 90% oligomannose on occupied sites"
+   },
+   "success_rate": "8/9 above 90% oligomannose",
+   "affinity_best": null,
+   "version": "preprint v1 (project page)",
+   "source_type": "self",
+   "source_url": "https://rfd4-proteina.org/",
+   "date": {
+    "date": "2026-11-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv 预印本 v1 发布",
+     "en": "bioRxiv preprint v1 posted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766037",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": null
+  },
+  {
+   "campaign": {
+    "zh": "磷酸三酯酶设计",
+    "en": "Phosphotriesterase design"
+   },
+   "modality": "enzyme",
+   "targets": null,
+   "designs_tested": 288,
+   "hits": 89,
+   "denominator_basis": {
+    "zh": "288 个设计中 89 个有活性，覆盖 47 个骨架家族中的 25 个；最佳 kcat/KM 3,600 ± 500 M-1 s-1",
+    "en": "89 of 288 designs active, spanning 25 of 47 scaffold families; best kcat/KM 3,600 +/- 500 M-1 s-1"
+   },
+   "success_rate": "89/288 active",
+   "affinity_best": null,
+   "version": "preprint v1 (project page)",
+   "source_type": "self",
+   "source_url": "https://rfd4-proteina.org/",
+   "date": {
+    "date": "2026-11-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv 预印本 v1 发布",
+     "en": "bioRxiv preprint v1 posted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766037",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": null
+  },
+  {
+   "campaign": {
+    "zh": "连接酶（酰胺形成）",
+    "en": "Ligase (amide formation)"
+   },
+   "modality": "enzyme",
+   "targets": null,
+   "designs_tested": 67,
+   "hits": 4,
+   "denominator_basis": {
+    "zh": "67 个设计中 4 个高于背景形成酰胺；先前 RFD3 一轮 72 个中 0 个",
+    "en": "4 of 67 designs formed the amide above background; an earlier RFD3 campaign had 0 of 72"
+   },
+   "success_rate": "4/67 above background",
+   "affinity_best": null,
+   "version": "preprint v1 (project page)",
+   "source_type": "self",
+   "source_url": "https://rfd4-proteina.org/",
+   "date": {
+    "date": "2026-11-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv 预印本 v1 发布",
+     "en": "bioRxiv preprint v1 posted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766037",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": null
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-40-motifbench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "MotifBench 30 problems, entry \"RFD4-Proteina (indexed + medium thinking)\" (40a)",
+   "source_url": "https://github.com/blt2114/MotifBench",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单分数 55.06（± 1.35，2026-11）；由第三方研究者提交，须注明模式",
+    "en": "Board score 55.06 (+/- 1.35, 2026-11); submitted by third-party researchers and the mode must be stated"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "计算基准套件",
+    "en": "Computational benchmark suites"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "开发方称在蛋白结合、小分子结合、酶支架与 DNA 结合四套基准上设计成功率与通量更高",
+    "en": "Developers say design success and throughput are higher across four suites: protein binding, small-molecule binding, enzyme scaffolding and DNA binding"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在四套计算基准上设计成功率与生成通量均高于所比较的方法；多项湿实验给出可测的结合体与酶。",
+  "en": "Developers report: higher design success and throughput than compared methods on four computational suites, with wet-lab binders and enzymes."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "MotifBench 榜上条目由第三方研究者运行并提交；其余结果均来自开发方的预印本与项目页。",
+  "en": "The MotifBench entry was run and submitted by third-party researchers; all other results come from the developers' preprint and project page."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "华盛顿大学医学院蛋白设计研究所（IPD，西雅图，生物化学系）与 NVIDIA 生成式 AI 研究组（GenAIR）合作；贡献者还含牛津、曼彻斯特、苏黎世联邦理工等机构。",
+   "en": "A collaboration between the Institute for Protein Design (Seattle, Department of Biochemistry) at the University of Washington and NVIDIA's GenAIR research group, with contributors from Oxford, Manchester, ETH Zurich and others."
+  },
+  "funding": {
+   "zh": "GEN 报道列出资助：霍华德·休斯医学研究所、盖茨基金会、格兰瑟姆基金会、施密特科学基金会、OpenFold 联盟、Rosetta Commons 等，另有一家基金会的算力资助。",
+   "en": "GEN lists funding from the Howard Hughes Medical Institute, the Gates Foundation, the Grantham Foundation, Schmidt Sciences, the OpenFold consortium and Rosetta Commons, plus a compute grant from a foundation."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "合作方包括 Amazon Bio Discovery、Benchling、Databricks、Google Cloud、Hugging Face、Tamarind Bio 等；NVIDIA NIM 也提供托管服务。",
+   "en": "Partners include Amazon Bio Discovery, Benchling, Databricks, Google Cloud, Hugging Face and Tamarind Bio; NVIDIA NIM also offers hosted access."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-proteina-complexa",
+   "model-rfdiffusion2-3"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "湿实验数字来自项目页，论文全文未能打开，分子分母已写明但按部分核实记录。",
+   "en": "The wet-lab numbers come from the project page because the preprint full text could not be opened; numerators and denominators are given but recorded as partially verified."
+  },
+  {
+   "zh": "MotifBench 条目由第三方提交，且不同模式分数相差约 5 分，引用须写明模式。",
+   "en": "The MotifBench entry was submitted by third parties and mode scores differ by about 5 points, so cite the mode."
+  },
+  {
+   "zh": "预印本未经同行评审，性能与湿实验结论均为开发方自报。",
+   "en": "The preprint is not peer reviewed and performance and wet-lab claims are self-reported."
+  },
+  {
+   "zh": "报道称名称取自 RFdiffusion 系列与 NVIDIA 的 Proteina-Complexa；已读官方材料未说明与 Proteina 系列的代码或权重继承。见 [[m:model-proteina-complexa|Proteina-Complexa]]。",
+   "en": "A press report says the name combines the RFdiffusion line and NVIDIA's Proteina-Complexa; the official pages read state no code or weight inheritance from the Proteina line. See [[m:model-proteina-complexa|Proteina-Complexa]]."
+  },
+  {
+   "zh": "NVIDIA 模型卡称本模型建立在 RFdiffusion 的生成方法之上；RFdiffusion3 在其评测中作为对照基线。见 [[m:model-rfdiffusion2-3|RFdiffusion2/3]]。",
+   "en": "NVIDIA's model card says this model builds on the RFdiffusion generation approach; RFdiffusion3 serves as a baseline in its evaluations. See [[m:model-rfdiffusion2-3|RFdiffusion2 / RFdiffusion3]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "名称含 Proteina 但与 Proteina、La-Proteina 是不同模型；榜上三者是三个条目。",
+   "en": "The name contains Proteina but it is a different model from Proteina and La-Proteina; the leaderboard has three separate entries."
+  },
+  {
+   "zh": "首发日取模型卡的当前发布版 2026-10-19；2026-10-15 的前一版检查点公开日期未核。",
+   "en": "First release uses the model card's current release of 2026-10-19; the public date of the earlier 2026-10-15 checkpoint pair was not established."
+  },
+  {
+   "zh": "NVIDIA 模型卡写 NIM 发布日 2026-11-16，与 GEN 报道的 2026-10-22 开源发布是不同事件。",
+   "en": "NVIDIA's model card gives a NIM release date of 2026-11-16, a different event from the open release reported by GEN on 2026-10-22."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766037v1",
+   "title": {
+    "zh": "RFD4-Proteina 预印本",
+    "en": "RFD4-Proteina preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766037",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://rfd4-proteina.org/",
+   "title": {
+    "zh": "RFD4-Proteina 项目页",
+    "en": "RFD4-Proteina project page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/RosettaCommons/RFD4-Proteina",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/nvidia/RFD4-Proteina",
+   "title": {
+    "zh": "模型与权重（Hugging Face）",
+    "en": "Model and weights (Hugging Face)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/nvidia/RFD4-Proteina",
+   "title": {
+    "zh": "训练数据集卡片（Hugging Face）",
+    "en": "Training dataset card (Hugging Face)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://www.genengnews.com/topics/artificial-intelligence/nvidia-uw-institute-for-protein-design-unveil-open-source-protein-design-ai-model/",
+   "title": {
+    "zh": "GEN 对发布的报道",
+    "en": "GEN report on the release"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://build.nvidia.com/ipd/rfd4-proteina/modelcard",
+   "title": {
+    "zh": "NVIDIA NIM 模型卡",
+    "en": "NVIDIA NIM model card"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/blt2114/MotifBench",
+   "title": {
+    "zh": "MotifBench 官方榜单",
+    "en": "MotifBench official leaderboard"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.code_release",
+  "release_milestones.weights_release (first public date)",
+  "wetlab_validation (preprint full text not opened)",
+  "background.funding (from trade press)"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-rfd4-proteina/",
+  "en": "/bio/benchmark/models/rfd4-proteina/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

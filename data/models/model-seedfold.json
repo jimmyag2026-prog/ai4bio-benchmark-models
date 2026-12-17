@@ -1,0 +1,335 @@
+{
+ "id": "model-seedfold",
+ "kind": "model",
+ "short_slug": "seedfold",
+ "names": {
+  "display": {
+   "zh": "SeedFold",
+   "en": "SeedFold"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无展开全名",
+   "en": "No expanded name"
+  },
+  "aliases": [
+   "SeedFold",
+   "SeedFold-Linear"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单篇论文的一个模型；SeedFold-Linear 是同文变体，不另立条目",
+  "en": "One model from one paper; SeedFold-Linear is a variant in the same paper, not a separate entry"
+ },
+ "domain": "structure",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "字节跳动 Seed 的 AF3 类共折叠模型，靠加宽 Pairformer 扩容，另有线性三角注意力变体",
+  "en": "ByteDance Seed AF3-style co-folding model that scales by widening the Pairformer, with a linear triangle-attention variant"
+ },
+ "org": {
+  "names": [
+   "ByteDance Seed"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "共折叠（结构预测）",
+  "en": "Co-folding (structure prediction)"
+ },
+ "open_status": {
+  "code": "unclear",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "论文未说明代码与权重许可；有公开 web server，未见代码或权重页",
+   "en": "The paper states no code or weight licence; a public web server exists, no code or weights page found"
+  }
+ },
+ "first_release": {
+  "date": "2025-12-30",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "arXiv 2512.24354 v1 提交",
+   "en": "arXiv 2512.24354 v1 submission"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2512.24354",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-12-30",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2512.24354",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-12-30",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2512.24354",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-12-30",
+  "precision": "day",
+  "event_kind": "none-since-release",
+  "basis": {
+   "zh": "arXiv v1；项目页与网络检索未见后续事件",
+   "en": "arXiv v1; project page and web search show no later event"
+  },
+  "description": {
+   "zh": "未检出发布后更新（截至 2026-11-16）；论文链接 web server，未见代码、权重页或更新日志",
+   "en": "No later sourced event found (as of 2026-11-16); the paper links a web server, with no code, weights page or changelog found"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2512.24354",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "product-only",
+ "status_note": {
+  "zh": "仅论文与公开 web server，未见代码或权重",
+  "en": "Paper and public web server only; no code or weights"
+ },
+ "what_it_does": {
+  "zh": "沿用 [[m:model-alphafold3|AlphaFold 3]] 架构，认为性能受隐层宽度限制而加宽 Pairformer；Linear 变体改用线性三角注意力降成本。贡献在架构缩放；[[m:model-seedproteo|SeedProteo]] 复用其架构做设计。",
+  "en": "Keeps the [[m:model-alphafold3|AlphaFold 3]] Pairformer-plus-diffusion design but argues performance is limited by hidden width, so it widens the Pairformer; SeedFold-Linear swaps triangle attention for a linear version to cut cost. Where the same company's [[m:model-protenix|Protenix]] reproduces AF3 through data and recipes, SeedFold contributes architecture scaling; [[m:model-seedproteo|SeedProteo]] later reuses its folding architecture for design."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB 180,540、AFDB 3,326,991、MGnify 蒸馏 23,075,211 条，截至 2021-09",
+    "en": "PDB 180,540, AFDB 3,326,991 and MGnify distillation 23,075,211 entries, cutoff 2021-09-30"
+   },
+   "source_url": "https://arxiv.org/abs/2512.24354"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-31-foldbench",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "FoldBench categories (protein-ligand, antibody-antigen, protein-protein, RNA)",
+   "source_url": "https://arxiv.org/abs/2512.24354",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "论文自报，非榜单方运行",
+    "en": "Self-reported in the paper, not run by the board"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "宽度与线性注意力消融",
+    "en": "Width and linear-attention ablations"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "论文内比较两种变体与扩容方式",
+    "en": "In-paper comparison of the two variants and scaling choices"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：加宽 Pairformer 比堆层数更有效，线性三角注意力在降算力的同时保持精度。",
+  "en": "Developers report: widening the Pairformer beats stacking layers, and linear triangle attention cuts compute while keeping accuracy."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方复现或榜单方运行",
+  "en": "No third-party replication or board-run result found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "ByteDance Seed 是字节跳动（未上市）的基础模型研究部门，AI for Science 方向覆盖生物、量子化学与分子动力学；SeedFold 技术报告（arXiv，2025-12-30）以 Seed 名义发布。字节的 AI 药物发现团队 2026 年分拆为 Anew Labs（据媒体），其官网产品为 AnewFold、AnewDesign 等，未提 SeedFold；未见 SeedFold 转入的官方说明。",
+   "en": "ByteDance Seed is ByteDance's (unlisted) foundation-model research division, whose AI for Science work covers biology, quantum chemistry and molecular dynamics; the SeedFold technical report (arXiv, 2025-12-30) was released under Seed. ByteDance's AI drug-discovery team was spun out as Anew Labs in 2026 (per media); Anew's website lists products such as AnewFold and AnewDesign and does not mention SeedFold, and no official statement says SeedFold moved."
+  },
+  "funding": {
+   "zh": "SeedFold 研发经费来自字节跳动内部预算，不单独融资。同属字节 AI4S 脉络的 AI 药物发现业务已分拆为 Anew Labs，据 Reuters 2026-09-16 报道完成 2.9 亿美元融资、字节保留 56%；SeedFold 是否随之转入未明。",
+   "en": "SeedFold is funded from ByteDance's internal budget, with no separate fundraising. The AI drug-discovery unit from the same ByteDance AI4S lineage has been spun out as Anew Labs, which Reuters reported on 2026-09-16 raised $290M with ByteDance keeping 56%; whether SeedFold moved with it is unclear."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "同公司开源 [[m:model-protenix|Protenix]] 系列与 PXDesign；[[m:model-seedproteo|SeedProteo]] 复用 SeedFold 架构。对外药企合作未披露。",
+   "en": "The same company open-sources the [[m:model-protenix|Protenix]] series and PXDesign; [[m:model-seedproteo|SeedProteo]] reuses the SeedFold architecture. No pharma partnerships disclosed."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-protenix",
+   "model-seedproteo",
+   "model-alphafold3",
+   "model-boltz-2"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "两个变体在不同复合物类别上各有胜负，RNA 上论文自己的表显示 AF3 仍领先。",
+   "en": "The two variants trade wins across complex categories; on RNA the paper's own table still favours AF3."
+  },
+  {
+   "zh": "所有数字都是作者在 [[b:bench-31-foldbench|FoldBench]] 上自报，无第三方复现，不能与 PoseBusters 类数字直接比较。",
+   "en": "All numbers are self-reported on [[b:bench-31-foldbench|FoldBench]] without third-party replication and are not comparable with PoseBusters-type figures."
+  },
+  {
+   "zh": "只用公开库，增益应归于架构与规模，而非私有数据。",
+   "en": "Only public data is used, so gains come from architecture and scale rather than private data."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "权重是否开放未说明，实际可用性待核。",
+   "en": "Weight availability is not stated; practical access is unverified."
+  },
+  {
+   "zh": "与 [[m:model-protenix|Protenix]] 同属字节跳动但为不同团队，官方未说明协作关系。",
+   "en": "Same company as [[m:model-protenix|Protenix]] but a different team; their relationship is not described officially."
+  },
+  {
+   "zh": "组织拆分信息仅见二手报道。",
+   "en": "Organizational spin-out information comes from second-hand reports only."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2512.24354",
+   "title": {
+    "zh": "SeedFold arXiv 2512.24354",
+    "en": "SeedFold arXiv 2512.24354"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://seedfold.github.io",
+   "title": {
+    "zh": "SeedFold 项目页",
+    "en": "SeedFold project page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2512.24192",
+   "title": {
+    "zh": "SeedProteo arXiv 2512.24192",
+    "en": "SeedProteo arXiv 2512.24192"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://seed.bytedance.com/en/direction/ai_for_science",
+   "title": {
+    "zh": "Seed AI for Science 方向页",
+    "en": "Seed AI for Science page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://kr-asia.com/bytedance-spins-out-drug-discovery-unit-to-test-ai4s-commercialization",
+   "title": {
+    "zh": "字节拆分 AI 药物发现单元报道（二手）",
+    "en": "Report on ByteDance spinning out its drug-discovery unit (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "benchmarks_reported",
+   "was": {
+    "zh": "站内 benchmark 无直接配对，FoldBench 在范围外",
+    "en": "No direct site benchmark pairing; FoldBench outside scope"
+   },
+   "now": {
+    "zh": "[[b:bench-31-foldbench|FoldBench]] 已为站内条目，按官方口径自报计入",
+    "en": "[[b:bench-31-foldbench|FoldBench]] is now a site entry; counted as self-reported under the official protocol"
+   },
+   "source_url": "https://arxiv.org/abs/2512.24354",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 2 处错误或过时",
+    "en": "2 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://thenextweb.com/news/bytedance-anew-labs-290m-ai-drug-discovery",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "open_status.code",
+  "open_status.weights"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-seedfold/",
+  "en": "/bio/benchmark/models/seedfold/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

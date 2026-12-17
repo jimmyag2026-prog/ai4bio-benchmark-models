@@ -1,0 +1,509 @@
+{
+ "id": "model-rna-structure-models",
+ "kind": "model",
+ "short_slug": "rna-structure-models",
+ "names": {
+  "display": {
+   "zh": "RhoFold+/DRfold2/trRosettaRNA",
+   "en": "RhoFold+/DRfold2/trRosettaRNA"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "家族条目，无统一全名",
+   "en": "Family entry; no single expanded name"
+  },
+  "aliases": [
+   "RhoFold+",
+   "DRfold2",
+   "trRosettaRNA",
+   "trRosettaRNA2"
+  ],
+  "ambiguous_aliases": [
+   "RhoFold",
+   "DRfold",
+   "trRosetta"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "RhoFold+",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2022-07-04",
+     "precision": "day",
+     "event_kind": "preprint-posted",
+     "basis": {
+      "zh": "arXiv v1（家族最早成员；未核实 / unverified）",
+      "en": "arXiv v1 (earliest family member; unverified)"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://www.nature.com/articles/s41592-024-02487-0",
+     "verification": "unverified",
+     "note": null
+    }
+   },
+   {
+    "name": "DRfold2",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-03-11",
+     "precision": "day",
+     "event_kind": "preprint-posted",
+     "basis": {
+      "zh": "bioRxiv v1",
+      "en": "bioRxiv v1"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://www.biorxiv.org/content/10.1101/2025.03.05.641632v1.full",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "trRosettaRNA2",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-04",
+     "precision": "month",
+     "event_kind": "preprint-posted",
+     "basis": {
+      "zh": "bioRxiv 预印本（日期未核实 / unverified）",
+      "en": "bioRxiv preprint (date unverified)"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1101/2025.04.09.647915",
+     "verification": "unverified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "只含这三条 RNA 三维结构预测路线（含 trRosettaRNA 前代）；[[m:model-rnapro|RNAPro]] 等其他 RNA 模型单列。",
+   "en": "Covers only these three RNA 3D prediction lines, including the earlier trRosettaRNA; other RNA models such as [[m:model-rnapro|RNAPro]] are separate entries."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "structure",
+ "domains_secondary": [
+  "genomics-rna"
+ ],
+ "one_liner": {
+  "zh": "三条独立的 RNA 三维结构预测路线，分属三个学术组，口径各异不可横比",
+  "en": "Three independent RNA 3D prediction lines from three academic groups, not mutually comparable"
+ },
+ "org": {
+  "names": [
+   "RhoFold+ collaboration (CUHK / Fudan / Zelixir / Harvard / MIT)",
+   "National University of Singapore",
+   "Shandong University (Qingdao)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "HK",
+  "CN",
+  "SG",
+  "US"
+ ],
+ "model_class": {
+  "zh": "RNA 三维结构预测",
+  "en": "RNA 3D structure prediction"
+ },
+ "open_status": {
+  "code": "partial",
+  "weights": "open",
+  "weights_license": "RhoFold+: Apache-2.0 (Hugging Face tag); DRfold2: not separately stated (repository README MIT text); trRosettaRNA2: not separately stated for the download (repository Apache-2.0; Hugging Face mirror card Apache-2.0)",
+  "code_license": "RhoFold+: Apache-2.0; DRfold2: MIT (licence text in README, no LICENSE file); trRosettaRNA2: Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "三者权重均可公开下载：RhoFold+ 与 trRosettaRNA2 Apache-2.0，DRfold2 为 MIT",
+   "en": "All three weights download publicly: RhoFold+ and trRosettaRNA2 are Apache-2.0, DRfold2 is MIT"
+  }
+ },
+ "first_release": {
+  "date": "2022-07-04",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "家族最早成员 RhoFold+ 的预印本 v1（成员与日期未复核，未核实 / unverified）",
+   "en": "Preprint v1 of the earliest member, RhoFold+ (member and date not re-verified, unverified)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://www.nature.com/articles/s41592-024-02487-0",
+  "verification": "unverified",
+  "note": {
+   "zh": "家族条目：首发只代表最早成员，不代表三条路线同时发布",
+   "en": "Family entry: the first release is the earliest member's, not a joint release"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2022-07-04",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "最早成员的预印本 v1（未核实 / unverified）",
+    "en": "The earliest member's preprint v1 (unverified)"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.nature.com/articles/s41592-024-02487-0",
+   "verification": "unverified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-03-11",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "DRfold2 的 bioRxiv v1",
+    "en": "DRfold2 bioRxiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.03.05.641632v1.full",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2024-11-21",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "RhoFold+ 期刊发表",
+    "en": "RhoFold+ journal publication"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.nature.com/articles/s41592-024-02487-0",
+   "verification": "partial",
+   "note": null
+  },
+  "code_release": {
+   "date": null,
+   "precision": null,
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "三条路线的首次代码发布日均无出处",
+    "en": "No sourced first code-release date for any of the three lines"
+   },
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "unverified",
+   "note": {
+    "zh": "仓库创建日不作依据",
+    "en": "Repository creation dates are not used as evidence"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-04-21",
+  "precision": "day",
+  "event_kind": "journal-publication",
+  "basis": {
+   "zh": "trRosettaRNA2 的期刊发表（DOI 与日期来自二手，Crossref 限流）",
+   "en": "trRosettaRNA2's journal publication (DOI and date second-hand, Crossref rate-limited)"
+  },
+  "description": {
+   "zh": "trRosettaRNA2 在期刊正式发表；DRfold2 于 2026-02-17 发表，RhoFold+ 于 2024-11-21 发表",
+   "en": "trRosettaRNA2 appeared in a journal; DRfold2 was published 2026-02-17 and RhoFold+ on 2024-11-21"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://yanglab.qd.sdu.edu.cn/papers/Wang_NP_2026.pdf",
+  "verification": "partial",
+  "note": {
+   "zh": "家族内的成员事件，不是三条路线的共同更新（未核实 / unverified）",
+   "en": "A member event inside the family, not a joint update of all three lines (unverified)"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "三条路线 2024–2026 年均有期刊发表，仓库以维护为主",
+  "en": "All three published in journals between 2024 and 2026; repositories are in maintenance"
+ },
+ "what_it_does": {
+  "zh": "三条路线分别用 RNA 语言模型加结构模块、复合语言模型加去噪结构模块、Transformer 预测几何约束再做能量最小化，预测 RNA 三维结构。RNA 的实验结构只有千级，各家都靠序列库与语言模型补足；整体精度仍明显低于蛋白共折叠（如 [[m:model-alphafold3|AlphaFold3]]）。",
+  "en": "The three lines predict RNA 3D structure with, respectively, an RNA language model plus a structure module, a compound language model plus denoising, and a Transformer that predicts geometric restraints before energy minimisation. With only a few thousand experimental RNA structures, all three lean on sequence databases and language models, and absolute accuracy stays well below protein co-folding such as [[m:model-alphafold3|AlphaFold3]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB 中千级 RNA 结构与 RNAcentral 等序列库；RhoFold+ 语言模型预训练约 2,370 万条序列",
+    "en": "A few thousand RNA structures in the PDB plus sequence databases such as RNAcentral; the RhoFold+ language model was pretrained on about 23.7M sequences"
+   },
+   "source_url": "https://www.nature.com/articles/s41592-024-02487-0"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "CASP16 automated-server section (trRosettaRNA2); CASP15 retrospective (RhoFold+)",
+   "source_url": "https://predictioncenter.org/casp16/doc/presentations/Day-3/Day3-06-Wang_CASP16_Yang-Server.pdf",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "家族格：CASP16 的参赛只属 trRosettaRNA2，RhoFold+ 的 CASP15 评测是回溯",
+    "en": "Family cell: only trRosettaRNA2 took part in CASP16, while RhoFold+'s CASP15 evaluation is retrospective"
+   }
+  },
+  {
+   "benchmark_id": "bench-25-rnapuzzles",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "single-chain RNA-Puzzles targets, retrospective (RhoFold+)",
+   "source_url": "https://www.nature.com/articles/s41592-024-02487-0",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "DRfold2 与 trRosettaRNA2 的 RNA-Puzzles 成绩未证实：前者把靶点与其他集合混并汇总，后者的成绩属前代（未核实 / unverified）",
+    "en": "The RNA-Puzzles results of DRfold2 and trRosettaRNA2 are unconfirmed: the former pools targets with other sets and the latter's results belong to its predecessor (unverified)"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "自建 RNA 测试集",
+    "en": "Self-built RNA test set"
+   },
+   "category": "self-report",
+   "detail": {
+    "zh": "DRfold2 预印本在自建的 28 个结构上与共折叠模型对比，长度超限的靶点被排除（作者自报）",
+    "en": "The DRfold2 preprint compares against a co-folding model on 28 self-assembled structures, excluding targets over a length cut-off (self-reported)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "公开挑战赛的旁证",
+    "en": "Evidence from a public challenge"
+   },
+   "category": "third-party-evaluation",
+   "detail": {
+    "zh": "某 RNA 三维折叠挑战赛第一部分：前三名与上一届盲测赢家在统计误差内持平，最佳策略是不用深度学习的模板检索（摘要，二手）",
+    "en": "In part one of an RNA 3D folding challenge the top three tied with the previous blind-test winner within statistical error, and the best strategy was template retrieval without deep learning (abstract, second-hand)"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "综述横比",
+    "en": "Review comparison"
+   },
+   "category": "third-party-evaluation",
+   "detail": {
+    "zh": "一篇综述把六种 RNA 结构方法放在同一组数据上比较，具体排名未取到（第三方）",
+    "en": "A review compares six RNA structure methods on one set of data; the ranking itself was not obtained (third party)"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称各自在 RNA 回溯集上优于同期方法；三家口径不同，家族内不可横比（自报）。",
+  "en": "Developers report each line beating contemporaneous methods on retrospective RNA sets; the protocols differ and are not comparable inside the family (self-reported)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "CASP16 组织方对自动服务器组的评估是最硬的第三方证据，且只属 trRosettaRNA2 这一条路线。",
+  "en": "The CASP16 organisers' assessment of the automated-server section is the firmest third-party evidence, and it belongs to the trRosettaRNA2 line alone."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "三个学术组，无公司实体。RhoFold+（Nature Methods 2024）由香港中文大学牵头，通讯单位另含复旦大学、Zelixir Biotech、Harvard Medical School 与 Wyss Institute、MIT 与 Broad Institute；DRfold2（PLoS Biology 2026）出自新加坡国立大学癌症科学研究所；trRosettaRNA（Nature Communications 2023）出自山东大学（青岛），合作单位含南开大学与北京理工大学。",
+   "en": "Three academic groups, no company. RhoFold+ (Nature Methods 2024) is led by CUHK, with corresponding affiliations also at Fudan University, Zelixir Biotech, Harvard Medical School and the Wyss Institute, and MIT and the Broad Institute; DRfold2 (PLoS Biology 2026) comes from the Cancer Science Institute of Singapore at NUS; trRosettaRNA (Nature Communications 2023) comes from Shandong University in Qingdao with Nankai University and Beijing Institute of Technology."
+  },
+  "funding": {
+   "zh": "均为政府科研经费，金额未公开：DRfold2 致谢新加坡教育部与 A*STAR；trRosettaRNA 致谢中国国家自然科学基金；RhoFold+ 资助声明本轮未取得。",
+   "en": "Public research grants, amounts not disclosed: DRfold2 acknowledges Singapore's Ministry of Education and A*STAR; trRosettaRNA acknowledges the National Natural Science Foundation of China; the RhoFold+ funding statement was not obtained."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "RhoFold+ 开放权重与推理代码，DRfold2 代码未声明许可，trRosettaRNA2 官网称对所有用户免费；课题组网页称 trRosettaRNA2 论文 2026-04 见 Nature Machine Intelligence，服务器在 CASP16 服务器类排名第 1。三者互为竞争。",
+   "en": "RhoFold+ releases weights and inference code, the DRfold2 repository states no licence, and the trRosettaRNA2 site says its server is free for all users; the group's news page reports the trRosettaRNA2 paper in Nature Machine Intelligence (2026-04) and a first place among CASP16 servers. The three compete with each other."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-rnapro",
+   "model-alphafold3"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "三条路线的 RNA-Puzzles 口径不一致，其中两条未证实，页面内不要排序。",
+   "en": "The three lines use inconsistent RNA-Puzzles protocols and two are unconfirmed, so do not rank them on the page."
+  },
+  {
+   "zh": "CASP16 服务器组的名次是最硬的证据，但只属 trRosettaRNA2。",
+   "en": "The CASP16 server-section placing is the firmest evidence, but only for trRosettaRNA2."
+  },
+  {
+   "zh": "模板检索在 RNA 上仍极强，深度学习在无模板靶上的优势未确证。",
+   "en": "Template retrieval remains very strong on RNA; deep learning's edge on template-free targets is unproven."
+  },
+  {
+   "zh": "家族首发日只是最早成员的日期，且未复核。",
+   "en": "The family's first-release date is the earliest member's and has not been re-verified."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "首发成员与日期未复核，显示为未核实 / unverified。",
+   "en": "The first-release member and date were not re-verified and are shown as unverified."
+  },
+  {
+   "zh": "最近更新是成员的期刊发表，不是三条路线的共同更新。",
+   "en": "The latest update is one member's journal publication, not a joint update."
+  },
+  {
+   "zh": "RNA 实验结构稀少，所有口径的绝对精度都偏低。",
+   "en": "Experimental RNA structures are scarce, so absolute accuracy is low under every protocol."
+  },
+  {
+   "zh": "开放程度三家不同，只有一条路线给出明确许可。",
+   "en": "Openness differs across the three; only one line states a clear licence."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.nature.com/articles/s41592-024-02487-0",
+   "title": {
+    "zh": "RhoFold+ 期刊论文",
+    "en": "RhoFold+ journal paper"
+   },
+   "kind": "journal",
+   "date": {
+    "date": "2024-11-21",
+    "precision": "day",
+    "event_kind": "journal-publication",
+    "basis": {
+     "zh": "期刊上线",
+     "en": "Journal publication"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://www.nature.com/articles/s41592-024-02487-0",
+    "verification": "partial",
+    "note": null
+   }
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.03.05.641632v1.full",
+   "title": {
+    "zh": "DRfold2 预印本全文",
+    "en": "DRfold2 preprint full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2025.04.09.647915",
+   "title": {
+    "zh": "trRosettaRNA2 预印本",
+    "en": "trRosettaRNA2 preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pbio.3003659",
+   "title": {
+    "zh": "DRfold2 期刊发表",
+    "en": "DRfold2 journal publication"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://predictioncenter.org/casp16/doc/presentations/Day-3/Day3-06-Wang_CASP16_Yang-Server.pdf",
+   "title": {
+    "zh": "CASP16 服务器组汇报",
+    "en": "CASP16 server-section presentation"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update.description",
+   "was": {
+    "zh": "DRfold2 只有预印本",
+    "en": "DRfold2 existed only as a preprint"
+   },
+   "now": {
+    "zh": "DRfold2 已于 2026-02-17 在期刊发表",
+    "en": "DRfold2 was published in a journal on 2026-02-17"
+   },
+   "source_url": "https://doi.org/10.1371/journal.pbio.3003659",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported.bench-25-rnapuzzles",
+   "was": {
+    "zh": "三条路线都有 RNA-Puzzles 成绩",
+    "en": "All three lines had RNA-Puzzles results"
+   },
+   "now": {
+    "zh": "只有 RhoFold+ 的回溯成立，另两条未证实（未核实 / unverified）",
+    "en": "Only the RhoFold+ retrospective holds; the other two are unconfirmed (unverified)"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.03.05.641632v1.full",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "research-only；DRfold2 未声明许可，trRosettaRNA2 只提供在线服务",
+    "en": "Research-only; DRfold2 states no licence and trRosettaRNA2 offers only an online service"
+   },
+   "now": {
+    "zh": "open：三者权重均可公开下载；DRfold2 的 README 含 MIT 条文，trRosettaRNA2 有 Apache-2.0 开源仓库",
+    "en": "Open: all three weights download publicly; the DRfold2 README carries MIT text and trRosettaRNA2 has an Apache-2.0 open repository"
+   },
+   "source_url": "https://github.com/YangLab-SDU/trRosettaRNA2",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "first_release.date",
+  "family.members[0].first_release.date",
+  "family.members[2].first_release.date",
+  "latest_update.date",
+  "benchmarks_reported[1]"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-rna-structure-models/",
+  "en": "/bio/benchmark/models/rna-structure-models/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

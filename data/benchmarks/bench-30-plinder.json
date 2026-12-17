@@ -1,0 +1,960 @@
+{
+ "id": "bench-30-plinder",
+ "kind": "benchmark",
+ "nn": "30",
+ "short_slug": "plinder",
+ "names": {
+  "display": {
+   "zh": "PLINDER / PINDER / Runs N' Poses",
+   "en": "PLINDER / PINDER / Runs N' Poses"
+  },
+  "full": {
+   "zh": "PLINDER（蛋白-配体相互作用数据集与评测）、PINDER（蛋白-蛋白相互作用数据集与评测）与 Runs N' Poses（共折叠泛化测试集）",
+   "en": "PLINDER (protein-ligand interaction dataset and evaluation), PINDER (protein-protein interaction dataset and evaluation) and Runs N' Poses (co-folding generalization test set)"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "PLINDER",
+   "PINDER",
+   "Runs N' Poses",
+   "RnP",
+   "PLINDER-PL50",
+   "PLINDER-TIME",
+   "PLINDER-ECOD",
+   "plinder",
+   "pinder"
+  ],
+  "ambiguous_aliases": [
+   "runs-n-poses"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "PLINDER",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-07-17",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "PLINDER bioRxiv v1",
+      "en": "PLINDER bioRxiv v1"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.07.17.603955",
+     "verification": "partial",
+     "note": {
+      "zh": "成员日期依赖仓库与动态页面，未逐项复现",
+      "en": "Member dates rely on repositories and dynamic pages; not fully reproduced"
+     }
+    }
+   },
+   {
+    "name": "PINDER",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-07-19",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "记录依据为 bioRxiv v1；该日期与 PyPI 首次上传同日",
+      "en": "Recorded basis is bioRxiv v1; the date equals the first PyPI upload"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.07.17.603980",
+     "verification": "partial",
+     "note": {
+      "zh": "DOI 字符串提示 2024-07-17/18，bioRxiv 接口未解析",
+      "en": "DOI string suggests 2024-07-17/18; the bioRxiv API did not resolve it"
+     }
+    }
+   },
+   {
+    "name": "Runs N' Poses",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-02-07",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Runs N' Poses bioRxiv v1（DOI 字符串为 2025.02.03，实际发布 2025-02-07）",
+      "en": "Runs N' Poses bioRxiv v1 (DOI string 2025.02.03; posted 2025-02-07)"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.02.03.636309",
+     "verification": "partial",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "三者同属一个组织的防泄漏评测基础设施：PLINDER、PINDER 提供训练与评测切分，Runs N' Poses 对已训练的共折叠模型做事后分层测试。",
+   "en": "All three are leakage-aware infrastructure from one organization: PLINDER and PINDER provide train/test splits; Runs N' Poses stratifies trained co-folding models post hoc."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "structure",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "C+B",
+ "type_note": {
+  "zh": "切分工具与数据资源，加分层静态测试集",
+  "en": "Split tooling and datasets, plus a stratified static test set"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L3",
+  "range": null,
+  "qualifier": {
+   "zh": "严格 OOD 的回顾性切分，无湿实验",
+   "en": "Strict OOD retrospective splits, no wet lab"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "VantAI",
+   "NVIDIA",
+   "MIT CSAIL",
+   "University of Basel",
+   "SIB Swiss Institute of Bioinformatics"
+  ],
+  "org_type": "mixed"
+ },
+ "one_liner": {
+  "zh": "把训练集相似度作为一等切分标准的对接与共折叠泛化评测基础设施。",
+  "en": "Docking and co-folding infrastructure that makes training-set similarity a first-class split criterion."
+ },
+ "first_release": {
+  "date": "2024-07-17",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "族内最早成员 PLINDER 的 bioRxiv v1；PINDER 记录为 2024-07-19，Runs N' Poses 为 2025-02-07。",
+   "en": "bioRxiv v1 of PLINDER, the earliest member; PINDER is recorded as 2024-07-19 and Runs N' Poses as 2025-02-07."
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.07.17.603955",
+  "verification": "partial",
+  "note": {
+   "zh": "成员日期依赖动态页面，见 unverified_fields",
+   "en": "Member dates rely on dynamic pages; see unverified_fields"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-07-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "PLINDER bioRxiv v1",
+    "en": "PLINDER bioRxiv v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.07.17.603955",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-05",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "Runs N' Poses 正式版刊于 Nature Structural & Molecular Biology",
+    "en": "Runs N' Poses final version in Nature Structural & Molecular Biology"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41594-026-01797-5",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2024-08-30",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "plinder 包首次上传 PyPI（pinder 首次上传为 2024-07-19）",
+    "en": "First PyPI upload of the plinder package (pinder first upload 2024-07-19)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://pypi.org/project/plinder/",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-10-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "plinder 1.0.0 在 PyPI 与 GitHub 发布",
+   "en": "plinder 1.0.0 released on PyPI and GitHub"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://pypi.org/project/plinder/",
+  "verification": "partial",
+  "note": null,
+  "description": {
+   "zh": "plinder 1.0.0 发布（移除 Metaflow），之后提交仅涉及文档；pinder 0.6.0（2026-09-14）把数据托管迁至 R2。",
+   "en": "plinder 1.0.0 released (Metaflow removed); later commits are docs-only. pinder 0.6.0 (2026-09-14) moved dataset hosting to R2."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "维护方未公告下一版本或新一届挑战的日期。",
+  "en": "The maintainers have announced no date for a next release or a new challenge round."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "活跃；plinder 1.0.0 于 2026-10-09 发布",
+  "en": "Active; plinder 1.0.0 released 2026-10-09"
+ },
+ "scale": {
+  "summary": {
+   "zh": "PLINDER 449,383 个系统；PINDER 2,319,564 个二聚体；Runs N' Poses 2,073–2,600 个系统。",
+   "en": "PLINDER: 449,383 systems; PINDER: 2,319,564 dimers; Runs N' Poses: 2,073–2,600 systems."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "PLINDER 蛋白-配体系统",
+     "en": "PLINDER protein-ligand systems"
+    },
+    "value": "449,383",
+    "unit": "systems",
+    "version": null
+   },
+   {
+    "label": {
+     "zh": "PLINDER 每系统注释项",
+     "en": "PLINDER annotations per system"
+    },
+    "value": ">500",
+    "unit": "annotations",
+    "version": null
+   },
+   {
+    "label": {
+     "zh": "PINDER 二聚体",
+     "en": "PINDER dimers"
+    },
+    "value": "2,319,564",
+    "unit": "dimers",
+    "version": null
+   },
+   {
+    "label": {
+     "zh": "PINDER apo 单体",
+     "en": "PINDER apo monomers"
+    },
+    "value": "47,717",
+    "unit": "monomers",
+    "version": null
+   },
+   {
+    "label": {
+     "zh": "PINDER AFDB 单体",
+     "en": "PINDER AFDB monomers"
+    },
+    "value": "42,827",
+    "unit": "monomers",
+    "version": null
+   },
+   {
+    "label": {
+     "zh": "PINDER 测试集",
+     "en": "PINDER test set"
+    },
+    "value": "1,955",
+    "unit": "systems",
+    "version": null
+   },
+   {
+    "label": {
+     "zh": "Runs N' Poses 预印本系统数",
+     "en": "Runs N' Poses systems (preprint)"
+    },
+    "value": "2,600",
+    "unit": "systems",
+    "version": "preprint"
+   },
+   {
+    "label": {
+     "zh": "Runs N' Poses 公开版系统数",
+     "en": "Runs N' Poses systems (Polaris release)"
+    },
+    "value": "2,073",
+    "unit": "systems",
+    "version": "Polaris"
+   },
+   {
+    "label": {
+     "zh": "最低相似度档（0–20）系统数",
+     "en": "Systems in the lowest-similarity bin (0–20)"
+    },
+    "value": "76",
+    "unit": "systems",
+    "version": null
+   }
+  ]
+ },
+ "wetlab_refresh": "accumulating",
+ "wetlab_note": {
+  "zh": "不产生新实验数据；随 PDB 周更新复用实验结构。",
+  "en": "No new experimental data; follows weekly PDB updates and reuses experimental structures."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "在与训练集在蛋白、口袋、相互作用和配体上都不相似的新系统上，评估对接与共折叠的泛化能力，并按相似度分档报告。",
+   "en": "Docking and co-folding generalization to systems dissimilar from training data in protein, pocket, interaction and ligand, reported by similarity bin."
+  },
+  "truth": {
+   "zh": "PDB 中已发表的实验结构；Runs N' Poses 取 2021-09-30 之后发布的高分辨率系统。",
+   "en": "Published experimental PDB structures; Runs N' Poses uses high-resolution systems released after 2021-09-30."
+  },
+  "metric_primary": {
+   "zh": "位姿成功率（LDDT-PLI>0.8 且 BiSyRMSD<2 Å）",
+   "en": "Pose success rate (LDDT-PLI > 0.8 and BiSyRMSD < 2 Å)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "PINDER：DockQ 与 iRMSD 类指标",
+    "en": "PINDER: DockQ and iRMSD-type metrics"
+   },
+   {
+    "zh": "按训练集相似度 8 档分层报告",
+    "en": "Results stratified into 8 training-similarity bins"
+   }
+  ],
+  "version_traps": {
+   "zh": "PL50 切分在 v1（2024-04）与 MLSB 挑战所用 v2（2024-06）中系统定义不同，v2 改为只依赖配体距离；不同版本数字不可直接比。",
+   "en": "The PL50 split's system definition differs between v1 (2024-04) and the v2 used in the MLSB challenge (2024-06), which relies on ligand distance only; numbers across versions are not comparable."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "success_rate：LDDT-PLI>0.8 且 BiSyRMSD<2 的预测占比；页面另列 rmsd_success_rate、mean_lddt_pli、coverage",
+   "en": "success_rate: share of predictions with LDDT-PLI > 0.8 and BiSyRMSD < 2; the page also lists rmsd_success_rate, mean_lddt_pli and coverage"
+  },
+  "eval_set": "Runs N' Poses (Polaris preview benchmark, plinder-org/runs-n-poses)",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "AlphaFold3",
+    "model_id": "model-alphafold3",
+    "site_model": true,
+    "score": "success_rate 15.068; rmsd_success_rate 17.808; mean_lddt_pli 0.304; coverage 96.053",
+    "score_unit": null,
+    "metric": {
+     "zh": "success_rate：LDDT-PLI>0.8 且 BiSyRMSD<2 的预测占比；页面另列 rmsd_success_rate、mean_lddt_pli、coverage",
+     "en": "success_rate: share of predictions with LDDT-PLI > 0.8 and BiSyRMSD < 2; the page also lists rmsd_success_rate, mean_lddt_pli and coverage"
+    },
+    "eval_set": "Runs N' Poses (Polaris preview benchmark, plinder-org/runs-n-poses)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-02-04",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+    "note": {
+     "zh": "榜单第一；基准创建于 2025-02-03，图表更新于 2025-02-04，条目无单独日期",
+     "en": "Board top-1; benchmark created 2025-02-03, figure updated 2025-02-04; no per-entry date"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "Boltz-1",
+    "model_id": "model-boltz-1-1x",
+    "site_model": true,
+    "score": "success_rate 5.556; rmsd_success_rate 9.259; mean_lddt_pli 0.250; coverage 71.053",
+    "score_unit": null,
+    "metric": {
+     "zh": "success_rate：LDDT-PLI>0.8 且 BiSyRMSD<2 的预测占比；页面另列 rmsd_success_rate、mean_lddt_pli、coverage",
+     "en": "success_rate: share of predictions with LDDT-PLI > 0.8 and BiSyRMSD < 2; the page also lists rmsd_success_rate, mean_lddt_pli and coverage"
+    },
+    "eval_set": "Runs N' Poses (Polaris preview benchmark, plinder-org/runs-n-poses)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-02-04",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 3,
+    "model_label": "Chai-1",
+    "model_id": "model-chai-1",
+    "site_model": true,
+    "score": "success_rate 4.688; rmsd_success_rate 18.750; mean_lddt_pli 0.281; coverage 84.211",
+    "score_unit": null,
+    "metric": {
+     "zh": "success_rate：LDDT-PLI>0.8 且 BiSyRMSD<2 的预测占比；页面另列 rmsd_success_rate、mean_lddt_pli、coverage",
+     "en": "success_rate: share of predictions with LDDT-PLI > 0.8 and BiSyRMSD < 2; the page also lists rmsd_success_rate, mean_lddt_pli and coverage"
+    },
+    "eval_set": "Runs N' Poses (Polaris preview benchmark, plinder-org/runs-n-poses)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-02-04",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 4,
+    "model_label": "Protenix",
+    "model_id": "model-protenix",
+    "site_model": true,
+    "score": "success_rate 1.471; rmsd_success_rate 11.765; mean_lddt_pli 0.251; coverage 89.474",
+    "score_unit": null,
+    "metric": {
+     "zh": "success_rate：LDDT-PLI>0.8 且 BiSyRMSD<2 的预测占比；页面另列 rmsd_success_rate、mean_lddt_pli、coverage",
+     "en": "success_rate: share of predictions with LDDT-PLI > 0.8 and BiSyRMSD < 2; the page also lists rmsd_success_rate, mean_lddt_pli and coverage"
+    },
+    "eval_set": "Runs N' Poses (Polaris preview benchmark, plinder-org/runs-n-poses)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-02-04",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Pearl",
+    "model_id": "model-pearl",
+    "site_model": true,
+    "score": "85.2% (<2 Å, PoseBusters-valid, best@5); 70.0% at <1 Å",
+    "score_unit": null,
+    "metric": {
+     "zh": "RMSD<2 Å 且通过 PoseBusters 有效性检查的比例（best@5）",
+     "en": "Share with RMSD < 2 Å and PoseBusters-valid (best@5)"
+    },
+    "eval_set": "Runs N' Poses (702-structure filtered subset, Pearl paper)",
+    "source_type": "self",
+    "date": {
+     "date": "2025-10",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/pdf/2510.24670",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/pdf/2510.24670",
+    "note": {
+     "zh": "口径不同（best@5，过滤后的 702 个结构子集），不能与 Polaris 榜单数字比较",
+     "en": "Different protocol (best@5, filtered 702-structure subset); not comparable with the Polaris board"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "AlphaFold3",
+    "model_id": "model-alphafold3",
+    "site_model": true,
+    "score": "74.4% (<2 Å, best@5); 61.5% at <1 Å",
+    "score_unit": null,
+    "metric": {
+     "zh": "RMSD<2 Å 的比例（best@5）",
+     "en": "Share with RMSD < 2 Å (best@5)"
+    },
+    "eval_set": "Runs N' Poses (702-structure filtered subset, Pearl paper)",
+    "source_type": "third",
+    "date": {
+     "date": "2025-10",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/pdf/2510.24670",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/pdf/2510.24670",
+    "note": {
+     "zh": "二手数字，引自 Pearl 论文对照表；同表另有 Boltz、Chai-1、Protenix 结果",
+     "en": "Second-hand, quoted from the Pearl paper's comparison table, which also lists Boltz, Chai-1 and Protenix"
+    },
+    "second_hand": true,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "PLINDER、PINDER 本身无榜单；唯一榜单是 Polaris 上的 Runs N' Poses 预览基准，绝对值远低于论文叙事且分档计数自相矛盾，不宜读作真实排序。较新模型均为自报或二手，在各自子集上评测，未排名。",
+   "en": "PLINDER and PINDER have no board; the only board is a Polaris preview of Runs N' Poses whose values sit far below the paper and whose bin counts conflict, so it is not a true ordering. Newer models are self-reported or second-hand on own subsets, unranked."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-isodde",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://zenodo.org/records/18606681",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "技术报告称在 Runs N' Poses 最难相似度档显著优于对照，无数字页",
+    "en": "Tech report claims a large gain in the hardest Runs N' Poses bin; no numeric page"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-openfold3",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://portal.openfold.omsf.io/reports/of3p2_technical_report.pdf",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "README 柱状图含 Runs N' Poses，正文无数字",
+    "en": "Runs N' Poses appears in a README bar chart; no numbers in text"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-pearl",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2510.24670v2",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "Runs N' Poses best@5；对照模型由 Pearl 作者重跑",
+    "en": "Runs N' Poses best@5; baselines rerun by the Pearl authors"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-nesso-1",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "复核中补入的遗漏候选并获确认",
+    "en": "A missing candidate added and confirmed in the review"
+   },
+   "resolution": {
+    "zh": "同一句话点名的第三个结构基准，指标与对照来源相同，并有同样的过滤条件说明，归为改协议自报。",
+    "en": "Third structural benchmark named in the same sentence, with the same metrics, baseline sourcing and filtering caveat; classed as a modified-protocol self-report."
+   }
+  },
+  {
+   "model_id": "model-protenix",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2510.24670",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "v1 自报仅限所有模型都有结果的子集，只有图；另有 Pearl 论文第三方数字",
+    "en": "v1 self-report on the subset where all models have results, figure only; plus a third-party figure in the Pearl paper"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-alphafold3",
+   "relation_type": "cited-as-comparison-only",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/pdf/2510.24670",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "数字引自 Pearl 论文，二手",
+    "en": "Numbers quoted second-hand from the Pearl paper"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-boltz-1-1x",
+   "relation_type": "cited-as-comparison-only",
+   "source_type": "third",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "medium",
+   "verification": "unverified",
+   "note": {
+    "zh": "数字引自 Pearl 论文",
+    "en": "Numbers from the Pearl paper"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-boltz-2",
+   "relation_type": "cited-as-comparison-only",
+   "source_type": "third",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "medium",
+   "verification": "unverified",
+   "note": {
+    "zh": "引自 Pearl 论文，并标注不可直接比；官方评测文档不含本基准",
+    "en": "Quoted in the Pearl paper and flagged not directly comparable; its official evaluation docs omit this benchmark"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-chai-1",
+   "relation_type": "cited-as-comparison-only",
+   "source_type": "third",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "medium",
+   "verification": "unverified",
+   "note": {
+    "zh": "数字引自 Pearl 论文",
+    "en": "Quoted from the Pearl paper"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-af2dock",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "成功率仅以图呈现，正文无数值；另一抗体/纳米抗体测试集不属本协议",
+    "en": "Success rates appear only in figures; a separate antibody/nanobody test set is not part of this protocol"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [
+  {
+   "model_id": "model-proteina-complexa",
+   "note": {
+    "zh": "本基准族只作为蛋白-配体训练数据出现，不构成配对",
+    "en": "This family appears only as protein-ligand training data, which is not a pairing"
+   },
+   "source_url": "https://arxiv.org/abs/2603.27950"
+  }
+ ],
+ "n_models_reported": {
+  "counted": 6,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 4,
+   "self-reported-modified-protocol": 2,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 4,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "静态运行，无需自建湿实验。自训模型用 PLINDER-PL50 切分训练并按相似度分档报告，不只报总体；已训练的共折叠模型用 Runs N' Poses 分档。须写明数据版本与切分文件、采样种子数、选姿策略（置信度 top-1 或 best-of-N）及外部预训练模型的训练截止日，并联用 [[b:bench-05-posebusters|PoseBusters]] 的有效性检查。不适用于虚筛富集、亲和力排序与 ADMET。",
+  "en": "Runs statically with no wet lab. Train own models on the PLINDER-PL50 split and report by similarity bin, not just overall; stratify trained co-folding models with Runs N' Poses. State data version and split files, seeds, pose selection (top-1 confidence or best-of-N) and pretraining cutoffs; add [[b:bench-05-posebusters|PoseBusters]] validity checks. Not for screening enrichment, affinity ranking or ADMET."
+ },
+ "pairs_with": [
+  "bench-05-posebusters",
+  "bench-31-foldbench",
+  "bench-33-posex",
+  "bench-22-capri",
+  "bench-06-casf"
+ ],
+ "caveats": [
+  {
+   "zh": "分档数字多为开发方自报且口径不一；系统定义在版本间有变；最低相似度档仅 76 个系统。",
+   "en": "Binned numbers are mostly developer-reported with differing definitions; system definitions changed between versions; the lowest-similarity bin has only 76 systems."
+  },
+  {
+   "zh": "PLINDER 切分只能约束自训模型；对训练集已固定的共折叠模型只能事后分层，相似度按共同近似训练集计算，存在轻微错配。",
+   "en": "PLINDER splits only constrain models trained on them; fixed-training co-folding models can only be stratified post hoc against an approximate shared training set, with slight mismatch."
+  },
+  {
+   "zh": "Polaris 预览榜单数值与论文差距大且分档计数矛盾，不能当真实排序引用。",
+   "en": "The Polaris preview board diverges widely from the paper and has inconsistent bin counts, so it should not be cited as a true ordering."
+  },
+  {
+   "zh": "同名下并存多个子集与 best@5、best@15 等口径，跨论文数字不可横比。",
+   "en": "Several subsets and best@5/best@15 protocols coexist under one name, so numbers across papers are not comparable."
+  },
+  {
+   "zh": "高相似档已近饱和；无直接证据表明分数提升能转化为湿实验成功。",
+   "en": "High-similarity bins are near saturation, and there is no direct evidence that score gains translate into wet-lab success."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2024.07.17.603955",
+   "title": {
+    "zh": "PLINDER 预印本（bioRxiv）",
+    "en": "PLINDER preprint (bioRxiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2024.07.17.603980",
+   "title": {
+    "zh": "PINDER 预印本（bioRxiv）",
+    "en": "PINDER preprint (bioRxiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.02.03.636309v3.full",
+   "title": {
+    "zh": "Runs N' Poses 预印本（bioRxiv v3）",
+    "en": "Runs N' Poses preprint (bioRxiv v3)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41594-026-01797-5",
+   "title": {
+    "zh": "Runs N' Poses 正式版（Nature Structural & Molecular Biology 2026）",
+    "en": "Runs N' Poses final version (Nature Structural & Molecular Biology 2026)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://plinder-org.github.io/plinder/tutorial/dataset.html",
+   "title": {
+    "zh": "PLINDER 数据集文档",
+    "en": "PLINDER dataset documentation"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/plinder-org/plinder",
+   "title": {
+    "zh": "PLINDER 官方仓库",
+    "en": "PLINDER official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/plinder/",
+   "title": {
+    "zh": "plinder（PyPI）",
+    "en": "plinder on PyPI"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/pinder/",
+   "title": {
+    "zh": "pinder（PyPI）",
+    "en": "pinder on PyPI"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://polaris-hub.vercel.app/benchmarks/plinder-org/runs-n-poses",
+   "title": {
+    "zh": "Polaris 上的 Runs N' Poses 预览基准",
+    "en": "Runs N' Poses preview benchmark on Polaris"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://plinder-org.github.io/plinder/examples/mlsb_challenge.html",
+   "title": {
+    "zh": "MLSB 2024 挑战说明",
+    "en": "MLSB 2024 challenge page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2510.24670",
+   "title": {
+    "zh": "Pearl 模型论文（含 Runs N' Poses 对照表）",
+    "en": "Pearl model paper (Runs N' Poses comparison table)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2402.18396",
+   "title": {
+    "zh": "DockGen 论文（前身 ECOD 去泄漏切分）",
+    "en": "DockGen paper (earlier ECOD leakage-aware split)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "n_models_reported",
+   "was": "8",
+   "now": "5 counted under the new relation taxonomy (4 comparison-only citations excluded)",
+   "reason": {
+    "zh": "报告模型数按新关系口径重算，仅作比较引用的条目不计入。",
+    "en": "The count was recomputed under the new relation taxonomy; comparison-only citations are not counted."
+   },
+   "source_url": "https://arxiv.org/abs/2510.24670",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported (Nesso-1)",
+   "was": "not listed",
+   "now": "self-reported-modified-protocol",
+   "reason": {
+    "zh": "复核确认该模型报告自承过滤条件与被引论文不同，归为改协议自报，离开零配对名单。",
+    "en": "The review confirmed its report discloses filtering that differs from the cited paper, so it is a modified-protocol self-report and leaves the zero-pairing list."
+   },
+   "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "non_pairings (Proteina-Complexa)",
+   "was": "candidate pairing",
+   "now": "non-pairing: used only as training data",
+   "reason": {
+    "zh": "本基准族在该模型论文中仅作为训练数据出现，记为非配对。",
+    "en": "This family appears in that model's paper only as training data, so it is recorded as a non-pairing."
+   },
+   "source_url": "https://arxiv.org/abs/2603.27950",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "latest_update",
+  "family.members[0]",
+  "family.members[1]",
+  "family.members[2]",
+  "release_milestones.paper_v1",
+  "models_reported[0]",
+  "models_reported[1]",
+  "models_reported[2]",
+  "models_reported[4]",
+  "models_reported[5]",
+  "models_reported[6]",
+  "models_reported[7]",
+  "models_reported[8]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-30-plinder/",
+  "en": "/bio/benchmark/benchmarks/plinder/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

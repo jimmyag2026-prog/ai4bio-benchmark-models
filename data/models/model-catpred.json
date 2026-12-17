@@ -1,0 +1,384 @@
+{
+ "id": "model-catpred",
+ "kind": "model",
+ "short_slug": "catpred",
+ "names": {
+  "display": {
+   "zh": "CatPred",
+   "en": "CatPred"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文与仓库只用 CatPred 这一名称，未给展开",
+   "en": "The paper and repository use only the name CatPred and give no expansion"
+  },
+  "aliases": [
+   "CatPred",
+   "CatPred-kcat",
+   "CatPred-Km",
+   "CatPred-Ki"
+  ],
+  "ambiguous_aliases": [
+   "CatPred-DB"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "kcat、Km、Ki 三个预测模型出自同一论文与代码库，不拆分；CatPred-DB 是数据集，另有基准页",
+  "en": "The kcat, Km and Ki predictors come from one paper and codebase and are not split; CatPred-DB is a dataset with its own benchmark page"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "由酶序列与底物预测体外 kcat、Km、Ki 并给出不确定度的深度学习框架",
+  "en": "Deep-learning framework predicting in vitro kcat, Km and Ki from enzyme sequence and substrate, with uncertainty estimates"
+ },
+ "org": {
+  "names": [
+   "The Pennsylvania State University (Department of Chemical Engineering)",
+   "Center for Bioenergy Innovation (Oak Ridge, Tennessee)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "酶动力学参数深度预测模型",
+  "en": "Enzyme kinetics deep predictor"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Not stated separately; the repository and the Zenodo records (code and CatPred-DB data) are MIT",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与 Zenodo 数据为 MIT；预训练检查点随一个 10.2 GB 数据包分发，其许可未单独写明",
+   "en": "Code and Zenodo data are MIT; pretrained checkpoints ship in a 10.2 GB data bundle whose licence is not stated separately"
+  }
+ },
+ "first_release": {
+  "date": "2024-04-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Research Square 预印本 v1",
+   "en": "Research Square preprint v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://www.researchsquare.com/article/rs-4166766/v1",
+  "verification": "verified",
+  "note": {
+   "zh": "页面标注发布日 2024-04-18",
+   "en": "The page states a posting date of 2024-04-18"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-04-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Research Square 预印本 v1",
+    "en": "Research Square preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://www.researchsquare.com/article/rs-4166766/v1",
+   "verification": "verified",
+   "note": {
+    "zh": "页面标注发布日 2024-04-18",
+    "en": "The page states a posting date of 2024-04-18"
+   }
+  },
+  "journal_online": {
+   "date": "2025-02-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature Communications 在线发表",
+    "en": "Nature Communications online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41467-025-57215-9",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 在线日；2025-02-14 接收",
+    "en": "Crossref online date; accepted 2025-02-14"
+   }
+  },
+  "code_release": {
+   "date": "2025-01-30",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 1.0.0（同日 1.0.1 与 Zenodo 存档）",
+    "en": "GitHub release 1.0.0 (1.0.1 and the Zenodo archive the same day)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2025-01-30T18:11:47Z",
+   "source_url": "https://github.com/maranasgroup/CatPred/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-03-30",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "README 公告：批量预测网页上线",
+   "en": "README announcement: batch prediction web page live"
+  },
+  "event_kind": "product-update",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/maranasgroup/CatPred#readme",
+  "verification": "partial",
+  "note": {
+   "zh": "日期取自 README 公告文字",
+   "en": "Date taken from the README announcement text"
+  },
+  "description": {
+   "zh": "2026-03-14 起有网页应用；其后只有未发版的推理提速与依赖更新（至 2026-06-15），无新权重",
+   "en": "A web app has existed since 2026-03-14; later changes are untagged inference speedups and dependency updates up to 2026-06-15, with no new weights"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-03 上线网页应用，2026-06 仍有提交",
+  "en": "Web app launched 2026-03; commits continued in 2026-06"
+ },
+ "what_it_does": {
+  "zh": "由酶的氨基酸序列（可选 3D 结构特征）与底物的化学结构，预测体外 kcat、Km、Ki 三个动力学参数，并同时给出预测方差，区分数据噪声与样本不足两类不确定度。论文称加入蛋白语言模型特征与序列注意力的组合表现最好。",
+  "en": "From an enzyme's amino-acid sequence (optionally with 3D-structure features) and the substrate's chemical structure it predicts the in vitro kcat, Km and Ki, and returns a predictive variance separating noise in the data from lack of samples. The paper reports that protein-language-model features with sequence attention performed best."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "BRENDA 与 SABIO-RK 的文献动力学数据（整理为 CatPred-DB）；序列取自 UniProt，结构取自 AlphaFold 数据库，缺失时用 ESMFold",
+    "en": "Literature kinetics from BRENDA and SABIO-RK (curated as CatPred-DB); sequences from UniProt, structures from the AlphaFold database, ESMFold when absent"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文只用公开数据库",
+    "en": "The paper uses only public databases"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "论文为计算评估，无新实验",
+    "en": "The paper is computational evaluation with no new experiments"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-57-catpred-db",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "CatPred-DB (23,197 kcat, 41,174 Km, 11,929 Ki entries); Table 2, mean (standard error) of ten replicate models, held-out / out-of-distribution: R2 kcat 0.6023 (0.0007) / 0.4042 (0.0038), Km 0.6422 (0.0010) / 0.5332 (0.0022), Ki 0.6319 (0.0006) / 0.4462 (0.0012); MAE kcat 0.7138 / 0.9870 (log10)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "基准由同一团队发布；正文与图 3b 另给 R² 0.607、0.648、0.639（留出；Ki 另一处正文作 0.637）与 0.390、0.536、0.409（分布外），与表 2 的重复均值略有不同",
+    "en": "The benchmark is from the same team; the text and Figure 3b also give R2 0.607, 0.648, 0.639 (held-out; another sentence gives 0.637 for Ki) and 0.390, 0.536, 0.409 (out-of-distribution), slightly different from Table 2's replicate means"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "论文图 5：对比基线、DLKcat、UniKP",
+    "en": "Paper Figure 5: baseline, DLKcat and UniKP"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "kcat 的 R² 在 ≤40% 同一性档为 0.365，UniKP 为 0.260（正文）",
+    "en": "kcat R2 in the ≤40% identity band is 0.365 versus 0.260 for UniKP (main text)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：kcat、Km、Ki 的留出集 R² 为 0.60、0.64、0.63，不低于已有模型，并给出每个预测的不确定度。",
+  "en": "Developers report held-out R2 of 0.60, 0.64 and 0.63 for kcat, Km and Ki, at least on par with existing models, with an uncertainty for every prediction."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "EnzyCLIP 预印本在 CatPred-DB 上列出 CatPred 的 kcat R² 0.602、Km 0.642，与原论文一致，未说明是否重跑。",
+  "en": "The EnzyCLIP preprint lists CatPred's kcat R2 0.602 and Km 0.642 on CatPred-DB, matching the original paper without saying whether it reran it."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "美国宾夕法尼亚州立大学化学工程系的学术团队，代码在其课题组的 GitHub 组织下；论文另署名位于橡树岭的生物能源创新中心。",
+   "en": "An academic group in the Department of Chemical Engineering at The Pennsylvania State University, with code under its group GitHub organisation; the paper also lists the Center for Bioenergy Innovation in Oak Ridge."
+  },
+  "funding": {
+   "zh": "论文致谢：美国能源部科学办公室经生物能源创新中心资助（ERKP886），以及美国国家科学基金会的分子制造实验室研究所（2019897）。",
+   "en": "The paper acknowledges the US Department of Energy Office of Science via the Center for Bioenergy Innovation (ERKP886) and the US National Science Foundation's Molecule Maker Lab Institute (2019897)."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "配套 CatPred-DB 数据集、Colab 笔记本与 catpred.com 网页应用；Tamarind Bio 与 Neurosnap 平台也挂有网页版。",
+   "en": "Ships the CatPred-DB dataset, a Colab notebook and the catpred.com web app; the Tamarind Bio and Neurosnap platforms also list web versions."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "CatPred-DB 由同一团队整理，成绩是作者自报；同源性降到 40% 时 kcat 的 R² 由约 0.60 降到约 0.37。",
+   "en": "CatPred-DB is curated by the same team and the scores are self-reported; at 40% identity the kcat R2 falls from about 0.60 to about 0.37."
+  },
+  {
+   "zh": "表 2 是十次重复训练的均值，括号内为标准误，不是单次结果。",
+   "en": "Table 2 gives the mean of ten replicate trainings with the standard error in brackets, not a single run."
+  },
+  {
+   "zh": "动力学标签来自混源文献汇编，论文称预测质量主要受实验不确定度限制。",
+   "en": "The kinetic labels come from mixed literature compilations, and the paper says prediction quality is limited mainly by experimental uncertainty."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "首发取 Research Square 预印本 v1；仓库 2023-10 即创建，首个标签 1.0.0 在 2025-01-30。",
+   "en": "First release uses the Research Square preprint v1; the repository was created in 2023-10 and the first tag, 1.0.0, came on 2025-01-30."
+  },
+  {
+   "zh": "预训练检查点在 10.2 GB 数据包与 CodeOcean 胶囊中；权重自身的许可未单独写明。",
+   "en": "Pretrained checkpoints sit in a 10.2 GB bundle and a CodeOcean capsule; the weights' own licence is not stated separately."
+  },
+  {
+   "zh": "正文与图 3b 的 R² 同表 2 略有出入，本条取表 2 的十次重复均值。",
+   "en": "R2 values in the text and Figure 3b differ slightly from Table 2; this record uses Table 2's ten-replicate means."
+  },
+  {
+   "zh": "网页应用与批量预测页的运营方、定价与限额未在官方页面写明。",
+   "en": "The operator, pricing and limits of the web app and the batch-prediction page are not stated on official pages."
+  },
+  {
+   "zh": "默认流程每行一条序列，多亚基复合体不作为独立链建模（README）。",
+   "en": "The default workflow takes one sequence per row; multi-subunit complexes are not modelled as separate chains (README)."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/s41467-025-57215-9",
+   "title": {
+    "zh": "Nature Communications 论文：CatPred",
+    "en": "Nature Communications paper: CatPred"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+   "title": {
+    "zh": "论文全文（公共存档，含表 2）",
+    "en": "Paper full text (public archive, with Table 2)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://www.researchsquare.com/article/rs-4166766/v1",
+   "title": {
+    "zh": "Research Square 预印本",
+    "en": "Research Square preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/maranasgroup/CatPred",
+   "title": {
+    "zh": "官方仓库（README、MIT 许可、发布页）",
+    "en": "Official repository (README, MIT licence, releases)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.5281/zenodo.14775002",
+   "title": {
+    "zh": "Zenodo：代码存档（1.0.1）",
+    "en": "Zenodo: code archive (1.0.1)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.5281/zenodo.14775076",
+   "title": {
+    "zh": "Zenodo：CatPred-DB 数据",
+    "en": "Zenodo: CatPred-DB data"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://www.catpred.com",
+   "title": {
+    "zh": "CatPred 网页应用",
+    "en": "CatPred web app"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "open_status.weights_license (checkpoints' licence not stated)",
+  "latest_update (date taken from README text, not a release)",
+  "parameter count",
+  "web app operator and pricing"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-catpred/",
+  "en": "/bio/benchmark/models/catpred/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文与仓库只用 CatPred 这一名称，未给展开",
+  "en": "The paper and repository use only the name CatPred and give no expansion"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

@@ -1,0 +1,345 @@
+{
+ "id": "model-chemberta-2",
+ "kind": "model",
+ "short_slug": "chemberta-2",
+ "names": {
+  "display": {
+   "zh": "ChemBERTa-2",
+   "en": "ChemBERTa-2"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方只用 ChemBERTa-2，无展开全名",
+   "en": "Official materials use ChemBERTa-2 only; no expanded name"
+  },
+  "aliases": [
+   "ChemBERTa-2",
+   "ChemBERTa-77M-MTR",
+   "ChemBERTa-77M-MLM",
+   "ChemBERTa-5M-MTR",
+   "ChemBERTa-10M-MTR"
+  ],
+  "ambiguous_aliases": [
+   "ChemBERTa",
+   "ChemBERTa-3"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只写第二代；原版 ChemBERTa（2020）与后继 ChemBERTa-3（2026 训练框架）是不同条目",
+  "en": "Covers the second generation only; the original ChemBERTa (2020) and the successor ChemBERTa-3 (a 2026 training framework) are different items"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "在 PubChem SMILES 上预训练的 RoBERTa 类化学语言模型，比较掩码与多任务回归两种目标",
+  "en": "RoBERTa-style chemical language model pretrained on PubChem SMILES, comparing masked and multitask-regression objectives"
+ },
+ "org": {
+  "names": [
+   "Reverie Labs",
+   "University of California, Berkeley",
+   "MIT CSAIL",
+   "Deep Forest Sciences"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "药物研发初创公司 Reverie Labs、加州大学伯克利分校与 MIT CSAIL 两所高校实验室及科学计算公司 Deep Forest Sciences 联合署名",
+  "en": "Co-authored by the drug-discovery start-up Reverie Labs, university groups at UC Berkeley and MIT CSAIL, and the scientific-computing company Deep Forest Sciences"
+ },
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "SMILES 化学语言模型",
+  "en": "SMILES chemical language model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": null,
+  "code_license": "MIT (companion repositories)",
+  "license_changed": null,
+  "note": {
+   "zh": "权重在 DeepChem 的 Hugging Face 组织下公开下载，模型卡未写许可；配套代码库为 MIT",
+   "en": "Weights are downloadable under DeepChem's Hugging Face organisation with no licence on the model cards; companion code repositories are MIT"
+  }
+ },
+ "first_release": {
+  "date": "2022-09-05",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 预印本 v1 提交",
+   "en": "arXiv preprint v1 submitted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2209.01712",
+  "verification": "verified",
+  "note": {
+   "zh": "模型库仓库的创建时间戳为迁移批量值，不作首发依据",
+   "en": "The hub repositories' creation timestamps are bulk migration values and are not used"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2022-09-05",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1 提交",
+    "en": "arXiv preprint v1 submitted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2209.01712",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026",
+  "precision": "year",
+  "year_hint": null,
+  "basis": {
+   "zh": "后继 ChemBERTa-3 期刊版",
+   "en": "Successor ChemBERTa-3 journal version"
+  },
+  "event_kind": "successor-model",
+  "timestamp_utc": null,
+  "source_url": "https://pubs.rsc.org/en/content/articlelanding/2026/dd/d5dd00348b",
+  "verification": "partial",
+  "description": {
+   "zh": "后继是训练框架而非本模型的新权重；ChemBERTa-2 自身未见新版本；论文为研讨会稿，无期刊版",
+   "en": "The successor is a training framework, not new weights of this model; ChemBERTa-2 itself shows no new version, and its paper is a workshop paper with no journal version"
+  },
+  "note": {
+   "zh": "Crossref 只给出 2026 年，具体日期未核",
+   "en": "Crossref gives only the year 2026; the exact date is unchecked"
+  }
+ },
+ "status": "superseded",
+ "status_note": {
+  "zh": "后继 ChemBERTa-3 已于 2026 年发表",
+  "en": "The successor ChemBERTa-3 was published in 2026"
+ },
+ "what_it_does": {
+  "zh": "RoBERTa 架构的 SMILES 语言模型，在最多 7700 万个 PubChem 化合物上预训练，比较掩码语言模型与多任务回归（预测 RDKit 计算的 200 个分子性质）两种目标及数据规模的影响，再在 MoleculeNet 上微调评测。",
+  "en": "A RoBERTa-architecture SMILES language model pretrained on up to 77 million PubChem compounds, comparing masked language modelling with multitask regression (predicting 200 RDKit-computed properties) and the effect of data size, then fine-tuned and evaluated on MoleculeNet."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "最多 7700 万条 PubChem SMILES；回归标签由 RDKit 计算，不含实验数据",
+    "en": "Up to 77 million PubChem SMILES; regression labels are RDKit-computed, with no experimental data"
+   },
+   "source_url": "https://arxiv.org/html/2209.01712v1"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文未提私有数据；微调用公开 MoleculeNet",
+    "en": "The paper mentions no private data; fine-tuning uses public MoleculeNet"
+   },
+   "source_url": "https://arxiv.org/html/2209.01712v1"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/html/2209.01712v1"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/html/2209.01712v1"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-03-moleculenet",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "MoleculeNet single-task subsets, authors' own DeepChem Bemis-Murcko scaffold 80/10/10 split (03b)",
+   "source_url": "https://arxiv.org/html/2209.01712v1",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "用自建 scaffold 切分与单任务子集，非推荐口径；不能与其他论文数字直接比",
+    "en": "Uses the authors' own scaffold split and single-task subsets rather than the recommended protocol; not directly comparable with other papers' numbers"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "预训练规模与目标对比",
+    "en": "Pretraining size and objective comparison"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "比较 5M、10M、77M 数据与两种目标，在 MoleculeNet 子集上评测",
+    "en": "Compares 5M, 10M and 77M pretraining sets and two objectives on MoleculeNet subsets"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在 MoleculeNet 上与现有先进架构相当。",
+  "en": "Developers report: competitive with existing state-of-the-art architectures on MoleculeNet."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方在站内协议上的独立评测；后继框架论文由同一生态发表",
+  "en": "No third-party evaluation under a site protocol was found; the successor framework paper comes from the same ecosystem"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "作者来自一家药物研发初创公司（Reverie Labs）、加州大学伯克利分校、MIT CSAIL 与 Deep Forest Sciences；权重发布在 DeepChem 的 Hugging Face 组织下。",
+   "en": "Authors come from the drug-discovery start-up Reverie Labs, UC Berkeley, MIT CSAIL and Deep Forest Sciences; weights are published under DeepChem's Hugging Face organisation."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "论文未列资助方，只提到使用 AWS 算力",
+   "en": "The paper lists no funders and mentions only AWS compute"
+  },
+  "products_partnerships": {
+   "zh": "后继 ChemBERTa-3 的仓库在 Deep Forest Sciences 的 GitHub 组织下，并集成进 DeepChem。",
+   "en": "The successor ChemBERTa-3's repository sits under Deep Forest Sciences' GitHub organisation and is integrated into DeepChem."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-molformer-xl",
+   "model-minimol"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "论文用自建 scaffold 切分与单任务子集，与其他论文的 MoleculeNet 数字不可直接比较。",
+   "en": "The paper uses its own scaffold split and single-task subsets, so its numbers are not directly comparable with other MoleculeNet papers."
+  },
+  {
+   "zh": "多任务回归的标签由 RDKit 计算，模型没有见过实验标签。",
+   "en": "The multitask-regression labels are RDKit-computed, so pretraining saw no experimental labels."
+  },
+  {
+   "zh": "更新判断：本模型自身无新版本，后继 ChemBERTa-3 是另一个框架。",
+   "en": "Update status: this model has no new version of its own, and the successor ChemBERTa-3 is a separate framework."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "模型卡未写许可，权重的使用条款不明。",
+   "en": "The model cards state no licence, so the weights' terms of use are unclear."
+  },
+  {
+   "zh": "论文是研讨会稿，没有期刊版本。",
+   "en": "The paper is a workshop paper with no journal version."
+  },
+  {
+   "zh": "后继的发表日期只核到年份。",
+   "en": "The successor's publication date is verified only to the year."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2209.01712",
+   "title": {
+    "zh": "arXiv 摘要页",
+    "en": "arXiv abstract page"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2209.01712v1",
+   "title": {
+    "zh": "论文全文（arXiv HTML）",
+    "en": "Paper full text (arXiv HTML)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/seyonechithrananda/bert-loves-chemistry",
+   "title": {
+    "zh": "配套代码库（MIT）",
+    "en": "Companion code repository (MIT)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/deepchem/deepchem",
+   "title": {
+    "zh": "DeepChem 代码库（MIT）",
+    "en": "DeepChem repository (MIT)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/DeepChem",
+   "title": {
+    "zh": "DeepChem 的 Hugging Face 组织",
+    "en": "DeepChem's Hugging Face organisation"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://pubs.rsc.org/en/content/articlelanding/2026/dd/d5dd00348b",
+   "title": {
+    "zh": "后继 ChemBERTa-3（期刊版）",
+    "en": "Successor ChemBERTa-3 (journal version)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/deepforestsci/chemberta3",
+   "title": {
+    "zh": "ChemBERTa-3 仓库",
+    "en": "ChemBERTa-3 repository"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "benchmarks_reported[0]",
+  "latest_update.date",
+  "open_status.weights_license"
+ ],
+ "as_of": "2026-12-08",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-chemberta-2/",
+  "en": "/bio/benchmark/models/chemberta-2/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

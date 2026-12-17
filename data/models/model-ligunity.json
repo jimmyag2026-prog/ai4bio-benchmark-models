@@ -1,0 +1,380 @@
+{
+ "id": "model-ligunity",
+ "kind": "model",
+ "short_slug": "ligunity",
+ "names": {
+  "display": {
+   "zh": "LigUnity",
+   "en": "LigUnity"
+  },
+  "full": {
+   "zh": "Ligand unified affinity",
+   "en": "Ligand unified affinity"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "LigUnity",
+   "LigUnity_VS"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖 LigUnity；筛选与 hit-to-lead 检查点同属一个模型",
+  "en": "Covers LigUnity only; the screening and hit-to-lead checkpoints belong to one model"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "把口袋与配体嵌入同一空间、用余弦相似度预测结合亲和力的基础模型",
+  "en": "Foundation model embedding pockets and ligands in one space, predicting affinity by cosine similarity"
+ },
+ "org": {
+  "names": [
+   "International Digital Economy Academy (IDEA)",
+   "XtalPi",
+   "University of Washington"
+  ],
+  "global_entity_ids": [
+   "xtalpi"
+  ]
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "粤港澳大湾区数字经济研究院（IDEA）、晶泰科技（XtalPi）与华盛顿大学联合署名",
+  "en": "Co-authored by the International Digital Economy Academy (IDEA), XtalPi and the University of Washington"
+ },
+ "country": [
+  "CN",
+  "US"
+ ],
+ "model_class": {
+  "zh": "亲和力基础模型（口袋-配体共嵌入）",
+  "en": "Affinity foundation model (pocket-ligand embedding)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (Hugging Face model card metadata)",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0；筛选检查点在 Hugging Face，卡片许可标 MIT；训练数据在 figshare",
+   "en": "Code is Apache-2.0; screening checkpoints are on Hugging Face with an MIT licence tag; training data is on figshare"
+  }
+ },
+ "first_release": {
+  "date": "2025-02-21",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1 posted",
+   "en": "bioRxiv preprint v1 posted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.02.17.638554",
+  "verification": "verified",
+  "note": {
+   "zh": "v1 题名不同；v2 起改为现用题名",
+   "en": "v1 had a different title; the current title starts at v2"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-02-21",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1 posted",
+    "en": "bioRxiv preprint v1 posted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.02.17.638554",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-09-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Patterns 在线发表",
+    "en": "Patterns online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
+   "verification": "verified",
+   "note": {
+    "zh": "全文页写明发表日 2025-09-17",
+    "en": "The full-text page gives 2025-09-17"
+   }
+  },
+  "code_release": {
+   "date": "2025-08-07",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布标签 publish（v0.0）",
+    "en": "GitHub release tag publish (v0.0)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/IDEA-XL/LigUnity/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-09-17",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Patterns 期刊版发表",
+   "en": "Journal version published in Patterns"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
+  "verification": "verified",
+  "description": {
+   "zh": "此后仓库主分支 2026-03-30 更新训练代码，同日权重库有修改（内容未核）；未见新版本或后继",
+   "en": "The main branch updated training code on 2026-03-30 and the weights repository was modified the same day (content unchecked); no new version or successor found"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "论文后无新版本；仓库 2026-03 仍有代码提交",
+  "en": "No new version since the paper; code commits continued in 2026-03"
+ },
+ "what_it_does": {
+  "zh": "用口袋与配体在共享空间中的余弦相似度表示亲和力。预训练分两步：用骨架判别分开活性与非活性化合物，再用药效团排序在同一口袋内排列活性配体；可零样本使用，也可少量数据微调做 hit-to-lead。",
+  "en": "Represents affinity as cosine similarity between pocket and ligand in a shared space. Pre-training has two steps: scaffold discrimination to separate active from inactive compounds, then pharmacophore ranking to order active ligands within a pocket. It can be used zero-shot or fine-tuned on little data for hit-to-lead."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PocketAffDB：约 80 万条亲和力数据，来自 BindingDB 2024m5、ChEMBL 34 与 PDB 结构",
+    "en": "PocketAffDB: about 0.8 million affinity points from BindingDB 2024m5, ChEMBL 34 and PDB structures"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文未提及私有或专有训练数据",
+    "en": "The paper mentions no private or proprietary training data"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "无新实验；TYK2 数据与全部基准均来自既有来源",
+    "en": "No new experiments; the TYK2 data and all benchmarks come from existing sources"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-46-fep",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "FEP+ / JACS eight-target benchmark (46a) and Merck FEP benchmark (46b), zero-shot and 20/40/60/80% fine-tuning",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "论文说明预训练阶段剔除了与 FEP 基准相似的测定与配体以避免泄漏；成绩以箱线图呈现，本记录不转引数值",
+    "en": "The paper says assays similar to the FEP benchmarks and the benchmark ligands were removed from pre-training to avoid leakage; results are box plots and no values are quoted here"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "虚拟筛选基准（DUD-E、DEKOIS 2.0、LIT-PCBA）",
+    "en": "Virtual-screening benchmarks (DUD-E, DEKOIS 2.0, LIT-PCBA)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "论文另在这些筛选集上与多种方法比较；本记录未把它们登记为配对",
+    "en": "The paper also compares against many methods on these screening sets; this record does not register them as pairings"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "TYK2 主动学习案例",
+    "en": "TYK2 active-learning case"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "用主动学习框架在 TYK2 数据上做 hit-to-lead 演示，数据取自既有来源",
+    "en": "A hit-to-lead demonstration with an active-learning framework on existing TYK2 data"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在 FEP 的 JACS 与 Merck 两个基准上预测结合自由能达到当前最优，并在 DUD-E 与 DEKOIS 2.0 上优于 24 种对照方法。",
+  "en": "Developers report: state-of-the-art binding free-energy prediction on the JACS and Merck FEP benchmarks, and better than 24 compared methods on DUD-E and DEKOIS 2.0."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方在站内协议上的独立评测；后续论文只把它当基线或改造对象",
+  "en": "No third-party evaluation under a site protocol was found; later papers use it only as a baseline or adapt it"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "深圳的数字经济研究院（IDEA）、药物研发公司晶泰科技（XtalPi）与华盛顿大学计算机学院联合署名；仓库在 IDEA 的 GitHub 组织下。",
+   "en": "Co-authored by the International Digital Economy Academy in Shenzhen, the drug-discovery company XtalPi and the University of Washington's computer-science school; the repository sits under an IDEA GitHub organisation."
+  },
+  "funding": {
+   "zh": "论文致谢仅列深港科技创新合作区（河套）的一项资助，涉及六位作者。",
+   "en": "The acknowledgments list only a grant from the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone, covering six authors."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": null,
+  "products_partnerships_null_reason": {
+   "zh": "已读页面未提商业产品或合作",
+   "en": "The pages read mention no product or partnership"
+  },
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "FEP 基准的泄漏风险由作者自己说明并作了剔除，成绩仍属自报。",
+   "en": "The authors themselves describe the FEP-benchmark leakage risk and removed overlapping data, but the results remain self-reported."
+  },
+  {
+   "zh": "两个 FEP 协议成绩以箱线图呈现，没有可转引的单一数值。",
+   "en": "Both FEP protocols are shown as box plots with no single quotable value."
+  },
+  {
+   "zh": "站内另有 DUD-E 等筛选类 benchmark，本记录未新增配对。",
+   "en": "The site has screening benchmarks such as DUD-E, but this record adds no pairings for them."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "README 的许可徽章链接指向无关项目的文件，许可以 LICENSE 文件与模型卡元数据为准。",
+   "en": "The README's licence badges link to files of an unrelated project; the LICENSE file and model-card metadata are authoritative."
+  },
+  {
+   "zh": "2026-03-30 的权重库修改内容未核，不计入新版本。",
+   "en": "The content of the 2026-03-30 weights-repository modification is unchecked and not counted as a new version."
+  },
+  {
+   "zh": "论文本身未陈述代码或权重许可；许可信息来自仓库与模型卡。",
+   "en": "The paper itself states no code or weights licence; licence information comes from the repository and model card."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
+   "title": {
+    "zh": "论文全文（Patterns，公共存档）",
+    "en": "Paper full text (Patterns, public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1016/j.patter.2025.101371",
+   "title": {
+    "zh": "Patterns 论文（DOI）",
+    "en": "Patterns paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.02.17.638554",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/IDEA-XL/LigUnity",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/IDEA-XL/LigUnity/releases",
+   "title": {
+    "zh": "官方仓库发布页",
+    "en": "Official repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/fengb/LigUnity_VS",
+   "title": {
+    "zh": "筛选检查点（Hugging Face）",
+    "en": "Screening checkpoints (Hugging Face)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://idea-xl.github.io/LigUnity",
+   "title": {
+    "zh": "项目页",
+    "en": "Project page"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "latest_update.description (weights repo change)"
+ ],
+ "as_of": "2026-12-08",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-ligunity/",
+  "en": "/bio/benchmark/models/ligunity/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

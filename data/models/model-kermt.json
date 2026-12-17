@@ -1,0 +1,456 @@
+{
+ "id": "model-kermt",
+ "kind": "model",
+ "short_slug": "kermt",
+ "names": {
+  "display": {
+   "zh": "KERMT",
+   "en": "KERMT"
+  },
+  "full": {
+   "zh": "Kinetic GROVER Multi-Task",
+   "en": "Kinetic GROVER Multi-Task"
+  },
+  "aliases": [
+   "KERMT",
+   "Contrastive KERMT",
+   "NV-KERMT-70M-v2"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "KERMT v1",
+    "id_or_null": "model-kermt",
+    "first_release": {
+     "date": "2025-10-14",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "首篇预印本",
+      "en": "First preprint"
+     },
+     "event_kind": "paper-revision",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2510.12719v1",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "Contrastive KERMT v2.0",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-06-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "第二篇预印本与权重上传",
+      "en": "Second preprint and weight upload"
+     },
+     "event_kind": "new-weights",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2606.11508",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "v1 与对比学习版 v2.0 是两篇论文、两套权重，成绩不得互相代入",
+   "en": "v1 and the contrastive v2.0 are two papers with separate weights; results must not be carried across"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "图 Transformer 化学预训练模型，多任务微调与加速，面向药企内部 ADMET 预测",
+  "en": "Graph-transformer chemical pretrained model with multitask fine-tuning and acceleration for in-house ADMET prediction"
+ },
+ "org": {
+  "names": [
+   "Merck & Co., Inc. (Modeling & Informatics)",
+   "NVIDIA (BioNeMo)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "药企 Merck 的研究部门与 NVIDIA BioNeMo 团队联合开发",
+  "en": "Joint work of a Merck research department and NVIDIA's BioNeMo team"
+ },
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "性质预测（图 Transformer 预训练 + 多任务微调）",
+  "en": "Property prediction (graph-transformer pretraining + multitask fine-tuning)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "v2.0 weights: NVIDIA Open Model License; v2.1 weights (2026-12-11): NVIDIA Open Model Agreement; both state commercial use and derivative models are allowed",
+  "code_license": "Apache-2.0",
+  "license_changed": {
+   "date": "2026-12-11",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "v2.1 权重改按 NVIDIA Open Model Agreement 分发（v2.0 权重为 Open Model License）",
+    "en": "v2.1 weights are distributed under the NVIDIA Open Model Agreement (v2.0 weights used the Open Model License)"
+   },
+   "timestamp_utc": "2026-12-11T22:56:20Z",
+   "source_url": "https://github.com/NVIDIA-BioNeMo/KERMT/releases/tag/v2.1.0",
+   "verification": "verified",
+   "note": null
+  },
+  "note": {
+   "zh": "代码 Apache-2.0；权重两版许可文本不同，均写明可商用、可做衍生模型；仓库已迁移",
+   "en": "Code is Apache-2.0; the two weight versions carry different NVIDIA licence texts, both allowing commercial use and derivative models; the repository moved to NVIDIA-BioNeMo"
+  }
+ },
+ "first_release": {
+  "date": "2025-10-14",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "首篇预印本（arXiv 2510.12719）",
+   "en": "First preprint (arXiv 2510.12719)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2510.12719v1",
+  "verification": "partial",
+  "note": {
+   "zh": "该 arXiv 编号与日期沿用站上记录，本轮未重新取回元数据",
+   "en": "The arXiv id and date are carried over from the site record and were not re-fetched this round"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-10-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "首篇预印本",
+    "en": "First preprint"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2510.12719v1",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-10-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "首篇预印本",
+    "en": "First preprint"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2510.12719v1",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-03-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub v1.0.1（v1.0.0 更早）",
+    "en": "GitHub v1.0.1 (v1.0.0 earlier)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/NVIDIA-Digital-Bio/KERMT/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2026-06-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "v2 权重上传模型托管平台",
+    "en": "v2 weights uploaded to the model hosting platform"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-12-11",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub release v2.1.0",
+   "en": "GitHub release v2.1.0"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2026-12-11T22:56:20Z",
+  "source_url": "https://github.com/NVIDIA-BioNeMo/KERMT/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "v2.1 发布新的预训练权重（CYP 扩充语料重训），预训练较 v2.0 快 2.4–7.0 倍，并支持多卡微调；权重许可名称随之改为 Open Model Agreement",
+   "en": "v2.1 ships new pretrained weights (retrained on a CYP-extended corpus), with pretraining 2.4-7.0x faster than v2.0 and multi-GPU finetuning; the weights licence is now named the Open Model Agreement"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有新版本、新权重与新预印本",
+  "en": "New version, new weights and a new preprint within 12 months"
+ },
+ "what_it_does": {
+  "zh": "在腾讯 AI Lab 的图 Transformer 化学预训练架构 GROVER 上改造：保留原子与键的消息传递加 Transformer，预训练用两个公开化合物库共千万量级分子，重点在多任务微调以及硬件侧的加速与显存优化。定位是 Merck 内部 ADMET 生产模型：对照 [[m:model-chemprop-v2|Chemprop]] 的多任务版，并与 [[m:model-minimol|MiniMol]]、[[m:model-mole|MolE]] 同属预训练 ADMET 路线。",
+  "en": "Adapts GROVER, Tencent AI Lab's graph-transformer chemical pretraining architecture - atom and bond message passing plus a transformer - pretrained on tens of millions of molecules from two public compound libraries, with the emphasis on multitask fine-tuning and hardware-side acceleration and memory optimisation. It is positioned as a production ADMET model inside Merck, compared against the multitask variant of [[m:model-chemprop-v2|Chemprop]] and sitting on the same pretrained-ADMET track as [[m:model-minimol|MiniMol]] and [[m:model-mole|MolE]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "25 个公开 ADMET 端点共 114,112 个化合物，另一公开集 6 端点 3,521 个化合物；预训练用两个公开库共 1,100 万个化合物",
+    "en": "25 public ADMET endpoints with 114,112 compounds plus another public set of 6 endpoints and 3,521 compounds; pretraining on 11 million compounds from two public libraries"
+   },
+   "source_url": "https://arxiv.org/html/2510.12719v1"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "药企内部 ADMET 数据：30 个端点、800,733 个化合物，测至 2024 年，不公开",
+    "en": "In-house pharma ADMET data: 30 endpoints, 800,733 compounds measured through 2024, not public"
+   },
+   "source_url": "https://arxiv.org/html/2510.12719v1"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "内部数据属企业历史测定，不是为本模型新产",
+    "en": "The in-house data are the company's historical measurements, not generated for this model"
+   },
+   "source_url": "https://arxiv.org/html/2510.12719v1"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "药企内部 ADMET 端点组（时间切分）",
+    "en": "In-house pharma ADMET endpoint set (time split)"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "30 个端点、约 80 万化合物的时间切分评测，与多任务图网络及另一预训练模型对比；数据不公开，外部无法复现",
+    "en": "A time-split evaluation over 30 endpoints and about 800k compounds against a multitask graph network and another pretrained model; the data are not public and cannot be reproduced externally"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "自建公开文献 ADMET 集与第三方公开集",
+    "en": "Own public-literature ADMET set and a third-party public set"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "25 个公开端点与一个 6 端点公开集；同一论文中这两处的排序与内部集相反，优劣随设置变化",
+    "en": "25 public endpoints plus a six-endpoint public set; in the same paper these two reverse the ordering seen on the in-house set, so the ranking depends on the setting"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "相似度分桶泛化分析",
+    "en": "Similarity-binned generalisation analysis"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "按化学相似度分桶比较，作者称各桶均优于多任务图网络基线，全部为自报",
+    "en": "Comparison by chemical-similarity bin, with the authors reporting an advantage over the multitask graph-network baseline in every bin; all self-reported"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：多任务微调显著优于未预训练的图网络基线，数据量越大优势越明显，并提供加速实现。",
+  "en": "Developers report: multitask fine-tuning clearly beats non-pretrained graph-network baselines, with the advantage growing at larger data sizes, plus an accelerated implementation."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "无公开 benchmark 配对，也未检出第三方评测；关键结果依赖不公开的企业内部数据",
+  "en": "No site-benchmark pairing and no third-party evaluation found; the key results rest on non-public in-house data"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Merck & Co., Inc.（总部新泽西州 Rahway，美国与加拿大以外称 MSD）的 Modeling & Informatics 部门与 NVIDIA BioNeMo 团队合著，论文署名地址分别为南旧金山与圣克拉拉。Healthcare Brew 2025-12-11 报道双方发布本模型，Merck 于 2026-03-19 发布企业故事页介绍。",
+   "en": "Co-authored by the Modeling & Informatics department of Merck & Co., Inc. (headquartered in Rahway, New Jersey; known as MSD outside the US and Canada) and NVIDIA's BioNeMo team, with paper addresses in South San Francisco and Santa Clara. Healthcare Brew reported the joint release on 2025-12-11, and Merck published a corporate story page on 2026-03-19."
+  },
+  "funding": {
+   "zh": "论文声明工作由 Merck Sharp & Dohme LLC（Merck & Co., Inc. 子公司）与 NVIDIA 资助，属两家企业内部研发，无单独融资；算力来源未披露。",
+   "en": "The paper states the work was funded by Merck Sharp & Dohme LLC (a subsidiary of Merck & Co., Inc.) and NVIDIA; it is internal corporate R&D with no separate financing, and the compute source is not disclosed."
+  },
+  "products_partnerships": {
+   "zh": "KERMT 自述为腾讯 AI Lab 开源模型 GROVER 的增强再实现；代码在 GitHub NVIDIA-Digital-Bio 组织下以 Apache-2.0 开源，v2.0 权重 NV-KERMT-70M-v2 采用 NVIDIA Open Model License，并上线 NVIDIA BioNeMo 与 Clara 开放模型平台。",
+   "en": "KERMT describes itself as an enhanced reimplementation of GROVER, the open model from Tencent AI Lab; the code is open under Apache-2.0 in the NVIDIA-Digital-Bio GitHub organisation, the v2.0 weights NV-KERMT-70M-v2 use the NVIDIA Open Model License, and the model is offered on NVIDIA's BioNeMo and Clara open-model platforms."
+  },
+  "related_models": [
+   "model-chemprop-v2",
+   "model-minimol",
+   "model-mole",
+   "model-genmol"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "最有信息量的结果来自企业内部数据集，但数据不公开，外部无法复现或核对。",
+   "en": "The most informative results come from the in-house dataset, which is not public and cannot be reproduced or checked externally."
+  },
+  {
+   "zh": "没有任何站内公开 benchmark 成绩，不能与 [[m:model-admet-ai|ADMET-AI]]、[[m:model-minimol|MiniMol]] 直接比。",
+   "en": "There are no site-benchmark results, so it cannot be compared directly with [[m:model-admet-ai|ADMET-AI]] or [[m:model-minimol|MiniMol]]."
+  },
+  {
+   "zh": "「优于图网络基线」只在多任务设置与内部 assay 上成立：同一论文的公开集与第三方集上排序相反，全部为自报。",
+   "en": "The advantage over graph-network baselines holds only in the multitask setting on the in-house assays; the same paper's public and third-party sets reverse the order, and all of it is self-reported."
+  },
+  {
+   "zh": "[[b:bench-04-tdc|TDC]] 配对不成立：论文全文未出现该 benchmark。",
+   "en": "The [[b:bench-04-tdc|TDC]] pairing does not hold: that benchmark does not appear in the paper."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "零配对：无任何站内公开 benchmark 成绩。",
+   "en": "Zero pairings: no results on any site benchmark."
+  },
+  {
+   "zh": "关键对照依赖不公开的药企内部数据。",
+   "en": "The key comparison depends on non-public in-house pharma data."
+  },
+  {
+   "zh": "v1 与对比学习版 v2.0 是两套权重，成绩不可互相代入。",
+   "en": "v1 and the contrastive v2.0 are different weights; results cannot be carried across."
+  },
+  {
+   "zh": "首发日期沿用站上记录，本轮未重新取回元数据。",
+   "en": "The first-release date is carried over from the site record and was not re-fetched this round."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2510.12719v1",
+   "title": {
+    "zh": "首篇预印本",
+    "en": "First preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2510.12719v1",
+   "title": {
+    "zh": "首篇预印本全文",
+    "en": "First preprint full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2606.11508",
+   "title": {
+    "zh": "对比学习版预印本",
+    "en": "Contrastive-version preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/NVIDIA-Digital-Bio/KERMT/releases",
+   "title": {
+    "zh": "代码发布列表",
+    "en": "Code release list"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2",
+   "title": {
+    "zh": "v2 权重页",
+    "en": "v2 weights page"
+   },
+   "kind": "package-registry",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "benchmarks_reported",
+   "was": "候选配对 [[b:bench-04-tdc|TDC]]",
+   "now": "非配对：论文全文未出现该 benchmark，实际基准为内部集与两个公开集",
+   "source_url": "https://arxiv.org/html/2510.12719v1",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": "2025-10 预印本",
+   "now": "2026-06-10 对比学习版 v2.0（代码、权重与新预印本）",
+   "source_url": "https://github.com/NVIDIA-Digital-Bio/KERMT/releases",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "研究用途限定（research-only）",
+    "en": "Research-only"
+   },
+   "now": {
+    "zh": "开放：许可文本写明可商用、可创建并分发衍生模型（v2.0 为 Open Model License，v2.1 为 Open Model Agreement）",
+    "en": "Open: the licence text states commercial use is allowed and derivative models may be created and distributed (Open Model License for v2.0, Open Model Agreement for v2.1)"
+   },
+   "source_url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2/blob/main/LICENSE",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "release_milestones.paper_v1",
+  "release_milestones.first_public_evidence"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-kermt/",
+  "en": "/bio/benchmark/models/kermt/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {}
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

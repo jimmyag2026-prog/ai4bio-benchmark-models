@@ -1,0 +1,297 @@
+{
+ "id": "model-seedproteo",
+ "kind": "model",
+ "short_slug": "seedproteo",
+ "names": {
+  "display": {
+   "zh": "SeedProteo",
+   "en": "SeedProteo"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "SeedProteo"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型条目，非家族",
+  "en": "Single-model entry, not a family"
+ },
+ "domain": "protein",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "基于扩散的全原子从头蛋白设计模型，面向结合体设计",
+  "en": "Diffusion-based all-atom de novo protein design model for binders"
+ },
+ "org": {
+  "names": [
+   "ByteDance Seed"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "从头结合体设计",
+  "en": "De novo binder design"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "仅网页服务，未列出权重或代码",
+   "en": "Web server only; no weights or code listed"
+  }
+ },
+ "first_release": {
+  "date": "2025-12-30",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "arXiv 2512.24192 v1 提交",
+   "en": "arXiv 2512.24192 v1 submitted"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2512.24192",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-12-30",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2512.24192",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-02-24",
+  "precision": "day",
+  "event_kind": "new-version",
+  "basis": {
+   "zh": "arXiv v2，新增体外实验结果",
+   "en": "arXiv v2 adding in vitro results"
+  },
+  "description": {
+   "zh": "arXiv v2 补入湿实验结果；未见代码或权重，只能通过网页服务访问",
+   "en": "arXiv v2 adds wet-lab results; no code or weights found, access only via the web server"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2512.24192",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有新版本论文",
+  "en": "New paper version within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把 [[m:model-seedfold|SeedFold]] 的折叠架构改造成生成器，同时设计序列与结构，用于从头设计靶点结合蛋白。只通过网页服务提供。",
+  "en": "Adapts the [[m:model-seedfold|SeedFold]] folding architecture into a generator that co-designs sequence and structure for de novo target binders. Available only through a web server."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开结构库单体约 50 万、PDB 双链复合物约 5 万，另约 10 万合成结构域相互作用对",
+    "en": "~500k monomers from public structure databases, ~50k two-chain PDB complexes, plus ~100k synthetic domain-interaction pairs"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "两个靶点的湿实验仅用于验证",
+    "en": "Wet lab used only for validation on two targets"
+   },
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "两靶点结合测定",
+    "en": "Binding assays on two targets"
+   },
+   "modality": "protein binder",
+   "targets": 2,
+   "designs_tested": 20,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "两个靶点各 10 个设计，全部表达；摘要给出 70–80% 的命中区间，逐靶点命中数与最佳亲和力的具体数值只在图中，不引",
+    "en": "10 designs each on two targets, all expressed; the abstract gives a 70–80% hit range, while per-target hit counts and exact best affinities sit in figures and are not cited"
+   },
+   "success_rate": "abstract states a 70-80% hit rate",
+   "affinity_best": "PD-L1 皮摩尔级、RBD 亚纳摩尔级（区间口径）/ picomolar for PD-L1 and sub-nanomolar for RBD (range only)",
+   "version": "arXiv v2",
+   "source_type": "CRO",
+   "source_url": "https://arxiv.org/html/2512.24192v2",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "论文说明由 CRO 执行，非独立复现；只给区间，不给图中四个具体数值",
+    "en": "The paper states a CRO executed the assays; not an independent replication. Only ranges are given, not the four figure values"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "无条件单体生成",
+    "en": "Unconditional monomer generation"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "长度 100–1000、三种拓扑，与若干开源生成模型比较",
+    "en": "Lengths 100–1000 and three topologies, compared with several open generative models"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "计算结合体设计",
+    "en": "In silico binder design"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "10 个靶点、每靶点约 1,000 个设计，用自家折叠模型做判别",
+    "en": "10 targets with about 1,000 designs each, judged by its own folding model"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称在开源方法中计算结合体设计成功率最高，并在两个靶点上达到 70–80% 的湿实验命中区间",
+  "en": "Developers report the highest in silico binder design success among open methods and a 70–80% wet-lab hit range on two targets"
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "第三方研究未点名本模型",
+  "en": "Third-party work does not name it"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方为字节跳动的基础模型研究部门 ByteDance Seed（论文署名），同属其 AI for Science 方向的还有 SeedFold 与开源的 [[m:model-protenix|Protenix]]；资金来自字节跳动内部，字节跳动未上市。",
+   "en": "The developer is ByteDance Seed, ByteDance's foundation-model research division (as credited on the paper); its AI for Science work also includes SeedFold and the open-source [[m:model-protenix|Protenix]]. Funded internally by ByteDance, which is privately held."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "字节跳动内部研发预算，无模型层面的融资",
+   "en": "Internal ByteDance R&D budget; no model-level funding"
+  },
+  "products_partnerships": {
+   "zh": "论文称蛋白表达与 SPR 测定由药明康德（WuXi AppTec）完成。据媒体报道，字节跳动的 AI 药物发现业务 2026-06 开始分拆为 Anew Labs（新生实验室），2026-09 据路透报道融资约 2.9 亿美元、估值约 15 亿美元、字节保留约 56%；报道未点名 SeedProteo，模型仍署 ByteDance Seed。",
+   "en": "The paper says protein expression and SPR assays were run by WuXi AppTec. Per media reports, ByteDance began spinning its AI drug-discovery unit out as Anew Labs in 2026-06, and Reuters reported in 2026-09 a raise of about US$290M at about US$1.5B, with ByteDance keeping about 56%. The reports do not name SeedProteo, which remains credited to ByteDance Seed."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-seedfold",
+   "model-protenix",
+   "model-boltzgen",
+   "model-la-proteina"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "湿实验由 CRO 执行，判别器也来自同一团队的折叠模型，不构成独立验证",
+   "en": "The wet lab was CRO-executed and the discriminator is the same team's folding model; not independent validation"
+  },
+  {
+   "zh": "只有两个靶点、各 10 个设计，规模小；逐靶点数值不可引",
+   "en": "Only two targets with 10 designs each: small scale, and per-target values cannot be cited"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "闭源，仅网页服务，外部无法复现",
+   "en": "Closed, web-service only; cannot be reproduced externally"
+  },
+  {
+   "zh": "摘要的命中区间与图中具体数值不一致，按区间记",
+   "en": "The abstract's hit range and the figure values differ; the range is recorded"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2512.24192",
+   "title": {
+    "zh": "arXiv 预印本 2512.24192",
+    "en": "arXiv preprint 2512.24192"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://seedfold.github.io/",
+   "title": {
+    "zh": "官方页面 seedfold.github.io",
+    "en": "Official page seedfold.github.io"
+   },
+   "kind": "company-blog",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://thenextweb.com/news/bytedance-anew-labs-290m-ai-drug-discovery",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-seedproteo/",
+  "en": "/bio/benchmark/models/seedproteo/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

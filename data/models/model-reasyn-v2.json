@@ -1,0 +1,472 @@
+{
+ "id": "model-reasyn-v2",
+ "kind": "model",
+ "short_slug": "reasyn-v2",
+ "names": {
+  "display": {
+   "zh": "ReaSyn v2",
+   "en": "ReaSyn v2"
+  },
+  "full": null,
+  "aliases": [
+   "ReaSyn v2",
+   "NV-ReaSyn-AR-166M-v2",
+   "NV-ReaSyn-EB-174M-v2"
+  ],
+  "ambiguous_aliases": [
+   "ReaSyn"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "ReaSyn v1",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-09-19",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "预印本 v1",
+      "en": "Preprint v1"
+     },
+     "event_kind": "paper-revision",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2509.16084",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "ReaSyn v2 (AR-166M)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-01-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "检查点文件首次提交",
+      "en": "First commit of the checkpoint files"
+     },
+     "event_kind": "new-weights",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/nvidia/NV-ReaSyn-EB-174M-v2",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "ReaSyn v2 (EB-174M)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-01-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "检查点文件首次提交",
+      "en": "First commit of the checkpoint files"
+     },
+     "event_kind": "new-weights",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/nvidia/NV-ReaSyn-EB-174M-v2",
+     "verification": "partial",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "本记录以第二版为主，v1 与 v2 论文题目不同且 v2 不再描述 v1 的强化学习微调",
+   "en": "This record centres on the second version; the two papers carry different titles and v2 no longer describes the reinforcement-learning step of v1"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "可合成性投影模型，为分子生成可购砌块的合成路径",
+  "en": "Synthesisability projection model that builds a synthesis route from purchasable building blocks"
+ },
+ "org": {
+  "names": [
+   "NVIDIA",
+   "KAIST"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "NVIDIA 研究团队与韩国科学技术院（KAIST）合作",
+  "en": "Collaboration between an NVIDIA research team and KAIST"
+ },
+ "country": [
+  "US",
+  "KR"
+ ],
+ "model_class": {
+  "zh": "分子生成（合成路径预测）",
+  "en": "Molecule generation (synthesis route prediction)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "NVIDIA Open Model License",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0，两个第二版检查点在公开模型库，权重按开发方自有开放模型许可发布",
+   "en": "Code under Apache-2.0 with two second-version checkpoints in a public model hub under the developer's own open model licence"
+  }
+ },
+ "first_release": {
+  "date": "2025-09-19",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v1",
+   "en": "Preprint v1"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2509.16084",
+  "verification": "verified",
+  "note": {
+   "zh": "v2 检查点为 2026-01 上线",
+   "en": "The v2 checkpoints went up in January 2026"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-09-19",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2509.16084",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-09-19",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2509.16084",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-01-11",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "默认分支说明文件更新",
+    "en": "README update on the default branch"
+   },
+   "event_kind": "documentation-update",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/NVIDIA-Digital-Bio/ReaSyn",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2026-01-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "第二版检查点文件提交",
+    "en": "Second-version checkpoint files committed"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/nvidia/NV-ReaSyn-EB-174M-v2",
+   "verification": "partial",
+   "note": {
+    "zh": "模型卡另标 2026-01-08 为检查点发布日",
+    "en": "The model card also gives 2026-01-08 as the checkpoint release date"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-01-12",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方平台公告（本轮未复核）",
+    "en": "Developer platform announcement (not reverified this round)"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/NVIDIA-Digital-Bio/ReaSyn",
+   "verification": "unverified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-01-11",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "默认分支的说明文件修改",
+   "en": "README edit on the default branch"
+  },
+  "event_kind": "documentation-update",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/NVIDIA-Digital-Bio/ReaSyn",
+  "verification": "verified",
+  "description": {
+   "zh": "默认分支最近一次实质修改为说明文件更新；解码与索引加速的代码只存在于三个未合并的拉取请求分支上，2026-10-15 的提交只是引用信息更新。",
+   "en": "The last substantive change on the default branch is a README update; decoding and index speed-ups exist only on three unmerged pull-request branches, and an October 2026 commit only updates citation details."
+  },
+  "note": {
+   "zh": "站上原把未合并分支上的工作写成已交付更新",
+   "en": "The site previously described unmerged branch work as a delivered update"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "主分支只见文档与引用更新，无新权重",
+  "en": "Only documentation and citation updates on the main branch; no new weights"
+ },
+ "what_it_does": {
+  "zh": "用编码器-解码器把合成路径当作推理链生成，为不可合成的分子找到可由目录砌块与反应模板拼出的近似物；第二版加入自底向上与自顶向下的树搜索，再用一个离散流模型对路径做插入、删除与替换的整体编辑。与同机构的 [[m:model-genmol|GenMol]] 同属分子生成线，但目标是可合成性而非通用生成。",
+  "en": "Generates synthesis routes as reasoning chains with an encoder-decoder, finding, for an unsynthesisable molecule, a close analogue assembled from catalogue building blocks and reaction templates; the second version adds bottom-up and top-down tree search plus a discrete-flow model that edits a route by insertion, deletion and substitution. It sits on the same molecule-generation line as [[m:model-genmol|GenMol]] from the same organisation but targets synthesisability rather than general generation."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "一家供应商目录的 211,220 个可购砌块与 115 个反应模板，沿用既有文献的设置",
+    "en": "211,220 purchasable building blocks from one supplier catalogue and 115 reaction templates, following an existing published setup"
+   },
+   "source_url": "https://arxiv.org/html/2509.16084v2"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "自产的 1,050 万条路径训练数据全部由计算生成",
+    "en": "The 10.5 million in-house training routes are all computationally generated"
+   },
+   "source_url": "https://arxiv.org/html/2509.16084v2"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-19-pmo",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2509.16084v2",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "按该协议的 15 个任务报告，不是全部任务；对照含不加合成约束的进化基线与三个合成约束方法",
+    "en": "Reported on 15 of that protocol's tasks rather than all of them, against an unconstrained evolutionary baseline and three synthesis-constrained methods"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "合成路径重建",
+    "en": "Synthesis route reconstruction"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "在三个来源各 1,000 个分子上重建路径，与两个合成约束方法对照",
+    "en": "Route reconstruction on 1,000 molecules from each of three sources, against two synthesis-constrained methods"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "命中扩展与代理优化",
+    "en": "Hit expansion and surrogate optimisation"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "以两个计算代理打分做类似物扩展与优化，并用一个逆合成工具检查可及性",
+    "en": "Analogue expansion and optimisation scored by two computational surrogates, with route accessibility checked by a retrosynthesis tool"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "未进入第三方横评",
+    "en": "Absent from a third-party comparison"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "一项横评该方向多个模型的会议论文名单中未见本模型",
+    "en": "A conference paper comparing several models in this area does not list it"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在加入可合成性约束后仍保持与不受约束优化方法相当的优化能力，并在路径重建与命中扩展上优于既有合成约束方法。",
+  "en": "Developers report: keeping optimisation on a par with unconstrained methods while enforcing synthesisability, and beating existing synthesis-constrained methods at route reconstruction and hit expansion."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方评测；一项同方向横评的名单中没有本模型",
+  "en": "No third-party evaluation was found, and a comparison in the same area does not list it"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "由 NVIDIA（纳斯达克 NVDA）研究团队与韩国科学技术院（KAIST）合作完成，KAIST 一侧有一位作者；v2 检查点由 NVIDIA 在 Hugging Face 发布，归入 BioNeMo 模型集合并带 Clara 标签。NVIDIA 的生命科学业务以 BioNeMo 开发平台与 Clara 开放模型家族承载。",
+   "en": "Produced by an NVIDIA (Nasdaq: NVDA) research team with one author from the Korea Advanced Institute of Science and Technology (KAIST); NVIDIA published the v2 checkpoints on Hugging Face in its BioNeMo collection with a Clara tag. NVIDIA's life-science business runs through the BioNeMo development platform and the Clara open model family."
+  },
+  "funding": {
+   "zh": "属 NVIDIA 内部研发，无单独融资；KAIST 一侧资助未在已读论文部分找到。",
+   "en": "Internal NVIDIA research with no separate funding; KAIST-side funding is not stated in the parts of the paper read."
+  },
+  "products_partnerships": {
+   "zh": "与本模型同批发布的还有一个 RNA 方向模型与若干化学工具库；2026-01-12 NVIDIA 与 Eli Lilly and Company 宣布在旧金山湾区共建 AI 联合创新实验室，五年内最多共同投入 10 亿美元用于人才、基础设施与算力，双方出资拆分未披露。",
+   "en": "Released alongside an RNA model and several chemistry tool libraries. On 2026-01-12 NVIDIA and Eli Lilly and Company announced an AI co-innovation lab in the San Francisco Bay Area, with up to $1B jointly over five years for talent, infrastructure and compute; the split is undisclosed."
+  },
+  "related_models": [
+   "model-genmol",
+   "model-saturn",
+   "model-reinvent-4"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "与不加合成约束的优化方法持平，意思是约束没有损失优化能力，不等于优于其他优化方法。",
+   "en": "Matching an unconstrained optimiser means the constraint costs nothing, not that it beats other optimisers."
+  },
+  {
+   "zh": "路径重建成绩对分子来源极敏感，与训练砌块同源的集合上明显偏高。",
+   "en": "Reconstruction depends heavily on where the molecules come from and looks far better on the set that shares a source with the training blocks."
+  },
+  {
+   "zh": "「可合成」由模板与砌块库定义，不等于湿实验能做出来，论文没有实验合成验证。",
+   "en": "Synthesisable here means definable by templates and a catalogue, not demonstrably makeable; the paper contains no experimental synthesis."
+  },
+  {
+   "zh": "最近一次实质事件是文档更新，加速代码仍停在未合并分支。",
+   "en": "The latest substantive event is a documentation update, with the speed-up code still sitting on unmerged branches."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "站内配对只覆盖该协议的部分任务。",
+   "en": "Its pairing here covers only part of that protocol's task set."
+  },
+  {
+   "zh": "可合成性由计算工具判定，无实验验证。",
+   "en": "Synthesisability is judged by computational tools with no experimental check."
+  },
+  {
+   "zh": "训练路径数据全部由计算生成。",
+   "en": "The training routes are entirely computationally generated."
+  },
+  {
+   "zh": "模型卡与仓库对检查点发布日给出相差一天的两种说法。",
+   "en": "Model card and repository give checkpoint release dates one day apart."
+  },
+  {
+   "zh": "平台公告日本轮未复核。",
+   "en": "The platform announcement date was not reverified this round."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2509.16084",
+   "title": {
+    "zh": "预印本 v1 2025",
+    "en": "Preprint v1 2025"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2509.16084v2",
+   "title": {
+    "zh": "预印本 v2 全文",
+    "en": "Preprint v2 full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/NVIDIA-Digital-Bio/ReaSyn",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/nvidia/NV-ReaSyn-EB-174M-v2",
+   "title": {
+    "zh": "第二版检查点模型卡",
+    "en": "Second-version checkpoint model card"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2026-07-18（未合并分支上的加速提交）",
+   "now": "2026-01-11（默认分支说明文件更新），事件类型改为文档更新",
+   "source_url": "https://github.com/NVIDIA-Digital-Bio/ReaSyn",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "release_milestones.official_announcement",
+  "training_data.b_private_licensed"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-reasyn-v2/",
+  "en": "/bio/benchmark/models/reasyn-v2/"
+ },
+ "names_full_null_reason": {
+  "zh": "名称为代号加版本，论文未给展开全名",
+  "en": "A code name plus version, with no expanded form in the paper"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

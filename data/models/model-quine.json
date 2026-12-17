@@ -1,0 +1,354 @@
+{
+ "id": "model-quine",
+ "kind": "model",
+ "short_slug": "quine",
+ "names": {
+  "display": {
+   "zh": "Quine",
+   "en": "Quine"
+  },
+  "full": null,
+  "aliases": [
+   "Microsoft Quine"
+  ],
+  "ambiguous_aliases": [
+   "Quine"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一系统，无后续版本",
+  "en": "A single system with no later version"
+ },
+ "domain": "text-agents",
+ "domains_secondary": [
+  "single-cell"
+ ],
+ "one_liner": {
+  "zh": "Microsoft Research 的生物世界模型加研究 harness，限研究用途",
+  "en": "Microsoft Research's biology world model plus research harness, research use only"
+ },
+ "org": {
+  "names": [
+   "Microsoft Research"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "agent / 世界模型 + harness",
+  "en": "Agent / world model + harness"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "首批仅限 Quine Fellows 计划与选定研究合作，仅供研究用途",
+   "en": "Initially limited to the Quine Fellows programme and selected collaborations, research use only"
+  }
+ },
+ "first_release": {
+  "date": "2026-09-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Microsoft Research 官方博客",
+   "en": "Microsoft Research official blog"
+  },
+  "event_kind": "product-update",
+  "timestamp_utc": null,
+  "source_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-09-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方博客",
+    "en": "Official blog"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-09-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方博客",
+    "en": "Official blog"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-09-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "发布后未检出更新",
+   "en": "No update found after launch"
+  },
+  "event_kind": "none-since-release",
+  "timestamp_utc": null,
+  "source_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+  "verification": "verified",
+  "description": {
+   "zh": "未检出发布后更新（截至 2026-11-16）；访问限于 Quine Fellows 与选定合作，计划经 Microsoft Discovery 扩大，未给时间",
+   "en": "No later sourced event found (as of 2026-11-16); access is limited to Quine Fellows and selected collaborations, with broader access via Microsoft Discovery planned without a timeline"
+  },
+  "note": null
+ },
+ "status": "product-only",
+ "status_note": {
+  "zh": "闭源，限定访问",
+  "en": "Closed, restricted access"
+ },
+ "what_it_does": {
+  "zh": "由两部分组成：覆盖基因组、蛋白、化学、RNA、细胞状态与生物影像的多模态世界模型，以及把模型、科学工具、文献与研究者连起来的 harness；Quine 提出预测，由湿实验检验。与偏假设生成的 [[m:model-co-scientist|Co-Scientist]]、偏工具编排的 [[m:model-biomni|Biomni]] 相比，特点是把自有预测模型与湿实验伙伴绑在同一研究项目里；细胞状态预测可对照 [[m:model-state|STATE]]。",
+  "en": "Two parts: a multimodal world model spanning genomics, proteins, chemistry, RNA, cell state and bioimaging, and a harness linking models, scientific tools, literature and researchers; Quine makes predictions that are tested in the wet lab. Compared with hypothesis-focused [[m:model-co-scientist|Co-Scientist]] and tool-orchestrating [[m:model-biomni|Biomni]], it ties its own predictive models to a wet-lab partner within one research programme; for cell-state prediction compare [[m:model-state|STATE]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "未披露具体数据集",
+    "en": "No datasets named"
+   },
+   "source_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "胰腺癌患者来源 ex vivo 模型来自与 Broad 的多年合作，是否用于训练未说明",
+    "en": "Pancreatic-cancer patient-derived ex vivo models come from a multi-year collaboration with Broad; whether they were used for training is not stated"
+   },
+   "source_url": "https://www.microsoft.com/en-us/research/project/project-ex-vivo/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "胰腺癌细胞状态转换预测由 Broad 方面的 ex vivo 实验检验",
+    "en": "Pancreatic-cancer cell-state predictions were tested in ex vivo experiments on the Broad side"
+   },
+   "source_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "胰腺癌细胞状态转换",
+    "en": "PDAC cell-state transition"
+   },
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "未披露计数：博客只说对\"数千个\"化合物排序、挑出\"少数几个\"送检",
+    "en": "No counts disclosed: the blog says only that \"thousands\" of compounds were ranked and \"a handful\" tested"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "developer blog",
+   "source_type": "self",
+   "source_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+   "date": {
+    "date": "2026-09-29",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "官方博客",
+     "en": "Official blog"
+    },
+    "event_kind": "product-update",
+    "timestamp_utc": null,
+    "source_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "unverified",
+   "executor": {
+    "zh": "合作方 Broad Institute 的 ex vivo 实验，非独立复现",
+    "en": "Ex vivo experiments at partner Broad Institute; not independent replication"
+   },
+   "unverified_marker": {
+    "zh": "未核实",
+    "en": "unverified"
+   },
+   "note": {
+    "zh": "博客称排名靠前的化合物产生最大的预期状态位移，另有化合物被预测并确认推向第三种表型；无命中率、阴性结果与对照",
+    "en": "The blog says top-ranked compounds gave the largest intended state shifts and others were predicted and confirmed to push cells to a third phenotype; no hit rate, negatives or controls"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "站内文本与 agent 类 benchmark",
+    "en": "Site text and agent benchmarks"
+   },
+   "category": "none-disclosed",
+   "detail": {
+    "zh": "已核查 [[b:bench-18-labbench|LAB-Bench]]、[[b:bench-29-bixbench|BixBench]]、[[b:bench-23-bioasq|BioASQ]]、[[b:bench-14-pubmedqa|PubMedQA]]、[[b:bench-41-bioml-bench|BioML-bench]]、[[b:bench-42-biomysterybench|BioMysteryBench]]：官方博客无任何 benchmark 分数",
+    "en": "Checked [[b:bench-18-labbench|LAB-Bench]], [[b:bench-29-bixbench|BixBench]], [[b:bench-23-bioasq|BioASQ]], [[b:bench-14-pubmedqa|PubMedQA]], [[b:bench-41-bioml-bench|BioML-bench]], [[b:bench-42-biomysterybench|BioMysteryBench]]: the official blog gives no benchmark score"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "胰腺癌细胞状态转换预测",
+    "en": "PDAC cell-state transition prediction"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "与 Broad 合作，在患者来源 ex vivo 模型上检验化合物排序；数量未披露",
+    "en": "With Broad, compound rankings tested on patient-derived ex vivo models; counts not disclosed"
+   },
+   "source_type": "partner"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：多模态生物世界模型加研究 harness 能快速收敛候选（约一个周末），排名靠前的预测在湿实验中得到证实。",
+  "en": "Developers report: a multimodal biology world model plus research harness narrows candidates quickly (about a weekend), and its top predictions were borne out in wet-lab assays."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "只有媒体评论，未检出第三方复现或定量独立评测",
+  "en": "Only press commentary; no third-party reproduction or quantitative independent evaluation found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Microsoft Research 是微软的研究部门，1991 年成立；官网列出的实验室包括 AI for Science、Redmond、Cambridge（英国）、New England（美国 Cambridge）、纽约、蒙特利尔、班加罗尔与北京等。",
+   "en": "Microsoft Research is Microsoft's research division, founded in 1991; its labs page lists AI for Science, Redmond, Cambridge (UK), New England (Cambridge, MA), New York City, Montréal, Bengaluru and Beijing, among others."
+  },
+  "funding": {
+   "zh": "微软内部研究预算，无独立融资。",
+   "en": "Microsoft's internal research budget; no separate funding."
+  },
+  "products_partnerships": {
+   "zh": "Project Ex Vivo 是 Microsoft 与 Broad Institute 的联合癌症研究合作，Dana-Farber Cancer Institute 提供支持，初期聚焦胰腺癌；访问通路为 Quine Fellows，后续经 Microsoft Discovery。",
+   "en": "Project Ex Vivo is a joint Microsoft and Broad Institute cancer research collaboration supported by Dana-Farber Cancer Institute, initially focused on pancreatic cancer; access runs through Quine Fellows and later Microsoft Discovery."
+  },
+  "related_models": [
+   "model-co-scientist",
+   "model-biomni",
+   "model-state"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "没有任何数值，看不出比其他系统强多少。",
+   "en": "There are no numbers, so its margin over other systems cannot be judged."
+  },
+  {
+   "zh": "胰腺癌案例说明\"预测到湿实验确认\"可行，但没有命中率、阴性结果与对照，不能推断泛化到其他疾病。",
+   "en": "The PDAC case shows prediction-to-wet-lab confirmation is feasible, but with no hit rate, negatives or controls it says nothing about other diseases."
+  },
+  {
+   "zh": "一个周末完成的只是从数千化合物收敛到少数候选这一环，实验体系建立在多年合作之上。",
+   "en": "The weekend covers only narrowing thousands of compounds to a few; the experimental system rests on years of collaboration."
+  },
+  {
+   "zh": "限定访问使外部几乎无法独立评测。",
+   "en": "Restricted access makes independent evaluation nearly impossible."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "湿实验无计数，按未核实处理，不能换算成成功率。",
+   "en": "The wet-lab work has no counts, is treated as unverified and cannot be turned into a success rate."
+  },
+  {
+   "zh": "训练数据完全未披露。",
+   "en": "Training data are entirely undisclosed."
+  },
+  {
+   "zh": "定位为实验性研究技术，开发方提示输出可能不完整或不准确。",
+   "en": "Positioned as experimental research technology; the developers warn outputs may be incomplete or inaccurate."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+   "title": {
+    "zh": "Microsoft Research 官方博客",
+    "en": "Microsoft Research official blog"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/project/project-ex-vivo/",
+   "title": {
+    "zh": "Project Ex Vivo 项目页",
+    "en": "Project Ex Vivo page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/about-microsoft-research/",
+   "title": {
+    "zh": "Microsoft Research 机构介绍",
+    "en": "About Microsoft Research"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "wetlab_validation[0]",
+  "training_data.c_own_wetlab_for_training"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-quine/",
+  "en": "/bio/benchmark/models/quine/"
+ },
+ "names_full_null_reason": {
+  "zh": "产品名，无展开全名",
+  "en": "A product name with no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {}
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库有合作机构页，但无该模型自身的实体页",
+  "en": "The site-wide entity library has a page for the partner institute but none for the model itself"
+ },
+ "status_head": null
+}

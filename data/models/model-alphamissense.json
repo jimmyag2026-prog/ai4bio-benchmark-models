@@ -1,0 +1,422 @@
+{
+ "id": "model-alphamissense",
+ "kind": "model",
+ "short_slug": "alphamissense",
+ "names": {
+  "display": {
+   "zh": "AlphaMissense",
+   "en": "AlphaMissense"
+  },
+  "full": null,
+  "aliases": [
+   "AlphaMissense"
+  ],
+  "ambiguous_aliases": [
+   "AlphaFold"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "本记录只覆盖错义变异模型；同系的基因组与蛋白设计模型各有记录",
+  "en": "Record covers the missense model only; the sibling genomics and protein-design models have their own records"
+ },
+ "domain": "genomics-rna",
+ "domains_secondary": [
+  "protein"
+ ],
+ "one_liner": {
+  "zh": "结构增强的错义变异致病性模型，发布了千万量级人类错义变异预测目录",
+  "en": "Structure-augmented missense pathogenicity model with a large public variant catalogue"
+ },
+ "org": {
+  "names": [
+   "Google DeepMind"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "GB"
+ ],
+ "model_class": {
+  "zh": "变异致病性预测（结构增强蛋白语言模型）",
+  "en": "Variant pathogenicity prediction (structure-augmented protein LM)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": {
+   "date": "2024-03-13",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预测库许可条款更新（仓库最后提交）",
+    "en": "Predictions-database licence update (last repository commit)"
+   },
+   "event_kind": "documentation-update",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/google-deepmind/alphamissense",
+   "verification": "verified",
+   "note": null
+  },
+  "note": {
+   "zh": "预测目录对外开放并允许商业使用，代码开源；本轮未取到权重发布与许可证文本",
+   "en": "The prediction catalogue is open including commercial use and the code is open; no weights release or licence text was retrieved this round"
+  }
+ },
+ "first_release": {
+  "date": "2023-09-19",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "期刊论文发表与开发方博客同日",
+   "en": "Journal paper and developer blog on the same day"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1126/science.adg7492",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2023-09-19",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊论文发表",
+    "en": "Journal paper published"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1126/science.adg7492",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2023-09-19",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊上线",
+    "en": "Journal online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1126/science.adg7492",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2023-09-19",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "代码与预测目录随论文公开",
+    "en": "Code and prediction catalogue released with the paper"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/google-deepmind/alphamissense",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2023-09-19",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方项目页与博客",
+    "en": "Developer project page and blog"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://deepmind.google/research/projects/alphamissense/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2024-03-13",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "仓库最后一次提交：预测库许可条款更新",
+   "en": "Last repository commit: predictions-database licence update"
+  },
+  "event_kind": "none-since-release",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/google-deepmind/alphamissense",
+  "verification": "verified",
+  "description": {
+   "zh": "最近一次有出处的本模型事件为 2024-03 预测库许可更新，仓库其后归档。注（不属本模型更新）：2026-09-08 的变异影响评分是另一条产品线的下游产物，仅二手来源",
+   "en": "The latest sourced event for this model is the 2024-03 predictions-database licence update, after which the repository was archived. Note (not an update to this model): a 2026-09-08 variant-impact score is a downstream product of a different line and is sourced only second-hand"
+  },
+  "note": {
+   "zh": "站上原把 2026-09-08 写成本模型更新，已订正",
+   "en": "The site recorded 2026-09-08 as an update to this model; corrected"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "模型本体自 2024-03 无实质事件，仓库已归档",
+  "en": "No substantive event for the model itself since 2024-03; repository archived"
+ },
+ "what_it_does": {
+  "zh": "从共折叠蛋白结构模型出发，用人类与灵长类群体中常见或未见的变异作弱标签微调，对所有可能的单氨基酸替换打分并公开其中大部分作为预计算目录，供临床与研究按变异查询。与 [[m:model-popeve|popEVE]] 同为错义预测：本模型强调全蛋白组目录，后者强调跨基因校准与罕见病队列；同系另有 [[m:model-alphagenome|AlphaGenome]]（基因组侧）与 [[m:model-alphaproteo|AlphaProteo]]（蛋白设计侧）。",
+  "en": "Starts from a co-folding protein structure model and fine-tunes on weak labels from variants that are common or absent in human and primate populations, scoring every possible single amino-acid substitution and publishing most of them as a precomputed catalogue for clinical and research lookup. Like [[m:model-popeve|popEVE]] it predicts missense effects, but it emphasises a proteome-wide catalogue while the other emphasises cross-gene calibration and rare-disease cohorts; sibling lines are [[m:model-alphagenome|AlphaGenome]] for genomics and [[m:model-alphaproteo|AlphaProteo]] for protein design."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "蛋白序列与结构的进化信息，加公共人群频率库的等位频率",
+    "en": "Evolutionary information from protein sequence and structure plus allele frequencies from public population resources"
+   },
+   "source_url": "https://doi.org/10.1126/science.adg7492"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://doi.org/10.1126/science.adg7492"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "无自做湿实验；模型选择用了临床变异库，开发方图注自承在该基准上可能被高估",
+    "en": "No own wet lab; model selection used a clinical variant database and the developers' own figure note concedes such methods may be overestimated on that benchmark"
+   },
+   "source_url": "https://deepmind.google/research/projects/alphamissense/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-11-clinvar",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://doi.org/10.1126/science.adg7492",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "自建的临床变异留出测试集（非官方划分），另报基因级汇总；口径为开发方自定",
+    "en": "A developer-built held-out clinical variant test set (not an official split) plus a gene-level aggregate; the protocol is the developers' own"
+   }
+  },
+  {
+   "benchmark_id": "bench-13-cagi",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "第三方事后评测、非参赛：原文把它列为表现最好的单一（非 meta）预测器，与另一个非 meta 预测器并列，落后两个 meta 预测器，且未给总体排名",
+    "en": "A third-party post-hoc evaluation, not participation: the source calls it the best single (non-meta) predictor, tied with another non-meta predictor and behind two meta predictors, and gives no overall rank"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "深度突变扫描相关性",
+    "en": "Deep mutational scanning correlation"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "开发方项目页摘要称在二十余个蛋白的 DMS 数据上做相关性评估，不属 44 项内",
+    "en": "The developer project page reports correlation on DMS data for about two dozen proteins, outside the 44"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "第三方变异模型对比（预印本，摘要级）",
+    "en": "Third-party variant-model comparison (preprint, abstract level)"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "另一变异模型的预印本把它作为对照，作者自承部分用临床变异库调参；仅摘要级",
+    "en": "Another variant model's preprint uses it as a baseline and concedes partial tuning on a clinical variant database; abstract level only"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：把结构模型与人群频率弱标签结合后，可对全蛋白组的错义替换给出可直接查询的致病性预测，并优于既有进化类预测器。",
+  "en": "Developers report: combining a structure model with population-frequency weak labels yields directly queryable pathogenicity predictions for proteome-wide missense substitutions and outperforms earlier evolutionary predictors."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "有第三方事后评测（见 [[b:bench-13-cagi|CAGI]] 条目）：被列为最佳单一非 meta 预测器，但落后于 meta 预测器，且非参赛条目。",
+  "en": "A third-party post-hoc evaluation exists (see the [[b:bench-13-cagi|CAGI]] entry): it is listed as the best single non-meta predictor but behind meta predictors, and it was not a participant."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "开发方 Google DeepMind 是 Alphabet 旗下的 AI 研究机构（总部伦敦），2023-04 由 DeepMind 与 Google Research 的 Brain 团队合并而成；本模型的预测目录对外免费开放并允许商业使用。",
+   "en": "The developer is Google DeepMind, Alphabet's AI research unit headquartered in London, formed in 2023-04 by merging DeepMind with the Brain team of Google Research; this model's prediction catalogue is free to use, including commercially."
+  },
+  "funding": {
+   "zh": "资金来自 Alphabet 集团内部研发预算，无独立融资。",
+   "en": "Funded from Alphabet's internal R&D budget, with no separate financing."
+  },
+  "products_partnerships": {
+   "zh": "本模型是 Google DeepMind 共折叠结构模型系列的衍生产物；2026-09-08 Google DeepMind 另一条基因组产品线发布的变异影响评分被报道为结合本模型输出，但仅见二手来源，不作为本模型事件。",
+   "en": "The model derives from Google DeepMind's co-folding structure series; a variant-impact score released on 2026-09-08 by a separate Google DeepMind genomics product line is reported to combine this model's outputs, but only in second-hand sources, so it is not treated as an event for this model."
+  },
+  "related_models": [
+   "model-alphafold3",
+   "model-alphagenome",
+   "model-alphaproteo",
+   "model-popeve"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "临床变异库上的自报数字出自自建留出集，不同论文的同名协议不可直接互比。",
+   "en": "The self-reported clinical-variant figures come from a developer-built held-out set; same-named protocols in different papers are not directly comparable."
+  },
+  {
+   "zh": "判别力高不等于临床可用，证据强度要看阈值处的似然比。",
+   "en": "High discrimination is not clinical usability; evidence strength depends on the likelihood ratio at the chosen threshold."
+  },
+  {
+   "zh": "它被几乎所有后续变异模型引为基线，但未出现在 [[b:bench-02-proteingym|ProteinGym]] 官方汇总表，不能把「被引为基线」当成「上过榜」。",
+   "en": "Nearly every later variant model cites it as a baseline, yet it does not appear in the official [[b:bench-02-proteingym|ProteinGym]] summary tables, so \"cited as a baseline\" must not be read as \"on the board\"."
+  },
+  {
+   "zh": "泄漏疑虑来自在临床变异库上的模型选择，而非直接训练。",
+   "en": "The leakage concern stems from model selection on a clinical variant database, not from training on it directly."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "[[b:bench-13-cagi|CAGI]] 条目是事后评测而非参赛，原文未给总体排名。",
+   "en": "The [[b:bench-13-cagi|CAGI]] entry is a post-hoc evaluation, not participation, and the source gives no overall rank."
+  },
+  {
+   "zh": "临床变异库留出集为开发方自建，非官方划分。",
+   "en": "The held-out clinical variant set is developer-built, not an official split."
+  },
+  {
+   "zh": "模型本体自 2024-03 无实质事件，仓库已归档。",
+   "en": "No substantive event for the model itself since 2024-03; the repository is archived."
+  },
+  {
+   "zh": "2026 年的下游评分来自另一条产品线且仅二手来源。",
+   "en": "The 2026 downstream score belongs to another product line and is sourced only second-hand."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1126/science.adg7492",
+   "title": {
+    "zh": "期刊论文 2023",
+    "en": "Journal paper 2023"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://deepmind.google/research/projects/alphamissense/",
+   "title": {
+    "zh": "开发方项目页",
+    "en": "Developer project page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/google-deepmind/alphamissense",
+   "title": {
+    "zh": "代码与预测库仓库",
+    "en": "Code and predictions repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+   "title": {
+    "zh": "第三方事后评测论文",
+    "en": "Third-party post-hoc evaluation paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://siliconangle.com/2026/09/08/google-deepminds-alphagenome-at",
+   "title": {
+    "zh": "下游产品线报道（二手）",
+    "en": "Downstream product line coverage (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "benchmarks_reported[bench-13-cagi]",
+   "was": "在 CAGI6 的 60 个预测器中排第一",
+   "now": "事后评测、非参赛；原文称其为最佳单一（非 meta）预测器，与另一非 meta 预测器并列、落后两个 meta 预测器，未给总体排名",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": "2026-09-08，产品更新",
+   "now": "2024-03-13，未检出发布后更新（2026 事件属另一产品线，仅二手）",
+   "source_url": "https://github.com/google-deepmind/alphamissense",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": "候选配对 [[b:bench-02-proteingym|ProteinGym]]",
+   "now": "非配对：官方临床与 DMS 零样本汇总表中均未检出该模型条目",
+   "source_url": "https://doi.org/10.1126/science.adg7492",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "background.products_partnerships",
+  "release_milestones.code_release",
+  "open_status.weights",
+  "open_status.code_license"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-alphamissense/",
+  "en": "/bio/benchmark/models/alphamissense/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文未给展开全名",
+  "en": "The paper gives no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1,
+   "retrospective-dataset-use": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

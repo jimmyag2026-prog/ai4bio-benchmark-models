@@ -1,0 +1,446 @@
+{
+ "id": "model-tamgen",
+ "kind": "model",
+ "short_slug": "tamgen",
+ "names": {
+  "display": {
+   "zh": "TamGen",
+   "en": "TamGen"
+  },
+  "full": null,
+  "aliases": [
+   "TamGen"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型，无家族成员与后继",
+  "en": "A single model with no family members or successor"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "靶点感知分子生成模型，按蛋白口袋条件生成并精修化合物",
+  "en": "Target-aware molecule generator that conditions on a protein pocket and refines compounds"
+ },
+ "org": {
+  "names": [
+   "Microsoft Research AI for Science",
+   "Global Health Drug Discovery Institute (GHDDI)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "微软研究院部门与非营利药物研发机构 GHDDI 合作",
+  "en": "Collaboration between a Microsoft Research unit and the non-profit drug-discovery institute GHDDI"
+ },
+ "country": [
+  "CN",
+  "US"
+ ],
+ "model_class": {
+  "zh": "靶点条件分子生成（化学语言模型 + 口袋编码）",
+  "en": "Target-conditioned molecule generation (chemical language model + pocket encoder)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "CC-BY-4.0",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT（微软与 SigmaGenX 两个仓库）；权重在 Zenodo，CC BY 4.0，须署名",
+   "en": "Code is MIT in both the Microsoft and SigmaGenX repositories; weights are on Zenodo under CC BY 4.0 with attribution required"
+  }
+ },
+ "first_release": {
+  "date": "2024-01-08",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 posted（登记机构记录）",
+   "en": "Preprint posted (registry record)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.crossref.org/works/10.1101/2024.01.08.574635",
+  "verification": "verified",
+  "note": {
+   "zh": "原记为 2024-01（仅月份），按登记记录升级到日级",
+   "en": "Previously recorded as 2024-01 (month only); upgraded to day precision from the registry record"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2024-01-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 posted",
+    "en": "Preprint posted"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1101/2024.01.08.574635",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2024-01-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1101/2024.01.08.574635",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2024-10-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊发表（DOI 10.1038/s41467-024-53632-4）",
+    "en": "Journal publication (DOI 10.1038/s41467-024-53632-4)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41467-024-53632-4",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2024-10-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "期刊正式发表",
+   "en": "Journal publication"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s41467-024-53632-4",
+  "verification": "partial",
+  "description": {
+   "zh": "期刊发表为最近一次有出处的实质事件；代码仓库无 release，最后提交 2025-09-24（维护性，内容未查）",
+   "en": "Journal publication is the latest sourced substantive event; the repository has no releases and its last commit (2025-09-24) is maintenance whose content was not inspected"
+  },
+  "note": {
+   "zh": "维护性提交晚于期刊日期，但维护提交是否计为更新的口径未定，故标未核实",
+   "en": "Maintenance commits post-date the journal event, but the policy on counting maintenance commits is unsettled, so this is flagged unverified"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "仅维护性提交，最后一次为 2025-09-24",
+  "en": "Maintenance commits only, the last on 2025-09-24"
+ },
+ "what_it_does": {
+  "zh": "在化合物语言模型上加入蛋白口袋的上下文编码，实现靶点条件下的分子生成，并支持在已有分子基础上精修；论文走设计—精修—实验的完整流程，由大厂实验室一侧生成化合物、非营利药物研究所一侧做结合分析、构效关系与酶活实验。与 [[m:model-genmol|GenMol]]、[[m:model-saturn|Saturn]] 的差别是有真实湿实验闭环，但不参与公开优化榜。",
+  "en": "Adds a protein-pocket context encoder to a chemical language model for target-conditioned generation and refinement of existing molecules; the paper runs a full design-refine-test loop, with the big-lab side generating compounds and a nonprofit drug-research institute doing binding analysis, structure-activity work and enzyme assays. Unlike [[m:model-genmol|GenMol]] and [[m:model-saturn|Saturn]] it closes a real wet-lab loop but does not compete on public optimisation suites."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "解码器在公开化合物库随机抽取的 1,000 万条 SMILES 上预训练；靶点条件训练用 [[b:bench-32-crossdocked|CrossDocked2020]] 等复合物集",
+    "en": "Decoder pretrained on 10 million SMILES sampled from a public compound library; target conditioning trained on [[b:bench-32-crossdocked|CrossDocked2020]] and similar complex sets"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "未见把实验结果回灌训练",
+    "en": "No claim of feeding assay results back into training"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "针对一个结核分枝杆菌蛋白酶靶点的体外酶抑制实验，仅用于验证",
+    "en": "In-vitro enzyme inhibition against one tuberculosis protease target, used for validation only"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "结核分枝杆菌蛋白酶体外酶抑制",
+    "en": "In-vitro protease inhibition, tuberculosis target"
+   },
+   "targets": 1,
+   "designs_tested": 296,
+   "hits": 14,
+   "denominator_basis": {
+    "zh": "生成 2,612 / 8,635 条设计、选出 296 条进入后续；14 个活性化合物的构成为 5 个商业类似物、3 个构效关系合成物，以及 8 个直接合成物中的 6 个（体外抑制低于 40 μM 量级）",
+    "en": "2,612 / 8,635 designs generated with 296 selected onward; the 14 active compounds comprise 5 commercial analogues, 3 structure-activity syntheses, and 6 of 8 directly synthesised compounds (in-vitro inhibition below the 40 μM level)"
+   },
+   "success_rate": null,
+   "affinity_best": "约 1.9 μM，但该化合物是商业类似物、不是模型生成分子 | about 1.9 μM, but that compound is a commercial analogue, not a model-generated molecule",
+   "version": "journal paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+   "date": {
+    "date": "2024-10-29",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "期刊发表版本",
+     "en": "Journal version"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41467-024-53632-4",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "executor": {
+    "zh": "合作的非营利药物研究所执行实验，不是独立评测",
+    "en": "Assays run by the partner nonprofit drug-research institute; not an independent evaluation"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "不给总体成功率：命中分母跨三类来源（商业类似物 / 构效合成 / 直接合成），不可合并成一个比率；站上「测了 16 个」在论文中不存在，已删",
+    "en": "No overall success rate: the hits span three different sources (commercial analogues, SAR syntheses, direct syntheses) and cannot be merged into one ratio; the published \"16 tested\" claim does not exist in the paper and is removed"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-32-crossdocked",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "100 个测试口袋，与多个 3D 生成方法比对接分与类药性指标；逐项数值只在图与补充材料，正文无数字",
+    "en": "100 test pockets compared with several 3D generative methods on docking and drug-likeness metrics; per-metric values appear only in a figure and the supplement, not the main text"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "靶点条件生成的自建指标组合",
+    "en": "Own metric combination for target-conditioned generation"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "论文用平均倒数排名把多项类药性与对接指标综合成一个口径，该综合方式不是官方协议",
+    "en": "The paper aggregates drug-likeness and docking metrics with a mean reciprocal rank; that aggregation is not an official protocol"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "病毒靶点案例",
+    "en": "Viral target case"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "开发机构页面另称覆盖冠状病毒靶点，属案例描述，无评测数据",
+    "en": "The developer page also mentions a coronavirus target; a case description without evaluation data"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：靶点条件生成加精修的流程能产出可直接送测的化合物，在公开口袋集的多项类药性与对接指标上处于前列。",
+  "en": "Developers report: target-conditioned generation plus refinement yields compounds that can go straight to assay, and ranks near the top on several drug-likeness and docking metrics on a public pocket set."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方独立评测或复现；实验由合作机构执行并由作者汇总",
+  "en": "No third-party evaluation or replication found; assays were run by the partner institute and compiled by the authors"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方为 Microsoft Research AI for Science（论文署名北京）与全球健康药物研发中心（GHDDI）。GHDDI 2016 年在北京成立，由盖茨基金会、北京市政府与清华大学共同发起，被盖茨基金会称为中国首个此类公私合作创新研究机构；论文作者另来自中国科学技术大学与中国人民大学。",
+   "en": "Developed by Microsoft Research AI for Science (Beijing affiliation on the paper) and the Global Health Drug Discovery Institute (GHDDI). GHDDI was founded in Beijing in 2016 by the Gates Foundation, the Beijing Municipal Government and Tsinghua University, and the foundation calls it China's first public-private partnership of its kind; co-authors also come from the University of Science and Technology of China and Renmin University of China."
+  },
+  "funding": {
+   "zh": "论文声明部分由盖茨基金会支持。GHDDI 头五年获约 1 亿美元支持（BioSpace 2017 报道，未拆分出资方）；盖茨基金会 2023-06-15 宣布未来五年再出 5,000 万美元，北京市政府配套。微软一侧为企业内部研发。",
+   "en": "The paper states partial support from the Gates Foundation. GHDDI had about $100M for its first five years (BioSpace, 2017, without a split by funder); on 2023-06-15 the foundation announced a further $50M over five years, matched by the Beijing government. Microsoft's side is internal corporate research."
+  },
+  "products_partnerships": {
+   "zh": "两家机构 2024-01 宣布合作：微软研究院团队生成候选分子，GHDDI 做结合分析、构效关系与实验验证，并称将继续做先导优化、ADMET 改善与临床前推进；金额未披露。",
+   "en": "The two organisations announced a collaboration in 2024-01: the Microsoft Research team generates candidates and GHDDI runs binding analysis, structure-activity studies and experiments, with stated plans for lead optimisation, ADMET improvement and preclinical work; terms undisclosed."
+  },
+  "related_models": [
+   "model-genmol",
+   "model-saturn"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "14 个活性化合物不是 14 个模型生成分子：其中 5 个是商业类似物、3 个是构效关系合成物，最强活性那个属商业类似物。",
+   "en": "The 14 actives are not 14 model-generated molecules: five are commercial analogues and three are structure-activity syntheses, and the most potent one is a commercial analogue."
+  },
+  {
+   "zh": "设计量 2,612 / 8,635、选出 296 条，这是真正的分母；旧站写的「测了 16 个」在论文中查不到。",
+   "en": "The real denominators are 2,612 / 8,635 designs with 296 selected; the site's earlier \"16 tested\" is not in the paper."
+  },
+  {
+   "zh": "体外酶抑制属早期 hit 水平，没有细胞或动物数据，离成药很远。",
+   "en": "In-vitro enzyme inhibition is early hit-level evidence; no cell or animal data, so it is far from a drug."
+  },
+  {
+   "zh": "[[b:bench-32-crossdocked|CrossDocked]] 的逐项数值只在图与补充材料，正文无数字，跨论文比较要谨慎。",
+   "en": "On [[b:bench-32-crossdocked|CrossDocked]] the per-metric values live in a figure and the supplement with none in the main text, so cross-paper comparison needs care."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "湿实验命中分母跨三类来源，不能合并成单一成功率。",
+   "en": "Wet-lab hits span three source types and cannot be merged into a single success rate."
+  },
+  {
+   "zh": "最近更新的口径受维护提交政策影响，标未核实。",
+   "en": "The latest-update framing depends on the unsettled maintenance-commit policy and is flagged unverified."
+  },
+  {
+   "zh": "站上原称「无 Top30 配对」，实际存在一项按官方协议的自报配对。",
+   "en": "The site said there was no site-benchmark pairing; one self-reported pairing on the official protocol does exist."
+  },
+  {
+   "zh": "综合排名方式由作者自定，不是 benchmark 官方口径。",
+   "en": "The aggregate ranking method is the authors' own, not the benchmark's official protocol."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/s41467-024-53632-4",
+   "title": {
+    "zh": "期刊论文 2024",
+    "en": "Journal paper 2024"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+   "title": {
+    "zh": "期刊全文（公开库）",
+    "en": "Journal full text (public archive)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1101/2024.01.08.574635",
+   "title": {
+    "zh": "预印本登记记录",
+    "en": "Preprint registry record"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/microsoft/TamGen",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/?p=1105683",
+   "title": {
+    "zh": "开发机构研究博客",
+    "en": "Developer research blog"
+   },
+   "kind": "company-blog",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": "测了 16 个化合物、14 个强抑制，最强 IC50 1.88 μM",
+   "now": "删去「测了 16 个」（论文无此说法）；14 个活性由 5 个商业类似物 + 3 个构效合成物 + 8 个直接合成中的 6 个组成，最强活性属商业类似物；设计 2,612/8,635、选 296",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "first_release",
+   "was": "2024-01",
+   "now": "2024-01-08（预印本 posted）",
+   "source_url": "https://api.crossref.org/works/10.1101/2024.01.08.574635",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": "无站内 benchmark 配对",
+   "now": "[[b:bench-32-crossdocked|CrossDocked]]：按官方协议自报",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "许可证文本与权重发布情况本轮未取到（weights 记为 unclear）",
+    "en": "Licence text and weights release not retrieved (weights recorded as unclear)"
+   },
+   "now": {
+    "zh": "权重在 Zenodo 记录 13751391，CC BY 4.0（2024-09-12 起），代码 MIT",
+    "en": "Weights are on Zenodo record 13751391 under CC BY 4.0 (since 2024-09-12) and the code is MIT"
+   },
+   "source_url": "https://zenodo.org/records/13751391",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "open_status.weights",
+  "open_status.code_license",
+  "wetlab_validation[0].affinity_best"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-tamgen/",
+  "en": "/bio/benchmark/models/tamgen/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文只用模型名，无展开全名",
+  "en": "The paper uses the model name only; no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

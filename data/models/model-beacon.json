@@ -1,0 +1,431 @@
+{
+ "id": "model-beacon",
+ "kind": "model",
+ "short_slug": "beacon",
+ "names": {
+  "display": {
+   "zh": "Beacon（Inductive Bio）",
+   "en": "Beacon (Inductive Bio)"
+  },
+  "full": null,
+  "aliases": [
+   "Beacon-2",
+   "Inductive Bio Beacon"
+  ],
+  "ambiguous_aliases": [
+   "Beacon"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "Beacon",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-05",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "公司结束隐身阶段时的报道提及 Beacon 平台（模型本身发布日未给）",
+      "en": "Press coverage of the company leaving stealth mentions the Beacon platform (model release date not given)"
+     },
+     "event_kind": "product-update",
+     "timestamp_utc": null,
+     "source_url": "https://www.statnews.com/2025/05/07/flatiron-health-veterans-raise-25-million-ai-tool-drug-toxicity-inductive-bio/",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "Beacon-2",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-09-17",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "二手报道的发布日（公司原始新闻稿未取到）",
+      "en": "Launch date in secondary reports (original press release not retrieved)"
+     },
+     "event_kind": "successor-model",
+     "timestamp_utc": null,
+     "source_url": "https://runtimewire.com/article/inductive-beacon-2-human-dose-drug-discovery",
+     "verification": "partial",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "Beacon 为 ADMET 预测模型；Beacon-2 增加人体剂量估计，盲测获奖者是 Beacon 而非 Beacon-2",
+   "en": "Beacon is the ADMET model; Beacon-2 adds human dose estimation, and the challenge wins belong to Beacon, not Beacon-2"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "Inductive Bio 的闭源 ADMET/PK 预测模型，靠药企预竞争数据联盟训练",
+  "en": "Inductive Bio's closed ADMET/PK predictor trained on a pre-competitive pharma data consortium"
+ },
+ "org": {
+  "names": [
+   "Inductive Bio"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "platform-company",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "性质预测（ADMET / PK）",
+  "en": "Property prediction (ADMET / PK)"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "闭源，经公司平台向合作方提供",
+   "en": "Closed; provided to partners through the company platform"
+  }
+ },
+ "first_release": {
+  "date": "2025-05",
+  "precision": "month",
+  "year_hint": null,
+  "basis": {
+   "zh": "媒体报道公司带 Beacon 平台亮相（模型发布日未给，月份为近似）",
+   "en": "Press coverage of the company with its Beacon platform (model release date not given; month approximate)"
+  },
+  "event_kind": "product-update",
+  "timestamp_utc": null,
+  "source_url": "https://www.statnews.com/2025/05/07/flatiron-health-veterans-raise-25-million-ai-tool-drug-toxicity-inductive-bio/",
+  "verification": "partial",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-05",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "媒体报道",
+    "en": "Press coverage"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://www.statnews.com/2025/05/07/flatiron-health-veterans-raise-25-million-ai-tool-drug-toxicity-inductive-bio/",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-05",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "A 轮融资报道中介绍 Beacon",
+    "en": "Beacon described in Series A coverage"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://alleywatch.com/2025/05/inductive-bio-ai-drug-discovery-small-molecule-optimization-admet-collaboration-platform-josh-haimson/",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-09-17",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Beacon-2 发布（二手报道）",
+   "en": "Beacon-2 launch (secondary report)"
+  },
+  "event_kind": "successor-model",
+  "timestamp_utc": null,
+  "source_url": "https://runtimewire.com/article/inductive-beacon-2-human-dose-drug-discovery",
+  "verification": "partial",
+  "description": {
+   "zh": "Beacon-2 增加人体有效剂量预测；数日前另推出药物化学 agent Indy",
+   "en": "Beacon-2 adds human efficacious-dose prediction; a medicinal-chemistry agent, Indy, was introduced days earlier"
+  },
+  "note": {
+   "zh": "公司原始新闻稿未打开，日期来自二手报道",
+   "en": "The original press release was not opened; date from secondary reports"
+  }
+ },
+ "status": "product-only",
+ "status_note": {
+  "zh": "闭源商业产品，有后继版本 Beacon-2",
+  "en": "Closed commercial product with successor Beacon-2"
+ },
+ "what_it_does": {
+  "zh": "在化合物合成之前预测其 ADMET 与药代性质，为每个合作方的化学空间做微调；Beacon-2 在此基础上给出人体剂量估计。与 [[m:model-admet-ai|ADMET-AI]]、[[m:model-minimol|MiniMol]] 同属 ADMET 预测路线，区别在于训练数据来自多家药企在 IP 保护下汇集的联盟数据。",
+  "en": "Predicts ADMET and pharmacokinetic properties before a compound is made, fine-tuned for each partner's chemical space; Beacon-2 adds human dose estimates. It shares the ADMET route with [[m:model-admet-ai|ADMET-AI]] and [[m:model-minimol|MiniMol]], but its training data come from a consortium pooling IP-protected data from several companies."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "使用公开数据，具体库未披露",
+    "en": "Public data used; libraries not named"
+   },
+   "source_url": "https://runtimewire.com/article/inductive-beacon-2-human-dose-drug-discovery"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "预竞争数据联盟，多方匿名化数据汇集；化合物与测定数未公布",
+    "en": "A pre-competitive consortium pooling anonymised partner data; compound and assay counts unpublished"
+   },
+   "source_url": "https://alleywatch.com/2025/05/inductive-bio-ai-drug-discovery-small-molecule-optimization-admet-collaboration-platform-josh-haimson/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "未见自产实验数据的声明",
+    "en": "No statement of own experimental data"
+   },
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "盲测挑战是外部测试，不是自有湿实验",
+    "en": "Blind challenges are external tests, not own wet lab"
+   },
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-27-polaris",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://openadmet.ghost.io/lessons-learned-from-the-openadmet-expansionrx-blind-challenge/",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "公司新闻稿称在三场盲测中第一；赛事榜单匿名、无法对应到模型版本，且 ExpansionRx 与 PXR 由 OpenADMET 在 Polaris 平台之外承办，按本轮口径不属于该 benchmark，不计入",
+    "en": "The company press release claims first place in three blind challenges; the boards are pseudonymous and cannot be matched to a model version, and ExpansionRx and PXR were run by OpenADMET outside the Polaris hub, so under this round's scope they fall outside the benchmark; not counted"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "OpenADMET 系列盲测",
+    "en": "OpenADMET blind challenges"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "公司新闻稿称在抗病毒、ExpansionRx 与 PXR 三场盲测中第一；仅一项有第三方转述印证，官方最终榜未读到",
+    "en": "The press release claims first place in antiviral, ExpansionRx and PXR challenges; only one is echoed by a third-party write-up and no official final board was read"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "Beacon-2 剂量估计",
+    "en": "Beacon-2 dose estimation"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "在 ExpansionRx 公开化合物上做剂量预测（二手报道）；各来源口径互不一致",
+    "en": "Dose prediction on ExpansionRx public compounds (secondary reports); sources give inconsistent figures"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "合作方微调",
+    "en": "Partner fine-tuning"
+   },
+   "category": "user-or-partner-report",
+   "detail": {
+    "zh": "在药企联盟数据上为各合作方微调，规模未披露",
+    "en": "Fine-tuned per partner on consortium data; scale not disclosed"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在多场 ADMET 盲测中连续获得第一，联盟数据加合作方微调能捕捉细微结构信号；Beacon-2 能给出人体剂量估计。",
+  "en": "Developers report: repeated first places in blind ADMET challenges, with consortium data and partner fine-tuning capturing subtle structural signals; Beacon-2 adds human dose estimates."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "赛事由第三方组织，但只读到公司新闻稿与二手报道，官方榜单匿名且未核实到对应条目",
+  "en": "The challenges are organiser-run, but only press releases and secondary reports were read; the boards are pseudonymous and no matching entry was verified"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Inductive Bio 总部纽约布鲁克林，2021 年在特拉华州注册（SEC Form D），创始团队来自 Flatiron Health 的机器学习团队，2023-12-13 结束隐身。官网现自称“化学智能组织”，以模型、实验室机器人与化学家嵌入客户药物项目；2025 年报道称其以预竞争 ADMET 数据联盟“give-to-get”模式运作。",
+   "en": "Inductive Bio is based in Brooklyn, New York, was incorporated in Delaware in 2021 (SEC Form D) by founders who built Flatiron Health's machine-learning team, and left stealth on 2023-12-13. Its website now calls it 'the chemical intelligence organization', embedding models, lab robotics and chemists in client drug programmes; 2025 coverage describes a pre-competitive 'give-to-get' ADMET data consortium."
+  },
+  "funding": {
+   "zh": "风投支持：2023-12 种子轮 430 万美元（a16z Bio + Health 与 Lux Capital 共同领投）；2025-05 A 轮 2,500 万美元（Obvious Ventures 领投），两轮累计约 2,940 万美元。另于 2025-12 获 ARPA-H 最高 2,100 万美元合同（非稀释资金）。",
+   "en": "Venture-backed: a $4.3M seed in 2023-12 co-led by a16z Bio + Health and Lux Capital, and a $25M Series A in 2025-05 led by Obvious Ventures, about $29.4M in total. In 2025-12 it also won an ARPA-H contract worth up to $21M (non-dilutive)."
+  },
+  "products_partnerships": {
+   "zh": "产品含 Compass 平台、Beacon 模型与化学助手 Indy；Beacon-2 于 2026-09-17 发布，模型 2026-08-26 起可在 Claude、ChatGPT 与 Benchling 中使用。合作方含 Denali Therapeutics 与 Nested Therapeutics，并与 Ginkgo Datapoints、Tangible Scientific 组成测定与化合物管理流程。",
+   "en": "Products are the Compass platform, the Beacon models and the chemistry assistant Indy; Beacon-2 was released on 2026-09-17 and the models became available in Claude, ChatGPT and Benchling on 2026-08-26. Partners include Denali Therapeutics and Nested Therapeutics, and with Ginkgo Datapoints and Tangible Scientific it runs an assay and compound-management workflow."
+  },
+  "related_models": [
+   "model-admet-ai",
+   "model-minimol"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "盲测第一说明在特定数据集上表现强，但证据是公司新闻稿，官方榜单匿名。",
+   "en": "First places suggest strong results on those datasets, but the evidence is company press releases and the boards are pseudonymous."
+  },
+  {
+   "zh": "联盟数据规模不公开，无法判断优势来自模型还是数据。",
+   "en": "Consortium data size is undisclosed, so it is unclear whether the edge comes from the model or the data."
+  },
+  {
+   "zh": "\"几连胜\"是时点性说法，引用须带日期。",
+   "en": "\"Consecutive wins\" is a point-in-time claim and needs a date when cited."
+  },
+  {
+   "zh": "Beacon-2 剂量估计的两个二手口径不可混用。",
+   "en": "The two second-hand dose-estimation figures for Beacon-2 must not be mixed."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "与 Polaris 的配对不成立：身份无法核实，且两场赛事不在 Polaris 平台内。",
+   "en": "The Polaris pairing is not established: identity cannot be verified and two challenges were outside the Polaris hub."
+  },
+  {
+   "zh": "Beacon-2 发布日与描述来自二手报道。",
+   "en": "Beacon-2's launch date and description come from secondary reports."
+  },
+  {
+   "zh": "首发月份为近似，模型本身的发布日未见公开。",
+   "en": "The first-release month is approximate; no public release date exists for the model itself."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.streetinsider.com/PRNewswire/Inductive+Bio+Wins+3rd+Consecutive+AI+Drug+Discovery+Benchmark/26765853.html",
+   "title": {
+    "zh": "公司新闻稿（PXR 赛）",
+    "en": "Company press release (PXR challenge)"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://runtimewire.com/article/inductive-beacon-2-human-dose-drug-discovery",
+   "title": {
+    "zh": "Beacon-2 报道",
+    "en": "Beacon-2 coverage"
+   },
+   "kind": "second-hand",
+   "date": null
+  },
+  {
+   "url": "https://www.statnews.com/2025/05/07/flatiron-health-veterans-raise-25-million-ai-tool-drug-toxicity-inductive-bio/",
+   "title": {
+    "zh": "A 轮融资报道",
+    "en": "Series A coverage"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://alleywatch.com/2025/05/inductive-bio-ai-drug-discovery-small-molecule-optimization-admet-collaboration-platform-josh-haimson/",
+   "title": {
+    "zh": "公司访谈报道",
+    "en": "Company interview coverage"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://openadmet.ghost.io/lessons-learned-from-the-openadmet-expansionrx-blind-challenge/",
+   "title": {
+    "zh": "OpenADMET 赛事经验总结",
+    "en": "OpenADMET challenge lessons write-up"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://www.biospace.com/inductive-bio-emerges-from-stealth-unveiling-an-ml-platform-to-accelerate-compound-optimization-in-drug-discovery",
+   "title": {
+    "zh": "结束隐身报道",
+    "en": "Stealth exit coverage"
+   },
+   "kind": "press",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "benchmarks_reported",
+   "was": "Polaris 三场盲测第一（自报）",
+   "now": "未证实且不计入：榜单匿名，两场赛事不属于 Polaris 平台",
+   "source_url": "https://openadmet.ghost.io/lessons-learned-from-the-openadmet-expansionrx-blind-challenge/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.inductive.bio",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "latest_update",
+  "release_milestones.first_public_evidence",
+  "training_data.c_own_wetlab_for_training",
+  "benchmarks_reported[0]"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-beacon/",
+  "en": "/bio/benchmark/models/beacon/"
+ },
+ "names_full_null_reason": {
+  "zh": "产品名，无展开全名",
+  "en": "A product name with no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {
+   "disputed-or-unconfirmed": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

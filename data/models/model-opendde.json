@@ -1,0 +1,479 @@
+{
+ "id": "model-opendde",
+ "kind": "model",
+ "short_slug": "opendde",
+ "names": {
+  "display": {
+   "zh": "OpenDDE",
+   "en": "OpenDDE"
+  },
+  "full": {
+   "zh": "Open Drug Discovery Engine",
+   "en": "Open Drug Discovery Engine"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "OpenDDE"
+  ],
+  "ambiguous_aliases": [
+   "DDE",
+   "AuraIDE",
+   "AuraBind"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖开源的 OpenDDE 权重；公司内部抗体设计模型是相关但不同的模型",
+  "en": "Covers the open OpenDDE weights only; the company's internal antibody design model is related but different"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "antibody"
+ ],
+ "one_liner": {
+  "zh": "全开源共折叠模型，655M 参数，针对抗体-抗原调优，自称开放版药物发现引擎",
+  "en": "Fully open 655M-parameter co-folding model tuned for antibody-antigen, billed as an open discovery engine"
+ },
+ "org": {
+  "names": [
+   "Aureka Biotechnologies"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "CN"
+ ],
+ "model_class": {
+  "zh": "共折叠（偏抗体）",
+  "en": "Co-folding (antibody-leaning)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "v1 weights: Apache-2.0; v2 weights (from 2026-12-01): OpenDDE-v2 Community License (free including commercial drug discovery; external model services need a written agreement with the developer)",
+  "code_license": "Apache-2.0",
+  "license_changed": {
+   "date": "2026-12-01",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "v2.0.0 发布：v2 权重改用 OpenDDE-v2 社区许可，代码与 v1 仍为 Apache-2.0",
+    "en": "v2.0.0 release: v2 weights moved to the OpenDDE-v2 Community License, with code and v1 staying Apache-2.0"
+   },
+   "timestamp_utc": "2026-12-01T15:42:40Z",
+   "source_url": "https://github.com/aurekaresearch/OpenDDE/releases/tag/v2.0.0",
+   "verification": "verified",
+   "note": null
+  },
+  "note": {
+   "zh": "代码与 v1 权重 Apache-2.0；v2 权重改用自订社区许可，可商用，但对外提供模型服务须与开发方签协议",
+   "en": "Code and v1 weights are Apache-2.0; v2 weights use a custom community licence that allows commercial use, but offering model services to others needs an agreement with the developer"
+  }
+ },
+ "first_release": {
+  "date": "2026-07-04",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "arXiv 技术报告（HF 卡称 07-03 预览，对外宣布 07-06）",
+   "en": "arXiv technical report (the HF card notes a 07-03 preview; public announcement 07-06)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2607.03787",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-07-03",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "GitHub 预览发布（HF 卡口径）",
+    "en": "GitHub preview release (per the HF card)"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/aurekaresearch/OpenDDE",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2026-07-04",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "arXiv 技术报告 v1",
+    "en": "arXiv technical report v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2607.03787",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-07-03",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "GitHub 预览发布",
+    "en": "GitHub preview release"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/aurekaresearch/OpenDDE/releases",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2026-07-04",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "Hugging Face 权重",
+    "en": "Hugging Face weights"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/aurekaresearch/OpenDDE",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-07-06",
+   "precision": "day",
+   "event_kind": "product-update",
+   "basis": {
+    "zh": "对外宣布（媒体报道口径）",
+    "en": "Public announcement (per press coverage)"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://pharmaphorum.com/news/aureka-offers-open-source-ai-module-drug-discovery",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-12-01",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub release 2.0.0",
+   "en": "GitHub release 2.0.0"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2026-12-01T15:42:40Z",
+  "source_url": "https://github.com/aurekaresearch/OpenDDE/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "2.0.0 发布 opendde_v2（约 10 亿参数）两个新权重并改用社区许可；此前 1.2.0（2026-10-08）加入约束引导推理",
+   "en": "2.0.0 releases two new opendde_v2 checkpoints (about 1B parameters) under a community licence; 1.2.0 (2026-10-08) added constraint-guided inference"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "发布当年持续出版本",
+  "en": "Shipping releases through its first year"
+ },
+ "what_it_does": {
+  "zh": "全原子生物分子基础模型，预测蛋白、核酸与小分子复合物结构，作为「药物发现引擎」的入口，并针对抗体-抗原泛化调优。相对权重专有的 [[m:model-protenix|Protenix]] 与闭源的 [[m:model-isodde|IsoDDE]]，它把训练代码、推理管线、检查点与基准一并开放。",
+  "en": "An all-atom biomolecular foundation model that predicts protein, nucleic-acid and small-molecule complexes as the entry point of a planned discovery engine, tuned for antibody-antigen generalisation. Unlike the proprietary weights of [[m:model-protenix|Protenix]] or the closed [[m:model-isodde|IsoDDE]], it releases training code, inference pipeline, checkpoints and benchmarks together."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "加权 PDB、AFDB-multimer、蒸馏数据、MGnify、Swiss-Prot、SAbDab",
+    "en": "Weighted PDB, AFDB-multimer, distillation data, MGnify, Swiss-Prot and SAbDab"
+   },
+   "source_url": "https://arxiv.org/abs/2607.03787"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "论文未提私有或授权数据",
+    "en": "The paper does not mention private or licensed data"
+   },
+   "source_url": "https://arxiv.org/abs/2607.03787"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "论文未提；公司另有高通量湿实验平台，反馈回路称属后续功能",
+    "en": "Not mentioned in the paper; the company has a high-throughput wet lab and calls the feedback loop a later feature"
+   },
+   "source_url": "https://pharmaphorum.com/news/aureka-offers-open-source-ai-module-drug-discovery"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-31-foldbench",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "self-defined FoldBench antibody-antigen subset",
+   "source_url": "https://arxiv.org/abs/2607.03787",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "抗体子集由团队自定义，与官方榜不可比；附录未给该面板的阈值",
+    "en": "The antibody subset is self-defined and not comparable with the official board; the appendix gives no threshold for that panel"
+   }
+  },
+  {
+   "benchmark_id": "bench-36-aintibody",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "counted": false,
+   "eval_set": "Challenge 1 (computational affinity maturation)",
+   "source_url": "https://www.thailand-business-news.com/pr-news/nature-biotechnology-aureka-wins-the-global-blinded-ai-antibody-benchmark-ai-design-surpasses-the-best-experimental-result",
+   "confidence": "high",
+   "verification": "unverified",
+   "note": {
+    "zh": "名次属公司内部抗体设计模型（竞赛论文用另一登记名），不能记给本模型权重；矩阵与模型页冲突，仍是未决的不一致（未核实 / unverified）",
+    "en": "The placing belongs to the company's internal antibody design model, registered under another name in the competition paper, and cannot be credited to these weights; the matrix and the model page still conflict (unverified)"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "自建抗体评测集",
+    "en": "Self-built antibody evaluation sets"
+   },
+   "category": "self-report",
+   "detail": {
+    "zh": "技术报告另在两个抗体评测集上自报成绩，其中一个部分自建，每项都给 top-ranked 与 oracle 两种选择口径",
+    "en": "The report also self-reports on two antibody evaluation sets, one partly self-built, each under both a top-ranked and an oracle selection protocol"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "竞赛论文的整体结论",
+    "en": "The competition paper's overall finding"
+   },
+   "category": "third-party-reading",
+   "detail": {
+    "zh": "[[b:bench-36-aintibody|AIntibody]] 论文的结论是计算设计整体并未胜过实验方法，新闻稿的「超越」措辞偏强",
+    "en": "The [[b:bench-36-aintibody|AIntibody]] paper concludes computational design did not beat experimental methods overall; the press release's wording overstates it"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "开源版说法",
+    "en": "The open-version claim"
+   },
+   "category": "second-hand",
+   "detail": {
+    "zh": "「本模型是公司内部模型的开源版」只见于公司新闻稿与一篇二手报道，技术报告与仓库均未提",
+    "en": "The claim that this is the open version of the internal model appears only in a company release and one second-hand article, never in the report or repository"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称这是首个达到闭源引擎级别的全开放共折叠模型，并在抗体-抗原上领先（自报，评测集部分自建）。",
+  "en": "Developers report the first fully open co-folding model at closed-engine level, leading on antibody-antigen tasks (self-reported, on partly self-built sets)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "可引用的只有自报表，未见第三方复现",
+  "en": "Only self-reported tables exist; no third-party rerun found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Aureka Biotechnologies 2023 年成立，在加州 Laguna Hills 与上海两地运营，AI 原生 biotech，自建干湿闭环平台与候选药管线。OpenDDE 由其研究团队 Aureka AI Research 发布，是公司专有基础模型 AuraIDE 的开源版本；员工规模未披露。",
+   "en": "Aureka Biotechnologies, founded in 2023, operates from Laguna Hills, California and Shanghai as an AI-native biotech with a dry-wet closed-loop platform and its own pipeline. OpenDDE was released by its research team, Aureka AI Research, as the open-source version of the company's proprietary foundation model AuraIDE; headcount undisclosed."
+  },
+  "funding": {
+   "zh": "风投支持，公司称累计融资近 2 亿美元。最近一轮为 2026-08-10 完成的 1 亿美元 B 轮，第一期由 Granite Asia 独家出资，后续一期由未具名战略投资者领投；A 轮（2025-11）由 5Y Capital 与 Qiming Venture Partners 联合领投，金额未披露。",
+   "en": "Venture-backed, with nearly $200M raised to date per the company. The latest round is a $100M Series B closed on 2026-08-10, whose first tranche came solely from Granite Asia and whose later tranche was led by an unnamed strategic investor; the 2025-11 Series A was co-led by 5Y Capital and Qiming Venture Partners, amount undisclosed."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "开源本模型作为药物设计引擎模块，自有管线聚焦心代谢、免疫与中枢神经，并在 Irvine 新建湿实验室；公司 2026-08-11 稿称与多家全球领先药企在抗体药物开发上有战略合作，未具名。",
+   "en": "Open-sources this model as a design-engine module, runs its own cardiometabolic, immunology and CNS pipeline, and is building a new wet lab in Irvine; its 2026-08-11 release says it has strategic partnerships with multiple leading global pharma companies on antibody therapeutics, unnamed."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-isodde",
+   "model-protenix",
+   "model-esmfold2"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "抗体数字高，但评测集部分自建，需独立复现。",
+   "en": "The antibody figures are high but partly rest on self-built sets and need independent replication."
+  },
+  {
+   "zh": "每个抗体评测都有两种选择口径，引用时必须写明用哪一种。",
+   "en": "Each antibody evaluation comes in two selection protocols; any citation must say which one."
+  },
+  {
+   "zh": "没有 PoseBusters 与 Runs N' Poses，小分子姿态精度无法与同类对照。",
+   "en": "Without PoseBusters or Runs N' Poses there is no comparison of small-molecule pose accuracy."
+  },
+  {
+   "zh": "开放度是它最硬的优势：唯一可完整复现的引擎级对照。",
+   "en": "Openness is its firmest advantage: the only fully reproducible engine-level counterpart."
+  },
+  {
+   "zh": "另有一个名为 OpenDDE（Open Drug Design Engine）的社区平台项目，与本页的模型权重无关。",
+   "en": "A separate community platform also called OpenDDE (Open Drug Design Engine) is unrelated to the model weights on this page."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "竞赛名次属公司内部模型，不属开源权重；该配对仍是未决的不一致（未核实 / unverified）。",
+   "en": "The competition placing belongs to the internal model, not these weights; the pairing remains an open inconsistency (unverified)."
+  },
+  {
+   "zh": "「开源版」只有公司口径与一篇二手报道支撑。",
+   "en": "The open-version framing rests on company wording plus one second-hand article."
+  },
+  {
+   "zh": "技术报告对同一对照模型的取值前后不一致。",
+   "en": "The report is internally inconsistent about one baseline model's values."
+  },
+  {
+   "zh": "公司称湿实验反馈回路属后续功能，当前版本未用自产数据。",
+   "en": "The company calls the wet-lab feedback loop a later feature; this version uses no in-house data."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2607.03787",
+   "title": {
+    "zh": "OpenDDE 技术报告",
+    "en": "OpenDDE technical report"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2026-07-04",
+    "precision": "day",
+    "event_kind": "preprint-posted",
+    "basis": {
+     "zh": "arXiv v1",
+     "en": "arXiv v1"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2607.03787",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://github.com/aurekaresearch/OpenDDE/releases",
+   "title": {
+    "zh": "OpenDDE GitHub 版本页",
+    "en": "OpenDDE GitHub releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/aurekaresearch/OpenDDE",
+   "title": {
+    "zh": "Hugging Face 权重",
+    "en": "Hugging Face weights"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41587-026-03238-6",
+   "title": {
+    "zh": "抗体设计竞赛论文",
+    "en": "Antibody design competition paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pharmaphorum.com/news/aureka-offers-open-source-ai-module-drug-discovery",
+   "title": {
+    "zh": "媒体报道：开源模块与公司背景",
+    "en": "Press report on the open module and the company"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://www.thailand-business-news.com/pr-news/nature-biotechnology-aureka-wins-the-global-blinded-ai-antibody-benchmark-ai-design-surpasses-the-best-experimental-result",
+   "title": {
+    "zh": "公司新闻稿转载（二手）",
+    "en": "Syndicated company press release (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "benchmarks_reported.bench-36-aintibody",
+   "was": {
+    "zh": "矩阵标为官方榜单条目",
+    "en": "The matrix marked it as an official board entry"
+   },
+   "now": {
+    "zh": "改为未证实：名次属公司内部抗体设计模型，不属本模型权重（未核实 / unverified）",
+    "en": "Changed to unconfirmed: the placing belongs to the company's internal antibody model, not these weights (unverified)"
+   },
+   "source_url": "https://www.thailand-business-news.com/pr-news/nature-biotechnology-aureka-wins-the-global-blinded-ai-antibody-benchmark-ai-design-surpasses-the-best-experimental-result",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://en.prnasia.com/releases/global/aureka-biotechnologies-raises-us-100-million-series-b-to-build-a-biological-world-model-for-drug-discovery-543554.shtml",
+   "date_found": "2026-12-09"
+  },
+  {
+   "field": "open_status.weights_license",
+   "was": {
+    "zh": "代码、权重与基准一并为 Apache-2.0",
+    "en": "Code, weights and benchmarks all Apache-2.0"
+   },
+   "now": {
+    "zh": "Apache-2.0 只适用于代码与 v1 权重；2026-12-01 起 v2 权重为 OpenDDE-v2 社区许可（可商用，对外提供模型服务须经开发方协议）",
+    "en": "Apache-2.0 covers only the code and v1 weights; from 2026-12-01 the v2 weights use the OpenDDE-v2 Community License (commercial use allowed, model services for others need a developer agreement)"
+   },
+   "source_url": "https://huggingface.co/aurekaresearch/OpenDDE/blob/main/LICENSE-OpenDDE-v2.md",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "benchmarks_reported[1]",
+  "background.funding"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-opendde/",
+  "en": "/bio/benchmark/models/opendde/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

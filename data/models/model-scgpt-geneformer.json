@@ -1,0 +1,389 @@
+{
+ "id": "model-scgpt-geneformer",
+ "kind": "model",
+ "short_slug": "scgpt-geneformer",
+ "names": {
+  "display": {
+   "zh": "scGPT / Geneformer",
+   "en": "scGPT / Geneformer"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "scGPT",
+   "Geneformer",
+   "Geneformer V2"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "scGPT",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2023-05-09",
+     "precision": "day",
+     "event_kind": "code-release",
+     "basis": {
+      "zh": "GitHub 首个 release v0.1.2",
+      "en": "First GitHub release v0.1.2"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://api.github.com/repos/bowang-lab/scGPT/releases",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "Geneformer",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2023",
+     "precision": "year",
+     "event_kind": "journal-publication",
+     "basis": {
+      "zh": "Nature 论文（2023），具体日期未复核",
+      "en": "Nature paper (2023); exact day not re-checked"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1038/s41586-023-06139-9",
+     "verification": "partial",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "两个第一代单细胞基础模型合并为一个基线条目；团队、训练语料与版本线各自独立",
+   "en": "Two first-generation single-cell foundation models grouped as one baseline entry; teams, corpora and versions are separate"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "single-cell",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "第一代单细胞基础模型基线，用于注释、扰动预测与批次整合",
+  "en": "First-generation single-cell foundation-model baselines for annotation, perturbation and integration"
+ },
+ "org": {
+  "names": [
+   "University of Toronto",
+   "University Health Network",
+   "Vector Institute",
+   "Gladstone Institutes",
+   "University of California, San Francisco"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CA",
+  "US"
+ ],
+ "model_class": {
+  "zh": "单细胞基础模型",
+  "en": "Single-cell foundation model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "两者均开源；Geneformer 权重在 Hugging Face",
+   "en": "Both open source; Geneformer weights on Hugging Face"
+  }
+ },
+ "first_release": {
+  "date": "2023-05",
+  "precision": "month",
+  "event_kind": "code-release",
+  "basis": {
+   "zh": "最早公开产物：scGPT GitHub v0.1.2（2023-05-09）；预印本日期未复核",
+   "en": "Earliest public artifact: scGPT GitHub v0.1.2 (2023-05-09); preprint date not re-checked"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.github.com/repos/bowang-lab/scGPT/releases",
+  "verification": "partial",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": {
+   "date": "2023-05-09",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "scGPT GitHub v0.1.2",
+    "en": "scGPT GitHub v0.1.2"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.github.com/repos/bowang-lab/scGPT/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2025-06-18",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "Geneformer V2 权重加入 Hugging Face",
+    "en": "Geneformer V2 weights added on Hugging Face"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/ctheodoris/Geneformer/commits/main",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-06-18",
+  "precision": "day",
+  "event_kind": "new-weights",
+  "basis": {
+   "zh": "Geneformer V2 模型加入 Hugging Face 仓库",
+   "en": "Geneformer V2 models added to the Hugging Face repository"
+  },
+  "description": {
+   "zh": "Geneformer V2 权重发布；scGPT 最后一个 tag 为 v0.2.4（2025-03-31）；其后为维护提交",
+   "en": "Geneformer V2 weights released; scGPT's last tag is v0.2.4 (2025-03-31); later commits are maintenance"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://huggingface.co/ctheodoris/Geneformer/commits/main",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "2025-06 后仅维护性提交",
+  "en": "Only maintenance commits after 2025-06"
+ },
+ "what_it_does": {
+  "zh": "两个第一代单细胞基础模型：Geneformer 按基因在细胞内的表达排序编码，scGPT 用生成式预训练，再微调用于细胞注释、扰动预测和批次整合。本站主要把它们当作后续模型的对照基线。",
+  "en": "Two first-generation single-cell foundation models: Geneformer rank-encodes genes within each cell, scGPT uses generative pretraining; both are fine-tuned for annotation, perturbation prediction and batch integration. This site uses them mainly as baselines."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "Geneformer：约 2990 万人类细胞（后续约 9500 万）；scGPT：约 3300 万 CELLxGENE 细胞",
+    "en": "Geneformer: ~29.9M human cells (later ~95M); scGPT: ~33M CELLxGENE cells"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "Geneformer 有一项细胞层面验证；scGPT 无",
+    "en": "Geneformer had one cell-level validation; scGPT had none"
+   },
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-09-scib",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "PBMC 10K",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2023.04.30.538439v2.full",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "仅 scGPT 论文自报整合结果；Geneformer 未报",
+    "en": "Only the scGPT paper self-reports integration; Geneformer not reported"
+   }
+  },
+  {
+   "benchmark_id": "bench-21-dream5",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "counted": false,
+   "eval_set": null,
+   "source_url": "https://arxiv.org/abs/2602.17532",
+   "confidence": "low",
+   "verification": "unverified",
+   "note": {
+    "zh": "第三方注意力分析，仅据摘要，未证实",
+    "en": "Third-party attention analysis, abstract only; unconfirmed"
+   }
+  },
+  {
+   "benchmark_id": "bench-24-vcc",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": null,
+   "source_url": "https://doi.org/10.1038/s41592-025-02772-6",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "独立研究事后在公开扰动数据上评测",
+    "en": "Independent studies evaluated them post hoc on public perturbation data"
+   }
+  }
+ ],
+ "other_evaluations": [],
+ "claimed_advantage": null,
+ "claimed_advantage_null_reason": {
+  "zh": "来源未给出开发方优势表述",
+  "en": "Source states no developer claim"
+ },
+ "independent_evidence": {
+  "zh": "多项独立研究（2025）发现在扰动预测与零样本设置下未稳定超过简单基线",
+  "en": "Several independent 2025 studies find they do not reliably beat simple baselines on perturbation and zero-shot tasks"
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "均为学术团队：scGPT 来自多伦多大学、UHN（Toronto General Hospital Research Institute）与 Vector Institute；Geneformer 原始论文（Nature 2023）署名 Dana-Farber 癌症研究所、Broad Institute 等波士顿机构与 Bayer US，后续版本出自 Gladstone Institutes 与 UCSF 的实验室。",
+   "en": "Both are academic: scGPT comes from the University of Toronto, UHN (Toronto General Hospital Research Institute) and the Vector Institute; the original Geneformer paper (Nature, 2023) lists Dana-Farber Cancer Institute, the Broad Institute and other Boston institutions plus Bayer US, while later versions come from a lab at Gladstone Institutes and UCSF."
+  },
+  "funding": {
+   "zh": "Geneformer 论文致谢列有 NIH（NHLBI、NIGMS）、美国心脏协会、欧盟项目与 Helen Hay Whitney 基金会资助。",
+   "en": "The Geneformer paper acknowledges funding from NIH (NHLBI and NIGMS), the American Heart Association, a European Union project and the Helen Hay Whitney Foundation."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "Xaira Therapeutics 称 scGPT 是其 [[m:model-x-cell|X-Cell]] 模型的起点",
+   "en": "Xaira Therapeutics describes scGPT as the starting point of its [[m:model-x-cell|X-Cell]] model"
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-x-cell",
+   "model-state",
+   "model-tahoe-x1",
+   "model-transcriptformer",
+   "model-c2s-scale",
+   "model-cellfm"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "作为基线出现的次数远多于作为被推荐方法",
+   "en": "Appears far more often as a baseline than as a recommended method"
+  },
+  {
+   "zh": "独立评测显示扰动预测不优于刻意简单的基线",
+   "en": "Independent evaluations show perturbation prediction no better than deliberately simple baselines"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "家族条目：两个模型分开发布，日期与版本分开看",
+   "en": "Family entry: the two models were released separately; read dates per model"
+  },
+  {
+   "zh": "预印本与期刊的具体日期未复核",
+   "en": "Exact preprint and journal dates not re-checked"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://huggingface.co/ctheodoris/Geneformer/commits/main",
+   "title": {
+    "zh": "Hugging Face 页面 ctheodoris/Geneformer",
+    "en": "Hugging Face page ctheodoris/Geneformer"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://api.github.com/repos/bowang-lab/scGPT/releases",
+   "title": {
+    "zh": "GitHub 仓库 repos/bowang-lab",
+    "en": "GitHub repository repos/bowang-lab"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41586-023-06139-9",
+   "title": {
+    "zh": "期刊论文 DOI 10.1038/s41586-023-06139-9",
+    "en": "Journal article DOI 10.1038/s41586-023-06139-9"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41592-024-02201-0",
+   "title": {
+    "zh": "期刊论文 DOI 10.1038/s41592-024-02201-0",
+    "en": "Journal article DOI 10.1038/s41592-024-02201-0"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2023.04.30.538439v2.full",
+   "title": {
+    "zh": "scGPT bioRxiv 预印本",
+    "en": "scGPT bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41592-025-02772-6",
+   "title": {
+    "zh": "Nat Methods 2025 独立评测",
+    "en": "Nat Methods 2025 independent evaluation"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-023-06139-9&resultType=core&format=json",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "family.members[1].first_release",
+  "benchmarks_reported[1]"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-scgpt-geneformer/",
+  "en": "/bio/benchmark/models/scgpt-geneformer/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

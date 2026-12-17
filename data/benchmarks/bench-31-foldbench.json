@@ -1,0 +1,881 @@
+{
+ "id": "bench-31-foldbench",
+ "kind": "benchmark",
+ "nn": "31",
+ "short_slug": "foldbench",
+ "names": {
+  "display": {
+   "zh": "FoldBench",
+   "en": "FoldBench"
+  },
+  "full": {
+   "zh": "FoldBench 全原子生物分子结构预测基准",
+   "en": "FoldBench all-atom biomolecular structure prediction benchmark"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "FoldBench",
+   "FoldBench-AB"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一数据集与一个维护方榜单；论文与仓库是同一条目的里程碑，不是家族成员。",
+  "en": "One dataset with one maintainer board; the paper and repository are milestones of a single entry, not family members."
+ },
+ "domain": "structure",
+ "domains_secondary": [],
+ "inclusion": "supplementary",
+ "type": "B",
+ "type_note": {
+  "zh": "固定回顾集加维护方榜单",
+  "en": "Fixed retrospective set with a maintainer board"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L3",
+  "range": null,
+  "qualifier": {
+   "zh": "时间切分加低同源过滤，非盲测",
+   "en": "Time split with low-homology filtering, not blind"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Fudan University",
+   "Shanghai Jiao Tong University",
+   "The Chinese University of Hong Kong",
+   "Shanghai AI Laboratory",
+   "Lingang Laboratory"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "低同源 PDB 组装体上的全原子共折叠评测；抗体-抗原是最常被引用的区分项。",
+  "en": "All-atom co-folding evaluation on low-homology PDB assemblies; the antibody-antigen task discriminates most."
+ },
+ "first_release": {
+  "date": "2025-05-27",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv v1（10.1101/2025.05.22.655600）；仓库创建日不作首发",
+   "en": "bioRxiv v1 (10.1101/2025.05.22.655600); the repository creation date is not used as first release"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://www.biorxiv.org/content/10.1101/2025.05.22.655600v1",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-05-27",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv v1",
+    "en": "bioRxiv v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.05.22.655600v1",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-12-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature Communications 论文发表",
+    "en": "Nature Communications paper published"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800276/",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2025-05-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方仓库公开（MIT 许可）",
+    "en": "Official repository made public (MIT licence)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/BEAM-Labs/FoldBench",
+   "verification": "partial",
+   "note": {
+    "zh": "仓库创建日，仅作里程碑，不作首发",
+    "en": "Repository creation date, recorded as a milestone only, never as first release"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-12-31",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "仓库榜单结果更新",
+   "en": "Results update on the repository board"
+  },
+  "event_kind": "leaderboard-entry",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/BEAM-Labs/FoldBench",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "仓库榜单更新：2025-12-31 补入 RF3 数值，2025-12-05 补入 Boltz-2 与 OpenFold3 预览版；2026 年 5 月的提交随后被回退。",
+   "en": "Board updated with RF3 figures on 2025-12-31 and with Boltz-2 and the OpenFold3 preview on 2025-12-05; May 2026 commits were later reverted."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "维护方未公告新版本或数据扩充。",
+  "en": "The maintainers have announced no new version or data expansion."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "仓库最近一次结果更新 2025-12-31；至 2026-11-16 未见新官方版本",
+  "en": "Last repository results update 2025-12-31; no newer official version seen by 2026-11-16"
+ },
+ "scale": {
+  "summary": {
+   "zh": "摘要口径 1,522 个组装体、9 个任务；正文与仓库分任务计数分别合计 1,823 与 1,819。",
+   "en": "Abstract: 1,522 assemblies, 9 tasks; text and README task counts sum to 1,823 and 1,819."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "组装体（摘要口径）",
+     "en": "Assemblies (abstract)"
+    },
+    "value": "1,522",
+    "unit": "assemblies",
+    "version": "paper"
+   },
+   {
+    "label": {
+     "zh": "分任务计数合计（正文 / 仓库）",
+     "en": "Summed task counts (text / README)"
+    },
+    "value": "1,823 / 1,819",
+    "unit": null,
+    "version": "paper / repo"
+   },
+   {
+    "label": {
+     "zh": "任务数",
+     "en": "Tasks"
+    },
+    "value": "9",
+    "unit": "tasks",
+    "version": null
+   },
+   {
+    "label": {
+     "zh": "抗体-抗原界面",
+     "en": "Antibody-antigen interfaces"
+    },
+    "value": "172",
+    "unit": "targets",
+    "version": "paper"
+   },
+   {
+    "label": {
+     "zh": "RNA / DNA 单体",
+     "en": "RNA / DNA monomers"
+    },
+    "value": "15 / 14",
+    "unit": "targets",
+    "version": "paper"
+   },
+   {
+    "label": {
+     "zh": "PDB 沉积窗口",
+     "en": "PDB deposition window"
+    },
+    "value": "2023-01-13 – 2024-11-01",
+    "unit": null,
+    "version": null
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "固定的已沉积 PDB 结构集；无湿实验，也无扩充计划。",
+  "en": "Fixed set of already deposited PDB structures; no wet lab and no planned expansion."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "在参考截止日之后沉积的低同源 PDB 组装体上做全原子结构预测：3 个单体任务与 6 类界面，含抗体-抗原。",
+   "en": "All-atom structure prediction on low-homology PDB assemblies deposited after the reference cutoff: three monomer tasks and six interface types, including antibody-antigen."
+  },
+  "truth": {
+   "zh": "窗口期内沉积的实验 PDB 结构，经与训练集的低同源过滤。",
+   "en": "Experimental PDB structures deposited in the window, filtered for low homology to training data."
+  },
+  "metric_primary": {
+   "zh": "界面成功率",
+   "en": "Interface success rate"
+  },
+  "metric_secondary": [
+   {
+    "zh": "单体 lDDT",
+    "en": "Monomer lDDT"
+   },
+   {
+    "zh": "蛋白-配体的姿态与界面联合判据",
+    "en": "Joint pose and interface criteria for protein-ligand"
+   }
+  ],
+  "version_traps": {
+   "zh": "两个子集并存（2023-01 后全集与 2024-01 后子集）；训练截止更晚的模型带星号，不可与其余模型直接排名；摘要与仓库计数不同。",
+   "en": "Two subsets coexist (post-2023-01 full set and post-2024-01); models with later training cutoffs are asterisked and must not be ranked against the rest; abstract and repo counts differ."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "界面成功率（%）；单体用 lDDT",
+   "en": "Interface success rate (% ; DockQ>=0.23, protein-ligand requires LRMSD<2 A and LDDT-PLI>0.8); monomers use LDDT"
+  },
+  "eval_set": "FoldBench official repository board, full set (targets released after 2023-01)",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库 README 给出的最近结果更新日",
+    "en": "Latest results-update date stated in the repository README"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/BEAM-Labs/FoldBench",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://github.com/BEAM-Labs/FoldBench",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "AlphaFold 3",
+    "model_id": "model-alphafold3",
+    "site_model": true,
+    "score": "Protein-Protein 72.93% / Antibody-Antigen 47.90% / Protein-Ligand 64.90%; Protein-RNA 62.32%, Protein-DNA 79.18%, RNA Monomer 0.61, DNA Monomer 0.53",
+    "score_unit": null,
+    "metric": {
+     "zh": "界面成功率（%）；单体用 lDDT",
+     "en": "Interface success rate (% ; DockQ>=0.23, protein-ligand requires LRMSD<2 A and LDDT-PLI>0.8); monomers use LDDT"
+    },
+    "eval_set": "FoldBench official repo leaderboard, full set (targets released after 2023-01)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-12-31",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "仓库 README 给出的该条结果更新日",
+      "en": "Results-update date for this entry as stated in the repository README"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BEAM-Labs/FoldBench",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/BEAM-Labs/FoldBench",
+    "note": {
+     "zh": "所列各界面任务均为榜首；此处按蛋白-蛋白一列排序。",
+     "en": "Board top-1 on every listed interface task; ordered here by the protein-protein column."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "OpenFold 3 (preview)",
+    "model_id": "model-openfold3",
+    "site_model": true,
+    "score": "69.96% / 28.83% / 44.49%; Protein-RNA 18.84%, Protein-DNA 5.88%",
+    "score_unit": null,
+    "metric": {
+     "zh": "界面成功率（%）；单体用 lDDT",
+     "en": "Interface success rate (% ; DockQ>=0.23, protein-ligand requires LRMSD<2 A and LDDT-PLI>0.8); monomers use LDDT"
+    },
+    "eval_set": "FoldBench official repo leaderboard, full set (targets released after 2023-01)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-12-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "仓库 README 给出的该条结果更新日",
+      "en": "Results-update date for this entry as stated in the repository README"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BEAM-Labs/FoldBench",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/BEAM-Labs/FoldBench",
+    "note": {
+     "zh": "仅在蛋白-蛋白一列排第 2；核酸界面最弱。",
+     "en": "Ranked 2nd on protein-protein only; weakest on nucleic-acid interfaces."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 3,
+    "model_label": "Chai-1",
+    "model_id": "model-chai-1",
+    "site_model": true,
+    "score": "68.53% / 23.64% / 51.23%",
+    "score_unit": null,
+    "metric": {
+     "zh": "界面成功率（%）；单体用 lDDT",
+     "en": "Interface success rate (% ; DockQ>=0.23, protein-ligand requires LRMSD<2 A and LDDT-PLI>0.8); monomers use LDDT"
+    },
+    "eval_set": "FoldBench official repo leaderboard, full set (targets released after 2023-01)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-12-31",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "仓库 README 给出的该条结果更新日",
+      "en": "Results-update date for this entry as stated in the repository README"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BEAM-Labs/FoldBench",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/BEAM-Labs/FoldBench",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 4,
+    "model_label": "Boltz-1",
+    "model_id": "model-boltz-1-1x",
+    "site_model": true,
+    "score": "68.25% / 33.54% / 55.04%",
+    "score_unit": null,
+    "metric": {
+     "zh": "界面成功率（%）；单体用 lDDT",
+     "en": "Interface success rate (% ; DockQ>=0.23, protein-ligand requires LRMSD<2 A and LDDT-PLI>0.8); monomers use LDDT"
+    },
+    "eval_set": "FoldBench official repo leaderboard, full set (targets released after 2023-01)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-12-31",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "仓库 README 给出的该条结果更新日",
+      "en": "Results-update date for this entry as stated in the repository README"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BEAM-Labs/FoldBench",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/BEAM-Labs/FoldBench",
+    "note": {
+     "zh": "榜单列的是 [[m:model-boltz-1-1x|Boltz-1]]，非 1x 变体。",
+     "en": "The board lists [[m:model-boltz-1-1x|Boltz-1]], not the 1x variant."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 5,
+    "model_label": "Protenix",
+    "model_id": "model-protenix",
+    "site_model": true,
+    "score": "68.18% / 34.13% / 50.70%",
+    "score_unit": null,
+    "metric": {
+     "zh": "界面成功率（%）；单体用 lDDT",
+     "en": "Interface success rate (% ; DockQ>=0.23, protein-ligand requires LRMSD<2 A and LDDT-PLI>0.8); monomers use LDDT"
+    },
+    "eval_set": "FoldBench official repo leaderboard, full set (targets released after 2023-01)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-12-31",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "仓库 README 给出的该条结果更新日",
+      "en": "Results-update date for this entry as stated in the repository README"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BEAM-Labs/FoldBench",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/BEAM-Labs/FoldBench",
+    "note": {
+     "zh": "同一集合上另有非本站模型 HelixFold 3 的数值可作对照。",
+     "en": "Figures for HelixFold 3, not a site model, appear on the same board for comparison."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "RosettaFold3*",
+    "model_id": "model-rf3",
+    "site_model": true,
+    "score": "Protein-Protein 72.44% / Antibody-Antigen 37.50% / Protein-Ligand 57.28% (post-2024-01 subset)",
+    "score_unit": null,
+    "metric": {
+     "zh": "界面成功率（%）；单体用 lDDT",
+     "en": "Interface success rate (% ; DockQ>=0.23, protein-ligand requires LRMSD<2 A and LDDT-PLI>0.8); monomers use LDDT"
+    },
+    "eval_set": "FoldBench official repo leaderboard, full set (targets released after 2023-01)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-12-31",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "仓库 README 给出的该条结果更新日",
+      "en": "Results-update date for this entry as stated in the repository README"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BEAM-Labs/FoldBench",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/BEAM-Labs/FoldBench",
+    "note": {
+     "zh": "带星号：训练截止晚于参考日期，仅供参考，不可直接排名。",
+     "en": "Asterisked: training cutoff later than the reference date, reference only, not directly rankable."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Boltz-2*",
+    "model_id": "model-boltz-2",
+    "site_model": true,
+    "score": "Protein-Protein 70.54% / Antibody-Antigen 25.00% / Protein-Ligand 53.90% (post-2024-01 subset)",
+    "score_unit": null,
+    "metric": {
+     "zh": "界面成功率（%）；单体用 lDDT",
+     "en": "Interface success rate (% ; DockQ>=0.23, protein-ligand requires LRMSD<2 A and LDDT-PLI>0.8); monomers use LDDT"
+    },
+    "eval_set": "FoldBench official repo leaderboard, full set (targets released after 2023-01)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-12-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "仓库 README 给出的该条结果更新日",
+      "en": "Results-update date for this entry as stated in the repository README"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BEAM-Labs/FoldBench",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/BEAM-Labs/FoldBench",
+    "note": {
+     "zh": "带星号，仅供参考，不可直接排名。",
+     "en": "Asterisked, reference only, not directly rankable."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "SeedFold",
+    "model_id": "model-seedfold",
+    "site_model": true,
+    "score": "74.03 / 53.21 / 63.12 (SeedFold-Linear 74.14 / 46.91 / 66.48)",
+    "score_unit": null,
+    "metric": {
+     "zh": "界面成功率（%）；单体用 lDDT",
+     "en": "Interface success rate (% ; DockQ>=0.23, protein-ligand requires LRMSD<2 A and LDDT-PLI>0.8); monomers use LDDT"
+    },
+    "eval_set": "FoldBench tasks as reported in the model paper",
+    "source_type": "self",
+    "date": {
+     "date": "2025-12",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "模型论文 arXiv 版本月份",
+      "en": "Model paper arXiv month"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2512.24354",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2512.24354",
+    "note": {
+     "zh": "作者自报，不在官方榜单上；若协议一致，将在蛋白-蛋白与抗体-抗原两列高于榜首。",
+     "en": "Author-reported and not on the official board; if protocols match it would exceed the board leader on protein-protein and antibody-antigen."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "仓库榜单无明确快照日，取 README 所述的结果更新日；两个子集并存，带星号的条目训练截止更晚，README 要求不与其余模型同列排名。",
+   "en": "The repository board gives no explicit snapshot date, so README update dates are used; two subsets coexist and asterisked entries have later training cutoffs that the README says must not be ranked alongside the rest."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-alphafold3",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "维护方榜单（官方仓库）",
+    "en": "Maintainer leaderboard (FoldBench repo)"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-boltz-1-1x",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "维护方榜单列的是 [[m:model-boltz-1-1x|Boltz-1]]",
+    "en": "The maintainer board lists [[m:model-boltz-1-1x|Boltz-1]]"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-boltz-2",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "维护方在 2024-01 后子集上跑的结果（训练截止更晚，仅供参考）",
+    "en": "Maintainer ran Boltz-2 on post-2024-01 subset (training cutoff later; reference only)"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-chai-1",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "维护方榜单",
+    "en": "Maintainer leaderboard"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-openfold3",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "维护方榜单（预览版）",
+    "en": "Maintainer leaderboard (preview)"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-protenix",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "维护方榜单",
+    "en": "Maintainer leaderboard"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-rf3",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "维护方榜单（2024-01 后子集）",
+    "en": "Maintainer leaderboard (2024-01+ subset)"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-esmfold2",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "模型卡数值为二手；另有他方论文按自定抗体子集给出的数值",
+    "en": "Model-card figures are second-hand; another paper reports figures on its own antibody subset"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-intellifold-2",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://doi.org/10.64898/2026.02.09.704787",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "仅以图片发布；前作有具体数值",
+    "en": "Published as a figure only; the predecessor reports numbers"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-seedfold",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2512.24354",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "在 FoldBench 上自报；arXiv 2512.24354",
+    "en": "Self-reported on FoldBench; arXiv 2512.24354"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-nesso-1",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "审阅中补入的遗漏候选，已确认。",
+    "en": "Added by R7/fc_zero as a missing candidate and confirmed in the review."
+   },
+   "resolution": {
+    "zh": "技术报告写明该 benchmark 并转引他方论文的基线，同时自承过滤条件不同，属改协议自报，不是官方条目。",
+    "en": "Technical report names the benchmark and copies baselines from another paper while admitting its filtering criteria differ, so it is self-reported on a modified protocol, not an official entry. Moves this model off the zero-pairing list."
+   }
+  },
+  {
+   "model_id": "model-opendde",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2607.03787",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "自定的 FoldBench-AB 抗体-抗原子集，与官方榜单不可比",
+    "en": "Self-defined FoldBench-AB antibody-antigen subset; not comparable to official board"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 12,
+  "by_relation": {
+   "official-participation": 7,
+   "self-reported-official-protocol": 3,
+   "self-reported-modified-protocol": 2,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "按仓库脚本直接跑并输出同格式结果；训练截止晚于窗口起点的模型只报 2024-01 后子集并标明训练截止。报告须写明子集、采样设置、种子数与每任务目标数，抗体-抗原同时给成功率与 DockQ 分布；泛化结论需自建更晚的结构集。",
+  "en": "Run the repository scripts and emit the board format; models with later training cutoffs should report only the post-2024-01 subset and state their cutoff. Report subset, sampling settings, seeds and per-task target counts, and give both success rate and the DockQ distribution for antibody-antigen; generalisation claims need newer structures."
+ },
+ "pairs_with": [
+  "bench-05-posebusters",
+  "bench-30-plinder",
+  "bench-33-posex",
+  "bench-22-capri",
+  "bench-01-casp"
+ ],
+ "caveats": [
+  {
+   "zh": "回顾性集合，非盲测；窗口起点较早，训练截止更晚的模型可能已见过部分目标。",
+   "en": "A retrospective set, not a blind test; the window starts early, so models with later training cutoffs may have seen some targets."
+  },
+  {
+   "zh": "RNA 与 DNA 单体仅 14–15 个，蛋白-肽 51 个，小样本任务的名次差距不应解读。",
+   "en": "RNA and DNA monomers have only 14-15 targets and protein-peptide 51, so small-sample rank gaps should not be read."
+  },
+  {
+   "zh": "摘要、正文与仓库的目标计数不一致（1,522 对 1,823 对 1,819），引用须写明口径。",
+   "en": "Target counts differ across abstract, text and repository (1,522 vs 1,823 vs 1,819), so citations must state which."
+  },
+  {
+   "zh": "自报条目的采样设置与版本各异，同名模型的分数未必同源。",
+   "en": "Self-reported entries differ in sampling settings and versions, so same-named models need not be comparable."
+  },
+  {
+   "zh": "只测结构准确率，不测功能、亲和力或可开发性。",
+   "en": "It measures structural accuracy only, not function, affinity or developability."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800276/",
+   "title": {
+    "zh": "FoldBench 论文（Nature Communications 2025）",
+    "en": "FoldBench paper (Nature Communications 2025)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.05.22.655600v1",
+   "title": {
+    "zh": "FoldBench 预印本（bioRxiv v1）",
+    "en": "FoldBench preprint (bioRxiv v1)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/BEAM-Labs/FoldBench",
+   "title": {
+    "zh": "FoldBench 官方仓库与榜单",
+    "en": "FoldBench official repository and board"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.5281/zenodo.17180806",
+   "title": {
+    "zh": "FoldBench 数据集（Zenodo）",
+    "en": "FoldBench dataset (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2512.24354",
+   "title": {
+    "zh": "自报 FoldBench 结果的模型论文（arXiv 2512.24354）",
+    "en": "Model paper reporting FoldBench results (arXiv 2512.24354)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2607.03787",
+   "title": {
+    "zh": "按自定抗体子集报告的模型论文（arXiv 2607.03787）",
+    "en": "Model paper reporting a custom antibody subset (arXiv 2607.03787)"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "models_reported.model-nesso-1",
+   "was": "not listed (zero-pairing list)",
+   "now": "self-reported-modified-protocol",
+   "reason": {
+    "zh": "报告自承过滤条件与被引论文不同，属改协议自报。",
+    "en": "The report states filtering differs from the cited paper, so it counts as a modified-protocol self-report."
+   },
+   "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "n_models_reported",
+   "was": "11",
+   "now": "recomputed under the new relation-type rules (established pairings only)",
+   "reason": {
+    "zh": "按新关系口径重算报告模型数。",
+    "en": "The reported-model count is recomputed under the new relation-type rules."
+   },
+   "source_url": "https://github.com/BEAM-Labs/FoldBench",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.code_release",
+  "ranking.snapshot_date",
+  "models_reported[2]",
+  "models_reported[7]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-31-foldbench/",
+  "en": "/bio/benchmark/benchmarks/foldbench/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

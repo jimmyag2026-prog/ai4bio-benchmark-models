@@ -1,0 +1,618 @@
+{
+ "id": "model-verid",
+ "kind": "model",
+ "short_slug": "verid",
+ "names": {
+  "display": {
+   "zh": "VERID",
+   "en": "VERID"
+  },
+  "full": null,
+  "aliases": [
+   "VERID"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一基础设施，两项配套应用在同一记录内描述",
+  "en": "A single infrastructure whose two companion applications are described in one record"
+ },
+ "domain": "text-agents",
+ "domains_secondary": [
+  "protein"
+ ],
+ "one_liner": {
+  "zh": "实验工作站的语义数字孪生，让 agent 在虚拟干跑、安全检查与真实湿实验之间闭环",
+  "en": "Semantic digital twin of a lab workstation that loops agents between virtual dry runs, safety checks and real wet-lab experiments"
+ },
+ "org": {
+  "names": [
+   "Google Research"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "agent 基础设施 / 实验室数字孪生",
+  "en": "Agent infrastructure / lab digital twin"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "论文全文、博文与 GitHub 检索均未见代码或权重入口；系统是实验室数字孪生基础设施，未提自训练权重",
+   "en": "Neither the paper text, the blog nor a GitHub search shows any code or weights entry point; VERID is lab digital-twin infrastructure with no self-trained weights described"
+  }
+ },
+ "first_release": {
+  "date": "2026-10-16",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官方研究博客发布",
+   "en": "Official research blog post"
+  },
+  "event_kind": "official-announcement",
+  "timestamp_utc": null,
+  "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-10-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方研究博客",
+    "en": "Official research blog"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2026-10-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "主论文预印本；两项配套论文分别为 2026-10-17 与 2026-10-23",
+    "en": "Main preprint; the two companion papers are dated 2026-10-17 and 2026-10-23"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2610.32755",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-10-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方研究博客",
+    "en": "Official research blog"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-10-23",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "配套论文发布；此后未检出有出处的实质事件",
+   "en": "Companion papers posted; no sourced substantive event since"
+  },
+  "event_kind": "none-since-release",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2610.32755",
+  "verification": "partial",
+  "description": {
+   "zh": "主论文与一篇配套论文同日发布，属同一次公开而非新版本；代码与权重的发布情况未说明",
+   "en": "The main paper and one companion paper appeared the same day as part of the same release rather than a new version; nothing states whether code or weights are released"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内首次公开并发布配套论文",
+  "en": "First published within 12 months, with companion papers"
+ },
+ "what_it_does": {
+  "zh": "为实验工作站维持一个持久化的语义数字孪生，跟踪机器人几何、孔板液量、试剂身份与耗材库存，提供自查、时间压缩仿真、实验痕迹留存与安全执行四类服务；两项配套应用把其上的 agent 接到真实湿实验（核酸适体三轮设计—测试循环，以及把靶蛋白截成界面窗口以加速设计的结合蛋白工作）。与 [[m:model-co-scientist|Co-Scientist]] 的分工是：后者产出假设，它解决假设落到物理实验时的可靠性；配套应用的结构与扩散环节用到 [[m:model-alphafold3|AlphaFold 3]] 一类工具。",
+  "en": "Maintains a persistent semantic digital twin of a lab workstation, tracking robot geometry, well volumes, reagent identity and consumable stock, and offering introspection, time-compressed simulation, experiment provenance and a safe execution framework; two companion applications connect agents on top of it to real wet-lab work (three rounds of aptamer design and test, and binder design that trims the target to an interface window to speed design up). It divides work with [[m:model-co-scientist|Co-Scientist]], which produces hypotheses while this addresses reliability once a hypothesis meets physical experiments; the companion work's structure and diffusion steps use tools such as [[m:model-alphafold3|AlphaFold 3]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "底层语言模型与设计工具的训练数据未披露；公开结构库条目作为设计目标",
+    "en": "Training data of the underlying language model and design tools is undisclosed; public structure-database entries serve as design targets"
+   },
+   "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "yes",
+   "detail": {
+    "zh": "核酸适体闭环中每轮约 1,000 个候选、合计约 4,400 个构建体的实验反馈用于在线调整设计规则，不是预训练",
+    "en": "Experimental feedback of about 1,000 candidates per round and some 4,400 constructs in total tunes design rules online in the aptamer loop; this is not pretraining"
+   },
+   "source_url": "https://arxiv.org/abs/2610.24806"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "结合蛋白一侧的酵母展示与分选属验证",
+    "en": "The binder side's yeast display and sorting is validation"
+   },
+   "source_url": "https://arxiv.org/html/2610.33195v1"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "核酸适体闭环（靶标一）",
+    "en": "Aptamer design loop (first target)"
+   },
+   "targets": 1,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "基于磁珠的选择，逐轮报告经磁珠校正的命中率，未给每轮送测条数",
+    "en": "Bead-based selection with bead-corrected hit rates reported per round; the number tested per round is not given"
+   },
+   "success_rate": "round 1 0%, round 2 26.0%, round 3 42.1% at 98.5% specificity",
+   "affinity_best": null,
+   "version": "blog / aptamer paper",
+   "source_type": "self",
+   "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "date": {
+    "date": "2026-10-16",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "官方博客",
+     "en": "Official blog"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "由开发方自行设计与读出，无盲测第三方",
+    "en": "Designed and read out by the developer; no blind third party"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "首轮 0% 归因于固定引物悬挂扰乱了近半数序列的折叠；中间一轮此前在站上被漏写，须补齐三轮",
+    "en": "The zero first round is attributed to fixed primer overhangs disrupting folding in nearly half the sequences; the intermediate round was previously missing on the site and all three rounds must be shown"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "核酸适体闭环（靶标二）",
+    "en": "Aptamer design loop (second target)"
+   },
+   "targets": 1,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "同一闭环的第二个靶标，报告的是特异性与命中率的配对数字，不是三个裸命中率",
+    "en": "The same loop's second target, reported as specificity paired with hit rate rather than three plain hit rates"
+   },
+   "success_rate": "round 2 specificity 75.0% to 19.1% with bead-corrected hit rate 10.2% to 3.7%; round 3 specificity 72.4% with on-target hit rate 33.5%",
+   "affinity_best": null,
+   "version": "blog / aptamer paper",
+   "source_type": "self",
+   "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "date": {
+    "date": "2026-10-16",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "官方博客",
+     "en": "Official blog"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "由开发方自行设计与读出",
+    "en": "Designed and read out by the developer"
+   },
+   "unverified_marker": {
+    "zh": "该靶标首轮数字只出现在图中，不可引用",
+    "en": "The first-round figure for this target appears only in a chart and is not citable"
+   },
+   "note": {
+    "zh": "第二轮特异性大幅下降源于某一结构基序占了多数设计，第三轮靠实验反馈恢复",
+    "en": "The second round's drop in specificity came from one structural motif dominating the designs, and the third round recovered through experimental feedback"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "结合蛋白新实验（单一靶点）",
+    "en": "New binder experiment (single target)"
+   },
+   "targets": 1,
+   "designs_tested": 1250,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "新实验：5,000 成员文库，每臂 1,250 个设计，酵母展示加分选读出",
+    "en": "New experiment: a 5,000-member library with 1,250 designs per arm, read out by yeast display and sorting"
+   },
+   "success_rate": null,
+   "affinity_best": "single-digit nanomolar (top designs)",
+   "version": "companion paper",
+   "source_type": "self",
+   "source_url": "https://arxiv.org/html/2610.33195v1",
+   "date": {
+    "date": "2026-10-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "配套论文",
+     "en": "Companion paper"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2610.33195",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "由开发方自行执行",
+    "en": "Run by the developer"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "这是新做的实验，不得与下一条既有数据上的计算分析合并",
+    "en": "This is the newly run experiment and must not be merged with the computational analysis on existing data below"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "既有数据上的计算验证（非湿实验）",
+    "en": "Computational verification on existing data (not wet lab)"
+   },
+   "targets": 15,
+   "designs_tested": 3666,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "15 个靶标、3,666 个设计是既有评测数据的裁剪分析子集，不是新的实验材料",
+    "en": "The 15 targets and 3,666 designs are a trimmed analysis subset of an existing benchmark, not new experimental material"
+   },
+   "success_rate": "computational hit rate 5.06% to 9.33% at equal compute",
+   "affinity_best": null,
+   "version": "companion paper",
+   "source_type": "self",
+   "source_url": "https://arxiv.org/html/2610.33195v1",
+   "date": {
+    "date": "2026-10-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "配套论文",
+     "en": "Companion paper"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2610.33195",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "计算分析，无实验执行方",
+    "en": "A computational analysis with no experimental executor"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "必须写成「在既有数据上的计算验证」，这些数字绝不能当作新湿实验规模",
+    "en": "It must be presented as computational verification on existing data, and these figures must never be read as new wet-lab scale"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-14-pubmedqa",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "官方材料（博客与论文）未检出该评测的报分",
+    "en": "No result on that evaluation was found in the official material"
+   }
+  },
+  {
+   "benchmark_id": "bench-18-labbench",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "官方材料（博客与论文）未检出该评测的报分",
+    "en": "No result on that evaluation was found in the official material"
+   }
+  },
+  {
+   "benchmark_id": "bench-23-bioasq",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "官方材料（博客与论文）未检出该评测的报分",
+    "en": "No result on that evaluation was found in the official material"
+   }
+  },
+  {
+   "benchmark_id": "bench-29-bixbench",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "官方材料（博客与论文）未检出该评测的报分",
+    "en": "No result on that evaluation was found in the official material"
+   }
+  },
+  {
+   "benchmark_id": "bench-41-bioml-bench",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "官方材料（博客与论文）未检出该评测的报分",
+    "en": "No result on that evaluation was found in the official material"
+   }
+  },
+  {
+   "benchmark_id": "bench-42-biomysterybench",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "官方材料（博客与论文）未检出该评测的报分",
+    "en": "No result on that evaluation was found in the official material"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "数字孪生的协议案例",
+    "en": "Digital-twin protocol cases"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "用染料与水的液体操作做三个案例：提前发现协议错误、实验中途故障恢复、事后识别细微物理失效",
+    "en": "Three dye-and-water liquid-handling cases: catching protocol errors in advance, recovering mid-run from a fault, and diagnosing subtle physical failures afterwards"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "闭环设计的湿实验读出",
+    "en": "Wet-lab readout of the closed loop"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "两个已知靶标的适体闭环与一个靶点的结合蛋白实验，全部由作者设计与读出",
+    "en": "Aptamer loops on two known targets and a binder experiment on one target, all designed and read out by the authors"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：语义数字孪生让 agent 运行的湿实验更安全，闭环设计可逐轮提高命中率。",
+  "en": "Developers report that a semantic digital twin makes agent-run wet labs safer and that closed-loop design raises hit rates round on round."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方评测或复现；实验由作者自行设计与读出",
+  "en": "No third-party evaluation or reproduction was found; the experiments were designed and read out by the authors"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方是 Google 的内部研究部门 Google Research（总部在加州 Mountain View，在全球多地设研究团队）；项目博客由 Google Research 于 2026-10-16 发布，未写明湿实验地点。",
+   "en": "The developer is Google Research, Google's internal research division, based in Mountain View, California with research teams worldwide; Google Research published the project blog on 2026-10-16, which does not state where the wet-lab work takes place."
+  },
+  "funding": {
+   "zh": "Google 内部研究预算，无独立融资。",
+   "en": "Google's internal research budget; no separate funding."
+  },
+  "products_partnerships": {
+   "zh": "博客未列外部合作机构；Google 旗下的相关工作见 [[m:model-co-scientist|Co-Scientist]] 与 [[m:model-alphaproteo|AlphaProteo]]。",
+   "en": "The blog lists no outside partner organizations; related Google work includes [[m:model-co-scientist|Co-Scientist]] and [[m:model-alphaproteo|AlphaProteo]]."
+  },
+  "related_models": [
+   "model-co-scientist",
+   "model-alphaproteo",
+   "model-bindcraft"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "这是方法与基础设施，不是可在榜单上比较的模型，没有榜单数字属正常。",
+   "en": "This is method and infrastructure rather than a model that can be ranked, so the absence of board figures is expected."
+  },
+  {
+   "zh": "命中率改善有清晰的纠错叙事，但样本是两个已知靶标，且该分子类别有大量文献先验。",
+   "en": "The improvement in hit rate comes with a clear error-correction narrative, but the sample is two known targets in a molecule class with extensive prior literature."
+  },
+  {
+   "zh": "第二个靶标中途命中率下降，说明 agent 会被自己的设计规则带偏，靠实验反馈才修复。",
+   "en": "The mid-loop drop on the second target shows the agent can be led astray by its own design rules and recovers only through experimental feedback."
+  },
+  {
+   "zh": "与公开竞赛式湿实验评测相比，这里的实验由作者自己设计与读出，没有盲测第三方。",
+   "en": "Unlike competition-style wet-lab evaluations, these experiments are designed and read out by the authors with no blind third party."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "结合蛋白一侧必须区分两件事：一个靶点的新实验，和 15 个靶标、3,666 个设计的既有数据计算分析。",
+   "en": "The binder side must separate two things: a new experiment on one target, and a computational analysis of 15 targets and 3,666 designs on existing data."
+  },
+  {
+   "zh": "适体闭环的中间一轮此前被漏写，三轮须完整给出。",
+   "en": "The aptamer loop's intermediate round was previously omitted and all three rounds must be shown."
+  },
+  {
+   "zh": "第二个靶标的三个数字是特异性与命中率的配对，不能当作三个裸命中率。",
+   "en": "The second target's figures pair specificity with hit rate and must not be read as three plain hit rates."
+  },
+  {
+   "zh": "它未报过站内任何 benchmark，六项相关条目按未证实处理。",
+   "en": "It reports no benchmark on this site; the six related entries are treated as unconfirmed."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "title": {
+    "zh": "官方研究博客（2026-10-16）",
+    "en": "Official research blog (2026-10-16)"
+   },
+   "kind": "blog",
+   "date": "2026-10-16"
+  },
+  {
+   "url": "https://arxiv.org/abs/2610.32755",
+   "title": {
+    "zh": "主论文预印本",
+    "en": "Main preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2610.24806",
+   "title": {
+    "zh": "配套论文：适体闭环",
+    "en": "Companion paper: aptamer loop"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2610.33195",
+   "title": {
+    "zh": "配套论文：结合蛋白设计",
+    "en": "Companion paper: binder design"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2610.33195v1",
+   "title": {
+    "zh": "配套论文全文（结合蛋白）",
+    "en": "Companion paper full text (binder design)"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": "结合蛋白条目把新实验与既有数据的计算分析合并",
+   "now": "拆成两条：一个靶点的新实验（5,000 成员文库、每臂 1,250 个设计）与既有数据上的计算验证（15 靶标、3,666 设计）",
+   "source_url": "https://arxiv.org/html/2610.33195v1",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": "适体闭环只写首轮与末轮",
+   "now": "补齐中间一轮，并把第二个靶标的数字写成特异性与命中率的配对",
+   "source_url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.code",
+   "was": {
+    "zh": "代码与权重均写为不明，备注称博文与论文摘要未说明是否发布",
+    "en": "Code and weights were both listed as unclear, with the note saying the blog and paper abstract do not state whether anything is released"
+   },
+   "now": {
+    "zh": "论文全文、博文与 GitHub 检索均未见代码入口，代码按未发布记；系统是数字孪生基础设施，未提自训练权重",
+    "en": "The full paper text, the blog and a GitHub search show no code entry point, so code is recorded as unreleased, and the system is digital-twin infrastructure with no self-trained weights described"
+   },
+   "source_url": "https://arxiv.org/abs/2610.32755",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "open_status.code",
+  "open_status.weights",
+  "training_data.a_public",
+  "release_milestones.paper_v1"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-verid/",
+  "en": "/bio/benchmark/models/verid/"
+ },
+ "names_full_null_reason": {
+  "zh": "名称为缩写，本轮只以官方页面写法记录，不展开",
+  "en": "The name is an acronym recorded as the official pages write it, not expanded"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {
+   "disputed-or-unconfirmed": 6
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

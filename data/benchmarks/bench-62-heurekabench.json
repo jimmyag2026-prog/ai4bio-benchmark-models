@@ -1,0 +1,509 @@
+{
+ "id": "bench-62-heurekabench",
+ "kind": "benchmark",
+ "nn": "62",
+ "short_slug": "heurekabench",
+ "names": {
+  "display": {
+   "zh": "HeurekaBench",
+   "en": "HeurekaBench"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "名称不是缩写，没有需要展开的全称。",
+   "en": "The name is not an abbreviation, so there is no expanded form."
+  },
+  "aliases": [
+   "HeurekaBench",
+   "sc-HeurekaBench",
+   "sc-HeurekaBench-Lite"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "Lite 是同一题集的子集，不构成家族。",
+  "en": "Lite is a subset of the same question set, not a family member."
+ },
+ "domain": "text-agents",
+ "domains_secondary": [
+  "single-cell"
+ ],
+ "inclusion": "added-2026-11",
+ "type": "E",
+ "type_note": {
+  "zh": "单细胞数据上的 agent 问答集",
+  "en": "Agent question set on single-cell data"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "真值为已复现的论文结论",
+   "en": "Truth is reproduced published findings"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "EPFL"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "单细胞科研 agent 评测：从已发表研究复现洞见，开放题与选择题各 50 道",
+  "en": "Single-cell co-scientist benchmark: 50 open-ended and 50 multiple-choice questions built from reproduced published insights."
+ },
+ "first_release": {
+  "date": "2026-01-04",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 2601.01678 v1",
+   "en": "arXiv 2601.01678 v1"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2601.01678",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2026-01-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 2601.01678 v1",
+    "en": "arXiv 2601.01678 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2601.01678",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-10-30",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官方仓库主分支提交记录",
+   "en": "Commit history on the official repository's main branch"
+  },
+  "event_kind": "code-maintenance-only",
+  "timestamp_utc": "2026-10-30T10:57:51Z",
+  "source_url": "https://github.com/mlbio-epfl/HeurekaBench/commits/main",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "仓库仅改 README 链接；论文 v2 为 2026-02-22，之后未见新报分或榜单。",
+   "en": "Only README link edits in the repository; paper v2 dates from 2026-02-22, with no later scores or board."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "维护方未公告新版本或新一轮评测的日期。",
+  "en": "The maintainers have not announced a date for a new version or round."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "论文发布后只有维护性提交",
+  "en": "Only maintenance commits since the paper"
+ },
+ "scale": {
+  "summary": {
+   "zh": "50 道开放题与 50 道选择题，来自 13 篇论文的 41 条洞见；Lite 子集 22/18 题。",
+   "en": "50 open-ended and 50 multiple-choice questions from 41 insights in 13 papers; the Lite subset has 22 and 18."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "开放题数",
+     "en": "Open-ended questions"
+    },
+    "value": "50",
+    "unit": null,
+    "version": "sc-HeurekaBench"
+   },
+   {
+    "label": {
+     "zh": "选择题数",
+     "en": "Multiple-choice questions"
+    },
+    "value": "50",
+    "unit": null,
+    "version": "sc-HeurekaBench"
+   },
+   {
+    "label": {
+     "zh": "已验证洞见数",
+     "en": "Validated insights"
+    },
+    "value": "41",
+    "unit": null,
+    "version": "sc-HeurekaBench"
+   },
+   {
+    "label": {
+     "zh": "来源论文数",
+     "en": "Source papers"
+    },
+    "value": "13",
+    "unit": null,
+    "version": "sc-HeurekaBench"
+   },
+   {
+    "label": {
+     "zh": "Lite 开放题 / 选择题",
+     "en": "Lite open-ended / multiple-choice"
+    },
+    "value": "22 / 18",
+    "unit": null,
+    "version": "sc-HeurekaBench-Lite"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不做新实验；真值是重新运行代码复现过的已发表结论。",
+  "en": "No new experiments; truth is published findings re-derived by re-running code."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "智能体分析单细胞 RNA-seq 数据，回答开放题或选择题，重新得出论文中的结论。",
+   "en": "An agent analyses single-cell RNA-seq data and answers open-ended or multiple-choice questions to re-derive a paper's finding."
+  },
+  "truth": {
+   "zh": "经代码复现验证的论文洞见（9 篇 Nature、4 篇 Cell）。",
+   "en": "Paper insights validated by re-running code (nine Nature, four Cell papers)."
+  },
+  "metric_primary": {
+   "zh": "开放题 1–5 分（LLM 评分）",
+   "en": "Open-ended 1-5 score from an LLM judge"
+  },
+  "metric_secondary": [
+   {
+    "zh": "选择题准确率",
+    "en": "Multiple-choice accuracy"
+   }
+  ],
+  "version_traps": {
+   "zh": "智能体之间只在 Lite 子集比较，全集只用于规划器对比；两者分数不可混用。",
+   "en": "Agents are compared only on Lite, and the full set is used for planner ablations; do not mix the two."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "开放题 1–5 分（GPT-4o 评分）",
+   "en": "Open-ended 1-5 score, GPT-4o judge"
+  },
+  "eval_set": "sc-HeurekaBench-Lite (22 OEQ / 18 MCQ) vs full set (50 / 50)",
+  "snapshot_date": {
+   "date": "2026-02-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2601.01678",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "BixBench-Agent (Finch)",
+    "model_id": null,
+    "site_model": false,
+    "score": "2.34 (MCQ 44.44%)",
+    "score_unit": null,
+    "metric": {
+     "zh": "开放题 1–5 分（GPT-4o 评分）",
+     "en": "Open-ended 1-5 score, GPT-4o judge"
+    },
+    "eval_set": "sc-HeurekaBench-Lite",
+    "source_type": "third",
+    "date": {
+     "date": "2026-02-22",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "论文 v2 日期",
+      "en": "Paper v2 date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2601.01678",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2601.01678v2",
+    "note": {
+     "zh": "出题方运行；大数据集上崩溃，只比 Lite。该 agent 是 FutureHouse 开源的 Finch 数据分析 agent（Apache-2.0），即 [[b:bench-29-bixbench|BixBench]] 论文用来生成轨迹的参考 agent，运行在 Aviary 环境中",
+     "en": "Run by the publisher; crashed on large datasets, so compared on Lite only. The agent is FutureHouse's open-source Finch data-analysis agent (Apache-2.0), the reference agent used to produce the trajectories in the [[b:bench-29-bixbench|BixBench]] paper, running in the Aviary environment"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "头部差距落在误差内，且子集与指标不同，排名行不显示分数。",
+     "en": "Top gaps are within error and subsets and metrics differ, so the ranking row shows no score."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "Biomni (Claude-4-Sonnet planner)",
+    "model_id": "model-biomni",
+    "site_model": true,
+    "score": "2.31 (MCQ 50.00%)",
+    "score_unit": null,
+    "metric": {
+     "zh": "开放题 1–5 分（GPT-4o 评分）",
+     "en": "Open-ended 1-5 score, GPT-4o judge"
+    },
+    "eval_set": "sc-HeurekaBench-Lite",
+    "source_type": "third",
+    "date": {
+     "date": "2026-02-22",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "论文 v2 日期",
+      "en": "Paper v2 date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2601.01678",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2601.01678v2",
+    "note": {
+     "zh": "出题方运行；全集上为 2.58",
+     "en": "Run by the publisher; 2.58 on the full set"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "头部差距落在误差内，且子集与指标不同，排名行不显示分数。",
+     "en": "Top gaps are within error and subsets and metrics differ, so the ranking row shows no score."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "CellVoyager",
+    "model_id": null,
+    "site_model": false,
+    "score": "2.03 (MCQ 27.78%)",
+    "score_unit": null,
+    "metric": {
+     "zh": "开放题 1–5 分（GPT-4o 评分）",
+     "en": "Open-ended 1-5 score, GPT-4o judge"
+    },
+    "eval_set": "sc-HeurekaBench-Lite",
+    "source_type": "third",
+    "date": {
+     "date": "2026-02-22",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "论文 v2 日期",
+      "en": "Paper v2 date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2601.01678",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2601.01678v2",
+    "note": {
+     "zh": "出题方运行；非本站模型",
+     "en": "Run by the publisher; not a site model"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "头部差距落在误差内，且子集与指标不同，排名行不显示分数。",
+     "en": "Top gaps are within error and subsets and metrics differ, so the ranking row shows no score."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "开放题与选择题的第一名不同，且差距在误差内，不给头条数字。",
+   "en": "Open-ended and multiple-choice leaders differ and gaps are within error, so no headline number is given."
+  },
+  "caveat": {
+   "zh": "无官方榜单；三个智能体只在小子集上比较，开放题与选择题第一名不同，差距在误差内。",
+   "en": "No official board; three agents are compared on a small subset, the leaders differ by question type and gaps are within error."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-biomni",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2601.01678v2",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "出题方 EPFL 运行，Lite 与全集都有",
+    "en": "Run by the publisher, EPFL, on both Lite and the full set"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-frontier-llms",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2601.01678v2",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "作为 Biomni 规划器及裸模型对照（Claude-4-Sonnet、GPT-4o）",
+    "en": "As Biomni planners and bare-model baselines (Claude-4-Sonnet, GPT-4o)"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-medgemma-med-gemini",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2601.01678v2",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "verified",
+   "note": {
+    "zh": "MedGemma-27B 仅作 Biomni 内的规划器，非独立作答",
+    "en": "MedGemma-27B only as a planner inside Biomni, not answering on its own"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-cellvoyager",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2601.01678v2",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "子集因耗时与费用缩小；v1 于 2026-01-04 发布",
+    "en": "The subset was reduced for cost; v1 was posted 2026-01-04"
+   },
+   "resolution": {
+    "zh": "HeurekaBench 作者把 CellVoyager 与 Biomni、BixBench-Agent 一起在 sc-HeurekaBench-Lite 子集上评测；所有智能体统一用 Claude-4-Sonnet",
+    "en": "The HeurekaBench authors evaluated CellVoyager with Biomni and BixBench-Agent on the sc-HeurekaBench-Lite subset, all using Claude-4-Sonnet"
+   }
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 4,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 4,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从官方仓库获取题目与数据，智能体分析数据后作答；开放题用论文的 G-Eval 流程与 GPT-4o 评分。报告须写明全集还是 Lite、智能体框架、规划器模型、步数上限与评分器。可搭配 [[b:bench-09-scib|scIB]] 与 [[b:bench-29-bixbench|BixBench]]。",
+  "en": "Get questions and data from the official repository, let the agent analyse the data and answer; grade open-ended answers with the paper's G-Eval setup and GPT-4o. Report full set or Lite, agent framework, planner model, step limit and judge. Pair with [[b:bench-09-scib|scIB]] and [[b:bench-29-bixbench|BixBench]]."
+ },
+ "pairs_with": [
+  "bench-29-bixbench",
+  "bench-09-scib",
+  "bench-61-biomnibench"
+ ],
+ "caveats": [
+  {
+   "zh": "智能体比较只在 Lite 子集（开放题 22、选择题 18），头部差距在误差内，不能排名。",
+   "en": "Agents are compared only on Lite (22 open-ended, 18 multiple-choice), and top gaps are within error, so no ranking is supported."
+  },
+  {
+   "zh": "开放题由 GPT-4o 按 1–5 分评分，与专家相关性高但样本只有 25 个回答。",
+   "en": "Open-ended answers are scored 1-5 by GPT-4o; agreement with experts is high but rests on only 25 answers."
+  },
+  {
+   "zh": "题目经对抗过滤删去了 Claude-4-Sonnet 能直接答对的选择题，而它正是被测规划器，难度分布有偏。",
+   "en": "Questions Claude-4-Sonnet could answer outright were filtered out, yet it is a tested planner, which skews difficulty."
+  },
+  {
+   "zh": "真值都是已发表结论，论文与数据公开，测的是复现而非新发现，后续模型可能见过结论。",
+   "en": "All truths are published findings with public papers and data, so it tests reproduction rather than discovery, and later models may know the answers."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2601.01678",
+   "title": {
+    "zh": "原论文预印本",
+    "en": "Original preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2601.01678v2",
+   "title": {
+    "zh": "论文 v2 全文",
+    "en": "Paper v2 full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/mlbio-epfl/HeurekaBench",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/Future-House/finch",
+   "title": {
+    "zh": "Finch 代码仓库（BixBench 参考 agent）",
+    "en": "Finch code repository (the BixBench reference agent)"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-62-heurekabench/",
+  "en": "/bio/benchmark/benchmarks/heurekabench/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

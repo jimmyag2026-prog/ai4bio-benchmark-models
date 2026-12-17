@@ -1,0 +1,467 @@
+{
+ "id": "model-openfold3",
+ "kind": "model",
+ "short_slug": "openfold3",
+ "names": {
+  "display": {
+   "zh": "OpenFold3",
+   "en": "OpenFold3"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无展开全名，官方只用 OpenFold3",
+   "en": "No expanded name; official materials use OpenFold3"
+  },
+  "aliases": [
+   "OpenFold3",
+   "OpenFold3-preview",
+   "OpenFold3-preview2",
+   "OF3"
+  ],
+  "ambiguous_aliases": [
+   "OpenFold"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型线；preview、preview2、0.5 系为同一模型的版本",
+  "en": "Single model line; preview, preview2 and 0.5.x are versions of one model"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "开源联盟对 AlphaFold 3 的 Apache-2.0 复现，附联邦私有数据微调路线",
+  "en": "Consortium-built Apache-2.0 open reproduction of AlphaFold 3 with a federated private-data fine-tuning track"
+ },
+ "org": {
+  "names": [
+   "OpenFold Consortium",
+   "Open Molecular Software Foundation (OMSF)",
+   "Columbia University",
+   "Lawrence Livermore National Laboratory (LLNL)",
+   "Seoul National University"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "nonprofit-institute",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "KR"
+ ],
+ "model_class": {
+  "zh": "共折叠（蛋白 / 核酸 / 小分子）",
+  "en": "Co-folding (protein / nucleic acid / small molecule)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Apache-2.0",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重均 Apache-2.0、可商用；0.5 系默认权重 OpenBind-0 同为 Apache-2.0",
+   "en": "Code and weights Apache-2.0, commercial use allowed; the 0.5.x default weights OpenBind-0 are also Apache-2.0"
+  }
+ },
+ "first_release": {
+  "date": "2025-10-28",
+  "precision": "day",
+  "event_kind": "code-release",
+  "basis": {
+   "zh": "GitHub preview 发布，联盟新闻稿同日",
+   "en": "GitHub preview release, consortium press release the same day"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/aqlaboratory/openfold-3/releases",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-10-28",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "GitHub preview 发布",
+    "en": "GitHub preview release"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/aqlaboratory/openfold-3/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-10-28",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "preview 代码公开",
+    "en": "Preview code public"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/aqlaboratory/openfold-3/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2025-10-28",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "preview 权重随发布在 Hugging Face 公开",
+    "en": "Preview weights public on Hugging Face with the release"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/OpenFold/OpenFold3",
+   "verification": "partial",
+   "note": {
+    "zh": "权重上线当日未单独核对",
+    "en": "Same-day weight availability not separately checked"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-10-28",
+   "precision": "day",
+   "event_kind": "product-update",
+   "basis": {
+    "zh": "联盟新闻稿",
+    "en": "Consortium press release"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.businesswire.com/news/home/20251028507233/en",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-10-28",
+  "precision": "day",
+  "event_kind": "code-release",
+  "basis": {
+   "zh": "GitHub release 0.5.1",
+   "en": "GitHub release 0.5.1"
+  },
+  "description": {
+   "zh": "v0.5.1 补丁：推理与验证降内存（MSA/模板特征改紧凑索引）、确定性推理，无新权重；OpenBind-0 新权重属 v0.5.0（2026-08-21）",
+   "en": "v0.5.1 patch: lower inference/validation memory (MSA/template features as compact indices) and deterministic inference, no new weights; OpenBind-0 weights belong to v0.5.0 (2026-08-21)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/aqlaboratory/openfold-3/releases/tag/0.5.1",
+  "verification": "verified",
+  "note": {
+   "zh": "提交延续至 2026-11-16；preview2 为 2026-03-13",
+   "en": "Commits continue to 2026-11-16; preview2 was 2026-03-13"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有版本发布与持续提交",
+  "en": "Releases and ongoing commits within 12 months"
+ },
+ "what_it_does": {
+  "zh": "[[m:model-alphafold3|AlphaFold 3]] 的 PyTorch 开源复现，预测蛋白、核酸与小分子复合物，训练与蒸馏流程可复现。相对 [[m:model-protenix|Protenix]] 多了药企联邦微调；相对 AF3 胜在许可与可复现。",
+  "en": "Open PyTorch reproduction of [[m:model-alphafold3|AlphaFold 3]] for protein, nucleic-acid and small-molecule complexes, with reproducible training and distillation pipelines. Unlike [[m:model-protenix|Protenix]] it adds federated fine-tuning on pharma private data; unlike AlphaFold 3 it differs in licence and reproducibility. [[m:model-aqaffinity|AQAffinity]] is built on it."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "30 万余条实验结构，另 4000 万余条合成/蒸馏（含 MGnify 1300 万序列）",
+    "en": "300,000+ experimental structures plus 40M+ synthetic/distilled entries (incl. 13M MGnify)"
+   },
+   "source_url": "https://github.com/aqlaboratory/openfold-3"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "五家药企联邦微调，合计 20,167 条私有结构，另留出 1,056 条（Apheris 自述）",
+    "en": "Federated fine-tuning by five pharma firms on 20,167 private structures, 1,056 held out (Apheris self-reported)"
+   },
+   "source_url": "https://www.pharmiweb.com/pwtoday-story/ai-consortium-to-advance-openfold3-for-drug-discovery"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "OpenBind-0 是否含新测实验数据，官方未说明",
+    "en": "Whether OpenBind-0 uses newly measured data is not stated"
+   },
+   "source_url": "https://github.com/aqlaboratory/openfold-3"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-31-foldbench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "maintainer leaderboard (preview)",
+   "source_url": "https://github.com/BEAM-Labs/FoldBench",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "维护方榜单收录 preview 版",
+    "en": "Maintainer leaderboard lists the preview version"
+   }
+  },
+  {
+   "benchmark_id": "bench-30-plinder",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "Runs N' Poses (protein-ligand)",
+   "source_url": "https://portal.openfold.omsf.io/reports/of3p2_technical_report.pdf",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "README 仅柱状图，无文本数值；方法见 preview2 技术报告",
+    "en": "README bar chart only, no numeric text; methods in the preview2 technical report"
+   }
+  },
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "CASP16 protein and RNA monomers (post hoc)",
+   "source_url": "https://github.com/aqlaboratory/openfold-3",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "赛后用 CASP16 数据，README 仅图；来源类型按配对表原样保留",
+    "en": "CASP16 data used post hoc, README figure only; source type kept as in the pairing table"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "AF3 抗体-抗原集",
+    "en": "AF3 antibody-antigen set"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "preview2 口径，仅图",
+    "en": "preview2 protocol, figures only"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "联邦微调留出集",
+    "en": "Federated fine-tuning holdout"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "1,056 条私有留出结构上的评测，由 Apheris 自述，非独立验证",
+    "en": "Evaluation on 1,056 held-out private structures, self-reported by Apheris, not independently verified"
+   },
+   "source_type": "partner"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：preview 版是唯一在 CASP16 RNA 单体上追平 AlphaFold 3 的模型，且 Apache-2.0 可商用、训练可复现。",
+  "en": "Developers report: the preview is the only model matching AlphaFold 3 on CASP16 RNA monomers, under a commercially usable Apache-2.0 licence with reproducible training."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "[[b:bench-31-foldbench|FoldBench]] 维护方榜单收录 preview 版，属榜单方运行；联邦微调收益无独立验证。",
+  "en": "The [[b:bench-31-foldbench|FoldBench]] maintainer leaderboard lists the preview, run by the board; federated fine-tuning gains lack independent verification."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "OpenFold Consortium 是非营利 AI 研究联盟，作为 Open Molecular Software Foundation（OMSF，501(c)(3) 非营利）的项目托管，官网称成员 40 余家机构。OpenFold3-preview 由 Columbia University 的一个课题组牵头，与 Lawrence Livermore National Laboratory 的 Bioresilience Program 和 Seoul National University 的一个课题组共同开发。",
+   "en": "The OpenFold Consortium is a non-profit AI research consortium hosted as a project of the Open Molecular Software Foundation (OMSF, a 501(c)(3) non-profit); its site cites 40+ member organizations. OpenFold3-preview was led by a group at Columbia University with the Bioresilience Program at Lawrence Livermore National Laboratory and a group at Seoul National University."
+  },
+  "funding": {
+   "zh": "成员与产业伙伴提供资金、算力与专长，AWS 提供云算力；公开材料未列具体拨款金额。",
+   "en": "Members and industry partners contribute funding, compute and expertise, with AWS providing cloud infrastructure; public materials give no grant amounts."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "Apheris 运营 AISB 网络，AbbVie、Astex、BMS、J&J、Takeda 联邦继续训练（名单各源略异）；另有 ApherisFold 与 NVIDIA NIM 版；Novo Nordisk 用内部数据适配，Tamarind Bio 托管界面版；默认权重 OpenBind-0 由英国 OpenBind 项目训练。",
+   "en": "The AISB network, run by Apheris, has AbbVie, Astex, BMS, J&J and Takeda continue training via federated learning (source lists differ slightly); Apheris also offers ApherisFold and NVIDIA ships a NIM package; Novo Nordisk adapts it to internal data and Tamarind Bio hosts an interface; default weights OpenBind-0 were trained by the UK OpenBind project."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-alphafold3",
+   "model-protenix",
+   "model-rf3",
+   "model-boltz-1-1x",
+   "model-aqaffinity"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "最有信息量的是联邦数据路线：私有数据不出本地能否提升通用模型，目前唯一证据是 Apheris 自述。",
+   "en": "Its most informative feature is the federated route: whether private data that never leaves the owner improves a general model; the only evidence so far is Apheris's own account."
+  },
+  {
+   "zh": "官方自报评测只有图没有数字，无法与其他模型直接比较。",
+   "en": "The developers' own evaluations are figures without numbers and cannot be compared directly with other models."
+  },
+  {
+   "zh": "2026-10-28 的 0.5.1 只是补丁；新权重属 0.5.0（2026-08-21），两者不要混写。",
+   "en": "The 2026-10-28 release 0.5.1 is only a patch; new weights belong to 0.5.0 (2026-08-21); do not conflate them."
+  },
+  {
+   "zh": "Apache-2.0 加可复现训练，使它在需自行微调的场景有独特价值，与榜单名次无关。",
+   "en": "Apache-2.0 plus reproducible training gives it distinct value where self fine-tuning is needed, independent of leaderboard rank."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "未报 [[b:bench-05-posebusters|PoseBusters]]，官方评测集不含它。",
+   "en": "No [[b:bench-05-posebusters|PoseBusters]] result; it is not in the official evaluation set."
+  },
+  {
+   "zh": "联邦微调的药企名单各来源不完全一致。",
+   "en": "Sources disagree slightly on the list of federated pharma partners."
+  },
+  {
+   "zh": "CASP16 配对为赛后数据复用，非参赛。",
+   "en": "The CASP16 pairing is post-hoc dataset reuse, not participation."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://github.com/aqlaboratory/openfold-3",
+   "title": {
+    "zh": "OpenFold3 GitHub 仓库",
+    "en": "OpenFold3 GitHub repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/aqlaboratory/openfold-3/releases",
+   "title": {
+    "zh": "OpenFold3 GitHub releases",
+    "en": "OpenFold3 GitHub releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20251028507233/en",
+   "title": {
+    "zh": "OpenFold 联盟新闻稿（2025-10-28）",
+    "en": "OpenFold Consortium press release (2025-10-28)"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://portal.openfold.omsf.io/reports/of3p2_technical_report.pdf",
+   "title": {
+    "zh": "OpenFold3-preview2 技术报告",
+    "en": "OpenFold3-preview2 technical report"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/OpenFold/OpenFold3",
+   "title": {
+    "zh": "OpenFold3 Hugging Face",
+    "en": "OpenFold3 on Hugging Face"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://build.nvidia.com/openfold/openfold3/modelcard",
+   "title": {
+    "zh": "NVIDIA OpenFold3 模型卡",
+    "en": "NVIDIA OpenFold3 model card"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://www.pharmiweb.com/pwtoday-story/ai-consortium-to-advance-openfold3-for-drug-discovery",
+   "title": {
+    "zh": "AISB 联邦微调报道",
+    "en": "AISB federated fine-tuning report"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://www.tamarind.bio/tools/openbind",
+   "title": {
+    "zh": "OpenBind 第三方平台页（二手）",
+    "en": "OpenBind third-party platform page (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": {
+    "zh": "2026-08-21",
+    "en": "2026-08-21"
+   },
+   "now": {
+    "zh": "2026-10-28（tag 0.5.1）",
+    "en": "2026-10-28 (tag 0.5.1)"
+   },
+   "source_url": "https://github.com/aqlaboratory/openfold-3/releases",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.description",
+   "was": {
+    "zh": "v0.5.0 OpenBind 模型发布：OpenBind-0 权重与配方",
+    "en": "v0.5.0 OpenBind model release: OpenBind-0 weights and recipes"
+   },
+   "now": {
+    "zh": "v0.5.1 补丁：降内存与确定性推理，无新权重；OpenBind-0 权重属 v0.5.0（2026-08-21）",
+    "en": "v0.5.1 patch: memory reduction and deterministic inference, no new weights; OpenBind-0 weights belong to v0.5.0 (2026-08-21)"
+   },
+   "source_url": "https://github.com/aqlaboratory/openfold-3/releases/tag/0.5.1",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.event_kind",
+   "was": {
+    "zh": "new-weights",
+    "en": "new-weights"
+   },
+   "now": {
+    "zh": "code-release",
+    "en": "code-release"
+   },
+   "source_url": "https://github.com/aqlaboratory/openfold-3/releases/tag/0.5.1",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "training_data.b_private_licensed"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-openfold3/",
+  "en": "/bio/benchmark/models/openfold3/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

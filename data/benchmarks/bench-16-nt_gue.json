@@ -1,0 +1,597 @@
+{
+ "id": "bench-16-nt_gue",
+ "kind": "benchmark",
+ "nn": "16",
+ "short_slug": "nt-gue",
+ "names": {
+  "display": {
+   "zh": "GUE + Nucleotide Transformer 基准",
+   "en": "GUE + Nucleotide Transformer benchmark"
+  },
+  "full": {
+   "zh": "GUE（基因组理解评估）、Nucleotide Transformer 下游任务与 Genomic Benchmarks 套件",
+   "en": "GUE (Genome Understanding Evaluation), Nucleotide Transformer downstream tasks and Genomic Benchmarks"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "GUE",
+   "GUE+",
+   "Genome Understanding Evaluation",
+   "NT benchmark",
+   "Nucleotide Transformer downstream tasks",
+   "Genomic Benchmarks"
+  ],
+  "ambiguous_aliases": [
+   "Nucleotide Transformer",
+   "NT"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "Genomic Benchmarks",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2022-06-10",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Genomic Benchmarks bioRxiv v1",
+      "en": "Genomic Benchmarks bioRxiv v1"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1101/2022.06.08.495248",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "Nucleotide Transformer downstream tasks (original)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2023-01-15",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "NT 论文 bioRxiv v1",
+      "en": "NT paper bioRxiv v1"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1101/2023.01.11.523679",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "GUE / GUE+ (DNABERT-2)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2023-06",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "DNABERT-2 论文 arXiv 2306.15006 v1（编号对应 2023-06）",
+      "en": "DNABERT-2 paper arXiv 2306.15006 v1 (identifier implies 2023-06)"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2306.15006",
+     "verification": "partial",
+     "note": {
+      "zh": "日期未核实；此前的 2023-06-27 取自另一篇论文 2306.15794",
+      "en": "Day unverified; the earlier 2023-06-27 came from a different paper, 2306.15794"
+     }
+    }
+   },
+   {
+    "name": "Nucleotide Transformer downstream tasks (revised)",
+    "id_or_null": null,
+    "first_release": {
+     "date": null,
+     "precision": null,
+     "year_hint": 2024,
+     "basis": {
+      "zh": "修订版 Hugging Face 数据集的首批提交（仓库事件，不作发布日）",
+      "en": "First commits of the revised Hugging Face dataset (repository event, not a release date)"
+     },
+     "event_kind": "data-release",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/datasets/InstaDeepAI/nucleotide_transformer_downstream_tasks_revised/commits/main",
+     "verification": "unverified",
+     "note": {
+      "zh": "仓库提交月份 2024-04，不作发布日",
+      "en": "Repository commits from 2024-04; not a release date"
+     }
+    }
+   },
+   {
+    "name": "NTv3 Benchmark",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-12-25",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "NTv3 预印本 bioRxiv v1",
+      "en": "NTv3 preprint bioRxiv v1"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "家族条目：GUE/GUE+、NT 下游任务（原版与修订版不可比）、Genomic Benchmarks 与 NTv3 Benchmark；BEND 与 DART-Eval 不在内",
+   "en": "Family entry: GUE/GUE+, NT downstream tasks (original and revised not comparable), Genomic Benchmarks and NTv3 Benchmark; BEND and DART-Eval are separate."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "genomics-rna",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "B",
+ "type_note": {
+  "zh": "静态数据集套件",
+  "en": "Static dataset suite"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": [
+   "L2",
+   "L3"
+  ],
+  "qualifier": {
+   "zh": "NT 修订版染色体留出，近 L3",
+   "en": "Revised NT (chromosome hold-out) near L3"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "InstaDeep",
+   "Northwestern University",
+   "CEITEC, Masaryk University"
+  ],
+  "org_type": "mixed"
+ },
+ "one_liner": {
+  "zh": "DNA 语言模型的短序列调控元件分类套件；只能当冒烟测试",
+  "en": "Short-sequence regulatory-element classification suites for DNA language models; a smoke test, not proof of quality."
+ },
+ "first_release": {
+  "date": "2022-06-10",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "家族最早成员 Genomic Benchmarks 的 bioRxiv v1（期刊版 BMC Genomic Data 2023-05-01）",
+   "en": "Earliest family member: Genomic Benchmarks bioRxiv v1 (journal version BMC Genomic Data 2023-05-01)"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1101/2022.06.08.495248",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2022-06-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "家族最早成员 Genomic Benchmarks 的 bioRxiv v1（期刊版 BMC Genomic Data 2023-05-01）",
+    "en": "Earliest family member: Genomic Benchmarks bioRxiv v1 (journal version BMC Genomic Data 2023-05-01)"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2022.06.08.495248",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2023-05-01",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Genomic Benchmarks 期刊版（BMC Genomic Data）",
+    "en": "Genomic Benchmarks journal version (BMC Genomic Data)"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "partial",
+   "note": {
+    "zh": "另：NT 论文 Nature Methods 在线 2024-11-28",
+    "en": "Also: NT paper online in Nature Methods 2024-11-28"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-12-25",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "NTv3 预印本 bioRxiv v1",
+   "en": "NTv3 preprint bioRxiv v1"
+  },
+  "event_kind": "data-release",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "NTv3 Benchmark（106 个任务、7 个物种）随 NTv3 预印本发布（bioRxiv v1 2025-12-25）；InstaDeep 2026-02-18 博客是同一发布的后续宣传",
+   "en": "NTv3 Benchmark (106 tasks, 7 species) released with the NTv3 preprint (bioRxiv v1 2025-12-25); an InstaDeep blog of 2026-02-18 later announced the same release."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "各套件均无公告的下一版本。",
+  "en": "No next version announced for any suite."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "仍被使用但已饱和；2026-06 的更大套件 GENEB 部分取代",
+  "en": "Still used but saturated; the larger GENEB suite (2026-06) partly replaces it"
+ },
+ "scale": {
+  "summary": {
+   "zh": "GUE 28 个数据集（另 GUE+ 8 个）；NT 18 个任务，修订版 532,064 行；Genomic Benchmarks 9 个数据集",
+   "en": "GUE: 28 datasets (+8 GUE+); NT: 18 tasks, 532,064 rows in the revised version; Genomic Benchmarks: 9 datasets."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "数据集",
+     "en": "Datasets"
+    },
+    "value": "28 + 8",
+    "unit": null,
+    "version": "GUE + GUE+"
+   },
+   {
+    "label": {
+     "zh": "任务",
+     "en": "Tasks"
+    },
+    "value": "18",
+    "unit": null,
+    "version": "NT downstream"
+   },
+   {
+    "label": {
+     "zh": "行数",
+     "en": "Rows"
+    },
+    "value": "532,064",
+    "unit": null,
+    "version": "NT revised"
+   },
+   {
+    "label": {
+     "zh": "数据集",
+     "en": "Datasets"
+    },
+    "value": "9",
+    "unit": null,
+    "version": "Genomic Benchmarks"
+   },
+   {
+    "label": {
+     "zh": "任务（7 个物种）",
+     "en": "Tasks (7 species)"
+    },
+    "value": "106",
+    "unit": null,
+    "version": "NTv3 Benchmark"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "无；复用 ENCODE 等公开数据",
+  "en": "None; reuses public data such as ENCODE."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "判断 ≤1 kb 短序列是否带某种调控特征，如启动子、增强子、剪接位点与组蛋白标记",
+   "en": "Whether a DNA language model can classify short (up to 1 kb) sequences for regulatory features such as promoters, enhancers, splice sites and histone marks."
+  },
+  "truth": {
+   "zh": "ENCODE 等公开注释给出的元件标签；负样本构造随版本不同（打乱序列、随机序列或真实基因组片段）",
+   "en": "Element labels from public annotations such as ENCODE; negatives differ by version (shuffled, random or real genomic sequence)."
+  },
+  "metric_primary": {
+   "zh": "MCC",
+   "en": "MCC"
+  },
+  "metric_secondary": [
+   {
+    "zh": "F1（GUE 病毒变异任务）",
+    "en": "F1 (GUE virus-variant task)"
+   },
+   {
+    "zh": "10 折交叉验证 MCC（NT 修订版）",
+    "en": "10-fold CV MCC (revised NT)"
+   }
+  ],
+  "version_traps": {
+   "zh": "NT 原版与修订版分数不可比；tokenizer、微调或冻结探针、pooling 方式都会改变分数，须逐项写明",
+   "en": "Original and revised NT scores are not comparable; tokenizer, fine-tuning vs frozen probe and pooling all change scores and must be stated."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "no-ranking",
+  "metric": {
+   "zh": "MCC（GUE 28 集平均；NT 10 折交叉验证 MCC）",
+   "en": "MCC (GUE average over 28 datasets; NT 10-fold CV MCC)"
+  },
+  "eval_set": "GUE / NT downstream (original & revised) / Genomic Benchmarks",
+  "snapshot_date": {
+   "date": null,
+   "precision": null,
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "unverified",
+   "note": {
+    "zh": "无榜单，故无快照日期",
+    "en": "No board, so no snapshot date"
+   }
+  },
+  "board_url": null,
+  "entries": [],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "无官方榜单，本站模型也未在这些套件上报分，故无头条数字。",
+   "en": "No official board and no site model reports on these suites, so there is no headline number."
+  },
+  "caveat": {
+   "zh": "无官方榜单，本站模型均未在这些套件上报分（[[m:model-ntv3|NTv3]] 用自建 106 任务基准，[[m:model-evo-2|Evo 2]] 未报）；站外两模型的 GUE 平均 MCC 仅差 0.13，在种子噪声内（未复核）",
+   "en": "No official board and no site model reports on these suites ([[m:model-ntv3|NTv3]] uses its own 106-task benchmark; [[m:model-evo-2|Evo 2]] does not report). Two non-site models differ by 0.13 GUE average MCC, within seed noise (not re-verified)."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-nucleotide-transformer-v1-v2",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "开发方自报；按染色体留出测试的说法未在可见页面核到，按部分核实处理",
+    "en": "Developer-reported; the chromosome hold-out detail was not found in the visible page and is treated as partially verified"
+   },
+   "resolution": {
+    "zh": "自报与第三方并存，取较强关系",
+    "en": "Developer-reported and third-party items coexist; the stronger relation is shown"
+   }
+  },
+  {
+   "model_id": "model-genos",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "Genos-1.2B 为 0.7819；同表 NT-2.5b-multi 0.8603、Evo2-40b 0.9138",
+    "en": "Genos-1.2B is 0.7819; in the same table NT-2.5b-multi 0.8603 and Evo2-40b 0.9138"
+   },
+   "resolution": {
+    "zh": "只取 NT 基准 18 项中的 3 项，冻结嵌入加固定简单下游网络，指标为 AUC 而非 MCC",
+    "en": "Only 3 of the 18 NT tasks, with frozen embeddings and a fixed simple downstream network, scored by AUC rather than MCC"
+   }
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 2,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 1,
+   "self-reported-modified-protocol": 1,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "下载即可运行，无需湿实验。NT 选修订版；多 seed 报置信区间；同表加入随机初始化同架构、小 CNN、k-mer 加线性模型三类基线，并写明 tokenizer 与微调或探针设定。另补 [[b:bench-38-bend|BEND]]（长程与变异）；变异层面见 [[b:bench-11-clinvar|ClinVar]] 与 [[b:bench-08-enformer|Enformer]]。",
+  "en": "Download and run; no wet lab needed. Use the revised NT version; report confidence intervals over several seeds; include randomly initialised same-architecture, small-CNN and k-mer-plus-linear baselines, and state tokenizer and fine-tuning or probing setup. Add [[b:bench-38-bend|BEND]] (long-range and variants); for variants see [[b:bench-11-clinvar|ClinVar]] and [[b:bench-08-enformer|Enformer]]."
+ },
+ "pairs_with": [
+  "bench-38-bend",
+  "bench-11-clinvar",
+  "bench-08-enformer",
+  "bench-37-traitgym"
+ ],
+ "caveats": [
+  {
+   "zh": "随机初始化的同架构模型与小 CNN 常追平或超过预训练模型；随机种子波动可达 5 个点；NT 原版与修订版不可比",
+   "en": "Randomly initialised same-architecture models and small CNNs often match or beat pretrained models; seed noise reaches 5 points; original and revised NT versions are not comparable."
+  },
+  {
+   "zh": "测的更多是局部模体与 GC 组成；只有同分布短序列分类，无变异、跨细胞类型或跨物种 OOD，也无前瞻验证",
+   "en": "Mostly measures local motifs and GC content; only in-distribution short-sequence classification, with no variant, cross-cell-type or cross-species OOD and no prospective test."
+  },
+  {
+   "zh": "[[m:model-ntv3|NTv3]] 与 [[m:model-evo-2|Evo 2]] 均未在 GUE/NT 套件上报分；主要使用者不在本站模型页",
+   "en": "[[m:model-ntv3|NTv3]] and [[m:model-evo-2|Evo 2]] do not report on the GUE/NT suites; the main users are not site models."
+  },
+  {
+   "zh": "GUE 论文内部数据集数写法不一（28、36 等），本页取 28+8",
+   "en": "The GUE paper gives inconsistent dataset counts (28, 36 and others); this page uses 28 + 8."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2306.15006",
+   "title": {
+    "zh": "GUE / DNABERT-2 论文 arXiv 2306.15006",
+    "en": "GUE / DNABERT-2 paper, arXiv 2306.15006"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2023.01.11.523679",
+   "title": {
+    "zh": "Nucleotide Transformer 论文 bioRxiv",
+    "en": "Nucleotide Transformer paper, bioRxiv"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41592-024-02523-z",
+   "title": {
+    "zh": "Nucleotide Transformer 期刊版（Nature Methods）",
+    "en": "Nucleotide Transformer journal version (Nature Methods)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/InstaDeepAI/nucleotide_transformer_downstream_tasks_revised",
+   "title": {
+    "zh": "NT 修订版数据卡",
+    "en": "Revised NT dataset card"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2022.06.08.495248",
+   "title": {
+    "zh": "Genomic Benchmarks bioRxiv",
+    "en": "Genomic Benchmarks, bioRxiv"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/genomic-benchmarks/",
+   "title": {
+    "zh": "genomic-benchmarks PyPI 包",
+    "en": "genomic-benchmarks on PyPI"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+   "title": {
+    "zh": "NTv3 预印本（含 NTv3 Benchmark）",
+    "en": "NTv3 preprint (includes NTv3 Benchmark)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2606.04525v3",
+   "title": {
+    "zh": "GENEB 套件 arXiv 2606.04525",
+    "en": "GENEB suite, arXiv 2606.04525"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2025-07-30",
+   "now": "2025-12-25",
+   "reason": {
+    "zh": "漏掉较晚的家族事件：NTv3 Benchmark（106 任务、7 物种）随 NTv3 预印本发布，v1 日期 2025-12-25。",
+    "en": "Later family event missed: the NTv3 Benchmark (106 tasks, 7 species) was released with the NTv3 preprint, v1 posted 2025-12-25."
+   },
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update_desc",
+   "was": "Genomic Benchmarks repo: cache moved to Zenodo and version bump; NT revised HF dataset got 'task' column 2025-06-30.",
+   "now": "NTv3 Benchmark (106 tasks, 7 species) released with the Nucleotide Transformer v3 preprint (bioRxiv v1 2025-12-25); InstaDeep blog 2026-02-18 is a later announcement of the same release.",
+   "reason": {
+    "zh": "说明与订正后的日期同步。",
+    "en": "Description synced with the corrected date."
+   },
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update_kind",
+   "was": "code-maintenance-only",
+   "now": "data-release",
+   "reason": {
+    "zh": "该事件是家族成员的基准/数据发布。",
+    "en": "The event is a benchmark/data release of a family member."
+   },
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "family.members[GUE].first_release",
+   "was": "2023-06-27 (arXiv 2306.15794)",
+   "now": "2023-06 (arXiv 2306.15006; day unverified)",
+   "reason": {
+    "zh": "2306.15794 是另一篇论文（HyenaDNA），不是 DNABERT-2/GUE；按编号只能确定月份。",
+    "en": "2306.15794 is a different paper (HyenaDNA), not DNABERT-2/GUE; the identifier supports only the month."
+   },
+   "source_url": "https://arxiv.org/abs/2306.15006",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "publisher (NT journal date)",
+   "was": "Nature Methods 2025-02",
+   "now": "Nature Methods online 2024-11-28",
+   "reason": {
+    "zh": "核对发现 2025-02 可能是期号日期；在线日期为 2024-11-28。",
+    "en": "The 2025-02 figure is likely the issue date; the online date is 2024-11-28."
+   },
+   "source_url": "https://doi.org/10.1038/s41592-024-02523-z",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "family.members[2].first_release",
+  "family.members[3].first_release",
+  "release_milestones.journal_online",
+  "ranking.caveat"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-16-nt_gue/",
+  "en": "/bio/benchmark/benchmarks/nt-gue/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

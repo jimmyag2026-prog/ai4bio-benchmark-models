@@ -1,0 +1,434 @@
+{
+ "id": "model-chemeleon",
+ "kind": "model",
+ "short_slug": "chemeleon",
+ "names": {
+  "display": {
+   "zh": "CheMeleon",
+   "en": "CheMeleon"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方只用 CheMeleon，无展开全名",
+   "en": "Official materials use CheMeleon only; no expanded name"
+  },
+  "aliases": [
+   "CheMeleon",
+   "CheMeleon Foundation Model"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一预训练检查点（chemeleon_mp）",
+  "en": "A single pretrained checkpoint (chemeleon_mp)"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "在约百万 PubChem 分子上预测 Mordred 描述符的 D-MPNN 预训练基础模型",
+  "en": "D-MPNN foundation model pretrained to predict Mordred descriptors for about a million PubChem molecules"
+ },
+ "org": {
+  "names": [
+   "Massachusetts Institute of Technology (Department of Chemical Engineering)",
+   "BASF SE"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "高校化工系研究组与一家化工企业研究人员合作",
+  "en": "A university chemical-engineering group working with researchers at a chemicals company"
+ },
+ "country": [
+  "US",
+  "DE"
+ ],
+ "model_class": {
+  "zh": "消息传递网络预训练基础模型",
+  "en": "Pretrained message-passing foundation model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (Zenodo record)",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT，权重在 Zenodo 为 MIT；已并入 Chemprop 2.2.0 及以上，可直接下载微调",
+   "en": "Code is MIT and weights on Zenodo are MIT; integrated into Chemprop 2.2.0 and later for direct download and fine-tuning"
+  }
+ },
+ "first_release": {
+  "date": "2025-05-15",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Zenodo 权重记录 v1 发布",
+   "en": "Zenodo weights record v1 published"
+  },
+  "event_kind": "new-weights",
+  "timestamp_utc": null,
+  "source_url": "https://zenodo.org/records/15426601",
+  "verification": "verified",
+  "note": {
+   "zh": "预印本 2025-06-18、代码 v1.0.0 为 2025-08-12",
+   "en": "The preprint came 2025-06-18 and code v1.0.0 on 2025-08-12"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-06-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1 提交",
+    "en": "arXiv preprint v1 submitted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2506.15792",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-08-07",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "JCIM 在线发表（卷期 2026-09-14）",
+    "en": "Online in JCIM (issue dated 2026-09-14)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01546",
+   "verification": "verified",
+   "note": {
+    "zh": "MIT 新闻稿同样给出 9 月 14 日期",
+    "en": "The MIT news item also cites the Sept. 14 issue"
+   }
+  },
+  "code_release": {
+   "date": "2025-08-12",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 v1.0.0（评审版）",
+    "en": "GitHub release v1.0.0 (review release)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/JacksonBurns/chemeleon/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2025-05-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Zenodo 权重记录 v1 发布",
+    "en": "Zenodo weights record v1 published"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://zenodo.org/records/15426601",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-11-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "MIT 新闻稿",
+    "en": "MIT news item"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-08-07",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "JCIM 期刊版在线",
+   "en": "Journal version online in JCIM"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01546",
+  "verification": "verified",
+  "description": {
+   "zh": "期刊版改题为低数据场景；arXiv v2 为 2026-02-09；仓库 2026-07 仍有提交，但权重自 2025-05 未换",
+   "en": "The journal version is retitled for low-data regimes; arXiv v2 is 2026-02-09; the repository still saw commits in 2026-07 but the weights have not changed since 2025-05"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有期刊版与预印本修订",
+  "en": "A journal version and a preprint revision fall within 12 months"
+ },
+ "what_it_does": {
+  "zh": "D-MPNN 编码器在约 100 万个随机选自 PubChem 的分子上预训练，预测 1,613 个 Mordred 描述符；描述符无噪声且易计算，权重经 Chemprop 载入后在下游分子性质任务上端到端微调。",
+  "en": "A D-MPNN encoder pretrained on about one million randomly chosen PubChem molecules to predict 1,613 Mordred descriptors, which are noise-free and cheap to compute; the weights load through Chemprop and are fine-tuned end to end on downstream property tasks."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "约 100 万个 PubChem 分子，标签为计算得到的 Mordred 描述符",
+    "en": "About one million PubChem molecules labelled with computed Mordred descriptors"
+   },
+   "source_url": "https://arxiv.org/html/2506.15792v2"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/html/2506.15792v2"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "预训练标签全为计算值",
+    "en": "All pretraining labels are computed values"
+   },
+   "source_url": "https://arxiv.org/html/2506.15792v2"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/html/2506.15792v2"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-27-polaris",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "28 Polaris benchmarks (incl. user-uploaded TDC sets) plus MoleculeACE activity sets (27c)",
+   "source_url": "https://arxiv.org/html/2506.15792v2",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "指标由 Polaris 计算；以胜率表示，非绝对分数；28 个 benchmark 名单只在补充材料或图中",
+    "en": "Metrics are computed by Polaris and shown as win rates, not absolute scores; the list of 28 benchmarks is only in the supplement or figures"
+   }
+  },
+  {
+   "benchmark_id": "bench-51-openadmet",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "OpenADMET CYP blind challenge, organizer baseline entry CheMeleon-baseline on the interim board (51c)",
+   "source_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "基线条目只在中期榜；最终榜没有官方基线条目；榜页为脚本渲染，本轮未直接读到条目",
+    "en": "The baseline entry appears only on the interim board and the final board holds no official baselines; the page is script-rendered and the entry was not read directly this round"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "MoleculeACE 活性集",
+    "en": "MoleculeACE activity sets"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "论文另在 MoleculeACE 的约 30 个活性集上以胜率评测",
+    "en": "The paper also evaluates by win rate on about 30 MoleculeACE activity sets"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "OpenADMET PXR 发布模型",
+    "en": "OpenADMET PXR release models"
+   },
+   "category": "third-party-evaluation",
+   "detail": {
+    "zh": "赛事方发布了用挑战数据重训的 CheMeleon 模型；模型卡为全量训练，无盲测分数",
+    "en": "The organizers published CheMeleon models retrained on challenge data; the model cards describe full-data training with no blind scores"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：微调后在 58 个 Polaris 与 MoleculeACE 任务上优于随机森林和多个现有基础模型。",
+  "en": "Developers report: after fine-tuning it beats random forests and several existing foundation models on 58 Polaris and MoleculeACE tasks."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方在站内协议上的独立评测；基线条目由赛事方运行",
+  "en": "No third-party evaluation under a site protocol was found; the baseline entry is run by the organizers"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "麻省理工学院化学工程系的学术研究组（同组维护 Chemprop），与巴斯夫研究人员合作；MIT 新闻稿于 2026-11-06 介绍。",
+   "en": "An academic group in MIT's chemical-engineering department, which also maintains Chemprop, working with BASF researchers; MIT news covered it on 2026-11-06."
+  },
+  "funding": {
+   "zh": "论文致谢：美国能源部科学办公室计算科学研究生奖学金、MathWorks 奖学金与一个制药发现与合成机器学习产学联盟。",
+   "en": "The acknowledgments cite a US Department of Energy computational-science graduate fellowship, a MathWorks fellowship and a machine-learning consortium for pharmaceutical discovery and synthesis."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "权重随 Chemprop 2.2.0 及以上提供；OpenADMET 赛事把它用作官方基线之一。",
+   "en": "Weights ship with Chemprop 2.2.0 and later, and the OpenADMET challenge used it as one of its official baselines."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-chemprop-v2",
+   "model-minimol"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "Polaris 成绩是胜率口径（最佳或与最佳无统计差异记一胜），不是绝对分数。",
+   "en": "Polaris results use a win-rate measure, where best or statistically indistinguishable from best counts as a win, rather than absolute scores."
+  },
+  {
+   "zh": "OpenADMET 基线条目只在中期榜，最终榜没有官方基线，不能用最终名次谈差距。",
+   "en": "The OpenADMET baseline appears only on the interim board and the final board has no official baselines, so final ranks cannot be used."
+  },
+  {
+   "zh": "预训练标签全为计算得到的描述符，没有实验标签。",
+   "en": "All pretraining labels are computed descriptors with no experimental labels."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "OpenADMET 榜页由脚本渲染，该条目未能直接读到，按部分核实处理。",
+   "en": "The OpenADMET board page is script-rendered and the entry could not be read directly, so it is treated as partially verified."
+  },
+  {
+   "zh": "Biogen 溶解度榜单页未见其条目，论文也未单独列名该基准。",
+   "en": "The Biogen solubility board page shows no entry for it, and the paper does not name that benchmark."
+  },
+  {
+   "zh": "仓库近期提交以对比结果更新与分析脚本为主，不计作新版本。",
+   "en": "Recent repository commits mainly update comparison results and analysis scripts and are not counted as new versions."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2506.15792",
+   "title": {
+    "zh": "arXiv 摘要页",
+    "en": "arXiv abstract page"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2506.15792v2",
+   "title": {
+    "zh": "论文全文（arXiv HTML v2）",
+    "en": "Paper full text (arXiv HTML v2)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1021/acs.jcim.6c01546",
+   "title": {
+    "zh": "JCIM 期刊版（DOI）",
+    "en": "JCIM journal version (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1021/acs.jcim.6c01546",
+   "title": {
+    "zh": "期刊版发表日（Crossref）",
+    "en": "Journal publication date (Crossref)"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106",
+   "title": {
+    "zh": "MIT 新闻稿",
+    "en": "MIT news item"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://github.com/JacksonBurns/chemeleon",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/15460715",
+   "title": {
+    "zh": "权重记录（Zenodo）",
+    "en": "Weights record (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+   "title": {
+    "zh": "OpenADMET CYP 榜单页",
+    "en": "OpenADMET CYP leaderboard page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/openadmet/pxr-chemeleon-v1",
+   "title": {
+    "zh": "OpenADMET PXR 发布模型卡",
+    "en": "OpenADMET PXR release model card"
+   },
+   "kind": "model-hub",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "benchmarks_reported[1]",
+  "other_evaluations[1]"
+ ],
+ "as_of": "2026-12-08",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-chemeleon/",
+  "en": "/bio/benchmark/models/chemeleon/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 2,
+  "by_relation": {
+   "self-reported-official-protocol": 1,
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

@@ -1,0 +1,440 @@
+{
+ "id": "model-scimilarity",
+ "kind": "model",
+ "short_slug": "scimilarity",
+ "names": {
+  "display": {
+   "zh": "SCimilarity",
+   "en": "SCimilarity"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文与仓库只用 SCimilarity 这一名称，未给展开",
+   "en": "The paper and repository use only the name SCimilarity and give no expansion"
+  },
+  "aliases": [
+   "SCimilarity",
+   "scimilarity"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖已发布的 SCimilarity 模型（权重 v1.1）",
+  "en": "Covers the released SCimilarity model only (weights v1.1)"
+ },
+ "domain": "single-cell",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "为相似细胞检索设计的单细胞表达嵌入基础模型，参考图谱 2338 万细胞",
+  "en": "Single-cell expression embedding foundation model for similar-cell search over a 23.4M-cell reference"
+ },
+ "org": {
+  "names": [
+   "Genentech",
+   "Roche"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "pharma",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "CA"
+ ],
+ "model_class": {
+  "zh": "单细胞表达嵌入基础模型",
+  "en": "Single-cell embedding foundation model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "CC-BY-SA-4.0 (Zenodo record and paper)",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0；权重、kNN 图与预建索引为 CC-BY-SA 4.0（Zenodo）；GitHub 未识别出许可标识",
+   "en": "Code is Apache-2.0; weights, kNN graphs and indices are CC-BY-SA 4.0 on Zenodo; GitHub shows no SPDX tag"
+  }
+ },
+ "first_release": {
+  "date": "2023-07-19",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1",
+   "en": "bioRxiv preprint v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.07.18.549537",
+  "verification": "verified",
+  "note": {
+   "zh": "v1 题名与期刊版不同",
+   "en": "The v1 title differs from the journal version"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2023-07-19",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.07.18.549537",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2024-11-20",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature 在线发表",
+    "en": "Nature online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41586-024-08411-y",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 在线日；卷期标 2025-02",
+    "en": "Crossref online date; issue dated 2025-02"
+   }
+  },
+  "code_release": {
+   "date": "2023-08-20",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 0.1.0",
+    "en": "GitHub release 0.1.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2023-08-20T19:21:18Z",
+   "source_url": "https://github.com/Genentech/scimilarity/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2023-08-12",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Zenodo 模型记录首个版本",
+    "en": "First version of the Zenodo model record"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://zenodo.org/records/10685499",
+   "verification": "verified",
+   "note": {
+    "zh": "后续版本 v1.0（2023-08-27）、v1.1（2024-02-20）",
+    "en": "Later versions v1.0 (2023-08-27) and v1.1 (2024-02-20)"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-06-26",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 与 PyPI 发布 0.4.1",
+   "en": "GitHub and PyPI release 0.4.1"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2025-06-26T00:32:59Z",
+  "source_url": "https://github.com/Genentech/scimilarity/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "此后仅有 zarr 兼容与文档提交（2026-03）；权重 v1.1 自 2024-02 未变；2025-12 新增图谱下载链接",
+   "en": "Later commits are zarr compatibility and docs (2026-03); weights v1.1 unchanged since 2024-02; atlas download links were added in 2025-12"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近发布 2025-06；2026-03 仍有兼容性提交",
+  "en": "Last release 2025-06; compatibility commits in 2026-03"
+ },
+ "what_it_does": {
+  "zh": "把单细胞表达谱编码成嵌入向量，量化不同细胞状态的相似度，可用查询细胞状态在 2338 万细胞的参考图谱中检索相似细胞，并能表示新研究的数据而无需重训。",
+  "en": "Encodes single-cell expression profiles as embeddings that quantify similarity between cell states, so a query state can be used to search a 23.4M-cell reference for similar cells, and new studies can be represented without retraining."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "训练集 788 万细胞（56 项研究）；参考图谱 2338 万细胞（412 项研究，多取自 GEO 与 CELLxGENE）",
+    "en": "Training set 7.89M cells (56 studies); reference 23.4M cells (412 studies, mostly from GEO and CELLxGENE)"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864978/"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "已核 399 项研究来源（GEO 333、CELLxGENE 等 66），其余 13 项未读到说明",
+    "en": "399 studies' sources verified (GEO 333, CELLxGENE etc. 66); the other 13 were not described in the part read"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864978/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864978/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "复现 3D 水凝胶造血干细胞扩增体系，PBMC 培养后做 scRNA-seq 验证",
+    "en": "Replicated a 3D hydrogel haematopoietic-stem-cell expansion culture, then scRNA-seq of PBMC cultures for validation"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864978/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "3D 水凝胶造血干细胞扩增体系体外验证",
+    "en": "In vitro check of a 3D hydrogel stem-cell expansion culture"
+   },
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "论文未给出可计数的命中分母",
+    "en": "The paper gives no countable denominator"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "Nature 2025",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864978/",
+   "date": {
+    "date": "2024-11-20",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "Nature 在线发表",
+     "en": "Nature online"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41586-024-08411-y",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial"
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-09-scib",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "Open Problems foundation_models v0.1.0 (4 CELLxGENE Census datasets; label projection, batch integration): dkd [0.7945, 0.4642], gtex_v9 [0.5694, 0.4471], immune_cell_atlas [0.7877, 0.5351], tabula_sapiens [0.1873, 0.4026]; also batch_integration v2.0.0 (09b)",
+   "source_url": "https://github.com/openproblems-bio/results/blob/main/foundation_models/v0.1.0/results.json",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "批次整合榜 v2.0.0 中 hypomap 与 mouse_pancreas_atlas 两个数据集运行失败；网页是图表，数值读自结果仓库 JSON",
+    "en": "In batch_integration v2.0.0 it failed on hypomap and mouse_pancreas_atlas; the page is chart-only and values come from the results repository JSON"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "论文内的方法对比",
+    "en": "The paper's method comparisons"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "基因签名查询相关性 ρ=0.77（scFoundation 0.54，scGPT 0.59）；注释对照 scANVI、TOSICA、CellTypist",
+    "en": "Gene-signature query ρ=0.77 (scFoundation 0.54, scGPT 0.59); annotation compared with scANVI, TOSICA and CellTypist"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：基因签名查询得分的相关性高于 scFoundation 与 scGPT（0.77 对 0.54、0.59），整合表现与多数方法相当。",
+  "en": "Developers report: gene-signature query correlation higher than scFoundation and scGPT (0.77 vs 0.54 and 0.59); integration comparable to many methods."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "Open Problems 平台运行了它：基础模型任务 4 个数据集均成功，批次整合任务 6 个数据集中 2 个运行失败。",
+  "en": "The Open Problems platform ran it: all 4 datasets succeeded in the foundation-model task, while 2 of 6 failed in batch integration."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "Genentech（1976 年成立，总部在南旧金山，2009-03 起属罗氏集团）与罗氏信息学团队；作者均为 Genentech 或罗氏员工。",
+   "en": "Genentech (founded 1976, based in South San Francisco, part of the Roche Group since 2009-03) with a Roche informatics team; all authors are Genentech or Roche employees."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "论文无资助声明；作者均为雇员，属企业内部研究",
+   "en": "The paper has no funding statement; the authors are employees, so this is in-house research"
+  },
+  "products_partnerships": {
+   "zh": "公开 Python API、权重、嵌入与 kNN 图（Zenodo），并提供组织图谱下载。",
+   "en": "Public Python API, plus weights, embeddings and kNN graphs on Zenodo and downloadable tissue atlases."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-scanvi"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "Open Problems 基础模型榜的两个数字依次是标签投影与批次整合得分。",
+   "en": "Each pair of numbers on the Open Problems foundation-model board is the label-projection then batch-integration score."
+  },
+  {
+   "zh": "批次整合榜用的是 scIB 衍生指标，不是 scIB 原论文口径。",
+   "en": "The batch-integration board uses scIB-derived metrics, not the original scIB paper's setup."
+  },
+  {
+   "zh": "论文自述整合表现“可比”，并非全面领先；注释对不同数据集互有高低。",
+   "en": "The paper itself calls integration performance comparable, not uniformly ahead; annotation results vary by dataset."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "Open Problems 基础模型榜为 v0.1.0，网页页脚无发布日期；批次整合另有 v2.1.0 候选版未核。",
+   "en": "The foundation-model board is v0.1.0 with no release date on the page; batch-integration release candidates v2.1.0 were not checked."
+  },
+  {
+   "zh": "Zenodo 权重 v1.1 面向较早的 API 版本，与 0.4.x 包的对应关系未核。",
+   "en": "Zenodo weights v1.1 target an earlier API version; their match with the 0.4.x package was not checked."
+  },
+  {
+   "zh": "论文 PMC 页只读到约前 2/3，资助与代码声明以已读部分为准。",
+   "en": "Only about two thirds of the paper page was read; funding and code statements rest on that part."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864978/",
+   "title": {
+    "zh": "Nature 论文全文（公共存档）",
+    "en": "Nature paper full text (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41586-024-08411-y",
+   "title": {
+    "zh": "Nature 论文（DOI）",
+    "en": "Nature paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.07.18.549537",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/Genentech/scimilarity",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/Genentech/scimilarity/releases",
+   "title": {
+    "zh": "官方仓库发布页",
+    "en": "Official repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/10685499",
+   "title": {
+    "zh": "权重与嵌入（Zenodo）",
+    "en": "Weights and embeddings (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://openproblems.bio/benchmarks/foundation_models",
+   "title": {
+    "zh": "Open Problems 基础模型任务页",
+    "en": "Open Problems foundation-model task page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://github.com/openproblems-bio/results/blob/main/foundation_models/v0.1.0/results.json",
+   "title": {
+    "zh": "基础模型结果 JSON（v0.1.0）",
+    "en": "Foundation-model results JSON (v0.1.0)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+   "title": {
+    "zh": "批次整合结果 JSON（v2.0.0）",
+    "en": "Batch-integration results JSON (v2.0.0)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://www.gene.com/about-us",
+   "title": {
+    "zh": "Genentech 官方介绍",
+    "en": "Genentech about page"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "training_data.b_private_licensed (13 studies' sources)",
+  "wetlab_validation[0] (details unread)",
+  "caveats[1] (weights-API match)"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-scimilarity/",
+  "en": "/bio/benchmark/models/scimilarity/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

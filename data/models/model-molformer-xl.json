@@ -1,0 +1,412 @@
+{
+ "id": "model-molformer-xl",
+ "kind": "model",
+ "short_slug": "molformer-xl",
+ "names": {
+  "display": {
+   "zh": "MoLFormer-XL",
+   "en": "MoLFormer-XL"
+  },
+  "full": null,
+  "aliases": [
+   "MoLFormer-XL",
+   "MoLFormer-XL-both-10pct"
+  ],
+  "ambiguous_aliases": [
+   "MoLFormer"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "同机构的后续生成式变体无站内实体记录，不建家族条目",
+  "en": "The later generative variant from the same organisation has no site entity record, so no family entry"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "化学语言模型，把分子字符串当文本做十亿级预训练再微调性质预测",
+  "en": "Chemical language model pretraining on billion-scale molecule strings, then fine-tuned for property prediction"
+ },
+ "org": {
+  "names": [
+   "IBM Research"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "性质预测（分子字符串语言模型）",
+  "en": "Property prediction (molecule-string language model)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "partial",
+  "weights_license": "Apache-2.0 (model card)",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码开放；公开权重只是各取 10% 语料训练的子集版，完整大模型权重未放出",
+   "en": "Code is open; the public weights are a subset model trained on 10% of each corpus, and the full large-model weights are not released"
+  }
+ },
+ "first_release": {
+  "date": "2021-06-17",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 2106.09553 v1 提交",
+   "en": "arXiv 2106.09553 v1 submitted"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2106.09553",
+  "verification": "verified",
+  "note": {
+   "zh": "站上以 2022 年期刊发表为发布年；首发按预印本 v1",
+   "en": "The site used the 2022 journal year as the release; first release follows the preprint v1"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2021-06-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2106.09553",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2021-06-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1（数值口径取 v3 全文）",
+    "en": "arXiv v1 (figures follow the v3 full text)"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2106.09553",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2022-12-21",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊发表（DOI 10.1038/s42256-022-00580-7）",
+    "en": "Journal publication (DOI 10.1038/s42256-022-00580-7)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s42256-022-00580-7",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": null,
+   "precision": null,
+   "year_hint": 2022,
+   "basis": {
+    "zh": "公开代码仓库；本轮未取到首次公开日，最后提交为 2023-10-16（检查点使用说明）",
+    "en": "Public code repository; the first public date was not retrieved this round and the last commit is 2023-10-16 (checkpoint usage documentation)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/IBM/molformer",
+   "verification": "unverified",
+   "note": null
+  },
+  "weights_release": {
+   "date": null,
+   "precision": null,
+   "year_hint": null,
+   "basis": {
+    "zh": "公开权重只有 10% 子集版；托管站上传日经接口无法取得",
+    "en": "Only a 10% subset checkpoint is public; its upload date could not be retrieved from the host's interface"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/ibm/MoLFormer-XL-both-10pct",
+   "verification": "unverified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2022-12-21",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "期刊发表",
+   "en": "Journal publication"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s42256-022-00580-7",
+  "verification": "verified",
+  "description": {
+   "zh": "期刊发表；代码仓库最后提交 2023-10-16（检查点使用说明）。这是最近一次有出处的实质事件",
+   "en": "Journal publication; the code repository's last commit is 2023-10-16 (checkpoint usage documentation). This is the latest sourced substantive event"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "2023-10 后无实质事件，仍被广泛当作对照基线",
+  "en": "No substantive event after 2023-10, though it is still widely used as a baseline"
+ },
+ "what_it_does": {
+  "zh": "把分子字符串当文本，用十二层 Transformer 配线性注意力与旋转位置编码支撑十亿级语料预训练，再在下游性质任务上微调，论文称其表示能捕获分子的几何与结构信息。相对 [[m:model-mole|MolE]] 一类图模型它只需字符串、不需图或构象；相对 [[m:model-uni-mol2|Uni-Mol2]] 则不依赖 3D 构象。",
+  "en": "Treats molecule strings as text, using a twelve-layer Transformer with linear attention and rotary position embeddings so that billion-scale pretraining is feasible, then fine-tunes on downstream property tasks; the paper argues the representation captures molecular geometry and structure. Unlike graph models such as [[m:model-mole|MolE]] it needs only strings rather than graphs or conformations, and unlike [[m:model-uni-mol2|Uni-Mol2]] it does not depend on 3D conformations."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "两个公开化合物库合计最多 11 亿条分子字符串；公开版各只用 10%",
+    "en": "Up to 1.1 billion molecule strings from two public compound libraries; the public version uses 10% of each"
+   },
+   "source_url": "https://doi.org/10.1038/s42256-022-00580-7"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://doi.org/10.1038/s42256-022-00580-7"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "论文无湿实验验证",
+    "en": "The paper reports no wet-lab validation"
+   },
+   "source_url": "https://doi.org/10.1038/s42256-022-00580-7"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-03-moleculenet",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2106.09553",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "分类六项按 scaffold 划分、回归五项按随机划分，共十一项；对照基线为监督图神经网络，未含指纹类基线。本页不转录分数",
+    "en": "Six classification tasks on scaffold splits and five regression tasks on random splits, eleven in all; the comparison baselines are supervised graph neural networks with no fingerprint baseline. No figures are transcribed here"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "表示的几何信息探针",
+    "en": "Geometry probe of the representation"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "作者用自建分析论证字符串表示中含几何与结构信息",
+    "en": "The authors use self-built analyses to argue the string representation carries geometric and structural information"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "语料规模对照",
+    "en": "Corpus-scale controls"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "不同语料比例的预训练版本对照，公开版即其中的 10% 子集设定",
+    "en": "Controls across pretraining corpus fractions; the public release corresponds to the 10% subset setting"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：线性注意力让十亿级字符串预训练成为可能，微调后在公开性质任务上优于当时的监督图神经网络基线。",
+  "en": "Developers report: linear attention makes billion-scale string pretraining feasible, and after fine-tuning it beats the supervised graph-neural-network baselines of the time on public property tasks."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出针对该模型的独立评测；第三方论文中的任务组数字不等于榜单成绩",
+  "en": "No independent evaluation of the model was found, and task-group numbers in third-party papers are not board results"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方是 IBM 的研究部门 IBM Research。官网实验室页列出 12 个实验室：Africa、Albany、Cambridge、India、Ireland、Israel、Japan、Malibu、Silicon Valley、UK、Yorktown Heights 与 Zurich。IBM 官方新闻稿（2025-09-30）宣布自 2025-10-01 起更换 IBM Research 总监。",
+   "en": "The developer is IBM Research, IBM's research division. Its labs page lists 12 labs: Africa, Albany, Cambridge, India, Ireland, Israel, Japan, Malibu, Silicon Valley, UK, Yorktown Heights and Zurich. An official IBM newsroom post (2025-09-30) announced a new Director of IBM Research effective 2025-10-01."
+  },
+  "funding": null,
+  "products_partnerships": {
+   "zh": "IBM 的化学基础模型线含本模型、一个后续的解码器生成模型与一个靶点特异生成模型，并有对外的分子基础模型站点；站内对照为 [[m:model-mole|MolE]]（图模型）与 [[m:model-uni-mol2|Uni-Mol2]]（3D 模型）。",
+   "en": "IBM's chemistry foundation-model line includes this model, a later decoder-only generative model and a target-specific generative model, plus a public molecular foundation-model site; on-site comparisons are [[m:model-mole|MolE]] (graph) and [[m:model-uni-mol2|Uni-Mol2]] (3D)."
+  },
+  "related_models": [
+   "model-mole",
+   "model-uni-mol2",
+   "model-minimol"
+  ],
+  "funding_null_reason": {
+   "zh": "大厂内部研究部门，经费来自 IBM 内部预算，无单独融资。",
+   "en": "An internal research division funded from IBM's own budget, with no separate financing."
+  },
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "这是 2022 年的结果，后续基础模型多以它为对照，但完整大模型权重未公开，难以独立复现。",
+   "en": "These are 2022 results that later foundation models use as a baseline, yet the full large-model weights are not public, so independent reproduction is hard."
+  },
+  {
+   "zh": "[[b:bench-03-moleculenet|MoleculeNet]] 数据集小、对 split 敏感，已有研究称多数预训练嵌入不优于传统指纹。",
+   "en": "[[b:bench-03-moleculenet|MoleculeNet]] datasets are small and split-sensitive, and studies report that most pretrained embeddings do not beat classical fingerprints."
+  },
+  {
+   "zh": "[[b:bench-04-tdc|TDC]] 官方 ADMET 榜 22 个数据集页均无该模型条目（2026-11-16 查），第三方论文里的该任务组数字不是榜单成绩。",
+   "en": "None of the 22 dataset pages of the official [[b:bench-04-tdc|TDC]] ADMET board carries an entry for this model (checked 2026-11-16), so task-group numbers in third-party papers are not board results."
+  },
+  {
+   "zh": "对照基线偏弱（只含监督图神经网络），跨论文比较需补齐指纹类基线。",
+   "en": "The comparison baselines are weak (supervised graph networks only), so cross-paper comparisons need fingerprint baselines added."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "完整权重未公开，只有 10% 子集版可用。",
+   "en": "The full weights are not public; only the 10% subset model is available."
+  },
+  {
+   "zh": "代码与权重的首发日期本轮未取到，标未核实。",
+   "en": "First dates for code and weights could not be retrieved this round and are marked unverified."
+  },
+  {
+   "zh": "全部 benchmark 结果为作者自报，无榜单条目。",
+   "en": "All benchmark results are author-reported with no board entry."
+  },
+  {
+   "zh": "2023-10 后无实质更新。",
+   "en": "No substantive update after 2023-10."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/s42256-022-00580-7",
+   "title": {
+    "zh": "期刊论文 2022",
+    "en": "Journal paper 2022"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2106.09553",
+   "title": {
+    "zh": "预印本（数值口径取 v3）",
+    "en": "Preprint (figures follow v3)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/IBM/molformer",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/ibm/MoLFormer-XL-both-10pct",
+   "title": {
+    "zh": "公开子集权重与模型卡",
+    "en": "Public subset weights and model card"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+   "title": {
+    "zh": "另一任务组榜单总览（用于否证配对）",
+    "en": "Another task-group leaderboard overview (used to rule out a pairing)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2022（期刊发表年）",
+   "now": "2021-06-17（arXiv v1）",
+   "source_url": "https://arxiv.org/abs/2106.09553",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": "候选配对 [[b:bench-04-tdc|TDC]] ADMET 任务组",
+   "now": "非配对：官方榜 22 个数据集页均无该模型条目",
+   "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://newsroom.ibm.com/blog-ibm-names-new-director-of-ibm-research",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.code_release",
+  "release_milestones.weights_release",
+  "background.org_profile"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-molformer-xl/",
+  "en": "/bio/benchmark/models/molformer-xl/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文未给展开全名",
+  "en": "The paper gives no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

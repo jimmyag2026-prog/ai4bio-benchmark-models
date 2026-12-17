@@ -1,0 +1,378 @@
+{
+ "id": "model-antifold",
+ "kind": "model",
+ "short_slug": "antifold",
+ "names": {
+  "display": {
+   "zh": "AntiFold",
+   "en": "AntiFold"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "模型名，无展开全名",
+   "en": "Model name with no expanded form"
+  },
+  "aliases": [
+   "AntiFold"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖 AntiFold 抗体逆折叠模型；其基础模型 ESM-IF1 不在此列",
+  "en": "Covers the AntiFold antibody inverse-folding model only; its base model ESM-IF1 is not included"
+ },
+ "domain": "antibody",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "在 ESM-IF1 上用抗体结构微调的逆折叠模型，由可变域结构预测序列",
+  "en": "Inverse-folding model fine-tuned from ESM-IF1 on antibody structures, predicting sequences from variable-domain structures"
+ },
+ "org": {
+  "names": [
+   "University of Oxford (Department of Statistics)",
+   "Technical University of Denmark (Department of Health Technology)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "GB",
+  "DK"
+ ],
+ "model_class": {
+  "zh": "抗体逆折叠（结构到序列）",
+  "en": "Antibody inverse folding"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "BSD 3-Clause (README licence line next to the weights download)",
+  "code_license": "BSD 3-Clause (repository and paper)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重在 README 中标 BSD 3-Clause；权重托管在 GitHub 发布页，首次运行自动下载",
+   "en": "README lists BSD 3-Clause for code and weights; weights are hosted on a GitHub release and download on first run"
+  }
+ },
+ "first_release": {
+  "date": "2024-05-06",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 预印本 v1 提交",
+   "en": "arXiv preprint v1 submitted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2405.03370",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-05-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1 提交",
+    "en": "arXiv preprint v1 submitted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2405.03370",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-03-21",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Bioinformatics Advances 在线发表",
+    "en": "Bioinformatics Advances online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961221/",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 的期卷日期为 2024-12-26，在线日为 2025-03-21",
+    "en": "Crossref gives an issue date of 2024-12-26 and an online date of 2025-03-21"
+   }
+  },
+  "code_release": {
+   "date": "2024-05-21",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "PyPI 发布 antifold 0.2.0（最早的包）",
+    "en": "PyPI release antifold 0.2.0, the earliest package"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://pypi.org/project/antifold/",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-09-27",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布页 weights-v1 与同日代码更新",
+   "en": "GitHub release weights-v1 and code updates the same day"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/oxpig/AntiFold/releases/tag/weights-v1",
+  "verification": "partial",
+  "description": {
+   "zh": "发布页托管微调权重文件；同日默认改用 ANARCII 做 IMGT 重编号并简化依赖；未见新权重或论文",
+   "en": "The release page hosts the fine-tuned weights file; the same day the default switched to ANARCII IMGT renumbering and dependencies were simplified; no new weights or paper"
+  },
+  "note": {
+   "zh": "发布说明只描述权重文件；代码变更据提交记录",
+   "en": "The release notes describe the weights file only; code changes come from commits"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "无新权重或论文；默认分支最近提交为 2026-09-27",
+  "en": "No new weights or paper; the default branch's latest commit is 2026-09-27"
+ },
+ "what_it_does": {
+  "zh": "以 ESM-IF1 为基础、用已解与预测的抗体结构微调的逆折叠模型：输入抗体（可含抗原链）可变域结构，输出逐残基对数似然，并可按 IMGT 区域采样序列；支持纳米抗体。",
+  "en": "An inverse-folding model fine-tuned from ESM-IF1 on solved and predicted antibody structures: given a variable-domain structure (optionally with an antigen chain) it outputs per-residue log-likelihoods and can sample sequences for chosen IMGT regions; nanobodies are supported."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "SAbDab 2,074 个已解结构；OAS 配对库 147,458 个 ABodyBuilder2 预测结构",
+    "en": "2,074 solved SAbDab structures and 147,458 ABodyBuilder2-predicted OAS paired structures"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961221/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文只用公开库，另声明 GSK 为资助方",
+    "en": "The paper uses public databases only; GSK is listed as a funder"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961221/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961221/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "全部为计算评测，无新实验",
+    "en": "Computational evaluation only, no new experiments"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961221/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-34-abbibench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "AbBiBench zero-shot binding scoring, 16 assays (34a)",
+   "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单列出其 16 个实验的 Spearman，均值 0.20；数值取自论文图 3a，非重跑",
+    "en": "Leaderboard lists its Spearman for 16 assays with mean 0.20; values come from paper Figure 3a, not a rerun"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "CDR 序列恢复率与零样本亲和力",
+    "en": "CDR sequence recovery and zero-shot affinity"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "论文自测：CDRH3 恢复率 60%，ESM-IF1 为 43%；另评抗溶菌酶抗体亲和力",
+    "en": "Self-test: CDRH3 recovery 60% versus 43% for ESM-IF1; also an anti-lysozyme affinity set"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "独立的逆折叠模型比较（PLOS One 2025）",
+    "en": "Independent inverse-folding comparison (PLOS One 2025)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "比较 ProteinMPNN、ESM-IF、LM-Design 与 AntiFold 的 CDR 序列恢复；结论随 Fab 与 VHH 而异",
+    "en": "Compares CDR sequence recovery of ProteinMPNN, ESM-IF, LM-Design and AntiFold; the conclusion differs between Fab and VHH"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：CDRH3 序列恢复率 60%，高于 ESM-IF1 的 43%，并在抗溶菌酶抗体数据集上做零样本亲和力预测。",
+  "en": "Developers report: CDRH3 sequence recovery of 60% against 43% for ESM-IF1, and zero-shot affinity prediction on an anti-lysozyme antibody dataset."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "独立 PLOS One 比较（2025-06-04）在 Fab 与 VHH 两类上评了它；结论随抗体类型而异。",
+  "en": "An independent PLOS One comparison (2025-06-04) evaluates it on Fab and VHH antibodies; the conclusion differs by antibody type."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "英国牛津大学统计系（蛋白信息学小组 OPIG）与丹麦技术大学健康技术系生物信息学组，两个学术研究团队。",
+   "en": "Two academic groups: the Oxford Protein Informatics Group in the Department of Statistics, University of Oxford, and the bioinformatics section of the Department of Health Technology, Technical University of Denmark."
+  },
+  "funding": {
+   "zh": "致谢列中丹中心、英国 MRC 与 EPSRC 的资助，以及葛兰素史克（GSK）；论文声明无竞争利益。",
+   "en": "The acknowledgments list the Sino-Danish Center, UKRI MRC and EPSRC grants and GlaxoSmithKline; the paper declares no competing interest."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "OPIG 提供在线服务器；默认重编号工具 ANARCII 同属 OPIG，BSD 3-Clause。",
+   "en": "OPIG runs a web server; the default renumbering tool ANARCII is also from OPIG, under BSD 3-Clause."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "AbBiBench 用它做零样本打分；论文本身指出抗体微调版未必优于 ESM-IF1。",
+   "en": "AbBiBench scores it zero-shot; the benchmark paper itself notes the antibody fine-tune is not necessarily better than ESM-IF1."
+  },
+  {
+   "zh": "逆折叠的\"序列恢复率\"与结合亲和力预测是两种不同能力，数字不可混用。",
+   "en": "Sequence recovery for inverse folding and binding-affinity prediction are different abilities; their numbers should not be mixed."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "榜单为论文图 3a 的两位小数，非重跑；该论文有多个版本，数据规模不同，取最新版。",
+   "en": "Leaderboard values are two-decimal figures from paper Figure 3a, not a rerun; the paper has several versions with different data sizes and the latest is used."
+  },
+  {
+   "zh": "权重由 ESM-IF1 微调而来，ESM-IF1 自身的许可条款未在本记录核查。",
+   "en": "The weights are fine-tuned from ESM-IF1 whose own licence terms were not checked for this record."
+  },
+  {
+   "zh": "最近更新依据发布页与提交内容；2026-09-27 的代码变更多为重编号与依赖调整。",
+   "en": "The latest update is judged from the release page and commits; the 2026-09-27 changes are mostly renumbering and dependency adjustments."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961221/",
+   "title": {
+    "zh": "AntiFold 论文全文（Bioinformatics Advances，公共存档）",
+    "en": "AntiFold paper full text (Bioinformatics Advances, public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1093/bioadv/vbae202",
+   "title": {
+    "zh": "AntiFold 论文（DOI）",
+    "en": "AntiFold paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2405.03370",
+   "title": {
+    "zh": "AntiFold 预印本 v1",
+    "en": "AntiFold preprint v1"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/oxpig/AntiFold",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/oxpig/AntiFold/releases/tag/weights-v1",
+   "title": {
+    "zh": "权重发布页",
+    "en": "Weights release page"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/antifold/",
+   "title": {
+    "zh": "PyPI 包页面",
+    "en": "PyPI package page"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+   "title": {
+    "zh": "AbBiBench 官方仓库与榜单",
+    "en": "AbBiBench official repository and leaderboard"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12136355/",
+   "title": {
+    "zh": "独立逆折叠模型比较（PLOS One）",
+    "en": "Independent inverse-folding comparison (PLOS One)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "open_status.weights_license (README line only)"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-antifold/",
+  "en": "/bio/benchmark/models/antifold/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

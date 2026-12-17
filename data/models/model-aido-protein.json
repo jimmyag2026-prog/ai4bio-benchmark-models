@@ -1,0 +1,465 @@
+{
+ "id": "model-aido-protein",
+ "kind": "model",
+ "short_slug": "aido-protein",
+ "names": {
+  "display": {
+   "zh": "AIDO.Protein",
+   "en": "AIDO.Protein"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方卡片只用 AIDO.Protein-16B / GB.Protein-16B 这类名称，无展开",
+   "en": "Official cards use only names such as AIDO.Protein-16B / GB.Protein-16B, with no expansion"
+  },
+  "aliases": [
+   "AIDO.Protein",
+   "AIDO.Protein-16B",
+   "GB.Protein",
+   "GB.Protein-16B"
+  ],
+  "ambiguous_aliases": [
+   "AIDO Protein-RAG (16B)",
+   "AIDO.Protein-RAG-16B",
+   "GB.Protein-RAG-16B",
+   "AIDO"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "AIDO.Protein-16B (now GB.Protein-16B), base model",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-12-03",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "bioRxiv 预印本 v1（混合专家蛋白模型论文）",
+      "en": "bioRxiv preprint v1 (mixture-of-experts protein paper)"
+     },
+     "event_kind": "preprint-posted",
+     "timestamp_utc": null,
+     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.11.29.625425",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "AIDO.Protein-RAG-3B (MSA-retrieval variant)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-12-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "bioRxiv 预印本 v1（检索增强蛋白语言模型论文）",
+      "en": "bioRxiv preprint v1 (retrieval-augmented protein language model paper)"
+     },
+     "event_kind": "preprint-posted",
+     "timestamp_utc": null,
+     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.02.626519",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "AIDO.Protein-RAG-16B (now GB.Protein-RAG-16B), the variant on the ProteinGym board",
+    "id_or_null": null,
+    "first_release": {
+     "date": null,
+     "precision": null,
+     "year_hint": null,
+     "basis": {
+      "zh": "无一手发布声明；Hugging Face 仓库 2025-04-05 创建、榜单 2025-06-09 提交均不作首发依据",
+      "en": "No primary release statement; the 2025-04-05 Hugging Face creation and 2025-06-09 board commit are not used as first release"
+     },
+     "event_kind": "new-weights",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/genbio-ai/GB.Protein-RAG-16B",
+     "verification": "unverified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "本条以 ProteinGym 榜上的 RAG-16B 变体为主，同时列出基础 16B 与 RAG-3B",
+   "en": "Centres on the RAG-16B variant on the ProteinGym board and also lists the base 16B and RAG-3B"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "protein",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "16B 参数混合专家蛋白语言模型，另有融合 MSA 与结构的增强变体",
+  "en": "16B-parameter mixture-of-experts protein language model with an MSA- and structure-augmented variant"
+ },
+ "org": {
+  "names": [
+   "GenBio AI (GenBio.AI, Inc.)",
+   "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "Carnegie Mellon University"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "公司（GenBio AI）与两所高校在论文中联合署名",
+  "en": "The paper is co-signed by a company (GenBio AI) and two universities"
+ },
+ "country": [
+  "US",
+  "AE"
+ ],
+ "model_class": {
+  "zh": "蛋白语言模型（MoE，含 MSA 增强变体）",
+  "en": "Protein LM (MoE, MSA-augmented variant)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "non-commercial",
+  "weights_license": "GenBio AI Community License (non-commercial use; Hugging Face cards tag it 'other')",
+  "code_license": "GenBio AI Community License (non-commercial use; GitHub shows no SPDX tag)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重同受 GenBio AI 社区许可约束：仅限非商业用途，并限制用输出训练同类模型",
+   "en": "Code and weights share the GenBio AI Community License: non-commercial only, and outputs may not train similar models"
+  }
+ },
+ "first_release": {
+  "date": "2024-12-03",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1（基础 16B 模型）",
+   "en": "bioRxiv preprint v1 (base 16B model)"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.11.29.625425",
+  "verification": "verified",
+  "note": {
+   "zh": "Hugging Face 仓库 2024-11-14 创建，不作依据",
+   "en": "The Hugging Face repository was created 2024-11-14, not used as the basis"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-12-03",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1（基础 16B 模型）",
+    "en": "bioRxiv preprint v1 (base 16B model)"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.11.29.625425",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2024-12-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 框架 ModelGenerator 首个发布 v0.1.0",
+    "en": "First release v0.1.0 of the ModelGenerator framework on GitHub"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2024-12-10T05:58:58Z",
+   "source_url": "https://github.com/genbio-ai/ModelGenerator/releases",
+   "verification": "verified",
+   "note": {
+    "zh": "框架发布，含加载这些主干的代码",
+    "en": "Framework release containing the code to load these backbones"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2024-12-19",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "公司新闻稿：AIDO 第一阶段发布（含蛋白模型）",
+    "en": "Company press release: AIDO Phase 1 (includes the protein model)"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://www.biospace.com/press-releases/genbio-ai-releases-phase-1-of-worlds-first-digital-organism-to-transform-medical-research",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2025-08-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "RAG 变体配套预印本（RAG-3B）v2",
+   "en": "Preprint v2 of the RAG-variant paper (RAG-3B)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.02.626519",
+  "verification": "partial",
+  "description": {
+   "zh": "此后只有改名（2026-07，AIDO.* 改 GB.*）与卡片、配置更新；未见新权重或新论文，是否重训未确认",
+   "en": "Since then only renaming (2026-07, AIDO.* to GB.*) and card/config edits; no new weights or paper found, retraining unconfirmed"
+  },
+  "note": {
+   "zh": "该论文主讲 3B 变体，16B 卡片引用其训练方法",
+   "en": "The paper centres on the 3B variant; the 16B card cites it for the training recipe"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "2026-07 统一改名 GB.*；未见新权重",
+  "en": "Renamed to GB.* in 2026-07; no new weights"
+ },
+ "what_it_does": {
+  "zh": "基础模型是只用单条序列做掩码语言建模的 16B 混合专家编码器（每个 token 激活 2 个专家）；RAG 变体再用 UniRef50/Uniclust30 比对和 AlphaFold 库的 MSA 与结构 token 继续训练，输入可带同源序列与结构。ProteinGym 榜上列的是 RAG-16B。",
+  "en": "The base model is a 16B mixture-of-experts encoder trained with masked language modelling on single sequences (2 experts active per token). The RAG variant is further trained on UniRef50/Uniclust30 alignments and AlphaFold-database MSAs and structure tokens, so inputs can carry homologous sequences and structure. The ProteinGym board lists RAG-16B."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "基础：UniRef90 与 ColabFoldDB 约 1.2 万亿氨基酸；RAG 变体加 MSA 与 AlphaFold 库",
+    "en": "Base: about 1.2 trillion residues from UniRef90 and ColabFoldDB; RAG adds UniRef50/Uniclust30 alignments and the AlphaFold database"
+   },
+   "source_url": "https://huggingface.co/genbio-ai/GB.Protein-16B"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "模型卡只列公开来源",
+    "en": "The model cards list only public sources"
+   },
+   "source_url": "https://huggingface.co/genbio-ai/GB.Protein-16B"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://huggingface.co/genbio-ai/GB.Protein-16B"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "已读材料未见湿实验",
+    "en": "No wet-lab work in the material read"
+   },
+   "source_url": "https://huggingface.co/genbio-ai/GB.Protein-16B"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "ProteinGym zero-shot substitutions, 217 DMS assays; board entry 'AIDO Protein-RAG (16B)' (Structure & MSA), average Spearman 0.518, bootstrap SE listed as 0.0; variant entry, no plain AIDO.Protein-16B row (02c)",
+   "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜上只有 RAG-16B 变体；条目于 2025-06-09 提交，由开发团队集成",
+    "en": "Only the RAG-16B variant is listed; entry committed 2025-06-09 and integrated by its developers"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "基础 16B 的 xTrimoPGLM 与 ProteinGym 评估",
+    "en": "Base 16B: xTrimoPGLM and ProteinGym evaluation"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "模型卡称在 300 余个任务（含 280 余个 DMS，较早数据集版本）上评估，结果在图中",
+    "en": "The card reports 300+ tasks (280+ DMS tasks on an earlier dataset version); results are in figures"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在 280 余个 DMS 任务上超过无 MSA 的此前最优蛋白序列模型，达到使用 MSA 模型 99% 的表现（基础 16B 卡片，数据集为较早版本）。",
+  "en": "Developers report: on 280+ DMS tasks it beats earlier no-MSA protein sequence models and reaches 99% of MSA-based models (base 16B card, earlier dataset version)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "ProteinGym 官方榜单收录 RAG-16B 变体（217 个 assay 平均 Spearman 0.518）；条目由开发团队集成。",
+  "en": "The official ProteinGym board lists the RAG-16B variant (mean Spearman 0.518 over 217 assays); the entry was integrated by its developers."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "GenBio AI 总部在美国加州帕洛阿尔托，在巴黎和阿布扎比设实验室，目标是构建 AI 驱动的数字生物体（AIDO）；论文另有 MBZUAI 与卡内基梅隆大学署名。",
+   "en": "GenBio AI is headquartered in Palo Alto, California, with labs in Paris and Abu Dhabi, aiming to build an AI-Driven Digital Organism (AIDO); the paper is also co-signed by MBZUAI and Carnegie Mellon University."
+  },
+  "funding": {
+   "zh": "2024-12-19 新闻稿只称有知名金融投资者支持，未披露名单与金额；成立日期在已读页面中也未给出。",
+   "en": "The 2024-12-19 press release mentions only prominent financial investors, without names or amounts; the founding date is not given on the pages read."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "2024-12-19 发布 AIDO 第一阶段（DNA、RNA、蛋白、单细胞模型）；2026-08-18 发布细胞世界模型 AIDO Cell 预览；2026-07 起公开资产改名 GB.*。",
+   "en": "AIDO Phase 1 (DNA, RNA, protein, single-cell models) was released 2024-12-19; an AIDO Cell world-model preview followed on 2026-08-18; public assets have been renamed GB.* since 2026-07."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-aido-cell"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "榜上条目是带 MSA 与结构的 RAG-16B 变体，不是只吃单序列的基础 16B，二者不能混写。",
+   "en": "The board entry is the RAG-16B variant with MSA and structure inputs, not the single-sequence base 16B; the two must not be conflated."
+  },
+  {
+   "zh": "基础卡片的 280 余个 DMS 任务是较早数据集版本，与榜单 217 个 assay 的口径不同。",
+   "en": "The base card's 280+ DMS tasks use an earlier dataset version, unlike the board's 217 assays."
+  },
+  {
+   "zh": "2026-07 改名后旧名有重定向，检索时会同时看到 AIDO.* 与 GB.* 两套名称。",
+   "en": "After the 2026-07 rename the old names redirect, so both AIDO.* and GB.* appear in searches."
+  },
+  {
+   "zh": "同属开发方的 AIDO 平台，细胞模态的模型见 AIDO Cell 页，两者不是同一模型。见 [[m:model-aido-cell|AIDO Cell]]。",
+   "en": "It belongs to the developer's AIDO platform; the cell model is on the AIDO Cell page and is a different model. See [[m:model-aido-cell|AIDO Cell]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "榜单 SE 列写 0.0，原样照录，未核其含义。",
+   "en": "The board lists a standard error of 0.0; recorded as is and not investigated."
+  },
+  {
+   "zh": "16B RAG 变体没有单独的首发论文或公告可核；首发日期取自基础模型预印本。",
+   "en": "The 16B RAG variant has no separate paper or announcement to check; the first-release date comes from the base-model preprint."
+  },
+  {
+   "zh": "许可为 GenBio AI 社区许可，GitHub 与 Hugging Face 都未识别出标准标识。",
+   "en": "The licence is the GenBio AI Community License; neither GitHub nor Hugging Face shows a standard identifier."
+  },
+  {
+   "zh": "融资与成立日期未在一手页面中给出，第三方目录的说法未采用。",
+   "en": "Funding and founding date are not stated on primary pages; third-party directory claims are not used."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.11.29.625425",
+   "title": {
+    "zh": "基础模型预印本版本记录（API）",
+    "en": "Base-model preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.02.626519",
+   "title": {
+    "zh": "RAG 变体预印本版本记录（API）",
+    "en": "RAG-variant preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.Protein-16B",
+   "title": {
+    "zh": "基础 16B 模型卡（Hugging Face）",
+    "en": "Base 16B model card (Hugging Face)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.Protein-RAG-16B",
+   "title": {
+    "zh": "RAG-16B 模型卡（Hugging Face）",
+    "en": "RAG-16B model card (Hugging Face)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://github.com/genbio-ai/ModelGenerator/blob/main/LICENSE",
+   "title": {
+    "zh": "GenBio AI 社区许可原文",
+    "en": "GenBio AI Community License text"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/genbio-ai/ModelGenerator/releases",
+   "title": {
+    "zh": "ModelGenerator 发布页",
+    "en": "ModelGenerator releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "title": {
+    "zh": "ProteinGym 零样本替换榜单 CSV",
+    "en": "ProteinGym zero-shot substitutions board CSV"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://www.biospace.com/press-releases/genbio-ai-releases-phase-1-of-worlds-first-digital-organism-to-transform-medical-research",
+   "title": {
+    "zh": "公司新闻稿（2024-12-19）",
+    "en": "Company press release (2024-12-19)"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://via.ritzau.dk/pressemeddelelse/15098070/genbio-ai-builds-first-world-model-of-the-human-cell?lang=en",
+   "title": {
+    "zh": "公司新闻稿（2026-08-18）",
+    "en": "Company press release (2026-08-18)"
+   },
+   "kind": "press",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "family.members[2].first_release",
+  "latest_update (retraining unconfirmed)",
+  "background.funding (founding date)"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-aido-protein/",
+  "en": "/bio/benchmark/models/aido-protein/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

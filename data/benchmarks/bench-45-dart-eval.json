@@ -1,0 +1,584 @@
+{
+ "id": "bench-45-dart-eval",
+ "kind": "benchmark",
+ "nn": "45",
+ "short_slug": "dart-eval",
+ "names": {
+  "display": {
+   "zh": "DART-Eval",
+   "en": "DART-Eval"
+  },
+  "full": {
+   "zh": "DNA 调控任务评测套件（DNA language model evaluation on Regulatory DNA）",
+   "en": "DNA language model evaluation benchmark on regulatory DNA"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "DART-Eval",
+   "dnalm_bench"
+  ],
+  "ambiguous_aliases": [
+   "DART"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只有一套任务，版本更新属修订，不构成家族。",
+  "en": "There is a single task suite; later versions are revisions, not family members."
+ },
+ "domain": "genomics-rna",
+ "domains_secondary": [],
+ "inclusion": "added-2026-11",
+ "type": "B",
+ "type_note": {
+  "zh": "固定人类调控 DNA 题库，三种使用设定",
+  "en": "Fixed human regulatory-DNA datasets under three usage settings"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "回顾性，按染色体切分，非盲测",
+   "en": "Retrospective with a chromosome split, not blind"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Stanford University, Kundaje Lab"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "把 DNA 语言模型放到调控 DNA 的五项任务上，与从头训练的小模型对比",
+  "en": "Puts DNA language models on five regulatory-DNA tasks against small models trained from scratch"
+ },
+ "first_release": {
+  "date": "2024-12-06",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "论文预印本 arXiv 2412.05430 v1",
+   "en": "Preprint arXiv 2412.05430 v1"
+  },
+  "event_kind": "data-release",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2412.05430",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-12-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 2412.05430 v1",
+    "en": "arXiv 2412.05430 v1"
+   },
+   "event_kind": "data-release",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2412.05430",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2024",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "NeurIPS 2024 数据集与基准赛道收录",
+    "en": "Accepted to the NeurIPS 2024 Datasets and Benchmarks track"
+   },
+   "event_kind": "results-published",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2412.05430",
+   "verification": "partial",
+   "note": {
+    "zh": "论文注明 NeurIPS 2024；未取到带日期的会议页",
+    "en": "The paper states NeurIPS 2024; no dated proceedings page was read"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-03-23",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 第三版提交时间",
+   "en": "Submission time of the third arXiv version"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2412.05430",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "提交 v3：并入 2025-07-31 的更正（任务 5 等位方向与峰区定义），代码仓最后提交为 2026-03-22。",
+   "en": "Version 3 folds in the 2025-07-31 corrigendum on Task 5 allele orientation and peak definitions; the repository's last commit is 2026-03-22."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "维护方未公告新版本或新一轮评测。",
+  "en": "The maintainers have announced no new version or round."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "题库固定，近两年只有更正与版本修订",
+  "en": "The datasets are fixed; only corrections and revisions in two years"
+ },
+ "scale": {
+  "summary": {
+   "zh": "5 个任务：230 万 cCRE、1,443 个基序、5 个细胞系、两套 QTL 变异集。",
+   "en": "Five tasks: 2.3M cCREs, 1,443 motifs, five cell lines and two QTL variant sets."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "候选顺式调控元件（任务 1 正例）",
+     "en": "Candidate cis-regulatory elements, Task 1 positives"
+    },
+    "value": "2,300,000",
+    "unit": null,
+    "version": "ENCODE v3"
+   },
+   {
+    "label": {
+     "zh": "转录因子基序（含亚型）",
+     "en": "Transcription-factor motifs including subtypes"
+    },
+    "value": "1,443",
+    "unit": null,
+    "version": "HOCOMOCO v12"
+   },
+   {
+    "label": {
+     "zh": "细胞系（任务 3、4）",
+     "en": "Cell lines, Tasks 3 and 4"
+    },
+    "value": "5",
+    "unit": null,
+    "version": null
+   },
+   {
+    "label": {
+     "zh": "非洲人群 caQTL：显著变异 / 对照",
+     "en": "African-ancestry caQTLs: significant / control variants"
+    },
+    "value": "6,821 / 77,999",
+    "unit": null,
+    "version": null
+   },
+   {
+    "label": {
+     "zh": "约鲁巴人群 dsQTL：显著变异 / 对照",
+     "en": "Yoruban dsQTLs: significant / control variants"
+    },
+    "value": "560 / 26,813",
+    "unit": null,
+    "version": null
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不做新实验；复用 ENCODE 可及性数据与已发表 QTL 研究。",
+  "en": "No new experiments; reuses ENCODE accessibility data and published QTL studies."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "在调控 DNA 上做五件事：识别调控元件、辨认转录因子基序、区分细胞类型特异元件、定量可及性、预测变异效应。",
+   "en": "Five things on regulatory DNA: spot regulatory elements, recognise TF motifs, separate cell-type-specific elements, quantify accessibility and predict variant effects."
+  },
+  "truth": {
+   "zh": "ENCODE cCRE 与 ATAC/DNase 峰、HOCOMOCO 基序、淋巴母细胞系中统计显著的 caQTL 与 dsQTL。",
+   "en": "ENCODE cCREs and ATAC/DNase peaks, HOCOMOCO motifs, and statistically significant caQTLs and dsQTLs in lymphoblastoid lines."
+  },
+  "metric_primary": {
+   "zh": "按任务：准确率、AUROC、相关系数",
+   "en": "Per task: accuracy, AUROC or correlation"
+  },
+  "metric_secondary": [
+   {
+    "zh": "AUPRC 与调整互信息",
+    "en": "AUPRC and adjusted mutual information"
+   },
+   {
+    "zh": "与从头训练基线的差值",
+    "en": "Gap to the from-scratch baseline"
+   }
+  ],
+  "version_traps": {
+   "zh": "引用数字须写明任务号、是零样本还是探针或微调，以及是否为 2025-07 更正后的任务 5 数值。",
+   "en": "Any number must state the task, whether it is zero-shot, probed or fine-tuned, and whether Task 5 values predate the 2025-07 corrigendum."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "按任务与设定分列（零样本准确率、AUROC、Spearman/Pearson），无统一总分",
+   "en": "Per task and setting: zero-shot accuracy, AUROC, Spearman or Pearson; no aggregate score"
+  },
+  "eval_set": "DART-Eval 5 个任务 × 零样本/探针/微调三种设定（arXiv v3，含 2025-07 任务 5 更正）",
+  "snapshot_date": {
+   "date": "2026-03-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "最新一版论文的提交日期",
+    "en": "Submission date of the latest paper version"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/html/2412.05430v3",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "Evo 2",
+    "model_id": "model-evo-2",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "按任务与设定分列（零样本准确率、AUROC、Spearman/Pearson），无统一总分",
+     "en": "Per task and setting: zero-shot accuracy, AUROC, Spearman or Pearson; no aggregate score"
+    },
+    "eval_set": "DART-Eval 5 个任务 × 零样本/探针/微调三种设定（arXiv v3，含 2025-07 任务 5 更正）",
+    "source_type": "self",
+    "date": {
+     "date": "2026-03-04",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "该模型论文的期刊上线日",
+      "en": "Online publication date of that model's journal paper"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://www.nature.com/articles/s41586-026-10176-5",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://www.nature.com/articles/s41586-026-10176-5",
+    "note": {
+     "zh": "作者自报：40B 零样本 caQTL AUROC 0.58、dsQTL 0.66，同文列的从头训练基线为 0.77/0.89。",
+     "en": "Self-reported: the 40B model scores 0.58 and 0.66 AUROC zero-shot on caQTLs and dsQTLs, against 0.77 and 0.89 for the from-scratch baseline in the same paper."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "五个任务、三种设定，指标口径不同，排名行不显示分数。",
+     "en": "Five tasks and three settings with different metrics, so the ranking row shows no score."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "Nucleotide Transformer v2-500m-multi",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "按任务与设定分列（零样本准确率、AUROC、Spearman/Pearson），无统一总分",
+     "en": "Per task and setting: zero-shot accuracy, AUROC, Spearman or Pearson; no aggregate score"
+    },
+    "eval_set": "DART-Eval 5 个任务 × 零样本/探针/微调三种设定（arXiv v3，含 2025-07 任务 5 更正）",
+    "source_type": "third",
+    "date": {
+     "date": "2026-03-23",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2412.05430v3",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2412.05430v3",
+    "note": {
+     "zh": "由基准作者评测；只评了这一个权重，不等于本站 NTv3 档的模型。",
+     "en": "Evaluated by the benchmark's authors; only this one checkpoint was run and it is not the model on this site's NTv3 page."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "五个任务、三种设定，指标口径不同，排名行不显示分数。",
+     "en": "Five tasks and three settings with different metrics, so the ranking row shows no score."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "GENA-LM bert-large-t2t",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "按任务与设定分列（零样本准确率、AUROC、Spearman/Pearson），无统一总分",
+     "en": "Per task and setting: zero-shot accuracy, AUROC, Spearman or Pearson; no aggregate score"
+    },
+    "eval_set": "DART-Eval 5 个任务 × 零样本/探针/微调三种设定（arXiv v3，含 2025-07 任务 5 更正）",
+    "source_type": "third",
+    "date": {
+     "date": "2026-03-23",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2412.05430v3",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2412.05430v3",
+    "note": {
+     "zh": "由基准作者评测；任务 1 零样本准确率 0.947，任务 3 微调总体准确率 0.636。",
+     "en": "Evaluated by the benchmark's authors: 0.947 zero-shot accuracy on Task 1 and 0.636 overall fine-tuned accuracy on Task 3."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "五个任务、三种设定，指标口径不同，排名行不显示分数。",
+     "en": "Five tasks and three settings with different metrics, so the ranking row shows no score."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "ChromBPNet（从头训练基线）",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "按任务与设定分列（零样本准确率、AUROC、Spearman/Pearson），无统一总分",
+     "en": "Per task and setting: zero-shot accuracy, AUROC, Spearman or Pearson; no aggregate score"
+    },
+    "eval_set": "DART-Eval 5 个任务 × 零样本/探针/微调三种设定（arXiv v3，含 2025-07 任务 5 更正）",
+    "source_type": "third",
+    "date": {
+     "date": "2026-03-23",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2412.05430v3",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2412.05430v3",
+    "note": {
+     "zh": "约 660 万参数的专用模型；任务 5 非洲 caQTL AUROC 0.772、约鲁巴 dsQTL 0.892，优于全部语言模型。",
+     "en": "A roughly 6.6M-parameter specialist: 0.772 AUROC on African caQTLs and 0.892 on Yoruban dsQTLs in Task 5, ahead of every language model."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "五个任务、三种设定，指标口径不同，排名行不显示分数。",
+     "en": "Five tasks and three settings with different metrics, so the ranking row shows no score."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "没有官方榜单，五个任务与三种设定口径不同，不给头条数字。",
+   "en": "There is no official board and the five tasks and three settings are not comparable, so no headline number is given."
+  },
+  "caveat": {
+   "zh": "无官方榜单；分数来自论文表格，任务与设定不同不可互比；任务 5 数值在 2025-07 被更正过。",
+   "en": "No official board; the numbers come from paper tables, tasks and settings are not interchangeable, and the Task 5 values were corrected in July 2025."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-evo-2",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://www.nature.com/articles/s41586-026-10176-5",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "在零样本任务 1/2/5 上自报 7B 与 40B 结果，落后从头训练基线。",
+    "en": "Self-reports 7B and 40B results on zero-shot Tasks 1, 2 and 5, behind the from-scratch baseline."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-nucleotide-transformer-v1-v2",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2412.05430",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "模型表列出 v2-500m-multi-species（500M）；数值此处不转引",
+    "en": "The model table lists v2-500m-multi-species (500M); values are not quoted here"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-gena-lm",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2412.05430",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "数值此处不转引",
+    "en": "Values are not quoted here"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [
+  {
+   "model_id": "model-ntv3",
+   "note": {
+    "zh": "本基准评的是 NT v2-500m-multi 权重；NTv3 未在本基准报分，不构成配对。",
+    "en": "This benchmark evaluates the NT v2-500m-multi checkpoint; NTv3 reports nothing here, so there is no pairing."
+   },
+   "source_url": "https://arxiv.org/html/2412.05430v3"
+  },
+  {
+   "model_id": "model-alphagenome",
+   "note": {
+    "zh": "本基准只评语言模型与从头训练基线，未包含序列到功能模型。",
+    "en": "The benchmark covers language models and from-scratch baselines only, not sequence-to-function models."
+   },
+   "source_url": "https://arxiv.org/html/2412.05430v3"
+  }
+ ],
+ "n_models_reported": {
+  "counted": 3,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 1,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 2,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从官方仓库取代码、从 Synapse 取各任务数据，按同一染色体切分分别跑零样本、探针与微调三种设定，并与从头训练的小模型同表比较。报告须写明任务号、设定、模型权重版本与算力，变异任务另报更正后的数值；只做任务 1 不足以说明调控能力。可与 [[b:bench-38-bend|BEND]]、[[b:bench-37-traitgym|TraitGym]] 配套。",
+  "en": "Take the code from the official repository and the per-task data from Synapse, run all three settings (zero-shot, probed, fine-tuned) on the same chromosome split, and table the results next to a small model trained from scratch. Report the task, the setting, the checkpoint and the compute, and give post-corrigendum numbers for the variant tasks. Task 1 alone says little. Pair with [[b:bench-38-bend|BEND]] and [[b:bench-37-traitgym|TraitGym]]."
+ },
+ "pairs_with": [
+  "bench-38-bend",
+  "bench-37-traitgym",
+  "bench-16-nt_gue",
+  "bench-49-ntv3-bench",
+  "bench-08-enformer"
+ ],
+ "caveats": [
+  {
+   "zh": "任务 1 的负例是二核苷酸打乱序列，属构造标签，分数接近满分不代表真实难度。",
+   "en": "Task 1 negatives are dinucleotide-shuffled sequences, a constructed label, so near-perfect scores do not reflect real difficulty."
+  },
+  {
+   "zh": "语言模型的预训练覆盖包含测试染色体的参考基因组，切分不能完全隔离泄漏。",
+   "en": "The language models were pretrained on a reference genome that includes the test chromosomes, so the split cannot fully isolate leakage."
+  },
+  {
+   "zh": "caQTL 与 dsQTL 标签来自统计关联，不是逐个变异的实验因果验证。",
+   "en": "The caQTL and dsQTL labels come from statistical association, not per-variant experimental causality."
+  },
+  {
+   "zh": "主要结论是语言模型未稳定胜过从头训练的小模型，且算力高出很多。",
+   "en": "The headline finding is that language models do not reliably beat small from-scratch models while costing far more compute."
+  },
+  {
+   "zh": "只覆盖人类调控区，不涉及编码区、剪接或跨物种任务。",
+   "en": "It covers human regulatory regions only: no coding, splicing or cross-species tasks."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2412.05430",
+   "title": {
+    "zh": "原论文预印本（v1 至 v3）",
+    "en": "Original preprint, versions 1 to 3"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2412.05430v3",
+   "title": {
+    "zh": "论文第三版全文（含任务与结果表）",
+    "en": "Full text of version 3 with the task and result tables"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/kundajelab/DART-Eval",
+   "title": {
+    "zh": "官方代码仓库",
+    "en": "Official code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.synapse.org/Synapse:syn59522070",
+   "title": {
+    "zh": "官方数据存放处",
+    "en": "Official data repository"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://www.nature.com/articles/s41586-026-10176-5",
+   "title": {
+    "zh": "在本基准上自报零样本结果的模型论文",
+    "en": "A model paper self-reporting zero-shot results on this benchmark"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.journal_online"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-45-dart-eval/",
+  "en": "/bio/benchmark/benchmarks/dart-eval/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

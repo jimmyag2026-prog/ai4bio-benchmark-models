@@ -1,0 +1,743 @@
+{
+ "id": "bench-42-biomysterybench",
+ "kind": "benchmark",
+ "nn": "42",
+ "short_slug": "biomysterybench",
+ "names": {
+  "display": {
+   "zh": "BioMysteryBench",
+   "en": "BioMysteryBench"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "名称即全称，来源未给展开形式。",
+   "en": "The name is the full name; sources give no expanded form."
+  },
+  "aliases": [
+   "BioMysteryBench",
+   "BioMysteryBench-preview"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一题集，preview 版是其公开子集，不构成家族。",
+  "en": "One question set; the preview is its public subset, not a family."
+ },
+ "domain": "text-agents",
+ "domains_secondary": [
+  "genomics-rna"
+ ],
+ "inclusion": "supplementary",
+ "type": "E",
+ "type_note": {
+  "zh": "客观可验证答案的 agent 题集",
+  "en": "Agent question set with objectively verifiable answers"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": [
+   "L2",
+   "L4"
+  ],
+  "qualifier": {
+   "zh": "固定集、真值客观；完整集不公开，接近隐藏集做法但无时间盲测",
+   "en": "Fixed set with objective truth; the full set is gated, close to a hidden-set practice but with no time-blind element"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Anthropic"
+  ],
+  "org_type": "big-tech-lab"
+ },
+ "one_liner": {
+  "zh": "真实测序数据剥离元数据后出题，只判最终答案；由模型厂商自己出题，公开部分仅 5 题。",
+  "en": "Questions on real sequencing data with metadata stripped, graded on the final answer only; authored by a model vendor, with only five public questions."
+ },
+ "first_release": {
+  "date": "2026-04-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "发布方研究页，与 preview 数据集首个提交同日（2026-04-29）",
+   "en": "The publisher's research page, same day as the preview dataset's initial commit (2026-04-29)"
+  },
+  "event_kind": "official-announcement",
+  "timestamp_utc": null,
+  "source_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-04-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "preview 数据集首个提交与研究页同日",
+    "en": "Preview dataset initial commit, same day as the research page"
+   },
+   "event_kind": "first-public-evidence",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/api/datasets/Anthropic/BioMysteryBench-preview/commits/main",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-04-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "发布方研究页",
+    "en": "Publisher research page"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-11-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "第三方榜单页标注的更新日",
+   "en": "Update date stated on the third-party leaderboard page"
+  },
+  "event_kind": "leaderboard-entry",
+  "timestamp_utc": null,
+  "source_url": "https://vals.ai/benchmarks/biomysterybench",
+  "verification": "partial",
+  "note": {
+   "zh": "榜单日期沿用既有记录，未独立复核。",
+   "en": "The leaderboard date is carried from an existing record and was not independently re-verified."
+  },
+  "description": {
+   "zh": "第三方跨厂商榜单更新（31 个模型，榜首 83.70%）；数据集最近变更为 2026-07-07 的 preview v11，换掉 2 道题。",
+   "en": "Third-party cross-vendor leaderboard updated (31 models, top 83.70%); the latest dataset change is preview v11 on 2026-07-07, swapping two questions."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "出题方未公告下一版本或新一轮。",
+  "en": "The publisher has announced no next version or new round."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "活跃：第三方榜单 2026-11-09 更新；数据集 v11（2026-07）。",
+  "en": "Active: third-party leaderboard updated 2026-11-09; dataset v11 (2026-07)."
+ },
+ "scale": {
+  "summary": {
+   "zh": "研究页 99 题（76 人类可解、23 人类未解）；数据集卡片标完整集 90 题，公开 preview 5 题。",
+   "en": "Research page: 99 questions (76 human-solvable, 23 human-unsolved). Dataset card: 90 in the full set, 5 in the public preview."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "题数（研究页）",
+     "en": "Questions (research page)"
+    },
+    "value": "99",
+    "unit": null,
+    "version": "2026-04-29"
+   },
+   {
+    "label": {
+     "zh": "人类可解 / 人类未解",
+     "en": "Human-solvable / human-unsolved"
+    },
+    "value": "76 / 23",
+    "unit": null,
+    "version": "2026-04-29"
+   },
+   {
+    "label": {
+     "zh": "题数（数据集卡片）",
+     "en": "Questions (dataset card)"
+    },
+    "value": "90",
+    "unit": null,
+    "version": "preview v11, 2026-07-07"
+   },
+   {
+    "label": {
+     "zh": "公开 preview 题数",
+     "en": "Public preview questions"
+    },
+    "value": "5",
+    "unit": null,
+    "version": "preview v11, 2026-07-07"
+   },
+   {
+    "label": {
+     "zh": "因格式错误剔除",
+     "en": "Dropped for formatting errors"
+    },
+    "value": "4",
+    "unit": null,
+    "version": "2026-04-29"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不新增湿实验；题目用已有测序数据，答案由正交实验或元数据验证。",
+  "en": "No new wet lab; questions use existing sequencing data and answers are verified by orthogonal experiments or metadata."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "给剥离元数据的测序数据，agent 通过计算还原被隐藏的属性，只判最终答案。",
+   "en": "Given sequencing data with metadata stripped, the agent computationally recovers the hidden property; only the final answer is graded."
+  },
+  "truth": {
+   "zh": "可由正交实验或原始元数据验证的客观属性。",
+   "en": "Objective properties verifiable from orthogonal experiments or the original metadata."
+  },
+  "metric_primary": {
+   "zh": "最终答案正确率",
+   "en": "Final-answer accuracy"
+  },
+  "metric_secondary": [
+   {
+    "zh": "多次运行的解出稳定性",
+    "en": "Stability of solutions across repeated runs"
+   },
+   {
+    "zh": "人类可解与人类未解两个子集的分别得分",
+    "en": "Separate scores on the human-solvable and human-unsolved subsets"
+   }
+  ],
+  "version_traps": {
+   "zh": "数值须写明 99 题还是 90 题口径、运行次数、harness、轮数与时限、评判模型。",
+   "en": "State whether a number uses the 99-question or 90-question set, the number of runs, the harness, the turn and time limits, and the judge model."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "third-party",
+  "metric": {
+   "zh": "最终答案正确率（3 次完整运行均值，用评判模型打分）",
+   "en": "Final-answer accuracy, mean of three full runs, scored by a judge model"
+  },
+  "eval_set": "Third-party board run: Terminus 2 harness, 200 turns / 4 h per task",
+  "snapshot_date": {
+   "date": "2026-11-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://vals.ai/benchmarks/biomysterybench",
+   "verification": "partial",
+   "note": {
+    "zh": "榜单页标注的更新日，未独立复核。",
+    "en": "Update date stated on the board page, not independently re-verified."
+   }
+  },
+  "board_url": "https://vals.ai/benchmarks/biomysterybench",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "Claude Fable 5.2",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "83.70%",
+    "score_unit": null,
+    "metric": {
+     "zh": "最终答案正确率（3 次完整运行均值，用评判模型打分）",
+     "en": "Final-answer accuracy, mean of three full runs, scored by a judge model"
+    },
+    "eval_set": "Third-party board run: Terminus 2 harness, 200 turns / 4 h per task",
+    "source_type": "third",
+    "date": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单页标注的更新日",
+      "en": "Update date stated on the board page"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://vals.ai/benchmarks/biomysterybench",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单日期未独立复核。",
+      "en": "The board date was not independently re-verified."
+     }
+    },
+    "url": "https://vals.ai/benchmarks/biomysterybench",
+    "note": {
+     "zh": "总榜第一。",
+     "en": "Overall top-1."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "Claude Sonnet 5.5",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "81.11%",
+    "score_unit": null,
+    "metric": {
+     "zh": "最终答案正确率（3 次完整运行均值，用评判模型打分）",
+     "en": "Final-answer accuracy, mean of three full runs, scored by a judge model"
+    },
+    "eval_set": "Third-party board run: Terminus 2 harness, 200 turns / 4 h per task",
+    "source_type": "third",
+    "date": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单页标注的更新日",
+      "en": "Update date stated on the board page"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://vals.ai/benchmarks/biomysterybench",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单日期未独立复核。",
+      "en": "The board date was not independently re-verified."
+     }
+    },
+    "url": "https://vals.ai/benchmarks/biomysterybench",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 3,
+    "model_label": "GPT-6.1 Sol",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "79.63%",
+    "score_unit": null,
+    "metric": {
+     "zh": "最终答案正确率（3 次完整运行均值，用评判模型打分）",
+     "en": "Final-answer accuracy, mean of three full runs, scored by a judge model"
+    },
+    "eval_set": "Third-party board run: Terminus 2 harness, 200 turns / 4 h per task",
+    "source_type": "third",
+    "date": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单页标注的更新日",
+      "en": "Update date stated on the board page"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://vals.ai/benchmarks/biomysterybench",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单日期未独立复核。",
+      "en": "The board date was not independently re-verified."
+     }
+    },
+    "url": "https://vals.ai/benchmarks/biomysterybench",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 4,
+    "model_label": "GPT-6 Astra",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "79.26%",
+    "score_unit": null,
+    "metric": {
+     "zh": "最终答案正确率（3 次完整运行均值，用评判模型打分）",
+     "en": "Final-answer accuracy, mean of three full runs, scored by a judge model"
+    },
+    "eval_set": "Third-party board run: Terminus 2 harness, 200 turns / 4 h per task",
+    "source_type": "third",
+    "date": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单页标注的更新日",
+      "en": "Update date stated on the board page"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://vals.ai/benchmarks/biomysterybench",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单日期未独立复核。",
+      "en": "The board date was not independently re-verified."
+     }
+    },
+    "url": "https://vals.ai/benchmarks/biomysterybench",
+    "note": {
+     "zh": "与另两个条目并列 79.26%。",
+     "en": "Tied at 79.26% with two other entries."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 7,
+    "model_label": "Gemini 4 Argon",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "76.30%",
+    "score_unit": null,
+    "metric": {
+     "zh": "最终答案正确率（3 次完整运行均值，用评判模型打分）",
+     "en": "Final-answer accuracy, mean of three full runs, scored by a judge model"
+    },
+    "eval_set": "Third-party board run: Terminus 2 harness, 200 turns / 4 h per task",
+    "source_type": "third",
+    "date": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单页标注的更新日",
+      "en": "Update date stated on the board page"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://vals.ai/benchmarks/biomysterybench",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单日期未独立复核。",
+      "en": "The board date was not independently re-verified."
+     }
+    },
+    "url": "https://vals.ai/benchmarks/biomysterybench",
+    "note": {
+     "zh": "该厂商的最高条目。",
+     "en": "That vendor's highest entry."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Claude Opus 4.6",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "77.4% (human-solvable) / 23.5% (human-unsolved)",
+    "score_unit": null,
+    "metric": {
+     "zh": "最终答案正确率（每题 5 次均值，厂商口径）",
+     "en": "Final-answer accuracy, mean of five runs per question, vendor protocol"
+    },
+    "eval_set": "Publisher research page: 5 runs per question; human-solvable and human-unsolved subsets reported separately",
+    "source_type": "self",
+    "date": {
+     "date": "2026-04-29",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "研究页发布日",
+      "en": "Research page publication date"
+     },
+     "event_kind": "results-published",
+     "timestamp_utc": null,
+     "source_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+    "note": {
+     "zh": "厂商自报，运行设置与榜单不同，不参与名次。",
+     "en": "Vendor self-report with run settings different from the board; not ranked."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "榜单为第三方运行（31 个模型，2026-11-09）；基准由模型厂商自产，完整集设门槛，厂商自报数值与榜单不可比。",
+   "en": "The board is third-party run (31 models, 2026-11-09); the benchmark is vendor-built, the full set is gated, and vendor self-reported numbers are not comparable with the board."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-frontier-llms",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "出题方自行运行本基准并报告分数；跨厂商榜由第三方运行。",
+    "en": "The publisher runs the benchmark itself and reports scores; the cross-vendor board is run by a third party."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-co-scientist",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://arxiv.org/abs/2502.18864",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出本基准的报告。",
+    "en": "No report on this benchmark found in official materials."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-gpt-rosalind",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "未检出报告；证据仅为本站页面，显示为未证实。",
+    "en": "No report found; the only evidence is a site page, so it is shown as unconfirmed."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-intern-s",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://github.com/InternLM/Intern-S1",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出本基准的报告。",
+    "en": "No report on this benchmark found in official materials."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-quine",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出本基准的报告。",
+    "en": "No report on this benchmark found in official materials."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-verid",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "未检出报告；证据仅为本站页面，显示为未证实。",
+    "en": "No report found; the only evidence is a site page, so it is shown as unconfirmed."
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 1,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 5
+  }
+ },
+ "how_to_use": {
+  "zh": "公开 preview 的 5 题只能做冒烟测试；完整集需向出题方申请并遵守评测专用条款，或提交到第三方榜。每题多次运行取平均，写明 harness、轮数与时限、评判模型，并分别报告人类可解与人类未解两个子集。禁止用登录号反查来源数据。样本小，差距几个百分点不宜当排名。",
+  "en": "The five public preview questions support only a smoke test; the full set requires a request to the publisher under evaluation-only terms, or submission to the third-party board. Run each question several times and average, state the harness, turn and time limits and judge model, and report the human-solvable and human-unsolved subsets separately. Looking up source data by accession is prohibited. The sample is small, so gaps of a few points are not a ranking."
+ },
+ "pairs_with": [
+  "bench-18-labbench",
+  "bench-29-bixbench",
+  "bench-41-bioml-bench"
+ ],
+ "caveats": [
+  {
+   "zh": "由模型厂商自己出题，出题方与被测模型开发方为同一家，存在利益相关。",
+   "en": "The questions were written by a model vendor that also develops models under test, which is a conflict of interest."
+  },
+  {
+   "zh": "完整集设门槛，公开 preview 只有 5 题，外部无法完全复现。",
+   "en": "The full set is gated and the public preview has only five questions, so outsiders cannot fully reproduce results."
+  },
+  {
+   "zh": "题量有 99 与 90 两说，差异原因未完整公开，引用须写出处。",
+   "en": "Question counts differ (99 vs 90) with no full public explanation, so cite the source."
+  },
+  {
+   "zh": "样本小，置信区间宽；难题上的成功不稳定（勉强解出的比例明显上升）。",
+   "en": "The sample is small with wide intervals, and success on hard questions is unstable, with marginal solves clearly more frequent."
+  },
+  {
+   "zh": "厂商自报与第三方榜的运行设置不同，两处数值不可直接比较。",
+   "en": "The vendor self-report and the third-party board use different run settings, so their numbers are not directly comparable."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+   "title": {
+    "zh": "出题方研究页",
+    "en": "Publisher research page"
+   },
+   "kind": "company-blog",
+   "date": {
+    "date": "2026-04-29",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "研究页发布日",
+     "en": "Research page publication date"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": null,
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview",
+   "title": {
+    "zh": "preview 数据集卡片",
+    "en": "Preview dataset card"
+   },
+   "kind": "official-site",
+   "date": {
+    "date": "2026-07-07",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "preview v11 提交",
+     "en": "preview v11 commit"
+    },
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://huggingface.co/api/datasets/Anthropic/BioMysteryBench-preview/commits/main",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://vals.ai/benchmarks/biomysterybench",
+   "title": {
+    "zh": "第三方跨厂商榜单",
+    "en": "Third-party cross-vendor leaderboard"
+   },
+   "kind": "leaderboard",
+   "date": {
+    "date": "2026-11-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "榜单页标注的更新日（未独立复核）",
+     "en": "Update date stated on the board page (not independently re-verified)"
+    },
+    "event_kind": "leaderboard-entry",
+    "timestamp_utc": null,
+    "source_url": null,
+    "verification": "verified",
+    "note": null
+   }
+  }
+ ],
+ "corrections": [
+  {
+   "field": "scale",
+   "was": "99 expert questions presented as the set size",
+   "now": "research page 99 (76 human-solvable, 23 human-unsolved) and dataset card 90 recorded side by side, with the public preview at 5",
+   "reason": {
+    "zh": "两处口径不一致且差异原因未完整公开，须并列标注。",
+    "en": "The two counts disagree and the reason is not fully public, so both are recorded side by side."
+   },
+   "source_url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.verification",
+   "was": "treated as fully verified",
+   "now": "partial: the 2026-11-09 board date is carried from an existing record and was not independently re-fetched",
+   "reason": {
+    "zh": "变更集第 6 节要求依赖动态页面的日期标未核实。",
+    "en": "CHANGESET section 6 requires dates that depend on a dynamic page to be marked unverified."
+   },
+   "source_url": "https://vals.ai/benchmarks/biomysterybench",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported.5",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "删除 SciReasoner 配对：该模型两代论文的正文都没有在本基准上报分",
+    "en": "SciReasoner pairing removed: neither generation's paper reports a result on this benchmark"
+   },
+   "source_url": "https://arxiv.org/abs/2607.07708",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "ranking.snapshot_date",
+  "scale.items[2]",
+  "models_reported[model-gpt-rosalind]",
+  "models_reported[model-verid]",
+  "models_reported[model-co-scientist]",
+  "models_reported[model-intern-s]",
+  "models_reported[model-quine]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-42-biomysterybench/",
+  "en": "/bio/benchmark/benchmarks/biomysterybench/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

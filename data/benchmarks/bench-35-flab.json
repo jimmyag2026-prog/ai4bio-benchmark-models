@@ -1,0 +1,602 @@
+{
+ "id": "bench-35-flab",
+ "kind": "benchmark",
+ "nn": "35",
+ "short_slug": "flab",
+ "names": {
+  "display": {
+   "zh": "FLAb / FLAb2",
+   "en": "FLAb / FLAb2"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "公开材料未给出统一的全称写法。",
+   "en": "Public materials give no single expanded name."
+  },
+  "aliases": [
+   "FLAb",
+   "FLAb2"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "FLAb2 按同一 benchmark 的新版本处理，不另立家族成员。",
+  "en": "FLAb2 is treated as a new version of the same benchmark, not a separate family member."
+ },
+ "domain": "antibody",
+ "domains_secondary": [
+  "protein"
+ ],
+ "inclusion": "supplementary",
+ "type": "B",
+ "type_note": {
+  "zh": "公开聚合数据集，零样本与少样本两种设定。",
+  "en": "Aggregated public datasets, zero-shot and few-shot settings."
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": [
+   "L2",
+   "L3"
+  ],
+  "qualifier": {
+   "zh": "异质聚合回顾数据，少数集有来源研究的留出设计。",
+   "en": "Heterogeneous retrospective data; a few sets carry held-out splits."
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Johns Hopkins University"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "治疗性抗体可开发性的聚合回顾基准，结论偏负面。",
+  "en": "Aggregated retrospective antibody developability benchmark with a negative headline result."
+ },
+ "first_release": {
+  "date": "2024-01-15",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1（10.1101/2024.01.13.575504）",
+   "en": "bioRxiv preprint v1 (10.1101/2024.01.13.575504)"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1101/2024.01.13.575504",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": null,
+   "precision": null,
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库创建日按口径不作首发证据，故不记日期。",
+    "en": "Repository creation is excluded as first-release evidence, so no date is recorded."
+   },
+   "event_kind": "first-public-evidence",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/Graylab/FLAb",
+   "verification": "unverified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2024-01-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "FLAb v1 的 bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1 of FLAb v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2024.01.13.575504",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-12-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "FLAb2 的 GitHub release v1.0.0",
+    "en": "GitHub release v1.0.0 for FLAb2"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/Graylab/FLAb/releases/tag/v1.0.0",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-05-12",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 主分支提交（仓库整理）",
+   "en": "commits on the GitHub main branch (repository cleanup)"
+  },
+  "event_kind": "code-maintenance-only",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/Graylab/FLAb/commits/main",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "主分支整理：删除若干目录、修改 README；自 FLAb2 v1.0.0（2025-12-23）后无新 release。",
+   "en": "Main-branch cleanup: directories removed and README edited; no release since FLAb2 v1.0.0 (2025-12-23)."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "维护方未公告下一版本或下一轮的时间。",
+  "en": "The maintainers have announced no next version or round."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "仓库仍有提交；FLAb2 为 2025-12 预印本，未经同行评议。",
+  "en": "Repository still receiving commits; FLAb2 is a December 2025 preprint, not peer reviewed."
+ },
+ "scale": {
+  "summary": {
+   "zh": "FLAb2 摘要：7 类性质、32 项研究、超 400 万条记录、30 个模型；仓库 README 口径不同。",
+   "en": "FLAb2 abstract: 7 properties, 32 studies, over 4M records, 30 models; the README gives different figures."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "性质类别",
+     "en": "Property classes"
+    },
+    "value": "7",
+    "unit": null,
+    "version": "FLAb2"
+   },
+   {
+    "label": {
+     "zh": "纳入研究数",
+     "en": "Studies included"
+    },
+    "value": "32",
+    "unit": null,
+    "version": "FLAb2 摘要 / abstract"
+   },
+   {
+    "label": {
+     "zh": "抗体数据条数",
+     "en": "Antibody records"
+    },
+    "value": ">4,000,000",
+    "unit": null,
+    "version": "FLAb2 摘要 / abstract"
+   },
+   {
+    "label": {
+     "zh": "评测模型数",
+     "en": "Models evaluated"
+    },
+    "value": "30",
+    "unit": null,
+    "version": "FLAb2 摘要 / abstract"
+   },
+   {
+    "label": {
+     "zh": "数据集数",
+     "en": "Datasets"
+    },
+    "value": "241",
+    "unit": null,
+    "version": "仓库 README / repository README"
+   },
+   {
+    "label": {
+     "zh": "assay 数据条数",
+     "en": "Assay records"
+    },
+    "value": ">3,000,000",
+    "unit": null,
+    "version": "仓库 README / repository README"
+   }
+  ]
+ },
+ "wetlab_refresh": "accumulating",
+ "wetlab_note": {
+  "zh": "社区投稿已发表的 assay 数据；维护方不自建新实验。",
+  "en": "Community contributes published assay data; the maintainers run no new assays."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "给抗体序列（部分含结构），预测可开发性相关实验值：表达、热稳定、聚集、多反应性、结合、免疫原性、药代。",
+   "en": "Given antibody sequences (sometimes structures), predict developability values: expression, thermostability, aggregation, polyreactivity, binding, immunogenicity, pharmacokinetics."
+  },
+  "truth": {
+   "zh": "公开研究中已发表的抗体 assay 测量值，跨实验室、跨 assay 汇集。",
+   "en": "Published antibody assay measurements from public studies, pooled across labs and assays."
+  },
+  "metric_primary": {
+   "zh": "模型打分与实测值的 Spearman 相关。",
+   "en": "Spearman correlation between model score and measurement."
+  },
+  "metric_secondary": [
+   {
+    "zh": "微调后的少样本相关。",
+    "en": "Few-shot correlation after fine-tuning."
+   }
+  ],
+  "version_traps": {
+   "zh": "FLAb v1 为六性质，FLAb2 为七性质；论文摘要与仓库 README 的规模口径不同，引用须标明版本与出处。",
+   "en": "FLAb v1 covers six properties and FLAb2 seven; abstract and README scales differ, so cite version and source."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "third-party",
+  "metric": {
+   "zh": "Spearman 相关系数（零样本与少样本，按性质分列）",
+   "en": "Spearman rank correlation (zero-shot and few-shot, per property)"
+  },
+  "eval_set": "FLAb2 (241 datasets, 7 therapeutic properties), FLAb2 preprint evaluation",
+  "snapshot_date": {
+   "date": "2025-12-27",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "IgFold",
+    "model_id": null,
+    "site_model": false,
+    "score": "ρ = 0.12",
+    "score_unit": null,
+    "metric": {
+     "zh": "Spearman 相关系数（零样本与少样本，按性质分列）",
+     "en": "Spearman rank correlation (zero-shot and few-shot, per property)"
+    },
+    "eval_set": "FLAb2 (241 datasets, 7 therapeutic properties); FLAb2 preprint evaluation",
+    "source_type": "third",
+    "date": {
+     "date": "2025-12-27",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+    "note": {
+     "zh": "非站内模型；零样本总体最佳，相关仅 0.12。",
+     "en": "Not a site model; best overall zero-shot result, only 0.12."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Chai-1",
+    "model_id": "model-chai-1",
+    "site_model": true,
+    "score": "ρ = 0.45",
+    "score_unit": null,
+    "metric": {
+     "zh": "Spearman 相关系数（零样本与少样本，按性质分列）",
+     "en": "Spearman rank correlation (zero-shot and few-shot, per property)"
+    },
+    "eval_set": "FLAb2 (241 datasets, 7 therapeutic properties); FLAb2 preprint evaluation",
+    "source_type": "third",
+    "date": {
+     "date": "2025-12-27",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+    "note": {
+     "zh": "零样本热稳定性该类最佳；同文中聚集为 -0.17；未给总体数值。",
+     "en": "Best zero-shot predictor of thermostability; same paper reports -0.17 for aggregation; no overall value given."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "ESM2 3B and ISM 3B (tied)",
+    "model_id": null,
+    "site_model": false,
+    "score": "ρ = 0.56",
+    "score_unit": null,
+    "metric": {
+     "zh": "Spearman 相关系数（零样本与少样本，按性质分列）",
+     "en": "Spearman rank correlation (zero-shot and few-shot, per property)"
+    },
+    "eval_set": "FLAb2 (241 datasets, 7 therapeutic properties); FLAb2 preprint evaluation",
+    "source_type": "third",
+    "date": {
+     "date": "2025-12-27",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+    "note": {
+     "zh": "非站内模型；少样本总体最佳，两个模型并列。",
+     "en": "Not site models; joint best overall few-shot result."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "来源没有总体第 1 名条目：各数值分属不同性质与设定，按不可比方式只显示说明。",
+   "en": "The source has no rank-1 entry: values belong to different properties and settings, so only the caveat is shown."
+  },
+  "caveat": {
+   "zh": "无在线榜单；数字出自 FLAb2 预印本（基准方评测第三方模型，未经同行评议），仅覆盖一个站内模型的单项性质。",
+   "en": "No live leaderboard; figures come from the FLAb2 preprint (benchmark authors scoring third-party models, not peer reviewed) and cover one site model on one property."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-chai-1",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "FLAb2 论文对该模型做零样本热稳定性评测；站上两处来源类型标注不一致。",
+    "en": "The FLAb2 paper evaluates this model zero-shot on thermostability; two site surfaces label the source type differently."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-igfold",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "论文称这是总体表现最好的零样本打分，但绝对水平很低；论文整体结论是多数数据集上模型相关不显著；该论文与 IgFold 同组",
+    "en": "The paper calls it the best overall zero-shot scorer but at a low absolute level; its overall conclusion is that correlations are not significant on most datasets; the paper is from the same lab as IgFold"
+   },
+   "resolution": {
+    "zh": "基准论文由 IgFold 所在课题组撰写，没有榜单；论文表格点名该模型",
+    "en": "The benchmark paper comes from the same lab as IgFold and there is no leaderboard; the paper tables name the model"
+   }
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 2,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 1,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从仓库取数据与打分脚本，零样本与少样本分开报，并按七类性质逐类给 Spearman 相关与数据集数；报告前先做胚系编辑距离基线对照，排除胚系偏差；注明用的是 FLAb v1 还是 FLAb2，以及训练数据与本集的重叠情况。要断言对新抗体有效，需统一 assay 的留出盲测或自有实验。",
+  "en": "Take data and scoring scripts from the repository; report zero-shot and few-shot separately, with Spearman correlation per property and the dataset count; first run a germline edit-distance baseline to rule out germline bias; state whether FLAb v1 or FLAb2 is used and any training overlap. Claims about new antibodies need a uniform-assay held-out blind test or own experiments."
+ },
+ "pairs_with": [
+  "bench-43-gdpa1",
+  "bench-34-abbibench",
+  "bench-36-aintibody",
+  "bench-02-proteingym",
+  "bench-26-flip"
+ ],
+ "caveats": [
+  {
+   "zh": "数据跨实验室、跨 assay 异质，同一性质口径差异大。",
+   "en": "Data are heterogeneous across labs and assays, so one property pools different protocols."
+  },
+  {
+   "zh": "FLAb2 称零样本下约八成数据集相关不显著，全局最佳相关仅 0.12。",
+   "en": "FLAb2 reports no significant zero-shot correlation on about 80% of datasets; the best overall value is 0.12."
+  },
+  {
+   "zh": "FLAb2 称胚系编辑距离可解释蛋白语言模型约四成的表观预测力。",
+   "en": "FLAb2 reports that germline edit distance explains about 40% of language models' apparent skill."
+  },
+  {
+   "zh": "规模口径不一：论文摘要与仓库 README 的数据集数与记录数不同。",
+   "en": "Scale is inconsistent: abstract and repository README give different dataset and record counts."
+  },
+  {
+   "zh": "FLAb2 为预印本，未经同行评议；统一 assay 的盲测证据需看 [[b:bench-43-gdpa1|GDPa1]]。",
+   "en": "FLAb2 is a preprint, not peer reviewed; uniform-assay blind evidence comes from [[b:bench-43-gdpa1|GDPa1]] instead."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+   "title": {
+    "zh": "FLAb2 预印本（bioRxiv，PMC12767642）",
+    "en": "FLAb2 preprint (bioRxiv, PMC12767642)"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2025-12-27",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv v1",
+     "en": "bioRxiv v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://doi.org/10.1101/2024.01.13.575504",
+   "title": {
+    "zh": "FLAb v1 预印本（bioRxiv 10.1101/2024.01.13.575504）",
+    "en": "FLAb v1 preprint (bioRxiv 10.1101/2024.01.13.575504)"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2024-01-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv v1",
+     "en": "bioRxiv v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1101/2024.01.13.575504",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://github.com/Graylab/FLAb",
+   "title": {
+    "zh": "官方仓库 Graylab/FLAb",
+    "en": "Official repository Graylab/FLAb"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/Graylab/FLAb/releases/tag/v1.0.0",
+   "title": {
+    "zh": "FLAb2 release v1.0.0",
+    "en": "FLAb2 release v1.0.0"
+   },
+   "kind": "repository",
+   "date": {
+    "date": "2025-12-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "GitHub release v1.0.0",
+     "en": "GitHub release v1.0.0"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/Graylab/FLAb/releases/tag/v1.0.0",
+    "verification": "verified",
+    "note": null
+   }
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update_kind",
+   "was": "new-version",
+   "now": "code-maintenance-only",
+   "reason": {
+    "zh": "2026-05-12 的提交是删目录与改 README；自 v1.0.0（2025-12-23）后无 release，未打 tag 的提交不算新版本。",
+    "en": "The 2026-05-12 commits remove directories and edit the README; there has been no release since v1.0.0 (2025-12-23), and untagged commits are not a new version."
+   },
+   "source_url": "https://github.com/Graylab/FLAb/commits/HEAD.atom",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update_desc",
+   "was": "FLAb2 models, README and figure merged into Graylab/FLAb main from flab2-dev; fitness unit fixes; legacy dirs removed. Later only README fix 2026-08-17.",
+   "now": "Repository cleanup/restructure on main (2026-05-12: envs/analysis/sbatch directories removed, README edited); no release since FLAb2 v1.0.0 (2025-12-23).",
+   "reason": {
+    "zh": "说明与日期同步，并删去无出处的“FLAb2 模型已合入”表述。",
+    "en": "Description synced with the date; the unsourced claim that FLAb2 models were merged is removed."
+   },
+   "source_url": "https://github.com/Graylab/FLAb/commits/HEAD.atom",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "members",
+   "was": "[{\"name\": \"FLAb\", \"first_release\": \"2024-01-15\", \"basis\": \"bioRxiv v1\"}, {\"name\": \"FLAb2\", \"first_release\": \"2025-12-27\", \"basis\": \"bioRxiv v1 10.64898/2025.12.27.696706 (GitHub release v1.0.0 2025-12-23)\"}]",
+   "now": "[{\"name\": \"FLAb\", \"first_release\": \"2024-01-28\", \"basis\": \"existing record\"}, {\"name\": \"FLAb2\", \"first_release\": \"2025-12-23\", \"basis\": \"GitHub release v1.0.0, earliest public evidence (precedes bioRxiv v1)\"}]",
+   "reason": {
+    "zh": "FLAb2 的成员日期改为最早可证公开发布（GitHub release 早于预印本 v1）。",
+    "en": "The FLAb2 member date now uses the earliest sourced public release, the GitHub release preceding preprint v1."
+   },
+   "source_url": "https://github.com/Graylab/FLAb/releases/tag/v1.0.0",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "ranking.headline",
+   "was": "headline number shown for FLAb",
+   "now": "no headline number; the caveat text is shown instead",
+   "reason": {
+    "zh": "来源没有总体第 1 名条目，六个此类 benchmark 一律不给头条数字。",
+    "en": "The source has no rank-1 entry; none of the six benchmarks in this situation shows a headline number."
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "models_reported[0].source_type",
+  "ranking.entries[1].note"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-35-flab/",
+  "en": "/bio/benchmark/benchmarks/flab/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

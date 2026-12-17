@@ -1,0 +1,420 @@
+{
+ "id": "model-pinal",
+ "kind": "model",
+ "short_slug": "pinal",
+ "names": {
+  "display": {
+   "zh": "Pinal",
+   "en": "Pinal"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "Pinal",
+   "Denovo-Pinal"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型条目，非家族",
+  "en": "Single-model entry, not a family"
+ },
+ "domain": "protein",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "自然语言到蛋白的设计模型：把功能描述翻成结构标记再生成序列",
+  "en": "Natural-language-to-protein design: turns a function description into structure tokens, then a sequence"
+ },
+ "org": {
+  "names": [
+   "Westlake University (Westlake Representation Learning Lab)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "文本到蛋白生成",
+  "en": "Text-to-protein generation"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": null,
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0；权重在 Hugging Face 公开无门槛，但未单独声明许可；完整训练语料未公开",
+   "en": "Code under Apache-2.0; weights are public and ungated on Hugging Face but carry no stated licence; full training corpus withheld"
+  }
+ },
+ "first_release": {
+  "date": "2024-08-02",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "bioRxiv v1 预印本",
+   "en": "bioRxiv v1 preprint"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.08.01.606258",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-08-02",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "bioRxiv v1",
+    "en": "bioRxiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.08.01.606258",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-10-21",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "Nature 在线发表",
+    "en": "Nature online publication"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1038/s41586-026-11205-z",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-10-21",
+  "precision": "day",
+  "event_kind": "journal-publication",
+  "basis": {
+   "zh": "Nature 在线发表",
+   "en": "Nature online publication"
+  },
+  "description": {
+   "zh": "Nature 在线发表；其后 GitHub 与 Hugging Face 的更新为文档类小改动",
+   "en": "Nature online publication; later GitHub and Hugging Face updates are minor documentation changes"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.crossref.org/works/10.1038/s41586-026-11205-z",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有期刊发表",
+  "en": "Journal publication within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把自然语言的功能描述先翻译成结构标记，再据此设计序列；约 160 亿参数，训练用 17 亿条蛋白-文本配对。建立在同一团队的 SaProt 之上。",
+  "en": "Translates a natural-language function description into structure tokens and then designs a sequence; about 16B parameters trained on 1.7B protein-text pairs. Built on the same team's SaProt."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开注释库（蛋白序列、结构、结构域与酶注释）生成的 17 亿条合成蛋白-文本配对",
+    "en": "1.7B synthetic protein-text pairs generated from public sequence, structure, domain and enzyme annotation resources"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "四项任务的湿实验仅用于验证",
+    "en": "Wet lab validated four tasks only"
+   },
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "荧光蛋白",
+    "en": "Fluorescent protein"
+   },
+   "modality": "protein",
+   "targets": null,
+   "designs_tested": 29,
+   "hits": 1,
+   "denominator_basis": {
+    "zh": "生成 50,000 条序列，筛后测试 29 个候选，1 个发绿色荧光",
+    "en": "50,000 sequences generated, 29 filtered candidates tested, 1 fluoresced green"
+   },
+   "success_rate": "1 fluorescent design",
+   "affinity_best": null,
+   "version": "bioRxiv v9",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2024.08.01.606258v9.full",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "已按预印本 v9 全文核实，原\"无法核实\"标记解除；开发方自行实验",
+    "en": "Verified against the v9 full text, so the earlier unverifiable flag is lifted; developer-run"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "代谢途径 H 蛋白",
+    "en": "Metabolic H protein"
+   },
+   "modality": "protein",
+   "targets": null,
+   "designs_tested": 20,
+   "hits": 5,
+   "denominator_basis": {
+    "zh": "50,000 个初始候选筛至约 1,000，合成 20 个：14/20 可溶，5 个在重构体系中有活性",
+    "en": "50,000 initial candidates filtered to ~1,000 and 20 synthesised: 14/20 soluble, 5 active in a reconstituted system"
+   },
+   "success_rate": "14/20 (70%) soluble; 5 active in a reconstituted CO2-fixation system",
+   "affinity_best": "甘氨酸产量 11.1 mM，为天然蛋白的 1.7 倍 / glycine titer 11.1 mM, 1.7x the native protein",
+   "version": "bioRxiv v9",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2024.08.01.606258v9.full",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "已按 v9 全文核实；开发方自行实验",
+    "en": "Verified against the v9 full text; developer-run"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "PET 水解酶",
+    "en": "PET hydrolase"
+   },
+   "modality": "enzyme",
+   "targets": null,
+   "designs_tested": 94,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "生成 200,000 条，2,416 条通过筛选，合成并筛选 94 个；未报命中率",
+    "en": "200,000 generated, 2,416 passed filtering, 94 synthesised and screened; no hit rate reported"
+   },
+   "success_rate": null,
+   "affinity_best": "最佳变体 Tm 56.84 ± 0.29 ℃ / best variant Tm 56.84 ± 0.29 C",
+   "version": "bioRxiv v9",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2024.08.01.606258v9.full",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "此前缺失的计数已补齐；开发方自行实验",
+    "en": "Previously missing counts are now filled in; developer-run"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "醇脱氢酶",
+    "en": "Alcohol dehydrogenase"
+   },
+   "modality": "enzyme",
+   "targets": null,
+   "designs_tested": 8,
+   "hits": 5,
+   "denominator_basis": {
+    "zh": "2,500 个初始候选、1,000 个高置信，选 8 个，5 个表达纯化（覆盖三个亚家族）",
+    "en": "2,500 initial candidates, 1,000 high-confidence, 8 selected, 5 expressed and purified across three subfamilies"
+   },
+   "success_rate": "5 expressed and purified across three subfamilies",
+   "affinity_best": null,
+   "version": "bioRxiv v9",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2024.08.01.606258v9.full",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "底物转化以色谱对照无酶组显示，无数值活性；开发方自行实验",
+    "en": "Substrate conversion shown chromatographically against a no-enzyme control with no numeric activity; developer-run"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "计算评测",
+    "en": "Computational evaluation"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "可折叠性、描述与功能一致性、序列多样性与基线比较，无汇总数值",
+    "en": "Foldability, description-function alignment and sequence diversity versus baselines; no summary number"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称可把自然语言描述直接变成有功能的蛋白，四项任务未经迭代优化即观察到活性",
+  "en": "Developers report natural-language descriptions can be turned into functional proteins, with activity seen in four tasks without iterative optimization"
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出独立证据",
+  "en": "No independent evidence found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "西湖大学工程学院表示学习实验室（GitHub 组织 westlake-repl）的学术项目，非公司主体；论文 2026-10-21 发表于 Nature，合作单位含浙江大学、香港科技大学（广州）、中国科学院深圳先进技术研究院、Shanghai Zelixir Biotech、天津药物研究院与美国华盛顿大学。",
+   "en": "An academic project of the Westlake Representation Learning Lab (GitHub: westlake-repl) in Westlake University's School of Engineering, not a company. The paper appeared in Nature on 2026-10-21, with partners at Zhejiang University, HKUST (Guangzhou), the Shenzhen Institutes of Advanced Technology (CAS), Shanghai Zelixir Biotech, the Tianjin Institute of Pharmaceutical Research and the University of Washington."
+  },
+  "funding": {
+   "zh": "由中国国家与省级科研基金资助",
+   "en": "Funded by Chinese national and provincial research grants"
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "建立在同一团队的 [[m:model-saprot|SaProt]] 之上；完整语料因双重用途考虑未公开",
+   "en": "Built on the same team's [[m:model-saprot|SaProt]]; the full corpus is withheld for dual-use reasons"
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-saprot",
+   "model-progen3"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "四项湿实验均为开发方自做，规模在几十个设计量级",
+   "en": "All four wet-lab tasks are developer-run at a scale of tens of designs"
+  },
+  {
+   "zh": "全部计数已在预印本 v9 全文核实，可以给数字",
+   "en": "All counts are verified in the v9 full text, so figures can be given"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "不在 44 项 benchmark 上报告结果，按本轮口径在零配对名单上",
+   "en": "No results on any of the 44 benchmarks; on the zero-pairing list under this round's rules"
+  },
+  {
+   "zh": "完整训练语料未公开，外部无法完全复现",
+   "en": "The full training corpus is withheld, so external reproduction is incomplete"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.08.01.606258",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1038/s41586-026-11205-z",
+   "title": {
+    "zh": "Crossref 记录 10.1038/s41586-026-11205-z",
+    "en": "Crossref record 10.1038/s41586-026-11205-z"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/westlake-repl/Denovo-Pinal",
+   "title": {
+    "zh": "GitHub 仓库 westlake-repl/Denovo-Pinal",
+    "en": "GitHub repository westlake-repl/Denovo-Pinal"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/westlake-repl/Pinal",
+   "title": {
+    "zh": "Hugging Face 页面 westlake-repl/Pinal",
+    "en": "Hugging Face page westlake-repl/Pinal"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41586-026-11205-z",
+   "title": {
+    "zh": "期刊论文 DOI 10.1038/s41586-026-11205-z",
+    "en": "Journal article DOI 10.1038/s41586-026-11205-z"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2024.08.01.606258v9",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.nature.com/articles/s41586-026-11205-z",
+   "date_found": "2026-12-09"
+  },
+  {
+   "field": "open_status.weights_license",
+   "was": {
+    "zh": "权重与代码均记为 Apache-2.0",
+    "en": "Both weights and code were recorded as Apache-2.0"
+   },
+   "now": {
+    "zh": "代码为 Apache-2.0；权重库无许可标签与条文，权重许可记为未声明",
+    "en": "Code is Apache-2.0; the weights repository has no licence tag or text, so the weights licence is recorded as unstated"
+   },
+   "source_url": "https://huggingface.co/westlake-repl/Pinal",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-pinal/",
+  "en": "/bio/benchmark/models/pinal/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

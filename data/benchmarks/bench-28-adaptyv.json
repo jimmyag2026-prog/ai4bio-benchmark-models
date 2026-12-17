@@ -1,0 +1,577 @@
+{
+ "id": "bench-28-adaptyv",
+ "kind": "benchmark",
+ "nn": "28",
+ "short_slug": "adaptyv",
+ "names": {
+  "display": {
+   "zh": "Adaptyv competitions / BenchBB",
+   "en": "Adaptyv competitions / BenchBB"
+  },
+  "full": {
+   "zh": "Adaptyv 蛋白设计竞赛系列与 BenchBB 靶点集",
+   "en": "Adaptyv protein design competition series and the BenchBB target set"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "BenchBB",
+   "Adaptyv protein design competition"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "Competition round 1",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-07",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "主办方公告帖（仅月份有据）",
+      "en": "Organiser announcement post (month-level evidence only)"
+     },
+     "event_kind": "challenge-open",
+     "timestamp_utc": null,
+     "source_url": "https://adaptyvbio.substack.com/archive",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "Competition round 2",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-11",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "站内既有记录，日未复核",
+      "en": "Existing site record, day not re-verified"
+     },
+     "event_kind": "challenge-open",
+     "timestamp_utc": null,
+     "source_url": "https://adaptyvbio.substack.com/p/protein-design-competition-results",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "BenchBB",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-04",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "社区论文 bioRxiv 2025.04.17.648362",
+      "en": "Community paper, bioRxiv 2025.04.17.648362"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.17.648362v1",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "2025 competition round",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-10-21",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "主办方公告（2025-10-21），结果 2026-01-05",
+      "en": "Organiser announcement 2025-10-21, results 2026-01-05"
+     },
+     "event_kind": "challenge-open",
+     "timestamp_utc": null,
+     "source_url": "https://adaptyvbio.substack.com/archive",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "2026 joint competition",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-10-26",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "组织方页面：第 5 期窗口 2026-10-26 开启",
+      "en": "Organiser page: challenge 5 window opened 2026-10-26"
+     },
+     "event_kind": "challenge-open",
+     "timestamp_utc": null,
+     "source_url": "https://proteinbase.com/competitions/anthropic-adaptyv-2026",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "同一主办方的多轮竞赛与一个静态靶点集；各轮靶点与口径不同，命中率不可跨轮比较。",
+   "en": "Several rounds from one organiser plus a static target set; targets and definitions differ, so hit rates do not compare across rounds."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "protein",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "A+B",
+ "type_note": {
+  "zh": "周期性前瞻湿实验竞赛加靶点集",
+  "en": "Periodic prospective wet-lab competition plus a target set"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L5",
+  "range": null,
+  "qualifier": {
+   "zh": "前瞻湿实验；无独立实验室复现",
+   "en": "Prospective wet lab; no independent replication"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Adaptyv Bio"
+  ],
+  "org_type": "platform-company"
+ },
+ "one_liner": {
+  "zh": "连续多轮、公开数据的前瞻蛋白设计评测；主办方为商业服务商，非可刷分榜单。",
+  "en": "Multi-round prospective protein design evaluation with public data; run by a commercial service provider, not a board to optimise against."
+ },
+ "first_release": {
+  "date": "2024-07-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "主办方公告首轮竞赛的帖子；日由帖子标题推得，仅月份有据",
+   "en": "Organiser post announcing the first competition round; the day was inferred from a post title, only the month is supported"
+  },
+  "event_kind": "challenge-open",
+  "timestamp_utc": null,
+  "source_url": "https://adaptyvbio.substack.com/archive",
+  "verification": "unverified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-04",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "BenchBB 社区论文 bioRxiv v1",
+    "en": "BenchBB community paper, bioRxiv v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.17.648362v1",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": {
+   "date": "2024-07",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "首轮竞赛公告（仅月份）",
+    "en": "First competition round announced (month only)"
+   },
+   "event_kind": "challenge-open",
+   "timestamp_utc": null,
+   "source_url": "https://adaptyvbio.substack.com/archive",
+   "verification": "partial",
+   "note": null
+  },
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-10-26",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "组织方竞赛页：2026 年联合赛最后一期窗口开启",
+   "en": "Organiser competition page: final challenge window of the 2026 joint competition opened"
+  },
+  "event_kind": "new-round",
+  "timestamp_utc": null,
+  "source_url": "https://proteinbase.com/competitions/anthropic-adaptyv-2026",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "2026 年联合赛第 5 期于 2026-10-26 开启；五期每周轮换，提交于 2026-11-09 前全部关闭。",
+   "en": "Challenge 5 of the 2026 joint competition opened on 2026-10-26; five weekly challenges all closed to submissions by 2026-11-09."
+  }
+ },
+ "next_expected": {
+  "date": "2027-01",
+  "precision": "month",
+  "year_hint": null,
+  "basis": {
+   "zh": "组织方日程：实测数据于 2027 年 1 月初公开（日程注明可能变动）",
+   "en": "Organiser schedule: lab data to be published in early January 2027 (schedule marked subject to change)"
+  },
+  "event_kind": "results-published",
+  "timestamp_utc": null,
+  "source_url": "https://proteinbase.com/competitions/anthropic-adaptyv-2026",
+  "verification": "partial",
+  "note": {
+   "zh": "同页另有 2026-12-07 完成实测的说法；站上旧记的 2026-12-15 无对应",
+   "en": "The same page also states testing completes 2026-12-07; the site's earlier 2026-12-15 has no counterpart"
+  }
+ },
+ "next_expected_null_reason": null,
+ "status": "active",
+ "status_note": {
+  "zh": "活跃：每季度新赛题；2026 联合赛结果待公布",
+  "en": "Active with a new round each quarter; results of the 2026 joint competition pending"
+ },
+ "scale": {
+  "summary": {
+   "zh": "首轮 1,857 份提交、约 600 条实测；2025 轮实测 1,196 条；2026 联合赛 1,320 条、16 个靶点；BenchBB 7 个靶点。",
+   "en": "Round 1: 1,857 submissions, about 600 tested; 2025 round: 1,196 tested; 2026 joint run: 1,320 sequences across 16 targets; BenchBB: 7 targets."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "首轮提交 / 实测",
+     "en": "Round 1 submissions / tested"
+    },
+    "value": "1,857 / ~600",
+    "unit": null,
+    "version": "Round 1"
+   },
+   {
+    "label": {
+     "zh": "2025 轮实测序列",
+     "en": "2025 round sequences tested"
+    },
+    "value": "1,196",
+    "unit": "sequences",
+    "version": "2025 round"
+   },
+   {
+    "label": {
+     "zh": "2026 联合赛序列 / 靶点",
+     "en": "2026 joint run sequences / targets"
+    },
+    "value": "1,320 / 16",
+    "unit": null,
+    "version": "2026 joint"
+   },
+   {
+    "label": {
+     "zh": "BenchBB 靶点",
+     "en": "BenchBB targets"
+    },
+    "value": "7",
+    "unit": "targets",
+    "version": "BenchBB"
+   }
+  ]
+ },
+ "wetlab_refresh": "new",
+ "wetlab_note": {
+  "zh": "每季度一轮，每轮约 300–1,200 条序列，由主办方自动化实验室实测。",
+  "en": "One round per quarter, about 300-1,200 sequences per round, measured in the organiser automated lab."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "所提交的设计序列能否表达并与指定靶点结合。",
+   "en": "Whether submitted designed sequences express and bind the stated target."
+  },
+  "truth": {
+   "zh": "主办方实验室按统一流程得到的结合测定结果，含实测负样本。",
+   "en": "Binding measurements from the organiser lab under one protocol, including measured negatives."
+  },
+  "metric_primary": {
+   "zh": "结合命中率",
+   "en": "Binding hit rate"
+  },
+  "metric_secondary": [
+   {
+    "zh": "亲和力排序",
+    "en": "Affinity ranking"
+   },
+   {
+    "zh": "表达率",
+    "en": "Expression rate"
+   }
+  ],
+  "version_traps": {
+   "zh": "各轮靶点、命中阈值与分母口径不一；实测集非随机抽样，由计算指标预筛后选出。",
+   "en": "Targets, hit thresholds and denominators differ by round; tested sets are not random samples but pre-screened by computational metrics."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "no-ranking",
+  "metric": {
+   "zh": "结合命中率与亲和力排序，另报表达率",
+   "en": "Binding hit rate and affinity ranking, plus expression rate"
+  },
+  "eval_set": "Anthropic x Adaptyv 2026 competition, Challenges 1-5 (EGFR, TNF-a, GLP1R, TfR1, KRAS G12D pMHC)",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "读取日（当前轮无榜单）",
+    "en": "Retrieval date (the current round publishes no board)"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://proteinbase.com/competitions/anthropic-adaptyv-2026",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://proteinbase.com/competitions/anthropic-adaptyv-2026",
+  "entries": [],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "当前轮尚无结果，组织方页面不给名次或分数。",
+   "en": "The current round has no results and the organiser page shows no ranks or scores."
+  },
+  "caveat": {
+   "zh": "当前轮无结果：五期均已停止提交，组织方页面无榜单、名次或分数，实测数据按日程于 2027 年初公开；往轮结果分散在主办方博文中，口径不一。",
+   "en": "The current round has no results: all five challenges are closed, the organiser page shows no board, ranks or scores, and data are scheduled for early 2027; past results sit in organiser posts with differing definitions."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-bindcraft",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://adaptyvbio.substack.com/p/protein-design-competition-results",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "开发方本人参赛；早期一轮进入前十的说法来自主办方博文（二手）",
+    "en": "The developers took part; an early-round top-10 placement comes from an organiser post (second-hand)"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-mosaic",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://proteinbase.com/collections/nipah-binder-competition-results",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "参加 2025 轮从头设计赛道，结果页在组织方站点；命中率为自报",
+    "en": "Entrant in the 2025 de novo track with results on the organiser site; hit rates are self-reported"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-proteina-complexa",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "审阅中补入的遗漏候选，已确认。",
+    "en": "Added by R7/fc_zero as a missing candidate and confirmed in the review."
+   },
+   "resolution": {
+    "zh": "项目页称参赛并链到组织方竞赛页，但组织方页面未出现该模型名；按口径属组织方未确认的自报参赛，不升级为官方参赛。",
+    "en": "The project page states participation and links the organiser's competition page, but the organiser page does not name the model, so this is self-reported participation that the organiser has not confirmed - which the schema routes to self-reported-modified-protocol, not official-participation. Established, so this model also leaves the zero-pairing list."
+   }
+  },
+  {
+   "model_id": "model-claude-protein-design",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "主办方在 16 个往轮靶点上做的匿名外部测试，非公开赛",
+    "en": "Organizer-run anonymous external test on 16 prior-competition targets; not a public competition"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 4,
+  "by_relation": {
+   "official-participation": 2,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 1,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 1,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "无法静态跑：没有可复用的训练与测试切分，只能取 BenchBB 靶点送主办方实测或参加下一轮。报告须同时写明命中阈值、分母、表达率与靶点，并配正交验证；单轮命中率不能用于方法排名，也不能推及功能、特异性或可开发性。",
+  "en": "It cannot be run statically: there is no reusable train/test split, so designs must be sent for measurement or entered in the next round. Report hit threshold, denominator, expression rate and target, add orthogonal validation; a single round cannot rank methods or speak to function, specificity or developability."
+ },
+ "pairs_with": [
+  "bench-36-aintibody",
+  "bench-35-flab",
+  "bench-34-abbibench"
+ ],
+ "caveats": [
+  {
+   "zh": "每轮一个靶点、几百个设计；主办方为商业服务商；计算代理指标与实测结合仅弱相关；各轮不可比。",
+   "en": "One target and a few hundred designs per round; the organiser is a commercial service provider; computational proxies correlate only weakly with measured binding; rounds are not comparable."
+  },
+  {
+   "zh": "实测集经计算指标预筛后选出，相关性在截断范围内计算，会低估真实相关。",
+   "en": "Tested sets are pre-screened by computational metrics, so correlations are computed on a truncated range and understate the true value."
+  },
+  {
+   "zh": "已有抗体改造与从头设计混在同一轮，两者难度不同；前者是很强的基线。",
+   "en": "Rounds mix redesign of known antibodies with de novo design; these differ in difficulty and the former is a strong baseline."
+  },
+  {
+   "zh": "复现须付费上机，无独立实验室复测；主办方存在商业利益。",
+   "en": "Replication requires paying for measurement, there is no independent lab replication, and the organiser has a commercial interest."
+  },
+  {
+   "zh": "BenchBB 无统一评分协议，榜单提交数未公开。",
+   "en": "BenchBB has no common scoring protocol and its board does not publish submission counts."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://proteinbase.com/competitions/anthropic-adaptyv-2026",
+   "title": {
+    "zh": "2026 联合赛组织方页面",
+    "en": "Organiser page for the 2026 joint competition"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://adaptyvbio.substack.com/p/protein-design-competition-results",
+   "title": {
+    "zh": "第 2 轮结果（主办方博文）",
+    "en": "Round 2 results (organiser post)"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://adaptyvbio.substack.com/p/introducing-benchbb-and-the-community",
+   "title": {
+    "zh": "BenchBB 与社区介绍（主办方博文）",
+    "en": "BenchBB and community introduction (organiser post)"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.04.17.648362v1",
+   "title": {
+    "zh": "BenchBB 社区论文（bioRxiv）",
+    "en": "BenchBB community paper (bioRxiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2025.08.14.670059",
+   "title": {
+    "zh": "代理指标元分析（bioRxiv 2025）",
+    "en": "Meta-analysis of computational proxies (bioRxiv 2025)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://adaptyvbio.substack.com/archive",
+   "title": {
+    "zh": "主办方博文存档",
+    "en": "Organiser post archive"
+   },
+   "kind": "company-blog",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "members",
+   "was": "[{\"name\": \"EGFR round 1\", \"first_release\": \"2024-07-18\", \"basis\": \"announcement post\"}, {\"name\": \"EGFR round 2\", \"first_release\": \"2024-10\", \"basis\": \"launched Oct 2024, results Dec 2024\"}, {\"name\": \"Anthropic x Adaptyv 2026\", \"first_release\": \"2026-09-28\", \"basis\": \"Proteinbase competition page\"}]",
+   "now": "[{\"name\": \"Binder design competition round 1 (EGFR)\", \"first_release\": \"2024-07\", \"basis\": \"announced July 2024; exact day inferred from a post title only, flagged\"}, {\"name\": \"Round 2 (EGFR)\", \"first_release\": \"2024-11\", \"basis\": \"existing note, day not re-verified\"}, {\"name\": \"BenchBB / community paper\", \"first_release\": \"2025-04\", \"basis\": \"bioRxiv 2025.04.17.648362\"}, {\"name\": \"Nipah protein design competition\", \"first_release\": \"2025-10-21\", \"basis\": \"announced 2025-10-21; submissions open 2025-11-01; leaderboard 2025-11-19; results 2026-01-05\"}, {\"name\": \"Anthropic x Adaptyv 2026\", \"first_release\": \"2026-10-26\", \"basis\": \"challenge 5 window opened 2026-10-26 (organiser page)\"}]",
+   "reason": {
+    "zh": "家族成员漏列 2025 年一轮与 BenchBB。",
+    "en": "Family omitted the 2025 Nipah round and BenchBB (R5 high)."
+   },
+   "source_url": "https://adaptyvbio.substack.com/archive",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_note",
+   "was": "about $149 per sequence",
+   "now": "not stated by the operator; the figure appears only in secondary sources and no pricing page was located",
+   "reason": {
+    "zh": "单序列报价只见二手来源，主办方页面无法核实，删除。",
+    "en": "The per-sequence price appears only in secondary sources and could not be verified on operator pages, so it is removed."
+   },
+   "source_url": "https://adaptyvbio.substack.com/p/introducing-benchbb-and-the-community",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "next_expected",
+   "was": "results published 2026-12-15",
+   "now": "organiser schedule: testing by 2026-12-07, data published early January 2027 (subject to change)",
+   "reason": {
+    "zh": "组织方页面给出的日程与站上旧记不符。",
+    "en": "The organiser page schedule does not match the earlier site note."
+   },
+   "source_url": "https://proteinbase.com/competitions/anthropic-adaptyv-2026",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported.model-proteina-complexa",
+   "was": "not listed (zero-pairing list)",
+   "now": "self-reported-modified-protocol",
+   "reason": {
+    "zh": "项目页自报参赛而组织方页面未确认，归为自报。",
+    "en": "Participation is self-reported on the project page and not confirmed by the organiser, so it is recorded as self-reported."
+   },
+   "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "family.members[0]",
+  "family.members[1]",
+  "next_expected",
+  "models_reported[0]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-28-adaptyv/",
+  "en": "/bio/benchmark/benchmarks/adaptyv/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "id": "model-ribospan",
+ "kind": "model",
+ "short_slug": "ribospan",
+ "names": {
+  "display": {
+   "zh": "RIBOSPAN",
+   "en": "RIBOSPAN"
+  },
+  "full": null,
+  "aliases": [
+   "RIBOSPAN",
+   "RIBOSPAN-FM"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型，四个检查点为同一记录内的配置轴",
+  "en": "A single model whose four checkpoints are configuration axes inside one record"
+ },
+ "domain": "genomics-rna",
+ "domains_secondary": [
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "16.1 亿参数双向 RNA 基础模型，原生上下文 10,240 nt、单核苷酸分词，可一次处理完整转录本",
+  "en": "1.61B-parameter bidirectional RNA foundation model with a native 10,240-nt context and single-nucleotide tokens, able to take a full transcript at once"
+ },
+ "org": {
+  "names": [
+   "Shanghai Innovation Institute",
+   "CAS Center for Excellence in Molecular Cell Science",
+   "Shanghai Jiao Tong University",
+   "University of Chinese Academy of Sciences"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "RNA 基础模型（表征）",
+  "en": "RNA foundation model (representation)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "non-commercial",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "代码公开；权重为开发方自订的非商用研究许可，一个检查点需申请访问，另一个仍标注待发布",
+   "en": "Code is public; weights carry the developer's own non-commercial research licence, with one checkpoint gated and another still marked as coming"
+  }
+ },
+ "first_release": {
+  "date": "2026-08-24",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v1",
+   "en": "Preprint v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2608.22849",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-08-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2608.22849",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2026-08-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2608.22849",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-08-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "代码仓库公开",
+    "en": "Public code repository"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/GAIR-NLP/RIBOSPAN-FM",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2026-09-01",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "模型托管站合集更新：短上下文检查点公开，一个长上下文检查点需申请，另一个标注待发布",
+    "en": "Model hub collection updated: short-context checkpoints public, one long-context checkpoint gated and another marked as coming"
+   },
+   "event_kind": "weights-release",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/SII-GAIR-NLP/RIBOSPAN-FM",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-11-30",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v4",
+   "en": "Preprint v4"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2608.22849",
+  "verification": "verified",
+  "description": {
+   "zh": "预印本修订至 v4（v1 2026-08-24、v2 2026-08-28、v3 2026-11-24、v4 2026-11-30）；模型库中 1K-15 与 1K-40 权重公开，10K-15 需申请访问，10K-40 仍标注即将发布，许可限非商业研究。",
+   "en": "The preprint was revised to v4 (v1 2026-08-24, v2 2026-08-28, v3 2026-11-24, v4 2026-11-30); on the model hub the 1K-15 and 1K-40 checkpoints are public, 10K-15 requires an access request and 10K-40 is still marked as coming soon, under a non-commercial research licence."
+  },
+  "note": {
+   "zh": "原记最近更新为 2026-09-01 模型库合集更新，已改为更晚的预印本修订",
+   "en": "The latest update was recorded as the 2026-09-01 model-hub collection update; corrected to the later preprint revision"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有预印本与权重发布",
+  "en": "Preprint and weights released within 12 months"
+ },
+ "what_it_does": {
+  "zh": "针对全长 mRNA 常超出既有 RNA 模型上下文的问题，用稠密双向注意力、单核苷酸分词与注意力隔离的序列打包，在原生 10,240 nt 上下文中预训练，一次处理完整转录本；同一骨干上另有离散扩散的 mRNA 生成方向，站内未收录其评测。对照为若干同类编码器模型，另以 [[m:model-evo-2|Evo 2]] 的大参数版本作解码器侧参照。",
+  "en": "Addresses full-length mRNA exceeding existing RNA models' context using dense bidirectional attention, single-nucleotide tokens and attention-isolated sequence packing, pretraining at a native 10,240-nt context so a whole transcript fits at once; the same backbone also carries a discrete-diffusion mRNA generation line whose evaluation is not covered on this site. Comparators are several encoder models of the same class, with a large version of [[m:model-evo-2|Evo 2]] as a decoder-side reference."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "去重后 6,760 万条 RNA 序列、857 亿个核苷酸 token，来自三个公开序列与基因组注释资源的指定版本",
+    "en": "67.6 million deduplicated RNA sequences and 85.7 billion nucleotide tokens from specified versions of three public sequence and genome-annotation resources"
+   },
+   "source_url": "https://huggingface.co/SII-GAIR-NLP/RIBOSPAN-FM"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2608.22849"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2608.22849"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "下游评测用已有实验数据集，未做新实验",
+    "en": "Downstream evaluation uses existing experimental datasets; no new experiments"
+   },
+   "source_url": "https://arxiv.org/abs/2608.22849"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-39-rnagym",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/pdf/2608.22849",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "零样本突变适应度，按该评测的类别平均口径自报四个检查点；对照中的解码器模型数值引自该评测的官方报告，不是作者重跑",
+    "en": "Zero-shot mutational fitness, self-reported for all four checkpoints under that evaluation's per-class averaging; the decoder comparator's values are taken from the evaluation's own report rather than re-run"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "全转录本线性探测评测",
+    "en": "Whole-transcript linear-probing benchmark"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "在一个不在站内 44 项之内的 mRNA 评测上作者自报六类任务结果，对照为同类编码器模型",
+    "en": "Self-reported results on six task classes of an mRNA benchmark not among this site's 44, against encoder models of the same class"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "长上下文重构与表征自测",
+    "en": "Own long-context reconstruction and representation tests"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "长上下文重构与冻结表征下的 RNA 类型区分，由作者自设",
+    "en": "Long-context reconstruction and RNA-class separation under frozen representations, defined by the authors"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在同类编码器模型中表征最强，并能在原生长上下文中一次处理完整转录本。",
+  "en": "Developers report the strongest representations among encoder models of its class and the ability to process a whole transcript at once in a native long context."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方复现；评测结果均为作者自报",
+  "en": "No third-party reproduction was found; all evaluation results are self-reported"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "主导方是上海创智学院（2024-09 成立，教育部与上海市部市合作的新型学院，不是公司），署名团队为其生成式人工智能研究实验室（GAIR）；合作单位为中国科学院分子细胞科学卓越创新中心、上海交通大学与中国科学院大学。",
+   "en": "The lead is the Shanghai Innovation Institute, a new-type institute founded in 2024-09 under a partnership between the Ministry of Education and the Shanghai government (not a company); the listed team is its Generative Artificial Intelligence Research Lab (GAIR). Co-affiliations are the CAS Center for Excellence in Molecular Cell Science, Shanghai Jiao Tong University and the University of Chinese Academy of Sciences."
+  },
+  "funding": {
+   "zh": "未发现单独的经费披露，出资方与规模未公开。",
+   "en": "No separate funding disclosure was found; backers and scale are not public."
+  },
+  "products_partnerships": {
+   "zh": "本模型是上海创智学院 GAIR 团队（Hugging Face 组织 SII-GAIR-NLP）进入 RNA 方向的作品；1K-15 与 1K-40 权重公开，10K-15 需申请，许可限非商业研究；无药企合作披露。",
+   "en": "The model is the RNA entry of the GAIR team at the Shanghai Innovation Institute (Hugging Face organisation SII-GAIR-NLP); the 1K-15 and 1K-40 checkpoints are public, 10K-15 requires an access request, and the licence is non-commercial research only. No pharmaceutical partnership is disclosed."
+  },
+  "related_models": [
+   "model-evo-2",
+   "model-rna-structure-models"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "它的领先限定在同类编码器架构内，解码器侧的参照模型在同一评测上更高。",
+   "en": "Its lead is confined to encoder models of its own class; the decoder-side reference scores higher on the same evaluation."
+  },
+  {
+   "zh": "短上下文检查点在部分任务上反而更好，长上下文的优势集中在需要整条转录本的任务。",
+   "en": "Short-context checkpoints do better on some tasks, with the long-context advantage concentrated where a whole transcript is needed."
+  },
+  {
+   "zh": "结果全部自报，检查点选择与评测协议由作者确定，尚无第三方复现。",
+   "en": "All results are self-reported with checkpoint choice and protocol set by the authors, and no third party has reproduced them."
+  },
+  {
+   "zh": "非商用许可与受限检查点限制了外部使用与复核。",
+   "en": "A non-commercial licence and gated checkpoints limit external use and checking."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "对照中的解码器模型数值引自该评测的官方报告，不是在同一环境下重跑。",
+   "en": "The decoder comparator's values come from the evaluation's own report, not a re-run in the same environment."
+  },
+  {
+   "zh": "一个长上下文检查点截至核查日仍未发布，论文中它的结果无法复现。",
+   "en": "One long-context checkpoint was still unreleased at the check date, so its reported results cannot be reproduced."
+  },
+  {
+   "zh": "另一项全转录本评测不在站内 44 项之内，数值不可与站内条目并列。",
+   "en": "The other whole-transcript benchmark is not among this site's 44, so its values cannot be listed beside entries here."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2608.22849",
+   "title": {
+    "zh": "预印本",
+    "en": "Preprint"
+   },
+   "kind": "preprint",
+   "date": "2026-08-24"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2608.22849",
+   "title": {
+    "zh": "预印本全文 PDF",
+    "en": "Preprint full text PDF"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/SII-GAIR-NLP/RIBOSPAN-FM",
+   "title": {
+    "zh": "模型托管站合集",
+    "en": "Model hub collection"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://github.com/GAIR-NLP/RIBOSPAN-FM",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://arxiv.org/abs/2608.22849",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "release_milestones.weights_release",
+  "open_status.weights_license",
+  "open_status.code_license"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-ribospan/",
+  "en": "/bio/benchmark/models/ribospan/"
+ },
+ "names_full_null_reason": {
+  "zh": "名称为模型名，论文未给展开全名",
+  "en": "The name is a model name; the paper gives no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

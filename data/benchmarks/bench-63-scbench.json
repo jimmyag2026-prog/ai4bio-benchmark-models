@@ -1,0 +1,557 @@
+{
+ "id": "bench-63-scbench",
+ "kind": "benchmark",
+ "nn": "63",
+ "short_slug": "scbench",
+ "names": {
+  "display": {
+   "zh": "scBench",
+   "en": "scBench"
+  },
+  "full": {
+   "zh": "单细胞 RNA-seq 分析 agent 评测（scBench）",
+   "en": "scBench: Evaluating AI Agents on Single-Cell RNA-seq Analysis"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "scBench",
+   "SingleCellBench",
+   "scBench V1"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "论文版（394 题）与现行 V1（195 题）是同一基准的两个版本，按版本记录，不作家族。",
+  "en": "The paper version (394 problems) and current V1 (195) are versions of one benchmark, not family members."
+ },
+ "domain": "single-cell",
+ "domains_secondary": [
+  "text-agents"
+ ],
+ "inclusion": "added-2026-11",
+ "type": "E",
+ "type_note": {
+  "zh": "可执行数据分析环境加确定性判分器",
+  "en": "Executable data-analysis environment with deterministic graders"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "真值按既定参数重跑已发表流程得到",
+   "en": "Truth recomputed from published analyses"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "LatchBio"
+  ],
+  "org_type": "platform-company"
+ },
+ "one_liner": {
+  "zh": "给 agent 真实单细胞测序数据快照，用确定性判分器检验每一步分析结果",
+  "en": "Agents analyse real single-cell RNA-seq data snapshots; deterministic graders check each analysis step."
+ },
+ "first_release": {
+  "date": "2026-02-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "论文预印本 arXiv 2602.09063 v1；仓库创建日更早，但创建不等于公开发布。",
+   "en": "Preprint arXiv 2602.09063 v1; the repository was created earlier, but creation is not a public release."
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": "2026-02-09T03:20:31Z",
+  "source_url": "https://arxiv.org/abs/2602.09063",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2026-02-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "论文预印本 arXiv 2602.09063 v1",
+    "en": "Preprint arXiv 2602.09063 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": "2026-02-09T03:20:31Z",
+   "source_url": "https://arxiv.org/abs/2602.09063",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-11-17",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官方榜单页标注的数据更新日",
+   "en": "Data-updated date on the official board page"
+  },
+  "event_kind": "leaderboard-entry",
+  "timestamp_utc": null,
+  "source_url": "https://benchmarks.bio/benchmarks/scbench/",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "现行 V1 榜单数据更新，共 42 个模型加外壳配置；官方仓库 2026-11-16 起改为指向该榜单。",
+   "en": "The current V1 board was updated to 42 model-and-harness configurations; since 2026-11-16 the official repository points to it."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "组织方未公告新一版或新一轮评测。",
+  "en": "The organisers have not announced a new version or round."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "活跃；现行 V1 榜单在 2026-11 仍在更新",
+  "en": "Active; the current V1 board was updated in November 2026"
+ },
+ "scale": {
+  "summary": {
+   "zh": "现行 V1：195 题、6 个测序平台、6 类任务；论文版 394 题、7 类任务，两版分数不可混用。",
+   "en": "Current V1: 195 problems, 6 platforms, 6 task categories. The paper version had 394 problems and 7 categories; scores do not mix."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "题目数",
+     "en": "Problems"
+    },
+    "value": "195",
+    "unit": null,
+    "version": "V1 (current)"
+   },
+   {
+    "label": {
+     "zh": "测序平台",
+     "en": "Sequencing platforms"
+    },
+    "value": "6",
+    "unit": null,
+    "version": "V1 (current)"
+   },
+   {
+    "label": {
+     "zh": "任务类别",
+     "en": "Task categories"
+    },
+    "value": "6",
+    "unit": null,
+    "version": "V1 (current)"
+   },
+   {
+    "label": {
+     "zh": "榜单配置数",
+     "en": "Ranked configurations"
+    },
+    "value": "42",
+    "unit": null,
+    "version": "V1 board, 2026-11-17"
+   },
+   {
+    "label": {
+     "zh": "公开示例题",
+     "en": "Public example problems"
+    },
+    "value": "6",
+    "unit": null,
+    "version": "V1 (current)"
+   },
+   {
+    "label": {
+     "zh": "题目数",
+     "en": "Problems"
+    },
+    "value": "394",
+    "unit": null,
+    "version": "paper (arXiv v1)"
+   },
+   {
+    "label": {
+     "zh": "任务类别",
+     "en": "Task categories"
+    },
+    "value": "7",
+    "unit": null,
+    "version": "paper (arXiv v1)"
+   },
+   {
+    "label": {
+     "zh": "被测模型",
+     "en": "Models evaluated"
+    },
+    "value": "8",
+    "unit": null,
+    "version": "paper (arXiv v1)"
+   },
+   {
+    "label": {
+     "zh": "公开示例题",
+     "en": "Public example problems"
+    },
+    "value": "30",
+    "unit": null,
+    "version": "paper (arXiv v1)"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "无实验；真值由已发表数据集按既定参数重算，不新增实验数据。",
+  "en": "No experiments; truth is recomputed from published datasets, with no new experimental data."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "agent 在真实单细胞数据快照上写代码，完成质控、归一化、降维、聚类、细胞注释或差异表达中的一步，并输出结构化结果。",
+   "en": "On a real single-cell data snapshot, the agent writes code for one step (QC, normalisation, reduction, clustering, cell typing or differential expression) and returns structured output."
+  },
+  "truth": {
+   "zh": "按作者参数从原始数据重跑已发表流程得到的数值或标签，附容差。",
+   "en": "Values or labels from re-running published analyses with the authors' parameters, with tolerances."
+  },
+  "metric_primary": {
+   "zh": "通过率（确定性判分）",
+   "en": "Pass rate, deterministic grading"
+  },
+  "metric_secondary": [
+   {
+    "zh": "按平台与任务类别的分项通过率",
+    "en": "Pass rate by platform and task category"
+   },
+   {
+    "zh": "论文版：3 次重复均值与 95% 置信区间",
+    "en": "Paper version: mean of 3 runs with 95% CI"
+   }
+  ],
+  "version_traps": {
+   "zh": "须写明论文版（394 题、3 次重复、统一外壳）还是现行 V1（195 题、模型加外壳配置）；两版不可比，LSVP 变体须单列。",
+   "en": "State paper version (394 problems, 3 runs, one harness) or current V1 (195, model plus harness). They do not compare; list LSVP variants separately."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "通过率（现行 V1，模型加外壳配置，确定性判分）",
+   "en": "Pass rate on current V1, per model-and-harness configuration, deterministic grading"
+  },
+  "eval_set": "scBench V1 (195 evaluations), benchmarks.bio board",
+  "snapshot_date": {
+   "date": "2026-11-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单页标注的数据更新日",
+    "en": "Data-updated date stated on the board page"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://benchmarks.bio/benchmarks/scbench/",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://benchmarks.bio/benchmarks/scbench/",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "GPT-6 Astra (Pi harness)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "63.9%",
+    "score_unit": null,
+    "metric": {
+     "zh": "通过率（现行 V1，模型加外壳配置，确定性判分）",
+     "en": "Pass rate on current V1, per model-and-harness configuration, deterministic grading"
+    },
+    "eval_set": "scBench V1 (195 evaluations), benchmarks.bio board",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11-17",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据更新日（榜单不给逐条日期）",
+      "en": "Board data-updated date (the board gives no per-entry dates)"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://benchmarks.bio/benchmarks/scbench/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://benchmarks.bio/benchmarks/scbench/",
+    "note": {
+     "zh": "榜单第一名",
+     "en": "Board top entry"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "GPT-6.1 Sol (Codex harness)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "63.6%",
+    "score_unit": null,
+    "metric": {
+     "zh": "通过率（现行 V1，模型加外壳配置，确定性判分）",
+     "en": "Pass rate on current V1, per model-and-harness configuration, deterministic grading"
+    },
+    "eval_set": "scBench V1 (195 evaluations), benchmarks.bio board",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11-17",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据更新日（榜单不给逐条日期）",
+      "en": "Board data-updated date (the board gives no per-entry dates)"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://benchmarks.bio/benchmarks/scbench/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://benchmarks.bio/benchmarks/scbench/",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 3,
+    "model_label": "GPT-6 Astra (Codex harness)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "63.4%",
+    "score_unit": null,
+    "metric": {
+     "zh": "通过率（现行 V1，模型加外壳配置，确定性判分）",
+     "en": "Pass rate on current V1, per model-and-harness configuration, deterministic grading"
+    },
+    "eval_set": "scBench V1 (195 evaluations), benchmarks.bio board",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11-17",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据更新日（榜单不给逐条日期）",
+      "en": "Board data-updated date (the board gives no per-entry dates)"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://benchmarks.bio/benchmarks/scbench/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://benchmarks.bio/benchmarks/scbench/",
+    "note": {
+     "zh": "同一模型换外壳只差 0.5 个百分点",
+     "en": "Same model with another harness, 0.5 points lower"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 5,
+    "model_label": "Claude Opus 5.5 (Pi harness, LSVP)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "61.9%",
+    "score_unit": null,
+    "metric": {
+     "zh": "通过率（现行 V1，模型加外壳配置，确定性判分）",
+     "en": "Pass rate on current V1, per model-and-harness configuration, deterministic grading"
+    },
+    "eval_set": "scBench V1 (195 evaluations), benchmarks.bio board",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11-17",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据更新日（榜单不给逐条日期）",
+      "en": "Board data-updated date (the board gives no per-entry dates)"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://benchmarks.bio/benchmarks/scbench/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://benchmarks.bio/benchmarks/scbench/",
+    "note": {
+     "zh": "LSVP 为免安全过滤的评测变体；同模型标准运行为 55.4%（Pi）",
+     "en": "LSVP is a safety-filter-exempt variant; the same model's standard run scores 55.4% (Pi)"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Claude Opus 4.6 (mini-SWE-agent)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "52.8% (95% CI 48.3–57.2)",
+    "score_unit": null,
+    "metric": {
+     "zh": "通过率（论文版，3 次重复均值）",
+     "en": "Pass rate, paper version, mean of 3 runs"
+    },
+    "eval_set": "scBench paper version (394 evaluations, 3 replicates)",
+    "source_type": "third",
+    "date": {
+     "date": "2026-02-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "论文预印本 v1 日期",
+      "en": "Preprint v1 date"
+     },
+     "event_kind": "results-published",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2602.09063",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2602.09063v1",
+    "note": {
+     "zh": "论文版第一，由基准开发方运行；题集不同，不与 V1 同列比较",
+     "en": "Top of the paper version, run by the benchmark developer; different problem set, not ranked against V1"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "前 10 名在 59.8%–63.9% 之间，分差接近 195 题的抽样误差；外壳与安全过滤变体会改变名次。分数只对 V1 有效。",
+   "en": "The top ten span 59.8–63.9%, close to sampling error on 195 problems; harness and safety-filter variants shift ranks. Scores apply to V1 only."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-frontier-llms",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://benchmarks.bio/benchmarks/scbench/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "现行 V1 官方榜单的配置多为前沿通用大模型加外壳；按模型集合计一格",
+    "en": "Most configurations on the current V1 board are frontier general LLMs with a harness; counted as one family cell"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "用官方仓库的判分器与示例题熟悉格式；完整题集不公开，成绩以官方榜单为准。报告须写明版本（V1 或论文版）、模型与外壳、是否为 LSVP 变体、重复次数，并按平台与任务类别分项。不需自补湿实验。可搭配 [[b:bench-09-scib|scIB]] 与 [[b:bench-29-bixbench|BixBench]]。",
+  "en": "Use the graders and examples in the official repository to learn the format; the full set is withheld, so compare via the official board. Report the version (V1 or paper), model and harness, any LSVP variant, the number of runs, and per-platform and per-category results. No wet lab needed. Pair with [[b:bench-09-scib|scIB]] and [[b:bench-29-bixbench|BixBench]]."
+ },
+ "pairs_with": [
+  "bench-09-scib",
+  "bench-29-bixbench",
+  "bench-42-biomysterybench",
+  "bench-24-vcc"
+ ],
+ "caveats": [
+  {
+   "zh": "现行 V1（195 题）与论文版（394 题）题集不同，分数不能混用，也不能连起来看进步。",
+   "en": "Current V1 (195 problems) and the paper version (394) differ, so scores must not be mixed or read as a trend."
+  },
+  {
+   "zh": "头部配置相差 1–3 个百分点，落在 195 题的抽样误差内（通过率约 0.6 时标准误约 3.5 个百分点）。",
+   "en": "Top configurations differ by 1–3 points, within sampling error on 195 problems (about 3.5 points standard error near 60%)."
+  },
+  {
+   "zh": "外壳与安全过滤变体影响明显：同一模型的 LSVP 变体比标准运行高约 5–6 个百分点；论文中冷门平台准确率可低 40 个百分点以上。",
+   "en": "Harness and safety-filter variants matter: one model's LSVP run beats its standard run by 5–6 points; in the paper, less-documented platforms dropped over 40 points."
+  },
+  {
+   "zh": "每题是一步分析的快照，含选择题，不覆盖长流程中的误差累积。",
+   "en": "Each problem is a single-step snapshot, some are multiple choice, and error accumulation over long workflows is not tested."
+  },
+  {
+   "zh": "完整题集不公开，只能经官方榜单比较；榜单页未说明运营方与基准开发方的关系。",
+   "en": "The full set is withheld, so comparison runs through the official board; the board page does not state its operator's relation to the developer."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2602.09063",
+   "title": {
+    "zh": "原论文",
+    "en": "Original paper"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/latchbio/scbench",
+   "title": {
+    "zh": "官方仓库（判分器、示例题与历史结果）",
+    "en": "Official repository (graders, examples, historical results)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://benchmarks.bio/benchmarks/scbench/",
+   "title": {
+    "zh": "现行 V1 官方榜单",
+    "en": "Official board for current V1"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-63-scbench/",
+  "en": "/bio/benchmark/benchmarks/scbench/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

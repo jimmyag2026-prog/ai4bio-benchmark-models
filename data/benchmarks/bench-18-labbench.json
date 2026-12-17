@@ -1,0 +1,773 @@
+{
+ "id": "bench-18-labbench",
+ "kind": "benchmark",
+ "nn": "18",
+ "short_slug": "labbench",
+ "names": {
+  "display": {
+   "zh": "LAB-Bench / LABBench2",
+   "en": "LAB-Bench / LABBench2"
+  },
+  "full": {
+   "zh": "语言智能体生物学基准",
+   "en": "Language Agent Biology Benchmark"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "LAB-Bench",
+   "LABBench2",
+   "LitQA2",
+   "LitQA3",
+   "FigQA",
+   "ProtocolQA",
+   "SeqQA",
+   "SeqQA2",
+   "CloningScenarios",
+   "CloningQA",
+   "DbQA",
+   "SuppQA",
+   "TableQA"
+  ],
+  "ambiguous_aliases": [
+   "LitQA"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "LAB-Bench",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-07-14",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "arXiv 2407.10362 v1",
+      "en": "arXiv 2407.10362 v1"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2407.10362",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "LABBench2",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-02-04",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "arXiv 2604.09554 v1（API 日期）",
+      "en": "arXiv 2604.09554 v1 (API date)"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2604.09554",
+     "verification": "partial",
+     "note": {
+      "zh": "编号前缀 2604 与 API 的 2 月日期不一致，未解决",
+      "en": "Identifier prefix 2604 conflicts with the February API date; unresolved"
+     }
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "家族条目：原版 LAB-Bench（多选）与 LABBench2（开放作答、可带工具）；两者题库与分数不可同列",
+   "en": "Family entry: original LAB-Bench (multiple choice) and LABBench2 (open answers, tools allowed); question sets and scores are not comparable."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "text-agents",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "E",
+ "type_note": {
+  "zh": "研究能力题库；LABBench2 带可执行验证器",
+  "en": "Research-skill question suites; LABBench2 adds executable verifiers"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L1",
+  "range": [
+   "L1",
+   "L2"
+  ],
+  "qualifier": {
+   "zh": "CloningScenarios 近 L2",
+   "en": "CloningScenarios near L2"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "FutureHouse",
+   "Edison Scientific"
+  ],
+  "org_type": "mixed"
+ },
+ "one_liner": {
+  "zh": "生物研究基础能力题库；原版多选已部分饱和，作者以 LABBench2 取代",
+  "en": "Biology research-skill benchmark for LLMs and agents; the multiple-choice original is partly saturated and superseded by LABBench2."
+ },
+ "first_release": {
+  "date": "2024-07-14",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "LAB-Bench arXiv v1（2407.10362）",
+   "en": "LAB-Bench arXiv v1 (2407.10362)"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2407.10362",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-07-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "LAB-Bench arXiv v1（2407.10362）",
+    "en": "LAB-Bench arXiv v1 (2407.10362)"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2407.10362",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-10-23",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "labbench2 仓库提交",
+   "en": "labbench2 repository commit"
+  },
+  "event_kind": "code-maintenance-only",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/EdisonScientific/labbench2/commits/main",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "labbench2 评测框架提交：按注释 CDS 文件给 seqqa2 基因评分；2026-10 有多次评分器与运行器修复",
+   "en": "labbench2 harness commit: grading seqqa2 genes from annotated CDS files; several grader and runner fixes in October 2026."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "组织方未公告下一版本或榜单更新时间。",
+  "en": "No next version or board update announced."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "LABBench2 有官方榜（更新于 2026-03-23）；原版部分子集已饱和",
+  "en": "LABBench2 has an official board (updated 2026-03-23); original subsets partly saturated"
+ },
+ "scale": {
+  "summary": {
+   "zh": "原版 2,457 题、30 个子任务；LABBench2 1,912 个任务、11 类，无多选",
+   "en": "Original: 2,457 questions, 30 subtasks; LABBench2: 1,912 tasks, 11 categories, no multiple choice."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "题目（论文 Table 1）",
+     "en": "Questions (paper Table 1)"
+    },
+    "value": "2,457",
+    "unit": null,
+    "version": "LAB-Bench"
+   },
+   {
+    "label": {
+     "zh": "子任务",
+     "en": "Subtasks"
+    },
+    "value": "30",
+    "unit": null,
+    "version": "LAB-Bench"
+   },
+   {
+    "label": {
+     "zh": "HF 公开行数（约 20% 私有留存）",
+     "en": "Public HF rows (about 20% held out)"
+    },
+    "value": "1,967",
+    "unit": null,
+    "version": "LAB-Bench"
+   },
+   {
+    "label": {
+     "zh": "任务（论文 Table 1；发布页写 1,892）",
+     "en": "Tasks (paper Table 1; release page says 1,892)"
+    },
+    "value": "1,912",
+    "unit": null,
+    "version": "LABBench2"
+   },
+   {
+    "label": {
+     "zh": "类别",
+     "en": "Categories"
+    },
+    "value": "11",
+    "unit": null,
+    "version": "LABBench2"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "无；题目由组织方内部编写，按版本修订",
+  "en": "None; questions written in-house and revised by version."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "LLM 与 agent 的生物研究能力：文献、数据库、图表、序列、克隆与实验协议排错",
+   "en": "Biology research skills of LLMs and agents: literature, databases, figures, sequences, cloning and protocol troubleshooting."
+  },
+  "truth": {
+   "zh": "专家编写答案，部分（ProtocolQA、SeqQA）程序构造；LABBench2 序列与克隆题用可执行验证器",
+   "en": "Expert-written answers, partly programmatic (ProtocolQA, SeqQA); LABBench2 sequence and cloning tasks use executable verifiers."
+  },
+  "metric_primary": {
+   "zh": "accuracy（LABBench2：验证器或专家评审）",
+   "en": "Accuracy (LABBench2: verifier or expert grading)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "precision（原版）",
+    "en": "Precision (original)"
+   },
+   {
+    "zh": "coverage（原版）",
+    "en": "Coverage (original)"
+   }
+  ],
+  "version_traps": {
+   "zh": "原版与 LABBench2 题库不同，不可同列；须写明版本、有无工具、是否内联上下文与榜单日期；厂商系统卡子项常为派生口径",
+   "en": "Original and LABBench2 differ and cannot share a table; state version, tool use, inline context and board date; vendor system-card subitems are often derived variants."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "LABBench2 总分（各子基准均值），设定 'Tools + high' 与 'Base'",
+   "en": "LABBench2 aggregate score (mean across sub-benchmarks), settings 'Tools + high' and 'Base'"
+  },
+  "eval_set": "LABBench2 (1,912 tasks, 11 categories)",
+  "snapshot_date": {
+   "date": "2026-03-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "gpt-5-2",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "0.609 (Tools + high); Base 0.345",
+    "score_unit": null,
+    "metric": {
+     "zh": "LABBench2 总分（各子基准均值），设定 'Tools + high' 与 'Base'",
+     "en": "LABBench2 aggregate score (mean across sub-benchmarks), settings 'Tools + high' and 'Base'"
+    },
+    "eval_set": "LABBench2 (1,912 tasks, 11 categories)",
+    "source_type": "board",
+    "date": {
+     "date": "2026-03-13",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+    "note": {
+     "zh": "总榜第一（Tools + high）；Base 设定第一为 gemini-3-pro-preview（0.404）",
+     "en": "Overall top-1 (Tools + high); Base top-1 is gemini-3-pro-preview (0.404)."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "gpt-5-2-pro",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "0.583 (Tools + high); Base 0.382",
+    "score_unit": null,
+    "metric": {
+     "zh": "LABBench2 总分（各子基准均值），设定 'Tools + high' 与 'Base'",
+     "en": "LABBench2 aggregate score (mean across sub-benchmarks), settings 'Tools + high' and 'Base'"
+    },
+    "eval_set": "LABBench2 (1,912 tasks, 11 categories)",
+    "source_type": "board",
+    "date": {
+     "date": "2026-03-13",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 3,
+    "model_label": "gemini-3-pro-preview",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "0.564 (Tools + high); Base 0.404",
+    "score_unit": null,
+    "metric": {
+     "zh": "LABBench2 总分（各子基准均值），设定 'Tools + high' 与 'Base'",
+     "en": "LABBench2 aggregate score (mean across sub-benchmarks), settings 'Tools + high' and 'Base'"
+    },
+    "eval_set": "LABBench2 (1,912 tasks, 11 categories)",
+    "source_type": "board",
+    "date": {
+     "date": "2026-03-13",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 4,
+    "model_label": "claude-opus-4-6",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "0.519 (Tools + high); Base 0.349",
+    "score_unit": null,
+    "metric": {
+     "zh": "LABBench2 总分（各子基准均值），设定 'Tools + high' 与 'Base'",
+     "en": "LABBench2 aggregate score (mean across sub-benchmarks), settings 'Tools + high' and 'Base'"
+    },
+    "eval_set": "LABBench2 (1,912 tasks, 11 categories)",
+    "source_type": "board",
+    "date": {
+     "date": "2026-03-23",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 5,
+    "model_label": "claude-opus-4-5",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "0.471 (Tools + high); Base 0.325",
+    "score_unit": null,
+    "metric": {
+     "zh": "LABBench2 总分（各子基准均值），设定 'Tools + high' 与 'Base'",
+     "en": "LABBench2 aggregate score (mean across sub-benchmarks), settings 'Tools + high' and 'Base'"
+    },
+    "eval_set": "LABBench2 (1,912 tasks, 11 categories)",
+    "source_type": "board",
+    "date": {
+     "date": "2026-03-23",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Biomni",
+    "model_id": "model-biomni",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "LABBench2 总分（各子基准均值），设定 'Tools + high' 与 'Base'",
+     "en": "LABBench2 aggregate score (mean across sub-benchmarks), settings 'Tools + high' and 'Base'"
+    },
+    "eval_set": "Original LAB-Bench DbQA/SeqQA subsets (not LABBench2)",
+    "source_type": "self",
+    "date": {
+     "date": null,
+     "precision": null,
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": null,
+     "verification": "unverified",
+     "note": null
+    },
+    "url": null,
+    "note": {
+     "zh": "原版 LAB-Bench 子集，非 LABBench2；来自本站笔记（二手），未复核；与榜单不可比",
+     "en": "Original LAB-Bench subsets, not LABBench2; from site note (second-hand), not re-verified; not comparable to the board."
+    },
+    "second_hand": true,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "出处不全（缺 url 与日期），按诚实规则不显示该数字",
+     "en": "Incomplete provenance (missing url and date): the honesty rule forbids displaying this number."
+    }
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "榜单仅 5 个模型（页面标注发布 2026-02-05、更新 2026-03-23），无 [[m:model-gpt-rosalind|GPT-Rosalind]] 或 agent 系统；原版无榜单，厂商系统卡数字为自报子集",
+   "en": "Board lists only 5 models (released 2026-02-05, updated 2026-03-23), no [[m:model-gpt-rosalind|GPT-Rosalind]] or agent systems. The original has no board; vendor system-card numbers are self-reported subsets."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-frontier-llms",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://futurehouse.org/articles/lab-bench-measuring-capabilities-of-language-models-for-biology-research",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "LABBench2 官方榜条目；家族条目",
+    "en": "LABBench2 official board entries; family entry."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-biomni",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://doi.org/10.1101/2025.05.30.656746",
+   "evidence_site_page_only": false,
+   "confidence": "low",
+   "verification": "unverified",
+   "note": {
+    "zh": "原版 DbQA、SeqQA 子集，45 题开发集 / 315 题隐藏测试集，运行 3 次",
+    "en": "Original DbQA/SeqQA subsets with 45 dev / 315 hidden test questions and 3 runs."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-gpt-rosalind",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://openai.com/index/introducing-gpt-rosalind/",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "LABBench2 15 项中的 11 项，仅定性描述",
+    "en": "11 of 15 LABBench2 tasks, qualitative only."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-co-scientist",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://arxiv.org/abs/2502.18864",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出相关报告",
+    "en": "No report found in official materials"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-intern-s",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://github.com/InternLM/Intern-S1",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出相关报告",
+    "en": "No report found in official materials"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-quine",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出相关报告",
+    "en": "No report found in official materials"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-verid",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出相关报告",
+    "en": "No report found in official materials"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 3,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 2,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 4
+  }
+ },
+ "how_to_use": {
+  "zh": "跑仓库或 Hugging Face 数据即可，无需湿实验；原版需自写 agent 函数返回选项字母。优先使用 LABBench2，写明有无工具（检索、代码执行）、是否内联上下文与榜单日期；私有 20% 留存集无法自查污染。搭配 [[b:bench-29-bixbench|BixBench]] 与 [[b:bench-28-adaptyv|Adaptyv]] 等湿实验盲测。",
+  "en": "Run from the repository or Hugging Face data; no wet lab needed; the original needs an agent function returning the option letter. Prefer LABBench2 and state tool use (search, code execution), inline context and board date; the private 20% hold-out cannot be checked for contamination. Pair with [[b:bench-29-bixbench|BixBench]] and wet-lab blind tests such as [[b:bench-28-adaptyv|Adaptyv]]."
+ },
+ "pairs_with": [
+  "bench-29-bixbench",
+  "bench-28-adaptyv",
+  "bench-14-pubmedqa",
+  "bench-23-bioasq"
+ ],
+ "caveats": [
+  {
+   "zh": "多选题抬高了原版分数；小子集（41 题与 135 题）噪声大；公开的 80% 可能已被污染；无湿实验证据",
+   "en": "Multiple choice inflated original scores; small subsets (41 and 135 questions) are noisy; the public 80% may be contaminated; no wet-lab evidence."
+  },
+  {
+   "zh": "LABBench2 论文称各模型准确率较原版低 26–46 个百分点；原版分数不能代表开放作答能力",
+   "en": "The LABBench2 paper reports accuracy 26–46 points below the original; original scores do not represent open-answer ability."
+  },
+  {
+   "zh": "厂商系统卡的子项（如开放作答版 ProtocolQA）是派生口径，同一子项有多套复述数字，应以原文为准",
+   "en": "Vendor system-card subitems (e.g. open-ended ProtocolQA) are derived variants, and the same subitem circulates with several numbers; use the primary document."
+  },
+  {
+   "zh": "ProtocolQA 是纸面找错，不涉及实际实验执行",
+   "en": "ProtocolQA is paper-based error finding and involves no actual experiment."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2407.10362",
+   "title": {
+    "zh": "LAB-Bench 论文 arXiv 2407.10362",
+    "en": "LAB-Bench paper, arXiv 2407.10362"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2604.09554",
+   "title": {
+    "zh": "LABBench2 论文 arXiv 2604.09554",
+    "en": "LABBench2 paper, arXiv 2604.09554"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+   "title": {
+    "zh": "LABBench2 官方榜单页",
+    "en": "LABBench2 official board"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://edisonscientific.com/news/labbench2-an-improved-benchmark",
+   "title": {
+    "zh": "LABBench2 发布页",
+    "en": "LABBench2 release page"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://github.com/EdisonScientific/labbench2",
+   "title": {
+    "zh": "labbench2 仓库",
+    "en": "labbench2 repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/Future-House/LAB-Bench",
+   "title": {
+    "zh": "LAB-Bench 仓库",
+    "en": "LAB-Bench repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/futurehouse/lab-bench",
+   "title": {
+    "zh": "LAB-Bench Hugging Face 数据",
+    "en": "LAB-Bench on Hugging Face"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+   "title": {
+    "zh": "Claude Opus 4.5 系统卡（厂商自报）",
+    "en": "Claude Opus 4.5 system card (vendor self-report)"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2025.05.30.656746",
+   "title": {
+    "zh": "Biomni 预印本（开发方）",
+    "en": "Biomni preprint (developer)"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "ranking.entries[Biomni]",
+   "was": "Biomni original LAB-Bench subset scores shown as a ranking entry",
+   "now": "Score withheld: entry lacks url and date",
+   "reason": {
+    "zh": "变更集 §5.3：provenance 不全（缺 url 与日期）的条目不显示分数。",
+    "en": "CHANGESET §5.3: entries with incomplete provenance (no url or date) are not shown with a score."
+   },
+   "source_url": "https://advances.edisonscientific.com/benchmarks/labbench2/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported.6",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "删除 SciReasoner 配对：该模型两代论文的正文都没有在本基准上报分",
+    "en": "SciReasoner pairing removed: neither generation's paper reports a result on this benchmark"
+   },
+   "source_url": "https://arxiv.org/abs/2607.07708",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "family.members[1].first_release",
+  "ranking.entries[5]",
+  "models_reported[1]",
+  "models_reported[2]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-18-labbench/",
+  "en": "/bio/benchmark/benchmarks/labbench/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

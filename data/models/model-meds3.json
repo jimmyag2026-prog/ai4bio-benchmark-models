@@ -1,0 +1,395 @@
+{
+ "id": "model-meds3",
+ "kind": "model",
+ "short_slug": "meds3",
+ "names": {
+  "display": {
+   "zh": "MedS3",
+   "en": "MedS3"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文只用 MedS3 这一名称，未给展开；早期名称与仓库名为 MedSSS",
+   "en": "The paper uses only the name MedS3 with no expansion; the earlier name and repository name is MedSSS"
+  },
+  "aliases": [
+   "MedS3",
+   "MedS³",
+   "MedSSS",
+   "MedSSS-8B-Policy",
+   "MedSSS-8B-PRM"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "策略模型与过程奖励模型是同一系统的两个组件，不拆成独立模型",
+  "en": "The policy model and the process reward model are two components of one system and are not split"
+ },
+ "domain": "text-agents",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "在 Llama-3.1-8B 上用蒙特卡洛树搜索自进化出的医学推理小模型",
+  "en": "Small medical reasoning model self-evolved with tree search on Llama-3.1-8B"
+ },
+ "org": {
+  "names": [
+   "Fudan University",
+   "Shanghai Jiao Tong University (School of Artificial Intelligence)",
+   "Shanghai Artificial Intelligence Laboratory"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "医学推理小模型加过程奖励模型",
+  "en": "Medical reasoning model with process reward model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (Hugging Face model-card tag); the base model Llama-3.1-8B-Instruct has its own Llama 3.1 licence, which the card does not discuss",
+  "code_license": "MIT (GitHub repository)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与两个检查点标 MIT；基座 Llama-3.1-8B-Instruct 的许可是否同时适用卡片未说明",
+   "en": "Code and both checkpoints are tagged MIT; the cards do not say whether the base Llama 3.1 licence also applies"
+  }
+ },
+ "first_release": {
+  "date": "2025-01-21",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv v1 提交（早期标题为“医学小语言模型的自进化慢思考”）",
+   "en": "arXiv v1 submitted (earlier title: medical small language models with self-evolved slow thinking)"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": "2025-01-21T11:24:55Z",
+  "source_url": "https://arxiv.org/abs/2501.12051",
+  "verification": "verified",
+  "note": {
+   "zh": "GitHub 与 Hugging Face 仓库 2025-01-20 创建，不作依据",
+   "en": "The GitHub and Hugging Face repositories were created 2025-01-20; not used"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-01-20",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Hugging Face 与 GitHub 仓库创建日（当时是否公开未知）",
+    "en": "Hugging Face and GitHub repositories created (visibility at that time unknown)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2025-01-20T02:30:05Z",
+   "source_url": "https://api.github.com/repos/pixas/MedSSS",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-01-21",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1 提交（早期标题为“医学小语言模型的自进化慢思考”）",
+    "en": "arXiv v1 submitted (earlier title: medical small language models with self-evolved slow thinking)"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": "2025-01-21T11:24:55Z",
+   "source_url": "https://arxiv.org/abs/2501.12051",
+   "verification": "verified",
+   "note": {
+    "zh": "GitHub 与 Hugging Face 仓库 2025-01-20 创建，不作依据",
+    "en": "The GitHub and Hugging Face repositories were created 2025-01-20; not used"
+   }
+  },
+  "journal_online": {
+   "date": "2026-03-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "AAAI-26 论文集发表（Proc. AAAI 40(37)）",
+    "en": "AAAI-26 proceedings publication (Proc. AAAI 40(37))"
+   },
+   "event_kind": "conference-publication",
+   "timestamp_utc": null,
+   "source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40395",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-03-14",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "AAAI-26 论文集发表（Proc. AAAI 40(37)）",
+   "en": "AAAI-26 proceedings publication (Proc. AAAI 40(37))"
+  },
+  "event_kind": "conference-publication",
+  "timestamp_utc": null,
+  "source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40395",
+  "verification": "verified",
+  "description": {
+   "zh": "此前 2025-11-25 预印本 v4、2025-11-11 仓库更新代码与数据；权重 2025-11 后未再改",
+   "en": "Before it came preprint v4 on 2025-11-25 and a code and data update on 2025-11-11; the weights were not changed after 2025-11"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "AAAI-26 论文集 2026-03 发表；代码与权重最后改动在 2025-11",
+  "en": "AAAI-26 proceedings published 2026-03; code and weights last changed in 2025-11"
+ },
+ "what_it_does": {
+  "zh": "以 Llama-3.1-8B-Instruct 为基座，用约 8,000 条课程采样的种子题（五个医学领域、16 个数据集）让小模型做蒙特卡洛树搜索，得到可规则验证的推理轨迹，再经强化微调与偏好学习得到策略模型；另训过程奖励模型，对推理步骤打分并从多个候选回答中选最优。",
+  "en": "Built on Llama-3.1-8B-Instruct: about 8,000 curriculum-sampled seed questions (five medical domains, 16 datasets) drive Monte Carlo tree search by the small model to produce rule-verifiable reasoning trajectories, which train the policy model through reinforcement fine-tuning and preference learning. A separate process reward model scores reasoning steps and picks the best of several candidate answers."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "16 个公开医学数据集的种子题（含 MedQA、MedMCQA、PubMedQA 训练集）；推理轨迹由模型自行搜索生成",
+    "en": "Seed questions from 16 public medical datasets (including MedQA, MedMCQA and PubMedQA training splits); trajectories are generated by the model's own search"
+   },
+   "source_url": "https://arxiv.org/pdf/2501.12051v4"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文强调不依赖专有教师模型；未提私有数据",
+    "en": "The paper stresses no reliance on proprietary teacher models and mentions no private data"
+   },
+   "source_url": "https://arxiv.org/pdf/2501.12051v4"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/pdf/2501.12051v4"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "全为计算评估",
+    "en": "Computational evaluation only"
+   },
+   "source_url": "https://arxiv.org/pdf/2501.12051v4"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "PubMedQA（无上下文，自拆 500/500）",
+    "en": "PubMedQA (no context, own 500/500 split)"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "v4 表 2：迭代 2 为 60.40，加 PRM 为 64.20；附录称题干前不含摘要",
+    "en": "v4 Table 2: 60.40 at iteration 2 and 64.20 with the PRM; the appendix says no abstract precedes the question"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "11 个评测集平均（表 2）",
+    "en": "Average over 11 evaluation sets (Table 2)"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "迭代 2 平均 68.40，加 PRM 为 73.10；摘要称比此前最佳医学模型高 6.45 点",
+    "en": "Average 68.40 at iteration 2 and 73.10 with the PRM; the abstract says 6.45 points above the previous best medical model"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "BioASQ 与域外集",
+    "en": "BioASQ and out-of-domain sets"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "BioASQ 80.93 / 81.39（评测批次未写）；MedCalc 23.69、MedXpert 16.20、RDC 33.20（表 3，无 PRM）",
+    "en": "BioASQ 80.93 / 81.39 (batch not stated); MedCalc 23.69, MedXpert 16.20, RDC 33.20 (Table 3, no PRM)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：11 个评测集上比此前最佳医学模型高 6.45 个准确率点，比 32B 级通用推理模型高 8.57 点。",
+  "en": "Developers report: on eleven benchmarks it is 6.45 accuracy points above the previous best medical model and 8.57 points above 32B-scale general reasoning models."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "检索未发现第三方对 MedS3 的独立评测",
+  "en": "No independent third-party evaluation of MedS3 was found in the searches"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "复旦大学、上海交通大学人工智能学院与上海人工智能实验室的学术团队；仓库挂在作者个人 GitHub 账号下。",
+   "en": "An academic team from Fudan University, the School of Artificial Intelligence at Shanghai Jiao Tong University and the Shanghai Artificial Intelligence Laboratory; the repository sits under an author's personal GitHub account."
+  },
+  "funding": {
+   "zh": "论文致谢：国家重点研发计划（2022ZD0162101）、国家自然科学基金（62576209）与上海市科学技术委员会项目（2025SHZDZX025G05）。",
+   "en": "Acknowledgements: the National Key R&D Program of China (2022ZD0162101), the National Natural Science Foundation of China (62576209) and a Shanghai Science and Technology Commission project (2025SHZDZX025G05)."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "同时发布策略模型 MedSSS-8B-Policy、过程奖励模型 MedSSS-8B-PRM 与 SFT/PRM 数据集，均在 Hugging Face；模型名沿用早期名称 MedSSS。",
+   "en": "Released together: the policy model MedSSS-8B-Policy, the process reward model MedSSS-8B-PRM and the SFT/PRM dataset, all on Hugging Face; the checkpoints keep the earlier name MedSSS."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-meditron"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "论文的 PubMedQA 题干前不含摘要，且自拆 500/500，与 PubMedQA 官方榜单的口径不同，本站不登记配对。",
+   "en": "PubMedQA questions carry no abstract and use an own 500/500 split, unlike the official leaderboard setting, so no pairing is registered."
+  },
+  {
+   "zh": "论文改名并有四个版本（v1 至 v4），摘要增幅 v2 为 6.59 与 8.71 点、v4 与 AAAI 版为 6.45 与 8.57 点，引用须注明版本。",
+   "en": "The paper was retitled and has four versions (v1 to v4); the abstract's gains are 6.59 and 8.71 points in v2 but 6.45 and 8.57 in v4 and the AAAI version, so cite the version."
+  },
+  {
+   "zh": "策略模型与过程奖励模型是两个检查点，成绩分别对应“不加 PRM”与“加 PRM”两种推理方式。",
+   "en": "The policy and the process reward model are two checkpoints, and scores are given without and with the PRM."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "两个检查点的 Hugging Face 卡标 MIT，但基座 Llama-3.1-8B-Instruct 另有许可，是否并行适用未说明。",
+   "en": "Both Hugging Face cards say MIT, but the base Llama-3.1-8B-Instruct has its own licence and its parallel effect is not stated."
+  },
+  {
+   "zh": "PubMedQA 数字属“部分成立”：口径与官方榜单不同，不在榜上；此前核实与本次读 v4 的结论一致。",
+   "en": "The PubMedQA figures count as a partial match: the setting differs from the official leaderboard and the model is not on it; reading v4 confirmed the earlier check."
+  },
+  {
+   "zh": "BioASQ 一列未写评测批次年份，不能当作当年盲测成绩。",
+   "en": "The BioASQ column does not state the evaluation batch year and cannot be read as a current-year blind result."
+  },
+  {
+   "zh": "“最近更新”取 AAAI-26 论文集发表日，代码与权重在 2026 年未检出新版本。",
+   "en": "The latest update is the AAAI-26 proceedings date; no new code or weights version was found for 2026."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1609/aaai.v40i37.40395",
+   "title": {
+    "zh": "MedS3 论文（AAAI-26 论文集）",
+    "en": "MedS3 paper (AAAI-26 proceedings)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2501.12051",
+   "title": {
+    "zh": "MedS3 论文（arXiv 摘要页，v1 至 v4）",
+    "en": "MedS3 paper (arXiv abstract page, v1 to v4)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2501.12051v4",
+   "title": {
+    "zh": "MedS3 论文 v4 全文 PDF",
+    "en": "MedS3 paper v4 full-text PDF"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2501.12051v2",
+   "title": {
+    "zh": "MedS3 论文 v2 全文 PDF（此前核实所用版本）",
+    "en": "MedS3 paper v2 full-text PDF (version used in the earlier check)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/pixas/MedSSS",
+   "title": {
+    "zh": "官方仓库 MedSSS（MIT）",
+    "en": "Official repository MedSSS (MIT)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/pixas/MedSSS_Policy",
+   "title": {
+    "zh": "Hugging Face 模型页 MedSSS_Policy",
+    "en": "Hugging Face model page MedSSS_Policy"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/pixas/MedSSS_PRM",
+   "title": {
+    "zh": "Hugging Face 模型页 MedSSS_PRM",
+    "en": "Hugging Face model page MedSSS_PRM"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/pixas/MedSSS-data",
+   "title": {
+    "zh": "Hugging Face 数据集 MedSSS-data",
+    "en": "Hugging Face dataset MedSSS-data"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://pubmedqa.github.io",
+   "title": {
+    "zh": "PubMedQA 官方榜单（核对口径）",
+    "en": "PubMedQA official leaderboard (setting checked)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "open_status.weights_license (base-model licence interplay)",
+  "other_evaluations[2] (BioASQ batch not stated)",
+  "release_milestones.first_public_evidence (repository creation date, visibility unknown)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-meds3/",
+  "en": "/bio/benchmark/models/meds3/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {}
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

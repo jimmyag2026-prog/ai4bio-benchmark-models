@@ -1,0 +1,583 @@
+{
+ "id": "bench-26-flip",
+ "kind": "benchmark",
+ "nn": "26",
+ "short_slug": "flip",
+ "names": {
+  "display": {
+   "zh": "FLIP / FLIP2",
+   "en": "FLIP / FLIP2"
+  },
+  "full": {
+   "zh": "蛋白适应度 landscape 推断基准（FLIP）及其第二代",
+   "en": "Fitness Landscape Inference for Proteins (FLIP) and its second generation"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "FLIP",
+   "FLIP2",
+   "FLIPv2"
+  ],
+  "ambiguous_aliases": [
+   "flip"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "FLIP",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2021-11-11",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "bioRxiv v1（NeurIPS 2021 Datasets and Benchmarks）",
+      "en": "bioRxiv v1 (NeurIPS 2021 Datasets and Benchmarks)"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1101/2021.11.09.467890",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "FLIP2",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-01-30",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "数据集存档的发布日期；预印本与仓库发布在其后",
+      "en": "Publication date of the archived dataset; the preprint and repository release came later"
+     },
+     "event_kind": "data-release",
+     "timestamp_utc": null,
+     "source_url": "https://zenodo.org/records/18433203",
+     "verification": "partial",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "两代共用仓库与切分思路，但数据集与切分不同；跨代数字不可直接比较。",
+   "en": "The two generations share a repository and splitting philosophy but differ in datasets and splits, so numbers do not compare across generations."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "protein",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "B",
+ "type_note": {
+  "zh": "监督外推用的静态数据集套件，无榜单",
+  "en": "Static dataset suite for supervised extrapolation, with no leaderboard"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": [
+   "L2",
+   "L3"
+  ],
+  "qualifier": {
+   "zh": "刻意构造的外推切分，但限于同一蛋白同一 assay",
+   "en": "Deliberate extrapolation splits, but within one protein and one assay"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "FLIP benchmark maintainers, an academic consortium"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "监督设定下的蛋白适应度基准，用刻意偏移的切分测低资源与外推",
+  "en": "Supervised protein fitness benchmark using deliberately shifted splits to test low-resource learning and extrapolation."
+ },
+ "first_release": {
+  "date": "2021-11-11",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "第一代的 bioRxiv v1；同年收入 NeurIPS 数据集与基准专刊。",
+   "en": "The first generation's bioRxiv v1, published the same year in the NeurIPS Datasets and Benchmarks track."
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1101/2021.11.09.467890",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2021-11-11",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "第一代 bioRxiv v1",
+    "en": "First generation, bioRxiv v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2021.11.09.467890",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-04-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "第二代发布 PR 合入主分支",
+    "en": "Second-generation release pull request merged into the main branch"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/J-SNACKKB/FLIP",
+   "verification": "partial",
+   "note": {
+    "zh": "合入日期本轮未重新取回",
+    "en": "The merge date was not re-retrieved this round"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-04-23",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官方仓库的发布合入记录",
+   "en": "Release merge record in the official repository"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/J-SNACKKB/FLIP",
+  "verification": "partial",
+  "note": {
+   "zh": "合入日期本轮未重新取回，存档发布日是另一事件",
+   "en": "The merge date was not re-retrieved this round, and the archive date is a separate event"
+  },
+  "description": {
+   "zh": "第二代的发布合入主分支，带来数据与代码；此后的提交只刷新文档页。",
+   "en": "The second-generation release was merged into the main branch, bringing data and code; later commits only refresh documentation pages."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "维护方未公告第三代或新的切分。",
+  "en": "The maintainers have not announced a third generation or new splits."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "第一代维护低频；第二代 2026 年发布；无官方榜单",
+  "en": "The first generation is maintained infrequently; the second shipped in 2026; no official board"
+ },
+ "scale": {
+  "summary": {
+   "zh": "第一代 3 个 landscape、15 个切分；第二代新增 7 个数据集、16 个预定义切分。",
+   "en": "First generation: 3 landscapes and 15 splits; second generation: 7 new datasets and 16 predefined splits."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "landscape 数",
+     "en": "Landscapes"
+    },
+    "value": "3",
+    "unit": null,
+    "version": "FLIP"
+   },
+   {
+    "label": {
+     "zh": "预定义切分数",
+     "en": "Predefined splits"
+    },
+    "value": "15",
+    "unit": null,
+    "version": "FLIP"
+   },
+   {
+    "label": {
+     "zh": "变体数（三个 landscape 合计量级）",
+     "en": "Variants across the three landscapes"
+    },
+    "value": "8733 / 82583 / 约 1.7 万",
+    "unit": null,
+    "version": "FLIP"
+   },
+   {
+    "label": {
+     "zh": "新增数据集",
+     "en": "New datasets"
+    },
+    "value": "7",
+    "unit": null,
+    "version": "FLIP2"
+   },
+   {
+    "label": {
+     "zh": "预定义切分数",
+     "en": "Predefined splits"
+    },
+    "value": "16",
+    "unit": null,
+    "version": "FLIP2"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不做新实验；复用已发表的深度突变扫描与热稳定性数据。",
+  "en": "No new experiments; reuses published deep mutational scans and thermostability data."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "监督预测蛋白适应度，在刻意偏移的切分上考察低资源学习与外推能力。",
+   "en": "Supervised prediction of protein fitness under deliberately shifted splits, testing low-resource learning and extrapolation."
+  },
+  "truth": {
+   "zh": "已发表的深度突变扫描读数与热稳定性测量，按蛋白与 assay 分别组织。",
+   "en": "Published deep mutational scan readouts and thermostability measurements, organised per protein and assay."
+  },
+  "metric_primary": {
+   "zh": "每个切分的 Spearman ρ",
+   "en": "Spearman rho per split"
+  },
+  "metric_secondary": [
+   {
+    "zh": "切分间的方差与训练配方敏感度",
+    "en": "Variance across splits and sensitivity to the training recipe"
+   }
+  ],
+  "version_traps": {
+   "zh": "须写明代次、切分名与训练配方；部分旧切分已被作者标为不宜比较，平均各切分会掩盖差异。",
+   "en": "State the generation, split name and training recipe: some older splits are flagged by the authors as unsuitable for comparison, and averaging splits hides differences."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "Spearman ρ（按切分）",
+   "en": "Spearman rho, per split"
+  },
+  "eval_set": "FLIP splits (GB1, AAV, Meltome); FLIP2 adds 7 datasets",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/J-SNACKKB/FLIP",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "xTrimoPGLM (LoRA fine-tuned, not zero-shot)",
+    "model_id": "model-xtrimopglm",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "Spearman ρ（按切分）",
+     "en": "Spearman rho, per split"
+    },
+    "eval_set": "FLIP splits (GB1, AAV, Meltome); FLIP2 adds 7 datasets",
+    "source_type": "self",
+    "date": {
+     "date": "2024-01",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2401.06199",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2401.06199",
+    "note": {
+     "zh": "随机对照切分上的微调结果，接近上限，不是外推切分",
+     "en": "Fine-tuned on the random control split, near the ceiling, not an extrapolation split"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "口径不可比：切分与训练配方不同，排名行不显示分数。",
+     "en": "Not comparable: splits and training recipes differ, so the ranking row shows no score."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "SaProt",
+    "model_id": "model-saprot",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "Spearman ρ（按切分）",
+     "en": "Spearman rho, per split"
+    },
+    "eval_set": "FLIP splits (GB1, AAV, Meltome); FLIP2 adds 7 datasets",
+    "source_type": "self",
+    "date": {
+     "date": "2024",
+     "precision": "year",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1c42513b8895ab11fbbb5b7e8e6b6b02-Paper-Conference.pdf",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1c42513b8895ab11fbbb5b7e8e6b6b02-Paper-Conference.pdf",
+    "note": {
+     "zh": "热稳定性切分自报；另一数据集只给图，无可引数值",
+     "en": "Self-report on a thermostability split; another dataset is figure-only with no quotable number"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "口径不可比：切分与训练配方不同，排名行不显示分数。",
+     "en": "Not comparable: splits and training recipes differ, so the ranking row shows no score."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "SaProt",
+    "model_id": "model-saprot",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "Spearman ρ（按切分）",
+     "en": "Spearman rho, per split"
+    },
+    "eval_set": "FLIP splits (GB1, AAV, Meltome); FLIP2 adds 7 datasets",
+    "source_type": "third",
+    "date": {
+     "date": "2025-01",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2501.18223v1",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2501.18223v1",
+    "note": {
+     "zh": "第三方复评，使用外推切分，与自报口径不同",
+     "en": "Third-party re-evaluation on extrapolation splits, a different protocol from the self-reports"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "口径不可比：切分与训练配方不同，排名行不显示分数。",
+     "en": "Not comparable: splits and training recipes differ, so the ranking row shows no score."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "没有官方榜单，各条目切分与配方不同，不给头条数字。",
+   "en": "There is no official board and the entries differ in split and recipe, so no headline number is given."
+  },
+  "caveat": {
+   "zh": "没有官方在线榜单，数字全部来自论文的分任务表；第三方复评显示训练配方带来的波动大于模型差异，随机切分与外推切分也不可混比。",
+   "en": "There is no official online board and all numbers come from per-task tables in papers; a third-party re-evaluation shows recipe noise exceeding model differences, and random splits do not mix with extrapolation splits."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-saprot",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1c42513b8895ab11fbbb5b7e8e6b6b02-Paper-Conference.pdf",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "在两个数据集上自报；另有第三方复评",
+    "en": "Self-reported on two datasets; a third-party re-evaluation also exists"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-xtrimopglm",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2401.06199",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "在随机对照切分上微调后自报",
+    "en": "Self-reported after fine-tuning on the random control split"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 2,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 2,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "下载指定代次的数据与预定义切分，按切分训练并报 Spearman ρ，静态即可跑完，不需自补湿实验。报告须写明代次、切分名、训练配方与随机种子方差，分切分列出而非取平均，并与简单基线对照；要证明跨蛋白泛化，须另取新 assay。可搭配 [[b:bench-02-proteingym|ProteinGym]] 与 [[b:bench-44-fsmol|FS-Mol]] 的少样本设定。",
+  "en": "Download one generation's data and predefined splits, train per split and report Spearman rho; it runs statically with no wet lab of your own. State the generation, split name, training recipe and seed variance, report per split rather than averaged, and compare against simple baselines. Cross-protein generalization needs a fresh assay. Pair with [[b:bench-02-proteingym|ProteinGym]] and the few-shot setting of [[b:bench-44-fsmol|FS-Mol]]."
+ },
+ "pairs_with": [
+  "bench-02-proteingym",
+  "bench-13-cagi",
+  "bench-44-fsmol",
+  "bench-39-rnagym"
+ ],
+ "caveats": [
+  {
+   "zh": "分数随训练配方与切分大幅波动，平均各切分会掩盖差异。",
+   "en": "Scores swing with training recipe and split, and averaging splits hides large differences."
+  },
+  {
+   "zh": "外推限于同一蛋白、同一 assay 内，不是跨家族泛化。",
+   "en": "Extrapolation stays within one protein and one assay, not across families."
+  },
+  {
+   "zh": "第二代报告简单模型常追平微调后的蛋白语言模型。",
+   "en": "The second generation reports that simple models often match fine-tuned protein language models."
+  },
+  {
+   "zh": "没有官方在线榜单，复用者口径不一，影响力已被更大的套件压过。",
+   "en": "There is no official online board, reuse protocols vary, and larger suites have overtaken its influence."
+  },
+  {
+   "zh": "部分第一代切分已被作者标注为不宜用于比较或过时。",
+   "en": "Some first-generation splits are flagged by the authors as unsuitable for comparison or outdated."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1101/2021.11.09.467890",
+   "title": {
+    "zh": "第一代预印本",
+    "en": "First-generation preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/J-SNACKKB/FLIP",
+   "title": {
+    "zh": "官方仓库与数据说明",
+    "en": "Official repository and data documentation"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/18433203",
+   "title": {
+    "zh": "第二代数据存档",
+    "en": "Second-generation data archive"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.64898/2026.02.23.707496",
+   "title": {
+    "zh": "第二代预印本",
+    "en": "Second-generation preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2501.18223v1",
+   "title": {
+    "zh": "对本基准切分的第三方复评",
+    "en": "Third-party re-evaluation on these splits"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "FLIP2 release date",
+   "was": "2026-05",
+   "now": "archive publication 2026-01-30; repository release commit 2026-03-03; release pull request merged 2026-04-23",
+   "reason": {
+    "zh": "日期审计：原记录的发布月没有对应事件，三个有据事件须分开列出。",
+    "en": "Date audit: the recorded release month matches no event; the three sourced events must be listed separately."
+   },
+   "source_url": "https://zenodo.org/records/18433203",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "ranking.entries",
+   "was": "per-model scores shown in the ranking row",
+   "now": "scores withheld; splits and training recipes differ",
+   "reason": {
+    "zh": "显示规则：不可比条目不展示分数，逐协议数值留在实体页。",
+    "en": "Display rule: entries that are not comparable show no score; per-protocol values stay on the entity page."
+   },
+   "source_url": "https://arxiv.org/html/2501.18223v1",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "release_milestones.code_release",
+  "family.members[1]",
+  "scale.items[2]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-26-flip/",
+  "en": "/bio/benchmark/benchmarks/flip/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

@@ -1,0 +1,562 @@
+{
+ "id": "bench-66-massspecgym",
+ "kind": "benchmark",
+ "nn": "66",
+ "short_slug": "massspecgym",
+ "names": {
+  "display": {
+   "zh": "MassSpecGym",
+   "en": "MassSpecGym"
+  },
+  "full": {
+   "zh": "质谱分子发现与鉴定基准",
+   "en": "A benchmark for the discovery and identification of molecules from mass spectra"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "MassSpecGym",
+   "MassSpecGym v1.5"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "v1 与 v1.5 是同一套数据的版本，不是家族成员。",
+  "en": "v1 and v1.5 are versions of one dataset, not family members."
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "generation"
+ ],
+ "inclusion": "added-2026-11",
+ "type": "B",
+ "type_note": {
+  "zh": "静态谱-分子题库，附组织方维护的结果表",
+  "en": "Static spectrum-molecule dataset with organizer-maintained result tables"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "真值为实验采集的谱图与已知结构",
+   "en": "Truth is experimentally acquired spectra of known structures"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Institute of Organic Chemistry and Biochemistry of the Czech Academy of Sciences",
+   "Czech Technical University, CIIRC",
+   "Wageningen University and Research",
+   "University of Toronto",
+   "Aalto University",
+   "Eawag"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "从串联质谱反推分子结构：生成、检索、谱模拟三项挑战",
+  "en": "From tandem mass spectra back to structures: three challenges covering generation, retrieval and simulation"
+ },
+ "first_release": {
+  "date": "2024-10-28",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官方软件包首个公开版本上传（论文预印本两天后）",
+   "en": "First public upload of the official package, two days before the preprint"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://pypi.org/project/massspecgym/",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-10-30",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 2410.23326 v1",
+    "en": "arXiv 2410.23326 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2410.23326",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2024-10-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "软件包首个公开版本 1.0.0",
+    "en": "First public package version, 1.0.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://pypi.org/project/massspecgym/",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-10-26",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官方数据仓库最新一次提交",
+   "en": "Latest commit in the official data repository"
+  },
+  "event_kind": "data-release",
+  "timestamp_utc": null,
+  "source_url": "https://huggingface.co/datasets/roman-bushuiev/MassSpecGym",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "数据仓库新增一份已对验证与测试集做过滤的预训练分子清单；2026 年 5 月另发过统一化学式写法的 v1.5。",
+   "en": "The data repository added a pretraining molecule list filtered against the validation and test folds; a v1.5 with canonicalized structure strings appeared in May 2026."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "组织方未公告新一轮或新数据版本的日期。",
+  "en": "The organizers announce no date for a new round or data version."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "数据与结果表持续更新；在线榜单页面已停服",
+  "en": "Data and result tables are still updated, while the hosted board page is suspended"
+ },
+ "scale": {
+  "summary": {
+   "zh": "23.1 万张高质量串联质谱、2.9 万个唯一分子；检索候选集每条谱最多 256 个分子。",
+   "en": "231 thousand high-quality tandem mass spectra over 29 thousand unique molecules, with retrieval candidate sets capped at 256 molecules per spectrum."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "串联质谱张数",
+     "en": "Tandem mass spectra"
+    },
+    "value": "231,000",
+    "unit": null,
+    "version": "v1"
+   },
+   {
+    "label": {
+     "zh": "唯一分子数",
+     "en": "Unique molecules"
+    },
+    "value": "29,000",
+    "unit": null,
+    "version": "v1"
+   },
+   {
+    "label": {
+     "zh": "检索挑战每条谱的候选分子上限",
+     "en": "Candidate molecules per spectrum in the retrieval challenge"
+    },
+    "value": "256",
+    "unit": null,
+    "version": "v1"
+   },
+   {
+    "label": {
+     "zh": "挑战数（各含一个给定化学式的加分版本）",
+     "en": "Challenges, each with a bonus variant that supplies the chemical formula"
+    },
+    "value": "3",
+    "unit": null,
+    "version": "v1"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "谱图来自公开谱库与一批自采数据，发布后不再新增轮次。",
+  "en": "Spectra come from public libraries plus one in-house collection, with no new rounds after release."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "由一张串联质谱生成结构、从候选集中检索正确结构，或由结构反推谱图。",
+   "en": "Generate a structure from a tandem mass spectrum, retrieve the right structure from a candidate set, or simulate the spectrum from a structure."
+  },
+  "truth": {
+   "zh": "已知结构的实验谱图，按分子编辑距离聚类后分折。",
+   "en": "Experimental spectra of known structures, split into folds by clustering on molecular edit distance."
+  },
+  "metric_primary": {
+   "zh": "Top-1 准确率与命中率",
+   "en": "Top-1 accuracy and hit rate"
+  },
+  "metric_secondary": [
+   {
+    "zh": "分子编辑距离与指纹相似度",
+    "en": "Molecular edit distance and fingerprint similarity"
+   },
+   {
+    "zh": "谱模拟的余弦相似度",
+    "en": "Cosine similarity for spectrum simulation"
+   }
+  ],
+  "version_traps": {
+   "zh": "标准挑战与给定化学式的加分版本数字差一截，引用须注明是哪一种；v1.5 改了结构字符串写法，与 v1 的数字不宜混排。",
+   "en": "Numbers on the bonus variant that supplies the chemical formula are much higher than on the standard challenge, so say which one; v1.5 also changed the structure-string convention, so do not mix its numbers with v1."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "检索挑战标准候选集上的 Top-1 命中率",
+   "en": "Top-1 hit rate on the retrieval challenge's standard candidate set"
+  },
+  "eval_set": "MassSpecGym v1 retrieval challenge, standard candidate set",
+  "snapshot_date": {
+   "date": "2026-11-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "JESTR",
+    "model_id": null,
+    "site_model": false,
+    "score": "15.13",
+    "score_unit": "%",
+    "metric": {
+     "zh": "Top-1 命中率",
+     "en": "Top-1 hit rate"
+    },
+    "eval_set": "MassSpecGym v1 retrieval, standard candidate set",
+    "source_type": "board",
+    "date": {
+     "date": "2025-06-10",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+    "note": {
+     "zh": "非本站模型；组织方结果表收录的论文数值，无置信区间",
+     "en": "Not a site model; a paper value collected in the organizers' result table, with no confidence interval"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "MIST",
+    "model_id": null,
+    "site_model": false,
+    "score": "14.64",
+    "score_unit": "%",
+    "metric": {
+     "zh": "Top-1 命中率",
+     "en": "Top-1 hit rate"
+    },
+    "eval_set": "MassSpecGym v1 retrieval, standard candidate set",
+    "source_type": "board",
+    "date": {
+     "date": "2025-01-14",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+    "note": {
+     "zh": "非本站模型；原基准论文的基线，95% 区间 13.82-15.54",
+     "en": "Not a site model; a baseline from the original benchmark paper, interval 13.82 to 15.54"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 3,
+    "model_label": "ESP",
+    "model_id": null,
+    "site_model": false,
+    "score": "10.71",
+    "score_unit": "%",
+    "metric": {
+     "zh": "Top-1 命中率",
+     "en": "Top-1 hit rate"
+    },
+    "eval_set": "MassSpecGym v1 retrieval, standard candidate set",
+    "source_type": "board",
+    "date": {
+     "date": "2025-06-10",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+    "note": {
+     "zh": "非本站模型；与第一名同篇论文报出",
+     "en": "Not a site model; reported in the same paper as the top entry"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "DiffMS",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.0230",
+    "score_unit": null,
+    "metric": {
+     "zh": "Top-1 准确率（给定化学式的加分版本）",
+     "en": "Top-1 accuracy on the bonus variant that supplies the chemical formula"
+    },
+    "eval_set": "MassSpecGym v1 de novo generation, bonus formula variant",
+    "source_type": "board",
+    "date": {
+     "date": "2025-05-27",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+    "note": {
+     "zh": "非本站模型；生成挑战最好成绩也只到 2% 量级",
+     "en": "Not a site model; even the best generation score is on the order of two percent"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "结果表由组织方收录各论文自报数值并经提交合并，不复跑推理；在线榜单页面已停服。",
+   "en": "The result tables collect self-reported values from papers through merged submissions rather than reruns, and the hosted board page is suspended."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-mist",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/retrieval.csv",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "基准论文自己运行的基线",
+    "en": "A baseline run in the benchmark paper"
+   },
+   "resolution": {
+    "zh": "检索赛道的 MIST 是 MassSpecGym 论文自己运行的基线；de novo bonus 赛道的两行是以 MIST 为编码器的组合系统（DiffMS 论文提交）",
+    "en": "The retrieval-track MIST is a baseline run in the MassSpecGym paper; the two de novo bonus rows are combined systems using MIST as encoder (submitted with the DiffMS paper)"
+   }
+  },
+  {
+   "model_id": "model-diffms",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/pluskal-lab/MassSpecGym/blob/main/results/de_novo_bonus.csv",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "置信区间列为空；同表 MADGEN Top-1 0.0131、MIST + MSNovelist 0.00",
+    "en": "Confidence-interval columns are empty; the same table lists MADGEN at Top-1 0.0131 and MIST + MSNovelist at 0.00"
+   },
+   "resolution": {
+    "zh": "只在 bonus 赛道（给定化学式）有条目；标准从头赛道表（de_novo.csv）未见 DiffMS",
+    "en": "An entry exists on the bonus track (formula given) only; the standard de novo table (de_novo.csv) has no DiffMS row"
+   }
+  },
+  {
+   "model_id": "model-madgen",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/de_novo_bonus.csv",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "数值与论文表 2 的 MassSpecGym 预测骨架行一致；榜上无置信区间",
+    "en": "Values equal the predicted-scaffold MassSpecGym row of paper Table 2; the board gives no confidence intervals"
+   },
+   "resolution": {
+    "zh": "榜上条目为预测骨架设置，只在 bonus（给定分子式）赛道；同一榜单里 Spec2Mol 的 Top-1 为 0",
+    "en": "The board entry is the predicted-scaffold setting, on the bonus (known formula) track only; Spec2Mol in the same board has Top-1 of 0"
+   }
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 3,
+  "by_relation": {
+   "official-participation": 3,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从公开数据仓库取谱图与官方分折，用配套框架训练并在测试折上评测，再按组织方的结果表格式提交合并请求。报告须写明是哪一项挑战、是否用了给定化学式的加分版本、候选集与数据版本，以及预训练分子是否对测试折做过过滤——组织方已为此单独提供过滤后的分子清单。可搭配 [[b:bench-03-moleculenet|MoleculeNet]]。",
+  "en": "Take the spectra and official folds from the public data repository, train with the companion framework, evaluate on the test fold and submit a merge request in the organizers' result-table format. State which challenge, whether the bonus formula variant was used, the candidate set, the data version, and whether pretraining molecules were filtered against the test fold; the organizers publish a filtered molecule list for exactly this. Pair with [[b:bench-03-moleculenet|MoleculeNet]]."
+ },
+ "pairs_with": [
+  "bench-03-moleculenet",
+  "bench-07-uspto",
+  "bench-10-guacamol"
+ ],
+ "caveats": [
+  {
+   "zh": "生成挑战的 Top-1 准确率仍在 1% 到 2% 量级，离可用还很远。",
+   "en": "Top-1 accuracy on the generation challenge is still one to two percent, far from usable."
+  },
+  {
+   "zh": "结果表收录的是各论文自报数值，未由组织方复跑，部分条目没有置信区间。",
+   "en": "The tables collect self-reported paper values rather than organizer reruns, and some entries carry no confidence interval."
+  },
+  {
+   "zh": "在线榜单页面已停服，当前唯一可查的结果表在官方仓库里。",
+   "en": "The hosted board page is suspended; the only readable tables now live in the official repository."
+  },
+  {
+   "zh": "按分子编辑距离分折刻意加大泛化难度，分数不能直接读作日常鉴定的准确率。",
+   "en": "Folds split by molecular edit distance deliberately raise the generalization bar, so scores are not everyday identification accuracy."
+  },
+  {
+   "zh": "谱图来自多个谱库与仪器，采集条件不统一，难度随加合物与碰撞能变化。",
+   "en": "Spectra come from several libraries and instruments with inconsistent acquisition, so difficulty varies with adduct and collision energy."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2410.23326",
+   "title": {
+    "zh": "原论文预印本",
+    "en": "Original preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/c6c31413d5c53b7d1c343c1498734b0f-Abstract.html",
+   "title": {
+    "zh": "会议论文集版本",
+    "en": "Conference proceedings version"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/pluskal-lab/MassSpecGym",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/pluskal-lab/MassSpecGym/tree/main/results",
+   "title": {
+    "zh": "组织方维护的结果表",
+    "en": "Result tables maintained by the organizers"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/roman-bushuiev/MassSpecGym",
+   "title": {
+    "zh": "官方数据仓库",
+    "en": "Official data repository"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://massspecgym.onrender.com",
+   "title": {
+    "zh": "已停服的在线榜单页面",
+    "en": "The suspended hosted board page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "scale.items[0]",
+  "scale.items[1]"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-66-massspecgym/",
+  "en": "/bio/benchmark/benchmarks/massspecgym/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

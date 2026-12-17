@@ -1,0 +1,629 @@
+{
+ "id": "bench-15-cameo",
+ "kind": "benchmark",
+ "nn": "15",
+ "short_slug": "cameo",
+ "names": {
+  "display": {
+   "zh": "CAMEO",
+   "en": "CAMEO"
+  },
+  "full": {
+   "zh": "持续自动化模型评估",
+   "en": "Continuous Automated Model EvaluatiOn"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "CAMEO",
+   "CAMEO3D",
+   "cameo3d.org"
+  ],
+  "ambiguous_aliases": [
+   "CAMEO 2022"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一滚动评测服务；论文自取的静态 CAMEO 子集不是家族成员。",
+  "en": "Single rolling evaluation service; static CAMEO subsets taken by papers are not family members."
+ },
+ "domain": "structure",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "A",
+ "type_note": {
+  "zh": "每周自动化滚动盲测，无人工评审",
+  "en": "Weekly automated rolling blind test, no human review"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L4",
+  "range": null,
+  "qualifier": null
+ },
+ "publisher": {
+  "orgs": [
+   "SIB Swiss Institute of Bioinformatics",
+   "University of Basel, Biozentrum"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "每周用 PDB 预发布序列对结构预测服务器做的滚动盲测",
+  "en": "Weekly rolling blind test of structure-prediction servers on PDB pre-release sequences."
+ },
+ "first_release": {
+  "date": "2012",
+  "precision": "year",
+  "year_hint": null,
+  "basis": {
+   "zh": "CAMEO 维护方论文称自 2012 年起每周持续评测；首批目标月份未找到",
+   "en": "Maintainer papers state continuous weekly benchmarking since 2012; month of first targets not found"
+  },
+  "event_kind": "first-public-evidence",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1002/prot.26213",
+  "verification": "partial",
+  "note": {
+   "zh": "仅年份有据；档案周数推算约 2012 年初，未核实",
+   "en": "Year sourced; archive week count implies early 2012 only by arithmetic"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2012",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "CAMEO 维护方论文称自 2012 年起每周持续评测；首批目标月份未找到",
+    "en": "Maintainer papers state continuous weekly benchmarking since 2012; month of first targets not found"
+   },
+   "event_kind": "first-public-evidence",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1002/prot.26213",
+   "verification": "partial",
+   "note": {
+    "zh": "仅年份有据；档案周数推算约 2012 年初，未核实",
+    "en": "Year sourced; archive week count implies early 2012 only by arithmetic"
+   }
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": null,
+  "precision": null,
+  "year_hint": null,
+  "basis": {
+   "zh": "无可证事件：cameo3d.org 无新闻或更新日志",
+   "en": "No sourced event: cameo3d.org has no news or changelog"
+  },
+  "event_kind": "none-since-release",
+  "timestamp_utc": null,
+  "source_url": "https://cameo3d.org/",
+  "verification": "unverified",
+  "note": {
+   "zh": "2026-10-17 仅为 Wayback 快照日，不是更新日",
+   "en": "2026-10-17 is only a Wayback snapshot date, not an update"
+  },
+  "description": {
+   "zh": "未检出发布后更新（截至 2026-11-16）：官网无新闻或更新日志，每周目标档案也无带日期的发布",
+   "en": "No later sourced event found (as of 2026-11-16): cameo3d.org has no news or changelog and the weekly archive gives no dated release."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "每周滚动运行，没有另行公告的下一事件。",
+  "en": "Runs weekly on a rolling basis; no separately announced next event."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "活跃但收缩；单链 3D 赛道 2025-04 结束（未核实）",
+  "en": "Active but reduced; single-chain 3D track ended April 2025 (unverified)"
+ },
+ "scale": {
+  "summary": {
+   "zh": "2024-01 至 2025-06 共 76 周选出 12,205 个目标，约 160 个/周",
+   "en": "Jan 2024–Jun 2025: 12,205 targets over 76 weeks; about 160 targets per week."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "筛查的新 PDB 条目",
+     "en": "New PDB entries screened"
+    },
+    "value": "23,629",
+    "unit": null,
+    "version": "2024-01-06 to 2025-06-14"
+   },
+   {
+    "label": {
+     "zh": "选为目标",
+     "en": "Targets selected"
+    },
+    "value": "12,205",
+    "unit": null,
+    "version": "2024-01-06 to 2025-06-14"
+   },
+   {
+    "label": {
+     "zh": "目标分档 medium / hard / ligand",
+     "en": "Targets medium / hard / ligand"
+    },
+    "value": "2,106 / 3,266 / 6,833",
+    "unit": null,
+    "version": "2024-01-06 to 2025-06-14"
+   },
+   {
+    "label": {
+     "zh": "周数",
+     "en": "Weeks"
+    },
+    "value": "76",
+    "unit": null,
+    "version": "2024-01-06 to 2025-06-14"
+   },
+   {
+    "label": {
+     "zh": "每周目标（自行换算）",
+     "en": "Targets per week (site arithmetic)"
+    },
+    "value": "~160",
+    "unit": null,
+    "version": null
+   }
+  ]
+ },
+ "wetlab_refresh": "new",
+ "wetlab_note": {
+  "zh": "每周；真值为新发布的 PDB 结构，约 160 个/周，不是为本评测专门测定",
+  "en": "Weekly; truth is newly released PDB structures, about 160 per week, not produced for the benchmark."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "每周用 PDB 预发布序列盲评结构预测服务器，现以复合物与配体赛道为主",
+   "en": "Weekly blind evaluation of structure-prediction servers on PDB pre-release sequences; now mainly complex and ligand tracks."
+  },
+  "truth": {
+   "zh": "随后发布的 PDB 实验结构（X-ray、NMR、EM，分辨率 ≤4.0 Å）",
+   "en": "PDB structures released afterwards (X-ray, NMR, EM; resolution ≤4.0 Å)."
+  },
+  "metric_primary": {
+   "zh": "lDDT 家族（iLDDT、oligo-lDDT）",
+   "en": "lDDT family (iLDDT, oligo-lDDT)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "QS-score",
+    "en": "QS-score"
+   },
+   {
+    "zh": "DockQ",
+    "en": "DockQ"
+   },
+   {
+    "zh": "lDDT-PLI（配体）",
+    "en": "lDDT-PLI (ligands)"
+   }
+  ],
+  "version_traps": {
+   "zh": "各论文取不同时间窗口与过滤规则，须写明窗口；论文自取的静态 CAMEO 2022 子集不是在线服务评测",
+   "en": "Papers use different windows and filters, so state the window; a static 'CAMEO 2022' subset is not the live service."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "third-party",
+  "metric": {
+   "zh": "lDDT / 配体成功率（CAMEO 复合物与配体赛道）",
+   "en": "lDDT / ligand success rate (CAMEO complex and ligand tracks)"
+  },
+  "eval_set": "Mixed windows: CAMEO 2024-01-06 to 2025-06-14 (AF3 baseline run by CAMEO); CAMEO 2022-04 to 2022-06 static set (xTrimoPGLM)",
+  "snapshot_date": {
+   "date": "2025-09-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://cameo3d.org/",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://cameo3d.org/",
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "AlphaFold 3 (CAMEO baseline)",
+    "model_id": "model-alphafold3",
+    "site_model": true,
+    "score": "drug-like ligand success rate ~40%; antibody median LDDT 0.81",
+    "score_unit": null,
+    "metric": {
+     "zh": "lDDT / 配体成功率（CAMEO 复合物与配体赛道）",
+     "en": "lDDT / ligand success rate (CAMEO complex and ligand tracks)"
+    },
+    "eval_set": "CAMEO 2024-01-06 to 2025-06-14 (76 weeks), AF3 v3.0.1 run by CAMEO as baseline",
+    "source_type": "third",
+    "date": {
+     "date": "2025-09-28",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750032/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750032/",
+    "note": {
+     "zh": "CAMEO 评估论文（Proteins 2025）；多数配体类别中为最佳基线；寡聚体上不及能预测化学计量的服务器；论文窗口终点前后不一",
+     "en": "CAMEO assessment paper (Proteins 2025); best baseline in most ligand categories; behind stoichiometry-aware servers on oligomers; window end date inconsistent in paper."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "xTrimoPGLM-Fold",
+    "model_id": "model-xtrimopglm",
+    "site_model": true,
+    "score": "TM-score 0.86 / GDT_TS 0.83 (ESMFold 0.85/0.81; AF2 0.87/0.85)",
+    "score_unit": null,
+    "metric": {
+     "zh": "TM-score / GDT_TS",
+     "en": "TM-score / GDT_TS"
+    },
+    "eval_set": "CAMEO 2022-04 to 2022-06 static set (n=194)",
+    "source_type": "self",
+    "date": {
+     "date": "2024-01",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2401.06199",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2401.06199",
+    "note": {
+     "zh": "开发方自报，静态子集；来自本站笔记，未复核",
+     "en": "Developer report on a static subset; from site note, not re-verified."
+    },
+    "second_hand": true,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Profluent-E1",
+    "model_id": "model-profluent-e1",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "长程接触精度",
+     "en": "Long-range contact precision"
+    },
+    "eval_set": "CAMEO targets (window not stated in README)",
+    "source_type": "self",
+    "date": {
+     "date": "2025-11",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
+    "note": {
+     "zh": "仅以曲线图展示，无数值",
+     "en": "Shown only as a figure; no numeric score."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "无头条数字：排名来源没有第一名条目（各条目均未排名或口径各异），改显示说明文字。",
+   "en": "No headline number: the ranking source has no rank-1 entry (entries are unranked or protocol-specific); the caveat text is shown instead."
+  },
+  "caveat": {
+   "zh": "官网动态渲染服务器结果，无可抓取的文本榜单；单链 3D 赛道 2025-04 关闭（本站笔记）；各条目时间窗不同，互不可比",
+   "en": "The live site renders server results dynamically, with no retrievable text board; single-chain 3D closed April 2025 (site note); entries use different windows and are not comparable."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-alphafold3",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750032/",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "CAMEO 运营方以 AF3 作基线运行（2025 评估论文）；由维护方运行，非开发方提交",
+    "en": "CAMEO operators ran AF3 as a baseline (2025 assessment paper); maintainer-run, not a developer submission."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-dplm-2",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2410.13782v1",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "使用冻结的 2022 目标集，无在线提交、无服务排名",
+    "en": "Uses a frozen 2022 target set; no live submission, no service ranking."
+   },
+   "resolution": {
+    "zh": "该论文使用由服务派生的冻结 2022 目标集，无在线提交，也无服务给出的排名。记为关系而非删除，使规则与 Nesso-1×CASP16 一致。",
+    "en": "The paper uses a frozen 2022 target set derived from the service, with no live submission and no service-assigned ranking. Recorded as a relation rather than deleted, so the rule matches Nesso-1 x CASP16."
+   }
+  },
+  {
+   "model_id": "model-profluent-e1",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "事后使用 CAMEO 目标，仅曲线图",
+    "en": "CAMEO targets used post hoc; curve only."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-xtrimopglm",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/abs/2401.06199",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "CAMEO 2022-04 至 06 静态集，n=194",
+    "en": "CAMEO 2022-04 to 06 static set, n=194."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-enchant-v1-v2",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://www.iambic.ai/news/enchant-3",
+   "evidence_site_page_only": false,
+   "confidence": "low",
+   "verification": "disputed",
+   "note": {
+    "zh": "同一来源；2022 静态集，仅图示。未证实，即便成立也属赛后数据复用而非参赛",
+    "en": "Same source; static 2022 set, figure only. Unconfirmed; would count as retrospective use, not participation."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-ism",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea0b5818ae9255ee1fb1e3b4442d2ffe-Paper-Conference.pdf",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "同一设置下 ESM2 的 GDT-TS 为 0.64",
+    "en": "ESM2 scores 0.64 GDT-TS in the same setup"
+   },
+   "resolution": {
+    "zh": "论文用 CAMEO 测冻结的 ISM 骨干加折叠头，不是 CAMEO 官方榜单参赛",
+    "en": "The paper tests a frozen ISM backbone plus a folding head on CAMEO; it is not a CAMEO leaderboard entry"
+   }
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 5,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 1,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 3,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 1
+  }
+ },
+ "how_to_use": {
+  "zh": "无需湿实验。注册为服务器（自动接收目标、按时返回模型），或离线回放同期 PDB 新结构并用 OpenStructure 评分；训练截止须早于窗口，并写明窗口与过滤规则。不宜作单一 SOTA 依据；可搭配 [[b:bench-01-casp|CASP]]、[[b:bench-05-posebusters|PoseBusters]] 与 [[b:bench-30-plinder|PLINDER]]。",
+  "en": "No wet lab needed. Register as a server (receive targets automatically, return models on time), or replay contemporaneous new PDB structures offline and score with OpenStructure; the training cutoff must precede the window, and the window and filters must be stated. Not a basis for a single SOTA claim; pair with [[b:bench-01-casp|CASP]], [[b:bench-05-posebusters|PoseBusters]] and [[b:bench-30-plinder|PLINDER]]."
+ },
+ "pairs_with": [
+  "bench-01-casp",
+  "bench-05-posebusters",
+  "bench-30-plinder",
+  "bench-31-foldbench"
+ ],
+ "caveats": [
+  {
+   "zh": "各论文取的时间窗不同，数字不可互比；难度分档随服务器变强而漂移，无置信区间，新工具也难以作服务器参赛",
+   "en": "Windows differ between papers, so numbers are not comparable; difficulty tiers drift as servers improve, no confidence intervals are given, and new tools are hard to enter as servers."
+  },
+  {
+   "zh": "预发布数据无化学计量信息，同源寡聚体与单体无法区分，影响复合物评测",
+   "en": "Pre-release data carry no stoichiometry, so homo-oligomers and monomers cannot be told apart, which affects complex scoring."
+  },
+  {
+   "zh": "[[m:model-alphafold3|AlphaFold 3]] 等工具有使用限制、难以自动批量提交（二手报告），CAMEO 因此自行运行其作基线",
+   "en": "Tools such as [[m:model-alphafold3|AlphaFold 3]] have usage limits that hinder automated submission (second-hand report), so CAMEO runs it itself as a baseline."
+  },
+  {
+   "zh": "真值是结构而非功能或亲和力；lDDT 提升与药物发现命中率的关系无直接证据",
+   "en": "Truth is structure, not function or affinity; no direct evidence links lDDT gains to drug-discovery hit rates."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://cameo3d.org/",
+   "title": {
+    "zh": "CAMEO 官网",
+    "en": "CAMEO official site"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750032/",
+   "title": {
+    "zh": "CAMEO 评估论文，Proteins 2025（超越单链）",
+    "en": "CAMEO assessment paper, Proteins 2025 (beyond single chains)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1002/prot.26213",
+   "title": {
+    "zh": "CAMEO 维护方论文（Proteins）",
+    "en": "CAMEO maintainer paper (Proteins)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29178137/",
+   "title": {
+    "zh": "CAMEO 2018 论文（PubMed）",
+    "en": "CAMEO 2018 paper (PubMed)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2401.06199",
+   "title": {
+    "zh": "xTrimoPGLM 论文（开发方）",
+    "en": "xTrimoPGLM paper (developer)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "http://web.archive.org/web/20261017060750/https://cameo3d.org/",
+   "title": {
+    "zh": "cameo3d.org 存档快照（2026-10-17）",
+    "en": "cameo3d.org archive snapshot (2026-10-17)"
+   },
+   "kind": "archive",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2012",
+   "now": "2012",
+   "reason": {
+    "zh": "维护方论文称自 2012 年起每周持续评测；年份已有出处，月日仍无出处，不予编造。",
+    "en": "Maintainer paper states continuous weekly benchmarking since 2012; the year is now sourced, month and day remain unsourced and are not invented."
+   },
+   "source_url": "https://d197for5662m48.cloudfront.net/documents/publicationstatus/64100/preprint_pdf/966131911343976eaa700d3011102243.pdf",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": "2026-10-17",
+   "now": null,
+   "reason": {
+    "zh": "2026-10-17 只是 Wayback 快照日，不是更新日；官网无带日期的新闻或更新日志。",
+    "en": "2026-10-17 was only a Wayback snapshot date, not an update date; the live site carries no dated news or changelog."
+   },
+   "source_url": "https://cameo3d.org/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update_desc",
+   "was": "Wayback snapshot of cameo3d.org shows weekly benchmarking live; no dated news/changes retrievable, last substantive change undatable.",
+   "now": "No dated update found: cameo3d.org carries no news or changelog and the weekly target archive gives no dated release. Must display as unverified.",
+   "reason": {
+    "zh": "说明与已删除的日期同步。",
+    "en": "Description synced with the removed date."
+   },
+   "source_url": "https://cameo3d.org/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update_kind",
+   "was": "code-maintenance-only",
+   "now": "none-since-release",
+   "reason": {
+    "zh": "无可证事件；kind 渲染为'未检出发布后更新'。",
+    "en": "No sourced event exists; the kind renders as 'no later sourced event found'."
+   },
+   "source_url": "https://cameo3d.org/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported (DPLM-2)",
+   "was": "No explained relation on the site",
+   "now": "retrospective-dataset-use",
+   "reason": {
+    "zh": "变更集 §4.1：DPLM-2 使用冻结的 2022 目标集，裁为赛后数据复用，与 Nesso-1×CASP16 同规则。",
+    "en": "CHANGESET §4.1: DPLM-2 uses a frozen 2022 target set and is recorded as retrospective dataset use, the same rule as Nesso-1 x CASP16."
+   },
+   "source_url": "https://arxiv.org/html/2410.13782v1",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "release_milestones.first_public_evidence",
+  "latest_update",
+  "status_note",
+  "ranking.entries[1]",
+  "models_reported[0]",
+  "models_reported[2]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-15-cameo/",
+  "en": "/bio/benchmark/benchmarks/cameo/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

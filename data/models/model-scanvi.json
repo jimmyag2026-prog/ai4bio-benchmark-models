@@ -1,0 +1,394 @@
+{
+ "id": "model-scanvi",
+ "kind": "model",
+ "short_slug": "scanvi",
+ "names": {
+  "display": {
+   "zh": "scANVI",
+   "en": "scANVI"
+  },
+  "full": {
+   "zh": "单细胞变分推断注释（single-cell ANnotation using Variational Inference）",
+   "en": "single-cell ANnotation using Variational Inference"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "scANVI",
+   "SCANVI",
+   "scvi.model.SCANVI"
+  ],
+  "ambiguous_aliases": [
+   "scANVI+scArches"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "scANVI 是 scvi-tools 中与 scVI 配套的半监督模型；scVI 是另一个模型",
+  "en": "scANVI is the semi-supervised companion of scVI in scvi-tools; scVI is a separate model"
+ },
+ "domain": "single-cell",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "scVI 的半监督扩展，用已有细胞类型标注整合并注释单细胞数据",
+  "en": "Semi-supervised extension of scVI that integrates and annotates single-cell data with existing labels"
+ },
+ "org": {
+  "names": [
+   "University of California, Berkeley (Center for Computational Biology; Electrical Engineering and Computer Sciences)",
+   "Weizmann Institute of Science (copyright holder of scvi-tools)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "IL"
+ ],
+ "model_class": {
+  "zh": "半监督深度生成模型",
+  "en": "Semi-supervised deep generative model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "CC-BY-4.0 (scvi-hub reference-atlas models on Hugging Face)",
+  "code_license": "BSD-3-Clause",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 BSD-3-Clause；通常需现训，官方另在模型库公开 29 个参考图谱预训练模型（CC BY 4.0）",
+   "en": "Code is BSD-3-Clause; usually trained per dataset, and the developers also publish 29 pretrained reference-atlas models on the model hub (CC BY 4.0)"
+  }
+ },
+ "first_release": {
+  "date": "2019-01-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1",
+   "en": "bioRxiv preprint v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/532895",
+  "verification": "verified",
+  "note": {
+   "zh": "v1 题名不含“Probabilistic”；该词自 v2 起使用",
+   "en": "The v1 title lacks 'Probabilistic'; the word appears from v2"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2019-01-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/532895",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2021-01-25",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Molecular Systems Biology 在线发表",
+    "en": "Molecular Systems Biology online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.15252/msb.20209620",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 正式版日期",
+    "en": "Crossref version-of-record date"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-12-08",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "scvi-tools 1.5.3 发布（承载 scANVI 的软件包）",
+   "en": "scvi-tools 1.5.3 release (the package that hosts scANVI)"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2026-12-08T11:45:16Z",
+  "source_url": "https://pypi.org/project/scvi-tools/",
+  "verification": "partial",
+  "description": {
+   "zh": "这是软件包发布，不是模型新版本：1.5.3 更新日志无 scANVI 条目，1.5.2 只修复了 SCANVI.from_scvi_model 的注册表问题",
+   "en": "A package release, not a new model version: the 1.5.3 changelog has no scANVI entry and 1.5.2 only fixed a registry issue in SCANVI.from_scvi_model"
+  },
+  "note": {
+   "zh": "方法本身自 2021 年论文后未变",
+   "en": "The method itself is unchanged since the 2021 paper"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "所在软件包 2026 年多次发布，最近 2026-12-08",
+  "en": "The host package released several times in 2026, latest 2026-12-08"
+ },
+ "what_it_does": {
+  "zh": "scVI 的半监督变体：在变分自编码器框架下同时做数据整合与注释，借助部分细胞已有的细胞类型标签推断其余细胞的类型；在 scvi-tools 中实现，需在每个数据集上训练，快速推断基本需要 GPU。",
+  "en": "A semi-supervised variant of scVI: in a variational-autoencoder framework it integrates data and annotates cells, using cell-type labels known for some cells to infer the rest. Implemented in scvi-tools, it is trained per dataset, and fast inference effectively needs a GPU."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "no",
+   "detail": {
+    "zh": "无预训练权重；在使用者的数据上训练，论文用公开数据集评估",
+    "en": "No pretrained weights; trained on the user's data, and the paper evaluates on public datasets"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7829634/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文称所有分析数据均为公开数据",
+    "en": "The paper says all analysed datasets are public"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7829634/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7829634/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7829634/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-09-scib",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "Open Problems batch_integration v2.0.0 (6 CELLxGENE Census datasets, all runs succeeded); e.g. cellxgene_census/dkd: asw_batch 0.9099, asw_label 0.6334, ari 0.7806, nmi 0.8646, graph_connectivity 0.9962, kbet 0.2521, ilisi 0.3153, clisi 1, pcr 0.6277 (09b)",
+   "source_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "基础模型榜 v0.1.0 中它只作为“最佳标准方法”基线的组成，不是独立条目",
+    "en": "On the foundation-model board v0.1.0 it appears only inside the 'best standard method' baseline, not as its own entry"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "scIB 原论文评测（口径 09a）",
+    "en": "Original scIB paper evaluation (protocol 09a)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "摘要称 scANVI、Scanorama、scVI 与 scGen 整体表现良好；名次在图中，无数值",
+    "en": "The abstract says scANVI, Scanorama, scVI and scGen perform well overall; ranks are in figures, no values"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：scVI 与 scANVI 在数据整合与细胞状态注释上的准确性、可扩展性和适应性优于最先进方法。",
+  "en": "Developers report: scVI and scANVI compare favourably with state-of-the-art methods in accuracy, scalability and adaptability for integration and cell-state annotation."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "scIB 原论文称 scANVI 等整体表现良好；Open Problems 批次整合榜上 6 个数据集全部运行成功。",
+  "en": "The original scIB paper says scANVI and others perform well overall; on the Open Problems batch-integration board all 6 datasets ran successfully."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "论文作者来自加州大学伯克利分校计算生物学中心与电气工程和计算机科学系等；scvi-tools 版权归魏茨曼科学研究所的一个实验室，现挂在 scverse 下。",
+   "en": "Authors come from UC Berkeley's Center for Computational Biology and EECS among others; scvi-tools is copyrighted by a lab at the Weizmann Institute of Science and now sits under scverse."
+  },
+  "funding": {
+   "zh": "论文致谢：美国 NIH 的 NIAID（U19 AI090023）与 NIMH（U19 MH114821）资助。",
+   "en": "The paper acknowledges US NIH grants from NIAID (U19 AI090023) and NIMH (U19 MH114821)."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "随 scvi-tools 分发，与 scVI 同包；Open Problems 与 scIB 基准把它当作标准对照方法。",
+   "en": "Distributed with scvi-tools alongside scVI; the Open Problems and scIB benchmarks use it as a standard comparison method."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-scimilarity"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "scANVI 需要细胞类型标注；榜单上的整合成绩受标注质量影响。",
+   "en": "scANVI needs cell-type labels, so its integration scores depend on label quality."
+  },
+  {
+   "zh": "scIB 原论文只给文字名次，数值在图中，本记录未转引。",
+   "en": "The original scIB paper gives ranks in words and values in figures, so none are quoted."
+  },
+  {
+   "zh": "批次整合榜用 scIB 衍生指标，不同数据集的指标数不同。",
+   "en": "The batch-integration board uses scIB-derived metrics and the metric count differs by dataset."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "最近更新日期是软件包发布，不代表 scANVI 算法本身有新版本。",
+   "en": "The latest-update date is a package release and does not mean the scANVI algorithm changed."
+  },
+  {
+   "zh": "scANVI 在首个预印本之前的最早代码发布日未核。",
+   "en": "The earliest code release before the first preprint was not checked."
+  },
+  {
+   "zh": "基础模型榜 v0.1.0 中它只是基线组成；批次整合榜另有 v2.1.0 候选版未核。",
+   "en": "On the v0.1.0 foundation-model board it is only part of a baseline; batch-integration release candidates v2.1.0 were not checked."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7829634/",
+   "title": {
+    "zh": "Mol Syst Biol 论文全文（公共存档）",
+    "en": "Mol Syst Biol paper full text (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.15252/msb.20209620",
+   "title": {
+    "zh": "Mol Syst Biol 论文（DOI）",
+    "en": "Mol Syst Biol paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/532895",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://docs.scvi-tools.org/en/stable/user_guide/models/scanvi.html",
+   "title": {
+    "zh": "scvi-tools 的 scANVI 文档",
+    "en": "scvi-tools scANVI documentation"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/scverse/scvi-tools",
+   "title": {
+    "zh": "scvi-tools 仓库",
+    "en": "scvi-tools repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/scvi-tools/",
+   "title": {
+    "zh": "scvi-tools PyPI 页（含 BSD-3-Clause 许可文本）",
+    "en": "scvi-tools PyPI page (with BSD-3-Clause text)"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://docs.scvi-tools.org/en/stable/changelog.html",
+   "title": {
+    "zh": "scvi-tools 更新日志",
+    "en": "scvi-tools changelog"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+   "title": {
+    "zh": "批次整合结果 JSON（v2.0.0）",
+    "en": "Batch-integration results JSON (v2.0.0)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://github.com/openproblems-bio/results/blob/main/foundation_models/v0.1.0/results.json",
+   "title": {
+    "zh": "基础模型结果 JSON（v0.1.0）",
+    "en": "Foundation-model results JSON (v0.1.0)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748196",
+   "title": {
+    "zh": "scIB 原论文",
+    "en": "Original scIB paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "权重记为不明，备注称无统一预训练权重",
+    "en": "Weights were listed as unclear, with a note that there is no single pretrained weight set"
+   },
+   "now": {
+    "zh": "仍无通用权重，但官方在模型库无门槛公开 29 个参考图谱预训练模型，许可 CC BY 4.0",
+    "en": "There is still no general weight set, but the developers publish 29 pretrained reference-atlas models on the model hub without a gate under CC BY 4.0"
+   },
+   "source_url": "https://huggingface.co/api/models?author=scvi-tools",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.code_release",
+  "latest_update (package release, not a model change)",
+  "other_evaluations[0] (values in figures)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-scanvi/",
+  "en": "/bio/benchmark/models/scanvi/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

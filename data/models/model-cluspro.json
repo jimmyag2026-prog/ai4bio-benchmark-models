@@ -1,0 +1,401 @@
+{
+ "id": "model-cluspro",
+ "kind": "model",
+ "short_slug": "cluspro",
+ "names": {
+  "display": {
+   "zh": "ClusPro",
+   "en": "ClusPro"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "ClusPro 为服务器名称，无展开全名",
+   "en": "ClusPro is the server's name with no expanded form"
+  },
+  "aliases": [
+   "ClusPro",
+   "ClusPro 2.0",
+   "ClusPro server",
+   "kozakovvajda"
+  ],
+  "ambiguous_aliases": [
+   "PIPER"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "ClusPro (protein-protein docking server)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2004",
+     "precision": "year",
+     "year_hint": null,
+     "basis": {
+      "zh": "首篇 ClusPro 论文（Bioinformatics）",
+      "en": "First ClusPro paper (Bioinformatics)"
+     },
+     "event_kind": "journal-publication",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1093/bioinformatics/btg371",
+     "verification": "partial",
+     "note": {
+      "zh": "Crossref 记 2004-01-01，服务器上线早于论文的可能未排除",
+      "en": "Crossref lists 2004-01-01; an earlier server launch is not excluded"
+     }
+    }
+   },
+   {
+    "name": "ClusPro AbEMap (antibody epitope server)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2023-05-23",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "研究组新闻页「新服务器上线」",
+      "en": "Research-group news item announcing the new server"
+     },
+     "event_kind": "official-announcement",
+     "timestamp_utc": null,
+     "source_url": "https://www.vajdalab.org/news",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "ClusPro LigTBM (template-based ligand docking)",
+    "id_or_null": null,
+    "first_release": {
+     "date": null,
+     "precision": null,
+     "year_hint": null,
+     "basis": {
+      "zh": "未取得首次上线的一手日期",
+      "en": "No primary page states the first release date"
+     },
+     "event_kind": "official-announcement",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750026/",
+     "verification": "unverified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "本记录以蛋白-蛋白对接服务器为主，并含团队在 CASP16 配体赛道用的 LigTBM 流程",
+   "en": "Centres on the protein-protein docking server and includes the LigTBM pipeline the team used on the CASP16 ligand track"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "structure",
+ "domains_secondary": [
+  "small-molecule",
+  "antibody"
+ ],
+ "one_liner": {
+  "zh": "基于 FFT 刚体采样与聚类的蛋白-蛋白对接网络服务器",
+  "en": "Web server for protein-protein docking by FFT rigid-body sampling and clustering"
+ },
+ "org": {
+  "names": [
+   "Boston University",
+   "Stony Brook University"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "对接服务器（物理采样加模板）",
+  "en": "Docking server (physics plus templates)"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "仅以网络服务器提供，页面声明只可用于非商业用途；未检出公开源码或可下载权重",
+   "en": "Offered only as a web server whose page limits use to noncommercial purposes; no public source or downloadable weights found"
+  }
+ },
+ "first_release": {
+  "date": "2004",
+  "precision": "year",
+  "year_hint": null,
+  "basis": {
+   "zh": "首篇 ClusPro 论文（Bioinformatics）",
+   "en": "First ClusPro paper (Bioinformatics)"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1093/bioinformatics/btg371",
+  "verification": "partial",
+  "note": {
+   "zh": "Crossref 记 2004-01-01；服务器首次上线日期未核",
+   "en": "Crossref lists 2004-01-01; the server's first launch date is unchecked"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2004",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "首篇 ClusPro 论文（Bioinformatics）",
+    "en": "First ClusPro paper (Bioinformatics)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1093/bioinformatics/btg371",
+   "verification": "partial",
+   "note": {
+    "zh": "Crossref 记 2004-01-01",
+    "en": "Crossref lists 2004-01-01"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-10-20",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "CASP16 团队方法论文在线（Proteins）",
+   "en": "CASP16 team methods paper online (Proteins)"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1002/prot.70066",
+  "verification": "verified",
+  "description": {
+   "zh": "论文是方法报告，不是服务器改版；研究组新闻页与首页未见 2025-2026 年的服务器更新说明",
+   "en": "A methods report, not a server revision; the group's news page and home page show no 2025-2026 server update notes"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "服务器在线；未检出近 12 个月的更新说明",
+  "en": "Server online; no update note found in the last 12 months"
+ },
+ "what_it_does": {
+  "zh": "经典做法是 FFT 刚体对接（PIPER）后聚类取大簇。CASP16 中团队把 AlphaFold 采样与 PIPER 对接结合并用 AlphaFold 精修，配体侧用 LigTBM 模板锚定、构象采样与机器学习置信度模型选取。",
+  "en": "The classic pipeline is FFT rigid-body docking (PIPER) followed by clustering. In CASP16 the team combined AlphaFold sampling with PIPER docking and AlphaFold refinement, and on the ligand track used LigTBM template anchoring, conformer sampling and a machine-learning confidence model for selection."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "CASP16 流程的机器学习部分用 PDBbind 衍生数据训练；模板取自 PDB 同源结构",
+    "en": "The CASP16 pipeline's learned parts were trained on PDBbind-derived data; templates come from homologous PDB structures"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750026/"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "CASP 靶标由赛事贡献者解析，不是开发方实验",
+    "en": "CASP targets were solved by contributing labs, not by the developers"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750026/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "CASP16 protein-ligand pose track, groups ClusPro and kozakovvajda (01c)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "评估论文称两个组使用同一方法、参数不同；站内按同一模型记一条",
+    "en": "The assessment paper says the two groups used the same method with different parameters; counted as one model here"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "CASP16 蛋白-蛋白复合物预测",
+    "en": "CASP16 protein-protein complex prediction"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "同一篇团队论文还报告蛋白-蛋白预测流程；该协议未在站内与本模型配对",
+    "en": "The same team paper also covers the protein-protein pipeline; that protocol is not paired with this model on the site"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": null,
+ "claimed_advantage_null_reason": {
+  "zh": "已读的团队论文部分是方法描述，未检出开发方的优势性表述",
+  "en": "The parts of the team paper read are method descriptions, with no advantage claim found"
+ },
+ "independent_evidence": {
+  "zh": "CASP16 配体赛道评估论文在位姿评估中列出该小组的两个组名，并说明二者为同一方法的不同参数。",
+  "en": "The CASP16 ligand-track assessment lists both group names in the pose evaluation and says they are one method with different parameters."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "由波士顿大学与石溪大学的学术研究组运营，网站页脚署名为一个研究室与一个协作组；非公司，服务器声明仅限非商业使用。",
+   "en": "Run by academic groups at Boston University and Stony Brook University, credited in the site footer as a lab and a collaborative group; not a company, and the server limits use to noncommercial purposes."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "已读页面未列出资助方",
+   "en": "The pages read list no funders"
+  },
+  "products_partnerships": {
+   "zh": "同团队另有抗体表位服务器 AbEMap（2023-05-23 上线）；CASP16 论文作者还来自纽约大学、北卡大学教堂山分校及两所乌克兰机构。",
+   "en": "The same team also runs the AbEMap antibody-epitope server (launched 2023-05-23); the CASP16 paper's authors also come from New York University, UNC Chapel Hill and two Ukrainian institutions."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "CASP 里的 ClusPro 与 kozakovvajda 是同一方法的不同参数，不要当作两个模型。",
+   "en": "ClusPro and kozakovvajda in CASP are one method with different parameters, not two models."
+  },
+  {
+   "zh": "配体赛道用的 LigTBM 是配体侧模板方法，与蛋白-蛋白服务器功能不同。",
+   "en": "LigTBM on the ligand track is a template method for ligands, a different function from the protein-protein server."
+  },
+  {
+   "zh": "论文是方法报告而非新版本；未检出 2026 年的服务器更新说明。",
+   "en": "The paper is a methods report, not a new version; no 2026 server update note was found."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "未找到 2026 年的实质更新证据，状态取「仅维护」，不等于已停用。",
+   "en": "No 2026 substantive update was found, so status is maintenance only, which does not mean discontinued."
+  },
+  {
+   "zh": "最近更新日期是方法论文发表日，不是服务器改版日。",
+   "en": "The latest-update date is the methods paper's publication, not a server revision."
+  },
+  {
+   "zh": "未检出公开源码；闭源判断基于未找到，而非开发方声明。",
+   "en": "No public source was found; the closed-source reading rests on absence, not a developer statement."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://cluspro.bu.edu/",
+   "title": {
+    "zh": "官方服务器首页（含使用条款）",
+    "en": "Official server home page (with terms of use)"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://cluspro.bu.edu/publications.php",
+   "title": {
+    "zh": "官方引用与论文列表",
+    "en": "Official citation and publications list"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1002/prot.70066",
+   "title": {
+    "zh": "CASP16 团队方法论文（DOI）",
+    "en": "CASP16 team methods paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750026/",
+   "title": {
+    "zh": "CASP16 团队方法论文（公共存档）",
+    "en": "CASP16 team methods paper (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
+   "title": {
+    "zh": "CASP16 配体赛道评估论文",
+    "en": "CASP16 ligand-track assessment paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://www.vajdalab.org/news",
+   "title": {
+    "zh": "研究组新闻页",
+    "en": "Research-group news page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1093/bioinformatics/btg371",
+   "title": {
+    "zh": "首篇 ClusPro 论文",
+    "en": "First ClusPro paper"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "first_release",
+  "open_status.code",
+  "family.members[2].first_release",
+  "training_data.b_private_licensed"
+ ],
+ "as_of": "2026-12-08",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-cluspro/",
+  "en": "/bio/benchmark/models/cluspro/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

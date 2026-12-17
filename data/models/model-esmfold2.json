@@ -1,0 +1,486 @@
+{
+ "id": "model-esmfold2",
+ "kind": "model",
+ "short_slug": "esmfold2",
+ "names": {
+  "display": {
+   "zh": "ESMFold2",
+   "en": "ESMFold2"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方只用 ESMFold2，无展开全名",
+   "en": "Official materials use ESMFold2 only; no expanded name"
+  },
+  "aliases": [
+   "ESMFold2",
+   "ESMFold2-Fast",
+   "ESMFold2 Pro"
+  ],
+  "ambiguous_aliases": [
+   "ESMFold",
+   "ESM"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖 ESMFold2 与其 Fast/Pro 变体；ESM C 与 ESM Atlas 各自单列",
+  "en": "Covers ESMFold2 with its Fast and Pro variants; ESM C and the ESM Atlas are separate entries"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "protein"
+ ],
+ "one_liner": {
+  "zh": "蛋白语言模型驱动的共折叠模型，推理不依赖 MSA 检索，与序列库同期发布",
+  "en": "Protein-language-model co-folding that needs no MSA retrieval, released alongside a sequence atlas"
+ },
+ "org": {
+  "names": [
+   "Biohub",
+   "EvolutionaryScale"
+  ],
+  "global_entity_ids": [
+   "evolutionary-scale"
+  ]
+ },
+ "org_type": "nonprofit-institute",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "共折叠（单序列 PLM）",
+  "en": "Co-folding (single-sequence PLM)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (ESMFold2, ESMFold2-Fast, ESMFold2.1, ESMFold2.1-Fast; Hugging Face metadata)",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与四个权重仓库均为 MIT；2.1 版修正无序区置信度偏高；README 要求遵守使用政策",
+   "en": "Code and all four ESMFold2-family weight repositories are MIT; version 2.1 fixes inflated confidence in disordered regions; the README asks users to follow the developer use policy"
+  }
+ },
+ "first_release": {
+  "date": "2026-05-27",
+  "precision": "day",
+  "event_kind": "product-update",
+  "basis": {
+   "zh": "研究机构发布页（HF 仓库 2026-05-13 创建，不作首发依据）",
+   "en": "Research-institute release page (HF repos created 2026-05-13, not used as first release)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-05-27",
+   "precision": "day",
+   "event_kind": "product-update",
+   "basis": {
+    "zh": "机构发布页",
+    "en": "Institute release page"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": {
+   "date": "2026-05-27",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "Hugging Face 权重随发布公开",
+    "en": "Weights public on Hugging Face at release"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/biohub/ESMFold2",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-05-27",
+   "precision": "day",
+   "event_kind": "product-update",
+   "basis": {
+    "zh": "机构发布页，与 ESM C、ESM Atlas 同时发布",
+    "en": "Institute release page, published with ESM C and the ESM Atlas"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-12-04",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "esm SDK v3.5.1（默认改用 ESMFold2.1）",
+   "en": "esm SDK v3.5.1 (defaults switched to ESMFold2.1)"
+  },
+  "event_kind": "new-weights",
+  "timestamp_utc": "2026-12-04T21:45:36Z",
+  "source_url": "https://github.com/Biohub/esm/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "ESMFold2.1 与 ESMFold2.1-Fast 重训了置信度头，修正无序区 pLDDT 偏高，其余权重与 2 版相同；此前 v3.5.0（2026-11-18）加入 fast 与 big 模式",
+   "en": "ESMFold2.1 and 2.1-Fast retrain the confidence head to fix inflated pLDDT in disordered regions, with all other weights identical to version 2; v3.5.0 (2026-11-18) added fast and big modes"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "SDK 近期仍有补丁发布",
+  "en": "The SDK still ships patch releases"
+ },
+ "what_it_does": {
+  "zh": "把进化信息放进预训练蛋白语言模型，推理时不检索 MSA，可直接预测多分子复合物，并附 binder 设计管线。与 [[m:model-alphafold3|AlphaFold3]]、[[m:model-boltz-2|Boltz-2]] 的区别在于无需 MSA、推理更快；[[m:model-esm3|ESM3]] 与 [[m:model-esm-c|ESM C]] 为同门前作。",
+  "en": "Puts evolutionary information inside a pretrained protein language model, predicts multi-chain complexes without MSA retrieval at inference, and ships a binder design pipeline. Unlike [[m:model-alphafold3|AlphaFold3]] and [[m:model-boltz-2|Boltz-2]] it needs no MSA and runs faster; [[m:model-esm3|ESM3]] and [[m:model-esm-c|ESM C]] are its siblings."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB 加 AFDB（截止 2021-09），语言模型部分用 ESM C 序列库",
+    "en": "PDB plus AFDB (cut-off 2021-09), with the ESM C sequence corpus for the language model"
+   },
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "未见把湿实验结果回灌训练的说法",
+    "en": "No claim that wet-lab results were fed back into training"
+   },
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "5 个靶点的 binder 设计经湿实验检测（未核实 / unverified）",
+    "en": "Binder designs for five targets were assayed in the wet lab (unverified)"
+   },
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "同一发布内共享的 binder campaign",
+    "en": "Binder campaign shared across the release"
+   },
+   "modality": "mini-binder; antibody-derived",
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "分母未披露；预印本全文被限流，且该 campaign 为同一发布内多个模型共享，无法归给单一模型（未核实 / unverified）",
+    "en": "Denominators undisclosed; the preprint full text is rate-limited and the campaign is shared across several models in one release, so it cannot be attributed to a single model (unverified)"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "institutional news plus shared preprint",
+   "source_type": "self",
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "date": {
+    "date": "2026-05-27",
+    "precision": "day",
+    "event_kind": "product-update",
+    "basis": {
+     "zh": "机构发布页",
+     "en": "Institute release page"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "unverified",
+   "note": {
+    "zh": "不是 ESMFold2 专属的湿实验论文，也不是独立复现；命中率不给数字（未核实 / unverified）",
+    "en": "Not an ESMFold2-specific wet-lab paper and not an independent replication; no hit-rate figures are given (unverified)"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-31-foldbench",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "FoldBench no-MSA complexes / antibody-antigen",
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "模型卡数值经二手转述；另有竞品论文用不同抗体子集给出的另一组数字",
+    "en": "Model-card figures reach the site second-hand; a competitor paper reports another set on a different antibody subset"
+   }
+  },
+  {
+   "benchmark_id": "bench-34-abbibench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "AbBiBench structure-prediction entry",
+   "source_url": null,
+   "confidence": "medium",
+   "verification": "unverified",
+   "note": {
+    "zh": "依据只是本站自己的页面（未核实 / unverified）；且该类条目实为 benchmark 方登记的论文图相关性，不是提交或复跑",
+    "en": "The basis is the site's own page (unverified), and such entries are paper-figure correlations registered by the benchmark, not submissions or reruns"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "同期发布的结构库",
+    "en": "Sequence and structure atlas released alongside"
+   },
+   "category": "resource-release",
+   "detail": {
+    "zh": "发布含 68 亿序列、11 亿预测结构的库，规模为官方口径，不是 benchmark 成绩",
+    "en": "The release includes an atlas of 6.8B sequences and 1.1B predicted structures; these are official scale figures, not benchmark results"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "竞品团队的评测",
+    "en": "Competitor-run evaluation"
+   },
+   "category": "competitor-reported",
+   "detail": {
+    "zh": "[[m:model-opendde|OpenDDE]] 技术报告用自定义抗体子集评测本模型，口径与开发方不同，未经独立复现",
+    "en": "The [[m:model-opendde|OpenDDE]] report evaluates this model on a self-defined antibody subset under a different protocol, with no independent replication"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "托管与转述",
+    "en": "Hosting and second-hand accounts"
+   },
+   "category": "second-hand",
+   "detail": {
+    "zh": "第三方平台已上线托管，模型卡数字多经平台与社区文章转述（二手）",
+    "en": "A third-party platform hosts the model, and its card figures mostly reach readers through platform and community write-ups (second-hand)"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称不依赖 MSA 即可在蛋白-蛋白与抗体-抗原上达到或超过 AlphaFold3 与 Protenix-v1（自报，无独立复现）。",
+  "en": "Developers report matching or beating AlphaFold3 and Protenix-v1 on protein-protein and antibody-antigen targets without MSAs (self-reported, no independent replication)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "两组数字分别为开发方与竞品自报，均未独立复现",
+  "en": "Both figure sets are self-reported, by developer and competitor; neither was replicated"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Biohub 是 2016 年成立的 501(c)(3) 非营利生物医学研究机构，由 Chan Zuckerberg Initiative 支持，位于加州 Redwood City。公益公司 EvolutionaryScale 的团队 2025-11-06 经与 Chan Zuckerberg Initiative 的战略交易并入 Biohub，其联合创始人出任 Biohub 科学负责人；条款未披露，双方未称收购。",
+   "en": "Biohub is a 501(c)(3) nonprofit biomedical research organization founded in 2016, supported by the Chan Zuckerberg Initiative and based in Redwood City, California. The team of EvolutionaryScale, a public benefit company, joined Biohub on 2025-11-06 through a strategic transaction with the Chan Zuckerberg Initiative, and its co-founder became Biohub's head of science; terms were not disclosed and neither side called it an acquisition."
+  },
+  "funding": {
+   "zh": "Biohub 资金来自 Chan Zuckerberg Initiative 的慈善资助，无融资轮次，金额未披露。EvolutionaryScale 并入前于 2024-06 获超 1.42 亿美元种子轮，Lux Capital 等领投，Amazon 与 NVIDIA 旗下 NVentures 参投（据媒体报道）。",
+   "en": "Biohub is funded philanthropically by the Chan Zuckerberg Initiative, with no funding rounds and undisclosed amounts. Before joining, EvolutionaryScale raised a seed round of over $142M in 2024-06, co-led by Lux Capital and others, with Amazon and NVIDIA's NVentures participating (per media reports)."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "2026-05-27 与 ESM C、序列库同时发布，并在 Biohub 平台免费托管；官方还用本模型管线为 5 个癌症与免疫靶点做 binder 设计。Biohub 计划 2028 年前把算力扩至 10,000 块 GPU。",
+   "en": "Released on 2026-05-27 together with ESM C and the atlas and hosted free on Biohub's platform; the developers also ran the pipeline to design binders for five cancer and immunology targets. Biohub plans to expand its compute to 10,000 GPUs by 2028."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-esm3",
+   "model-esm-c",
+   "model-alphafold3",
+   "model-boltz-2"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "自报数字集中在 FoldBench，和 PoseBusters 系口径不可横比。",
+   "en": "Self-reported numbers sit on FoldBench and are not comparable with PoseBusters-style protocols."
+  },
+  {
+   "zh": "抗体-抗原「优于 AF3」有两组互不相同的口径，分别出自开发方与竞品。",
+   "en": "The antibody-antigen claim exists in two different protocols, one from the developer and one from a competitor."
+  },
+  {
+   "zh": "无 MSA 的真实价值是速度与易用，精度主张仍待独立评测。",
+   "en": "The real value of dropping MSAs is speed and ease of use; the accuracy claim still awaits independent evaluation."
+  },
+  {
+   "zh": "设计验证的分母未披露，命中率不可引用。",
+   "en": "The design-validation denominators are undisclosed, so hit rates cannot be cited."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "湿实验 campaign 为同一发布内多模型共享，预印本全文被限流，不给数字（未核实 / unverified）。",
+   "en": "The wet-lab campaign is shared across the release's models and the preprint is rate-limited, so no figures are given (unverified)."
+  },
+  {
+   "zh": "Runs N' Poses 的「达到或超过 AF3」在官方材料中找不到对应数值，按未证实处理。",
+   "en": "The Runs N' Poses claim has no matching figure in official material and is treated as unconfirmed."
+  },
+  {
+   "zh": "许可元数据在同组织模型间不一致，开放程度无法定论。",
+   "en": "Licence metadata is inconsistent across the organisation's models, so openness cannot be settled."
+  },
+  {
+   "zh": "AbBiBench 一项的依据只是本站页面，显示为未核实。",
+   "en": "The AbBiBench line rests on the site's own page and is shown as unverified."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "title": {
+    "zh": "机构发布页：蛋白生物学世界模型",
+    "en": "Institute release page: a world model of protein biology"
+   },
+   "kind": "official-site",
+   "date": {
+    "date": "2026-05-27",
+    "precision": "day",
+    "event_kind": "product-update",
+    "basis": {
+     "zh": "发布日",
+     "en": "Release date"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://huggingface.co/biohub/ESMFold2",
+   "title": {
+    "zh": "Hugging Face 模型卡",
+    "en": "Hugging Face model card"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/evolutionaryscale/esm/releases",
+   "title": {
+    "zh": "esm SDK 版本页",
+    "en": "esm SDK releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://rosettacommons.org/2026/06/09/biohub-releases-open-source-models-that-utilize-evolution-to-design-disease-target-binders/",
+   "title": {
+    "zh": "社区转述（二手）",
+    "en": "Community write-up (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  },
+  {
+   "url": "https://www.gunder.com/en/news-insights/client-news/gunderson-client-evolutionaryscale-team-joins-biohub-in-strategic-transaction-with-chan-zuckerberg-initiative",
+   "title": {
+    "zh": "团队并入公告",
+    "en": "Announcement of the team joining"
+   },
+   "kind": "press",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": {
+    "zh": "2026-10-30",
+    "en": "2026-10-30"
+   },
+   "now": {
+    "zh": "2026-11-09（v3.4.3 为更晚发布）",
+    "en": "2026-11-09 (v3.4.3 is the later release)"
+   },
+   "source_url": "https://github.com/evolutionaryscale/esm/releases",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.event_kind",
+   "was": {
+    "zh": "新权重",
+    "en": "new weights"
+   },
+   "now": {
+    "zh": "补丁：v3.4.3 只是 bug 与依赖修复，新权重属 2026-10-30 的前一版",
+    "en": "Patch: v3.4.3 is only bug and dependency fixes; the new weights belong to the 2026-10-30 release"
+   },
+   "source_url": "https://github.com/evolutionaryscale/esm/releases",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "minibinder 与抗体衍生格式的命中率区间",
+    "en": "hit-rate ranges for minibinders and antibody-derived formats"
+   },
+   "now": {
+    "zh": "不给数字：预印本全文被限流，campaign 为同一发布内多模型共享（未核实 / unverified）",
+    "en": "No figures: the preprint is rate-limited and the campaign is shared across the release's models (unverified)"
+   },
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "代码与权重许可均无法定论（各卡元数据不一致）",
+    "en": "Neither code nor weights licence settled (card metadata inconsistent)"
+   },
+   "now": {
+    "zh": "代码 LICENSE.md 与 ESMFold2 家族四个权重仓库均为 MIT",
+    "en": "The code LICENSE.md and all four ESMFold2-family weight repositories are MIT"
+   },
+   "source_url": "https://github.com/Biohub/esm/blob/main/LICENSE.md",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "wetlab_validation[0].success_rate",
+  "benchmarks_reported[1].source_url",
+  "open_status.code"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-esmfold2/",
+  "en": "/bio/benchmark/models/esmfold2/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

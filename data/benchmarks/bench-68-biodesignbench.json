@@ -1,0 +1,762 @@
+{
+ "id": "bench-68-biodesignbench",
+ "kind": "benchmark",
+ "nn": "68",
+ "short_slug": "biodesignbench",
+ "names": {
+  "display": {
+   "zh": "BioDesignBench",
+   "en": "BioDesignBench"
+  },
+  "full": {
+   "zh": "LLM 智能体蛋白设计评测（BioDesignBench）",
+   "en": "BioDesignBench: benchmarking LLM agents for computational protein design"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "BioDesignBench",
+   "BioDesignBench Leaderboard"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一基准，只有一次榜单快照，无版本家族。",
+  "en": "A single benchmark with one board snapshot; no family of versions."
+ },
+ "domain": "text-agents",
+ "domains_secondary": [
+  "protein",
+  "generation"
+ ],
+ "inclusion": "added-2026-11",
+ "type": "E+D",
+ "type_note": {
+  "zh": "智能体工具环境加计算 oracle 评分",
+  "en": "Agent tool environment scored by a computational oracle"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "Boltz-2 重预测与 LLM 评审，无湿实验",
+   "en": "Boltz-2 re-prediction and LLM judges, no wet lab"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Duke University"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "给 LLM 智能体一套蛋白设计工具，按计算指标与流程评分看能否完成设计任务",
+  "en": "Gives LLM agents a protein-design toolkit and scores design tasks on computed metrics and process."
+ },
+ "first_release": {
+  "date": "2026-05-08",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 bioRxiv v1；榜单数据文件标注更早的 2026-04-14，但不能证明当日已公开。",
+   "en": "Preprint bioRxiv v1; the board's data file carries an earlier 2026-04-14 date, which does not prove public availability."
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.06.723381",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-04-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单数据文件标注的更新日（不能证明当日已公开）",
+    "en": "Last-updated date in the board's data file (does not prove public availability)"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2026-05-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 bioRxiv v1",
+    "en": "Preprint bioRxiv v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.06.723381",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-06-28",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 bioRxiv v2",
+   "en": "Preprint bioRxiv v2"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.06.723381",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "预印本 v2 上线；仓库说明 2026-06-24 更新分数与示例任务，榜单数据仍停在 2026-04-14 快照。",
+   "en": "Preprint v2 posted; the repository README updated scores and a demo task on 2026-06-24, while the board stays at the 2026-04-14 snapshot."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "组织方未公告新一版或新一轮评测。",
+  "en": "The organisers have not announced a new version or round."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "低频；榜单只有 2026-04 一次快照",
+  "en": "Low frequency; the board has a single April 2026 snapshot"
+ },
+ "scale": {
+  "summary": {
+   "zh": "76 道专家整理的蛋白设计任务，17 个参考工具，100 分混合评分；榜单 11 行。",
+   "en": "76 expert-curated protein-design tasks, 17 reference tools, a 100-point hybrid score; 11 board rows."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "任务数",
+     "en": "Tasks"
+    },
+    "value": "76",
+    "unit": null,
+    "version": "2026-04-14 board"
+   },
+   {
+    "label": {
+     "zh": "参考 MCP 工具",
+     "en": "Reference MCP tools"
+    },
+    "value": "17",
+    "unit": null,
+    "version": "repository"
+   },
+   {
+    "label": {
+     "zh": "设计矩阵",
+     "en": "Design matrix"
+    },
+    "value": "2 × 5",
+    "unit": null,
+    "version": "repository"
+   },
+   {
+    "label": {
+     "zh": "评分满分（算法 / LLM 评审）",
+     "en": "Maximum score (algorithmic / LLM judge)"
+    },
+    "value": "100 (72 / 28)",
+    "unit": null,
+    "version": "2026-04-14 board"
+   },
+   {
+    "label": {
+     "zh": "质量项（Boltz-2 重预测）",
+     "en": "Quality component (Boltz-2 re-prediction)"
+    },
+    "value": "35",
+    "unit": "points",
+    "version": "2026-04-14 board"
+   },
+   {
+    "label": {
+     "zh": "榜单行（人类 2、固定流程 1、LLM 4×2 模式）",
+     "en": "Board rows (2 human, 1 pipeline, 4 LLMs × 2 modes)"
+    },
+    "value": "11",
+    "unit": null,
+    "version": "2026-04-14 board"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "无湿实验；设计质量全由结构预测计算。",
+  "en": "No wet lab; design quality is computed entirely from structure prediction."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "智能体经 MCP 调用生成、预测与物理工具，完成从头设计或改造任务，提交候选序列与结构。",
+   "en": "Agents call generative, predictive and physics tools over MCP to complete de novo or redesign tasks and submit candidate sequences and structures."
+  },
+  "truth": {
+   "zh": "无实验真值：质量项由 Boltz-2 重预测的结构置信度指标计算，其余由规则与 LLM 评审给分。",
+   "en": "No experimental truth: quality comes from Boltz-2 re-predicted confidence metrics; the rest from rules and LLM judges."
+  },
+  "metric_primary": {
+   "zh": "100 分混合总分",
+   "en": "100-point hybrid score"
+  },
+  "metric_secondary": [
+   {
+    "zh": "六个分项（方法、编排、质量等）",
+    "en": "Six components (approach, orchestration, quality, etc.)"
+   },
+   {
+    "zh": "按设计方式与分子类别的分项分",
+    "en": "Scores by design approach and molecule class"
+   }
+  ],
+  "version_traps": {
+   "zh": "须写明工具呈现模式（guided 或 unguided）、榜单快照日与评审模型；人类上限、人类专家与固定流程行是参照，不是参赛条目。",
+   "en": "State the tool mode (guided or unguided), board snapshot and judge models; the human oracle, human expert and pipeline rows are references, not entries."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+   "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+  },
+  "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+  "snapshot_date": {
+   "date": "2026-04-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单数据文件标注的更新日",
+    "en": "Last-updated date in the board's data file"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "Human Oracle",
+    "model_id": null,
+    "site_model": false,
+    "score": "74.85",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": {
+     "zh": "人类上限参照，质量项仅 26.24/35；不参与名次",
+     "en": "Human upper-bound reference; quality only 26.24/35; not ranked"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Human Expert",
+    "model_id": null,
+    "site_model": false,
+    "score": "61.25",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": {
+     "zh": "人类专家参照，高于所有 LLM 智能体；不参与名次",
+     "en": "Human expert reference, above every LLM agent; not ranked"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 1,
+    "model_label": "DeepSeek V3 (unguided)",
+    "model_id": null,
+    "site_model": false,
+    "score": "60.43",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": {
+     "zh": "LLM 智能体第一；开放权重模型，不在本站前沿模型类别内",
+     "en": "Top LLM agent; an open-weight model outside the site's frontier-model category"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "DeepSeek V3 (guided)",
+    "model_id": null,
+    "site_model": false,
+    "score": "58.46",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 3,
+    "model_label": "GPT-5 (unguided)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "55.61",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": {
+     "zh": "本站模型中最佳",
+     "en": "Best site model"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 4,
+    "model_label": "GPT-5 (guided)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "55.26",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Hardcoded Pipeline",
+    "model_id": null,
+    "site_model": false,
+    "score": "54.20",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": {
+     "zh": "非 LLM 固定流程参照；不参与名次",
+     "en": "Non-LLM fixed pipeline reference; not ranked"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 5,
+    "model_label": "Claude Sonnet 4.5 (guided)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "50.23",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 6,
+    "model_label": "Claude Sonnet 4.5 (unguided)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "41.17",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 7,
+    "model_label": "Gemini 2.5 Pro (guided)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "8.75",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 8,
+    "model_label": "Gemini 2.5 Pro (unguided)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "8.11",
+    "score_unit": "/100",
+    "metric": {
+     "zh": "100 分混合总分（72 分算法评分含 Boltz-2 重预测，28 分 LLM 评审）",
+     "en": "100-point hybrid score: 72 algorithmic points incl. Boltz-2 re-prediction, 28 LLM-judge points"
+    },
+    "eval_set": "BioDesignBench 76 tasks, leaderboard snapshot 2026-04-14",
+    "source_type": "board",
+    "date": {
+     "date": "2026-04-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单数据文件中的提交日",
+      "en": "Submission date in the board's data file"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 2,
+  "best_site_model": 4,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "名次只排 LLM 智能体；人类专家 61.25、人类上限 74.85 均高于所有 LLM。质量分来自 Boltz-2 预测，未经实验验证。",
+   "en": "Ranks cover LLM agents only; the human expert (61.25) and human oracle (74.85) beat every LLM. Quality comes from Boltz-2 predictions, not experiments."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-frontier-llms",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "官方榜单含 GPT-5、Claude Sonnet 4.5、Gemini 2.5 Pro 各两种工具呈现模式；按模型集合计一格",
+    "en": "The official board lists GPT-5, Claude Sonnet 4.5 and Gemini 2.5 Pro in two tool modes each; counted as one family cell"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [
+  {
+   "model_id": "model-boltz-2",
+   "note": {
+    "zh": "Boltz-2 是评分器，同时也在智能体工具箱里，不是被测模型。",
+    "en": "Boltz-2 is the scoring oracle and also a tool in the agents' toolbox; it is not a tested model."
+   },
+   "source_url": "https://github.com/RomeroLab/BioDesignBench"
+  },
+  {
+   "model_id": "model-biomni",
+   "note": {
+    "zh": "官方仓库含 Biomni 的智能体包装器，但榜单没有它的条目。",
+    "en": "The official repository ships a Biomni agent wrapper, but the board has no Biomni entry."
+   },
+   "source_url": "https://github.com/RomeroLab/BioDesignBench"
+  }
+ ],
+ "n_models_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "经官方榜单的提交流程评测（任务私有、提交带 canary），本地可用官方仓库与参考工具服务自测。报告须写明 guided 或 unguided 模式、评审模型与运行次数；若要谈功能，须另做湿实验。可搭配 [[b:bench-40-motifbench|MotifBench]] 与 [[b:bench-28-adaptyv|Adaptyv]]。",
+  "en": "Evaluate through the official board's submission flow (private tasks, canary-tagged submissions); test locally with the official repository and reference tool server. Report guided or unguided mode, judge models and number of runs; functional claims need your own wet lab. Pair with [[b:bench-40-motifbench|MotifBench]] and [[b:bench-28-adaptyv|Adaptyv]]."
+ },
+ "pairs_with": [
+  "bench-40-motifbench",
+  "bench-28-adaptyv",
+  "bench-41-bioml-bench"
+ ],
+ "caveats": [
+  {
+   "zh": "质量分（35 分）由 Boltz-2 预测给出，而 Boltz-2 也在智能体工具箱里，智能体可以直接针对评分器优化。",
+   "en": "The 35-point quality score comes from Boltz-2 predictions, and Boltz-2 is also in the agents' toolbox, so agents can optimise directly against the grader."
+  },
+  {
+   "zh": "人类专家对照为 61.25 分，仍高于所有 LLM 智能体；人类上限仅 74.85 分，质量项 26.24/35，评分天花板受预测器限制。",
+   "en": "The human expert baseline scores 61.25, above every LLM agent; the human oracle reaches only 74.85 (quality 26.24/35), so the predictor caps the ceiling."
+  },
+  {
+   "zh": "完全没有湿实验，分数不代表设计出的蛋白有功能。",
+   "en": "There is no wet lab at all, so scores say nothing about whether designs function."
+  },
+  {
+   "zh": "28 分来自 LLM 评审团，方法与编排分奖励按预期调用工具，测的更多是流程合规而非设计成功。",
+   "en": "Twenty-eight points come from LLM judges, and approach and orchestration points reward expected tool use: process compliance more than design success."
+  },
+  {
+   "zh": "榜单只有 2026-04-14 一次快照、单次运行、未报置信区间，相差几分的条目无法区分。",
+   "en": "The board has one snapshot (2026-04-14), single runs and no confidence intervals, so entries a few points apart cannot be separated."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.05.06.723381v2",
+   "title": {
+    "zh": "预印本（bioRxiv）",
+    "en": "Preprint (bioRxiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/RomeroLab/BioDesignBench",
+   "title": {
+    "zh": "官方仓库（评分流程与智能体框架）",
+    "en": "Official repository (scoring pipeline and agent harness)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard",
+   "title": {
+    "zh": "官方榜单",
+    "en": "Official board"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.first_public_evidence"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-68-biodesignbench/",
+  "en": "/bio/benchmark/benchmarks/biodesignbench/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

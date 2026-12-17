@@ -1,0 +1,394 @@
+{
+ "id": "model-gnina",
+ "kind": "model",
+ "short_slug": "gnina",
+ "names": {
+  "display": {
+   "zh": "GNINA",
+   "en": "GNINA"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方文档与论文只用 GNINA 这一名称，未给展开",
+   "en": "Documentation and papers use only the name GNINA and give no expansion"
+  },
+  "aliases": [
+   "GNINA",
+   "gnina",
+   "GNINA 1.0",
+   "GNINA 1.3"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "1.0 至 1.3.x 是同一软件的版本线，不拆成独立模型",
+  "en": "Versions 1.0 to 1.3.x are one software line and are not split into separate models"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "用 3D 卷积神经网络对对接姿态打分与重排的分子对接软件",
+  "en": "Molecular docking software that scores and reranks poses with 3D convolutional neural networks"
+ },
+ "org": {
+  "names": [
+   "University of Pittsburgh (Department of Computational and Systems Biology)",
+   "Carnegie Mellon University (Computational Biology Department)",
+   "University of Oxford (Department of Biochemistry)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "GB"
+ ],
+ "model_class": {
+  "zh": "CNN 重打分的对接软件",
+  "en": "Docking software with CNN rescoring"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Apache-2.0 for the legacy models repository; the licence of the 1.3 default ensemble is not stated separately",
+  "code_license": "GPL / Apache-2.0 dual (README: GPL because of OpenBabel; Apache only if OpenBabel references are removed)",
+  "license_changed": null,
+  "note": {
+   "zh": "双许可：GPL（因 OpenBabel）或移除 OpenBabel 后的 Apache-2.0；旧模型库为 Apache-2.0",
+   "en": "Dual licence: GPL (due to OpenBabel) or Apache-2.0 once OpenBabel is removed; the legacy models repository is Apache-2.0"
+  }
+ },
+ "first_release": {
+  "date": "2020-12-30",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 首个标签 v1.0-rc.1（预发布）",
+   "en": "First GitHub tag v1.0-rc.1 (pre-release)"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": "2020-12-30T17:18:14Z",
+  "source_url": "https://github.com/gnina/gnina/releases",
+  "verification": "verified",
+  "note": {
+   "zh": "仓库 2015 年创建、更早的 CNN 打分论文均不作依据",
+   "en": "The 2015 repository creation and earlier CNN-scoring papers are not used"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2021-01-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "ChemRxiv 预印本（GNINA 1.0）",
+    "en": "ChemRxiv preprint (GNINA 1.0)"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.26434/chemrxiv.13578140.v1",
+   "verification": "partial",
+   "note": {
+    "zh": "取自 Crossref 的发布日期",
+    "en": "Date from Crossref"
+   }
+  },
+  "journal_online": {
+   "date": "2021-06-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Journal of Cheminformatics 发表（GNINA 1.0）",
+    "en": "Journal of Cheminformatics (GNINA 1.0)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1186/s13321-021-00522-2",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 在线日",
+    "en": "Crossref online date"
+   }
+  },
+  "code_release": {
+   "date": "2020-12-30",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 首个标签 v1.0-rc.1（预发布）",
+    "en": "First GitHub tag v1.0-rc.1 (pre-release)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2020-12-30T17:18:14Z",
+   "source_url": "https://github.com/gnina/gnina/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-06-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布 v1.3.3",
+   "en": "GitHub release v1.3.3"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2026-06-29T14:47:27Z",
+  "source_url": "https://github.com/gnina/gnina/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "小修复与代码改进，并加入 pygnina 的初始实现；此后 2026-10 的提交是脚本修补，不计新版本",
+   "en": "Minor fixes plus an initial pygnina implementation; the 2026-10 commits are script patches and not a new version"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-06 发布 v1.3.3，仓库 2026-10 仍有提交",
+  "en": "v1.3.3 released 2026-06; commits continued in 2026-10"
+ },
+ "what_it_does": {
+  "zh": "分子对接软件：先采样生成配体姿态，再用 3D CNN 评分函数打分与重排（1.3 版默认是 3 个模型的集成，底层改用 PyTorch）。支持共价对接，并提供知识蒸馏的快速 CNN 评分以服务高通量筛选。",
+  "en": "Molecular docking software: it samples ligand poses, then scores and reranks them with 3D CNN scoring functions (the 1.3 default is an ensemble of three models, now on PyTorch). It supports covalent docking and offers knowledge-distilled fast CNN scoring for high-throughput screening."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "CrossDocked2020 v1.3（蒸馏模型沿用教师模型的数据）；旧版含 PDBbind v2016",
+    "en": "CrossDocked2020 v1.3 (distilled models reuse their teachers' data); older models include PDBbind v2016"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874439"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文未提及私有训练数据",
+    "en": "The paper mentions no private training data"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874439"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874439"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "论文称无新数据集，全为计算评估",
+    "en": "The paper says no datasets were generated; evaluation is computational"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874439"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-05-posebusters",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "PoseBusters benchmark set, 308 redocking complexes; GNINA 1.3 paper: redocking Top1 (RMSD ≤ 2 Å) from 69% (GNINA 1.0) to 67% (1.3), default CNN ensemble (05b)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874439",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "正文一句给出 69%→67%；308 取自补充材料 Table S4，论文未写 V2 字样，本轮未重开补充材料",
+    "en": "One sentence gives 69% to 67%; 308 comes from Table S4 of the supplement, the paper does not say V2, and the supplement was not reopened"
+   }
+  },
+  {
+   "benchmark_id": "bench-33-posex",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "PoseX cross-docking (1,312 entries), arXiv v2 text: GNINA 56.0% RMSD < 2 Å; the self-docking set has 718 entries (33b)",
+   "source_url": "https://arxiv.org/html/2505.01700v2",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "56.0% 出现在讨论带松弛的 RMSD<2Å 成功率的段落；论文只写 Docker latest，未区分 1.0 与 1.3",
+    "en": "56.0% appears in a passage on RMSD<2Å success with relaxation; the paper lists only the Docker 'latest' image, with no 1.0 or 1.3 label"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "GNINA 1.0 论文：重对接与交叉对接",
+    "en": "GNINA 1.0 paper: redocking and cross-docking"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "定义口袋时 CNN 重打分相对 Vina：重对接 Top1 58%→73%，交叉对接 27%→37%（检索摘要）",
+    "en": "With a defined pocket, CNN rescoring versus Vina: redocking Top1 58% to 73%, cross-docking 27% to 37% (search summary)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：1.3 版重训 CNN 评分并加入知识蒸馏评分器以加速筛选；PoseBusters 重对接 Top1 由 69% 微降至 67%。",
+  "en": "Developers report: version 1.3 retrains the CNN scorers and adds distilled scorers to speed screening; PoseBusters redocking Top1 dips slightly from 69% to 67%."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "PoseX 基准论文把它列为 5 种物理方法中的领先者，交叉对接 RMSD<2Å 成功率 56.0%。",
+  "en": "The PoseX benchmark paper calls it the leading physics-based method among five, with 56.0% RMSD<2Å success in cross-docking."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "美国匹兹堡大学计算与系统生物学系的学术团队，合作者来自卡内基梅隆大学计算生物学系与牛津大学生物化学系；GitHub 组织为 gnina。",
+   "en": "An academic team in the Department of Computational and Systems Biology at the University of Pittsburgh, with collaborators from Carnegie Mellon University and Oxford's Department of Biochemistry; GitHub organisation gnina."
+  },
+  "funding": {
+   "zh": "1.3 论文致谢：NIGMS R35GM140753、匹兹堡大学研究计算中心算力；一位作者获 BBSRC 与 Evotec（UK）经牛津跨学科生物科学培训伙伴的资助。",
+   "en": "The 1.3 paper acknowledges NIGMS R35GM140753 and University of Pittsburgh computing; one author is funded by BBSRC and Evotec (UK) via Oxford's Interdisciplinary Biosciences DTP."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "配套 Docker 镜像、独立的 PyTorch 训练工具 gnina-torch 与 CrossDocked2020 数据集。",
+   "en": "Ships Docker images, with the separate PyTorch training tool gnina-torch and the CrossDocked2020 dataset alongside."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "1.0 与 1.3 的数字不能互比：框架、训练集与默认模型集成都变了。",
+   "en": "Numbers for 1.0 and 1.3 are not comparable: framework, training set and default ensemble all changed."
+  },
+  {
+   "zh": "PoseX 的 56.0% 与 PoseBusters 的 67% 是不同基准、不同指标，不能放在一起读。",
+   "en": "PoseX's 56.0% and PoseBusters' 67% come from different benchmarks and metrics and should not be read together."
+  },
+  {
+   "zh": "PoseBusters 补充材料同时给 RMSD 与“RMSD 且 PB 有效”两组条形，条形与方法的对应未确认。",
+   "en": "The PoseBusters supplement shows both RMSD and RMSD-plus-PB-valid bars; their mapping to methods was not confirmed."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "首发日期取首个 GitHub 标签；仓库与 CNN 打分思路更早，具体首次公开日未核。",
+   "en": "First release uses the first GitHub tag; the repository and CNN-scoring idea are older and the exact first public date is unchecked."
+  },
+  {
+   "zh": "论文称 PoseBusters 评估用 308 对，未写 V2；与 V2 的对应是依据数量的推断。",
+   "en": "The paper evaluates 308 pairs and does not say V2; the V2 mapping is inferred from the count."
+  },
+  {
+   "zh": "GPL 因 OpenBabel 而适用；只有移除其引用后才能按 Apache-2.0 使用。",
+   "en": "GPL applies because of OpenBabel; Apache-2.0 use requires removing its references."
+  },
+  {
+   "zh": "1.3 默认 PyTorch 模型的权重许可未单独声明。",
+   "en": "The weights licence of the 1.3 default PyTorch models is not stated separately."
+  },
+  {
+   "zh": "PoseX 数值取自 arXiv v2（2025-05-21）；v3（2026-04-26）未核对。",
+   "en": "PoseX figures come from arXiv v2 (2025-05-21); v3 (2026-04-26) was not checked."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874439",
+   "title": {
+    "zh": "GNINA 1.3 论文全文（公共存档）",
+    "en": "GNINA 1.3 paper full text (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1186/s13321-025-00973-x",
+   "title": {
+    "zh": "GNINA 1.3 论文（DOI）",
+    "en": "GNINA 1.3 paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13321-025-00973-x/MediaObjects/13321_2025_973_MOESM1_ESM.pdf",
+   "title": {
+    "zh": "GNINA 1.3 补充材料",
+    "en": "GNINA 1.3 supplementary material"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/gnina/gnina",
+   "title": {
+    "zh": "官方仓库（README 含许可说明）",
+    "en": "Official repository (README with licence notes)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/gnina/gnina/releases",
+   "title": {
+    "zh": "官方仓库发布页",
+    "en": "Official repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2505.01700v2",
+   "title": {
+    "zh": "PoseX 基准论文",
+    "en": "PoseX benchmark paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1186/s13321-021-00522-2",
+   "title": {
+    "zh": "GNINA 1.0 论文（DOI）",
+    "en": "GNINA 1.0 paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "benchmarks_reported[0] (supplement not reopened; V2 mapping)",
+  "benchmarks_reported[1] (arXiv v3 unchecked)",
+  "other_evaluations[0] (search summary only)",
+  "open_status.weights_license (1.3 models)",
+  "first public date before v1.0-rc.1"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-gnina/",
+  "en": "/bio/benchmark/models/gnina/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 2,
+  "by_relation": {
+   "self-reported-official-protocol": 1,
+   "third-party-evaluation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

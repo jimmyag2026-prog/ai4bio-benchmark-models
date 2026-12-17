@@ -1,0 +1,621 @@
+{
+ "id": "bench-32-crossdocked",
+ "kind": "benchmark",
+ "nn": "32",
+ "short_slug": "crossdocked",
+ "names": {
+  "display": {
+   "zh": "CrossDocked2020",
+   "en": "CrossDocked2020"
+  },
+  "full": {
+   "zh": "CrossDocked2020 交叉对接姿态数据集及其生成任务切分",
+   "en": "The CrossDocked2020 cross-docked pose dataset and its generative-task split"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "CrossDocked2020",
+   "CrossDocked",
+   "CrossDocked2020 v1.3"
+  ],
+  "ambiguous_aliases": [
+   "CrossDocked split"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "CrossDocked2020 dataset",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2020-02-20",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "数据集论文的预印本；期刊在线为 2020-08-31",
+      "en": "Preprint of the dataset paper; journal online 2020-08-31"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1021/acs.jcim.0c00411",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "2021 generative split",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2021",
+     "precision": "year",
+     "year_hint": null,
+     "basis": {
+      "zh": "2021 年一篇会议论文提出的过滤切分，具体日期未核实",
+      "en": "A filtered split introduced in a 2021 conference paper; exact date unverified"
+     },
+     "event_kind": "data-release",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/pdf/2303.03543",
+     "verification": "unverified",
+     "note": null
+    }
+   },
+   {
+    "name": "CBGBench unified re-implementation",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-06-16",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "统一实现的 arXiv v1",
+      "en": "arXiv v1 of the unified re-implementation"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/EDAPINENUT/CBGBench",
+     "verification": "partial",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "数据集、被广泛沿用的生成切分与统一实现是三件不同产物；引用数字必须说明用的是哪一个。",
+   "en": "The dataset, the widely reused generative split and the unified re-implementation are three different artefacts, and any number must say which one it uses."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "generation",
+ "domains_secondary": [],
+ "inclusion": "supplementary",
+ "type": "D",
+ "type_note": {
+  "zh": "以对接软件为 oracle 的生成评测，无官方榜单",
+  "en": "Generative evaluation with docking software as the oracle, no official board"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "计算 oracle 的回顾性评测，无实验真值",
+   "en": "Retrospective evaluation against a computational oracle, no experimental truth"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "University of Pittsburgh"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "口袋条件分子生成的事实默认评测集，分数由对接软件给出",
+  "en": "The de facto default set for pocket-conditioned molecule generation, scored by docking software."
+ },
+ "first_release": {
+  "date": "2020-02-20",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "数据集论文的预印本（2020-02-20）；期刊在线日 2020-08-31 单列为里程碑。",
+   "en": "The dataset paper's preprint (2020-02-20); the journal online date of 2020-08-31 is kept as a separate milestone."
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1021/acs.jcim.0c00411",
+  "verification": "partial",
+  "note": {
+   "zh": "预印本日期未在本轮重新取回原始页面",
+   "en": "The preprint date was not re-retrieved from its original page this round"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2020-02-20",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "数据集论文预印本",
+    "en": "Preprint of the dataset paper"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1021/acs.jcim.0c00411",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2020-08-31",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊在线发表日（文献登记信息）",
+    "en": "Journal online publication date from the citation record"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1021/acs.jcim.0c00411",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2024-06-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "统一实现的首个公开版本",
+    "en": "First public version of the unified re-implementation"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/EDAPINENUT/CBGBench",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2022-11",
+  "precision": "month",
+  "year_hint": null,
+  "basis": {
+   "zh": "第三方数据库目录登记的数据版本记录",
+   "en": "Data-version record in a third-party database catalogue"
+  },
+  "event_kind": "data-release",
+  "timestamp_utc": null,
+  "source_url": "https://ngdc.cncb.ac.cn/databasecommons/database/id/10847",
+  "verification": "partial",
+  "note": {
+   "zh": "版本日期仅见于第三方目录",
+   "en": "The version date appears only in a third-party catalogue"
+  },
+  "description": {
+   "zh": "目录登记的数据版本更新；该记录未与一手发布日志核对，评测代码仓库此后只改说明文件。",
+   "en": "A data-version update recorded in the catalogue, not checked against a primary release log; the evaluation code repository has since only changed documentation."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "没有维护方公告新的数据版本或新切分。",
+  "en": "No maintainer has announced a new data version or new split."
+ },
+ "status": "frozen",
+ "status_note": {
+  "zh": "2026 年内无实质更新：数据集 2022-11 后未变，切分仍被沿用",
+  "en": "No substantive update in 2026: data unchanged since 2022-11; the split is still reused"
+ },
+ "scale": {
+  "summary": {
+   "zh": "原始 2,250 万条对接姿态；生成切分约 10 万训练复合物与 100 个测试口袋。",
+   "en": "22.5 million docked poses; the generative split has about 100,000 training complexes and 100 test pockets."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "对接姿态数",
+     "en": "Docked poses"
+    },
+    "value": "22500000",
+    "unit": null,
+    "version": "原始数据集 / original dataset"
+   },
+   {
+    "label": {
+     "zh": "训练复合物数",
+     "en": "Training complexes"
+    },
+    "value": "约 100000",
+    "unit": null,
+    "version": "2021 generative split"
+   },
+   {
+    "label": {
+     "zh": "测试口袋数",
+     "en": "Test pockets"
+    },
+    "value": "100",
+    "unit": null,
+    "version": "2021 generative split"
+   },
+   {
+    "label": {
+     "zh": "切分过滤条件",
+     "en": "Split filtering criteria"
+    },
+    "value": "RMSD<1Å; sequence identity<30%",
+    "unit": null,
+    "version": "2021 generative split"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "无实验；全部为计算对接姿态与软件打分。",
+  "en": "No experiments; everything is computational docked poses and software scores."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "给定蛋白口袋生成配体，用对接打分、类药性、合成可及性与多样性评估。",
+   "en": "Generate ligands for a given protein pocket, scored by docking, drug-likeness, synthetic accessibility and diversity."
+  },
+  "truth": {
+   "zh": "没有实验真值；参照物是对接软件的打分与参考配体。",
+   "en": "There is no experimental truth; the reference is docking-software scores and the reference ligands."
+  },
+  "metric_primary": {
+   "zh": "对接打分（含高亲和力比例）",
+   "en": "Docking score, including the high-affinity share"
+  },
+  "metric_secondary": [
+   {
+    "zh": "类药性与合成可及性",
+    "en": "Drug-likeness and synthetic accessibility"
+   },
+   {
+    "zh": "多样性",
+    "en": "Diversity"
+   },
+   {
+    "zh": "姿态物理有效率与相互作用恢复",
+    "en": "Pose validity and interaction recovery"
+   }
+  ],
+  "version_traps": {
+   "zh": "必须写明用的是哪套切分与预处理：广泛沿用的那套比数据集作者的更松，数字只在同一切分内可比。",
+   "en": "State which split and preprocessing were used: the widely reused one is looser than the dataset authors' and numbers compare only within one split."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "对接打分、高亲和力比例、类药性、合成可及性、多样性",
+   "en": "Docking scores, high-affinity share, drug-likeness, synthetic accessibility, diversity"
+  },
+  "eval_set": "CrossDocked2020, the 2021 NeurIPS generative split (~100k training complexes, 100 unseen test pockets)",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/pdf/2303.03543",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "TamGen",
+    "model_id": "model-tamgen",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "对接打分、高亲和力比例、类药性、合成可及性、多样性",
+     "en": "Docking scores, high-affinity share, drug-likeness, synthetic accessibility, diversity"
+    },
+    "eval_set": "CrossDocked2020, the 2021 NeurIPS generative split (~100k training complexes, 100 unseen test pockets)",
+    "source_type": "self",
+    "date": {
+     "date": "2024-10",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+    "note": {
+     "zh": "正文只给名次式表述，逐指标数值仅在补充材料中",
+     "en": "The main text gives only a placing statement; per-metric values are in the supplement"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "口径不可比：切分与预处理不同，排名行不显示分数。",
+     "en": "Not comparable: splits and preprocessing differ, so the ranking row shows no score."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "TargetDiff",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "对接打分、高亲和力比例、类药性、合成可及性、多样性",
+     "en": "Docking scores, high-affinity share, drug-likeness, synthetic accessibility, diversity"
+    },
+    "eval_set": "CrossDocked2020, the 2021 NeurIPS generative split (~100k training complexes, 100 unseen test pockets)",
+    "source_type": "self",
+    "date": {
+     "date": "2023-03",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/pdf/2303.03543",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/pdf/2303.03543",
+    "note": {
+     "zh": "非本站模型；该切分上记录最完整的强基线",
+     "en": "Not a site model; the best-documented strong baseline on this split"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "口径不可比：切分与预处理不同，排名行不显示分数。",
+     "en": "Not comparable: splits and preprocessing differ, so the ranking row shows no score."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "Pocket2Mol",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "对接打分、高亲和力比例、类药性、合成可及性、多样性",
+     "en": "Docking scores, high-affinity share, drug-likeness, synthetic accessibility, diversity"
+    },
+    "eval_set": "CrossDocked2020, the 2021 NeurIPS generative split (~100k training complexes, 100 unseen test pockets)",
+    "source_type": "third",
+    "date": {
+     "date": "2023-03",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/pdf/2303.03543",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/pdf/2303.03543",
+    "note": {
+     "zh": "非本站模型；由另一篇论文重跑的基线行",
+     "en": "Not a site model; a baseline row re-run in another paper"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "口径不可比：切分与预处理不同，排名行不显示分数。",
+     "en": "Not comparable: splits and preprocessing differ, so the ranking row shows no score."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "没有官方榜单，也没有可比的第一名条目，不给头条数字。",
+   "en": "There is no official board and no comparable rank-1 entry, so no headline number is given."
+  },
+  "caveat": {
+   "zh": "没有官方榜单，各论文的切分与预处理不同，数字不可横向比较；常用切分被指比数据集作者的更松且可能泄漏，统一实现只是重跑而非排名榜。",
+   "en": "There is no official board and papers differ in split and preprocessing, so numbers do not compare; the common split is reported to be looser than the dataset authors' and may leak, and the unified re-implementation is a re-run, not a ranked board."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-tamgen",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "在 100 个测试口袋上自报，数值在补充材料",
+    "en": "Self-reported on the 100 test pockets, with values in the supplement"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 1,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "按指定切分下载数据，对 100 个测试口袋各生成一批配体，再用统一实现计算对接分、类药性、合成可及性与多样性，不需自补湿实验。报告必须写明切分来源、预处理、生成数量与采样设置，并同报姿态有效率；对接分只是软件代理，要支持活性结论须自做实验或改用实验真值评测。可搭配 [[b:bench-05-posebusters|PoseBusters]] 与 [[b:bench-19-pmo|PMO]]。",
+  "en": "Download the data for one named split, generate ligands for each of the 100 test pockets and score them with the unified re-implementation for docking, drug-likeness, synthetic accessibility and diversity; no wet lab of your own is needed. Report the split source, preprocessing, number of generated molecules, sampling settings and pose validity. Docking is only a software proxy, so activity claims need experiments or an experimentally grounded benchmark. Pair with [[b:bench-05-posebusters|PoseBusters]] and [[b:bench-19-pmo|PMO]]."
+ },
+ "pairs_with": [
+  "bench-05-posebusters",
+  "bench-19-pmo",
+  "bench-06-casf",
+  "bench-12-dude",
+  "bench-10-guacamol"
+ ],
+ "caveats": [
+  {
+   "zh": "常用切分比数据集作者的更松，可能把同源信息泄漏进训练集。",
+   "en": "The common split is looser than the dataset authors' and may leak homologous information into training."
+  },
+  {
+   "zh": "对接打分只是软件代理，没有任何湿实验核对。",
+   "en": "Docking scores are only a software proxy with no wet-lab check."
+  },
+  {
+   "zh": "口袋被当作刚性，配体化学偏离类药空间，已有后续工作改用别的集合。",
+   "en": "Pockets are treated as rigid and the ligand chemistry drifts from drug-like space, which has pushed later work to other sets."
+  },
+  {
+   "zh": "对接分容易被针对性优化刷高，高分不代表可合成或有活性。",
+   "en": "Docking scores are easy to optimise against, and a high score implies neither synthesizability nor activity."
+  },
+  {
+   "zh": "没有维护方与官方结果表，跨论文的数字只在同一切分内可比。",
+   "en": "There is no maintainer or official results table, so cross-paper numbers compare only within one split."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1021/acs.jcim.0c00411",
+   "title": {
+    "zh": "数据集原论文",
+    "en": "Original dataset paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2303.03543",
+   "title": {
+    "zh": "沿用并记录生成切分的模型论文",
+    "en": "Model paper reusing and documenting the generative split"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/EDAPINENUT/CBGBench",
+   "title": {
+    "zh": "统一实现仓库",
+    "en": "Unified re-implementation repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://ngdc.cncb.ac.cn/databasecommons/database/id/10847",
+   "title": {
+    "zh": "第三方数据库目录条目",
+    "en": "Third-party database catalogue entry"
+   },
+   "kind": "second-hand",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+   "title": {
+    "zh": "在本切分上自报的模型论文",
+    "en": "Model paper self-reporting on this split"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2020-08-31",
+   "now": "2020-02-20",
+   "reason": {
+    "zh": "与其他条目统一用预印本 v1 作首发，期刊在线日单列。",
+    "en": "Aligned with other entries in using the preprint v1 as first release, with the journal online date listed separately."
+   },
+   "source_url": "https://doi.org/10.1021/acs.jcim.0c00411",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "first_release_basis",
+   "was": "CrossDocked2020 dataset paper (JCIM, Europe PMC first publication date; Crossref online date not retrieved)",
+   "now": "paper_v1: ChemRxiv preprint of the CrossDocked2020 paper, 2020-02-20; JCIM journal online 2020-08-31 (Crossref) stored as a separate milestone.",
+   "reason": {
+    "zh": "依据不再写成未取回，而是写明采用的是哪个里程碑。",
+    "en": "The basis no longer says the record was not retrieved and names the milestone used instead."
+   },
+   "source_url": "https://doi.org/10.1021/acs.jcim.0c00411",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "first_release",
+   "was": "2020-09-10",
+   "now": "2020-08-31",
+   "reason": {
+    "zh": "原记录的日期来自文献聚合站，期刊登记的在线日更早。",
+    "en": "The previously recorded date came from a literature aggregator; the citation record gives an earlier online date."
+   },
+   "source_url": "https://doi.org/10.1021/acs.jcim.0c00411",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "ranking.entries",
+   "was": "per-model scores shown in the ranking row",
+   "now": "scores withheld; splits and preprocessing differ and one entry has no main-text numbers",
+   "reason": {
+    "zh": "显示规则：不可比条目不展示分数；补充材料中的逐指标值不作为榜单数字。",
+    "en": "Display rule: entries that are not comparable show no score, and supplement-only per-metric values are not used as board numbers."
+   },
+   "source_url": "https://arxiv.org/pdf/2303.03543",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "latest_update",
+  "release_milestones.paper_v1",
+  "family.members[1]",
+  "family.members[2]",
+  "ranking.entries[0]"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-32-crossdocked/",
+  "en": "/bio/benchmark/benchmarks/crossdocked/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

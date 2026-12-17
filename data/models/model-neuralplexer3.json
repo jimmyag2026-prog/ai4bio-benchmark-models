@@ -1,0 +1,420 @@
+{
+ "id": "model-neuralplexer3",
+ "kind": "model",
+ "short_slug": "neuralplexer3",
+ "names": {
+  "display": {
+   "zh": "NeuralPLexer3",
+   "en": "NeuralPLexer3"
+  },
+  "full": null,
+  "aliases": [
+   "NeuralPLexer3",
+   "NP3"
+  ],
+  "ambiguous_aliases": [
+   "NeuralPLexer"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "前作 NeuralPLexer 1/2 为独立记录范围之外，本记录只收第三代",
+  "en": "Earlier NeuralPLexer 1 and 2 fall outside this record, which covers the third generation only"
+ },
+ "domain": "structure",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "flow-matching 共折叠模型，强调立体化学与物理有效性",
+  "en": "Flow-matching co-folding model emphasising stereochemistry and physical validity"
+ },
+ "org": {
+  "names": [
+   "Iambic Therapeutics"
+  ],
+  "global_entity_ids": [
+   "iambic-therapeutics"
+  ]
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "共折叠（flow matching）",
+  "en": "Co-folding (flow matching)"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": "BSD-3-Clause",
+  "license_changed": null,
+  "note": {
+   "zh": "权重与主代码未见发布，仅评测集 NPBench 以 BSD-3 开源",
+   "en": "Weights and main code are not released; only the NPBench evaluation set is open under BSD-3"
+  }
+ },
+ "first_release": {
+  "date": "2024-11-01",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "开发方的 NP3 Beta 预览贴",
+   "en": "Developer's NP3 Beta preview post"
+  },
+  "event_kind": "product-update",
+  "timestamp_utc": null,
+  "source_url": "https://www.iambic.ai/post/np3-preview",
+  "verification": "partial",
+  "note": {
+   "zh": "站上原以 arXiv v1（2024-12-14）为首发",
+   "en": "The site recorded the arXiv v1 date, 2024-12-14, as first release"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2024-11-01",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方 Beta 预览贴",
+    "en": "Developer Beta preview post"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://www.iambic.ai/post/np3-preview",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2024-12-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2412.10743",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-12",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "会议论文集收录（2025 年 12 月会期）",
+    "en": "Conference proceedings entry (December 2025 meeting)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0010031a1b4910aa67edbda26a705518-Abstract-Conference.html",
+   "verification": "partial",
+   "note": {
+    "zh": "具体日未锁定，只能到月",
+    "en": "The exact day is not pinned; month precision only"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2024-11-01",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方预览贴",
+    "en": "Developer preview post"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://www.iambic.ai/post/np3-preview",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2025-12",
+  "precision": "month",
+  "year_hint": null,
+  "basis": {
+   "zh": "会议论文集主会场收录",
+   "en": "Main-track entry in the conference proceedings"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0010031a1b4910aa67edbda26a705518-Abstract-Conference.html",
+  "verification": "partial",
+  "description": {
+   "zh": "2025 年 12 月进入某机器学习会议主会场论文集；未检出权重或主代码发布。",
+   "en": "Entered a machine-learning conference's main-track proceedings in December 2025; no weights or main code release was found."
+  },
+  "note": {
+   "zh": "会议日期为月级，事件类型按期刊/论文集发表记",
+   "en": "The meeting date is month-level; the event is recorded as a proceedings publication"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有论文集收录事件，但无代码或权重发布",
+  "en": "A proceedings event within 12 months, but no code or weights release"
+ },
+ "what_it_does": {
+  "zh": "用 flow matching 生成蛋白-配体、蛋白-蛋白与肽复合物结构，论文强调立体化学与物理有效性。它是开发方平台的两个核心模型之一，另一个是性质预测模型 [[m:model-enchant-v1-v2|Enchant]]；与 [[m:model-alphafold3|AlphaFold3]] 的差别在 flow 架构与对物理有效性的侧重，外部用户只能通过合作获得。",
+  "en": "Generates protein-ligand, protein-protein and peptide complex structures with flow matching, with the paper stressing stereochemistry and physical validity. It is one of two core models on the developer's platform, the other being the property-prediction model [[m:model-enchant-v1-v2|Enchant]]; it differs from [[m:model-alphafold3|AlphaFold3]] in its flow architecture and its emphasis on physical validity, and outside users reach it only through partnerships."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "蛋白结构库（2020-09-01 之前）、一个公开蛋白集的蒸馏子集约 27 万，以及约 1,270 万条量化计算构象",
+    "en": "A protein structure archive (before 2020-09-01), about 270,000 distilled entries from a public protein set, and about 12.7 million quantum-chemistry conformers"
+   },
+   "source_url": "https://arxiv.org/abs/2412.10743"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文未提开发方私有数据",
+    "en": "The paper does not mention the developer's private data"
+   },
+   "source_url": "https://arxiv.org/abs/2412.10743"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-05-posebusters",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2412.10743",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "只报 V2 集，指标为 RMSD<2Å 且通过物理有效性检查",
+    "en": "Reported on the V2 set only, with RMSD under 2 Å plus the physical-validity check as the metric"
+   }
+  },
+  {
+   "benchmark_id": "bench-25-rnapuzzles",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2412.10743v2",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "用某届 CASP 的 RNA 8 靶子集，基线数字引自另一论文而非同条件重跑",
+    "en": "Uses an eight-target RNA subset from one CASP round, with baseline numbers copied from another paper rather than rerun"
+   }
+  },
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2412.10743v2",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "矩阵中的 CASP 格与 RNA 格共用同一条证据，属事后使用已发布数据，尚待复核",
+    "en": "The CASP cell and the RNA cell share one piece of evidence; this is after-the-fact use of released data and remains to be rechecked"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "开发方自建评测集",
+    "en": "Developer's own evaluation set"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "1,143 个靶点的自建集，涵盖蛋白-蛋白界面、肽与构象变化三类任务",
+    "en": "A self-built set of 1,143 targets covering protein-protein interfaces, peptides and conformational change"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "与对接软件对比",
+    "en": "Comparison with docking software"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "论文把结果与两种传统对接程序及一个扩散模型并列",
+    "en": "The paper places its results alongside two classical docking programs and one diffusion model"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在公开姿态预测集的 V2 上同时满足 RMSD<2Å 与物理有效性的比例高于 [[m:model-alphafold3|AlphaFold3]]，立体化学正确率接近满分，推理速度在秒级。",
+  "en": "Developers report: a higher share of poses meeting both RMSD under 2 Å and physical validity than [[m:model-alphafold3|AlphaFold3]] on the V2 pose set, near-perfect stereochemistry and second-scale inference."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "权重与主代码未公开，未检出第三方对该模型的独立复算",
+  "en": "Weights and main code are not public and no third-party rerun of the model was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Iambic Therapeutics 总部圣迭戈，前身 Entos, Inc.，2019-10 在特拉华州注册；创始团队来自 California Institute of Technology 与 University of Bristol 的化学教职。定位 AI 原生肿瘤药公司，平台含结构预测、性质预测与合成规划；2026-10-15 在 Nasdaq 上市，代码 IAM。",
+   "en": "Iambic Therapeutics is based in San Diego and was incorporated in Delaware in 2019-10 as Entos, Inc.; its founders came from chemistry faculty posts at the California Institute of Technology and the University of Bristol. It is an AI-native oncology drug company whose platform spans structure prediction, property prediction and synthesis planning, and it listed on Nasdaq on 2026-10-15 under the ticker IAM."
+  },
+  "funding": {
+   "zh": "上市前由风投支持，招股书称截至 2026-09-18 累计融资约 4.618 亿美元（不含 IPO），投资方含 Abingworth、Ascenta Capital、NVIDIA、Mubadala Capital 等。2026-10-14 IPO 定价，发行 9,375,000 股、每股 16 美元，毛募资 1.5 亿美元。",
+   "en": "Venture-backed before listing: the prospectus reports about $461.8M raised through 2026-09-18, excluding the IPO, from investors including Abingworth, Ascenta Capital, NVIDIA and Mubadala Capital. The IPO priced on 2026-10-14 at 9,375,000 shares for $16 each, raising $150M gross."
+  },
+  "products_partnerships": {
+   "zh": "自有管线以已进入临床的口服 HER2 抑制剂 IAM1363 为首，另有 IAM217 与 IAM-C1。招股书列出合作方 AbbVie、Takeda、Lundbeck、Revolution Medicines、Jazz Pharmaceuticals、Bayer 与 NVIDIA；Takeda 合作 2026-02 公布，里程碑最高逾 17 亿美元；Revolution Medicines 合作用其数据训练定制 NeuralPLexer 模型。",
+   "en": "Its pipeline is led by the clinical-stage oral HER2 inhibitor IAM1363, with IAM217 and IAM-C1 behind it. The prospectus names AbbVie, Takeda, Lundbeck, Revolution Medicines, Jazz Pharmaceuticals, Bayer and NVIDIA as partners; the Takeda deal of 2026-02 carries milestones of up to $1.7B or more, and the Revolution Medicines deal trains custom NeuralPLexer models on its data."
+  },
+  "related_models": [
+   "model-alphafold3",
+   "model-boltz-2",
+   "model-enchant-v1-v2"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "与 [[m:model-alphafold3|AlphaFold3]] 的对比数字由论文自己复算，别的论文给出的同类数字彼此差距很大，引用时要写明出处。",
+   "en": "The comparison with [[m:model-alphafold3|AlphaFold3]] rests on numbers the paper recomputed itself; other papers report widely differing figures, so any citation needs its source."
+  },
+  {
+   "zh": "去掉物理有效性要求后两者几乎持平，优势集中在有效性这一项。",
+   "en": "Without the physical-validity requirement the two are close, so the advantage sits in validity alone."
+  },
+  {
+   "zh": "无公开权重，第三方无法复核；可复核的部分只有开源的评测集。",
+   "en": "With no public weights nothing can be rechecked externally; only the open evaluation set is reproducible."
+  },
+  {
+   "zh": "RNA 对比只用 8 个靶点、基线引自他文，比较力度弱。",
+   "en": "The RNA comparison uses eight targets with baselines quoted from another paper, so it carries little weight."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "权重与主代码未发布，外部只能通过合作使用。",
+   "en": "Weights and main code are unreleased; outside use runs through partnerships."
+  },
+  {
+   "zh": "首发日取开发方预览贴，论文 v1 晚于该日，两者并存。",
+   "en": "First release is taken from the developer preview post, with the paper v1 later; both are recorded."
+  },
+  {
+   "zh": "论文集收录只精确到会期月份。",
+   "en": "The proceedings event is pinned only to the month of the meeting."
+  },
+  {
+   "zh": "CASP 一格的证据与 RNA 一格重复，配对待复核。",
+   "en": "The CASP pairing reuses the RNA evidence and remains to be rechecked."
+  },
+  {
+   "zh": "自产 wet lab 训练数据未披露，不能据此断定没有。",
+   "en": "Own wet-lab training data is not disclosed, which is not the same as none."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2412.10743",
+   "title": {
+    "zh": "预印本 2024",
+    "en": "Preprint 2024"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2412.10743v2",
+   "title": {
+    "zh": "预印本全文 v2",
+    "en": "Preprint full text v2"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0010031a1b4910aa67edbda26a705518-Abstract-Conference.html",
+   "title": {
+    "zh": "会议论文集条目 2025",
+    "en": "Conference proceedings entry 2025"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://www.iambic.ai/post/np3-preview",
+   "title": {
+    "zh": "开发方 Beta 预览贴",
+    "en": "Developer Beta preview post"
+   },
+   "kind": "company-blog",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2024-12-14（arXiv v1）",
+   "now": "2024-11-01（开发方 Beta 预览贴），arXiv v1 作为 paper_v1 保留",
+   "source_url": "https://www.iambic.ai/post/np3-preview",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.biopharmadive.com/news/iambic-ipo-price-ai-drug-discovery/832771/",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "release_milestones.journal_online",
+  "latest_update",
+  "training_data.c_own_wetlab_for_training",
+  "benchmarks_reported"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": "iambic-therapeutics",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-neuralplexer3/",
+  "en": "/bio/benchmark/models/neuralplexer3/"
+ },
+ "names_full_null_reason": {
+  "zh": "名称为产品名加版本号，论文未给展开全名",
+  "en": "The name is a product name plus version; the paper gives no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 2,
+  "by_relation": {
+   "self-reported-official-protocol": 1,
+   "self-reported-modified-protocol": 1,
+   "retrospective-dataset-use": 1
+  }
+ },
+ "global_entity_null_reason": null,
+ "status_head": null
+}

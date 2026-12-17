@@ -1,0 +1,595 @@
+{
+ "id": "model-boltz-2",
+ "kind": "model",
+ "short_slug": "boltz-2",
+ "names": {
+  "display": {
+   "zh": "Boltz-2",
+   "en": "Boltz-2"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方只用 Boltz-2，无展开全名",
+   "en": "Official materials use Boltz-2 only; no expanded name"
+  },
+  "aliases": [
+   "Boltz-2"
+  ],
+  "ambiguous_aliases": [
+   "Boltz"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖 Boltz-2；[[m:model-boltz-1-1x|Boltz-1/1x]] 与 [[m:model-boltzgen|BoltzGen]] 各有记录",
+  "en": "Covers Boltz-2 only; [[m:model-boltz-1-1x|Boltz-1/1x]] and [[m:model-boltzgen|BoltzGen]] have their own records"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "在共折叠之外加入小分子结合亲和力预测头的开源模型",
+  "en": "Open model that adds a small-molecule binding-affinity head on top of co-folding"
+ },
+ "org": {
+  "names": [
+   "MIT (CSAIL / Jameel Clinic)",
+   "Recursion Pharmaceuticals",
+   "Boltz PBC"
+  ],
+  "global_entity_ids": [
+   "recursion-pharmaceuticals"
+  ]
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "MIT 课题组与上市公司 Recursion Pharmaceuticals 联合发布，现由 Boltz PBC 维护",
+  "en": "Jointly released by an MIT group and the listed company Recursion Pharmaceuticals, now maintained by Boltz PBC"
+ },
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "共折叠 + 亲和力预测",
+  "en": "Co-folding plus affinity prediction"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "权重与推理代码 MIT 许可；截至 2026-11-16 仓库的训练代码与评测脚本两节仍标「即将提供」",
+   "en": "Weights and inference code are MIT-licensed; as of 2026-11-16 the repository still marks the training code and evaluation scripts as coming soon"
+  }
+ },
+ "first_release": {
+  "date": "2025-06-06",
+  "precision": "day",
+  "event_kind": "code-release",
+  "basis": {
+   "zh": "GitHub release v2.0.0；预印本 2025-06-18",
+   "en": "GitHub release v2.0.0; preprint 2025-06-18"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/jwohlwend/boltz/releases",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-06-18",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.14.659707",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-06-06",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "GitHub release v2.0.0",
+    "en": "GitHub release v2.0.0"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/jwohlwend/boltz/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2025-06-06",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "权重随 v2.0.0 以 MIT 许可公开",
+    "en": "Weights published with v2.0.0 under MIT"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/jwohlwend/boltz",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-06-06",
+   "precision": "day",
+   "event_kind": "product-update",
+   "basis": {
+    "zh": "研究机构与合作公司联合发布稿",
+    "en": "Joint release note by the institute and the partner company"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.csail.mit.edu/news/mit-releases-breakthrough-protein-binding-affinity-model-expanding-role-ai-drug-discovery",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-06-16",
+  "precision": "day",
+  "event_kind": "product-update",
+  "basis": {
+   "zh": "产品线事件：两个新模型与托管 API 上线（仅二手来源）",
+   "en": "Product-line event: two new models and a hosted API went live (secondary sources only)"
+  },
+  "description": {
+   "zh": "开发方宣布两个新模型与一个运行本模型的托管 API；开源仓库最近一次发布为 2025-09-08，权重本身未变（未核实 / unverified）",
+   "en": "The developers announced two new models and a hosted API running this model; the open repository's last release was 2025-09-08 and the weights themselves are unchanged (unverified)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://www.rdworldonline.com/boltz-built-its-drug-discovery-api-for-agents-as-much-as-for-people/",
+  "verification": "unverified",
+  "note": {
+   "zh": "日期只见二手报道，开发方一手页面未取到（未核实）",
+   "en": "The date appears only in secondary coverage; the developers' own page was not retrieved (unverified)"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "公开仓库 2025-09 后无新发布；2026 产品事件未核实",
+  "en": "No open-repository release since 2025-09; the 2026 product event is unverified"
+ },
+ "what_it_does": {
+  "zh": "结构侧在前作上加方法条件与更强可控性，亲和力侧在结构模块之上接一个头，输出是否结合与结合强度，用于 hit 发现与 hit-to-lead 排序。与 [[m:model-boltz-1-1x|Boltz-1/1x]]、[[m:model-chai-1|Chai-1]] 的差别就在亲和力这一侧；[[m:model-nesso-1|Nesso-1]]、[[m:model-terrabind|TerraBind]]、[[m:model-aqaffinity|AQAffinity]] 沿用它的公开数据配方。",
+  "en": "On the structure side it adds method conditioning and more control over the predecessor; on the affinity side a head on top of the structure module outputs binder or non-binder plus binding strength for hit finding and hit-to-lead ranking. That affinity side is what separates it from [[m:model-boltz-1-1x|Boltz-1/1x]] and [[m:model-chai-1|Chai-1]], and [[m:model-nesso-1|Nesso-1]], [[m:model-terrabind|TerraBind]] and [[m:model-aqaffinity|AQAffinity]] reuse its public-data recipe."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB（截至 2023-06-01）、MD 系综、蒸馏，加 ChEMBL 等公开亲和力库，总量各来源口径不一",
+    "en": "PDB (to 2023-06-01), MD ensembles, distillation plus public affinity libraries such as ChEMBL; totals differ by source"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "公开版无；2026-01 起与 Pfizer 用其历史数据精炼，是否进入公开版未公开",
+    "en": "None in the public version; from 2026-01 Pfizer's historical data is used for refinement, with no statement on the public version"
+   },
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "无自有新做湿实验；合作方 8 个内部 assay 只作留出盲测，一项前瞻为模拟",
+    "en": "No new wet lab of its own; a partner's eight internal assays serve as a held-out blind test and one prospective item is a simulation"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "合作方盲测 assay",
+    "en": "Partner blinded assays"
+   },
+   "modality": "small molecule affinity",
+   "targets": 8,
+   "designs_tested": null,
+   "hits": 3,
+   "denominator_basis": {
+    "zh": "8 个合作方内部 assay，使用既有实验数据做留出盲测，不是为本模型新做的湿实验",
+    "en": "Eight internal partner assays, using existing experimental data as a held-out blind test rather than wet lab run for this model"
+   },
+   "success_rate": "3/8 assays above the stated correlation threshold",
+   "affinity_best": null,
+   "version": "journal paper",
+   "source_type": "partner-lab",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
+   "date": {
+    "date": "2025-06-18",
+    "precision": "day",
+    "event_kind": "preprint-posted",
+    "basis": {
+     "zh": "随论文发布",
+     "en": "Published with the paper"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "合作实验室执行、开发方汇总，不是独立复现；相关性阈值本身属指标，不在此展示",
+    "en": "Partner-lab executed and developer-compiled, so not an independent replication; the correlation threshold is a metric and is not shown here"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "affinity track, retrospective (2 targets / 140 pairs)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "赛后回溯使用亲和力数据，不是盲测参赛",
+    "en": "Retrospective use of the affinity data after the fact, not blind participation"
+   }
+  },
+  {
+   "benchmark_id": "bench-12-dude",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "counted": false,
+   "eval_set": "decoy-set screening in a third-party paper",
+   "source_url": "https://pubs.rsc.org/en/content/articlelanding/2026/sc/d5sc06481c",
+   "confidence": "low",
+   "verification": "unverified",
+   "note": {
+    "zh": "第三方论文用的是另一套 decoy 集，不清楚属于该家族，且为二手（未核实）",
+    "en": "The third-party paper uses a different decoy set, membership of this family is unclear, and the account is second-hand (unverified)"
+   }
+  },
+  {
+   "benchmark_id": "bench-27-polaris",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "counted": false,
+   "eval_set": null,
+   "source_url": null,
+   "confidence": "low",
+   "verification": "unverified",
+   "note": {
+    "zh": "依据只是本站自己的页面（未核实）：页面称不微调即追平前列，无数值，参赛与协议未经一手核实",
+    "en": "The basis is the site's own page (unverified): the page claims parity with the top entries without fine-tuning, gives no values, and neither participation nor protocol is primary-verified"
+   }
+  },
+  {
+   "benchmark_id": "bench-30-plinder",
+   "relation_type": "cited-as-comparison-only",
+   "source_type": "third",
+   "counted": false,
+   "eval_set": "Runs N' Poses",
+   "source_url": null,
+   "confidence": "medium",
+   "verification": "unverified",
+   "note": {
+    "zh": "依据只是本站自己的页面（未核实）：转引第三方论文，并注明不可直接比",
+    "en": "The basis is the site's own page (unverified): quoted from a third-party paper and flagged as not directly comparable"
+   }
+  },
+  {
+   "benchmark_id": "bench-31-foldbench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "maintainer run on post-2024-01 subset",
+   "source_url": "https://github.com/BEAM-Labs/FoldBench",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "维护方在较晚子集上运行，因训练截止更晚只作参考",
+    "en": "Run by the maintainers on a later subset and treated as reference only because of the later training cutoff"
+   }
+  },
+  {
+   "benchmark_id": "bench-34-abbibench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "registered interface-score entry",
+   "source_url": null,
+   "confidence": "medium",
+   "verification": "unverified",
+   "note": {
+    "zh": "依据只是本站自己的页面（未核实）：条目是界面打分，不是结构精度",
+    "en": "The basis is the site's own page (unverified): the entry is an interface score, not structure accuracy"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "自由能计算对照子集",
+    "en": "Free-energy calculation comparison subset"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "4 个靶点的子集上与物理方法比相关性，作者自报，分数不在此展示",
+    "en": "Correlation against a physics-based method on a four-target subset, self-reported; scores are not shown here"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "hit-to-lead 与筛选集自报",
+    "en": "Hit-to-lead and screening sets, self-reported"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "一套公开 hit-to-lead 数据与一套高通量筛选数据上的自报结果，均非站内 benchmark",
+    "en": "Self-reported results on a public hit-to-lead dataset and a high-throughput screening dataset, neither a site benchmark"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "第三方前瞻评测",
+    "en": "Third-party prospective evaluation"
+   },
+   "category": "third-party-prospective-evaluation",
+   "detail": {
+    "zh": "一项约 557 个共晶复合物的前瞻工作称其亲和力分在早期富集上最好，姿态略逊同代闭源模型",
+    "en": "A prospective study on about 557 co-crystal complexes finds its affinity score best for early enrichment while its poses trail the contemporary closed model"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "蛋白-蛋白亲和力第三方工作",
+    "en": "Third-party protein-protein affinity study"
+   },
+   "category": "third-party-evaluation",
+   "detail": {
+    "zh": "一篇论文发现微调后仍不如序列基线",
+    "en": "A paper finds it still below a sequence baseline after fine-tuning"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在一个四靶点子集上接近物理自由能方法的精度而快约三个数量级，并能不微调就追平公开挑战的前列条目。",
+  "en": "Developers report: near physics-based free-energy accuracy on a four-target subset at about three orders of magnitude lower cost, matching the top entries of a public challenge without fine-tuning."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "第三方前瞻评测认为亲和力分用于富集有价值、单独做虚筛不够；另有工作认为筛选成绩被训练数据重叠抬高，并在蛋白-蛋白任务上不及序列基线。",
+  "en": "Third-party prospective work finds the affinity score useful for enrichment but insufficient alone for virtual screening; other work argues screening results are inflated by training overlap and that it trails a sequence baseline on protein-protein tasks."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "Boltz-2 于 2025-06-06 由 MIT CSAIL、MIT Jameel Clinic 与 Recursion Pharmaceuticals（Nasdaq: RXRX）联合发布，Recursion 提供数据与算力；现由源自该 MIT 课题组的公益公司 Boltz PBC 维护。",
+   "en": "Boltz-2 was released on 2025-06-06 jointly by MIT CSAIL, the MIT Jameel Clinic and Recursion Pharmaceuticals (Nasdaq: RXRX), which supplied data and compute; it is now maintained by Boltz PBC, a public benefit corporation that grew out of the MIT group."
+  },
+  "funding": {
+   "zh": "维护方 Boltz PBC 由风投支持：2026-01-08 宣布 2,800 万美元种子轮，2026-11-18 宣布 1.1 亿美元 A 轮（Bessemer Venture Partners 领投，Andreessen Horowitz 等老股东跟投）；估值未披露。Recursion 为上市公司，本模型无单独融资。",
+   "en": "The maintainer Boltz PBC is venture-backed: a $28M seed round announced on 2026-01-08 and a $110M Series A on 2026-11-18 (led by Bessemer Venture Partners, with existing investors such as Andreessen Horowitz following on); valuation undisclosed. Recursion is listed, and the model has no separate funding."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "2026-01-08 Boltz PBC 推出 Boltz Lab 平台，并与 Pfizer 宣布战略合作，用 Pfizer 历史数据构建结构预测、小分子亲和力与生物药设计专属模型，化合物归 Pfizer，条款未披露；2026-06 另发布专有模型 BoltzMol-1 与 BoltzProt-1。",
+   "en": "On 2026-01-08 Boltz PBC launched the Boltz Lab platform and a strategic collaboration with Pfizer to build custom structure-prediction, small-molecule affinity and biologics-design models on Pfizer's historical data, with compounds owned by Pfizer and terms undisclosed; proprietary BoltzMol-1 and BoltzProt-1 followed in 2026-06."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-boltz-1-1x",
+   "model-boltzgen",
+   "model-nesso-1",
+   "model-terrabind",
+   "model-aqaffinity",
+   "model-isodde"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "自由能对照只在 4 个靶点的子集上成立，且只剔除了高序列同一性的靶点，其他评测集与训练集的重叠未逐集报告。",
+   "en": "The free-energy comparison holds only on a four-target subset, and only high-sequence-identity targets were removed; overlap with other evaluation sets is not reported set by set."
+  },
+  {
+   "zh": "合作方 8 个盲测 assay 里只有少数达到阈值，说明新靶点上不稳定，不能把子集结论外推到所有项目。",
+   "en": "Only a minority of the eight partner blind assays clear the threshold, so performance on new targets is unstable and the subset result cannot be extrapolated."
+  },
+  {
+   "zh": "结构侧因训练截止较晚常被排除出 [[b:bench-05-posebusters|PoseBusters]] 类对比，不能据此说它结构更好或更差。",
+   "en": "Because of its later cutoff the structure side is often excluded from [[b:bench-05-posebusters|PoseBusters]]-style comparisons, so no claim either way about structure quality follows."
+  },
+  {
+   "zh": "2026 年的产品事件来自二手报道，权重本身自 2025-09 未变。",
+   "en": "The 2026 product event comes from secondary coverage, and the weights themselves are unchanged since 2025-09."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "训练代码与评测脚本在仓库里仍标「即将提供」，论文的完整复现尚不可行。",
+   "en": "Training code and evaluation scripts are still marked coming soon in the repository, so full reproduction of the paper is not yet possible."
+  },
+  {
+   "zh": "最近更新事件只有二手来源，必须显示为未核实。",
+   "en": "The most recent update event has secondary sources only and must display as unverified."
+  },
+  {
+   "zh": "三条配对的依据只是本站自己的页面（未核实）。",
+   "en": "Three pairings rest only on the site's own pages (unverified)."
+  },
+  {
+   "zh": "一条配对用的是另一套 decoy 集，是否属该家族仍未裁定。",
+   "en": "One pairing uses a different decoy set and its membership of that family is still undecided."
+  },
+  {
+   "zh": "湿实验是合作方既有数据的留出盲测，不是新做实验，也不是独立复现。",
+   "en": "The wet-lab item is a held-out blind test on a partner's existing data, neither new experiments nor an independent replication."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.06.14.659707",
+   "title": {
+    "zh": "模型预印本",
+    "en": "The model's preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
+   "title": {
+    "zh": "论文全文（公共存档）",
+    "en": "Paper full text (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/jwohlwend/boltz",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/jwohlwend/boltz/releases",
+   "title": {
+    "zh": "官方仓库发布页",
+    "en": "Official repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.csail.mit.edu/news/mit-releases-breakthrough-protein-binding-affinity-model-expanding-role-ai-drug-discovery",
+   "title": {
+    "zh": "研究机构发布稿",
+    "en": "Institute release note"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://elifesciences.org/reviewed-preprints/110475.pdf",
+   "title": {
+    "zh": "第三方前瞻评测预印本",
+    "en": "Third-party prospective evaluation preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2510.24670",
+   "title": {
+    "zh": "第三方复跑论文",
+    "en": "Third-party re-run paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://www.rdworldonline.com/boltz-built-its-drug-discovery-api-for-agents-as-much-as-for-people/",
+   "title": {
+    "zh": "2026 产品事件报道（二手）",
+    "en": "Coverage of the 2026 product event (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": {
+    "zh": "2026-06-16 的产品事件按确定事实展示",
+    "en": "The 2026-06-16 product event was presented as settled fact"
+   },
+   "now": {
+    "zh": "标为未核实：只有二手报道，开发方一手页面未取到",
+    "en": "Marked unverified: secondary coverage only, with the developers' own page not retrieved"
+   },
+   "source_url": "https://www.rdworldonline.com/boltz-built-its-drug-discovery-api-for-agents-as-much-as-for-people/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "other_evaluations",
+   "was": {
+    "zh": "二手页面转述的自由能相关性数值",
+    "en": "A free-energy correlation value relayed by a second-hand page"
+   },
+   "now": {
+    "zh": "按论文正文口径修正，且本记录不展示具体分数",
+    "en": "Corrected to the paper's own figure, and this record shows no concrete scores"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "合作方 assay 被当作本模型的湿实验验证",
+    "en": "The partner assays were treated as this model's own wet-lab validation"
+   },
+   "now": {
+    "zh": "改为既有数据的留出盲测，合作实验室执行，一项前瞻是模拟而非实验",
+    "en": "Reclassified as a held-out blind test on existing data, partner-lab executed, with one prospective item a simulation rather than an experiment"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://boltz.com/series-a",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "training_data.b_private_licensed",
+  "release_milestones.weights_release",
+  "benchmarks_reported[1]",
+  "benchmarks_reported[2]",
+  "benchmarks_reported[3]",
+  "benchmarks_reported[5]",
+  "background.products_partnerships"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-boltz-2/",
+  "en": "/bio/benchmark/models/boltz-2/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

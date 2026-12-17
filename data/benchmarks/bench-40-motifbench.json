@@ -1,0 +1,724 @@
+{
+ "id": "bench-40-motifbench",
+ "kind": "benchmark",
+ "nn": "40",
+ "short_slug": "motifbench",
+ "names": {
+  "display": {
+   "zh": "MotifBench",
+   "en": "MotifBench"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "名称本身即全称，来源未给展开形式。",
+   "en": "The name is already the full name; no expanded form is given by the sources."
+  },
+  "aliases": [
+   "MotifBench"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一题库与单一榜单，无家族成员。",
+  "en": "One fixed problem set and one leaderboard; no family members."
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "generation"
+ ],
+ "inclusion": "supplementary",
+ "type": "D",
+ "type_note": {
+  "zh": "计算 oracle 题库，附提交制榜单",
+  "en": "Computational-oracle problem set with a submission leaderboard"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "计算自洽：ProteinMPNN 重设计加 ESMFold 折叠回读",
+   "en": "Computational self-consistency: ProteinMPNN redesign plus ESMFold refolding"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Multi-lab academic collaboration (MotifBench maintainers)"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "30 道固定 motif scaffolding 题目，统一流水线判定，附提交制榜单；真值仍是计算的。",
+  "en": "Thirty fixed motif-scaffolding problems judged by one pipeline, with a submission leaderboard; ground truth stays computational."
+ },
+ "first_release": {
+  "date": "2025-02-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 2502.12479 v1（仓库 2024-06-14 创建，不作首发）",
+   "en": "arXiv 2502.12479 v1 (repository created 2024-06-14, not used as first release)"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2502.12479v1",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-02-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "最早可证公开证据为论文 v1；仓库创建日 2024-06-14 仅作注，不得作首发",
+    "en": "Earliest sourced public evidence is paper v1; the 2024-06-14 repository creation date is a note only, never a first release"
+   },
+   "event_kind": "first-public-evidence",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/blt2114/MotifBench",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-02-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 2502.12479 v1",
+    "en": "arXiv 2502.12479 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2502.12479v1",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-11-13",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "仓库榜单提交记录",
+   "en": "Leaderboard commits in the repository"
+  },
+  "event_kind": "leaderboard-entry",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/blt2114/MotifBench/commits/main",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "榜单更新：2026-11-06 加入 RFD4-Proteina 结果，2026-11-10/13 重排并合并为一条。",
+   "en": "Leaderboard updated: RFD4-Proteina results added 2026-11-06, reformatted and consolidated into one entry on 2026-11-10/13."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "维护方未公告下一个版本或轮次。",
+  "en": "The maintainers have announced no next version or round."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "活跃：榜单自 2025-02 至 2026-11 持续有新条目。",
+  "en": "Active: the leaderboard has new entries from 2025-02 through 2026-11."
+ },
+ "scale": {
+  "summary": {
+   "zh": "30 道题，按 motif 片段数分三组各 10 题；每题要求 100 个支架。",
+   "en": "Thirty problems in three groups of ten by number of motif segments; 100 scaffolds required per problem."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "题目数",
+     "en": "Problems"
+    },
+    "value": "30",
+    "unit": null,
+    "version": "paper v2"
+   },
+   {
+    "label": {
+     "zh": "分组",
+     "en": "Groups"
+    },
+    "value": "3 x 10",
+    "unit": null,
+    "version": "paper v2"
+   },
+   {
+    "label": {
+     "zh": "每题支架数",
+     "en": "Scaffolds per problem"
+    },
+    "value": "100",
+    "unit": null,
+    "version": "paper v2"
+   },
+   {
+    "label": {
+     "zh": "每支架重设计序列数",
+     "en": "Sequences redesigned per scaffold"
+    },
+    "value": "8",
+    "unit": null,
+    "version": "paper v2"
+   },
+   {
+    "label": {
+     "zh": "榜单条目数",
+     "en": "Leaderboard entries"
+    },
+    "value": "15",
+    "unit": null,
+    "version": "2026-11-16"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "纯计算评测；参考支架取自实验结构，评测本身不含湿实验。",
+  "en": "Purely computational evaluation; reference scaffolds come from experimental structures, but the evaluation itself has no wet lab."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "给定 motif，生成固定长度支架；每题 100 个支架，经序列重设计与折叠回读判定。",
+   "en": "Given a motif, generate fixed-length scaffolds; 100 per problem, judged by sequence redesign and refolding."
+  },
+  "truth": {
+   "zh": "计算 oracle：折叠回读结构与输入 motif 的几何一致性。",
+   "en": "Computational oracle: geometric agreement between the refolded structure and the input motif."
+  },
+  "metric_primary": {
+   "zh": "MotifBench 分数（0–100）",
+   "en": "MotifBench score (0-100)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "唯一解数（聚类后）",
+    "en": "Unique solutions after clustering"
+   },
+   {
+    "zh": "新颖性（对 PDB 的 TM-score）",
+    "en": "Novelty (TM-score against the PDB)"
+   },
+   {
+    "zh": "支架成功率",
+    "en": "Per-scaffold success rate"
+   }
+  ],
+  "version_traps": {
+   "zh": "数值须注明取自论文还是榜单、是否 indexed 设置、折叠器用 ESMFold 还是 AlphaFold2。",
+   "en": "State whether a number comes from the paper or the leaderboard, whether the indexed setting was used, and whether refolding used ESMFold or AlphaFold2."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "MotifBench 分数（0–100）",
+   "en": "MotifBench score (0-100)"
+  },
+  "eval_set": "30 motif-scaffolding problems, official ProteinMPNN + ESMFold pipeline",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/blt2114/MotifBench",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://github.com/blt2114/MotifBench",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "RFD4-Proteina (indexed + medium thinking)",
+    "model_id": null,
+    "site_model": false,
+    "score": "55.06 (± 1.35)",
+    "score_unit": null,
+    "metric": {
+     "zh": "MotifBench 分数（0–100）",
+     "en": "MotifBench score (0-100)"
+    },
+    "eval_set": "30 motif-scaffolding problems, official ProteinMPNN + ESMFold pipeline",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单表格给出的条目月份",
+      "en": "Entry month as listed in the board table"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/blt2114/MotifBench",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单只给月份，无具体日期。",
+      "en": "The board gives only the month, not a day."
+     }
+    },
+    "url": "https://github.com/blt2114/MotifBench",
+    "note": {
+     "zh": "非本站模型；总榜第一。",
+     "en": "Not a site model; overall top-1."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "RFdiffusion3 (indexed)",
+    "model_id": "model-rfdiffusion2-3",
+    "site_model": true,
+    "score": "43.52 (± 1.35)",
+    "score_unit": null,
+    "metric": {
+     "zh": "MotifBench 分数（0–100）",
+     "en": "MotifBench score (0-100)"
+    },
+    "eval_set": "30 motif-scaffolding problems, official ProteinMPNN + ESMFold pipeline",
+    "source_type": "board",
+    "date": {
+     "date": "2026-08",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单表格给出的条目月份",
+      "en": "Entry month as listed in the board table"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/blt2114/MotifBench",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单只给月份，无具体日期。",
+      "en": "The board gives only the month, not a day."
+     }
+    },
+    "url": "https://github.com/blt2114/MotifBench",
+    "note": {
+     "zh": "提交方自跑条目；本站模型中最高。",
+     "en": "Submitter-run entry; best site model."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 5,
+    "model_label": "La-Proteina",
+    "model_id": "model-la-proteina",
+    "site_model": true,
+    "score": "29.75 (± 0.51)",
+    "score_unit": null,
+    "metric": {
+     "zh": "MotifBench 分数（0–100）",
+     "en": "MotifBench score (0-100)"
+    },
+    "eval_set": "30 motif-scaffolding problems, official ProteinMPNN + ESMFold pipeline",
+    "source_type": "board",
+    "date": {
+     "date": "2026-07",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单表格给出的条目月份",
+      "en": "Entry month as listed in the board table"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/blt2114/MotifBench",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单只给月份，无具体日期。",
+      "en": "The board gives only the month, not a day."
+     }
+    },
+    "url": "https://github.com/blt2114/MotifBench",
+    "note": {
+     "zh": "由另一生成模型团队提交。",
+     "en": "Submitted by another generative-model team."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 15,
+    "model_label": "ESM3",
+    "model_id": "model-esm3",
+    "site_model": true,
+    "score": "11.38",
+    "score_unit": null,
+    "metric": {
+     "zh": "MotifBench 分数（0–100）",
+     "en": "MotifBench score (0-100)"
+    },
+    "eval_set": "30 motif-scaffolding problems, official ProteinMPNN + ESMFold pipeline",
+    "source_type": "board",
+    "date": {
+     "date": "2025-05",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单表格给出的条目月份",
+      "en": "Entry month as listed in the board table"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/blt2114/MotifBench",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单只给月份，无具体日期。",
+      "en": "The board gives only the month, not a day."
+     }
+    },
+    "url": "https://github.com/blt2114/MotifBench",
+    "note": {
+     "zh": "15 条中的末位。",
+     "en": "Last of the 15 entries."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": 1,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "名次按榜单表格顺序（按分数排序，15 条）；条目由提交方自跑，非独立复跑。榜首非本站模型。",
+   "en": "Ranks follow the board table order (sorted by score, 15 entries); entries are submitter-run, not independently re-run. The top entry is not a site model."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-esm3",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/blt2114/MotifBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "MotifBench 提交榜条目（11.38，2025-05）。",
+    "en": "Entry on the MotifBench submission board (11.38, 2025-05)."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-la-proteina",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/blt2114/MotifBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单列有该模型（29.75，2026-07）；中文模型页称无分数，页面有误。",
+    "en": "The board lists this model (29.75, 2026-07); the Chinese model page says there is no score, which is wrong."
+   },
+   "resolution": {
+    "zh": "榜单列有 La-Proteina（29.75，2026-07），裁为官方参赛；模型页称无分数是错的，须修。",
+    "en": "The board lists La-Proteina (29.75, 2026-07), so the relation is official participation; the model page claiming no score is the error and must be fixed."
+   }
+  },
+  {
+   "model_id": "model-rfdiffusion2-3",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/blt2114/MotifBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单列有 RFdiffusion3（43.52，2026-08）；中文模型页称未检出条目，页面有误。",
+    "en": "The board lists RFdiffusion3 (43.52, 2026-08); the Chinese model page says no entry was found, which is wrong."
+   },
+   "resolution": {
+    "zh": "榜单与本条目一致列出 RFdiffusion3（43.52，2026-08），裁为官方参赛；中文模型页须改。",
+    "en": "The board and this record agree in listing RFdiffusion3 (43.52, 2026-08) as official participation; the Chinese model page must be fixed."
+   }
+  },
+  {
+   "model_id": "model-proteina",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/blt2114/MotifBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "条目的评测包在 Zenodo；运行设备为 NVIDIA A6000，约 15 秒每个骨架",
+    "en": "The entry's evaluation package is on Zenodo; run on an NVIDIA A6000 at about 15 s per scaffold"
+   },
+   "resolution": {
+    "zh": "榜上条目由第三方（ODesign 团队）运行并提交，不是 Proteina 开发方",
+    "en": "The leaderboard entry was run and submitted by a third party (the ODesign team), not by Proteina's developers"
+   }
+  },
+  {
+   "model_id": "model-genie2",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/blt2114/MotifBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "条目由 Genie2 开发方与一位合作者提交；设备 NVIDIA A6000，约 48 秒每个骨架",
+    "en": "Submitted by Genie2's developers with a collaborator; NVIDIA A6000 at about 48 s per scaffold"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-protpardelle-1c",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/blt2114/MotifBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "设备 NVIDIA A100，约 3 秒每个骨架；论文正文另报 28.16（不同样本）",
+    "en": "NVIDIA A100 at about 3 s per scaffold; the paper text separately reports 28.16 on different samples"
+   },
+   "resolution": {
+    "zh": "榜上有两个条目：Protpardelle-1c 与较大的 cc91-large 变体",
+    "en": "Two leaderboard entries: Protpardelle-1c and a larger cc91-large variant"
+   }
+  },
+  {
+   "model_id": "model-odesign",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/blt2114/MotifBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "设备 NVIDIA GeForce 4090D，约 5.2 秒每个骨架",
+    "en": "NVIDIA GeForce 4090D at about 5.2 s per scaffold"
+   },
+   "resolution": {
+    "zh": "榜上有 ODesign-rigid 与 ODesign-flex 两个条目，均由 ODesign 团队提交",
+    "en": "Two leaderboard entries, ODesign-rigid and ODesign-flex, both submitted by the ODesign team"
+   }
+  },
+  {
+   "model_id": "model-rfd4-proteina",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/blt2114/MotifBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "同条目说明另列六种模式：unindexed medium 60.36、high 60.21、low 58.64；indexed high 55.28、low 53.95；说明文字与榜行对主模式的表述不一致",
+    "en": "The entry notes list six modes: unindexed medium 60.36, high 60.21, low 58.64; indexed high 55.28, low 53.95; the notes and the board row disagree on which mode is the main one"
+   },
+   "resolution": {
+    "zh": "榜上条目由第三方研究者提交评测，不是开发方提交；模式为 indexed 加 medium thinking",
+    "en": "The leaderboard entry was submitted by third-party researchers, not the developers, using the indexed plus medium-thinking mode"
+   }
+  },
+  {
+   "model_id": "model-genie3",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/blt2114/MotifBench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "三次独立生成取平均，directional scale 0.1；设备 NVIDIA A100，约 10 秒每个骨架",
+    "en": "Three independent runs averaged with directional scale 0.1; NVIDIA A100 at about 10 s per scaffold"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-dayhoff",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "论文称最佳模型为 3b-UR90；EvoDiff-MSA 在对照表中更高",
+    "en": "The paper names 3b-UR90 as the best model; EvoDiff-MSA scores higher in a separate table"
+   },
+   "resolution": {
+    "zh": "论文自行跑 MotifBench 30 题并按自定判据计分，不是官方榜单提交",
+    "en": "The paper ran the 30 MotifBench problems itself with its own success criteria; not an official board submission"
+   }
+  }
+ ],
+ "non_pairings": [
+  {
+   "model_id": "model-proteina-complexa",
+   "note": {
+    "zh": "[[m:model-proteina-complexa|Proteina-Complexa]] 的方法论文未提及本题库，早期候选名单有误。",
+    "en": "The [[m:model-proteina-complexa|Proteina-Complexa]] method paper does not mention this problem set; the earlier candidate list was wrong."
+   },
+   "source_url": "https://arxiv.org/abs/2603.27950"
+  }
+ ],
+ "n_models_reported": {
+  "counted": 10,
+  "by_relation": {
+   "official-participation": 9,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 1,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从仓库取 30 道题与官方流水线，每题生成 100 个固定长度支架，用官方脚本评估后提交榜单；约需 36 GPU 小时。报告时写明论文版还是榜单版口径、是否 indexed、折叠器选择与重复次数；差距小于约 1 分不足以下结论。设计要证明可做出来，仍须自补表达与测定。",
+  "en": "Take the 30 problems and the official pipeline from the repository, generate 100 fixed-length scaffolds per problem, score with the official scripts and submit to the leaderboard; about 36 GPU hours. Report whether the protocol is the paper's or the board's, whether the indexed setting was used, which refolder was chosen and how many replicates; gaps under about one point support no conclusion. Showing a design can be made still needs your own expression and assays."
+ },
+ "pairs_with": [
+  "bench-28-adaptyv",
+  "bench-31-foldbench",
+  "bench-36-aintibody"
+ ],
+ "caveats": [
+  {
+   "zh": "分数只反映计算自洽，不代表可表达、可折叠或有功能。",
+   "en": "Scores reflect in-silico self-consistency only, not expression, folding or function."
+  },
+  {
+   "zh": "重复评测的标准差约 0.39–0.47，作者认为差距小于约 1 分不可靠。",
+   "en": "Replicate standard deviations are about 0.39-0.47, and the authors treat gaps under about one point as unreliable."
+  },
+  {
+   "zh": "论文与榜单给出的 RFdiffusion 基线不同（28.05 对 21.95），引用须写口径。",
+   "en": "Paper and leaderboard give different RFdiffusion baselines (28.05 vs 21.95), so cite the protocol."
+  },
+  {
+   "zh": "换用不带 MSA 的 AlphaFold2 折叠回读，基线分数由 28.1 降到 22.5。",
+   "en": "Refolding with MSA-free AlphaFold2 instead of ESMFold drops the baseline from 28.1 to 22.5."
+  },
+  {
+   "zh": "30 题中仅 20 题的实验参考支架能通过本评估，指向评估自身的局限。",
+   "en": "Experimental reference scaffolds pass the evaluation in only 20 of 30 problems, which points to a limit of the evaluation itself."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2502.12479",
+   "title": {
+    "zh": "MotifBench 论文 arXiv 2502.12479",
+    "en": "MotifBench paper, arXiv 2502.12479"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2025-02-18",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "arXiv v1",
+     "en": "arXiv v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2502.12479v1",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://arxiv.org/html/2502.12479v2",
+   "title": {
+    "zh": "论文 v2 全文",
+    "en": "Paper v2 full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/blt2114/MotifBench",
+   "title": {
+    "zh": "官方仓库与排行榜",
+    "en": "Official repository and leaderboard"
+   },
+   "kind": "leaderboard",
+   "date": {
+    "date": "2026-11-13",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "榜单最近一次提交",
+     "en": "Latest leaderboard commit"
+    },
+    "event_kind": "leaderboard-entry",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/blt2114/MotifBench/commits/main",
+    "verification": "verified",
+    "note": null
+   }
+  }
+ ],
+ "corrections": [
+  {
+   "field": "models_reported",
+   "was": "RFdiffusion3 and La-Proteina: Chinese model pages state no MotifBench entry was found",
+   "now": "both are official-participation entries on the MotifBench board (43.52 and 29.75)",
+   "reason": {
+    "zh": "榜单明确列出两条条目，模型页的否定表述有误（变更集 4.1）。",
+    "en": "The board lists both entries explicitly, so the denial on the model pages is wrong (CHANGESET 4.1)."
+   },
+   "source_url": "https://github.com/blt2114/MotifBench",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported",
+   "was": "Proteina-Complexa counted as a MotifBench pairing",
+   "now": "recorded as not-a-pairing: the method paper never mentions the benchmark",
+   "reason": {
+    "zh": "变更集 4.1 的裁定：方法论文未提及本题库。",
+    "en": "CHANGESET 4.1 decision: the method paper does not mention this benchmark."
+   },
+   "source_url": "https://arxiv.org/abs/2603.27950",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "ranking.entries[0].date",
+  "ranking.entries[1].date",
+  "ranking.entries[2].date",
+  "ranking.entries[3].date"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-40-motifbench/",
+  "en": "/bio/benchmark/benchmarks/motifbench/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

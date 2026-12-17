@@ -1,0 +1,353 @@
+{
+ "id": "model-opencomplex2",
+ "kind": "model",
+ "short_slug": "opencomplex2",
+ "names": {
+  "display": {
+   "zh": "OpenComplex2",
+   "en": "OpenComplex2"
+  },
+  "full": null,
+  "aliases": [
+   "OC2",
+   "OpenComplex-2"
+  ],
+  "ambiguous_aliases": [
+   "OpenComplex"
+  ]
+ },
+ "family": "OpenComplex",
+ "family_null_reason": null,
+ "domain": "structure",
+ "domains_secondary": [
+  "genomics-rna"
+ ],
+ "one_liner": {
+  "zh": "全原子生成式模型，用图扩散采样蛋白、核酸与复合物的构象分布而非单一结构",
+  "en": "All-atom generative model that samples conformational distributions of proteins, nucleic acids and complexes by graph diffusion rather than predicting one structure"
+ },
+ "org": {
+  "names": [
+   "Beijing Academy of Artificial Intelligence (BAAI)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "nonprofit-institute",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "构象系综生成（共折叠 + 扩散采样）",
+  "en": "Conformational ensemble generation (co-folding with diffusion sampling)"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "仓库只有说明文件并写“即将发布”；官方网页平台为内测，仅向部分用户开放，需注册并审批",
+   "en": "The repository holds only a readme saying code will be released soon; the official web platform is a beta open to some users only, needing registration and approval"
+  }
+ },
+ "first_release": {
+  "date": "2025-05-02",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v1 posted",
+   "en": "Preprint v1 posted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.05.01.651643",
+  "verification": "verified",
+  "note": {
+   "zh": "站上原写 2025-05-01，那是 DOI 字符串日期，不是发布日",
+   "en": "The site recorded 2025-05-01, which is the DOI string date, not a posting date"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-05-02",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1 posted",
+    "en": "Preprint v1 posted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.05.01.651643",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-05-02",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1 posted",
+    "en": "Preprint v1 posted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.05.01.651643",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-05-03",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v2 posted；其后未检出有出处的实质事件",
+   "en": "Preprint v2 posted; no sourced substantive event since"
+  },
+  "event_kind": "none-since-release",
+  "timestamp_utc": null,
+  "source_url": "https://www.biorxiv.org/content/10.1101/2025.05.01.651643v2",
+  "verification": "verified",
+  "description": {
+   "zh": "代码仓库仍只有说明文件并写着即将发布，未检出期刊发表版本（截至 2026-11-16）",
+   "en": "The code repository still holds only a readme stating that code will be released, and no journal version was found (as of 2026-11-16)"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "12 个月内未检出新版本或代码发布",
+  "en": "No new version or code release found within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把不同分子类型统一成图表示，在原子、残基与基序三个层级上做扩散采样，目标从「预测一个结构」转为「采样构象分布」，并称可处理超大组装体与多个结合位点。与 [[m:model-alphafold3|AlphaFold 3]]、[[m:model-protenix|Protenix]] 的单结构共折叠互补；与同做动态的 [[m:model-bioemu-2|BioEmu-2]] 相比，它另称覆盖核酸与小分子。",
+  "en": "Represents different molecule types as one graph form and runs diffusion sampling at atom, residue and motif levels, shifting the goal from predicting one structure to sampling a conformational distribution, and claims to handle very large assemblies and multiple binding sites. It complements single-structure co-folding such as [[m:model-alphafold3|AlphaFold 3]] and [[m:model-protenix|Protenix]], and unlike [[m:model-bioemu-2|BioEmu-2]], which also targets dynamics, it additionally claims nucleic-acid and small-molecule coverage."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "论文称纯数据驱动，但数据集构成未披露",
+    "en": "The paper describes a purely data-driven system without disclosing dataset composition"
+   },
+   "source_url": "https://sciety.org/articles/activity/10.1101/2025.05.01.651643"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://sciety.org/articles/activity/10.1101/2025.05.01.651643"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "摘要提到融合实验数据，来源与规模未说明",
+    "en": "The abstract mentions incorporating experimental data without stating source or scale"
+   },
+   "source_url": "https://sciety.org/articles/activity/10.1101/2025.05.01.651643"
+  },
+  "d_wetlab_validation_only": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://sciety.org/articles/activity/10.1101/2025.05.01.651643"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://predictioncenter.org/casp16/doc/presentations/Day-4/Day4-10-Discussion-QiweiYe-OpenComplex2(WithoutVideo).pdf",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "参加该届并在讨论日作报告；幻灯片的对比图标注为未发表数据，官方名次与分数未检出",
+    "en": "It took part in that round and presented on the discussion day; the slides' comparison figures are marked unpublished data and no official rank or score was found"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "构象系综复现自评",
+    "en": "Own ensemble-reproduction claims"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "摘要称复现已知蛋白与 RNA 系综、捕捉别构与隐蔽口袋，未给可引用数值",
+    "en": "The abstract claims reproduction of known protein and RNA ensembles and capture of allostery and cryptic pockets, with no citable figures"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "结构预测「有竞争力」的笼统表述",
+    "en": "A general claim of competitive structure prediction"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "摘要只说有竞争力，未给评测集与指标",
+    "en": "The abstract only says competitive, naming no evaluation set or metric"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在数小时内给出构象景观，覆盖蛋白、核酸与小分子，并可扩展到超大组装体。",
+  "en": "Developers report producing conformational landscapes within hours across proteins, nucleic acids and small molecules, scaling to very large assemblies."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方评测；参赛报告的对比图由开发方自己给出",
+  "en": "No third-party evaluation was found, and the comparison figures in the participation talk are the developers' own"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方为北京智源人工智能研究院（BAAI），2018 年在北京成立的非营利研究机构（民办非企业单位）；2025-03-25 被美国商务部列入实体清单，院方公开反对。本模型属其面向生命科学的 OpenComplex 系列。",
+   "en": "The developer is the Beijing Academy of Artificial Intelligence (BAAI), a nonprofit research institute founded in Beijing in 2018 as a non-enterprise unit; the US Commerce Department added it to the Entity List on 2025-03-25, which the institute publicly opposed. This model belongs to its OpenComplex life-science series."
+  },
+  "funding": {
+   "zh": "非营利机构，无融资轮次；该团队经费构成未公开。",
+   "en": "A nonprofit with no funding rounds; the team's budget composition is not public."
+  },
+  "products_partnerships": {
+   "zh": "前一代为该系列的结构预测模型；官方口径称科研试用版免费开放、注册用户覆盖三百余所机构，该数字是注册量不是使用量。GitHub 仓库 README 仍写“即将发布”，未见代码与权重；药企合作无公开信息。",
+   "en": "The previous generation was that series' structure-prediction model; officially the research trial is free and registered users span over three hundred institutions, a registration count rather than usage. The GitHub README still says the release is coming soon, with no code or weights; no pharmaceutical partnerships are public."
+  },
+  "related_models": [
+   "model-bioemu-2",
+   "model-alphafold3",
+   "model-protenix"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "它的目标是构象分布，而多数现有 benchmark 评的是单结构，口径不对位。",
+   "en": "Its target is a conformational distribution while most existing benchmarks score a single structure, so the protocols do not line up."
+  },
+  {
+   "zh": "参赛有官方报告，但没有可引用的名次与数值。",
+   "en": "Participation is documented by an official talk, but no citable rank or value exists."
+  },
+  {
+   "zh": "注册机构数是官方口径的注册量，不代表使用量，也不代表性能。",
+   "en": "The institution count is an official registration figure, not usage and not performance."
+  },
+  {
+   "zh": "代码与权重未见公开说明，第三方无法复现其动态模拟相当性的说法。",
+   "en": "Neither code nor weights have a public release statement, so its claim of parity with dynamics simulation cannot be reproduced externally."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "站上原记首发日用的是 DOI 字符串日期，已订正为预印本发布日。",
+   "en": "The site's first-release date used the DOI string; it is corrected to the preprint posting date."
+  },
+  {
+   "zh": "训练数据完全未披露，不能归入任何一类已知来源。",
+   "en": "Training data is entirely undisclosed and cannot be filed under any known source class."
+  },
+  {
+   "zh": "摘要中的能力陈述没有配套数值，不应被转述成评测结果。",
+   "en": "The abstract's capability statements carry no figures and should not be restated as evaluation results."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://sciety.org/articles/activity/10.1101/2025.05.01.651643",
+   "title": {
+    "zh": "预印本（聚合页）",
+    "en": "Preprint (aggregator page)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.05.01.651643",
+   "title": {
+    "zh": "预印本版本记录",
+    "en": "Preprint version record"
+   },
+   "kind": "registry",
+   "date": null
+  },
+  {
+   "url": "https://predictioncenter.org/casp16/doc/presentations/Day-4/Day4-10-Discussion-QiweiYe-OpenComplex2(WithoutVideo).pdf",
+   "title": {
+    "zh": "赛事讨论日报告",
+    "en": "Discussion-day talk at the assessment"
+   },
+   "kind": "presentation",
+   "date": null
+  },
+  {
+   "url": "https://github.com/baaihealth/opencomplex2",
+   "title": {
+    "zh": "代码仓库（仅说明文件）",
+    "en": "Code repository (readme only)"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2025-05-01",
+   "now": "2025-05-02（预印本 v1 posted；v2 为 2025-05-03）",
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.05.01.651643",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.note",
+   "was": {
+    "zh": "科研试用版面向外部免费开放；代码与权重是否发布均未说明",
+    "en": "A free research trial is open to outside users; whether code and weights will be released is not stated"
+   },
+   "now": {
+    "zh": "仓库只有说明文件并写“即将发布”；官方网页平台为内测，仅向部分用户开放，需注册审批，是否免费未见说明",
+    "en": "The repository has only a readme saying code is coming soon; the official web platform is a beta for some users, needing registration and approval, with no statement that it is free"
+   },
+   "source_url": "https://github.com/ocx-lab/OpenComplex2",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "open_status.code",
+  "open_status.weights",
+  "training_data.c_own_wetlab_for_training",
+  "background.products_partnerships"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-opencomplex2/",
+  "en": "/bio/benchmark/models/opencomplex2/"
+ },
+ "names_full_null_reason": {
+  "zh": "名称为项目名，预印本未给展开全名",
+  "en": "The name is a project name; the preprint gives no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

@@ -1,0 +1,553 @@
+{
+ "id": "bench-64-scienceagentbench",
+ "kind": "benchmark",
+ "nn": "64",
+ "short_slug": "scienceagentbench",
+ "names": {
+  "display": {
+   "zh": "ScienceAgentBench",
+   "en": "ScienceAgentBench"
+  },
+  "full": {
+   "zh": "数据驱动科学发现的语言 agent 评测（ScienceAgentBench）",
+   "en": "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "ScienceAgentBench",
+   "ScienceAgentBench verified"
+  ],
+  "ambiguous_aliases": [
+   "SAB"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "原版与 2026 年 verified 版是同一题集的修订，属版本而非家族。",
+  "en": "The original and the 2026 verified release are revisions of one task set: versions, not a family."
+ },
+ "domain": "text-agents",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "inclusion": "added-2026-11",
+ "type": "E",
+ "type_note": {
+  "zh": "可执行程序任务集，按成功判据脚本判分",
+  "en": "Executable program tasks graded by success-criterion scripts"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "真值为论文原分析的参考程序输出",
+   "en": "Truth is reference-program output from source papers"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "The Ohio State University"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "从 44 篇论文提取 102 个数据驱动任务，要求 agent 写出可运行的完整 Python 程序",
+  "en": "102 data-driven tasks from 44 papers; agents must write a complete, runnable Python program."
+ },
+ "first_release": {
+  "date": "2024-10-07",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "论文预印本 arXiv 2410.05080 v1；仓库自述 agent 与评测代码早几天发布，但只有自述、无打标版本，不作首发。",
+   "en": "Preprint arXiv 2410.05080 v1; the repository says its agent and evaluation code came out a few days earlier, but that is a self-statement without a tagged release."
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": "2024-10-07T14:33:50Z",
+  "source_url": "https://arxiv.org/abs/2410.05080",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-10-07",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "论文预印本 arXiv 2410.05080 v1",
+    "en": "Preprint arXiv 2410.05080 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": "2024-10-07T14:33:50Z",
+   "source_url": "https://arxiv.org/abs/2410.05080",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2024-10-02",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库 README 更新记录：agent 与评测代码发布（与仓库创建同日）",
+    "en": "README update log: agent and evaluation code released (same day the repository was created)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/OSU-NLP-Group/ScienceAgentBench",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-04-30",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "仓库 README 更新记录：发布 verified 版；数据集托管页最后修改于次日",
+   "en": "README update log: verified version released; the dataset page was last modified the next day"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/OSU-NLP-Group/ScienceAgentBench",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "发布 verified 版以减少评测假阴性，数据集改为 verified 切分；此后只有 2026-11-16 的链接修正。",
+   "en": "A verified version was released to cut false negatives and the dataset moved to a verified split; since then only link fixes (2026-11-16)."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "组织方未公告新一版或新一轮评测。",
+  "en": "The organisers have not announced a new version or round."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "低频；2026-04 出 verified 版，HAL 榜已暂停收新模型",
+  "en": "Low frequency; verified version in April 2026, HAL board paused"
+ },
+ "scale": {
+  "summary": {
+   "zh": "102 题，来自 4 个学科的 44 篇论文；其中生物信息学 27 题、计算化学 20 题。",
+   "en": "102 tasks from 44 papers in four disciplines, including 27 bioinformatics and 20 computational chemistry tasks."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "任务数",
+     "en": "Tasks"
+    },
+    "value": "102",
+    "unit": null,
+    "version": "original and verified split"
+   },
+   {
+    "label": {
+     "zh": "来源论文",
+     "en": "Source publications"
+    },
+    "value": "44",
+    "unit": null,
+    "version": "original"
+   },
+   {
+    "label": {
+     "zh": "学科数",
+     "en": "Disciplines"
+    },
+    "value": "4",
+    "unit": null,
+    "version": "original"
+   },
+   {
+    "label": {
+     "zh": "生物信息学任务",
+     "en": "Bioinformatics tasks"
+    },
+    "value": "27",
+    "unit": null,
+    "version": "verified split"
+   },
+   {
+    "label": {
+     "zh": "计算化学任务",
+     "en": "Computational chemistry tasks"
+    },
+    "value": "20",
+    "unit": null,
+    "version": "verified split"
+   },
+   {
+    "label": {
+     "zh": "地理信息科学任务",
+     "en": "Geographical information science tasks"
+    },
+    "value": "27",
+    "unit": null,
+    "version": "verified split"
+   },
+   {
+    "label": {
+     "zh": "心理与认知科学任务",
+     "en": "Psychology and cognitive science tasks"
+    },
+    "value": "28",
+    "unit": null,
+    "version": "verified split"
+   },
+   {
+    "label": {
+     "zh": "参与验证的学科专家",
+     "en": "Subject-matter experts who validated tasks"
+    },
+    "value": "9",
+    "unit": null,
+    "version": "original"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "无实验；任务来自已发表论文的数据分析，verified 版只修正判分。",
+  "en": "No experiments; tasks come from published analyses, and the verified version only fixes grading."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "agent 读入数据集与任务说明，写出一个可独立运行的 Python 程序，产出指定结果文件。",
+   "en": "The agent reads a dataset and task instruction and writes one self-contained Python program that produces the required output file."
+  },
+  "truth": {
+   "zh": "论文原分析的参考程序与输出；图像类输出由 GPT-4o 评判。",
+   "en": "Reference programs and outputs from the source analyses; figure outputs are judged by GPT-4o."
+  },
+  "metric_primary": {
+   "zh": "成功率（SR）",
+   "en": "Success rate (SR)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "可执行率（VER）",
+    "en": "Valid execution rate (VER)"
+   },
+   {
+    "zh": "CodeBERTScore 与 API 成本",
+    "en": "CodeBERTScore and API cost"
+   }
+  ],
+  "version_traps": {
+   "zh": "原论文取 3 次尝试最佳，HAL 为单次运行；2026-04 起应用 verified 切分，旧数字与新切分不可直接比。",
+   "en": "The paper takes the best of 3 attempts while HAL runs once; from April 2026 use the verified split, which does not compare directly with older numbers."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "成功率（HAL，SAB Self-Debug 外壳，单次运行）",
+   "en": "Success rate on HAL, SAB Self-Debug scaffold, single run"
+  },
+  "eval_set": "ScienceAgentBench 102 tasks (HAL, SAB Self-Debug, single run)",
+  "snapshot_date": {
+   "date": "2025-10",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜上最新模型的版本月份；榜单不给快照日，且已暂停收新模型",
+    "en": "Version month of the newest model on the board; the board gives no snapshot date and has paused new models"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://hal.cs.princeton.edu/scienceagentbench",
+   "verification": "partial",
+   "note": {
+    "zh": "早于截至日 12 个月以上，按规则标旧",
+    "en": "More than 12 months before the as-of date, so marked stale"
+   }
+  },
+  "board_url": "https://hal.cs.princeton.edu/scienceagentbench",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "o3 Medium (April 2025), SAB Self-Debug",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "33.33%",
+    "score_unit": null,
+    "metric": {
+     "zh": "成功率（HAL，SAB Self-Debug 外壳，单次运行）",
+     "en": "Success rate on HAL, SAB Self-Debug scaffold, single run"
+    },
+    "eval_set": "ScienceAgentBench 102 tasks (HAL, SAB Self-Debug, single run)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-04",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单所列模型版本月份（无条目提交日）",
+      "en": "Model version month as listed on the board (no submission date)"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://hal.cs.princeton.edu/scienceagentbench",
+     "verification": "partial",
+     "note": null
+    },
+    "url": "https://hal.cs.princeton.edu/scienceagentbench",
+    "note": {
+     "zh": "榜单第一名，带 HAL 复现标记",
+     "en": "Board top entry, marked as reproduced by HAL"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "Claude Sonnet 4.5 High (September 2025), SAB Self-Debug",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "30.39%",
+    "score_unit": null,
+    "metric": {
+     "zh": "成功率（HAL，SAB Self-Debug 外壳，单次运行）",
+     "en": "Success rate on HAL, SAB Self-Debug scaffold, single run"
+    },
+    "eval_set": "ScienceAgentBench 102 tasks (HAL, SAB Self-Debug, single run)",
+    "source_type": "board",
+    "date": {
+     "date": "2025-09",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单所列模型版本月份（无条目提交日）",
+      "en": "Model version month as listed on the board (no submission date)"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://hal.cs.princeton.edu/scienceagentbench",
+     "verification": "partial",
+     "note": null
+    },
+    "url": "https://hal.cs.princeton.edu/scienceagentbench",
+    "note": {
+     "zh": "与第 1 名相差 3 题；另有两条同为 30.39%",
+     "en": "Three tasks behind first; two other entries also score 30.39%"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "OpenAI o1-preview (self-debug)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "42.2%",
+    "score_unit": null,
+    "metric": {
+     "zh": "成功率（原论文，3 次尝试取最佳）",
+     "en": "Success rate, original paper, best of 3 attempts"
+    },
+    "eval_set": "ScienceAgentBench 102 tasks (original paper protocol)",
+    "source_type": "third",
+    "date": {
+     "date": "2024-10-24",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "论文 v2（补入 o1 结果）",
+      "en": "Paper v2, which added the o1 results"
+     },
+     "event_kind": "paper-revision",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2410.05080",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2410.05080v3",
+    "note": {
+     "zh": "基准作者运行；3 次尝试取最佳，与 HAL 单次运行口径不同",
+     "en": "Run by the benchmark authors; best of 3 attempts, unlike HAL's single run"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Claude-3.5-Sonnet (self-debug / direct prompting)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "32.4% (self-debug) / 16.7% (direct prompting)",
+    "score_unit": null,
+    "metric": {
+     "zh": "成功率（原论文，3 次尝试取最佳）",
+     "en": "Success rate, original paper, best of 3 attempts"
+    },
+    "eval_set": "ScienceAgentBench 102 tasks (original paper protocol)",
+    "source_type": "third",
+    "date": {
+     "date": "2024-10-07",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "论文预印本 v1",
+      "en": "Preprint v1"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2410.05080",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2410.05080v3",
+    "note": {
+     "zh": "不执行代码的直接提示与自调试外壳对照",
+     "en": "Direct prompting without execution versus the self-debug scaffold"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "HAL 已暂停收新模型，榜首仍是 2025 年模型，快照标旧；第三方配对复析称 25 个 agent 中 15 个都可能排第一。",
+   "en": "HAL has paused new models and its top entry is a 2025 model, so the snapshot is stale; a third-party paired reanalysis finds 15 of 25 agents could rank first."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-frontier-llms",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://hal.cs.princeton.edu/scienceagentbench",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "HAL 榜上的条目经其团队复现标记；按模型集合计一格",
+    "en": "Entries on the HAL board carry its reproduced mark; counted as one family cell"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从数据集托管页取 verified 切分的标注表，按官方说明下载完整评测包，用容器化评测脚本运行。报告须写明切分（原版或 verified）、尝试次数、外壳、是否用专家知识，并单列生物信息学与计算化学子集。不需自补湿实验。可搭配 [[b:bench-29-bixbench|BixBench]] 与 [[b:bench-41-bioml-bench|BioML-bench]]。",
+  "en": "Take the verified-split annotation sheet from the dataset page, download the full evaluation bundle as instructed and run the containerised harness. Report the split (original or verified), attempts, scaffold and use of expert knowledge, and break out bioinformatics and computational chemistry. No wet lab needed. Pair with [[b:bench-29-bixbench|BixBench]] and [[b:bench-41-bioml-bench|BioML-bench]]."
+ },
+ "pairs_with": [
+  "bench-29-bixbench",
+  "bench-41-bioml-bench",
+  "bench-18-labbench",
+  "bench-63-scbench"
+ ],
+ "caveats": [
+  {
+   "zh": "HAL 榜已暂停收新模型，榜首仍是 2025 年条目，不代表 2026 年模型的水平。",
+   "en": "The HAL board has paused new models; its top entry is from 2025 and says nothing about 2026 models."
+  },
+  {
+   "zh": "头部分差在一个标准误内（102 题时约 4.7 个百分点）；第三方配对复析显示相邻 agent 多数无法区分。",
+   "en": "Top gaps are within one standard error (about 4.7 points on 102 tasks); a third-party paired reanalysis finds most neighbours indistinguishable."
+  },
+  {
+   "zh": "生物相关题不到一半：生物信息学 27 题、计算化学 20 题，其余为地理信息与心理学。",
+   "en": "Fewer than half the tasks are biology-related: 27 bioinformatics and 20 computational chemistry; the rest are geography and psychology."
+  },
+  {
+   "zh": "原论文取 3 次尝试最佳，HAL 为单次运行；2026-04 的 verified 版修正了假阴性，新旧数字不可直接比。",
+   "en": "The paper takes the best of 3 attempts and HAL runs once; the April 2026 verified version fixed false negatives, so old and new numbers do not compare."
+  },
+  {
+   "zh": "数据集与参考程序可下载，存在训练污染风险；作者以删点和替换测试标签等改动缓解。",
+   "en": "Datasets and reference programs are downloadable, so contamination is possible; the authors mitigate it by removing points and masking test labels."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2410.05080",
+   "title": {
+    "zh": "原论文（ICLR 2025）",
+    "en": "Original paper (ICLR 2025)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OSU-NLP-Group/ScienceAgentBench",
+   "title": {
+    "zh": "官方仓库与评测脚本",
+    "en": "Official repository and evaluation harness"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/osunlp/ScienceAgentBench",
+   "title": {
+    "zh": "官方数据集托管页（verified 切分）",
+    "en": "Official dataset page (verified split)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://hal.cs.princeton.edu/scienceagentbench",
+   "title": {
+    "zh": "HAL 榜单页",
+    "en": "HAL board page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://poissonlabs.ai/papers/kolasinski-2026-leaderboard-neighbors.pdf",
+   "title": {
+    "zh": "对 HAL 榜单的第三方配对复析",
+    "en": "Third-party paired reanalysis of the HAL boards"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "ranking.snapshot_date",
+  "release_milestones.code_release"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-64-scienceagentbench/",
+  "en": "/bio/benchmark/benchmarks/scienceagentbench/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

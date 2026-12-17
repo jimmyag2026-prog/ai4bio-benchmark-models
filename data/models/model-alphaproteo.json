@@ -1,0 +1,523 @@
+{
+ "id": "model-alphaproteo",
+ "kind": "model",
+ "short_slug": "alphaproteo",
+ "names": {
+  "display": {
+   "zh": "AlphaProteo",
+   "en": "AlphaProteo"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "来源只用 AlphaProteo，无展开全名",
+   "en": "Sources use AlphaProteo only; no expanded name"
+  },
+  "aliases": [
+   "AlphaProteo"
+  ],
+  "ambiguous_aliases": [
+   "AlphaFold"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只有一个技术报告版本，无家族成员",
+  "en": "One technical-report version only; no family members"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "闭源 de novo 蛋白 binder 设计系统，自报七个靶点成功、第八个失败",
+  "en": "Closed de novo protein binder design system; seven targets reported successful and an eighth failed"
+ },
+ "org": {
+  "names": [
+   "Google DeepMind",
+   "The Francis Crick Institute"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "GB"
+ ],
+ "model_class": {
+  "zh": "设计（de novo binder）",
+  "en": "Design (de novo binder)"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "闭源，无代码与权重；2026-04 仍无公开计划（二手）",
+   "en": "Closed: no code and no weights; still no release plan as of 2026-04 (second-hand)"
+  }
+ },
+ "first_release": {
+  "date": "2024-09-05",
+  "precision": "day",
+  "event_kind": "official-announcement",
+  "basis": {
+   "zh": "开发机构发布博客（技术报告 arXiv 2024-09-12 另列）",
+   "en": "Developer blog post (the technical report on arXiv, 2024-09-12, is listed separately)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2409.08022",
+  "verification": "partial",
+  "note": {
+   "zh": "博客日期取自既有记录与检索结果，本轮未直接抓取该页",
+   "en": "The blog date comes from the existing note and search results; the page was not fetched this round"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2024-09-05",
+   "precision": "day",
+   "event_kind": "official-announcement",
+   "basis": {
+    "zh": "开发机构发布博客（技术报告 arXiv 2024-09-12 另列）",
+    "en": "Developer blog post (the technical report on arXiv, 2024-09-12, is listed separately)"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2409.08022",
+   "verification": "partial",
+   "note": {
+    "zh": "博客日期取自既有记录与检索结果，本轮未直接抓取该页",
+    "en": "The blog date comes from the existing note and search results; the page was not fetched this round"
+   }
+  },
+  "paper_v1": {
+   "date": "2024-09-12",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "技术报告 arXiv v1（日期沿用既有记录）",
+    "en": "Technical report arXiv v1 (date carried from the existing note)"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2409.08022",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2024-09-05",
+   "precision": "day",
+   "event_kind": "official-announcement",
+   "basis": {
+    "zh": "开发机构发布博客（技术报告 arXiv 2024-09-12 另列）",
+    "en": "Developer blog post (the technical report on arXiv, 2024-09-12, is listed separately)"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2409.08022",
+   "verification": "partial",
+   "note": {
+    "zh": "博客日期取自既有记录与检索结果，本轮未直接抓取该页",
+    "en": "The blog date comes from the existing note and search results; the page was not fetched this round"
+   }
+  }
+ },
+ "latest_update": {
+  "date": "2024-09-05",
+  "precision": "day",
+  "event_kind": "none-since-release",
+  "basis": {
+   "zh": "仅发布事件有出处；2025–2026 未检出新版本、权重或后继",
+   "en": "Only the release event is sourced; no new version, weights or successor found in 2025-2026"
+  },
+  "description": {
+   "zh": "未检出发布后更新（截至 2026-11-16）；技术报告 arXiv v1（2024-09-12）是否计为更新属口径问题，未核实。",
+   "en": "No later sourced event found (as of 2026-11-16); whether the arXiv v1 report (2024-09-12) counts as an update is a policy question and is unverified."
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2409.08022",
+  "verification": "partial",
+  "note": {
+   "zh": "按口径不得表述为「此后没有更新」",
+   "en": "Must never be phrased as 'no updates since'"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "闭源；只有 2024-09 的发布事件有出处",
+  "en": "Closed; only the 2024-09 release event is sourced"
+ },
+ "what_it_does": {
+  "zh": "给定靶蛋白结构、可选热点残基，生成并筛选候选 binder 序列，面向「一次设计、少量湿实验」。它是最早公开湿实验数据的大厂设计模型之一，[[m:model-latent-x2|Latent-X/X2]]、[[m:model-boltzgen|BoltzGen]]、[[m:model-bindcraft|BindCraft]] 都把它当对照，但它闭源，外部无法复现。",
+  "en": "Given a target structure and optional hotspot residues it generates and filters candidate binder sequences, aimed at one design round plus a small wet-lab test. It was among the first big-lab design models to publish wet-lab data, and [[m:model-latent-x2|Latent-X/X2]], [[m:model-boltzgen|BoltzGen]] and [[m:model-bindcraft|BindCraft]] all use it as a comparator, but it is closed and cannot be reproduced externally."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB 与结构预测模型的蒸馏数据；只披露来源库，未给数据量、截止日与筛选规则",
+    "en": "Distilled PDB and predicted-structure data; only the source databases are named, with no size, cutoff or filtering rules"
+   },
+   "source_url": "https://arxiv.org/abs/2409.08022"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "报告未提及私有或授权数据",
+    "en": "The report does not mention private or licensed data"
+   },
+   "source_url": "https://arxiv.org/abs/2409.08022"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "未披露是否有自产实验数据进入训练",
+    "en": "Whether own experimental data entered training is not disclosed"
+   },
+   "source_url": "https://arxiv.org/abs/2409.08022"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "有：开发方 wet lab 对八个靶点做结合测试，合作机构另做功能实验",
+    "en": "Yes: the developer's wet lab ran binding tests on eight targets, with partner functional assays"
+   },
+   "source_url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "八靶点 binder 战役（自报）",
+    "en": "Eight-target binder campaign (self-reported)"
+   },
+   "modality": "protein binder",
+   "targets": 8,
+   "designs_tested": null,
+   "hits": 7,
+   "denominator_basis": {
+    "zh": "共尝试八个靶点（BHRF1、SARS-CoV-2 RBD、IL-7Ra、PD-L1、TrkA、IL-17A、VEGF-A 与 TNFα），一轮中通量筛选",
+    "en": "Eight targets attempted (BHRF1, SARS-CoV-2 RBD, IL-7Ra, PD-L1, TrkA, IL-17A, VEGF-A and TNFa) in one round of medium-throughput screening"
+   },
+   "success_rate": "7/8 靶点拿到 binder（TNFα 是失败的第八个靶点） | binders on 7 of 8 targets (TNFa is the failed eighth target)",
+   "affinity_best": "开发方称亲和力比此前方法好 3–300 倍（自报） | developers report 3- to 300-fold better affinities than prior methods (self-reported)",
+   "version": "博客 + 技术报告 / blog plus technical report",
+   "source_type": "self",
+   "source_url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
+   "date": {
+    "date": "2024-09-05",
+    "precision": "day",
+    "event_kind": "official-announcement",
+    "basis": {
+     "zh": "开发机构发布博客（技术报告 arXiv 2024-09-12 另列）",
+     "en": "Developer blog post (the technical report on arXiv, 2024-09-12, is listed separately)"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2409.08022",
+    "verification": "partial",
+    "note": {
+     "zh": "博客日期取自既有记录与检索结果，本轮未直接抓取该页",
+     "en": "The blog date comes from the existing note and search results; the page was not fetched this round"
+    }
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "开发方自报，无独立复现；TNFα 必须写成失败的第八个靶点，不得并入七项成功",
+    "en": "Self-reported with no independent replication; TNFa must be described as the failed eighth target and never merged into the seven successes"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "BHRF1 逐靶点结合率（未核实）",
+    "en": "BHRF1 per-target binding rate (unverified)"
+   },
+   "modality": "protein binder",
+   "targets": 1,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "开发方同一来源的正文与图注给出不同的逐靶点结合率，故不给数字（未核实）",
+    "en": "The body text and a figure caption of the same developer source give different per-target rates, so no figures are given (unverified)"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "博客 / blog",
+   "source_type": "self",
+   "source_url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
+   "date": {
+    "date": "2024-09-05",
+    "precision": "day",
+    "event_kind": "official-announcement",
+    "basis": {
+     "zh": "开发机构发布博客（技术报告 arXiv 2024-09-12 另列）",
+     "en": "Developer blog post (the technical report on arXiv, 2024-09-12, is listed separately)"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2409.08022",
+    "verification": "partial",
+    "note": {
+     "zh": "博客日期取自既有记录与检索结果，本轮未直接抓取该页",
+     "en": "The blog date comes from the existing note and search results; the page was not fetched this round"
+    }
+   },
+   "verification": "partial",
+   "note": {
+    "zh": "以正文口径为准，但来源内部不一致，本记录按 partial 处理、不引数值",
+    "en": "The body text is the authoritative reading, but the source is internally inconsistent, so this record marks it partial and quotes no value"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "合作实验室功能实验",
+    "en": "Partner-lab functional assays"
+   },
+   "modality": "protein binder",
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "定性结果，未给计数：部分 RBD binder 在细胞中阻断感染",
+    "en": "Qualitative, no counts: some RBD binders blocked infection in cells"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "博客 / blog",
+   "source_type": "partner-lab",
+   "source_url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
+   "date": {
+    "date": "2024-09-05",
+    "precision": "day",
+    "event_kind": "official-announcement",
+    "basis": {
+     "zh": "开发机构发布博客（技术报告 arXiv 2024-09-12 另列）",
+     "en": "Developer blog post (the technical report on arXiv, 2024-09-12, is listed separately)"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2409.08022",
+    "verification": "partial",
+    "note": {
+     "zh": "博客日期取自既有记录与检索结果，本轮未直接抓取该页",
+     "en": "The blog date comes from the existing note and search results; the page was not fetched this round"
+    }
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "合作实验室执行，不是独立复现",
+    "en": "Partner-lab executed; not an independent replication"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "七靶点 binder 湿实验战役",
+    "en": "Seven-target binder wet-lab campaign"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "一轮中通量筛选，自报亲和力与成功率优于此前方法；VEGF-A 成功、TNFα 失败",
+    "en": "One round of medium-throughput screening with self-reported better affinity and success than prior methods; VEGF-A succeeded and TNFa failed"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "成功率对比",
+    "en": "Success-rate comparison"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "逐靶点成功率与当时最好方法对比；BHRF1 的数值在来源内部不一致，未核实",
+    "en": "Per-target success compared with the best prior methods; the BHRF1 value is internally inconsistent and unverified"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "后续功能实验",
+    "en": "Follow-on functional tests"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "发布博客描述 VEGF-A 与 SARS-CoV-2 RBD binder 在合作实验室的检测",
+    "en": "The release blog describes VEGF-A and SARS-CoV-2 RBD binders tested in partner-lab assays"
+   },
+   "source_type": "partner"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：对含难靶 VEGF-A 的七个靶点，一轮筛选即得到亲和力好 3–300 倍、成功率更高的 binder，无需迭代优化（自报）。",
+  "en": "Developers report that designs against seven targets, including the difficult VEGF-A, bound with 3- to 300-fold better affinity and higher success than the best prior methods after a single screening round, without iterative optimisation (self-reported)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "闭源，外部无法代跑；后来的竞品只引用其数字作比较",
+  "en": "Closed and not externally runnable; later competitors only cite its numbers as comparison"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Google DeepMind 是 Alphabet 的 AI 研究部门（2023 年由 DeepMind 与 Google Brain 合并），总部伦敦，资金来自集团内部；蛋白设计团队此前做出 AlphaFold 系列。湿实验除 Google DeepMind 自有实验室外，有伦敦 Francis Crick Institute 的三个课题组参与。",
+   "en": "Google DeepMind is Alphabet's AI research unit (formed in 2023 by merging DeepMind and Google Brain), based in London and funded internally; its protein team previously built the AlphaFold series. Wet-lab work ran in the Google DeepMind Wet Lab and in three research groups at the Francis Crick Institute in London."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "Alphabet 内部资金，无对外融资轮次",
+   "en": "Internally funded by Alphabet; no external funding rounds"
+  },
+  "products_partnerships": {
+   "zh": "未对外商业化；开发方 2024-09-05 博客称同时在 Isomorphic Labs（2021 年从 DeepMind 分拆、Alphabet 持股的药物设计公司）探索其药物设计应用。",
+   "en": "Not commercialised; the developer's 2024-09-05 blog says it is also exploring drug-design applications at Isomorphic Labs, the Alphabet-owned drug-design company spun out of DeepMind in 2021."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-alphafold3",
+   "model-alphamissense",
+   "model-latent-x2",
+   "model-bindcraft"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "八个靶点由开发方自选，数字是靶点内的命中率，不能和公开赛的命中率直接比。",
+   "en": "The eight targets were self-chosen and the figures are within-target hit rates, not comparable to open-competition rates."
+  },
+  {
+   "zh": "TNFα 失败说明它不是通用解，七项成功必须连同第八个失败一起读。",
+   "en": "The TNFa failure shows it is no universal solution; the seven successes must be read together with that eighth failure."
+  },
+  {
+   "zh": "闭源意味着第三方无法复测，所有数字停留在自报层面。",
+   "en": "Being closed means no third party can re-test it, so every figure stays self-reported."
+  },
+  {
+   "zh": "训练数据只披露来源库、不给量级与截止日期，无法核对与评测靶点的重叠。",
+   "en": "Only source databases are disclosed, with no scale or cutoff, so overlap with the evaluation targets cannot be checked."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "零配对：不在任何站内 benchmark 上报分。",
+   "en": "Zero pairings: it reports no score on any site benchmark."
+  },
+  {
+   "zh": "无 [[b:bench-28-adaptyv|Adaptyv 竞赛 / BenchBB]] 参赛或提交记录，模型闭源、外部无法代跑。",
+   "en": "No entry or submission record in the [[b:bench-28-adaptyv|Adaptyv competition / BenchBB]]; the model is closed and cannot be run externally."
+  },
+  {
+   "zh": "BHRF1 的逐靶点结合率在同一来源内部不一致，已按未核实处理。",
+   "en": "The BHRF1 per-target rate is internally inconsistent within one source and is treated as unverified."
+  },
+  {
+   "zh": "训练数据只到来源库层面，不应写成「仅公开库」。",
+   "en": "Training data is disclosed only at database level and must not be written up as 'public data only'."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2409.08022",
+   "title": {
+    "zh": "AlphaProteo 技术报告（arXiv 2409.08022）",
+    "en": "AlphaProteo technical report (arXiv 2409.08022)"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2024-09-12",
+    "precision": "day",
+    "event_kind": "preprint-posted",
+    "basis": {
+     "zh": "arXiv v1",
+     "en": "arXiv v1"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2409.08022",
+    "verification": "partial",
+    "note": null
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
+   "title": {
+    "zh": "开发机构发布博客",
+    "en": "Developer release blog"
+   },
+   "kind": "company-blog",
+   "date": {
+    "date": "2024-09-05",
+    "precision": "day",
+    "event_kind": "official-announcement",
+    "basis": {
+     "zh": "博客上线",
+     "en": "Blog published"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
+    "verification": "partial",
+    "note": null
+   }
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "TNFα 被写成七个成功靶点之一",
+    "en": "TNFa was presented as one of the seven successful targets"
+   },
+   "now": {
+    "zh": "TNFα 是失败的第八个靶点，七项成功之外单列",
+    "en": "TNFa is the failed eighth target and is listed apart from the seven successes"
+   },
+   "source_url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "BHRF1 逐靶点结合率按单一数值发布",
+    "en": "The BHRF1 per-target rate was published as a single value"
+   },
+   "now": {
+    "zh": "正文与图注不一致，标 partial 且不给数字",
+    "en": "Body text and figure caption disagree, so it is marked partial and no figure is given"
+   },
+   "source_url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": {
+    "zh": "最近更新表述为发布后没有更新",
+    "en": "The latest update was phrased as there being no updates since release"
+   },
+   "now": {
+    "zh": "改为未检出发布后更新（截至 2026-11-16），事件类型 none-since-release",
+    "en": "Changed to 'no later sourced event found (as of 2026-11-16)' with event kind none-since-release"
+   },
+   "source_url": "https://arxiv.org/abs/2409.08022",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "first_release",
+  "wetlab_validation[1]",
+  "training_data.b_private_licensed",
+  "training_data.c_own_wetlab_for_training"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-alphaproteo/",
+  "en": "/bio/benchmark/models/alphaproteo/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

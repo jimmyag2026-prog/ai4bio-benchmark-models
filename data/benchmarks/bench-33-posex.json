@@ -1,0 +1,688 @@
+{
+ "id": "bench-33-posex",
+ "kind": "benchmark",
+ "nn": "33",
+ "short_slug": "posex",
+ "names": {
+  "display": {
+   "zh": "PoseX",
+   "en": "PoseX"
+  },
+  "full": {
+   "zh": "PoseX：蛋白-配体对接与共折叠基准（自对接与交叉对接）",
+   "en": "PoseX: a protein-ligand docking and co-folding benchmark (self-docking and cross-docking)"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "PoseX",
+   "PoseX-SD",
+   "PoseX-CD"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一基准；SD 与 CD 是同一基准的两个子集。",
+  "en": "Single benchmark; SD and CD are two subsets of it."
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "inclusion": "supplementary",
+ "type": "B",
+ "type_note": {
+  "zh": "固定测试集加作者维护的在线榜",
+  "en": "Fixed test sets plus an author-run online board"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L3",
+  "range": null,
+  "qualifier": {
+   "zh": "时间窗口内回顾性评测，非盲测",
+   "en": "Retrospective time-window evaluation, not blind"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "PoseX authors (academic consortium; code under the CataAI GitHub organisation)"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "同一协议比较物理对接、AI 对接与共折叠共 23 个方法，并分开自对接与交叉对接",
+  "en": "Compares 23 physics, AI-docking and co-folding methods under one protocol, separating self-docking from cross-docking."
+ },
+ "first_release": {
+  "date": "2025-05-03",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 2505.01700 v1",
+   "en": "arXiv 2505.01700 v1"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2505.01700v1",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-05-03",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 2505.01700 v1",
+    "en": "arXiv 2505.01700 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2505.01700v1",
+   "verification": "verified",
+   "note": {
+    "zh": "GitHub 仓库 2025-04-24 创建，仓库日不作首发",
+    "en": "GitHub repository created 2025-04-24; not a release date"
+   }
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-06-03",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库 v1.0 release",
+    "en": "Repository v1.0 release"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/CataAI/PoseX",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "ICLR 2026 poster 收录（仅年份）",
+    "en": "Accepted as an ICLR 2026 poster (year only)"
+   },
+   "event_kind": "conference-publication",
+   "timestamp_utc": null,
+   "source_url": "https://www.iclr.cc/virtual/2026/poster/10007208",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-04-26",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv API 记录的 v3 日期",
+   "en": "v3 date in the arXiv API"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2505.01700",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "arXiv v3 修订（ICLR 2026 版）；仓库最后提交为 2026-03 的 README/BibTeX；在线榜改动无日期。",
+   "en": "arXiv v3 revision (ICLR 2026 version); last repository commits are 2026-03 README/BibTeX edits; online board changes are undated."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "作者未公布新版本或榜单更新计划。",
+  "en": "The authors have announced no new version or board schedule."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "活跃；ICLR 2026 收录；在线榜无公开更新日志",
+  "en": "Active; accepted at ICLR 2026; online leaderboard running, no public changelog"
+ },
+ "scale": {
+  "summary": {
+   "zh": "PoseX-SD 718 条；PoseX-CD 1,312 条（109 个靶点、371 个结构、362 个小分子）",
+   "en": "PoseX-SD 718 entries; PoseX-CD 1,312 entries (109 targets, 371 structures, 362 ligands)."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "自对接条目",
+     "en": "Self-docking entries"
+    },
+    "value": "718",
+    "unit": null,
+    "version": "PoseX-SD, arXiv v3"
+   },
+   {
+    "label": {
+     "zh": "交叉对接条目",
+     "en": "Cross-docking entries"
+    },
+    "value": "1,312",
+    "unit": null,
+    "version": "PoseX-CD, arXiv v3"
+   },
+   {
+    "label": {
+     "zh": "靶点",
+     "en": "Targets"
+    },
+    "value": "109",
+    "unit": null,
+    "version": "PoseX-CD"
+   },
+   {
+    "label": {
+     "zh": "结构",
+     "en": "Structures"
+    },
+    "value": "371",
+    "unit": null,
+    "version": "PoseX-CD"
+   },
+   {
+    "label": {
+     "zh": "小分子",
+     "en": "Ligands"
+    },
+    "value": "362",
+    "unit": null,
+    "version": "PoseX-CD"
+   },
+   {
+    "label": {
+     "zh": "被评方法",
+     "en": "Methods evaluated"
+    },
+    "value": "23",
+    "unit": null,
+    "version": "arXiv v3 (5 physics, 11 AI docking, 7 co-folding)"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "使用 2022–2025 年已公开 PDB 条目；无湿实验",
+  "en": "Public PDB entries from 2022-2025; no wet lab."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "蛋白-配体姿态预测：自对接与交叉对接，分口袋给定与盲对接、relax 前后",
+   "en": "Protein-ligand pose prediction in self- and cross-docking, with pocket-given vs blind and before/after relax settings."
+  },
+  "truth": {
+   "zh": "2022-01 至 2025-01 发布的高质量 PDB 晶体结构",
+   "en": "High-quality PDB crystal structures released 2022-01 to 2025-01."
+  },
+  "metric_primary": {
+   "zh": "top-1 姿态 RMSD<2Å 成功率",
+   "en": "Top-1 pose success at RMSD<2Å"
+  },
+  "metric_secondary": [
+   {
+    "zh": "PoseBusters 有效性（PB-valid）",
+    "en": "PoseBusters validity (PB-valid)"
+   },
+   {
+    "zh": "手性错误与空间冲突",
+    "en": "Chirality errors and steric clashes"
+   }
+  ],
+  "version_traps": {
+   "zh": "须分别注明 SD/CD、口袋给定或盲对接、relax 前后与论文版本（v1–v3 数值可能不同）",
+   "en": "State SD or CD, pocket-given or blind, before or after relax, and paper version (v1-v3 numbers may differ)."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "third-party",
+  "metric": {
+   "zh": "对接成功率：top-1 姿态 RMSD<2Å",
+   "en": "Docking success rate, top-1 pose RMSD<2Å"
+  },
+  "eval_set": "PoseX-SD (718 entries, self-docking) and PoseX-CD (1,312 entries, cross-docking), arXiv v3 (ICLR 2026) text",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "http://dock-lab.tech",
+   "verification": "partial",
+   "note": {
+    "zh": "在线榜本轮无法加载；快照日为核对日",
+    "en": "Online board could not be loaded this round; snapshot day is the check date"
+   }
+  },
+  "board_url": "http://dock-lab.tech",
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "SurfDock",
+    "model_id": null,
+    "site_model": false,
+    "score": "SD 78.0% / CD 77.0%",
+    "score_unit": null,
+    "metric": {
+     "zh": "对接成功率：top-1 姿态 RMSD<2Å",
+     "en": "Docking success rate, top-1 pose RMSD<2Å"
+    },
+    "eval_set": "PoseX-SD (718 entries, self-docking) and PoseX-CD (1,312 entries, cross-docking), arXiv v3 (ICLR 2026) text",
+    "source_type": "third",
+    "date": {
+     "date": "2026-04-26",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2505.01700v3",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2505.01700v3",
+    "note": {
+     "zh": "非本站模型；论文正文称在 SD 与 CD 上均为总体第一（口袋给定赛道，relax 设定未写明）",
+     "en": "Not a site model; paper text says overall first on SD and CD (pocket-given track; relax setting not stated)"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "AlphaFold3",
+    "model_id": "model-alphafold3",
+    "site_model": true,
+    "score": "SD 60.5% overall / 60.3% blind track; CD 68.6% overall / 68.8% blind track",
+    "score_unit": null,
+    "metric": {
+     "zh": "对接成功率：top-1 姿态 RMSD<2Å",
+     "en": "Docking success rate, top-1 pose RMSD<2Å"
+    },
+    "eval_set": "PoseX-SD (718 entries, self-docking) and PoseX-CD (1,312 entries, cross-docking), arXiv v3 (ICLR 2026) text",
+    "source_type": "third",
+    "date": {
+     "date": "2026-04-26",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2505.01700v3",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2505.01700v3",
+    "note": {
+     "zh": "两集盲对接赛道中最佳的共折叠方法；论文不同章节数值略有出入",
+     "en": "Best co-folding method in the blind track on both sets; paper sections give slightly different values"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Protenix",
+    "model_id": "model-protenix",
+    "site_model": true,
+    "score": "SD 56.3% (blind-docking track); CD not stated in text",
+    "score_unit": null,
+    "metric": {
+     "zh": "对接成功率：top-1 姿态 RMSD<2Å",
+     "en": "Docking success rate, top-1 pose RMSD<2Å"
+    },
+    "eval_set": "PoseX-SD (718 entries, self-docking) and PoseX-CD (1,312 entries, cross-docking), arXiv v3 (ICLR 2026) text",
+    "source_type": "third",
+    "date": {
+     "date": "2026-04-26",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2505.01700v3",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2505.01700v3",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Chai-1",
+    "model_id": "model-chai-1",
+    "site_model": true,
+    "score": "SD 56.1%; CD 67.0% (blind-docking track)",
+    "score_unit": null,
+    "metric": {
+     "zh": "对接成功率：top-1 姿态 RMSD<2Å",
+     "en": "Docking success rate, top-1 pose RMSD<2Å"
+    },
+    "eval_set": "PoseX-SD (718 entries, self-docking) and PoseX-CD (1,312 entries, cross-docking), arXiv v3 (ICLR 2026) text",
+    "source_type": "third",
+    "date": {
+     "date": "2026-04-26",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2505.01700v3",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2505.01700v3",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Boltz-1x",
+    "model_id": "model-boltz-1-1x",
+    "site_model": true,
+    "score": "CD 64.4% (blind-docking track); SD not stated in text",
+    "score_unit": null,
+    "metric": {
+     "zh": "对接成功率：top-1 姿态 RMSD<2Å",
+     "en": "Docking success rate, top-1 pose RMSD<2Å"
+    },
+    "eval_set": "PoseX-SD (718 entries, self-docking) and PoseX-CD (1,312 entries, cross-docking), arXiv v3 (ICLR 2026) text",
+    "source_type": "third",
+    "date": {
+     "date": "2026-04-26",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2505.01700v3",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2505.01700v3",
+    "note": {
+     "zh": "因内置物理势能，是共折叠方法中手性问题的例外",
+     "en": "The co-folding exception on chirality, thanks to its built-in physical potential"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "无头条数字：排名来源没有第 1 名条目（均为未排名或特定协议条目），按不可比方式显示说明文字。",
+   "en": "No headline number: the ranking source gives no rank-1 entry (all entries are unranked or protocol-specific); the caveat text is shown instead, as for a not-comparable cell."
+  },
+  "caveat": {
+   "zh": "在线榜本轮无法加载，数值取自 arXiv v3 正文（基准作者评他人模型，属第三方）；论文混用赛道与设定，故不排名；榜单由作者维护，较新共折叠模型未在其中",
+   "en": "The online board could not be loaded, so values come from the arXiv v3 text (benchmark authors running others' models); tracks and settings are mixed, so unranked; author-maintained, newer co-folding models absent."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-alphafold3",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2505.01700v3",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "PoseX 作者以同协议运行 AF3（第三方）",
+    "en": "PoseX authors ran AF3 under the same protocol (third party)"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-boltz-1-1x",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2505.01700v3",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "基准论文作者在其数据集上评测该模型。",
+    "en": "The benchmark paper's authors evaluated this model on their own sets."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-chai-1",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2505.01700v3",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "同上表。",
+    "en": "Same table as above."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-diffdock",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2505.01700v3",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "由基准论文评测。",
+    "en": "Evaluated by the benchmark paper."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-protenix",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2505.01700v3",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "PoseX 作者以同协议运行 Protenix",
+    "en": "PoseX authors ran Protenix under the same protocol"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-vina",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2505.01700v3",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "由基准论文在其 Astex 子集上评测。",
+    "en": "Evaluated by the benchmark paper on its Astex subset."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-gnina",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2505.01700v2",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "论文只写 Docker latest，未区分 GNINA 1.0 与 1.3；v3（2026-04-26）未核",
+    "en": "The paper lists only the Docker 'latest' image, with no 1.0 or 1.3 label; v3 (2026-04-26) unchecked"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-diffdock-pocket",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2505.01700v3",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "三次独立运行均值；v2 正文为 52.2%，v3 为 52.6%",
+    "en": "Means of three runs; the v2 text says 52.2% and the v3 text 52.6%"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 8,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 2,
+   "retrospective-dataset-use": 6,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "用仓库脚本在 SD 与 CD 上都跑，分别报告口袋给定与否、relax 前后，并报手性正确率与 PB-valid，不只报 RMSD。训练截止晚于 2022 的模型只取截止后条目或标泄漏风险；无需湿实验。并列报告 [[b:bench-05-posebusters|PoseBusters]] 与 [[b:bench-30-plinder|Runs N' Poses]] 相似度分层。",
+  "en": "Run the repository scripts on both SD and CD, reporting pocket-given vs blind and before/after relax, plus chirality accuracy and PB-valid, not only RMSD. Models trained past 2022 should use post-cutoff entries or flag leakage; no wet lab. Report alongside [[b:bench-05-posebusters|PoseBusters]] and [[b:bench-30-plinder|Runs N' Poses]] similarity bins."
+ },
+ "pairs_with": [
+  "bench-05-posebusters",
+  "bench-30-plinder",
+  "bench-31-foldbench",
+  "bench-06-casf",
+  "bench-20-cache"
+ ],
+ "caveats": [
+  {
+   "zh": "基于截至 2025-01 的 PDB 条目回顾评测，新模型可能见过；榜单由论文作者维护；姿态准确不等于亲和力",
+   "en": "Retrospective on PDB entries up to 2025-01, so newer models may have seen them. Leaderboard is maintained by the paper's authors. Pose accuracy does not measure affinity."
+  },
+  {
+   "zh": "论文称多数 AI 方法 relax 后明显改善，但手性错误 relax 修不好",
+   "en": "The paper reports most AI methods improve after relax, but relax cannot fix chirality errors."
+  },
+  {
+   "zh": "不做训练集相似度分层，记忆效应须另用分层评测检验",
+   "en": "No train-similarity stratification; memorisation must be checked with a stratified benchmark."
+  },
+  {
+   "zh": "论文的 23 个方法不含 [[m:model-boltz-2|Boltz-2]]、[[m:model-pearl|Pearl]] 等较新模型",
+   "en": "The paper's 23 methods exclude newer models such as [[m:model-boltz-2|Boltz-2]] and [[m:model-pearl|Pearl]]."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2505.01700",
+   "title": {
+    "zh": "PoseX 论文（arXiv 2505.01700）",
+    "en": "PoseX paper (arXiv 2505.01700)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2505.01700v3",
+   "title": {
+    "zh": "PoseX 论文 v3 全文",
+    "en": "PoseX paper v3 full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/CataAI/PoseX",
+   "title": {
+    "zh": "PoseX 官方仓库",
+    "en": "PoseX official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.iclr.cc/virtual/2026/poster/10007208",
+   "title": {
+    "zh": "ICLR 2026 poster 页面",
+    "en": "ICLR 2026 poster page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "http://dock-lab.tech",
+   "title": {
+    "zh": "PoseX 在线榜（本轮无法加载）",
+    "en": "PoseX online leaderboard (could not be loaded this round)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update / repository",
+   "was": "Repository has no release",
+   "now": "v1.0 release on 2025-06-03; arXiv v3 on 2026-04-26 is the latest sourced event",
+   "reason": {
+    "zh": "既有记录显示仓库已有 v1.0 release，站上'无 release'说法过期。",
+    "en": "The existing record shows a v1.0 repository release, so the site's 'no release' statement is stale."
+   },
+   "source_url": "https://github.com/CataAI/PoseX",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "ranking.snapshot_date",
+  "release_milestones.official_announcement"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-33-posex/",
+  "en": "/bio/benchmark/benchmarks/posex/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

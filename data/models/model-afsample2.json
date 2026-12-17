@@ -1,0 +1,399 @@
+{
+ "id": "model-afsample2",
+ "kind": "model",
+ "short_slug": "afsample2",
+ "names": {
+  "display": {
+   "zh": "AFsample2",
+   "en": "AFsample2"
+  },
+  "full": null,
+  "aliases": [
+   "AFsample2"
+  ],
+  "ambiguous_aliases": [
+   "AFsample",
+   "AFsample3"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖 AFsample2；同组 2023 年前作 AFsample 与 UNICORNE 榜上的 AFsample3 是另外的方法或预测器",
+  "en": "Covers AFsample2 only; the same group's 2023 predecessor AFsample and the AFsample3 entry on the UNICORNE board are separate methods or predictors"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "protein"
+ ],
+ "one_liner": {
+  "zh": "随机遮蔽 MSA 列、让 AlphaFold2 采样多种构象与系综的方法",
+  "en": "Method that masks random MSA columns so AlphaFold2 samples multiple conformations and ensembles"
+ },
+ "org": {
+  "names": [
+   "Linköping University"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "SE"
+ ],
+ "model_class": {
+  "zh": "AF2 多构象采样管线（MSA 列遮蔽）",
+  "en": "AlphaFold2 conformation-sampling pipeline"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "No new weights; reuses the AlphaFold 2 parameters, which upstream releases under CC BY 4.0",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0；不发布新权重，运行时下载 DeepMind 公开的 AF2 参数",
+   "en": "Code is Apache-2.0; no new weights, the run downloads DeepMind's public AF2 parameters"
+  }
+ },
+ "first_release": {
+  "date": "2024-06-02",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1 posted",
+   "en": "bioRxiv preprint v1 posted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.05.28.596195",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-06-02",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1 posted",
+    "en": "bioRxiv preprint v1 posted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.05.28.596195",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-03-05",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Communications Biology 在线发表",
+    "en": "Communications Biology online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s42003-025-07791-9",
+   "verification": "verified",
+   "note": {
+    "zh": "日期取自 Europe PMC 的首次发表日",
+    "en": "Date from the first-publication date in Europe PMC"
+   }
+  },
+  "code_release": {
+   "date": "2025-05-07",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布标签 v1.0",
+    "en": "GitHub release tag v1.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2025-05-07T07:25:46Z",
+   "source_url": "https://github.com/wallnerlab/AFsample2/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-06-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布 v1.1（适配 openmm 8.0.0）",
+   "en": "GitHub release v1.1 (updated for openmm 8.0.0)"
+  },
+  "event_kind": "patch",
+  "timestamp_utc": "2025-06-09T09:13:58Z",
+  "source_url": "https://github.com/wallnerlab/AFsample2/releases",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "此后主分支 2025-07 合并多聚体支持，提交持续到 2026-10-01，均未打标签",
+   "en": "After that the main branch merged multimer support in 2025-07 and took commits until 2026-10-01, none tagged"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近发布 v1.1（2025-06）；主分支提交持续到 2026-10",
+  "en": "Latest release v1.1 (2025-06); main-branch commits continued to 2026-10"
+ },
+ "what_it_does": {
+  "zh": "推理时把 MSA 的一部分列随机替换为 X，削弱共进化信号，使 AlphaFold2 输出更多样的结构；同一序列重复采样得到构象系综，论文还给出挑选端点构象的办法。不训练新权重，使用 AF2 的全部十组参数。",
+  "en": "At inference it replaces a random fraction of MSA columns with X, weakening co-evolutionary signal so AlphaFold2 outputs more diverse structures. Repeated sampling gives a conformational ensemble, and the paper proposes a way to select end-state models. No new weights are trained; all ten AF2 parameter sets are used."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "no",
+   "detail": {
+    "zh": "本方法不训练新权重；沿用 AlphaFold2 参数，其训练数据由上游披露",
+    "en": "The method trains no new weights; it reuses AlphaFold2 parameters whose training data upstream documents"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11882827/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文未提及私有或专有训练数据",
+    "en": "The paper mentions no private or proprietary training data"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11882827/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11882827/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "无新实验；评测集取自已解析的实验结构",
+    "en": "No new experiments; evaluation sets are drawn from experimentally resolved structures"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11882827/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-53-unicorne",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "Recall@0.9 33.7 +/- 30.0 %; FRR 8.2 % (68 of 828); TM-bar 0.818 +/- 0.101; EMD 0.340 +/- 0.172; N = 828 — UNICORNE-BENCH-1, 829 evaluated ensembles (839 kept by the filters minus 10 fold-quality exclusions), 1,000 samples per ensemble; organizer-run; AlphaFold2 with MSA column randomization, fractions 0.05 to 0.30 (results folder afsample2); 828 of 829 evaluated ensembles scored",
+   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/afsample2/results.csv",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。一个评测系综缺失，不计入均值，故 N=828；官方测试说明也写明 AFsample2 与 AFsample3 的完全恢复率同为 8.2%（828 个中 68 个），与此处计数一致。",
+    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. One evaluated ensemble is missing and left out of the means, so N is 828; the organizers' test notes also state a full-recovery rate of 8.2% (68 of 828) for both AFsample2 and AFsample3, matching the count here."
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "作者自建评测集 OC23、OC>85、TP16",
+    "en": "Authors' own sets OC23, OC>85 and TP16"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "开-闭构象蛋白 23 个与 22 个，膜转运蛋白 16 个；本记录未登记为配对",
+    "en": "23 and 22 open-closed proteins and 16 membrane transporters; not registered as pairings"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称（预印本摘要）：OC23 中 23 个蛋白里 17 个的替代构象预测得到改善，16 个转运蛋白里 12 个改善。",
+  "en": "Developers report (preprint abstract): alternate-state models improved in 17 of 23 OC23 proteins and in 12 of 16 transporters."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "UNICORNE-BENCH-1（范德堡大学团队）把它列为被评预测器之一；官方仓库公开逐系综结果，按官方汇总口径计算的完全恢复率为 8.2%（68/828）",
+  "en": "UNICORNE-BENCH-1 (a Vanderbilt University team) scores it as one of its predictors; the official repository publishes per-ensemble results, and the full-recovery rate computed with the official summary method is 8.2% (68 of 828)"
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "瑞典林雪平大学物理、化学与生物系生物信息学组的学术团队，同组此前发表过 AFsample（2023）；仓库在该课题组的 GitHub 组织下。",
+   "en": "An academic team in the Division of Bioinformatics, Department of Physics, Chemistry and Biology at Linköping University, Sweden; the same group published AFsample in 2023. The repository sits under the group's GitHub organisation."
+  },
+  "funding": {
+   "zh": "论文致谢：瑞典研究理事会、Knut and Alice Wallenberg 基金会（含 WASP 项目）、瑞典 e-Science 研究中心、Wenner-Gren 基金会；算力为 NSC 的 Berzelius。",
+   "en": "Acknowledged in the paper: the Swedish Research Council, the Knut and Alice Wallenberg Foundation (including the WASP programme), the Swedish e-Science Research Centre and the Wenner-Gren Foundations; compute on Berzelius at NSC."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "同一仓库还实现 AFvanilla/AFsample、SPEACH_AF 与 MSA 子采样；README 提供 Docker 与 Apptainer 镜像用法。",
+   "en": "The same repository also implements AFvanilla/AFsample, SPEACH_AF and MSA subsampling; the README documents Docker and Apptainer images."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "它是对 AlphaFold2 的采样方法，不是新训练的模型；成绩好坏部分取决于所用 AF2 参数与 MSA。",
+   "en": "It is a sampling method on top of AlphaFold2, not a newly trained model; results depend partly on the AF2 parameters and MSA used."
+  },
+  {
+   "zh": "UNICORNE 榜上另有 AFsample3 与另一个 MSA 扰动方法 SPEACH_AF，读榜时别混。",
+   "en": "The UNICORNE board also lists AFsample3 and another MSA-perturbation method, SPEACH_AF; do not mix them up when reading it."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "站内 UNICORNE 协议写作 AFsample2；榜上具体运行设置与由谁提交，已读页面未写明。",
+   "en": "The site protocol writes AFsample2; the pages read do not state the run settings on the board or who submitted them."
+  },
+  {
+   "zh": "论文正文未写代码许可；Apache-2.0 来自仓库 LICENSE 文件，README 末尾仅写 APACHE。",
+   "en": "The paper text states no code licence; Apache-2.0 comes from the repository LICENSE file, while the README ends with just APACHE."
+  },
+  {
+   "zh": "AF2 参数许可 CC BY 4.0 出自上游 AlphaFold 仓库，不是本方法发布的权重。",
+   "en": "The CC BY 4.0 licence for the AF2 parameters comes from the upstream AlphaFold repository; this method publishes no weights."
+  },
+  {
+   "zh": "榜单为 BETA，返回体系数 854 与论文 829 不同；Zenodo 记录 v1.1 重算过位移矩阵。",
+   "en": "The board is BETA and returns 854 ensembles against 829 in the paper; Zenodo record v1.1 recomputed the displacement matrices."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11882827/",
+   "title": {
+    "zh": "论文全文（Communications Biology，公共存档）",
+    "en": "Paper full text (Communications Biology, public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s42003-025-07791-9",
+   "title": {
+    "zh": "期刊论文（DOI）",
+    "en": "Journal paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.05.28.596195",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/wallnerlab/AFsample2",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/wallnerlab/AFsample2/releases",
+   "title": {
+    "zh": "官方仓库发布页",
+    "en": "Official repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/14534088",
+   "title": {
+    "zh": "论文数据集（Zenodo）",
+    "en": "Paper datasets (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/24026394",
+   "title": {
+    "zh": "UNICORNE-BENCH-1 数据记录（Zenodo）",
+    "en": "UNICORNE-BENCH-1 data record (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://unicornedb.org/leaderboard",
+   "title": {
+    "zh": "UNICORNE 系综生成榜",
+    "en": "UNICORNE ensemble generation leaderboard"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://github.com/google-deepmind/alphafold",
+   "title": {
+    "zh": "AlphaFold 上游仓库（参数许可）",
+    "en": "Upstream AlphaFold repository (parameter licence)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/afsample2/results.csv",
+   "title": {
+    "zh": "UNICORNE-BENCH-1 中 AFsample2 的逐系综结果",
+    "en": "Per-ensemble results for AFsample2 in UNICORNE-BENCH-1"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "benchmarks_reported.0.note.zh",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "UNICORNE 成绩说明改为官方汇总口径计算值，删去“无汇总数”的旧说法，来源改为官方仓库结果文件，置信度统一为 medium。",
+    "en": "The UNICORNE result is described as computed with the official summary method, the old no-aggregate wording is removed, the source points to the official results file, and confidence is set to medium."
+   },
+   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/pipeline/03_compute_results/summarize_tools.py",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update (the 2026-10-01 commit read from its file list only; multimer merge date from the merge-commit message)",
+  "benchmarks_reported[0] (computed from the official results file with the official summary method; not printed in the README or on the leaderboard page)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-afsample2/",
+  "en": "/bio/benchmark/models/afsample2/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文与仓库只用 AFsample2 这一名称，论文题名见来源",
+  "en": "The paper and repository use only the name AFsample2; the paper title is under sources"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

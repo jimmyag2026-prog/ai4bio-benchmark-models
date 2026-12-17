@@ -1,0 +1,429 @@
+{
+ "id": "model-ism",
+ "kind": "model",
+ "short_slug": "ism",
+ "names": {
+  "display": {
+   "zh": "ISM",
+   "en": "ISM"
+  },
+  "full": {
+   "zh": "Implicit Structure Model",
+   "en": "Implicit Structure Model"
+  },
+  "aliases": [
+   "ISM-650M",
+   "ISM-650M-UC30PDB",
+   "ISM-650M-UC30",
+   "ISM-3B-UC30",
+   "ISM-C",
+   "ISM-C-300M",
+   "ISM-C-600M",
+   "Implicit Structure Model"
+  ],
+  "ambiguous_aliases": [
+   "ISM",
+   "in silico mutagenesis (ISM)"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "同一结构微调方法发布的多个检查点（650M、3B、ISM-C），不拆成独立模型",
+  "en": "Several checkpoints (650M, 3B, ISM-C) of one structure-tuning method; not split into separate models"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "把结构信息蒸馏进 ESM2、只输入序列的蛋白语言模型",
+  "en": "Protein language model that distills structure into ESM2 and takes only sequence input"
+ },
+ "org": {
+  "names": [
+   "University of Texas at Austin"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "结构微调的蛋白语言模型",
+  "en": "Structure-tuned protein language model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": null,
+  "code_license": "MIT (LICENSE file in the GitHub repository)",
+  "license_changed": {
+   "date": "2024-12-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 仓库新增 MIT 许可文件",
+    "en": "MIT LICENSE file added to the GitHub repository"
+   },
+   "event_kind": "documentation-update",
+   "timestamp_utc": "2024-12-17T00:50:00Z",
+   "source_url": "https://github.com/jozhang97/ISM",
+   "verification": "verified",
+   "note": null
+  },
+  "note": {
+   "zh": "代码 MIT；权重在 Hugging Face 免登录下载，模型卡无许可证标签",
+   "en": "Code is MIT; weights download from Hugging Face without login and the model cards carry no licence tag"
+  }
+ },
+ "first_release": {
+  "date": "2024-11-11",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1（bioRxiv 版本接口）",
+   "en": "bioRxiv preprint v1 (bioRxiv version API)"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.11.08.622579",
+  "verification": "verified",
+  "note": {
+   "zh": "Hugging Face 仓库 2024-10-29 创建、GitHub 首提交 2024-11-05，均不作依据",
+   "en": "Hugging Face repo creation (2024-10-29) and first GitHub commit (2024-11-05) are not used"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2024-10-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Hugging Face 仓库创建日（当时是否公开未知）",
+    "en": "Hugging Face repository creation (visibility at that time unknown)"
+   },
+   "event_kind": "weights-release",
+   "timestamp_utc": "2024-10-29T19:38:38Z",
+   "source_url": "https://huggingface.co/api/models/jozhang97/ism_t33_650M_uc30pdb",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2024-11-11",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.11.08.622579",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "ICLR 2025 会议论文（正文页眉写明）",
+    "en": "ICLR 2025 conference paper (stated in the paper header)"
+   },
+   "event_kind": "conference-publication",
+   "timestamp_utc": null,
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea0b5818ae9255ee1fb1e3b4442d2ffe-Abstract-Conference.html",
+   "verification": "verified",
+   "note": {
+    "zh": "会议具体日期未核",
+    "en": "Exact conference date not checked"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-02-23",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v2",
+   "en": "bioRxiv preprint v2"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.11.08.622579",
+  "verification": "verified",
+  "description": {
+   "zh": "此前 2024-12-06 新增 ISM-C 权重；此后只见 README 提交（2025-03-30）",
+   "en": "ISM-C weights were added on 2024-12-06 before this; only a README commit (2025-03-30) is seen after it"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近的实质更新是 2025-02 的预印本 v2；仓库未归档",
+  "en": "Last substantive update is preprint v2 (2025-02); the repository is not archived"
+ },
+ "what_it_does": {
+  "zh": "以 ESM2 为起点：先用原子微环境自编码器与 MutRank 给每个残基生成结构词元，再让序列模型在 Uniclust30 的 AlphaFold 结构与 PDB 结构上预测这些词元（结构微调）。推理时只输入氨基酸序列，可直接替换 ESM2。",
+  "en": "Starting from ESM2, ISM first derives a structure token for every residue with an atomic-microenvironment autoencoder and a second structure model (MutRank), then fine-tunes the sequence model to predict those tokens on AlphaFold structures of Uniclust30 and on PDB structures. Inference takes only the amino-acid sequence, so it can replace ESM2."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "ESM2 的 UniRef50 预训练；结构微调用 Uniclust30（580 万条，AlphaFold 结构）加约 3.5 万条 PDB 蛋白",
+    "en": "ESM2 UniRef50 pretraining; structure-tuning on Uniclust30 (5.8M, AlphaFold structures) plus about 35K PDB proteins"
+   },
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea0b5818ae9255ee1fb1e3b4442d2ffe-Paper-Conference.pdf"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文只列公开数据集",
+    "en": "The paper lists only public datasets"
+   },
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea0b5818ae9255ee1fb1e3b4442d2ffe-Paper-Conference.pdf"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "ΔΔG 微调用已发表的 cDNA 展示蛋白水解数据子集 cDNA117K",
+    "en": "ΔΔG fine-tuning uses cDNA117K, a subset of a published cDNA-display proteolysis dataset"
+   },
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea0b5818ae9255ee1fb1e3b4442d2ffe-Paper-Conference.pdf"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "论文无新的湿实验",
+    "en": "The paper reports no new wet-lab experiments"
+   },
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea0b5818ae9255ee1fb1e3b4442d2ffe-Paper-Conference.pdf"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-15-cameo",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "CAMEO structure prediction, Table 1 of the ICLR 2025 paper: frozen ISM backbone plus a trained folding head, GDT-TS 0.67 (ESM2 0.64 in the same setup); GDT-HA 0.50, lDDT 0.83 (15c)",
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea0b5818ae9255ee1fb1e3b4442d2ffe-Paper-Conference.pdf",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "冻结骨干后训练折叠头的下游评测，不是 ISM 直接输出结构；文中未写 CAMEO 时间窗与靶数",
+    "en": "Downstream test with a frozen backbone and a trained folding head, not ISM predicting structures itself; the text gives no CAMEO window or target count"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "S669 单点突变稳定性 ΔΔG",
+    "en": "S669 single-mutation stability (ΔΔG)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "Table 2：Spearman 0.53、AUC 0.76；对照 Mutate Everything (ESM) 为 0.49、0.72",
+    "en": "Table 2: Spearman 0.53, AUC 0.76; Mutate Everything (ESM) scores 0.49 and 0.72"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "接触、二级结构、结合残基预测",
+    "en": "Contact, secondary structure, binding residues"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "Table 1：长程接触 P@L 0.49（ESM2 0.35）；二级结构准确率 0.89；结合残基 F1 0.35",
+    "en": "Table 1: long-range contact P@L 0.49 (ESM2 0.35); secondary-structure accuracy 0.89; binding-residue F1 0.35"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "PEER 与 FLIP 功能任务",
+    "en": "PEER and FLIP functional tasks"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "Table 3：热稳定性 Spearman 0.71；论文称与 ESM2 相当；未写 FLIP 切分，本站不登记",
+    "en": "Table 3: thermostability Spearman 0.71; the paper calls it on par with ESM2; FLIP split not stated, so not registered"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：长程接触 P@L 0.49（ESM2 为 0.35）；CAMEO 的 GDT-TS 0.67 对 0.64；S669 ΔΔG Spearman 0.53。",
+  "en": "Developers report: long-range contact P@L 0.49 versus 0.35 for ESM2; CAMEO GDT-TS 0.67 versus 0.64; S669 ΔΔG Spearman 0.53."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "检索未发现第三方对 ISM 的独立评测",
+  "en": "No independent third-party evaluation of ISM was found in the searches"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "美国德克萨斯大学奥斯汀分校的学术团队，论文只署校名，未列院系；代码与权重托管在作者个人 GitHub 与 Hugging Face 账号下。",
+   "en": "An academic team at the University of Texas at Austin; the paper names only the university, not a department. Code and weights sit under the authors' personal GitHub and Hugging Face accounts."
+  },
+  "funding": {
+   "zh": "论文致谢：NSF 机器学习基础人工智能研究所（IFML）与该校生成式 AI 中心；AMD 捐赠算力硬件，TACC 提供 Vista 集群。NSF 记录页另列奖号 2505865。",
+   "en": "Acknowledgements: the NSF AI Institute for Foundations of Machine Learning (IFML) and the university's Center for Generative AI; AMD donated hardware and TACC provided the Vista cluster. The NSF record page also lists award 2505865."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "同一方法另发布以 ESM C 为底座的 ISM-C（300M、600M）和结构微调数据集（压缩 22 GB）；已读页面未见产品化或商业合作。",
+   "en": "The same method also ships ISM-C (300M, 600M, built on ESM C) and a structure-tuning dataset (22 GB compressed); the pages read show no productisation or commercial partnership."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-esm-c"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "CAMEO 数字来自冻结骨干加折叠头的下游测试，不能当作 ISM 自身的结构预测成绩。",
+   "en": "The CAMEO figures come from a frozen backbone plus a trained folding head and are not ISM's own structure-prediction score."
+  },
+  {
+   "zh": "论文称在功能类任务上与 ESM2 相当，并未更好。",
+   "en": "The paper says it is on par with ESM2 on functional tasks, not better."
+  },
+  {
+   "zh": "ProteinGym 零样本官方榜（2025-06-13 版）没有 ISM 条目。",
+   "en": "The official ProteinGym zero-shot board (2025-06-13 version) has no ISM entry."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "ISM 也是 in silico mutagenesis 的常用缩写，本条只指 Implicit Structure Model。",
+   "en": "ISM is also a common abbreviation of in silico mutagenesis; this entry covers only the Implicit Structure Model."
+  },
+  {
+   "zh": "Hugging Face 模型卡无许可证标签；README 称建立在 ESM 之上并请参考其许可。",
+   "en": "The Hugging Face model cards carry no licence tag; the README says it builds on ESM and refers readers to its licences."
+  },
+  {
+   "zh": "ISM-C 由 ESM C 微调而来，上游许可是否适用未核。",
+   "en": "ISM-C is fine-tuned from ESM C and whether the upstream terms apply was not checked."
+  },
+  {
+   "zh": "论文 Table 1 的 ISM 与 ISM† 分别为仅 Uniclust30 与再加 PDB 结构微调。",
+   "en": "Table 1 lists ISM (Uniclust30 only) and ISM† (additional structure-tuning on PDB)."
+  },
+  {
+   "zh": "CAMEO 的时间窗、靶数与折叠头细节在已读正文中未写明，配对按“口径不同”登记。",
+   "en": "The CAMEO window, target count and head details are not stated in the text read, so the pairing is registered as a modified protocol."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea0b5818ae9255ee1fb1e3b4442d2ffe-Paper-Conference.pdf",
+   "title": {
+    "zh": "ISM 论文（ICLR 2025 全文）",
+    "en": "ISM paper (ICLR 2025 full text)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2024.11.08.622579",
+   "title": {
+    "zh": "ISM 预印本（bioRxiv）",
+    "en": "ISM preprint (bioRxiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.11.08.622579",
+   "title": {
+    "zh": "bioRxiv 版本接口（v1 2024-11-11、v2 2025-02-23）",
+    "en": "bioRxiv version API (v1 2024-11-11, v2 2025-02-23)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://github.com/jozhang97/ISM",
+   "title": {
+    "zh": "官方仓库（MIT，含检查点列表）",
+    "en": "Official repository (MIT, with checkpoint list)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/jozhang97/ism_t33_650M_uc30pdb",
+   "title": {
+    "zh": "Hugging Face 模型页 ISM-650M-UC30PDB",
+    "en": "Hugging Face model page ISM-650M-UC30PDB"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/jozhang97/ismc-600m-2024-12",
+   "title": {
+    "zh": "Hugging Face 模型页 ISM-C-600M",
+    "en": "Hugging Face model page ISM-C-600M"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://par.nsf.gov/biblio/10631086-distilling-structural-representations-protein-sequence-models",
+   "title": {
+    "zh": "NSF 公共存取记录页（含奖号）",
+    "en": "NSF Public Access Repository record page (with award number)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://raw.githubusercontent.com/OATML-Markslab/ProteinGym/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "title": {
+    "zh": "ProteinGym 零样本替换榜单 CSV（核对无 ISM 条目）",
+    "en": "ProteinGym zero-shot substitution board CSV (checked for an ISM entry)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.first_public_evidence (Hugging Face repo creation; visibility unknown)",
+  "release_milestones.journal_online (ICLR 2025 exact date)",
+  "open_status.weights_license (no licence tag; ISM-C upstream terms)",
+  "benchmarks_reported[0] (CAMEO window and target count not stated)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-ism/",
+  "en": "/bio/benchmark/models/ism/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

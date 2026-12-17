@@ -1,0 +1,304 @@
+{
+ "id": "model-bioreason",
+ "kind": "model",
+ "short_slug": "bioreason",
+ "names": {
+  "display": {
+   "zh": "BioReason",
+   "en": "BioReason"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "BioReason"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型条目，非家族",
+  "en": "Single-model entry, not a family"
+ },
+ "domain": "genomics-rna",
+ "domains_secondary": [
+  "text-agents"
+ ],
+ "one_liner": {
+  "zh": "把 DNA 基础模型接入语言模型，做通路推理与变异效应预测的多模态推理模型",
+  "en": "Multimodal model feeding a DNA foundation model into an LLM for pathway reasoning and variant effects"
+ },
+ "org": {
+  "names": [
+   "University of Toronto",
+   "Vector Institute",
+   "University Health Network"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CA"
+ ],
+ "model_class": {
+  "zh": "DNA-语言多模态推理",
+  "en": "DNA-language multimodal reasoning"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": "Apache-2.0 (repository LICENSE file; package metadata classifier says MIT)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0；本版权重尚未发布（仓库称将发布），数据集已公开；后继 BioReason-Pro 权重已开放",
+   "en": "Code is Apache-2.0 and datasets are public; this version's weights are not yet released (the repository says they will be), while successor BioReason-Pro weights are open"
+  }
+ },
+ "first_release": {
+  "date": "2025-05-29",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "arXiv 2505.23579 v1 提交",
+   "en": "arXiv 2505.23579 v1 submitted"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2505.23579",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-05-29",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2505.23579",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-07-19",
+  "precision": "day",
+  "event_kind": "successor-model",
+  "basis": {
+   "zh": "后继模型 BioReason-Pro 的 bioRxiv v2",
+   "en": "bioRxiv v2 of the successor BioReason-Pro"
+  },
+  "description": {
+   "zh": "后继 BioReason-Pro：bioRxiv v1 2026-03-20、v2 2026-07-19；BioReason 本身有 arXiv v2 与 NeurIPS 2025 论文",
+   "en": "Successor BioReason-Pro: bioRxiv v1 2026-03-20, v2 2026-07-19; BioReason itself has arXiv v2 and NeurIPS 2025 proceedings"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.19.712954",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "superseded",
+ "status_note": {
+  "zh": "已有后继 BioReason-Pro",
+  "en": "Successor BioReason-Pro exists"
+ },
+ "what_it_does": {
+  "zh": "把 DNA 基础模型（[[m:model-evo-2|Evo 2]] 或 Nucleotide Transformer）的表示输入 Qwen3 语言模型，用于 KEGG 通路推理和变异效应预测，以文本形式给出推理过程。",
+  "en": "Feeds representations from a DNA foundation model ([[m:model-evo-2|Evo 2]] or Nucleotide Transformer) into a Qwen3 language model for KEGG pathway reasoning and variant-effect prediction, with reasoning given as text."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "KEGG 通路及 ClinVar、OMIM、dbSNP、COSMIC 注释，gnomAD 良性对照",
+    "en": "KEGG pathways plus ClinVar, OMIM, dbSNP and COSMIC annotations; gnomAD benign controls"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-11-clinvar",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": null,
+   "source_url": "https://arxiv.org/abs/2505.23579v2",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "开发方自报，任务为自建 KEGG 变异任务，非 ClinVar 留出协议",
+    "en": "Developer-reported on a self-built KEGG variant task, not the ClinVar hold-out protocol"
+   }
+  }
+ ],
+ "other_evaluations": [],
+ "claimed_advantage": null,
+ "claimed_advantage_null_reason": {
+  "zh": "来源未给出开发方优势表述",
+  "en": "Source states no developer claim"
+ },
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出独立证据",
+  "en": "No independent evidence found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "学术项目，主导团队来自多伦多大学、Vector Institute 与 University Health Network；论文另有 Arc Institute、Cohere、UCSF 与 Google DeepMind 的署名单位，收录于 NeurIPS 2025 主会。",
+   "en": "An academic project led by a team at the University of Toronto, the Vector Institute and University Health Network; the paper also lists Arc Institute, Cohere, UCSF and Google DeepMind among its affiliations and appeared in the NeurIPS 2025 main conference track."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "未披露或不适用",
+   "en": "Not disclosed or not applicable"
+  },
+  "products_partnerships": null,
+  "products_partnerships_null_reason": {
+   "zh": "未检出产品或合作信息",
+   "en": "No product or partnership found"
+  },
+  "related_models": [
+   "model-evo-2",
+   "model-scgpt-geneformer"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "唯一配对是自建任务，与 ClinVar 官方口径不可直接比较",
+   "en": "Its only pairing is a self-built task, not comparable with the official ClinVar protocol"
+  },
+  {
+   "zh": "2026 年的活动来自后继 BioReason-Pro，不是 BioReason 本身的新版本",
+   "en": "2026 activity comes from the successor BioReason-Pro, not a new BioReason version"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "BioReason arXiv v2（2025-10-24）日期未复核",
+   "en": "The BioReason arXiv v2 date (2025-10-24) was not re-verified"
+  },
+  {
+   "zh": "无湿实验验证",
+   "en": "No wet-lab validation"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2505.23579",
+   "title": {
+    "zh": "arXiv 预印本 2505.23579",
+    "en": "arXiv preprint 2505.23579"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/bowang-lab/BioReason-Pro",
+   "title": {
+    "zh": "GitHub 仓库 bowang-lab/BioReason-Pro",
+    "en": "GitHub repository bowang-lab/BioReason-Pro"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/bowang-lab/BioReason",
+   "title": {
+    "zh": "GitHub 仓库 bowang-lab/BioReason",
+    "en": "GitHub repository bowang-lab/BioReason"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.52202/085713-3728",
+   "title": {
+    "zh": "期刊论文 DOI 10.52202/085713-3728",
+    "en": "Journal article DOI 10.52202/085713-3728"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": {
+    "zh": "2026-08-20（后继仓库提交）",
+    "en": "2026-08-20 (successor repository commit)"
+   },
+   "now": {
+    "zh": "2026-07-19（BioReason-Pro bioRxiv v2）",
+    "en": "2026-07-19 (BioReason-Pro bioRxiv v2)"
+   },
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.19.712954",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.description",
+   "was": {
+    "zh": "把后继仓库创建与提交写成更新",
+    "en": "Successor repository creation and commits described as the update"
+   },
+   "now": {
+    "zh": "改为后继模型预印本事件；仓库提交不是发布",
+    "en": "Changed to the successor preprint events; repository commits are not releases"
+   },
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.19.712954",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "权重写为开放，备注只写代码在 GitHub、数据集在模型库",
+    "en": "Weights were listed as open, and the note mentioned only code on GitHub and datasets on the model hub"
+   },
+   "now": {
+    "zh": "本版（DNA 推理模型）权重尚未发布；开放的是后继 BioReason-Pro 权重（Apache-2.0）与另一机构发布的 BioReason-Pro-2 权重（OpenMDW-1.1）",
+    "en": "The weights of this DNA-reasoning version are not yet released; the open ones belong to the successor BioReason-Pro (Apache-2.0) and to BioReason-Pro-2 released by another organisation (OpenMDW-1.1)"
+   },
+   "source_url": "https://github.com/bowang-lab/BioReason",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-bioreason/",
+  "en": "/bio/benchmark/models/bioreason/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

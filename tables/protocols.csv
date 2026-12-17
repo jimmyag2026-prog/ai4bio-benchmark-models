@@ -1,0 +1,114 @@
+benchmark_id,protocol_id,name_zh,name_en,judge,isolation_zh,isolation_en,n_users,five_grade,d1,d2,d3,d4,d5
+bench-01-casp,01a,CASP 实时盲测·蛋白单体/复合物,,blind-round,盲测（提交时真值未公开）,,4,A,高,深度模型显著领先,中,接近饱和,低
+bench-01-casp,01b,CASP 实时盲测·RNA,,blind-round,盲测（提交时真值未公开）,,2,A,中,被追平或反超,中,未饱和,中
+bench-01-casp,01c,CASP16 药企赛道：配体位姿 + 亲和力（RFAA 为评估方基线，非参赛组）,,blind-round,,,2,A,中,部分追平,低,未饱和,中
+bench-01-casp,01d,CASP 历届靶点回溯·蛋白结构/接触,,fixed-reference,中（时间留出；同源未控，待核）,,6,B,高,未报基线,中,接近饱和,中
+bench-01-casp,01e,CASP 历届靶点回溯·RNA,,fixed-reference,中（时间留出；同源未控，待核）,,4,B,中,被追平或反超,中,未饱和,中
+bench-01-casp,01f,CASP 历届靶点回溯·亲和力,,fixed-reference,中（时间留出；同系列，待核）,,4,B,中,部分追平,低,未饱和,高
+bench-02-proteingym,02a,ProteinGym 监督微调·随机划分,"ProteinGym supervised fine-tuning, random split",fixed-reference,,,2,A,中,部分追平,低,无法判断,高
+bench-02-proteingym,02b,ProteinGym 监督微调·连续片段/模数划分,"ProteinGym supervised fine-tuning, contiguous and modulo splits",fixed-reference,,,2,A,中,深度模型显著领先,中,无法判断,中
+bench-02-proteingym,02c,ProteinGym 零样本·替换型突变扫描（217 个数据集）,"ProteinGym zero-shot, substitution DMS (217 assays)",fixed-reference,待核（零样本不等于没有预训练暴露）,Unverified (zero-shot does not rule out pretraining exposure),16,A,中,部分追平,中,接近饱和,中
+bench-02-proteingym,02d,ProteinGym 零样本·插入缺失与高阶突变,"ProteinGym zero-shot, indels and higher-order mutants",fixed-reference,待核,Unverified,2,A,中,深度模型显著领先,中,无法判断,中
+bench-02-proteingym,02e,ProteinGym 临床变异子集,ProteinGym clinical subset,fixed-reference,待核,Unverified,1,A,中,部分追平,低,饱和,高
+bench-03-moleculenet,03a,MoleculeNet 随机划分子集,,fixed-reference,弱或无,,0,A,低,被追平或反超,低,接近饱和,高
+bench-03-moleculenet,03b,MoleculeNet scaffold 子集 / OGB 衍生,,fixed-reference,中,,3,A,低,被追平或反超,低,饱和,中
+bench-04-tdc,04a,TDC ADMET Benchmark Group（22 集，scaffold）,,fixed-reference,中,,7,A,低,被追平或反超,低,接近饱和,高
+bench-04-tdc,04d,TDC 其他任务（非 ADMET 榜，推荐 split）,,fixed-reference,待核,,0,B,中,无法判断,中,无法判断,待核
+bench-05-posebusters,05a,PoseBusters V1（428）,,fixed-reference,中,,2,A,中,深度模型显著领先,中,接近饱和,高
+bench-05-posebusters,05b,PoseBusters V2（308）,,fixed-reference,中,,11,A,中,深度模型显著领先,中,接近饱和,高
+bench-06-casf,06a,CASF-2016 标准核心集,,fixed-reference,,,1,A,中,被追平或反超,低,接近饱和,高
+bench-09-scib,09a,scIB 常规全数据整合（含零样本嵌入）,scIB full-data integration (including zero-shot embeddings),fixed-reference,弱或无,Weak or none,4,A,中,被追平或反超,低,接近饱和,中
+bench-09-scib,09b,Open Problems 平台任务,Open Problems platform tasks,fixed-reference,弱或无,Weak or none,6,B,中,被追平或反超,中,接近饱和,中
+bench-11-clinvar,11c,ClinVar 版本冻结与时间留出,ClinVar version freeze and time holdout,fixed-reference,中,Medium,1,A,中,无法判断,中,接近饱和,中
+bench-11-clinvar,11d,ClinVar 自建或改编测试集（口径各异）,Custom and adapted ClinVar test sets (construction varies),fixed-reference,待核,Unverified,4,A,低,部分追平,低,接近饱和,高
+bench-11-clinvar,11e,ClinVar 零样本打分（不做切分）,Zero-shot scoring on ClinVar (no split),fixed-reference,待核（零样本不等于没有预训练暴露）,Unverified (zero-shot does not rule out pretraining exposure),2,B,中,部分追平,中,接近饱和,中
+bench-13-cagi,13a,CAGI 当届盲测,CAGI live blind round,blind-round,,,0,A,中,部分追平,中,未饱和,中
+bench-13-cagi,13b,CAGI 历届挑战回放,Replay of past CAGI challenges,fixed-reference,待核,Unverified,2,A,中,深度模型显著领先,中,未饱和,中
+bench-14-pubmedqa,14a,PubMedQA PQA-L,PubMedQA PQA-L,fixed-reference,弱或无（题目与答案公开）,Weak or none (questions and answers are public),4,A,中,深度模型显著领先,低,饱和,高
+bench-15-cameo,15b,CAMEO 每周滚动·复合物/配体,,blind-round,盲测（提交时真值未公开）,,1,A,中,深度模型显著领先,中,未饱和,中
+bench-15-cameo,15c,CAMEO 历史窗口回溯,,fixed-reference,中（时间窗；同源未控，待核）,,3,B,中,未报基线,中,接近饱和,中
+bench-16-nt_gue,16a,GUE / NT 基准的随机与常规折分,"GUE and NT benchmarks, random and standard folds",fixed-reference,,,2,A,中,部分追平,中,无法判断,中
+bench-17-cafa,17a,CAFA 当届盲测,CAFA live blind round,blind-round,,,1,A,中,部分追平,中,未饱和,中
+bench-17-cafa,17b,CAFA 历届回放,Replay of past CAFA rounds,fixed-reference,,,0,A,中,无法判断,中,无法判断,高
+bench-18-labbench,18a,LAB-Bench 原版·公开题,"LAB-Bench (original), public questions",fixed-reference,弱或无（题目与答案公开）,Weak or none (questions and answers are public),1,A,中,深度模型显著领先,中,接近饱和,高
+bench-18-labbench,18b,LAB-Bench 原版·所谓隐藏测试集（自行切分的 315 题）,"LAB-Bench (original), a so-called hidden test set (315 questions split out by the evaluator)",fixed-reference,弱或无（题目与答案公开）,Weak or none (questions and answers are public),1,B,中,深度模型显著领先,中,接近饱和,高
+bench-18-labbench,18c,LABBench2（含官方榜）,LABBench2 (including the official leaderboard),fixed-reference,弱或无（题目与答案公开）,Weak or none (questions and answers are public),2,A,中,深度模型显著领先,中,未饱和,中
+bench-19-pmo,19a,PMO 23 任务标准协议,"PMO, the standard 23-task protocol",computed-oracle,,,1,A,低,被追平或反超,低,接近饱和,高
+bench-19-pmo,19b,PMO 自选子集,"PMO, self-selected subsets",computed-oracle,,,1,B,低,无法判断,低,无法判断,高
+bench-21-dream5,21a,DREAM5 网络推断挑战,DREAM5 network inference challenge,fixed-reference,,,0,A,低,被追平或反超,低,无法判断,中
+bench-21-dream5,21b,BEELINE 单细胞网络推断评测,BEELINE single-cell network inference evaluation,fixed-reference,弱或无,Weak or none,1,B,低,被追平或反超,低,未饱和,中
+bench-21-dream5,21c,CausalBench 扰动数据因果推断,CausalBench perturbation-based causal inference,fixed-reference,,,0,A,低,被追平或反超,低,无法判断,高
+bench-21-dream5,21d,其他基因调控网络评测口径（如 benGRN）,Other GRN evaluation setups (such as benGRN),fixed-reference,待核,Unverified,1,B,低,部分追平,低,未饱和,中
+bench-22-capri,22a,CAPRI 当届盲测（CASP16-CAPRI）,,blind-round,盲测（提交时真值未公开）,,2,B,中,部分追平,中,未饱和,低
+bench-23-bioasq,23a,BioASQ 当届 Task b 批次,"BioASQ, the current year's Task b batches",blind-round,盲测（提交时真值未公开）,Blind (reference answers not public at submission time),2,A,中,部分追平,中,未饱和,低
+bench-24-vcc,24a,VCC 2025 当届盲测,,blind-round,盲测（提交时真值未公开）,,4,A,中,部分追平,低,无法判断,中
+bench-24-vcc,24b,VCC 2025 全集赛后补评,,fixed-reference,中,,1,A,中,部分追平,低,无法判断,高
+bench-24-vcc,24c,公开扰动集（Norman/Adamson/Replogle，GEARS 口径）,,fixed-reference,中,,2,A,低,被追平或反超,低,未饱和,中
+bench-24-vcc,24d,自建扰动留出（Tahoe-100M、iPSC、DepMap 等）,,fixed-reference,待核,,4,B,未知,部分追平,低,无法判断,高
+bench-24-vcc,24e,PerturBench,,fixed-reference,,,0,A,低,被追平或反超,中,无法判断,中
+bench-24-vcc,24f,VCC 2026 零样本轮（2026-08启动，新版cell-eval，6指标聚合）,,blind-round,,,0,B,未知,无法判断,中,无法判断,中
+bench-25-rnapuzzles,25b,RNA-Puzzles 历届回溯 3D,,fixed-reference,待核,,1,B,中,被追平或反超,中,未饱和,高
+bench-25-rnapuzzles,25c,RNA 2D 静态集（bpRNA/ArchiveII 等）,,fixed-reference,,,0,A,中,被追平或反超,中,未饱和,高
+bench-25-rnapuzzles,25d,Kaggle Stanford RNA 3D 当届赛,,blind-round,,,0,A,中,被追平或反超,中,未饱和,中
+bench-25-rnapuzzles,25e,Kaggle RNA 3D 私榜赛后回溯,,fixed-reference,待核,,2,A,中,被追平或反超,中,未饱和,高
+bench-26-flip,26a,FLIP 随机与采样切分,FLIP random and sampled splits,fixed-reference,弱或无,Weak or none,1,A,中,被追平或反超,中,饱和,中
+bench-26-flip,26b,FLIP 外推切分（按突变数、位点、适应度等）,"FLIP extrapolation splits (by mutation count, position, fitness level)",fixed-reference,中,Medium,1,A,中,部分追平,中,未饱和,中
+bench-27-polaris,27a,ASAP-Polaris antiviral 2025 盲测（效力 / ADMET / 结构）,ASAP-Polaris antiviral 2025 blind round (potency / ADMET / structure),blind-round,盲测（提交时真值未公开）,Blind round (answers withheld at submission),2,A,中,部分追平,中,未饱和,中
+bench-27-polaris,27c,Polaris 平台静态数据集,Polaris platform static datasets,fixed-reference,,,3,A,中,部分追平,中,无法判断,中
+bench-28-adaptyv,28a,Adaptyv 公开竞赛轮次,Adaptyv public competition rounds,prospective-wetlab,,,2,A,中,被追平或反超,中,未饱和,高
+bench-28-adaptyv,28b,BenchBB 靶点集,The BenchBB target set,prospective-wetlab,,,0,A,中,被追平或反超,中,未饱和,高
+bench-28-adaptyv,28c,Adaptyv 主办方外部评测（非公开赛）,Adaptyv organizer-run external evaluation (not a public contest),prospective-wetlab,,,1,B,中,未报基线,中,未饱和,高
+bench-29-bixbench,29a,BixBench 原版 v1/v1.5 全集,"BixBench original, the full v1/v1.5 set",fixed-reference,弱或无（题目与答案公开）,Weak or none (questions and answers are public),5,A,低,部分追平,低,未饱和,高
+bench-29-bixbench,29b,BixBench Verified-50,BixBench Verified-50,fixed-reference,弱或无（题目与答案公开）,Weak or none (questions and answers are public),3,A,中,未报基线,中,接近饱和,高
+bench-29-bixbench,29c,BixBench3（后继版官方榜）,BixBench3 (the successor version and its official leaderboard),fixed-reference,中（数据需同意条款获取；运行时限制检索）,Medium (data gated behind terms; retrieval restricted at runtime),2,A,中,未报基线,中,未饱和,中
+bench-30-plinder,30c,Runs N' Poses 相似度分层评测,Runs N' Poses similarity-stratified evaluation,fixed-reference,待核,Unverified,8,A,中,未报基线,高,未饱和,中
+bench-30-plinder,30d,PINDER 指定 split,PINDER designated split,fixed-reference,,,1,A,高,被追平或反超,高,未饱和,中
+bench-31-foldbench,31a,FoldBench 官方·蛋白单体 / 蛋白-蛋白,FoldBench official: protein monomers / protein-protein,fixed-reference,强（有条件）,Strong (conditional),9,A,中,未报基线,中,接近饱和,中
+bench-31-foldbench,31b,FoldBench 官方·抗体-抗原,FoldBench official: antibody-antigen,fixed-reference,强（有条件）,Strong (conditional),7,A,中,未报基线,中,未饱和,中
+bench-31-foldbench,31c,FoldBench 官方·蛋白-配体,FoldBench official: protein-ligand,fixed-reference,强（有条件）,Strong (conditional),8,A,中,未报基线,中,未饱和,中
+bench-31-foldbench,31d,FoldBench 官方·蛋白-核酸 / RNA,FoldBench official: protein-nucleic acid / RNA,fixed-reference,强（有条件）,Strong (conditional),3,B,中,未报基线,中,未饱和,中
+bench-31-foldbench,31e,FoldBench 2024-01 后子集（晚截止模型）,FoldBench post-2024-01 subset (later-cut-off models),fixed-reference,中（待核）,Medium (unverified),2,B,中,未报基线,中,未饱和,待核
+bench-31-foldbench,31f,FoldBench-AB 自定子集,FoldBench-AB custom subset,fixed-reference,待核,Unverified,2,B,中,未报基线,低,无法判断,待核
+bench-33-posex,33a,PoseX self-docking,PoseX self-docking,fixed-reference,中,Medium,3,A,中,深度模型显著领先,中,未饱和,高
+bench-33-posex,33b,PoseX cross-docking,PoseX cross-docking,fixed-reference,中,Medium,3,A,中,深度模型显著领先,中,未饱和,高
+bench-34-abbibench,34a,AbBiBench 零样本结合打分（按实验分报）,AbBiBench zero-shot binding scoring (reported per assay),fixed-reference,待核,Unverified,8,A,中,未报基线,低,未饱和,中
+bench-35-flab,35a,FLAb / FLAb2 零样本相关性,FLAb / FLAb2 zero-shot correlation,fixed-reference,待核,Unverified,2,A,低,被追平或反超,低,未饱和,高
+bench-36-aintibody,36a,AIntibody 当届竞赛,"AIntibody, the current competition round",prospective-wetlab,,,2,B,中,被追平或反超,高,未饱和,中
+bench-37-traitgym,37a,TraitGym 孟德尔性状,TraitGym Mendelian traits,fixed-reference,弱或无,Weak or none,3,A,中,被追平或反超,中,未饱和,中
+bench-37-traitgym,37b,TraitGym 复杂性状,TraitGym complex traits,fixed-reference,弱或无,Weak or none,3,A,中,部分追平,中,未饱和,低
+bench-38-bend,38a,BEND 染色体与区域留出任务,BEND chromosome and region holdout tasks,fixed-reference,,,2,A,中,被追平或反超,中,无法判断,中
+bench-38-bend,38b,BEND 其他任务,BEND remaining tasks,fixed-reference,,,2,A,中,部分追平,中,未饱和,中
+bench-39-rnagym,39a,RNAGym 零样本适应度,RNAGym zero-shot fitness,fixed-reference,待核,Unverified,2,A,中,未报基线,中,未饱和,待核
+bench-40-motifbench,40a,MotifBench 30 题,"MotifBench, 30 problems",computed-oracle,,,10,A,低,未报基线,低,未饱和,高
+bench-42-biomysterybench,42a,BioMysteryBench 人类可解题,"BioMysteryBench, questions solvable by humans",fixed-reference,中（完整题集设门槛；底层数据公开）,Medium (full set is gated; the underlying data is public),1,A,中,未报基线,中,接近饱和,中
+bench-42-biomysterybench,42b,BioMysteryBench 人类未解题,"BioMysteryBench, questions humans did not solve",fixed-reference,中（完整题集设门槛；底层数据公开）,Medium (full set is gated; the underlying data is public),1,B,低,未报基线,低,未饱和,中
+bench-43-gdpa1,43a,GDPa1 公开集（聚类 / 同型分层交叉验证）,"GDPa1 public set (clustered, isotype-stratified cross-validation)",fixed-reference,,,1,A,中,部分追平,中,未饱和,中
+bench-45-dart-eval,45a,DART-Eval 调控 DNA 任务套件,DART-Eval regulatory DNA task suite,fixed-reference,,,3,A,中,部分追平,中,未饱和,中
+bench-46-fep,46a,FEP+ 基准（八靶标）,FEP+ benchmark (eight targets),fixed-reference,,,3,A,中,部分追平,中,未饱和,高
+bench-46-fep,46b,Merck FEP 基准,Merck FEP benchmark,fixed-reference,,,2,A,中,部分追平,中,未饱和,高
+bench-47-posebench,47a,PoseBench 套件（Astex Diverse / PoseBusters / DockGen-E / CASP15）,PoseBench suite (Astex Diverse / PoseBusters / DockGen-E / CASP15),fixed-reference,,,1,A,高,部分追平,高,未饱和,中
+bench-47-posebench,47b,DockGen / DockGen-E 新口袋泛化集,DockGen / DockGen-E novel-pocket generalization set,fixed-reference,,,1,A,高,被追平或反超,高,未饱和,低
+bench-49-ntv3-bench,49a,NTv3 Benchmark（2026-10-29 版：155 条轨道、11 个物种；初版 106 个任务、7 个物种）,"NTv3 Benchmark (2026-10-29 release: 155 tracks, 11 species; first release 106 tasks, 7 species)",fixed-reference,,,4,A,中,部分追平,中,无法判断,中
+bench-50-motif-scaffolding,50a,RFdiffusion 原论文 25 题 motif-scaffolding 基准（Scaffold-Lab 版为 24 题）,The 25-problem motif-scaffolding benchmark from the original RFdiffusion paper (24 problems in the Scaffold-Lab version),computed-oracle,,,2,A,低,深度模型显著领先,低,饱和,中
+bench-50-motif-scaffolding,50b,Scaffold-Lab,Scaffold-Lab,computed-oracle,,,2,A,低,未报基线,中,未饱和,中
+bench-51-openadmet,51a,ExpansionRx 盲测（9 个终点）,ExpansionRx blind round (nine endpoints),blind-round,,,1,A,中,深度模型显著领先,中,未饱和,低
+bench-51-openadmet,51b,PXR 诱导盲测（活性 / 结构两榜）,PXR induction blind round (activity and structure boards),blind-round,,,1,A,中,未报基线,中,未饱和,中
+bench-51-openadmet,51c,CYP 抑制盲测,CYP inhibition blind round,blind-round,,,2,A,中,深度模型显著领先,中,未饱和,中
+bench-52-biogen-adme,52a,Biogen ADME 各终点,Biogen ADME endpoints,fixed-reference,,,2,A,中,未报基线,中,无法判断,中
+bench-53-unicorne,53a,UNICORNE-BENCH,UNICORNE-BENCH,fixed-reference,,,7,B,中,未报基线,无法判断,未饱和,待核
+bench-54-omol25,54a,OMol25 与 FAIR Chemistry 榜单,OMol25 and the FAIR Chemistry leaderboard,fixed-reference,,,4,A,低,未报基线,中,未饱和,低
+bench-55-pdbbind-cleansplit,55a,PDBbind-CleanSplit / LP-PDBBind,PDBbind-CleanSplit / LP-PDBBind,fixed-reference,,,2,A,中,未报基线,中,未饱和,中
+bench-56-protein-engineering-tournament,56a,Protein Engineering Tournament（公开结果仅 2023 试点轮，PETase 轮尚未公布）,The Protein Engineering Tournament (only the 2023 pilot round has public results; the PETase round has not reported),prospective-wetlab,,,1,A,中,未报基线,中,无法判断,中
+bench-57-catpred-db,57a,CatPred-DB,CatPred-DB,fixed-reference,,,3,A,低,部分追平,中,未饱和,中
+bench-58-chembench,58a,ChemBench,ChemBench,fixed-reference,,,1,A,中,未报基线,低,未饱和,高
+bench-59-lifescibench,59a,LifeSciBench（OpenAI）,LifeSciBench (OpenAI),fixed-reference,,,2,A,中,未报基线,中,未饱和,中
+bench-60-terminal-bench-science,60a,Terminal-Bench-Science,Terminal-Bench-Science,fixed-reference,,,2,A,中,未报基线,中,未饱和,中
+bench-61-biomnibench,61a,BiomniBench-DA（过程级评分细则，由模型评分）,"BiomniBench-DA (process-level rubrics, graded by a model)",fixed-reference,,,3,A,中,未报基线,中,未饱和,中
+bench-61-biomnibench,61b,Biomni-Eval1（433 题，确定性判分）,"Biomni-Eval1 (433 questions, deterministic scoring)",fixed-reference,,,0,,,,,,
+bench-62-heurekabench,62a,HeurekaBench,HeurekaBench,fixed-reference,,,5,A,中,深度模型显著领先,中,未饱和,中
+bench-63-scbench,63a,scBench（Latch）,scBench (Latch),fixed-reference,,,0,A,中,未报基线,中,未饱和,低
+bench-64-scienceagentbench,64a,ScienceAgentBench,ScienceAgentBench,fixed-reference,,,1,A,中,深度模型显著领先,中,未饱和,中
+bench-65-scireasoner,65a,SciReasoner / Biology-Instructions,SciReasoner / Biology-Instructions,fixed-reference,,,4,A,低,被追平或反超,低,无法判断,高
+bench-66-massspecgym,66a,MassSpecGym,MassSpecGym,fixed-reference,,,3,A,中,深度模型显著领先,中,未饱和,低
+bench-67-venusx,67a,VenusX 功能位点与片段注释,VenusX functional site and fragment annotation,fixed-reference,,,2,A,中,被追平或反超,中,未饱和,中
+bench-68-biodesignbench,68a,BioDesignBench,BioDesignBench,fixed-reference,,,1,A,低,部分追平,低,未饱和,中

@@ -1,0 +1,633 @@
+{
+ "id": "bench-46-fep",
+ "kind": "benchmark",
+ "nn": "46",
+ "short_slug": "fep",
+ "names": {
+  "display": {
+   "zh": "FEP 相对结合自由能基准",
+   "en": "FEP relative binding free energy benchmarks"
+  },
+  "full": {
+   "zh": "自由能微扰（FEP）相对结合自由能公开基准集",
+   "en": "Public benchmark sets for free energy perturbation (FEP) relative binding free energies"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "FEP+ benchmark",
+   "JACS benchmark",
+   "JACS set",
+   "Merck FEP benchmark",
+   "Schrodinger public binding free energy benchmark"
+  ],
+  "ambiguous_aliases": [
+   "FEP benchmark",
+   "fep-benchmark",
+   "FEP+"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "FEP+ / JACS set (8 targets)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2015-02-12",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "JACS 论文在线",
+      "en": "JACS paper online"
+     },
+     "event_kind": "journal-online",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1021/ja512751q",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "Merck FEP benchmark (8 targets)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2020-01-07",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "ChemRxiv 预印本",
+      "en": "ChemRxiv preprint"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.26434/chemrxiv.11364884.v1",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "两套各 8 靶：前者出自 2015 年方法论文，后者来自工业项目，不是同一组数据。",
+   "en": "Two sets of eight targets: one from the 2015 method paper, one from industrial projects; not the same data."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "structure"
+ ],
+ "inclusion": "added-2026-11",
+ "type": "B",
+ "type_note": {
+  "zh": "冻结的同系列配体静态题库，按靶分组",
+  "en": "Frozen static sets of congeneric ligand series, grouped by target"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "标签是文献实验亲和力，回顾性",
+   "en": "Labels are literature experimental affinities, retrospective"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Schrodinger, Inc.",
+   "Merck KGaA",
+   "EMD Serono Research and Development Institute"
+  ],
+  "org_type": "mixed"
+ },
+ "one_liner": {
+  "zh": "按靶排序同系列化合物：对标物理自由能方法的两套公开配体集",
+  "en": "Ranking congeneric compounds per target: two public ligand sets benchmarked against physics-based free energy methods"
+ },
+ "first_release": {
+  "date": "2015-02-12",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "JACS 论文在线，首次公开八靶标配体集与参考数据",
+   "en": "JACS paper online, first public release of the eight-target ligand sets and reference data"
+  },
+  "event_kind": "journal-online",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1021/ja512751q",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2015-02-12",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "JACS 论文在线（FEP+ / JACS 八靶标）",
+    "en": "JACS paper online (FEP+ / JACS eight targets)"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1021/ja512751q",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2023-06-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方输入文件仓库首个标签版本 v1.0/v2.0",
+    "en": "First tagged releases v1.0/v2.0 of the official input-file repository"
+   },
+   "event_kind": "data-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/schrodinger/public_binding_free_energy_benchmark/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2024-05-22",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Merck 基准仓库主分支最新提交",
+   "en": "Latest commit on the main branch of the Merck benchmark repository"
+  },
+  "event_kind": "code-maintenance-only",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/MCompChem/fep-benchmark",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "Merck 集仓库追加一轮 20ns 模拟结果；两套配体集本身未变，自 2023 年后无新版本。",
+   "en": "The Merck set's repository added a round of 20 ns results; the ligand sets themselves are unchanged and no new version has appeared since 2023."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "发布方未公告新靶标批次或新一轮评测。",
+  "en": "The publishers have announced no new target batch or evaluation round."
+ },
+ "status": "frozen",
+ "status_note": {
+  "zh": "两套集合冻结，仍是亲和力模型最常引用的对照",
+  "en": "Both sets are frozen and remain the most cited reference for affinity models"
+ },
+ "scale": {
+  "summary": {
+   "zh": "两套各 8 个靶标，合计 16 个同系列配体系列；每靶约二十到四十个已测化合物。",
+   "en": "Two sets of eight targets each, sixteen congeneric series in all, with roughly twenty to forty measured compounds per target."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "靶标数（BACE、CDK2、JNK1、MCL1、p38、PTP1B、thrombin、Tyk2）",
+     "en": "Targets (BACE, CDK2, JNK1, MCL1, p38, PTP1B, thrombin, Tyk2)"
+    },
+    "value": "8",
+    "unit": null,
+    "version": "FEP+ / JACS set"
+   },
+   {
+    "label": {
+     "zh": "靶标数（CDK8、c-Met、Eg5、HIF-2a、PFKFB3、SHP-2、SYK、TNKS2）",
+     "en": "Targets (CDK8, c-Met, Eg5, HIF-2a, PFKFB3, SHP-2, SYK, TNKS2)"
+    },
+    "value": "8",
+    "unit": null,
+    "version": "Merck FEP benchmark"
+   },
+   {
+    "label": {
+     "zh": "其中被某共折叠模型用作评测子集的化合物数",
+     "en": "Compounds in the four-target subset used by one co-folding model"
+    },
+    "value": "87",
+    "unit": null,
+    "version": "4-target subset (CDK2, TYK2, JNK1, p38)"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不做新实验；复用已发表项目中的实验亲和力。",
+  "en": "No new experiments; reuses published experimental affinities from past projects."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "给定一个靶标与一组结构类似的配体，预测它们的相对结合强弱并按顺序排列。",
+   "en": "Given a target and a set of structurally similar ligands, predict their relative binding strength and rank them."
+  },
+  "truth": {
+   "zh": "公开发表的实验亲和力（Ki、IC50 等），多数来自同一项目的同一套 assay。",
+   "en": "Published experimental affinities (Ki, IC50) mostly measured in one assay within one project."
+  },
+  "metric_primary": {
+   "zh": "每靶相关系数（Spearman 或 Pearson）",
+   "en": "Per-target correlation (Spearman or Pearson)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "绝对误差 MUE/RMSE（kcal/mol）",
+    "en": "Absolute error, MUE or RMSE in kcal/mol"
+   },
+   {
+    "zh": "跨靶聚合的均值与分布",
+    "en": "Mean and spread aggregated across targets"
+   }
+  ],
+  "version_traps": {
+   "zh": "同一套八靶数据，有的论文叫 JACS benchmark、有的叫 FEP+ benchmark；Merck 集是另一套；引用须注明靶标子集与相关系数类型。",
+   "en": "One eight-target set is called the JACS benchmark in some papers and the FEP+ benchmark in others; the Merck set is separate. Always state the target subset and which correlation is reported."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "每靶相关系数跨靶取平均（Spearman 与 Pearson 混用）",
+   "en": "Per-target correlation averaged across targets, with Spearman and Pearson both in use"
+  },
+  "eval_set": "Mixed: FEP+/JACS 8 targets vs a 4-target subset (87 compounds) vs Merck 8 targets",
+  "snapshot_date": {
+   "date": "2026-11-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "http://jeremywohlwend.com/assets/boltz2.pdf",
+   "verification": "partial",
+   "note": {
+    "zh": "无官方榜单；快照日为本轮核对日。",
+    "en": "There is no board; the snapshot day is this round's check date."
+   }
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "Boltz-2",
+    "model_id": "model-boltz-2",
+    "site_model": true,
+    "score": "Pearson R target avg. 0.66",
+    "score_unit": null,
+    "metric": {
+     "zh": "四靶子集上的每靶 Pearson 均值",
+     "en": "Per-target Pearson averaged over the four-target subset"
+    },
+    "eval_set": "FEP+ benchmark, 4-target subset (CDK2, TYK2, JNK1, p38; 87 compounds)",
+    "source_type": "self",
+    "date": {
+     "date": "2025-06-06",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "http://jeremywohlwend.com/assets/boltz2.pdf",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "http://jeremywohlwend.com/assets/boltz2.pdf",
+    "note": {
+     "zh": "开发方技术报告自报；只用四靶子集，训练集按 90% 序列同一性剔除相关蛋白",
+     "en": "Self-reported in the developers' technical report on a four-target subset, with training proteins above 90% identity removed"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "PLANET v2.0",
+    "model_id": null,
+    "site_model": false,
+    "score": "Spearman R 0.64",
+    "score_unit": null,
+    "metric": {
+     "zh": "八靶标 ranking power 的总体 Spearman",
+     "en": "Overall Spearman ranking power across the eight targets"
+    },
+    "eval_set": "FEP+ / JACS benchmark, 8 targets",
+    "source_type": "self",
+    "date": {
+     "date": "2026-01-12",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2601.07415",
+     "verification": "unverified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2601.07415",
+    "note": {
+     "zh": "非本站模型；作者自报，原文称整体仍低于物理自由能方法",
+     "en": "Not a site model; self-reported, and the paper states it still trails physics-based free energy methods"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "PLANET v2.0",
+    "model_id": null,
+    "site_model": false,
+    "score": "Spearman R 0.400",
+    "score_unit": null,
+    "metric": {
+     "zh": "八靶标 ranking power 的平均 Spearman",
+     "en": "Mean Spearman ranking power across the eight targets"
+    },
+    "eval_set": "Merck FEP benchmark, 8 targets",
+    "source_type": "self",
+    "date": {
+     "date": "2026-01-12",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2601.07415",
+     "verification": "unverified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2601.07415",
+    "note": {
+     "zh": "非本站模型；作者自报，原文称与一款经典对接打分相当",
+     "en": "Not a site model; self-reported, described in the paper as on par with a classical docking score"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "LigUnity",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "零样本与微调设置下的每靶 Spearman 与 r²",
+     "en": "Per-target Spearman and r squared, zero-shot and fine-tuned"
+    },
+    "eval_set": "FEP+ / JACS and Merck benchmarks, 8 targets each",
+    "source_type": "self",
+    "date": {
+     "date": "2026-10-01",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
+     "verification": "unverified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
+    "note": {
+     "zh": "非本站模型；数值只在箱线图中，正文未给单值；预训练阶段剔除了相似 assay",
+     "en": "Not a site model; values appear only in box plots with no single number in the text, and similar assays were removed during pretraining"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "原文无单一数值，不作为排名数字显示。",
+     "en": "The paper gives no single value, so no ranking number is shown."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "无官方榜单，各来源的靶标子集与相关系数类型不同，不给头条数字。",
+   "en": "There is no official board and the sources differ in target subset and correlation type, so no headline number is given."
+  },
+  "caveat": {
+   "zh": "无官方榜单；各家用不同子集、不同相关系数，且是否剔除相似训练数据各不相同，数字不可并列。",
+   "en": "No official board; sources use different subsets and different correlations, and differ in whether similar training data was removed, so the numbers cannot be listed side by side."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-boltz-2",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "http://jeremywohlwend.com/assets/boltz2.pdf",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "verified",
+   "note": {
+    "zh": "技术报告在该基准的两个子集上自报：876 条的 OpenFE 子集与四靶 87 化合物子集",
+    "en": "The technical report self-reports on two subsets of this benchmark: an 876-measurement OpenFE subset and a four-target, 87-compound subset"
+   },
+   "resolution": {
+    "zh": "用的是该基准的子集而非完整八靶标准口径，故归为改协议自报。",
+    "en": "It uses subsets rather than the full eight-target protocol, hence modified-protocol self-report."
+   }
+  },
+  {
+   "model_id": "model-planet",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2601.07415",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "仅 v2.0 报分；数值未在此转引",
+    "en": "Only v2.0 reports a score; the value is not quoted here"
+   },
+   "resolution": {
+    "zh": "46a 与 46b 的数值未逐项重读，按部分核实处理",
+    "en": "The 46a and 46b values were not re-read item by item and are treated as partially verified"
+   }
+  },
+  {
+   "model_id": "model-ligunity",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "数值以箱线图给出（8 个靶标），正文无单一数值",
+    "en": "Values are box plots over eight targets with no single value in the text"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-drugclip",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/pdf/2602.15236",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "正文写 BindCLIP 成对准确率 65.7% 对 DrugCLIP 56.4%，Kendall tau 由 0.14 升至 0.31；图 5 未读，tau 的归属按行文推定",
+    "en": "The text gives pairwise accuracy 65.7% for BindCLIP versus 56.4% for DrugCLIP and Kendall tau rising from 0.14 to 0.31; Fig. 5 was not read and the tau attribution follows the wording"
+   },
+   "resolution": {
+    "zh": "第三方预印本 BindCLIP 重训并运行 DrugCLIP；只用四靶子集（CDK2、TYK2、JNK1、P38），指标是成对准确率与 Kendall tau",
+    "en": "The third-party BindCLIP preprint retrained and ran DrugCLIP on a four-target subset (CDK2, TYK2, JNK1, P38), reporting pairwise accuracy and Kendall tau"
+   }
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 4,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 2,
+   "self-reported-modified-protocol": 1,
+   "third-party-evaluation": 1,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从官方输入文件仓库取配体与蛋白结构，按靶分别预测同系列化合物的相对强弱，报告每靶相关系数与绝对误差。报告须写明用的是哪一套（八靶 FEP+/JACS 还是 Merck）、取了哪些靶、用 Spearman 还是 Pearson，以及训练数据是否剔除了与该靶相似的 assay——这一步不同会让分数不可比。可搭配 [[b:bench-06-casf|CASF]] 与 [[b:bench-55-pdbbind-cleansplit|PDBbind-CleanSplit]]。",
+  "en": "Take ligands and protein structures from the official input repository, predict relative potency within each target's series, and report per-target correlation plus absolute error. State which set was used (the eight-target FEP+/JACS or the Merck set), which targets, whether Spearman or Pearson, and whether assays similar to the target were removed from training; that step alone makes scores incomparable. Pair with [[b:bench-06-casf|CASF]] and [[b:bench-55-pdbbind-cleansplit|PDBbind-CleanSplit]]."
+ },
+ "pairs_with": [
+  "bench-06-casf",
+  "bench-55-pdbbind-cleansplit",
+  "bench-27-polaris",
+  "bench-12-dude"
+ ],
+ "caveats": [
+  {
+   "zh": "同一套八靶数据两种叫法（JACS benchmark 与 FEP+ benchmark），容易被当成两个基准。",
+   "en": "The same eight-target data goes by two names, the JACS benchmark and the FEP+ benchmark, and is easily mistaken for two benchmarks."
+  },
+  {
+   "zh": "数据公开多年，已进入公共活性库；是否剔除相似 assay 各家做法不同，排名表并非同一隔离条件。",
+   "en": "The data has been public for years and sits in public activity databases; teams differ in whether they remove similar assays, so a ranking table is not one isolation condition."
+  },
+  {
+   "zh": "每靶只有二三十个化合物，单靶相关系数的统计误差足以吞掉头部差距。",
+   "en": "With only twenty to forty compounds per target, the statistical error of a per-target correlation swallows the gaps at the top."
+  },
+  {
+   "zh": "只评排序不评绝对误差，而先导优化的决策阈值是用 kcal/mol 定义的。",
+   "en": "It scores ranking rather than absolute error, while lead-optimization decisions are defined in kcal/mol."
+  },
+  {
+   "zh": "靶标都是研究充分的经典体系，成绩不能外推到新项目的未公开化学系列。",
+   "en": "The targets are well-studied classics, so results do not extrapolate to unpublished chemical series in new projects."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1021/ja512751q",
+   "title": {
+    "zh": "FEP+/JACS 八靶标原始方法论文",
+    "en": "Original method paper for the FEP+/JACS eight targets"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1021/acs.jcim.0c00900",
+   "title": {
+    "zh": "Merck FEP 基准原始论文",
+    "en": "Original paper for the Merck FEP benchmark"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/schrodinger/public_binding_free_energy_benchmark",
+   "title": {
+    "zh": "官方输入文件仓库",
+    "en": "Official input-file repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/MCompChem/fep-benchmark",
+   "title": {
+    "zh": "Merck 基准仓库",
+    "en": "Repository of the Merck benchmark"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "http://jeremywohlwend.com/assets/boltz2.pdf",
+   "title": {
+    "zh": "在该基准子集上报分的共折叠模型技术报告",
+    "en": "Technical report of a co-folding model reporting on subsets of this benchmark"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2601.07415",
+   "title": {
+    "zh": "在两套集合上报分的亲和力模型论文",
+    "en": "Affinity model paper reporting on both sets"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
+   "title": {
+    "zh": "在两套集合上报分的另一篇亲和力模型论文",
+    "en": "Another affinity model paper reporting on both sets"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "ranking.entries[1]",
+  "ranking.entries[2]",
+  "ranking.entries[3]",
+  "scale.summary"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-46-fep/",
+  "en": "/bio/benchmark/benchmarks/fep/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

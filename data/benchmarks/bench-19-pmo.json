@@ -1,0 +1,689 @@
+{
+ "id": "bench-19-pmo",
+ "kind": "benchmark",
+ "nn": "19",
+ "short_slug": "pmo",
+ "names": {
+  "display": {
+   "zh": "PMO (Practical Molecular Optimization)",
+   "en": "PMO (Practical Molecular Optimization)"
+  },
+  "full": {
+   "zh": "Practical Molecular Optimization（实用分子优化基准）",
+   "en": "Practical Molecular Optimization"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "PMO",
+   "Practical Molecular Optimization",
+   "mol_opt",
+   "PMO-1K"
+  ],
+  "ambiguous_aliases": [
+   "PMO-Dock"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一基准；PMO-1K 与 PMO-Dock 是他人的衍生扩展，不计入家族成员。",
+  "en": "Single benchmark; PMO-1K and PMO-Dock are derivative extensions, not family members."
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "generation"
+ ],
+ "inclusion": "original-30",
+ "type": "D",
+ "type_note": {
+  "zh": "计算 oracle 基准，固定调用预算",
+  "en": "Computational-oracle benchmark with a fixed call budget"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "纯计算 oracle，无湿实验证据",
+   "en": "Computational oracles only, no wet-lab evidence"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Georgia Institute of Technology",
+   "Massachusetts Institute of Technology"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "在 10,000 次 oracle 调用预算内比较分子优化的样本效率",
+  "en": "Compares sample efficiency of molecular optimization within 10,000 oracle calls"
+ },
+ "first_release": {
+  "date": "2022-06-22",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 2206.12411 v1（v2 为 2022-10-09）",
+   "en": "arXiv 2206.12411 v1 (v2 2022-10-09)"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2206.12411",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2022-06-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 2206.12411 v1",
+    "en": "arXiv 2206.12411 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2206.12411",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2022",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "NeurIPS 2022 Datasets and Benchmarks 收录，仅有年份",
+    "en": "NeurIPS 2022 Datasets and Benchmarks track; year only"
+   },
+   "event_kind": "conference-publication",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2206.12411",
+   "verification": "partial",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-11-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "PMO-Dock 预印本 arXiv 2610.19011 v2（对接 oracle 扩展）",
+   "en": "PMO-Dock preprint arXiv 2610.19011 v2, a docking-oracle extension"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2610.19011",
+  "verification": "partial",
+  "note": {
+   "zh": "任务数口径不一：ICLR 页面写 23 个，二手索引写 25 个。",
+   "en": "Task count inconsistent: the ICLR page says 23, a secondary index says 25."
+  },
+  "description": {
+   "zh": "PMO-Dock（ICLR 2026）以对接分数为 oracle 的扩展版，arXiv 2610.19011 v2；原 mol_opt 仓库最后提交为 2024-05-23。",
+   "en": "PMO-Dock (ICLR 2026), a docking-oracle extension, arXiv 2610.19011 v2; the mol_opt repository's last commit is 2024-05-23."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "组织方未公告下一版本或新一轮。",
+  "en": "No next version or round announced by the organizers."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "论文定稿；仓库低频维护；无官方在线榜",
+  "en": "Paper final; repository lightly maintained; no official online leaderboard"
+ },
+ "scale": {
+  "summary": {
+   "zh": "23 个 oracle、10,000 次调用预算、5 个随机种子，原文比较 25 种算法。",
+   "en": "23 oracles, a 10,000-call budget, 5 seeds, 25 algorithms compared in the paper."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "oracle 数",
+     "en": "Oracles"
+    },
+    "value": "23",
+    "unit": null,
+    "version": "paper (2022)"
+   },
+   {
+    "label": {
+     "zh": "调用预算",
+     "en": "Call budget"
+    },
+    "value": "10000",
+    "unit": {
+     "zh": "次调用",
+     "en": "oracle calls"
+    },
+    "version": "paper (2022)"
+   },
+   {
+    "label": {
+     "zh": "随机种子",
+     "en": "Seeds"
+    },
+    "value": "5",
+    "unit": null,
+    "version": "paper (2022)"
+   },
+   {
+    "label": {
+     "zh": "比较的算法",
+     "en": "Algorithms compared"
+    },
+    "value": "25",
+    "unit": null,
+    "version": "paper (2022)"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "无湿实验；真值全部是计算 oracle 函数。",
+  "en": "No wet lab; all ground truth comes from computational oracle functions."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "给定黑盒标量 oracle 与固定调用预算，衡量优化器找到高分分子的效率。",
+   "en": "Given black-box scalar oracles and a fixed call budget, measure how efficiently an optimizer finds high-scoring molecules."
+  },
+  "truth": {
+   "zh": "计算 oracle 分数：QED、DRD2、GSK3β、JNK3，以及 19 个取自 [[b:bench-10-guacamol|GuacaMol]] 的目标，经 [[b:bench-04-tdc|TDC]] 取函数。",
+   "en": "Computational oracle scores: QED, DRD2, GSK3B, JNK3 and 19 objectives taken from [[b:bench-10-guacamol|GuacaMol]], served through [[b:bench-04-tdc|TDC]]."
+  },
+  "metric_primary": {
+   "zh": "AUC top-10，23 个任务求和（上限 23）",
+   "en": "AUC top-10, summed over 23 tasks (max 23)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "各任务 AUC top-10 分项",
+    "en": "Per-task AUC top-10"
+   },
+   {
+    "zh": "最终 top-10 平均分",
+    "en": "Final top-10 mean score"
+   }
+  ],
+  "version_traps": {
+   "zh": "必须写明预算（10,000 / 1,000 / 100 次）、种子数、代理模型训练是否计入调用，以及用的是原套件还是 PMO-Dock。",
+   "en": "State the budget (10,000 / 1,000 / 100 calls), seed count, whether surrogate training counts as calls, and whether the original suite or PMO-Dock was used."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "self-reported",
+  "metric": {
+   "zh": "AUC top-10，23 个 oracle 求和（上限 23），10,000 次调用预算",
+   "en": "AUC top-10, summed over 23 oracles (max 23), 10,000-call budget"
+  },
+  "eval_set": "PMO 23 oracles (QED, DRD2, GSK3B, JNK3 plus 19 GuacaMol-derived), oracle functions via TDC",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期；自报或第三方排名取最新条目日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "partial",
+   "note": {
+    "zh": "无官方在线榜，快照日为本轮核对日。",
+    "en": "No official online board; the snapshot day is this round's check date."
+   }
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "GenMol",
+    "model_id": "model-genmol",
+    "site_model": true,
+    "score": "Sum 18.362 (Table 3, 'Goal-directed hit generation results', 23 PMO tasks, AUC top-10)",
+    "score_unit": null,
+    "metric": {
+     "zh": "AUC top-10，23 个 oracle 求和（上限 23），10,000 次调用预算",
+     "en": "AUC top-10, summed over 23 oracles (max 23), 10,000-call budget"
+    },
+    "eval_set": "PMO 23 oracles (QED, DRD2, GSK3B, JNK3 plus 19 GuacaMol-derived), oracle functions via TDC",
+    "source_type": "self",
+    "date": {
+     "date": "2025-01-10",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2501.06158v2",
+     "verification": "verified",
+     "note": {
+      "zh": "arXiv 2501.06158，取 v2",
+      "en": "arXiv 2501.06158, v2 fetched"
+     }
+    },
+    "url": "https://arxiv.org/html/2501.06158v2",
+    "note": {
+     "zh": "按一手表格复核（23 任务 AUC top-10，3 次运行均值）。同表 f-RAG 16.928、Genetic GFN 16.213、REINVENT 14.196。仓库 README 另列 V2 17.943（本站笔记，未复核）。作者自报。",
+     "en": "Re-verified from the primary table (23 tasks, mean of 3 runs). Same table: f-RAG 16.928, Genetic GFN 16.213, REINVENT 14.196. The repository README lists a V2 score of 17.943 (site note, not re-verified). Self-reported."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "f-RAG",
+    "model_id": null,
+    "site_model": false,
+    "score": "Sum 16.928",
+    "score_unit": null,
+    "metric": {
+     "zh": "AUC top-10，23 个 oracle 求和（上限 23），10,000 次调用预算",
+     "en": "AUC top-10, summed over 23 oracles (max 23), 10,000-call budget"
+    },
+    "eval_set": "PMO 23 oracles (QED, DRD2, GSK3B, JNK3 plus 19 GuacaMol-derived), oracle functions via TDC",
+    "source_type": "third",
+    "date": {
+     "date": "2025-01-10",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2501.06158v2",
+     "verification": "verified",
+     "note": {
+      "zh": "由 GenMol 论文表 3 列出",
+      "en": "As tabulated in the GenMol paper's Table 3"
+     }
+    },
+    "url": "https://arxiv.org/html/2501.06158v2",
+    "note": {
+     "zh": "非本站模型；作为基线行复核。",
+     "en": "Not a site model; re-verified as a baseline row."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 3,
+    "model_label": "Genetic GFN",
+    "model_id": null,
+    "site_model": false,
+    "score": "Sum 16.213",
+    "score_unit": null,
+    "metric": {
+     "zh": "AUC top-10，23 个 oracle 求和（上限 23），10,000 次调用预算",
+     "en": "AUC top-10, summed over 23 oracles (max 23), 10,000-call budget"
+    },
+    "eval_set": "PMO 23 oracles (QED, DRD2, GSK3B, JNK3 plus 19 GuacaMol-derived), oracle functions via TDC",
+    "source_type": "third",
+    "date": {
+     "date": "2025-01-10",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2501.06158v2",
+     "verification": "verified",
+     "note": {
+      "zh": "由 GenMol 论文表 3 列出",
+      "en": "As tabulated in the GenMol paper's Table 3"
+     }
+    },
+    "url": "https://arxiv.org/html/2501.06158v2",
+    "note": {
+     "zh": "非本站模型；其论文自报 16.213，此处为转录。",
+     "en": "Not a site model; 16.213 is self-reported in its own paper and re-tabulated here."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 5,
+    "model_label": "REINVENT (prior generation; the site page covers REINVENT 4)",
+    "model_id": "model-reinvent-4",
+    "site_model": true,
+    "score": "Sum 14.196 (top of the original PMO paper's 25-method comparison; Graph GA 13.751, SELFIES-REINVENT 13.471, GP BO 13.156, lowest MolDQN 5.620)",
+    "score_unit": null,
+    "metric": {
+     "zh": "AUC top-10，23 个 oracle 求和（上限 23），10,000 次调用预算",
+     "en": "AUC top-10, summed over 23 oracles (max 23), 10,000-call budget"
+    },
+    "eval_set": "PMO 23 oracles (QED, DRD2, GSK3B, JNK3 plus 19 GuacaMol-derived), oracle functions via TDC",
+    "source_type": "third",
+    "date": {
+     "date": "2022-06-22",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2501.06158v2",
+     "verification": "verified",
+     "note": {
+      "zh": "arXiv 2206.12411；2025-01-10 被重新列表",
+      "en": "arXiv 2206.12411; re-tabulated 2025-01-10"
+     }
+    },
+    "url": "https://arxiv.org/html/2501.06158v2",
+    "note": {
+     "zh": "14.196 已在 GenMol 表 3 复核；PMO 原文的其余总分来自本站笔记，未复核。[[m:model-reinvent-4|REINVENT 4]] 自身未报 PMO 分数，该配对指向前代 REINVENT。",
+     "en": "The 14.196 value is re-verified in GenMol's Table 3; the other totals from the PMO paper come from the site note and are not re-verified. [[m:model-reinvent-4|REINVENT 4]] itself reports no PMO score, so the pairing points at the prior-generation REINVENT."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "ReaSyn v2",
+    "model_id": "model-reasyn-v2",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "AUC top-10，23 个 oracle 求和（上限 23），10,000 次调用预算",
+     "en": "AUC top-10, summed over 23 oracles (max 23), 10,000-call budget"
+    },
+    "eval_set": "PMO 23 oracles (QED, DRD2, GSK3B, JNK3 plus 19 GuacaMol-derived), oracle functions via TDC",
+    "source_type": "self",
+    "date": {
+     "date": null,
+     "precision": null,
+     "year_hint": null,
+     "basis": {
+      "zh": "来源未给出日期",
+      "en": "The source gives no date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": null,
+     "verification": "unverified",
+     "note": null
+    },
+    "url": null,
+    "note": {
+     "zh": "本轮未找到 23 任务总分，分数置空。",
+     "en": "No 23-task total was located this round, so the score is null."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "provenance 不全（缺 url 与日期），按诚实规则不显示数值。",
+     "en": "Incomplete provenance (no url, no date), so the honesty rule forbids showing a number."
+    }
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "无官方榜；各论文自报表格充当排名，预算口径（10k/1k/100）不一且无显著性检验，1–7% 的差距与种子噪声同量级。",
+   "en": "No official board; each paper's own table serves as the ranking, with inconsistent budgets (10k/1k/100 calls), no significance tests, and 1-7% gaps at seed-noise level."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-genmol",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://github.com/NVIDIA-Digital-Bio/genmol",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "PMO 23 个任务，按原文协议",
+    "en": "PMO 23 tasks, original protocol"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-reasyn-v2",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2509.16084v2",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "只用 15 个 TDC oracle 任务，而非完整 23 个",
+    "en": "Uses 15 TDC oracle tasks rather than the full 23"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-reinvent-4",
+   "relation_type": "cited-as-comparison-only",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/abs/2206.12411",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "PMO 原文把前代 REINVENT 当基线；[[m:model-reinvent-4|REINVENT 4]] 本身未报 PMO。",
+    "en": "The PMO paper used the prior-generation REINVENT as a baseline; [[m:model-reinvent-4|REINVENT 4]] itself reports no PMO score."
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 2,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 1,
+   "self-reported-modified-protocol": 1,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 1,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "克隆 mol_opt，按方法建环境，经 TDC 取 oracle，跑 5 个种子算 AUC top-10；不需湿实验。报告时写明预算、种子数、是否把代理模型训练计入调用，并自己重跑基线而不是抄他人表格；要谈真实价值须加合成可及性、QED、多样性过滤，并用对接或自由能 oracle。",
+  "en": "Clone mol_opt, build per-method environments, pull oracles through TDC and run 5 seeds for AUC top-10; no wet lab needed. Report the budget, the seed count and whether surrogate training counts as calls, and re-run baselines instead of copying other papers' tables; claims about real value need synthetic-accessibility, QED and diversity filters plus a docking or free-energy oracle."
+ },
+ "pairs_with": [
+  "bench-10-guacamol",
+  "bench-20-cache",
+  "bench-04-tdc",
+  "bench-32-crossdocked"
+ ],
+ "caveats": [
+  {
+   "zh": "oracle 全是廉价计算函数，且多数取自 [[b:bench-10-guacamol|GuacaMol]]，两者不是独立证据；无对接、无实测。",
+   "en": "All oracles are cheap computational functions and most come from [[b:bench-10-guacamol|GuacaMol]], so the two are not independent evidence; no docking, no assays."
+  },
+  {
+   "zh": "自报的 1–7% 提升与 5 个种子的噪声同量级，多数论文不做显著性检验。",
+   "en": "Self-reported gains of 1-7% sit at the noise level of 5 seeds, and most papers run no significance test."
+  },
+  {
+   "zh": "23 项求和是任意加权，任务难度差异大，单任务可主导总分。",
+   "en": "Summing 23 tasks is an arbitrary weighting; task difficulty varies and a single task can dominate the total."
+  },
+  {
+   "zh": "预算口径混用（10,000 / 1,000 / 100 次调用），跨论文数值常不可比。",
+   "en": "Budgets are mixed (10,000 / 1,000 / 100 calls), so numbers across papers are often not comparable."
+  },
+  {
+   "zh": "未检出 PMO 分数与实测命中率相关的证据；重发现类任务可由预训练记忆完成。",
+   "en": "No evidence links PMO scores to measured hit rates; rediscovery tasks can be solved from pretraining memory."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2206.12411",
+   "title": {
+    "zh": "PMO 原论文 arXiv 2206.12411",
+    "en": "PMO paper, arXiv 2206.12411"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2022-06-22",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "arXiv v1",
+     "en": "arXiv v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2206.12411",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://github.com/wenhao-gao/mol_opt",
+   "title": {
+    "zh": "mol_opt 仓库",
+    "en": "mol_opt repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2501.06158v2",
+   "title": {
+    "zh": "GenMol 论文（PMO 23 任务表）",
+    "en": "GenMol paper with the 23-task PMO table"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2025-01-10",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "arXiv 2501.06158 v1",
+     "en": "arXiv 2501.06158 v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2501.06158",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2610.19011",
+   "title": {
+    "zh": "PMO-Dock 预印本",
+    "en": "PMO-Dock preprint"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2026-11-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "arXiv 2610.19011 v2",
+     "en": "arXiv 2610.19011 v2"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2610.19011",
+    "verification": "partial",
+    "note": null
+   }
+  },
+  {
+   "url": "https://iclr.cc/virtual/2026/10022790",
+   "title": {
+    "zh": "PMO-Dock 的 ICLR 2026 页面",
+    "en": "PMO-Dock page at ICLR 2026"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2407.12186",
+   "title": {
+    "zh": "对接 oracle 可被利用的第三方分析",
+    "en": "Third-party analysis of docking-oracle exploitation"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2026",
+   "now": "2026-11-09 (PMO-Dock preprint arXiv 2610.19011 v2; v1 2026-10-13)",
+   "reason": {
+    "zh": "原记录只有年份；PMO-Dock 预印本给出可引用的日级日期，原 mol_opt 仓库最后提交为 2024-05-23。",
+    "en": "The record held a year only; the PMO-Dock preprint supplies a citable day, and the mol_opt repository's last commit is 2024-05-23."
+   },
+   "source_url": "https://arxiv.org/abs/2610.19011",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "ranking.entries",
+   "was": "ReaSyn v2 shown with a PMO score",
+   "now": "score withheld: no url and no date for the figure",
+   "reason": {
+    "zh": "每个显示的分数必须同时有指标、评测集、来源类型、日期与 url；该条缺 url 与日期。",
+    "en": "Every displayed score needs metric, eval set, source type, date and url; this entry has neither url nor date."
+   },
+   "source_url": "https://arxiv.org/html/2509.16084v2",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported",
+   "was": "REINVENT 4 counted as reporting PMO",
+   "now": "cited-as-comparison-only: only the prior-generation REINVENT appears, as a baseline in the PMO paper",
+   "reason": {
+    "zh": "REINVENT 4 论文未报 PMO 分数，只引用样本效率结论，因此不计入报告模型数。",
+    "en": "The REINVENT 4 paper reports no PMO score and only cites the sample-efficiency conclusion, so it is not counted."
+   },
+   "source_url": "https://arxiv.org/abs/2206.12411",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "ranking.entries[4]",
+  "ranking.snapshot_date",
+  "release_milestones.journal_online"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-19-pmo/",
+  "en": "/bio/benchmark/benchmarks/pmo/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

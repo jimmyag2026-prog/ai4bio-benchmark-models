@@ -1,0 +1,394 @@
+{
+ "id": "model-madgen",
+ "kind": "model",
+ "short_slug": "madgen",
+ "names": {
+  "display": {
+   "zh": "MADGEN",
+   "en": "MADGEN"
+  },
+  "full": {
+   "zh": "Mass-spec Attends to De Novo Molecular GENeration",
+   "en": "Mass-spec Attends to De Novo Molecular GENeration"
+  },
+  "aliases": [
+   "MADGEN"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "论文只有一个 MADGEN；预测骨架与 oracle 骨架是两种评测设置，不是两个模型",
+  "en": "The paper has one MADGEN; the predicted-scaffold and oracle-scaffold settings are two evaluation set-ups, not two models"
+ },
+ "domain": "generation",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "先检索分子骨架、再以质谱引导生成分子的两阶段从头结构生成方法",
+  "en": "Two-stage de novo structure generator that retrieves a scaffold and then generates the molecule guided by the spectrum"
+ },
+ "org": {
+  "names": [
+   "Tufts University"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "质谱到结构的从头生成（骨架条件）",
+  "en": "Spectrum-to-structure de novo generator (scaffold-conditioned)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "CC BY 4.0 (Zenodo record metadata)",
+  "code_license": "MIT (GitHub licence API)",
+  "license_changed": {
+   "date": "2025-09-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "LICENSE 文件（MIT）加入仓库",
+    "en": "LICENSE file (MIT) added to the repository"
+   },
+   "event_kind": "documentation-update",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/HassounLab/MADGEN/blob/main/LICENSE",
+   "verification": "partial",
+   "note": {
+    "zh": "日期取自提交说明 Create LICENSE；此前仓库无许可文件",
+    "en": "Date from the commit message Create LICENSE; the repository had no licence file before"
+   }
+  },
+  "note": {
+   "zh": "代码 MIT；CANOPUS 与 MassSpecGym 两个检查点在 Zenodo，CC BY 4.0，无门控",
+   "en": "Code is MIT; the CANOPUS and MassSpecGym checkpoints are on Zenodo under CC BY 4.0, ungated"
+  }
+ },
+ "first_release": {
+  "date": "2025-01-03",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 预印本 v1 提交",
+   "en": "arXiv preprint v1 submitted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": "2025-01-03T18:54:26Z",
+  "source_url": "https://arxiv.org/abs/2501.01950",
+  "verification": "verified",
+  "note": {
+   "zh": "共四版，v4 为 2025-04-29",
+   "en": "Four versions; v4 is dated 2025-04-29"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-01-03",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1 提交",
+    "en": "arXiv preprint v1 submitted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": "2025-01-03T18:54:26Z",
+   "source_url": "https://arxiv.org/abs/2501.01950",
+   "verification": "verified",
+   "note": {
+    "zh": "共四版，v4 为 2025-04-29",
+    "en": "Four versions; v4 is dated 2025-04-29"
+   }
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": {
+   "date": "2025-09-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Zenodo 检查点记录创建",
+    "en": "Zenodo checkpoint record created"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": "2025-09-14T03:42:47Z",
+   "source_url": "https://zenodo.org/records/17115068",
+   "verification": "verified",
+   "note": {
+    "zh": "记录页的出版日期字段写 2025-01-28，取创建时间",
+    "en": "The record's publication-date field says 2025-01-28; the creation time is used"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-09-14",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "检查点与预计算检索结果上传 Zenodo，仓库同日加入骨架检索代码",
+   "en": "Checkpoints and precomputed retrieval results uploaded to Zenodo; scaffold-retrieval code added to the repository the same day"
+  },
+  "event_kind": "new-weights",
+  "timestamp_utc": "2025-09-14T03:42:47Z",
+  "source_url": "https://zenodo.org/records/17115068",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "此后至 2025-09-23 仅修改 sample.py 与 markov_bridge.py；未见新版本或后继",
+   "en": "Until 2025-09-23 only sample.py and markov_bridge.py were edited; no new version or successor found"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近的发布事件为 2025-09；代码提交止于 2025-09-23",
+  "en": "The latest release event is 2025-09; code commits end on 2025-09-23"
+ },
+ "what_it_does": {
+  "zh": "两阶段：先用对比学习把 MS/MS 谱与候选分子骨架对齐，检索骨架；再从该骨架出发，用 Markov bridge 式离散生成模型补全分子，并以谱的分词加交叉注意力、无分类器引导为条件。评测分预测骨架与 oracle 骨架两种设置。",
+  "en": "Two stages: contrastive learning aligns MS/MS spectra with candidate molecular scaffolds to retrieve one; from that scaffold a Markov-bridge style discrete generator completes the molecule, conditioned on the spectrum by tokenisation, cross-attention and classifier-free guidance. Evaluation uses a predicted-scaffold and an oracle-scaffold setting."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开数据集 CANOPUS 与 MassSpecGym；Zenodo 检查点只覆盖这两个",
+    "en": "Public datasets CANOPUS and MassSpecGym; the Zenodo checkpoints cover only these two"
+   },
+   "source_url": "https://arxiv.org/html/2501.01950v4"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "另在商用谱库 NIST23 上训练评测，该库需购买；未见对应检查点",
+    "en": "Also trained and evaluated on the commercial NIST23 library, which must be purchased; no matching checkpoint was seen"
+   },
+   "source_url": "https://arxiv.org/html/2501.01950v4"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/html/2501.01950v4"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "无新实验；全部为既有谱库数据",
+    "en": "No new experiments; all data come from existing spectral libraries"
+   },
+   "source_url": "https://arxiv.org/html/2501.01950v4"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-66-massspecgym",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "MassSpecGym official board, de novo generation bonus track (known formula), predicted-scaffold setting (66a): Top-1 accuracy 0.0131, Top-1 MCES 27.47, Top-1 Tanimoto 0.20; Top-10 accuracy 0.0154, Top-10 MCES 16.84, Top-10 Tanimoto 0.26; board publication date 2025-04-29, no confidence intervals",
+   "source_url": "https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/de_novo_bonus.csv;https://arxiv.org/html/2501.01950v4",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单数值与论文表 2 一致；只在 bonus（给定分子式）赛道，标准从头赛道无此条目；oracle 骨架设置不在榜上",
+    "en": "Board values match paper Table 2; it appears only in the bonus (known formula) track, not in the standard de novo track, and the oracle-scaffold setting is not on the board"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "NIST23 与 CANOPUS（预测骨架）",
+    "en": "NIST23 and CANOPUS (predicted scaffold)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "Top-1 准确率 NIST23 4.6%、CANOPUS 2.10%（论文表 2）",
+    "en": "Top-1 accuracy 4.6% on NIST23 and 2.10% on CANOPUS (paper Table 2)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "MassSpecGym oracle 骨架设置",
+    "en": "MassSpecGym oracle-scaffold setting"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "给定正确骨架时 Top-1 准确率 10.5%、MCES 16.27（论文表 2，不在榜上）",
+    "en": "With the correct scaffold given, Top-1 accuracy 10.5% and MCES 16.27 (paper Table 2, not on the board)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在 MassSpecGym 上 Top-1 与 Top-10 准确率高于原基准论文的随机化学生成基线（该基线 Top-1 为 0）；给定正确骨架时准确率显著更高。同一张表里它的 Top-1 MCES（27.47）不如该基线（21.11）。",
+  "en": "Developers report: on MassSpecGym its top-1 and top-10 accuracy exceed the random chemical generation baseline of the original benchmark paper (whose top-1 is 0), and accuracy is much higher when the correct scaffold is given. In the same table its top-1 MCES (27.47) is worse than that baseline (21.11)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "榜单数值与论文表 2 完全一致，未检出第三方复跑",
+  "en": "Board values are identical to paper Table 2, and no third-party re-run was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "美国塔夫茨大学计算机科学系的学术团队；仓库在该课题组的 GitHub 组织下。",
+   "en": "An academic team in the Department of Computer Science at Tufts University; the repository sits under the group's GitHub organisation."
+  },
+  "funding": {
+   "zh": "论文致谢：美国国立卫生研究院国家普通医学科学研究所（R35GM148219）；两位作者另获美国国家科学基金会 CAREER 奖（2239869）。",
+   "en": "Acknowledged in the paper: the US National Institutes of Health, National Institute of General Medical Sciences (R35GM148219); two authors also hold a US National Science Foundation CAREER award (2239869)."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "Zenodo 记录提供检查点、处理后的 CANOPUS 与 MassSpecGym 数据和预计算的骨架检索结果；NIST23 需另行购买。",
+   "en": "Zenodo records provide checkpoints, processed CANOPUS and MassSpecGym data and precomputed scaffold-retrieval results; NIST23 must be bought separately."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "榜上只有 bonus（给定分子式）赛道，标准从头赛道没有它。",
+   "en": "It is on the bonus (known formula) track only, not in the standard de novo track."
+  },
+  {
+   "zh": "榜上是预测骨架的结果（Top-1 准确率 1.31%）；给定正确骨架的 oracle 设置（10.5%）不在榜上。",
+   "en": "The board shows the predicted-scaffold result (Top-1 accuracy 1.31%); the oracle-scaffold setting (10.5%) is not on it."
+  },
+  {
+   "zh": "论文自述骨架预测准确率是瓶颈（MassSpecGym 上为 13.2%）。",
+   "en": "The paper itself names scaffold-prediction accuracy as the bottleneck (13.2% on MassSpecGym)."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "榜单数值没有置信区间，与论文表 2 逐项相同，属自报。",
+   "en": "Board values carry no confidence intervals and equal paper Table 2 item by item, so they are self-reported."
+  },
+  {
+   "zh": "仓库的 LICENSE 文件 2025-09-08 才加入；此前无许可文件。",
+   "en": "The repository's LICENSE file was added only on 2025-09-08; there was none before."
+  },
+  {
+   "zh": "NIST23 为商用谱库，对应检查点未发布；已发布检查点仅 CANOPUS 与 MassSpecGym。",
+   "en": "NIST23 is a commercial library and its checkpoint is not released; only the CANOPUS and MassSpecGym checkpoints are published."
+  },
+  {
+   "zh": "Zenodo 检查点记录的出版日期字段（2025-01-28）早于其创建时间（2025-09-14），以创建时间为准。",
+   "en": "The Zenodo checkpoint record's publication-date field (2025-01-28) precedes its creation time (2025-09-14); the creation time is used."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2501.01950",
+   "title": {
+    "zh": "论文（arXiv 摘要页）",
+    "en": "Paper (arXiv abstract page)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2501.01950v4",
+   "title": {
+    "zh": "论文 v4 全文（arXiv HTML）",
+    "en": "Paper v4 full text (arXiv HTML)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://iclr.cc/virtual/2025/poster/30846",
+   "title": {
+    "zh": "ICLR 2025 海报页",
+    "en": "ICLR 2025 poster page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/HassounLab/MADGEN",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/17115068",
+   "title": {
+    "zh": "检查点与检索结果（Zenodo）",
+    "en": "Checkpoints and retrieval results (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/15036069",
+   "title": {
+    "zh": "处理后数据（Zenodo）",
+    "en": "Processed data (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/de_novo_bonus.csv",
+   "title": {
+    "zh": "MassSpecGym 官方榜：从头生成 bonus 赛道结果表",
+    "en": "MassSpecGym official board: de novo bonus-track results table"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "claimed_advantage",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "比较对象是原基准论文的随机生成基线，不是最好的已发表结果",
+    "en": "The comparison is against the random-generation baseline of the original benchmark paper, not the best published result"
+   },
+   "source_url": "https://arxiv.org/abs/2501.01950",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.code_release (no tagged release; repository has no releases)",
+  "latest_update (the 2025-09-23 commits read from titles only)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-madgen/",
+  "en": "/bio/benchmark/models/madgen/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

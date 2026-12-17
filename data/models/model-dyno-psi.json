@@ -1,0 +1,417 @@
+{
+ "id": "model-dyno-psi",
+ "kind": "model",
+ "short_slug": "dyno-psi",
+ "names": {
+  "display": {
+   "zh": "Dyno Psi-1 / Psi-Phi",
+   "en": "Dyno Psi-1 / Psi-Phi"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "Dyno Psi",
+   "DynoPsi",
+   "Psi-1",
+   "Psi-Phi"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "Psi-1",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-03-18",
+     "precision": "day",
+     "event_kind": "code-release",
+     "basis": {
+      "zh": "GitHub v1.0.0 与白皮书同日",
+      "en": "GitHub v1.0.0 and the whitepaper on the same day"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://github.com/dynotx/dynopsi/releases/tag/v1.0.0",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "Psi-Phi",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-03-18",
+     "precision": "day",
+     "event_kind": "code-release",
+     "basis": {
+      "zh": "与 Psi-1 同批发布的过滤与 agent 套件",
+      "en": "Companion filter and agent suite released with Psi-1"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://github.com/dynotx/dynopsi/releases/tag/v1.0.0",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "Psi-1.5 Cicada",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-11-13",
+     "precision": "day",
+     "event_kind": "new-weights",
+     "basis": {
+      "zh": "2.0.0 版把默认权重切为该模型",
+      "en": "Version 2.0.0 switched the default weights to this model"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://github.com/dynotx/dynopsi/releases/tag/v2.0.0",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "条目含生成模型 Psi 系列与配套过滤/agent 套件 Psi-Phi；湿实验臂用的是更早的 Psi-0.5，与 Psi-1 分开看",
+   "en": "Covers the Psi generator series and the companion filter/agent suite Psi-Phi; the wet-lab arm used the earlier Psi-0.5, which is separate from Psi-1"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "protein",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "约 2 亿参数的开放权重结合体设计模型，配套过滤与 agent 套件",
+  "en": "Open-weight binder design model of about 200M parameters with a companion filter and agent suite"
+ },
+ "org": {
+  "names": [
+   "Dyno Therapeutics"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "结合体主链生成",
+  "en": "Binder backbone generation"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Apache-2.0",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "权重与代码 Apache-2.0；合成训练数据集 CC BY 4.0",
+   "en": "Weights and code Apache-2.0; the synthetic training dataset CC BY 4.0"
+  }
+ },
+ "first_release": {
+  "date": "2026-03-18",
+  "precision": "day",
+  "event_kind": "code-release",
+  "basis": {
+   "zh": "GitHub v1.0.0 与白皮书、新闻稿同日（会议发布）",
+   "en": "GitHub v1.0.0 with the whitepaper and press release on the same day (conference launch)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/dynotx/dynopsi/releases/tag/v1.0.0",
+  "verification": "verified",
+  "note": {
+   "zh": "仓库创建日不作首发；新闻稿日期未独立复核",
+   "en": "Repository creation dates are not used as first release; the press-release date was not independently re-checked"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-03-18",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "GitHub v1.0.0",
+    "en": "GitHub v1.0.0"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/dynotx/dynopsi/releases/tag/v1.0.0",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2026-03-18",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "随 v1.0.0 发布的权重",
+    "en": "Weights released with v1.0.0"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/api/models/dynotx/dynopsi",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-11-13",
+  "precision": "day",
+  "event_kind": "new-version",
+  "basis": {
+   "zh": "GitHub 2.0.0 版发布",
+   "en": "GitHub release 2.0.0"
+  },
+  "description": {
+   "zh": "2.0.0 版：默认权重切换为 Psi-1.5 Cicada，接口有不兼容变更",
+   "en": "Version 2.0.0: default weights switched to Psi-1.5 Cicada, with breaking API changes"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/dynotx/dynopsi/releases/tag/v2.0.0",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有新版本与新权重",
+  "en": "New version and new weights within 12 months"
+ },
+ "what_it_does": {
+  "zh": "开放权重的结合体设计模型：流匹配主链生成器约 2 亿参数，主链之后接序列设计工具；Psi-Phi 是配套的过滤与 agent 套件。",
+  "en": "An open-weight binder design model: a flow-matching backbone generator of about 200M parameters followed by a sequence-design tool, with Psi-Phi as the companion filter and agent suite."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "实验结构库、预测结构库单体与约 400 万合成结构域界面二聚体（其中 32,253 个高置信用于微调）",
+    "en": "Experimental and predicted structure databases plus ~4M synthetic domain-interface dimers (32,253 high-confidence ones used for fine-tuning)"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "实验反馈进入训练的范围未披露",
+    "en": "The extent of experimental feedback into training is not disclosed"
+   },
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "酵母展示与 SPR 仅用于验证",
+    "en": "Yeast display and SPR used for validation only"
+   },
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "IL-7RA 酵母展示对比",
+    "en": "IL-7RA yeast-display comparison"
+   },
+   "modality": "miniprotein",
+   "targets": null,
+   "designs_tested": 100,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "初始采样预算匹配（约 12k），不是相同设计数：对照方完整流程由该预算得 125 个设计，本方设计从同一预算中抽样；成功率在按 ipSAE 排序的前 100 个设计上计量，无逐靶点数字，故不给比率",
+    "en": "Initial sampling budget matched (~12k), not design counts: the comparator's full pipeline yielded 125 designs from that budget while these designs were subsampled from the same budget; success was measured on the top 100 designs ranked by ipSAE, with no per-target numbers, so no rate is printed"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "Psi-0.5",
+   "source_type": "self",
+   "source_url": "https://dynopsi.dynotx.com/dynopsi_whitepaper.pdf",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "湿实验臂是更早的 Psi-0.5，不是 Psi-1；开发方自行实验，非独立复现",
+    "en": "The wet-lab arm is the earlier Psi-0.5, not Psi-1; developer-run, not an independent replication"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "五靶点计算过滤通过率",
+    "en": "Five-target in-silico filter pass rate"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "Psi-1 的计算过滤结果：每个模型 16,900 个设计、13 个长度分箱；仅在 5 个靶点中的 2 个最优，属持平而非领先；这不是湿实验",
+    "en": "Psi-1 computational filtering: 16,900 designs per model across 13 length bins; best on only 2 of 5 targets, i.e. parity not a win; this is not a wet-lab result"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "新闻稿比较",
+    "en": "Press-release comparison"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "公司称优于若干开源方法，未给逐靶点数字",
+    "en": "The company states an advantage over several open methods without per-target numbers"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称这个约 2 亿参数的开放权重模型配合高通量实验的测试时扩展，在 IL-7RA 上湿实验成功率高于对照模型",
+  "en": "Developers report that this ~200M open-weight model, with test-time scaling against high-throughput experiments, gives a higher IL-7RA wet-lab success rate than the comparator"
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出独立的头对头比较",
+  "en": "No independent head-to-head found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Dyno Therapeutics 2018 年成立，总部马萨诸塞州 Watertown（早期在 Cambridge），用 AI 设计 AAV 基因治疗衣壳；Psi-1 与 Psi-Phi 由公司 AI 团队开发，2026-03 在 NVIDIA GTC 发布。",
+   "en": "Dyno Therapeutics, founded in 2018 and headquartered in Watertown, Massachusetts (earlier in Cambridge), designs AAV gene-therapy capsids with AI. Psi-1 and Psi-Phi were built by its AI team and launched at NVIDIA GTC in 2026-03."
+  },
+  "funding": {
+   "zh": "2021-05 公布 1 亿美元 A 轮，Andreessen Horowitz 领投，Casdin Capital、GV、Obvious Ventures、Lux Capital 等参投；连同 2018 年底由 Polaris Partners 与 CRV 联合领投的 900 万美元启动资金，各轮相加约 1.09 亿美元，均为风投；此后未见新股权融资公告。",
+   "en": "It announced a US$100M Series A in 2021-05 led by Andreessen Horowitz with Casdin Capital, GV, Obvious Ventures, Lux Capital and others; with US$9M of launch funding co-led by Polaris Partners and CRV in late 2018, rounds sum to about US$109M, all venture capital. No later equity round has been announced."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "衣壳业务合作方含 Roche（2024-10 合作，2025-01 行权）与 Astellas（2026-04-08 就骨骼肌靶向衣壳行使授权，条款未披露），早期合作方含 Novartis 与 Sarepta；Psi-1 在 NVIDIA DGX Cloud 上训练，公司把 NVIDIA 列为技术合作方。",
+   "en": "Capsid partners include Roche (collaboration 2024-10, option exercised 2025-01) and Astellas (licence exercised 2026-04-08 for a skeletal-muscle capsid, terms undisclosed), with Novartis and Sarepta as earlier partners. Psi-1 was trained on NVIDIA DGX Cloud, and the company lists NVIDIA as a technology collaborator."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-la-proteina",
+   "model-boltzgen",
+   "model-rfdiffusion2-3"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "五靶点结果是 Psi-1 的计算过滤，不能当成五靶点湿实验",
+   "en": "The five-target result is Psi-1 computational filtering, not a five-target wet-lab campaign"
+  },
+  {
+   "zh": "湿实验对比按采样预算匹配而非设计数匹配，且用的是 Psi-0.5",
+   "en": "The wet-lab comparison matches sampling budget rather than design counts, and used Psi-0.5"
+  },
+  {
+   "zh": "成功率只在前 100 个排序设计上计量，无逐靶点数字",
+   "en": "Success was measured only on the top 100 ranked designs, with no per-target numbers"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "未在 44 项 benchmark 上报告结果",
+   "en": "No results reported on any of the 44 benchmarks"
+  },
+  {
+   "zh": "新闻稿的领先表述无逐靶点数据支撑",
+   "en": "The press release's advantage claim has no per-target data behind it"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://github.com/dynotx/dynopsi/releases/tag/v2.0.0",
+   "title": {
+    "zh": "GitHub 仓库 dynotx/dynopsi",
+    "en": "GitHub repository dynotx/dynopsi"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/dynotx/dynopsi/releases/tag/v1.0.0",
+   "title": {
+    "zh": "GitHub 仓库 dynotx/dynopsi",
+    "en": "GitHub repository dynotx/dynopsi"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/api/models/dynotx/dynopsi",
+   "title": {
+    "zh": "Hugging Face 页面 api/models",
+    "en": "Hugging Face page api/models"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://dynopsi.dynotx.com/dynopsi_whitepaper.pdf",
+   "title": {
+    "zh": "官方页面 dynopsi.dynotx.com",
+    "en": "Official page dynopsi.dynotx.com"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/dynotx/dynopsi",
+   "title": {
+    "zh": "Hugging Face 页面 dynotx/dynopsi",
+    "en": "Hugging Face page dynotx/dynopsi"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "相同设计数下的对比",
+    "en": "Comparison at equal design counts"
+   },
+   "now": {
+    "zh": "初始采样预算匹配（约 12k），湿实验臂为 Psi-0.5",
+    "en": "Initial sampling budget matched (~12k); the wet-lab arm is Psi-0.5"
+   },
+   "source_url": "https://dynopsi.dynotx.com/dynopsi_whitepaper.pdf",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "other_evaluations",
+   "was": {
+    "zh": "五靶点湿实验通过率",
+    "en": "Five-target wet-lab pass rate"
+   },
+   "now": {
+    "zh": "Psi-1 的计算过滤，且仅 2/5 靶点最优",
+    "en": "Psi-1 computational filtering, best on only 2 of 5 targets"
+   },
+   "source_url": "https://dynopsi.dynotx.com/dynopsi_whitepaper.pdf",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-dyno-psi/",
+  "en": "/bio/benchmark/models/dyno-psi/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

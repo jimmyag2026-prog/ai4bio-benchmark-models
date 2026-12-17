@@ -1,0 +1,348 @@
+{
+ "id": "model-cellvoyager",
+ "kind": "model",
+ "short_slug": "cellvoyager",
+ "names": {
+  "display": {
+   "zh": "CellVoyager",
+   "en": "CellVoyager"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文与仓库只用 CellVoyager 这一名称，未给展开",
+   "en": "The paper and repository use only the name CellVoyager and give no expansion"
+  },
+  "aliases": [
+   "CellVoyager"
+  ],
+  "ambiguous_aliases": [
+   "CellBench"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一智能体系统；CellBench 是同一论文自建的基准，不是模型",
+  "en": "A single agent system; CellBench is the paper's own benchmark, not a model"
+ },
+ "domain": "text-agents",
+ "domains_secondary": [
+  "single-cell"
+ ],
+ "one_liner": {
+  "zh": "自主探索 scRNA-seq 数据、依据已做分析提出并检验新假设的 LLM 智能体",
+  "en": "LLM agent that autonomously explores scRNA-seq data and proposes and tests new hypotheses beyond prior analyses"
+ },
+ "org": {
+  "names": [
+   "Stanford University (Department of Computer Science; Department of Biomedical Data Science; Department of Genetics; Department of Medicine; Knight Initiative for Brain Resilience)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "单细胞分析 LLM 智能体",
+  "en": "Single-cell analysis LLM agent"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT；方法本身不发布权重，调用用户自备密钥的 OpenAI、Anthropic 等 LLM 接口",
+   "en": "Code is MIT; the method itself publishes no weights and calls LLM APIs such as OpenAI and Anthropic with the user's own keys"
+  }
+ },
+ "first_release": {
+  "date": "2025-06-04",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1",
+   "en": "bioRxiv preprint v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.03.657517",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-06-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.03.657517",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-03-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature Methods 在线发表",
+    "en": "Nature Methods online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41592-026-03029-6",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 在线日；斯坦福页面显示 03-18",
+    "en": "Crossref online date; the Stanford page shows 03-18"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-03-17",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Nature Methods 发表",
+   "en": "Published in Nature Methods"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s41592-026-03029-6",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "期刊版 CellBench 为 76 项研究（预印本 50 项）；2026-03 仓库加入 Kimi 模型选项，其后至 2026-06 为修复",
+   "en": "The journal version's CellBench has 76 studies (50 in the preprint); a Kimi model option was added in 2026-03 and later commits to 2026-06 are fixes"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-03 论文发表，2026-06 仍有提交",
+  "en": "Paper published 2026-03; commits continued in 2026-06"
+ },
+ "what_it_does": {
+  "zh": "读入 scRNA-seq 的 .h5ad 数据与已做过的分析记录，由 LLM 在 Jupyter 笔记本中依次规划、写代码、执行、解读并总结，提出并检验新的分析假设；支持交互反馈，需自备 LLM 接口密钥。",
+  "en": "Reads scRNA-seq .h5ad data and a record of prior analyses, then has an LLM plan, code, run, interpret and summarise in a Jupyter notebook to propose and test new analysis hypotheses. It supports interactive feedback and needs the user's own LLM API keys."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "摘要称基于大语言模型；是否另行训练未读全文，无法判断",
+    "en": "The abstract says it is built on large language models; whether anything was trained could not be checked without the full text"
+   },
+   "source_url": "https://doi.org/10.1101/2025.06.03.657517"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://doi.org/10.1101/2025.06.03.657517"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://doi.org/10.1101/2025.06.03.657517"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "案例由原研究作者评价，不是湿实验",
+    "en": "Case studies were rated by the original authors; no wet-lab work"
+   },
+   "source_url": "https://doi.org/10.1101/2025.06.03.657517"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-62-heurekabench",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "sc-HeurekaBench-Lite (22 of 50 open-ended and 18 of 50 multiple-choice questions on datasets under 750 MB; all agents use Claude-4-Sonnet; steps set to 8 instead of the default 6), arXiv v2 Table 1: open-ended correctness 2.03 [1-5]; multiple-choice accuracy 27.78%, recall 38.89%, precision 32.41%",
+   "source_url": "https://arxiv.org/html/2601.01678v2",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "HeurekaBench 作者（EPFL）自行运行；因耗时与费用只跑了小子集，CellVoyager 单题最长约 1 小时",
+    "en": "Run by the HeurekaBench authors (EPFL) on a small subset because of cost; CellVoyager took up to an hour on some questions"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "CellVoyager 论文：CellBench",
+    "en": "CellVoyager paper: CellBench"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "预印本：50 项已发表研究、483 项分析，只给背景节，预测作者所做分析，较 GPT-4o 与 o3-mini 最多高 20%",
+    "en": "Preprint: 50 published studies with 483 analyses; given only background sections it predicts the authors' analyses, up to 20% above GPT-4o and o3-mini"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "CellVoyager 论文：三个案例研究",
+    "en": "CellVoyager paper: three case studies"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "原研究作者评价其发现；预印本称 80% 的假设被认为科学上有趣",
+    "en": "The original authors rated its findings; the preprint says 80% of hypotheses were deemed scientifically interesting"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：CellBench 上预测作者所做分析的表现比 GPT-4o、o3-mini 最多高 20%（期刊版称 23%）。",
+  "en": "Developers report doing up to 20% better than GPT-4o and o3-mini at predicting the authors' analyses on CellBench (23% in the journal version)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "HeurekaBench（EPFL）在 22 题与 18 题的小子集上评测：开放题 2.03/5，选择题准确率 27.78%。",
+  "en": "HeurekaBench (EPFL) evaluated it on subsets of 22 and 18 questions: open-ended 2.03 of 5 and multiple-choice accuracy 27.78%."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "斯坦福大学的学术团队，署名单位含计算机科学系、生物医学数据科学系、遗传学系、医学系与 Knight 脑韧性倡议；代码在其课题组的 GitHub 组织下。",
+   "en": "An academic team at Stanford University, with listed units in Computer Science, Biomedical Data Science, Genetics, Medicine and the Knight Initiative for Brain Resilience; the code is under its group GitHub organisation."
+  },
+  "funding": {
+   "zh": "预印本的 Crossref 资助元数据列出美国国家科学基金会研究生奖学金（DGE-2146755）；论文致谢全文未核。",
+   "en": "The preprint's Crossref funder metadata lists a US National Science Foundation graduate fellowship (DGE-2146755); the paper's full acknowledgements were not checked."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "配套 Streamlit 界面，README 称演示站 cellvoyager.org 用预载的新冠案例数据集；无商业产品。",
+   "en": "Ships a Streamlit interface; the README says the cellvoyager.org demo uses a preloaded COVID-19 case-study dataset; no commercial product."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-biomni",
+   "model-k-dense"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "HeurekaBench 的比较只用 22 道开放题与 18 道选择题，且步数设为 8（默认 6）。",
+   "en": "HeurekaBench's comparison uses only 22 open-ended and 18 multiple-choice questions, with steps set to 8 (default 6)."
+  },
+  {
+   "zh": "该比较中所有智能体统一用 Claude-4-Sonnet，不代表 CellVoyager 自带的其他模型选项。",
+   "en": "In that comparison every agent uses Claude-4-Sonnet, which does not represent CellVoyager's other model options."
+  },
+  {
+   "zh": "CellBench 衡量预测作者所做分析，HeurekaBench 衡量复现已发表洞见，是不同任务。",
+   "en": "CellBench measures predicting the authors' analyses and HeurekaBench measures reproducing published findings; the tasks differ."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "首发取 bioRxiv v1；期刊版 CellBench 为 76 项研究、预印本为 50 项，两者数字不能混用。",
+   "en": "First release uses bioRxiv v1; the journal version's CellBench has 76 studies against 50 in the preprint, so the numbers cannot be mixed."
+  },
+  {
+   "zh": "自身无权重，结果取决于所选 LLM 与步数设置；仓库无发布标签，版本以提交为准。",
+   "en": "It has no weights of its own, so results depend on the chosen LLM and step setting; the repository has no release tags and versions follow commits."
+  },
+  {
+   "zh": "资助只取自 Crossref 元数据，论文致谢全文未核。",
+   "en": "Funding comes only from Crossref metadata; the paper's full acknowledgements were not checked."
+  },
+  {
+   "zh": "演示站点 cellvoyager.org 仅据 README 记载，可用性未核。",
+   "en": "The demo site cellvoyager.org is recorded from the README only and its availability is unchecked."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1101/2025.06.03.657517",
+   "title": {
+    "zh": "bioRxiv 预印本：CellVoyager",
+    "en": "bioRxiv preprint: CellVoyager"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41592-026-03029-6",
+   "title": {
+    "zh": "Nature Methods 论文",
+    "en": "Nature Methods paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://neuroscience.stanford.edu/node/5300",
+   "title": {
+    "zh": "斯坦福研究所页面（期刊版摘要）",
+    "en": "Stanford institute page (journal abstract)"
+   },
+   "kind": "second-hand",
+   "date": null
+  },
+  {
+   "url": "https://github.com/zou-group/CellVoyager",
+   "title": {
+    "zh": "官方仓库（README 与 MIT 许可）",
+    "en": "Official repository (README and MIT licence)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2601.01678v2",
+   "title": {
+    "zh": "HeurekaBench 论文 v2（第三方评测，表 1）",
+    "en": "HeurekaBench paper v2 (third-party evaluation, Table 1)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "background.funding (Crossref metadata only; acknowledgements not checked)",
+  "training_data (full text not read)",
+  "demo site availability",
+  "third-party hosting"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-cellvoyager/",
+  "en": "/bio/benchmark/models/cellvoyager/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文与仓库只用 CellVoyager 这一名称，未给展开",
+  "en": "The paper and repository use only the name CellVoyager and give no expansion"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "third-party-evaluation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

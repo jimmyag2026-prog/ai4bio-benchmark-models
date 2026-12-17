@@ -1,0 +1,384 @@
+{
+ "id": "model-ether0",
+ "kind": "model",
+ "short_slug": "ether0",
+ "names": {
+  "display": {
+   "zh": "ether0",
+   "en": "ether0"
+  },
+  "full": null,
+  "aliases": [
+   "ether0"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一权重发布，无版本族",
+  "en": "A single weights release with no family of versions"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "text-agents"
+ ],
+ "one_liner": {
+  "zh": "240 亿参数化学推理模型，答案直接是分子",
+  "en": "A 24B-parameter chemistry reasoning model whose answers are molecules"
+ },
+ "org": {
+  "names": [
+   "FutureHouse"
+  ],
+  "global_entity_ids": [
+   "futurehouse"
+  ]
+ },
+ "org_type": "nonprofit-institute",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "化学推理大模型（强化学习微调）",
+  "en": "Chemistry reasoning LLM (reinforcement-learning fine-tune)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Apache-2.0",
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "权重 Apache-2.0，自建评测集同样公开",
+   "en": "Weights under Apache-2.0, with the self-built evaluation set public as well"
+  }
+ },
+ "first_release": {
+  "date": "2025-06-04",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v1（权重与发布贴同期）",
+   "en": "Preprint v1, with weights and the release post alongside"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2506.17238",
+  "verification": "verified",
+  "note": {
+   "zh": "开发方博客晚一天，不改首发日",
+   "en": "The developer blog is one day later and does not move the first-release date"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-06-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2506.17238",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-06-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2506.17238",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-10-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库最后一次维护提交",
+    "en": "Last maintenance commit in the repository"
+   },
+   "event_kind": "code-maintenance-only",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/Future-House/ether0/commits/main.atom",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2025-06-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "权重仓库公开",
+    "en": "Weights repository made public"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/futurehouse/ether0",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-06-05",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方发布贴",
+    "en": "Developer release post"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://www.futurehouse.org/news/ether0-a-scientific-reasoning-model-for-chemistry",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2025-12-02",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v2 修订",
+   "en": "Preprint v2 revision"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2506.17238",
+  "verification": "verified",
+  "description": {
+   "zh": "预印本于 2025-12-02 出 v2；更早的事件是 2025-10-26 的仓库维护提交与同年会议收录。",
+   "en": "The preprint reached v2 on 2 December 2025; earlier events are a repository maintenance commit on 26 October 2025 and acceptance at a conference that year."
+  },
+  "note": {
+   "zh": "站上原记 2025-10-26（维护提交）为最近更新",
+   "en": "The site previously recorded the 2025-10-26 maintenance commit as the latest update"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有论文修订与维护提交",
+  "en": "A paper revision and maintenance commits within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把化学任务改写成「答案是一个分子」的可验证题目，在一个 240 亿参数开源通用模型上做监督微调加强化学习，覆盖溶解度、官能团、反应预测、吸收代谢与酸碱常数等数百类任务。与 [[m:model-txgemma|TxGemma]] 这类按公开治疗数据集做指令微调的模型不同，它走的是推理加可验证奖励的路线。",
+  "en": "Recasts chemistry tasks as verifiable questions whose answer is a molecule, then applies supervised fine-tuning and reinforcement learning to a 24-billion-parameter open general model, spanning solubility, functional groups, reaction prediction, absorption and metabolism, acid dissociation and hundreds of other task types. Unlike instruction-tuned models on public therapeutics datasets such as [[m:model-txgemma|TxGemma]], it follows a reasoning-with-verifiable-rewards route."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "多个公开化学与药学测量库，题目由已有测量结果改写，论文称覆盖 375 类任务、640,730 道题",
+    "en": "Several public chemistry and pharmacology measurement archives, with questions derived from existing measurements; the paper reports 375 task types and 640,730 questions"
+   },
+   "source_url": "https://arxiv.org/abs/2506.17238"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "无新实验，题目来自已有测量结果",
+    "en": "No new experiments; questions come from existing measurements"
+   },
+   "source_url": "https://arxiv.org/abs/2506.17238"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-07-uspto",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2506.17238",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "自建反应预测任务与留出集，不是该数据集的官方测试集，对照模型的训练规模也不同",
+    "en": "A self-built reaction-prediction task and held-out set rather than that dataset's official test split, with the comparison model trained at a different scale"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "自建化学题集",
+    "en": "Self-built chemistry question set"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "每类任务 25 题的公开评测集，与模型同仓发布",
+    "en": "A public evaluation set of 25 questions per task type, released alongside the model"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "与前沿通用模型的多选对比",
+    "en": "Multiple-choice comparison with a frontier general model"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "零样本多选任务上与一个闭源推理模型并列报告",
+    "en": "Reported side by side with a closed reasoning model on zero-shot multiple choice"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：以可验证奖励训练的专用化学模型，在自建反应任务上用远少的样本达到优于一个经典反应模型的留出集表现，且权重与题集全部开放。",
+  "en": "Developers report: a specialist chemistry model trained with verifiable rewards that beats a classical reaction model on a self-built held-out task using far fewer samples, with weights and question set fully open."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方对该模型的独立评测；权重与题集开放，复核条件具备",
+  "en": "No third-party evaluation was found, though open weights and an open question set make one possible"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方 FutureHouse 是 2023 年成立于旧金山的非营利科研机构（501(c)(3)），主要靠私人慈善捐助，产品为若干科研 agent 与开放模型。2025-11-05 宣布分拆营利公司 Edison Scientific 负责 AI 科学家产品的商业化部署，FutureHouse 继续做非营利基础研究。",
+   "en": "The developer, FutureHouse, is a 501(c)(3) non-profit research institute founded in San Francisco in 2023, funded mainly by private philanthropy and producing research agents and open models. On 2025-11-05 it announced the for-profit spinout Edison Scientific to commercialise its AI Scientist products, while FutureHouse continues non-profit basic research."
+  },
+  "funding": {
+   "zh": "FutureHouse 本体靠慈善捐助；分拆公司 Edison Scientific 于 2025-12-18 宣布 7,000 万美元种子轮，Triatomic Capital 与 Spark Capital 领投，另有未具名的美国机构生物技术投资方共同领投；估值约 2.5 亿美元为媒体报道。",
+   "en": "FutureHouse itself runs on philanthropy. The spinout Edison Scientific announced a $70M seed round on 2025-12-18, led by Triatomic Capital and Spark Capital with an unnamed US institutional biotech investor; a valuation of about $250M is a media report."
+  },
+  "products_partnerships": {
+   "zh": "同机构另有文献与实验 agent 产品，站内相关记录包括 [[m:model-robin|Robin]] 与 [[m:model-kosmos|Kosmos]]。",
+   "en": "The same institute produces literature and experiment agents; related records here include [[m:model-robin|Robin]] and [[m:model-kosmos|Kosmos]]."
+  },
+  "related_models": [
+   "model-txgemma",
+   "model-robin",
+   "model-kosmos"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "反应任务的对比在训练样本量与任务构造上都不同，不能当作该数据集官方榜成绩。",
+   "en": "The reaction comparison differs in both training size and task construction and cannot be read as a standing on that dataset's official board."
+  },
+  {
+   "zh": "自建题集由开发方定义，结论只覆盖该训练分布内的化学任务。",
+   "en": "The question set is defined by the developer, so the conclusions cover only chemistry tasks inside that training distribution."
+  },
+  {
+   "zh": "零样本多选略低于一个闭源推理模型，显示专用小模型与前沿通用模型仍有差距。",
+   "en": "Zero-shot multiple choice sits slightly below a closed reasoning model, showing the gap that remains between a specialist small model and frontier general ones."
+  },
+  {
+   "zh": "权重与题集开放是其最大的透明度优势，第三方可直接复核。",
+   "en": "Open weights and an open question set are its main transparency advantage, since third parties can recheck directly."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "站内唯一配对用的是自建任务，不是官方测试集。",
+   "en": "Its only pairing here uses a self-built task, not the official test split."
+  },
+  {
+   "zh": "未在常见小分子性质榜上报分。",
+   "en": "It reports no score on the common small-molecule property boards."
+  },
+  {
+   "zh": "题目来自已有测量，无新实验数据。",
+   "en": "Questions derive from existing measurements; there is no new experimental data."
+  },
+  {
+   "zh": "最近更新为论文修订，模型权重未再发版。",
+   "en": "The latest update is a paper revision; the weights have not been re-released."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2506.17238",
+   "title": {
+    "zh": "预印本 2025",
+    "en": "Preprint 2025"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/futurehouse/ether0",
+   "title": {
+    "zh": "权重仓库",
+    "en": "Weights repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.futurehouse.org/news/ether0-a-scientific-reasoning-model-for-chemistry",
+   "title": {
+    "zh": "开发方发布贴",
+    "en": "Developer release post"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://github.com/Future-House/ether0/commits/main.atom",
+   "title": {
+    "zh": "仓库提交记录",
+    "en": "Repository commit feed"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2025-10-26（仓库维护提交）",
+   "now": "2025-12-02（预印本 v2 修订）",
+   "source_url": "https://arxiv.org/abs/2506.17238",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "release_milestones.official_announcement",
+  "open_status.code_license"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": "futurehouse",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-ether0/",
+  "en": "/bio/benchmark/models/ether0/"
+ },
+ "names_full_null_reason": {
+  "zh": "模型以小写代号命名，无展开全名",
+  "en": "The model carries a lowercase code name with no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": null,
+ "status_head": null
+}

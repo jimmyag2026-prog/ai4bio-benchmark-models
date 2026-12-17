@@ -1,0 +1,599 @@
+{
+ "id": "bench-55-pdbbind-cleansplit",
+ "kind": "benchmark",
+ "nn": "55",
+ "short_slug": "pdbbind-cleansplit",
+ "names": {
+  "display": {
+   "zh": "PDBbind-CleanSplit / LP-PDBBind",
+   "en": "PDBbind-CleanSplit / LP-PDBBind"
+  },
+  "full": {
+   "zh": "两套为消除训练-测试泄漏而重做的蛋白-配体亲和力数据切分",
+   "en": "Two re-splits of a protein-ligand affinity database built to remove train-test leakage"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "PDBbind CleanSplit",
+   "PDBbind-CleanSplit",
+   "LP-PDBBind",
+   "Leak Proof PDBBind"
+  ],
+  "ambiguous_aliases": [
+   "PDBbind",
+   "CleanSplit",
+   "LP"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "LP-PDBBind (leave-cluster-out re-split)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2023-08-18",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "arXiv 2308.09639 v1",
+      "en": "arXiv 2308.09639 v1"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2308.09639",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "PDBbind CleanSplit (structure-similarity filtered split)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-12-02",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "数据切分与图数据集首次公开存档",
+      "en": "First public archive of the split and precomputed datasets"
+     },
+     "event_kind": "data-release",
+     "timestamp_utc": null,
+     "source_url": "https://zenodo.org/records/14260171",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "两套都重切同一个亲和力数据库，但去泄漏规则不同，分数不可互换。",
+   "en": "Both re-split the same affinity database, but their leakage rules differ, so scores cannot be swapped."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "structure"
+ ],
+ "inclusion": "added-2026-11",
+ "type": "B",
+ "type_note": {
+  "zh": "数据切分而非新数据：改的是样本划分，不是标签",
+  "en": "Splits rather than new data: they change the partition, not the labels"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "标签仍是公开库里的混合实验亲和力",
+   "en": "Labels are still the mixed experimental affinities of the public database"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "ETH Zurich",
+   "University of California, Berkeley"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "把高度相似的训练样本剔掉以后，亲和力模型还剩多少准确度",
+  "en": "How much affinity-prediction accuracy survives once highly similar training samples are removed"
+ },
+ "first_release": {
+  "date": "2023-08-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "去泄漏切分的首篇预印本 arXiv 2308.09639 v1",
+   "en": "First preprint of a leakage-controlled split, arXiv 2308.09639 v1"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2308.09639",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2023-08-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 2308.09639 v1（去泄漏切分）",
+    "en": "arXiv 2308.09639 v1, the leakage-controlled split"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2308.09639",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-10-21",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "另一套切分的期刊论文在线",
+    "en": "Journal paper of the other split published online"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s42256-025-01124-5",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2025-07-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "该切分配套模型仓库的首个标签版本",
+    "en": "First tagged release of the repository shipping that split"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/camlab-ethz/GEMS/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-01-27",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "期刊对该切分论文发布的附录更正",
+   "en": "Journal addendum to the paper introducing that split"
+  },
+  "event_kind": "author-correction",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s42256-025-01174-9",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "其中一套切分的期刊论文增补附录；另一套的期刊版本同月上线，两套切分本身未变。",
+   "en": "One split's journal paper received an addendum and the other's journal version appeared the same month; neither split itself changed."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "两方都未公告新版切分或新一轮评测。",
+  "en": "Neither group has announced a new split version or evaluation round."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "切分已稳定，更新多为论文版本与附录，采用者仍少",
+  "en": "The splits are stable, updates are mostly paper versions and addenda, and adopters remain few"
+ },
+ "scale": {
+  "summary": {
+   "zh": "一套按结构相似度联合过滤，一套按聚类留出分三档；训练规模万条量级。",
+   "en": "One filters jointly on structural similarity, the other holds out clusters in three tiers; training sets are on the order of ten thousand complexes."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "按聚类留出切分训练的复合物数（某 1D 模型口径）",
+     "en": "Training complexes in the leave-cluster-out split, as used by one 1D model"
+    },
+    "value": "11,513",
+    "unit": null,
+    "version": "LP-PDBBind"
+   },
+   {
+    "label": {
+     "zh": "无泄漏留出档数",
+     "en": "No-leak hold-out tiers"
+    },
+    "value": "3",
+    "unit": null,
+    "version": "LP-PDBBind"
+   },
+   {
+    "label": {
+     "zh": "联合过滤用到的相似度口径（配体指纹、蛋白结构比对、口袋对齐后配体 RMSD）",
+     "en": "Similarity measures combined in the filter: ligand fingerprint, protein structure alignment and pocket-aligned ligand RMSD"
+    },
+    "value": "3",
+    "unit": null,
+    "version": "PDBbind CleanSplit"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不做新实验；复用公开库里已有的亲和力测定值。",
+  "en": "No new experiments; it reuses affinity measurements already in the public database."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "在剔除与测试集高度相似的训练样本后，用结构预测蛋白-配体结合强度。",
+   "en": "Predict protein-ligand binding strength from structure after training samples highly similar to the test set are removed."
+  },
+  "truth": {
+   "zh": "公开库中的混合实验亲和力，来源与测定条件不统一。",
+   "en": "Mixed experimental affinities from the public database, with inconsistent sources and assay conditions."
+  },
+  "metric_primary": {
+   "zh": "测试集上的 Pearson 相关系数",
+   "en": "Pearson correlation on the test split"
+  },
+  "metric_secondary": [
+   {
+    "zh": "均方根误差 RMSE",
+    "en": "Root-mean-square error"
+   },
+   {
+    "zh": "新靶标外推切分上的平均相关",
+    "en": "Mean correlation on new-target extrapolation splits"
+   }
+  ],
+  "version_traps": {
+   "zh": "两套对无泄漏的定义不同（结构相似度过滤与聚类留出），分数不可互换；不少模型既没按这两套训练也没报分，并表就是混口径。",
+   "en": "The two define leak-free differently, by similarity filtering versus cluster hold-out, so their scores cannot be swapped; many models neither train nor report on either, so tabling them together mixes protocols."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "Pearson 相关系数（测试集随切分而异）",
+   "en": "Pearson correlation, on test sets that differ by split"
+  },
+  "eval_set": "Mixed: CASF-2016 under CleanSplit training vs new-target OOD splits vs LP-PDBBind no-leak tiers",
+  "snapshot_date": {
+   "date": "2025-12-05",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/html/2512.05386v1",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "GEMS",
+    "model_id": null,
+    "site_model": false,
+    "score": "Pearson 0.815; RMSE 1.274",
+    "score_unit": null,
+    "metric": {
+     "zh": "标准核心集上的 Pearson 与 RMSE",
+     "en": "Pearson and RMSE on the standard core set"
+    },
+    "eval_set": "CASF-2016, trained on PDBbind CleanSplit",
+    "source_type": "third",
+    "date": {
+     "date": "2025-12-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2512.05386v1",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2512.05386v1",
+    "note": {
+     "zh": "非本站模型；由第三方评测论文重跑，同表另一方法 0.807/1.280",
+     "en": "Not a site model; rerun in a third-party evaluation where another method reaches 0.807/1.280"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "GEMS",
+    "model_id": null,
+    "site_model": false,
+    "score": "Pearson 0.470",
+    "score_unit": null,
+    "metric": {
+     "zh": "新靶标外推切分上的平均 Pearson",
+     "en": "Mean Pearson on a new-target extrapolation split"
+    },
+    "eval_set": "New-target OOD split built by a third party",
+    "source_type": "third",
+    "date": {
+     "date": "2025-12-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2512.05386v1",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2512.05386v1",
+    "note": {
+     "zh": "同一模型换到未见靶标后从 0.815 掉到 0.470，是本条最该看的数字",
+     "en": "The same model falls from 0.815 to 0.470 on unseen targets, which is the number to read here"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "HonestAffinity (Pocket-NoESM variant)",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "三档严格无泄漏留出上的平均 Pearson",
+     "en": "Mean Pearson across the three strict no-leak tiers"
+    },
+    "eval_set": "LP-PDBBind no-leak tiers 1-3",
+    "source_type": "self",
+    "date": {
+     "date": "2026-06-02",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2606.03422",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2606.03422",
+    "note": {
+     "zh": "非本站模型；原文只给定性结论：去掉蛋白语言模型输入的变体在三档上全部最好",
+     "en": "Not a site model; the paper reports only the qualitative result that the variant without the protein language model wins on all three tiers"
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "原文摘要未给数值，不作为排名数字显示。",
+     "en": "The abstract gives no value, so no ranking number is shown."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "两套切分口径不同，同一表里的数字不是同一条件，不给头条数字。",
+   "en": "The two splits define leakage differently, so numbers in one table are not one condition and no headline is given."
+  },
+  "caveat": {
+   "zh": "两套切分的无泄漏定义不同，测试集也不同；本站清单内没有按这两套报分的模型。",
+   "en": "The two splits define leak-free differently and use different test sets, and no model on this site's list reports on either."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-gems",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "同句称同条件下 Pafnucy 为 RMSE 1.484 / Pearson 0.746，GenScore 为 1.362 / 0.780；图 3 说明五折模型各自独立训练，正文未说明 0.803 对应单模型还是集成",
+    "en": "The same sentence gives Pafnucy 1.484 / 0.746 and GenScore 1.362 / 0.780 under the same condition; the Fig. 3 caption says five independently trained models and the text does not say whether 0.803 is one model or the ensemble"
+   },
+   "resolution": {
+    "zh": "PDBbind CleanSplit 由 GEMS 论文提出，开发方自报即在该切分上；第三方论文另行重训并给出外推切分结果",
+    "en": "PDBbind CleanSplit was introduced by the GEMS paper, so the developer report is on that split; a third-party paper retrained the model and added extrapolation splits"
+   }
+  },
+  {
+   "model_id": "model-honestaffinity",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2606.03422",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "基线由作者复现；论文称名次属描述性，多处间隔跨零",
+    "en": "Baselines were reproduced by the authors; the paper treats rankings as descriptive and several intervals cross zero"
+   },
+   "resolution": {
+    "zh": "只覆盖 LP-PDBBind，未用 PDBbind-CleanSplit；另有一篇第三方论文把它作为基线复跑",
+    "en": "Covers LP-PDBBind only, not PDBbind-CleanSplit; a third-party paper also re-ran it as a baseline"
+   }
+  }
+ ],
+ "non_pairings": [
+  {
+   "model_id": "model-boltz-2",
+   "note": {
+    "zh": "技术报告全文检索：两套切分均未出现，亲和力评测用的是别的基准，故不构成配对。",
+    "en": "A full-text search of its technical report finds neither split; its affinity evaluation uses other benchmarks, so there is no pairing."
+   },
+   "source_url": "http://jeremywohlwend.com/assets/boltz2.pdf"
+  }
+ ],
+ "n_models_reported": {
+  "counted": 2,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 2,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "取官方切分文件，用指定训练集重训模型，再在对应测试档上报 Pearson 与 RMSE，并与未去泄漏的标准核心集结果并列，显示落差。报告须写明用的是哪一套切分、哪一档测试集，以及模型选择是在哪套切分上做的——按未去泄漏的核心集挑出的架构先验，在严格无泄漏档上可能反而更差。可搭配 [[b:bench-06-casf|CASF]] 与 [[b:bench-46-fep|FEP 基准]]。",
+  "en": "Take the official split files, retrain on the prescribed training set, report Pearson and RMSE on the matching test tier, and show them next to the leaky standard core set so the drop is visible. State which split, which tier, and on which split model selection was done: architectural priors chosen on the leaky core set can be worse on the strict no-leak tiers. Pair with [[b:bench-06-casf|CASF]] and [[b:bench-46-fep|the FEP benchmarks]]."
+ },
+ "pairs_with": [
+  "bench-06-casf",
+  "bench-46-fep",
+  "bench-30-plinder",
+  "bench-12-dude"
+ ],
+ "caveats": [
+  {
+   "zh": "改的是切分不是标签：公开库里混合的测定值本身仍限制相关系数的上限。",
+   "en": "They change the split, not the labels: the database's mixed measurements still cap the attainable correlation."
+  },
+  {
+   "zh": "两套对无泄漏的定义不同，分数不可互换，也不能与标准核心集的分数并列。",
+   "en": "The two define leak-free differently, so their scores are not interchangeable and do not sit beside standard core-set numbers."
+  },
+  {
+   "zh": "同一架构先验在核心集上有利、在严格无泄漏档上有害，按核心集做的模型选择会被推翻。",
+   "en": "The same architectural prior helps on the core set and hurts on the strict no-leak tiers, overturning model choices made on the core set."
+  },
+  {
+   "zh": "过滤只在结构、序列与指纹层面，靶特异的构效先验仍可能经公共活性库进入训练。",
+   "en": "Filtering works on structure, sequence and fingerprints only; target-specific structure-activity priors can still enter training via public activity databases."
+  },
+  {
+   "zh": "采用者仍少：多数流行模型没按这两套训练或报分，横比容易混口径。",
+   "en": "Adoption is thin: most popular models neither train nor report on either split, so cross-comparisons mix protocols."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/s42256-025-01124-5",
+   "title": {
+    "zh": "提出其中一套切分的期刊论文",
+    "en": "Journal paper introducing one of the splits"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s42256-025-01174-9",
+   "title": {
+    "zh": "该论文的附录更正",
+    "en": "Addendum to that paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/camlab-ethz/GEMS",
+   "title": {
+    "zh": "该切分与配套模型的官方仓库",
+    "en": "Official repository of that split and its companion model"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.5281/zenodo.15482796",
+   "title": {
+    "zh": "切分与预计算数据集存档",
+    "en": "Archive of the split and precomputed datasets"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2308.09639",
+   "title": {
+    "zh": "另一套切分的预印本",
+    "en": "Preprint of the other split"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1021/acs.jpcb.5c08598",
+   "title": {
+    "zh": "该切分的期刊版本",
+    "en": "Journal version of that split"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/THGLab/LP-PDBBind",
+   "title": {
+    "zh": "该切分的官方仓库",
+    "en": "Official repository of that split"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2512.05386v1",
+   "title": {
+    "zh": "在两种切分口径上重跑多模型的第三方评测",
+    "en": "Third-party evaluation rerunning several models across these split protocols"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2606.03422",
+   "title": {
+    "zh": "只用聚类留出切分做先验消融的模型论文",
+    "en": "A model paper ablating priors on the cluster hold-out split only"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "ranking.entries[2]",
+  "scale.items[2]"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-55-pdbbind-cleansplit/",
+  "en": "/bio/benchmark/benchmarks/pdbbind-cleansplit/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

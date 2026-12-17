@@ -1,0 +1,422 @@
+{
+ "id": "model-uce",
+ "kind": "model",
+ "short_slug": "uce",
+ "names": {
+  "display": {
+   "zh": "UCE",
+   "en": "UCE"
+  },
+  "full": {
+   "zh": "通用细胞嵌入（Universal Cell Embeddings）",
+   "en": "Universal Cell Embeddings"
+  },
+  "aliases": [
+   "UCE",
+   "Universal Cell Embeddings",
+   "Universal Cell Embedding",
+   "UCE (Universal Cell Embeddings)"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "4 层与 33 层是同一方法的两个检查点，嵌入互不兼容，但共用论文与代码，不拆成独立模型",
+  "en": "The 4-layer and 33-layer checkpoints are one method with incompatible embeddings but a shared paper and codebase, so they are not split"
+ },
+ "domain": "single-cell",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "零样本单细胞基础模型，把不同物种与数据集的细胞映射到统一嵌入空间",
+  "en": "Zero-shot single-cell foundation model embedding cells from any species and dataset into one space"
+ },
+ "org": {
+  "names": [
+   "Stanford University (Department of Computer Science; Department of Biomedical Data Science; Department of Bioengineering)",
+   "Biohub (San Francisco)",
+   "Chan Zuckerberg Initiative"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "单细胞基础模型（零样本嵌入）",
+  "en": "Single-cell foundation model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Not stated on the Figshare record (licence field empty); the code repository is MIT",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT；权重在 Figshare 公开下载，该页未写许可",
+   "en": "Code is MIT; weights are openly downloadable from Figshare, whose page states no licence"
+  }
+ },
+ "first_release": {
+  "date": "2023-11-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1",
+   "en": "bioRxiv preprint v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1101/2023.11.28.568918",
+  "verification": "verified",
+  "note": {
+   "zh": "Crossref 与 Europe PMC 日期一致；仓库 2023-09 创建不作依据",
+   "en": "Crossref and Europe PMC agree; the 2023-09 repository creation is not used"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2023-09-27",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 仓库创建",
+    "en": "GitHub repository created"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2023-09-27T19:19:58Z",
+   "source_url": "https://github.com/snap-stanford/UCE",
+   "verification": "verified",
+   "note": {
+    "zh": "仅作线索，不计首发",
+    "en": "Context only, not counted as first release"
+   }
+  },
+  "paper_v1": {
+   "date": "2023-11-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2023.11.28.568918",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-07-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature 在线发表",
+    "en": "Nature online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41586-026-10689-z",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": {
+   "date": "2023-12-01",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Figshare 模型文件记录（当前版本日期）",
+    "en": "Figshare model-files record (current version date)"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://figshare.com/articles/dataset/Universal_Cell_Embedding_Model_Files/24320806",
+   "verification": "partial",
+   "note": {
+    "zh": "v5 的发布日期；更早版本日期未核",
+    "en": "Date of version 5; earlier versions not checked"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-07-08",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Nature 发表论文",
+   "en": "Nature publication"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s41586-026-10689-z",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "同行评审版论文发表；仓库无标签发布，最近功能性提交是 2024-11 加入标签迁移",
+   "en": "Peer-reviewed paper published; the repository has no tagged release and its last functional commit (2024-11) added label transfer"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-07 论文在 Nature 发表；代码 2026 年只改 README",
+  "en": "Paper published in Nature 2026-07; code changes in 2026 are README only"
+ },
+ "what_it_does": {
+  "zh": "在大规模单细胞转录组图谱上训练的 Transformer：以蛋白语言模型嵌入表示基因，把任一物种的单细胞表达谱零样本映射到统一的细胞嵌入空间，无需针对新数据集训练。论文给出 33 层、约 6.5 亿参数的模型，仓库另提供 4 层小模型。",
+  "en": "A Transformer trained on a large single-cell transcriptomic atlas: genes are represented by protein-language-model embeddings, so a cell from any species is mapped zero-shot into one embedding space without training on the new dataset. The paper model has 33 layers and about 650 million parameters; the repository also offers a 4-layer model."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "整合图谱约 3,600 万细胞、八个物种，主体来自 CELLxGENE Census 等公开数据",
+    "en": "Integrated atlas of about 36 million cells from eight species, mostly public CELLxGENE Census data"
+   },
+   "source_url": "https://doi.org/10.1038/s41586-026-10689-z"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "已读文本称分析数据集均可公开下载",
+    "en": "The text says all analysed datasets are publicly downloadable"
+   },
+   "source_url": "https://doi.org/10.1038/s41586-026-10689-z"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "已读文本未见自产实验数据",
+    "en": "No newly generated experimental data in the text read"
+   },
+   "source_url": "https://doi.org/10.1038/s41586-026-10689-z"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "已读文本中的案例分析均为计算分析",
+    "en": "Case studies in the text read are computational"
+   },
+   "source_url": "https://doi.org/10.1038/s41586-026-10689-z"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-09-scib",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "Open Problems batch integration v2.0.0, 6 CELLxGENE Census datasets, raw scIB metrics (e.g. Tabula Sapiens: ARI 0.4592, NMI 0.7594, graph connectivity 0.8911); foundation-models board v0.1.0 task score 0.4548 / 0.4614 / 0.431 / 0.4415 on 4 datasets (09b). Paper: scIB metrics on Tabula Sapiens v2, overall score 13.9% above Geneformer (09a)",
+   "source_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单为组织方结果文件；论文自报的绝对分数在补充表 1，本次未打开",
+    "en": "Board values come from the organizer result files; the paper's absolute scores are in Supplementary Table 1, which was not opened"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "未见物种的零样本注释",
+    "en": "Zero-shot annotation of unseen species"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "对绿猴、裸鼹鼠等训练中未出现的物种做细胞类型对齐；本次未摘数值",
+    "en": "Cell-type alignment for species absent from training such as green monkey; figures not extracted"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "Norn 细胞案例（小鼠肾）",
+    "en": "Norn-cell case study (mouse kidney)"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "在嵌入中识别 Norn 样细胞并推到肺病数据；计算分析",
+    "en": "Identifies Norn-like cells in the embedding and extends to lung disease data; computational"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在 Tabula Sapiens v2 上，总分比次优的 Geneformer 高 13.9%，生物保留分高 16.2%，批次校正分高 10.1%。",
+  "en": "Developers report: on Tabula Sapiens v2 its overall score is 13.9% above the next-best Geneformer, biological conservation 16.2% and batch correction 10.1% higher."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "Open Problems 批次整合榜 v2.0.0 在 6 个数据集上给出其 scIB 指标；基础模型榜 v0.1.0 另给 4 个数据集的任务分。",
+  "en": "The Open Problems batch-integration board v2.0.0 lists its scIB metrics on 6 datasets; the foundation-models board v0.1.0 adds task scores on 4."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "斯坦福大学计算机科学系、生物医学数据科学系与生物工程系的学术团队，合作方含旧金山 Biohub 与陈-扎克伯格倡议；整合图谱依托 Tabula Sapiens 联盟。",
+   "en": "An academic team across the Departments of Computer Science, Biomedical Data Science and Bioengineering at Stanford University, with Biohub (San Francisco) and the Chan Zuckerberg Initiative; the atlas builds on the Tabula Sapiens Consortium."
+  },
+  "funding": {
+   "zh": "论文致谢陈-扎克伯格倡议、DARPA、美国国家科学基金会、斯坦福数据科学倡议，以及多家企业赞助（含 Genentech、GSK）。",
+   "en": "The paper acknowledges the Chan Zuckerberg Initiative, DARPA, the US National Science Foundation, the Stanford Data Science Initiative and several company sponsors including Genentech and GSK."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "配套复现仓库 uce_reproduce、预处理数据集与 Hugging Face 上的社区镜像；Open Problems 榜单已收录。",
+   "en": "Comes with the uce_reproduce repository, processed datasets and community mirrors on Hugging Face; it is on the Open Problems boards."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-scgpt-geneformer",
+   "model-scimilarity",
+   "model-transcriptformer"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "Open Problems 的数字是榜单在 CELLxGENE 数据集上的原始指标，不同于论文在 Tabula Sapiens v2 上的口径，不能互比。",
+   "en": "Open Problems numbers are raw board metrics on CELLxGENE datasets and use a different setting from the paper's Tabula Sapiens v2, so they are not comparable."
+  },
+  {
+   "zh": "基础模型榜的任务分与批次整合榜的原始指标是两套量，不要混读。",
+   "en": "The foundation-models board task score and the batch-integration raw metrics are different quantities; do not mix them."
+  },
+  {
+   "zh": "论文称无需训练即可嵌入新数据，但与基线现场拟合的设定并不对等。",
+   "en": "The paper stresses embedding without training, which is not an equal setting to baselines fitted on the target data."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "榜单结果运行于 2025-01，页面标注的发布为 2.1.0-rc3 预发布；总分未自行计算。",
+   "en": "Board results were run in 2025-01 and the page shows pre-release 2.1.0-rc3; no overall score was computed here."
+  },
+  {
+   "zh": "论文的绝对 scIB 分数在补充表 1，本次未打开，只引正文的相对提升。",
+   "en": "The paper's absolute scIB scores are in Supplementary Table 1, which was not opened; only the text's relative gains are cited."
+  },
+  {
+   "zh": "Figshare 模型页未写权重许可；4 层模型的参数量未找到。",
+   "en": "The Figshare page states no weights licence; the 4-layer model's parameter count was not found."
+  },
+  {
+   "zh": "首发取预印本 v1；仓库 2023-09 创建更早，只作线索。",
+   "en": "First release is preprint v1; the repository was created earlier in 2023-09 and is context only."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://github.com/snap-stanford/UCE",
+   "title": {
+    "zh": "官方仓库（README、MIT 许可）",
+    "en": "Official repository (README, MIT licence)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41586-026-10689-z",
+   "title": {
+    "zh": "Nature 论文（开放获取）",
+    "en": "Nature paper (open access)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2023.11.28.568918",
+   "title": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://figshare.com/articles/dataset/Universal_Cell_Embedding_Model_Files/24320806",
+   "title": {
+    "zh": "Figshare 模型文件（权重、词元、蛋白嵌入）",
+    "en": "Figshare model files (weights, tokens, protein embeddings)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+   "title": {
+    "zh": "Open Problems 批次整合 v2.0.0 结果文件",
+    "en": "Open Problems batch-integration v2.0.0 results file"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://github.com/openproblems-bio/results/blob/main/foundation_models/v0.1.0/results.json",
+   "title": {
+    "zh": "Open Problems 基础模型榜 v0.1.0 结果文件",
+    "en": "Open Problems foundation-models v0.1.0 results file"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://openproblems.bio/benchmarks/batch_integration",
+   "title": {
+    "zh": "Open Problems 批次整合榜页面",
+    "en": "Open Problems batch-integration board page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://github.com/yhr91/uce_reproduce",
+   "title": {
+    "zh": "论文复现仓库",
+    "en": "Paper reproduction repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://helical.readthedocs.io/en/latest/model_cards/uce/",
+   "title": {
+    "zh": "Helical 开源库中的 UCE 模型卡（第三方）",
+    "en": "UCE model card in the Helical open-source library (third party)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "benchmarks_reported[0] (paper absolute scIB scores in Supplementary Table 1 not opened; no overall score computed)",
+  "open_status.weights_license (not stated)",
+  "release_milestones.weights_release (version 5 date only)",
+  "parameter count of the 4-layer model",
+  "other_evaluations (figures not extracted)",
+  "org.names (Biohub and Chan Zuckerberg Initiative affiliations not confirmed against the journal article)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-uce/",
+  "en": "/bio/benchmark/models/uce/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

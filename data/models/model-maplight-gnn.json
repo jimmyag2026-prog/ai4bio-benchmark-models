@@ -1,0 +1,371 @@
+{
+ "id": "model-maplight-gnn",
+ "kind": "model",
+ "short_slug": "maplight-gnn",
+ "names": {
+  "display": {
+   "zh": "MapLight+GNN",
+   "en": "MapLight+GNN"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "名称取自开发公司 MapLight，+GNN 表示加入图神经网络指纹，无展开",
+   "en": "Named after the developer MapLight; +GNN marks the added graph-neural-network fingerprint; no expansion"
+  },
+  "aliases": [
+   "MapLight+GNN",
+   "MapLight + GNN",
+   "MapLight-GNN"
+  ],
+  "ambiguous_aliases": [
+   "MapLight"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "MapLight (CatBoost on ECFP, Avalon, ErG fingerprints and 200 descriptors)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2023-09-29",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "arXiv 预印本 v1",
+      "en": "arXiv preprint v1"
+     },
+     "event_kind": "preprint-posted",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2310.00174",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "MapLight+GNN (adds a GIN supervised-masking fingerprint)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2023-09-29",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "arXiv 预印本 v1",
+      "en": "arXiv preprint v1"
+     },
+     "event_kind": "preprint-posted",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2310.00174",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "本条以加入 GIN 指纹的 MapLight+GNN 为主；不含 GNN 的 MapLight 是同仓库的另一份提交",
+   "en": "Centres on MapLight+GNN with the GIN fingerprint; plain MapLight without GNN is another submission in the same repository"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "CatBoost 叠加多种指纹、描述符与 GIN 指纹的 ADMET 性质预测方法",
+  "en": "ADMET property predictor: CatBoost on combined fingerprints, descriptors and a GIN fingerprint"
+ },
+ "org": {
+  "names": [
+   "MapLight Therapeutics"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "pharma",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "指纹+描述符梯度提升",
+  "en": "Gradient boosting on fingerprints"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "论文与仓库均标 MIT；未发布预训练权重，GIN 指纹取自他人预训练的 molfeat 模型",
+   "en": "MIT per paper and repository; no pretrained weights released; the GIN fingerprint comes from another party's pretrained molfeat model"
+  }
+ },
+ "first_release": {
+  "date": "2023-09-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 预印本 v1",
+   "en": "arXiv preprint v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2310.00174",
+  "verification": "verified",
+  "note": {
+   "zh": "GitHub 首次提交同日",
+   "en": "The first GitHub commit is the same day"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2023-09-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1",
+    "en": "arXiv preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2310.00174",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2023-09-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 预印本 v1（唯一版本）",
+   "en": "arXiv preprint v1 (only version)"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2310.00174",
+  "verification": "verified",
+  "description": {
+   "zh": "仓库只有两次提交，最后一次 2023-11-06 仅改 README；无标签发布，未见后继",
+   "en": "The repository has two commits, the last on 2023-11-06 editing only the README; no tagged release and no successor found"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "2023-11 后无提交；TDC 榜单条目仍在线",
+  "en": "No commits since 2023-11; the TDC board entry is still online"
+ },
+ "what_it_does": {
+  "zh": "单个 CatBoost 模型，输入为 ECFP 计数（1024）、Avalon 计数（1024）、ErG（315）、200 个 RDKit 分子性质，外加 GIN 监督掩码指纹（300），共 2863 维；只调整随机强度一个超参，同一设置用于 TDC 全部 22 个 ADMET 任务。",
+  "en": "One CatBoost model on ECFP counts (1024), Avalon counts (1024), ErG (315), 200 RDKit molecular properties and a GIN supervised-masking fingerprint (300), 2863 dimensions in all; only the random-strength hyperparameter is changed, and the same setup is used on all 22 TDC ADMET tasks."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "TDC ADMET 各数据集的公开训练集；GIN 指纹用他人预训练模型",
+    "en": "Public TDC ADMET training sets; the GIN fingerprint uses another party's pretrained model"
+   },
+   "source_url": "https://arxiv.org/abs/2310.00174"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "方法选择曾参考内部 GPCR 抑制剂数据，提交模型只用 TDC 数据",
+    "en": "In-house GPCR inhibitor data informed method choice, but the submitted model uses only TDC data"
+   },
+   "source_url": "https://arxiv.org/abs/2310.00174"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2310.00174"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2310.00174"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-04-tdc",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "TDC ADMET Benchmark Group (22 datasets, scaffold split); board pages opened: Caco2_Wang MAE 0.287 ± 0.005 and HIA_Hou AUROC 0.989 ± 0.001 (04a)",
+   "source_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "只打开了 22 个数据集页中的 2 个；页面不显示快照日期，条目由提交方自行提交",
+    "en": "Only 2 of the 22 dataset pages were opened; pages show no snapshot date and entries are self-submitted"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "内部 GPCR 抑制剂时间切分验证",
+    "en": "Time-split check on in-house GPCR inhibitors"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "论文称在公司内部效价数据的时间切分测试集上泛化良好，数据未公开",
+    "en": "The paper reports good generalisation on a time-split test set of in-house potency data, which is not public"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：同一模型在 TDC 22 个 ADMET 基准中 11 个第一、19 个前三（论文撰写时的榜单）。",
+  "en": "Developers report: one model reached first place on 11 and top three on 19 of the 22 TDC ADMET benchmarks (leaderboards at writing time)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "TDC 榜单页现仍列出该条目（Caco2_Wang MAE 0.287，HIA_Hou AUROC 0.989），榜单已有后来加入的方法。",
+  "en": "The TDC pages still list the entry (Caco2_Wang MAE 0.287, HIA_Hou AUROC 0.989); later methods have since been added."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "MapLight Therapeutics 是总部在加州雷德伍德城的临床阶段中枢神经系统药物公司（SEC 登记为特拉华州公司），2025-10-27 在纳斯达克上市（MPLT）；成立年份未核实。",
+   "en": "MapLight Therapeutics is a clinical-stage CNS drug company based in Redwood City, California (an SEC-registered Delaware company), listed on Nasdaq (MPLT) since 2025-10-27; founding year unverified."
+  },
+  "funding": {
+   "zh": "2023-11 C 轮 2.25 亿美元，2025-07 D 轮 3.725 亿美元；2025-10 IPO 1475 万股、每股 17 美元、约 2.589 亿美元；公司官网另载 2026-08-13 的 1.5 亿美元私募。",
+   "en": "$225M Series C (2023-11) and $372.5M Series D (2025-07); IPO of 14.75M shares at $17 (about $258.9M) in 2025-10; the company site also lists a $150M private placement on 2026-08-13."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "官网称发现平台结合光遗传学、STARmap 与转录组学；本方法源于其内部 GPCR 项目的效价预测需求。",
+   "en": "The site describes a discovery platform combining optogenetics, STARmap and transcriptomics; this method arose from predicting potency in an in-house GPCR programme."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "论文中的 11/22 与 19/22 是 2023 年的榜单快照，现榜单已变，不能当作当前名次。",
+   "en": "The 11/22 and 19/22 counts are a 2023 leaderboard snapshot; the boards have changed and they are not current standings."
+  },
+  {
+   "zh": "本条指加 GIN 指纹的 MapLight+GNN；不含 GNN 的 MapLight 在 TDC 上是另一个条目。",
+   "en": "This record is MapLight+GNN with the GIN fingerprint; plain MapLight is a separate TDC entry."
+  },
+  {
+   "zh": "只核对了 Caco2_Wang 与 HIA_Hou 两个数据集页。",
+   "en": "Only the Caco2_Wang and HIA_Hou dataset pages were checked."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "TDC 榜单页不显示快照日期，其余 20 个数据集页未逐一打开。",
+   "en": "TDC pages show no snapshot date and the other 20 dataset pages were not opened."
+  },
+  {
+   "zh": "线上线索写的仓库 MapLight-GNN 并不存在，实际代码在 MapLight-TDC，同时含两种提交。",
+   "en": "The hinted repository MapLight-GNN does not exist; the code is in MapLight-TDC, which holds both submissions."
+  },
+  {
+   "zh": "公司成立年份未在一手页面核实；融资数字取自 Cooley 报道与公司官网标题。",
+   "en": "The founding year is unverified; funding figures come from a Cooley report and a headline on the company site."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2310.00174",
+   "title": {
+    "zh": "预印本 v1（arXiv）",
+    "en": "Preprint v1 (arXiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/maplightrx/MapLight-TDC",
+   "title": {
+    "zh": "官方仓库（MapLight-TDC，含 LICENSE）",
+    "en": "Official repository (MapLight-TDC, with LICENSE)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+   "title": {
+    "zh": "TDC Caco2_Wang 榜单页",
+    "en": "TDC Caco2_Wang leaderboard page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://tdcommons.ai/benchmark/admet_group/02hia/",
+   "title": {
+    "zh": "TDC HIA_Hou 榜单页",
+    "en": "TDC HIA_Hou leaderboard page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://www.cooley.com/news/coverage/2025/2025-10-27-maplight-therapeutics-announces-$258-9-million-ipo-and-concurrent-private-placement",
+   "title": {
+    "zh": "Cooley：MapLight IPO 报道",
+    "en": "Cooley coverage of the MapLight IPO"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://www.maplightrx.com/",
+   "title": {
+    "zh": "公司官网",
+    "en": "Company website"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22ML-007C-MA%22&forms=S-1",
+   "title": {
+    "zh": "SEC 全文检索（注册人信息）",
+    "en": "SEC full-text search (registrant record)"
+   },
+   "kind": "archive",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "background.org_profile (founding year)",
+  "benchmarks_reported[0] (20 of 22 dataset pages unopened)",
+  "release_milestones.journal_online"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-maplight-gnn/",
+  "en": "/bio/benchmark/models/maplight-gnn/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

@@ -1,0 +1,447 @@
+{
+ "id": "model-vfold",
+ "kind": "model",
+ "short_slug": "vfold",
+ "names": {
+  "display": {
+   "zh": "Vfold (Vfold-Pipeline)",
+   "en": "Vfold (Vfold-Pipeline)"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文与官网只用 Vfold 与 Vfold-Pipeline 两个名称，未给展开",
+   "en": "The papers and website use only the names Vfold and Vfold-Pipeline, with no expansion"
+  },
+  "aliases": [
+   "Vfold",
+   "Vfold-Pipeline",
+   "Vfold Pipeline",
+   "TS_481"
+  ],
+  "ambiguous_aliases": [
+   "Vfold2D",
+   "Vfold3D",
+   "VfoldLA",
+   "VfoldMCPX",
+   "IsRNA"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "Vfold-Pipeline (web server)",
+    "id_or_null": "model-vfold",
+    "first_release": {
+     "date": "2022-06-27",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Bioinformatics 在线发表（Vfold-Pipeline 网络服务器论文）",
+      "en": "Bioinformatics online (Vfold-Pipeline web-server paper)"
+     },
+     "event_kind": "journal-publication",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1093/bioinformatics/btac426",
+     "verification": "verified",
+     "note": {
+      "zh": "Crossref 在线日；Europe PMC 记 2022-08 刊期；未检出预印本",
+      "en": "Crossref online date; Europe PMC gives the 2022-08 issue; no preprint found"
+     }
+    }
+   },
+   {
+    "name": "Vfold group in CASP16 (hybrid workflow with AlphaFold3 and manual selection)",
+    "id_or_null": "model-vfold",
+    "first_release": {
+     "date": "2025-06-09",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Proteins 在线发表（CASP16 方法论文）",
+      "en": "Proteins online (CASP16 method paper)"
+     },
+     "event_kind": "journal-publication",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1002/prot.26856",
+     "verification": "verified",
+     "note": {
+      "zh": "Europe PMC 首次发表日；PMC 作者稿 2025-12-09",
+      "en": "Europe PMC first publication date; PMC author manuscript 2025-12-09"
+     }
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "Vfold-Pipeline 串联 Vfold2D、Vfold3D、VfoldLA；CASP16 的 Vfold 组另加 AlphaFold3 与人工选择，二者不是同一制品",
+   "en": "Vfold-Pipeline chains Vfold2D, Vfold3D and VfoldLA; the CASP16 Vfold group adds AlphaFold3 and manual selection, so the two are not the same artifact"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "structure",
+ "domains_secondary": [
+  "genomics-rna"
+ ],
+ "one_liner": {
+  "zh": "串联 Vfold2D、Vfold3D、VfoldLA 的 RNA 三维结构预测流程；CASP16 中混合 AlphaFold3",
+  "en": "RNA 3D structure prediction pipeline chaining Vfold2D, Vfold3D and VfoldLA, combined with AlphaFold3 in CASP16"
+ },
+ "org": {
+  "names": [
+   "University of Missouri (Department of Physics and Astronomy; Department of Biochemistry; Institute for Data Science and Informatics)",
+   "Great Bay University (School of Sciences)",
+   "Great Bay Institute for Advanced Study",
+   "Guangdong Provincial Key Laboratory of Mathematical and Neural Dynamical Systems",
+   "Zhejiang University (College of Life Sciences; Institute of Quantitative Biology; 2022 server paper)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "CN"
+ ],
+ "model_class": {
+  "zh": "RNA 结构预测流程（物理、模板与 AF3 混合）",
+  "en": "RNA structure pipeline (physics, templates, AF3)"
+ },
+ "open_status": {
+  "code": "unclear",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "2022 年论文给出的服务器地址现返回 404；官网把 Vfold Pipeline 列为服务器但链接为空；未检出源码仓库",
+   "en": "The server address in the 2022 paper now returns 404; the website lists Vfold Pipeline as a server with an empty link; no source repository was found"
+  }
+ },
+ "first_release": {
+  "date": "2022-06-27",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Bioinformatics 在线发表（Vfold-Pipeline 网络服务器论文）",
+   "en": "Bioinformatics online (Vfold-Pipeline web-server paper)"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1093/bioinformatics/btac426",
+  "verification": "verified",
+  "note": {
+   "zh": "Crossref 在线日；Europe PMC 记 2022-08 刊期；未检出预印本",
+   "en": "Crossref online date; Europe PMC gives the 2022-08 issue; no preprint found"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2022-06-27",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Bioinformatics 在线发表（Vfold-Pipeline 网络服务器论文）",
+    "en": "Bioinformatics online (Vfold-Pipeline web-server paper)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1093/bioinformatics/btac426",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 在线日；Europe PMC 记 2022-08 刊期；未检出预印本",
+    "en": "Crossref online date; Europe PMC gives the 2022-08 issue; no preprint found"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-06-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Proteins 在线发表（CASP16 方法论文）",
+   "en": "Proteins online (CASP16 method paper)"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1002/prot.26856",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "CASP16 方法论文发表；CASP17 官方 RNA 单体表（2026-12-13 取数）列有 Vfold 组，无新的服务器或软件版本",
+   "en": "CASP16 method paper published; the CASP17 official RNA monomer table (read 2026-12-13) lists the Vfold group; no new server or software version seen"
+  }
+ },
+ "status": "product-only",
+ "status_note": {
+  "zh": "论文给出的服务器现不可达，官网服务器链接为空，无源码",
+  "en": "The paper's server is unreachable, the website's server link is empty and there is no source code"
+ },
+ "what_it_does": {
+  "zh": "Vfold-Pipeline 先预测或接收二级结构，再用 Vfold3D 按模体模板库组装三维结构，模板缺失时由 VfoldLA 拆成螺旋与环再组装，可再接粗粒度动力学精修。CASP16 的 Vfold 组另运行大量 AlphaFold3、结合 RNAJP 与 QRNAS，并人工选模。",
+  "en": "Vfold-Pipeline predicts or accepts a secondary structure, assembles a 3D structure from a motif template library with Vfold3D, falls back to VfoldLA (helix and loop decomposition) when templates are missing, and can hand over to coarse-grained dynamics. The CASP16 Vfold group also ran many AlphaFold3 jobs, used RNAJP and QRNAS, and selected models by hand."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "模板库取自已知 RNA 三维结构；CASP16 流程另调用 AlphaFold3",
+    "en": "The template library comes from known RNA 3D structures; the CASP16 workflow also calls AlphaFold3"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354339/"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354339/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354339/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "评估均为计算预测对 CASP 实验结构",
+    "en": "Evaluations are computational predictions against CASP experimental structures"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354339/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "CASP16 RNA official combined z-score table (models designated 1, all target classes, 64 groups): group Vfold (code 481), 32 targets, sum z-score (>0.0) 26.4369, rank 1; on the best-scoring models, 32.0297, rank 1; ranking formula 0.3 Z(TM) + 0.3 Z(GDT_TS) + 0.4 Z(LDDT). CASP16 RNA multimer table (models designated 1, 32 groups): 11 targets, sum z-score (>-2.0) 8.0056, rank 1. CASP17 official RNA monomer table read on 2026-12-13 (Model 1, all groups): group Vfold (code 213), 17 targets, sum z-score (>-2.0) 16.346, rank 3, and sum z-score (>0.0) 17.243, rank 2. The RNA-Puzzles assessment of the 34 CASP16 RNA-only targets gives team TS_481 a score of 49 out of 170, ahead of the second team's 34",
+   "source_url": "https://predictioncenter.org/casp16/zscores_rna.cgi",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜上的 Vfold 是人工参与的 CASP16 组，含 AlphaFold3，不等于 Vfold-Pipeline 单独的成绩",
+    "en": "The Vfold on the board is the human-in-the-loop CASP16 group, which includes AlphaFold3, and is not the score of Vfold-Pipeline alone"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "CASP16 单靶结果（论文自报）",
+    "en": "CASP16 per-target results (self-reported)"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "R1263 的最佳模型 RMSD 0.64 Å、LDDT 0.98；R1242 为 14.38 Å 与 0.59；R1250 单体 53.61 Å",
+    "en": "Best model RMSD 0.64 Å and LDDT 0.98 on R1263; 14.38 Å and 0.59 on R1242; 53.61 Å for the R1250 monomer"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "CASP16 多聚体与 RNA-蛋白靶（论文自报）",
+    "en": "CASP16 multimer and RNA-protein targets (self-reported)"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "RNA-蛋白靶 RMSD 低于 15 Å、LDDT 高于 0.6；11 个多聚体预测中 10 个 RMSD 高于 30 Å",
+    "en": "RNA-protein targets had RMSD below 15 Å and LDDT above 0.6; 10 of 11 multimer predictions had RMSD above 30 Å"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：CASP16 的 RNA 单体按两种评估方式均排第 1，多聚体按 model 1 排第 1。",
+  "en": "Developers report ranking 1st in both evaluation schemes for CASP16 RNA monomers and 1st on model 1 for multimers."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "CASP16 官方 z 分页与 RNA-Puzzles 评估者论文均列其第 1；CASP16 总览称其为最佳组，用传统方法加深度学习。",
+  "en": "The CASP16 official z-score page and the RNA-Puzzles assessors' paper both place it first; the CASP16 overview calls it the best group, combining a traditional method with deep learning."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "美国密苏里大学物理与天文系、生物化学系与数据科学与信息研究所的研究组，2022 年服务器论文另署浙江大学，CASP16 论文另署东莞大湾大学等机构；官网为 Vfold 研究工具页。",
+   "en": "A research group in the Department of Physics and Astronomy, the Department of Biochemistry and the Institute for Data Science and Informatics at the University of Missouri; the 2022 server paper adds Zhejiang University and the CASP16 paper adds Great Bay University in Dongguan and others; the website is the Vfold research-tools page."
+  },
+  "funding": {
+   "zh": "CASP16 论文列 NIH R35-GM134919 与 U54-AI170660、NSF CHE-2154924；2022 年服务器论文列 NIH R35 GM134919。",
+   "en": "The CASP16 paper lists NIH R35-GM134919 and U54-AI170660 and NSF CHE-2154924; the 2022 server paper lists NIH R35 GM134919."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "同团队的工具另有 Vfold2D、VfoldMCPX、IsRNA、RLDOCK、SPRank、MgNet、MCTBI 等；官网各服务器链接目前为空。",
+   "en": "The same group's tools include Vfold2D, VfoldMCPX, IsRNA, RLDOCK, SPRank, MgNet and MCTBI; the server links on the website are currently empty."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-rna-structure-models",
+   "model-alphafold3"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "榜上的 Vfold 是 CASP16 的人工参与组（TS_481），不是自动服务器。",
+   "en": "The Vfold on the board is a human-in-the-loop CASP16 group (TS_481), not an automatic server."
+  },
+  {
+   "zh": "官方 z 分按 0.3 TM、0.3 GDT_TS、0.4 LDDT 的 z 分加权；26.4369 是只累加 z>0 的和，在 z>-2 那一列 Vfold 排第 9。",
+   "en": "The official z-score weights 0.3 TM, 0.3 GDT_TS and 0.4 LDDT; 26.4369 sums only z above 0, while in the z above -2 column Vfold ranks 9th."
+  },
+  {
+   "zh": "RNA-Puzzles 评估者用另一套名次积分（34 个靶，得 49 分对 34 分），与官方 z 分不能互换。",
+   "en": "The RNA-Puzzles assessors used a separate rank-points scheme over 34 targets (49 against 34), which is not interchangeable with the official z-score."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "首发取 2022 年服务器论文上线日；Vfold2D、Vfold3D 等组件的方法论文更早。",
+   "en": "First release is the online date of the 2022 server paper; method papers for components such as Vfold2D and Vfold3D are older."
+  },
+  {
+   "zh": "2022 年给出的服务器地址现返回 404，官网该服务器链接为空，未检出源码。",
+   "en": "The server address given in 2022 now returns 404, the website's link for it is empty and no source code was found."
+  },
+  {
+   "zh": "榜上成绩来自含 AlphaFold3 与手工选模的 CASP16 组，不是 Vfold-Pipeline 单独的成绩。",
+   "en": "The board result comes from the CASP16 group that includes AlphaFold3 and manual selection, not from Vfold-Pipeline alone."
+  },
+  {
+   "zh": "官方 z 分页无发布日期；CASP16 与 CASP17 的数字均取自 2026-12-13 打开的页面。",
+   "en": "The official z-score pages show no publication date; the CASP16 and CASP17 figures come from pages opened on 2026-12-13."
+  },
+  {
+   "zh": "输入写作 Vfold(Vfold-Pipeline)；CASP 原文与组名只写 Vfold。",
+   "en": "The input spelled it Vfold(Vfold-Pipeline); the CASP texts and group name use only Vfold."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9364377/",
+   "title": {
+    "zh": "Vfold-Pipeline 服务器论文（公共存档）",
+    "en": "Vfold-Pipeline server paper (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1093/bioinformatics/btac426",
+   "title": {
+    "zh": "Vfold-Pipeline 服务器论文（Bioinformatics，DOI）",
+    "en": "Vfold-Pipeline server paper (Bioinformatics, DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354339/",
+   "title": {
+    "zh": "Vfold 组的 CASP16 方法论文（作者稿）",
+    "en": "Vfold group's CASP16 method paper (author manuscript)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://predictioncenter.org/casp16/zscores_rna.cgi",
+   "title": {
+    "zh": "CASP16 RNA 官方 z 分页",
+    "en": "CASP16 RNA official z-score page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://predictioncenter.org/casp16/zscores_rna_multimer.cgi",
+   "title": {
+    "zh": "CASP16 RNA 多聚体官方 z 分页",
+    "en": "CASP16 RNA multimer official z-score page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://predictioncenter.org/casp17/zscores_rna.cgi",
+   "title": {
+    "zh": "CASP17 RNA 单体官方 z 分页",
+    "en": "CASP17 RNA monomer official z-score page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750035/",
+   "title": {
+    "zh": "CASP16 的 RNA-Puzzles 评估论文",
+    "en": "RNA-Puzzles assessments of CASP16 RNA-only targets"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12703882/",
+   "title": {
+    "zh": "CASP16 总览论文",
+    "en": "CASP16 overview paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://rna.physics.missouri.edu/",
+   "title": {
+    "zh": "Vfold 官网（研究工具页）",
+    "en": "Vfold website (research tools page)"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "org.names",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "机构补列 2022 年服务器论文署名的浙江大学。",
+    "en": "Zhejiang University, an affiliation on the 2022 server paper, was added to the organisations."
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9364377/",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "open_status (old server and download forms unreachable; no code statement in the papers)",
+  "training_data.a_public (template-library details not described in the papers read)",
+  "latest_update (the CASP17 table was read once; its formula line and finality were not checked)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-vfold/",
+  "en": "/bio/benchmark/models/vfold/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

@@ -1,0 +1,548 @@
+{
+ "id": "model-rfdiffusion-v1",
+ "kind": "model",
+ "short_slug": "rfdiffusion-v1",
+ "names": {
+  "display": {
+   "zh": "RFdiffusion (v1)",
+   "en": "RFdiffusion (v1)"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方只用 RFdiffusion，无展开全名",
+   "en": "Official materials use RFdiffusion only; no expanded name"
+  },
+  "aliases": [
+   "RFdiffusion",
+   "RFdiffusion v1",
+   "RFdiffusion(v1)"
+  ],
+  "ambiguous_aliases": [
+   "RFdiffusion2",
+   "RFdiffusion3",
+   "RFdiffusion All-Atom"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖第一代 RFdiffusion；[[m:model-rfdiffusion2-3|RFdiffusion2/3]] 另有记录，All-Atom 版属 RFAA 的配套设计模型",
+  "en": "Covers first-generation RFdiffusion only; [[m:model-rfdiffusion2-3|RFdiffusion2/3]] have their own record and the All-Atom variant is RFAA's companion design model"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "在结构预测网络上微调成的蛋白骨架扩散生成模型",
+  "en": "Diffusion model for protein backbones fine-tuned from a structure-prediction network"
+ },
+ "org": {
+  "names": [
+   "University of Washington Institute for Protein Design"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "蛋白骨架扩散生成",
+  "en": "Protein backbone diffusion"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "BSD (University of Washington licence text; covers the referenced weights)",
+  "code_license": "BSD (University of Washington licence text)",
+  "license_changed": null,
+  "note": {
+   "zh": "LICENSE 明文覆盖源码与 README 所列权重，README 称可用于非营利与营利用途；GitHub 未识别 SPDX",
+   "en": "The LICENSE states it covers the source and the weights named in the README, and the README says use is free for non-profit and for-profit work; GitHub shows no SPDX identifier"
+  }
+ },
+ "first_release": {
+  "date": "2022-12-10",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1 posted",
+   "en": "bioRxiv preprint v1 posted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.12.09.519842",
+  "verification": "verified",
+  "note": {
+   "zh": "代码与官方发布稿为 2023-03-30/31",
+   "en": "Code and the official note came on 2023-03-30/31"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2022-12-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1 posted",
+    "en": "bioRxiv preprint v1 posted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.12.09.519842",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2023-07-11",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature 在线发表",
+    "en": "Nature online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41586-023-06415-8",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2023-03-31",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 v1.0.0",
+    "en": "GitHub release v1.0.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/RosettaCommons/RFdiffusion/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2023-03-30",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "研究所官方稿「免费开源」",
+    "en": "Institute note: now free and open source"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://www.ipd.uw.edu/?p=8006",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2025-12-03",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "后继 RFdiffusion3 发布",
+   "en": "Successor RFdiffusion3 released"
+  },
+  "event_kind": "successor-model",
+  "timestamp_utc": null,
+  "source_url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available",
+  "verification": "verified",
+  "description": {
+   "zh": "官方称 RFdiffusion3 与前代不共享代码；v1 末次标签发布为 v1.1.0（2023-04-03），仓库 2026-04 仍有功能与教程提交",
+   "en": "The institute says RFdiffusion3 shares no code with its predecessors; v1's last tagged release is v1.1.0 (2023-04-03) and the repository still saw feature and tutorial commits in 2026-04"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "后继另立；v1 无新标签发布，仓库仍有提交",
+  "en": "A successor exists separately; v1 has no new tagged release but still gets commits"
+ },
+ "what_it_does": {
+  "zh": "把 RoseTTAFold 结构预测网络在蛋白结构去噪任务上微调，得到从噪声生成蛋白骨架的扩散模型，可做无条件生成、基序支架、对称组装与靶标结合体设计；序列需另行设计。",
+  "en": "Fine-tunes the RoseTTAFold structure-prediction network on protein-structure denoising to give a diffusion model that generates backbones from noise, used for unconditional generation, motif scaffolding, symmetric assemblies and target-binder design; sequences are designed separately."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "以从 PDB 采样并加噪的结构作为训练输入",
+    "en": "Noised structures sampled from the PDB serve as training inputs"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "已读正文未提私有数据",
+    "en": "The text read mentions no private data"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "对称组装、金属结合组装与五个靶标的结合体设计都做了实验验证",
+    "en": "Symmetric assemblies, metal-binding assemblies and binder designs for five targets were tested experimentally"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "五靶标结合体设计",
+    "en": "Binder design for five targets"
+   },
+   "modality": "protein binder",
+   "targets": 5,
+   "designs_tested": 475,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "每个靶标选 95 个设计 × 5 靶标（HA、IL-7Rα、PD-L1、InsR、TrkA）；成功指结合响应不低于阳性对照最大响应的 50%",
+    "en": "95 designs per target x 5 targets (HA, IL-7R-alpha, PD-L1, InsR, TrkA); success means binding at or above 50% of the positive control's maximal response"
+   },
+   "success_rate": "19% overall (as stated; numerator not given in the text read)",
+   "affinity_best": null,
+   "version": "Nature paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+   "date": {
+    "date": "2023-07-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "Nature 在线发表",
+     "en": "Nature online"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41586-023-06415-8",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": {
+    "zh": "总数 475 由每靶 95 个相乘得到；分子正文未给",
+    "en": "The 475 total is 95 per target multiplied out; the text read gives no numerator"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "对称寡聚体设计",
+    "en": "Symmetric oligomer designs"
+   },
+   "modality": "protein assembly",
+   "targets": null,
+   "designs_tested": 608,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "608 个设计中，SEC 寡聚态与设计一致者至少 87 个（95% 标准）、126 个（99% 标准）",
+    "en": "Of 608 designs, at least 87 had SEC oligomeric states consistent with the design at the 95% criterion and 126 at the 99% criterion"
+   },
+   "success_rate": "at least 87/608 (95% criterion); 126/608 (99% criterion)",
+   "affinity_best": null,
+   "version": "Nature paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+   "date": {
+    "date": "2023-07-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "Nature 在线发表",
+     "en": "Nature online"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41586-023-06415-8",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": {
+    "zh": "48 个二十面体设计中 1 个经负染电镜验证",
+    "en": "One of 48 icosahedral designs was validated by negative-stain electron microscopy"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "镍结合 C4 组装",
+    "en": "Ni2+-binding C4 assemblies"
+   },
+   "modality": "protein assembly",
+   "targets": null,
+   "designs_tested": 44,
+   "hits": 18,
+   "denominator_basis": {
+    "zh": "44 个设计表达并纯化；其中 36 个做 ITC，18 个结合 Ni2+",
+    "en": "44 designs expressed and purified; 36 tested by ITC, of which 18 bound Ni2+"
+   },
+   "success_rate": "18/44 bound Ni2+ (36 tested by ITC)",
+   "affinity_best": null,
+   "version": "Nature paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+   "date": {
+    "date": "2023-07-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "Nature 在线发表",
+     "en": "Nature online"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41586-023-06415-8",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": null
+  },
+  {
+   "campaign": {
+    "zh": "p53 基序支架设计",
+    "en": "p53 motif-scaffolding designs"
+   },
+   "modality": "protein binder",
+   "targets": 1,
+   "designs_tested": 96,
+   "hits": 55,
+   "denominator_basis": {
+    "zh": "生成 96 个设计，55 个在 10 μM 下有可检测结合",
+    "en": "96 designs generated, 55 showed detectable binding at 10 uM"
+   },
+   "success_rate": "55/96 (text) or 55/95 (figure legend)",
+   "affinity_best": null,
+   "version": "Nature paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+   "date": {
+    "date": "2023-07-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "Nature 在线发表",
+     "en": "Nature online"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41586-023-06415-8",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": {
+    "zh": "正文与图注分母冲突（96 与 95）",
+    "en": "Text and figure legend disagree on the denominator (96 versus 95)"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-50-motif-scaffolding",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "Original in-silico motif-scaffolding benchmark, 25 problems with 100 designs each (50a); Scaffold-Lab re-run, 24 conditional problems plus unconditional track (50b)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "原论文是 25 题，Scaffold-Lab 版是去掉一题后的 24 题；50b 为第三方统一复跑",
+    "en": "The original paper has 25 problems; Scaffold-Lab uses 24 after dropping one; 50b is a third-party unified re-run"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "单体与折叠条件设计",
+    "en": "Monomer and fold-conditioned designs"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "无条件单体设计与 TIM 桶折叠条件设计也做了小规模实验；论文内两处数字不一致",
+    "en": "Unconditional monomers and fold-conditioned TIM barrels were also tested at small scale; two figures inside the paper disagree"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：同一框架覆盖无条件生成、基序支架、对称组装与结合体设计，并通过数百个设计的实验验证。",
+  "en": "Developers report: one framework covers unconditional generation, motif scaffolding, symmetric assemblies and binder design, supported by experiments on hundreds of designs."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "Scaffold-Lab 等第三方在统一环境复跑过其基序支架成绩；BenchBB 页引用其已发表命中率。",
+  "en": "Third parties such as Scaffold-Lab re-ran its motif-scaffolding results in a unified setting, and the BenchBB page cites its published hit rates."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "华盛顿大学蛋白设计研究所的学术项目，论文合作者还来自哥伦比亚大学、麻省理工学院、法国国家科研中心、剑桥大学、哈佛大学、首尔国立大学等。",
+   "en": "An academic project of the University of Washington Institute for Protein Design, with co-authors from Columbia University, MIT, CNRS, the University of Cambridge, Harvard University, Seoul National University and others."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "已读部分未取到资助章节",
+   "en": "The funding section was not within the part read"
+  },
+  "products_partnerships": {
+   "zh": "代码由 Rosetta Commons 的仓库托管；作者通过 ColabFold 提供在线运行。",
+   "en": "Code is hosted in a Rosetta Commons repository, and an online way to run it was offered through ColabFold."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-rfdiffusion2-3",
+   "model-rfaa",
+   "model-rfantibody"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "原基准是 25 题，第三方复跑的是去掉一题的 24 题，两者不能混写。",
+   "en": "The original benchmark has 25 problems and the third-party re-run uses 24, so the two must not be mixed."
+  },
+  {
+   "zh": "结合体设计实验成功率定义为结合响应不低于阳性对照的一半，与其他团队的定义不一定相同。",
+   "en": "The binder success rate means at least half the positive control's response, which may differ from other groups' definitions."
+  },
+  {
+   "zh": "本记录只写第一代；RFdiffusion2 与 3 见各自记录。",
+   "en": "This record covers the first generation only; RFdiffusion2 and 3 have their own records."
+  },
+  {
+   "zh": "同研究所后续发布 RFdiffusion2 与 RFdiffusion3；官方称 RFdiffusion3 与本模型不共享代码。见 [[m:model-rfdiffusion2-3|RFdiffusion2/3]]。",
+   "en": "The same institute later released RFdiffusion2 and RFdiffusion3; it states that RFdiffusion3 shares no code with this model. See [[m:model-rfdiffusion2-3|RFdiffusion2 / RFdiffusion3]]."
+  },
+  {
+   "zh": "同研究所的 RFantibody 使用本模型针对抗体微调后的版本。见 [[m:model-rfantibody|RFantibody]]。",
+   "en": "The same institute's RFantibody uses a version of this model fine-tuned for antibodies. See [[m:model-rfantibody|RFantibody]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "BenchBB 配对依据只是该页的比较性引用，按仅作比较引用记录。",
+   "en": "The BenchBB pairing rests only on a comparison citation on that page and is recorded as comparison-only."
+  },
+  {
+   "zh": "论文内部有两处数字冲突（p53 分母、无条件单体数量），已按两种口径并列。",
+   "en": "The paper has two internal numeric conflicts (the p53 denominator and the unconditional monomer count), shown side by side."
+  },
+  {
+   "zh": "训练数据的 PDB 日期截点在已核对的正文中未给出。",
+   "en": "The PDB date cutoff for the training data is not given in the main text checked."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/s41586-023-06415-8",
+   "title": {
+    "zh": "Nature 论文（DOI）",
+    "en": "Nature paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+   "title": {
+    "zh": "论文全文（公共存档）",
+    "en": "Paper full text (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.12.09.519842",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/RosettaCommons/RFdiffusion",
+   "title": {
+    "zh": "官方仓库（含 LICENSE）",
+    "en": "Official repository (with LICENSE)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/RosettaCommons/RFdiffusion/releases",
+   "title": {
+    "zh": "官方仓库发布页",
+    "en": "Official repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.ipd.uw.edu/?p=8006",
+   "title": {
+    "zh": "研究所「免费开源」发布稿",
+    "en": "Institute note on free and open-source release"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available",
+   "title": {
+    "zh": "后继 RFdiffusion3 发布稿",
+    "en": "Successor RFdiffusion3 release note"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://adaptyvbio.substack.com/p/introducing-benchbb-and-the-community",
+   "title": {
+    "zh": "BenchBB 介绍页",
+    "en": "BenchBB introduction page"
+   },
+   "kind": "company-blog",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "training_data.b_private_licensed",
+  "benchmarks_reported[0]",
+  "wetlab_validation[0].hits"
+ ],
+ "as_of": "2026-12-08",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-rfdiffusion-v1/",
+  "en": "/bio/benchmark/models/rfdiffusion-v1/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1,
+   "cited-as-comparison-only": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

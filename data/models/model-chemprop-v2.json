@@ -1,0 +1,487 @@
+{
+ "id": "model-chemprop-v2",
+ "kind": "model",
+ "short_slug": "chemprop-v2",
+ "names": {
+  "display": {
+   "zh": "Chemprop v2",
+   "en": "Chemprop v2"
+  },
+  "full": null,
+  "aliases": [
+   "Chemprop v2",
+   "Chemprop-RDKit",
+   "Chemprop-MT"
+  ],
+  "ambiguous_aliases": [
+   "Chemprop"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "Chemprop v1 (2019 D-MPNN release)",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2019",
+     "precision": "year",
+     "year_hint": null,
+     "basis": {
+      "zh": "初版随有向消息传递网络论文发布",
+      "en": "First version released with the directed message-passing paper"
+     },
+     "event_kind": "code-release",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/1904.01561",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "Chemprop v2.x",
+    "id_or_null": "model-chemprop-v2",
+    "first_release": {
+     "date": "2024-04-23",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "GitHub v2.0.0 稳定版",
+      "en": "GitHub v2.0.0 stable release"
+     },
+     "event_kind": "code-release",
+     "timestamp_utc": null,
+     "source_url": "https://api.github.com/repos/chemprop/chemprop/releases/tags/v2.0.0",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "本记录只覆盖 v2.x 重写版；旧版的 benchmark 成绩不得算到 v2 头上",
+   "en": "This record covers the v2.x rewrite only; the older version's benchmark results must not be attributed to v2"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "开源分子性质预测库，基于有向消息传递网络，是最常见的深度学习基线",
+  "en": "Open-source molecular property prediction library on directed message passing, the most common deep-learning baseline"
+ },
+ "org": {
+  "names": [
+   "MIT (Department of Chemical Engineering)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "性质预测（图神经网络，有向消息传递）",
+  "en": "Property prediction (graph neural network, directed message passing)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "无通用预训练权重，用户用自己的数据训练；因此「Chemprop 的分数」取决于谁训练、用什么数据",
+   "en": "No general pretrained weights; users train on their own data, so any \"Chemprop score\" depends on who trained it and on what data"
+  }
+ },
+ "first_release": {
+  "date": "2024-04-23",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub v2.0.0 稳定版发布（软件首次公开发布）",
+   "en": "GitHub v2.0.0 stable release (first public software release)"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://api.github.com/repos/chemprop/chemprop/releases/tags/v2.0.0",
+  "verification": "partial",
+  "note": {
+   "zh": "站上把论文日期（预印本 2025-09-15、期刊 2025-12-26）当作发布；另有 2024-03-04 的公开预发布 v2.0.0-rc.1 未核实",
+   "en": "The site treated paper dates (preprint 2025-09-15, journal 2025-12-26) as the release; a public pre-release v2.0.0-rc.1 (2024-03-04) is unverified"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2024-04-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "v2.0.0 稳定版",
+    "en": "v2.0.0 stable release"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://api.github.com/repos/chemprop/chemprop/releases/tags/v2.0.0",
+   "verification": "partial",
+   "note": {
+    "zh": "更早的预发布与预印本证据未核实",
+    "en": "Earlier pre-release and preprint evidence unverified"
+   }
+  },
+  "paper_v1": {
+   "date": "2025-09-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "v2 论文预印本",
+    "en": "v2 paper preprint"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://www.cambridge.org/engage/coe/article-details/68bb5b5b23be8e43d65c5cc5",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-12-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊电子版上线",
+    "en": "Journal version online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1021/acs.jcim.5c02332",
+   "verification": "partial",
+   "note": null
+  },
+  "code_release": {
+   "date": "2024-04-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "v2.0.0 稳定版",
+    "en": "v2.0.0 stable release"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://api.github.com/repos/chemprop/chemprop/releases/tags/v2.0.0",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-08-04",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub v2.3.1 补丁发布",
+   "en": "GitHub v2.3.1 patch release"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://api.github.com/repos/chemprop/chemprop/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "v2.3.1 补丁；此前为 v2.3.0（2026-07-08）与 v2.2.x 系列",
+   "en": "v2.3.1 patch, preceded by v2.3.0 (2026-07-08) and the v2.2.x series"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有多次版本发布",
+  "en": "Several releases within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把分子当作图，用有向边上的消息传递得到分子向量，再接前馈网络做回归或分类；v2 为整体重写，提供 Python API 与多 GPU 训练，论文主张与上一代算法等价而更快、更省内存，不主张新精度记录。它不是预训练基础模型，而是「拿自己的数据训练」的工具，因此在各处多以基线出现：[[m:model-admet-ai|ADMET-AI]] 以其为底层，[[m:model-kermt|KERMT]] 用其多任务版作对照。相比 [[m:model-mole|MolE]]、[[m:model-minimol|MiniMol]]、[[m:model-uni-mol2|Uni-Mol2]] 这类预训练模型，它参数少、训练快、可在内部数据上直接重训。",
+  "en": "Treats a molecule as a graph, builds a molecular vector by message passing on directed edges and feeds a feed-forward head for regression or classification; v2 is a full rewrite with a Python API and multi-GPU training, and the paper claims algorithmic equivalence to the previous generation with higher speed and lower memory rather than new accuracy records. It is not a pretrained foundation model but a train-on-your-own-data tool, so it usually appears as a baseline: [[m:model-admet-ai|ADMET-AI]] builds on it and [[m:model-kermt|KERMT]] uses its multitask variant as a comparison. Next to pretrained models such as [[m:model-mole|MolE]], [[m:model-minimol|MiniMol]] and [[m:model-uni-mol2|Uni-Mol2]] it is small, fast to train and easy to retrain on in-house data."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "无固定训练集；以其为底层的 ADMET 版本用 [[b:bench-04-tdc|TDC]] 的 41 个 ADMET 数据集",
+    "en": "No fixed training set; the downstream ADMET build uses 41 ADMET datasets from [[b:bench-04-tdc|TDC]]"
+   },
+   "source_url": "https://github.com/chemprop/chemprop"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "库本身不带数据；用户可带内部数据训练（企业对照即这种用法）",
+    "en": "The library ships no data; users may train on in-house data, as corporate comparisons do"
+   },
+   "source_url": "https://github.com/chemprop/chemprop"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-03-moleculenet",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://arxiv.org/abs/1904.01561",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "该 benchmark 的成绩属 2019 年初版；v2 摘要只称数据集与切分沿用上一篇软件论文、与原版算法等价，未说明是否重跑，故不作为已报告；该条目 provenance 不全（缺 url 与日期），在排名行被扣下不显示",
+    "en": "Those results belong to the 2019 original; the v2 abstract only says datasets and splits follow the previous software paper and that the algorithm is equivalent, without stating a re-run, so it is not treated as reported. Provenance is incomplete (missing url and date) and the entry is withheld from the ranking row"
+   }
+  },
+  {
+   "benchmark_id": "bench-04-tdc",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+   "confidence": "low",
+   "second_hand": true,
+   "note": {
+    "zh": "榜上条目未标版本，且是经以其为底层的 ADMET 模型间接出现，模型本身不单独报分",
+    "en": "Board entries carry no version label and appear indirectly through the ADMET model built on it; the library itself reports no scores"
+   }
+  },
+  {
+   "benchmark_id": "bench-27-polaris",
+   "relation_type": "cited-as-comparison-only",
+   "source_type": "third",
+   "evidence_url": "https://chemrxiv.org/engage/chemrxiv/article-details/6841f19f",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "在组织方报告中作为匿名基线出现，无逐项数值",
+    "en": "Appears as an anonymous baseline in an organiser report with no per-item values"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "v2 论文自带任务（反应能垒、吸收波长、大规模量化属性集）",
+    "en": "Tasks in the v2 paper (reaction barriers, absorption wavelengths, a large quantum-property set)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "摘要只称速度与内存改善、精度与上一代一致，未给逐项数值",
+    "en": "The abstract claims speed and memory gains with accuracy unchanged from the previous generation, and gives no per-item values"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "下游应用（抗生素发现等）",
+    "en": "Downstream applications such as antibiotic discovery"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "多项研究以该库为模型组件，属应用而非对该库的评测",
+    "en": "Several studies use the library as a model component; applications rather than evaluations of the library"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：v2 与上一代算法等价，执行时间约缩短一半、内存约降到三分之一，并提供 Python API 与多 GPU 训练。",
+  "en": "Developers report: v2 is algorithmically equivalent to the previous generation while roughly halving runtime and cutting memory to about a third, with a Python API and multi-GPU training."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "第三方把它作为基线：一项竞赛组织方报告列为匿名基线，公开 ADMET 榜上也有以其为底层的条目，但两者都不是对 v2 的独立精度评测。",
+  "en": "Third parties use it as a baseline: a competition organiser report lists it as an anonymous baseline and a public ADMET board carries entries built on it, but neither is an independent accuracy evaluation of v2."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "麻省理工学院化学工程系两个课题组的学术开源项目，非公司；代码在 GitHub chemprop 组织下以 MIT 许可发布。初版随 2019 年方法论文发布，2023 年有软件包论文；v2 为重写版，论文 2025-12-26 在 J. Chem. Inf. Model. 66(1) 电子发表，15 位作者均署名 MIT 化学工程系。",
+   "en": "An academic open-source project of two research groups in MIT's Department of Chemical Engineering, not a company; the code is released under the MIT licence in the chemprop GitHub organisation. Version 1 shipped with a 2019 methods paper and a software paper followed in 2023; v2 is a rewrite, published online on 2025-12-26 in J. Chem. Inf. Model. 66(1), with all 15 authors affiliated with MIT Chemical Engineering."
+  },
+  "funding": {
+   "zh": "v2 论文资助方：Machine Learning for Pharmaceutical Discovery and Synthesis 产学联盟、美国国家科学基金会研究生奖学金（NSF GRFP）、美国能源部科学办公室、DARPA、MIT、MathWorks 与 Takeda。",
+   "en": "The v2 paper lists funding from the Machine Learning for Pharmaceutical Discovery and Synthesis Consortium, the NSF Graduate Research Fellowship Program, the US Department of Energy Office of Science, DARPA, MIT, MathWorks and Takeda."
+  },
+  "products_partnerships": {
+   "zh": "无商业主体；生态上有以其为底层的 ADMET 预测平台 [[m:model-admet-ai|ADMET-AI]]，有企业研究以其多任务版作对照，另有抗生素发现等应用研究。",
+   "en": "No commercial entity; the ecosystem includes the ADMET prediction platform [[m:model-admet-ai|ADMET-AI]] built on it, corporate research using its multitask variant as a comparison, and applications such as antibiotic discovery."
+  },
+  "related_models": [
+   "model-admet-ai",
+   "model-kermt",
+   "model-mole",
+   "model-minimol"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "论文主张是工程层面的「等价、更快、更易用」，不是新精度记录。",
+   "en": "The paper's claim is engineering - equivalent, faster, easier - not a new accuracy record."
+  },
+  {
+   "zh": "[[b:bench-03-moleculenet|MoleculeNet]] 的老数字属初版，不能算到 v2 头上。",
+   "en": "Old [[b:bench-03-moleculenet|MoleculeNet]] numbers belong to the first version and must not be attributed to v2."
+  },
+  {
+   "zh": "因为没有通用预训练权重，「Chemprop 的分数」取决于训练者与数据，跨论文比较必须看设置。",
+   "en": "With no general pretrained weights, a \"Chemprop score\" depends on who trained it and on what data, so cross-paper comparison requires reading the setup."
+  },
+  {
+   "zh": "三条配对按本轮口径都不计入：两条未证实、一条仅作比较引用，模型因此进入零配对名单。",
+   "en": "Under this round's rules none of the three pairings count - two unconfirmed, one comparison-only - so the model enters the zero-pairing list."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "本轮进入零配对名单（按新关系口径重算）。",
+   "en": "Enters the zero-pairing list this round, recomputed under the new relation rules."
+  },
+  {
+   "zh": "站上曾把论文日期当作首次发布，软件 v2.0.0 实为 2024-04-23。",
+   "en": "The site treated paper dates as first release; the software v2.0.0 actually shipped 2024-04-23."
+  },
+  {
+   "zh": "更早的公开预发布（2024-03-04）未核实，首发标未核实。",
+   "en": "An earlier public pre-release (2024-03-04) is unverified, so first release is flagged."
+  },
+  {
+   "zh": "公开 ADMET 榜上的条目未标版本，无法确认属 v2。",
+   "en": "Entries on the public ADMET board carry no version label, so they cannot be confirmed as v2."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1021/acs.jcim.5c02332",
+   "title": {
+    "zh": "v2 期刊论文",
+    "en": "v2 journal paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://www.cambridge.org/engage/coe/article-details/68bb5b5b23be8e43d65c5cc5",
+   "title": {
+    "zh": "v2 预印本",
+    "en": "v2 preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/chemprop/chemprop",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://api.github.com/repos/chemprop/chemprop/releases",
+   "title": {
+    "zh": "版本发布列表",
+    "en": "Release list"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/1904.01561",
+   "title": {
+    "zh": "初版方法论文（2019）",
+    "en": "Original methods paper (2019)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+   "title": {
+    "zh": "公开 ADMET 榜总览",
+    "en": "Public ADMET leaderboard overview"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2025-09-15 预印本 / 2025-12-26 期刊",
+   "now": "2024-04-23（软件 v2.0.0 稳定版）；论文日期单列为里程碑",
+   "source_url": "https://api.github.com/repos/chemprop/chemprop/releases/tags/v2.0.0",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": "[[b:bench-04-tdc|TDC]] 记为官方榜单",
+   "now": "未证实：榜上条目未标版本且经下游模型间接出现",
+   "source_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "n_benchmarks_reported",
+   "was": "计入 3 项",
+   "now": "计入 0 项，模型进入零配对名单",
+   "source_url": "https://chemrxiv.org/engage/chemrxiv/article-details/6841f19f",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1021/acs.jcim.5c02332&format=json&resultType=core",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "release_milestones.first_public_evidence",
+  "benchmarks_reported[0]",
+  "benchmarks_reported[1]"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-chemprop-v2/",
+  "en": "/bio/benchmark/models/chemprop-v2/"
+ },
+ "names_full_null_reason": {
+  "zh": "软件名无展开全名",
+  "en": "The software name has no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {
+   "disputed-or-unconfirmed": 2,
+   "cited-as-comparison-only": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

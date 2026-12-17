@@ -1,0 +1,475 @@
+{
+ "id": "model-claude-protein-design",
+ "kind": "model",
+ "short_slug": "claude-protein-design",
+ "names": {
+  "display": {
+   "zh": "Claude 蛋白设计研究（通用模型 + 公开工具）",
+   "en": "Claude protein-design study (general model + public tools)"
+  },
+  "full": {
+   "zh": "通用语言模型作为设计 agent 调用公开蛋白设计与共折叠工具的研究",
+   "en": "Study of a general language model acting as a design agent over public protein-design and co-folding tools"
+  },
+  "aliases": [
+   "Claude + 公开工具"
+  ],
+  "ambiguous_aliases": [
+   "Claude"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "对象是一项研究配置，不是模型家族；同批合作方 2025-10 的另一项研究单列",
+  "en": "The subject is a study configuration, not a model family; the same partners' separate 2025-10 study is listed on its own"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "text-agents",
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "通用语言模型作为设计 agent 编排公开工具做 binder 设计，由外部实验室检测",
+  "en": "A general language model orchestrates public tools to design binders, tested by outside labs"
+ },
+ "org": {
+  "names": [
+   "Anthropic",
+   "Adaptyv Bio",
+   "Twist Bioscience"
+  ],
+  "global_entity_ids": [
+   "adaptyv-bio"
+  ]
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "通用 AI 公司负责设计，两家公司负责湿实验验证",
+  "en": "A general AI company did the design; two companies ran the wet-lab validation"
+ },
+ "country": [
+  "US",
+  "CH"
+ ],
+ "model_class": {
+  "zh": "agent（通用模型编排公开设计工具）",
+  "en": "Agent (general model orchestrating public design tools)"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "通用模型闭源、未公开代码；提示、设计复合物的计算模型与全部体外与计算数据以数据集形式公开",
+   "en": "The general model is closed and no code was released; prompts, computational models of the designed complexes and all in vitro and computational data are public as a dataset"
+  }
+ },
+ "first_release": {
+  "date": "2026-08-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "开发方研究博文发布（次日另有合作方案例报告）",
+   "en": "Developer research post published (a partner case study followed the next day)"
+  },
+  "event_kind": "official-announcement",
+  "timestamp_utc": null,
+  "source_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-08-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方研究博文",
+    "en": "Developer research post"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-08-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方研究博文，同时公开提示、计算模型与体外数据集",
+    "en": "Developer research post, releasing prompts, computational models and in vitro data"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-08-19",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "合作实验室的案例报告发布",
+   "en": "Partner laboratory case-study report published"
+  },
+  "event_kind": "none-since-release",
+  "timestamp_utc": null,
+  "source_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
+  "verification": "verified",
+  "description": {
+   "zh": "最近一次有出处的事件为合作实验室案例报告；与 Adaptyv Bio 的联合竞赛分五轮提交（2026-09-28 至 11-09），赛事页称湿实验 12-07 前完成、结果 2027 年 1 月初在 Proteinbase 公布，当前无结果可引",
+   "en": "The latest sourced event is the partner lab's case-study report; the joint competition with Adaptyv Bio took submissions in five windows (2026-09-28 to 11-09), and its page says lab work ends by 12-07 with results on Proteinbase in early January 2027; nothing citable yet"
+  },
+  "note": null
+ },
+ "status": "product-only",
+ "status_note": {
+  "zh": "无公开模型工件：所用通用模型闭源，公开的是提示与数据集",
+  "en": "No public model artefact: the general model is closed and what is public is prompts and datasets"
+ },
+ "what_it_does": {
+  "zh": "不是新的生成网络，而是让通用语言模型作为 agent，在每个靶点上编排公开的骨架生成、序列设计与共折叠过滤工具产出 binder，再由两家外部机构表达并检测结合。与 [[m:model-bindcraft|BindCraft]]、[[m:model-boltzgen|BoltzGen]] 的差别在于贡献是编排与选择，所调用工具包括 [[m:model-rfdiffusion2-3|RFdiffusion2/3]]、[[m:model-boltzgen|BoltzGen]]、[[m:model-proteina-complexa|Proteina-Complexa]] 与 [[m:model-protenix|Protenix]]、[[m:model-esmfold2|ESMFold2]] 等（工具清单仅见二手汇总）。",
+  "en": "Not a new generative network: a general language model acts as an agent, orchestrating public backbone-generation, sequence-design and co-folding filtering tools per target, after which two outside organisations express the designs and test binding. Unlike [[m:model-bindcraft|BindCraft]] or [[m:model-boltzgen|BoltzGen]] the contribution is orchestration and selection; the tools called include [[m:model-rfdiffusion2-3|RFdiffusion2/3]], [[m:model-boltzgen|BoltzGen]], [[m:model-proteina-complexa|Proteina-Complexa]], [[m:model-protenix|Protenix]] and [[m:model-esmfold2|ESMFold2]], though the tool list appears only in second-hand summaries."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "通用模型的训练数据未公开；所调用的公开工具各有自己的训练数据",
+    "en": "The general model's training data is not public; each public tool it calls has its own training data"
+   },
+   "source_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "本研究无专门训练，湿实验结果未回灌",
+    "en": "No dedicated training in this study; wet-lab results were not fed back"
+   },
+   "source_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "两家外部机构负责表达与结合检测，仅用于验证",
+    "en": "Two outside organisations handled expression and binding assays, for validation only"
+   },
+   "source_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "合作方主办的外测（匿名送测）",
+    "en": "Partner-run external test (blinded submission)"
+   },
+   "targets": 15,
+   "designs_tested": 1320,
+   "hits": 354,
+   "denominator_basis": {
+    "zh": "16 个靶点共 1,440 条设计，其中 15 个靶点、1,320 条有可用数据（一个靶点的 120 条因聚集与数据不确定排除）；表达 1,235/1,296（95.3%）",
+    "en": "1,440 designs on 16 targets, of which 15 targets and 1,320 designs have usable data (one target's 120 designs excluded for aggregation and uncertain data); expression 1,235 of 1,296 tested (95.3%)"
+   },
+   "success_rate": "354/1,320（两家供应商合并后的最终判定；单家原始判定为 336）；按配置分别为 22.6%–35.1% | 354/1,320 (final call pooled across two vendors; one vendor's raw calls give 336); 22.6%-35.1% by configuration",
+   "affinity_best": null,
+   "version": "dataset + partner report",
+   "source_type": "third",
+   "source_url": "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design",
+   "date": {
+    "date": "2026-08-19",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "合作方案例报告",
+     "en": "Partner case-study report"
+    },
+    "event_kind": "product-update",
+    "timestamp_utc": null,
+    "source_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "合作实验室与基因合成供应商执行；主办方为利益相关方，不是独立评测",
+    "en": "Executed by a partner laboratory and a gene-synthesis vendor; the organiser is an interested party, so this is not an independent evaluation"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "把 354 归给单一供应商不准确：它是两家合并后的最终判定；逐配置命中率必须分列，不得合并成单一数字",
+    "en": "Attributing 354 to a single vendor is inaccurate: it is the pooled two-vendor final call, and per-configuration rates must be listed separately rather than merged"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "与既往竞赛冠军设计的亲和力对比",
+    "en": "Affinity comparison with past competition winners"
+   },
+   "targets": 6,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "把本次最佳设计与 6 场既往竞赛各自的冠军 binder 逐一比较",
+    "en": "Best design compared with the winning binder of each of six past competitions"
+   },
+   "success_rate": "最佳设计的亲和力优于 6 位冠军中的 5 位 | best designs showed greater affinity than five of the six past winners",
+   "affinity_best": null,
+   "version": "partner report",
+   "source_type": "third",
+   "source_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
+   "date": {
+    "date": "2026-08-19",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "合作方案例报告",
+     "en": "Partner case-study report"
+    },
+    "event_kind": "product-update",
+    "timestamp_utc": null,
+    "source_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "合作实验室执行与汇总",
+    "en": "Executed and compiled by the partner laboratory"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "站上「本可赢下 6 场中的 5 场」夸大了来源：这是最佳设计的亲和力比较，不是名次模拟，且未超过其中一场的最佳结合体",
+    "en": "The published \"would have won five of six competitions\" overstates the source: it is a best-binder affinity comparison, not a ranking simulation, and one competition's best binder was not beaten"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-28-adaptyv",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "主办方用 16 个既往竞赛、黑客松与基准靶点做匿名外测，不是公开赛的参赛条目",
+    "en": "The organiser ran a blinded external test on 16 targets from past competitions, hackathons and its benchmark set; not an entry in a public competition round"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "逐靶点与逐配置命中率",
+    "en": "Per-target and per-configuration hit rates"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "两方原文均按靶点与设计配置分列命中率，波动极大，部分逐靶数字只见二手报道",
+    "en": "Both parties report hit rates per target and per design configuration with wide variation; some per-target figures appear only in second-hand coverage"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "同批合作方 2025-10 的另一项 binder 研究",
+    "en": "The same partners' separate 2025-10 binder study"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "更早一项研究用同一思路对另一类靶点做设计并送测，属独立研究，不并入本记录数字",
+    "en": "An earlier study applied the same approach to a different target class and sent designs for testing; it is a separate study and its figures are not merged here"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：通用模型自主编排公开工具即可完成整条设计流程，在多数靶点上拿到可结合的设计，且表达率高。",
+  "en": "Developers report: a general model can autonomously orchestrate public tools through the whole design pipeline, yielding binding designs for most targets at a high expression rate."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "湿实验由利益相关的合作方执行与汇总，靶点也由其自选；未检出无利益关系的第三方评测",
+  "en": "The wet lab was executed and compiled by an interested partner that also chose the targets; no disinterested third-party evaluation was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "设计侧为 Anthropic, PBC（2021 年成立的公益公司，总部旧金山，2026-11-19 起在纳斯达克上市，代码 ANT），研究以其科学团队署名；湿实验侧为瑞士洛桑的 Adaptyv Bio 与纳斯达克上市的 Twist Bioscience（代码 TWST），两家使用 Carterra 的高通量表面等离子共振平台测定结合。",
+   "en": "The design side is Anthropic, PBC (a public benefit corporation founded in 2021, based in San Francisco, listed on Nasdaq as ANT since 2026-11-19), credited to its science team. The wet-lab side is Adaptyv Bio (Lausanne, Switzerland) and Twist Bioscience (Nasdaq: TWST), which measured binding on Carterra's high-throughput surface plasmon resonance platforms."
+  },
+  "funding": {
+   "zh": "Anthropic 2026-05-28 公告 650 亿美元 H 轮、投后估值 9,650 亿美元；2026-11-18 以每股 83 美元定价 IPO，含超额配售毛额约 935 亿美元，另向 Google、NVIDIA 等公司同步私募约 260 亿美元。资金来自风投、云与芯片厂商战略投资和公开市场。Adaptyv Bio 2026-08-25 公布 4,000 万美元 A 轮。",
+   "en": "Anthropic announced a US$65B Series H on 2026-05-28 at a US$965B post-money valuation, then priced its IPO at US$83 a share on 2026-11-18, raising about US$93.5B gross including the over-allotment plus a concurrent private placement of about US$26B with Google, NVIDIA and others. Sources are venture capital, strategic cloud and chip investors and public markets. Adaptyv Bio announced a US$40M Series A on 2026-08-25."
+  },
+  "products_partnerships": {
+   "zh": "设计用的是通用模型 Claude 加公开蛋白设计工具，不是专用蛋白模型。Anthropic 与 Adaptyv Bio 联合举办五道题的蛋白设计竞赛：Anthropic 提供至多 100 万美元 Claude 额度，Modal 提供至多 25 万美元算力额度，Twist Bioscience 提供 DNA，Adaptyv 对 5,000 多个社区设计做湿实验验证。",
+   "en": "The designs come from the general model Claude driving public protein-design tools, not from a dedicated protein model. Anthropic and Adaptyv Bio co-host a five-problem design competition: Anthropic offers up to US$1M in Claude credits, Modal up to US$250K in compute credits, Twist Bioscience supplies DNA, and Adaptyv validates over 5,000 community designs in the lab."
+  },
+  "related_models": [
+   "model-bindcraft",
+   "model-boltzgen",
+   "model-rfdiffusion2-3",
+   "model-proteina-complexa",
+   "model-frontier-llms"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "对照的是历史竞赛数据而非同条件对照，靶点由利益相关的主办方自选。",
+   "en": "The comparison is against historical competition data rather than a matched control, and the interested organiser chose the targets."
+  },
+  {
+   "zh": "合并命中率随靶点难度剧烈波动，有靶点零命中，不能当作稳定命中率。",
+   "en": "The pooled hit rate swings widely with target difficulty, including a zero-hit target, so it is not a stable rate."
+  },
+  {
+   "zh": "只测结合，没有功能、特异性或可开发性结论。",
+   "en": "Only binding was measured; there are no functional, specificity or developability conclusions."
+  },
+  {
+   "zh": "工具清单只有二手汇总，无法拆分提升来自编排还是来自被调用的工具。",
+   "en": "The tool list exists only in second-hand summaries, so the gain cannot be split between the orchestration and the tools called."
+  },
+  {
+   "zh": "研究所用的 Claude 型号属于站上的前沿通用大模型类别条目，两页记录对象不同。见 [[m:model-frontier-llms|前沿通用大模型]]。",
+   "en": "The Claude models used here belong to the site's frontier general-purpose LLM entry; the two pages record different things. See [[m:model-frontier-llms|Frontier general-purpose LLMs]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "最终命中判定是两家供应商合并结果，单家原始判定不同。",
+   "en": "The final hit call pools two vendors; one vendor's raw calls differ."
+  },
+  {
+   "zh": "「本可赢下 6 场中的 5 场」是错的口径，正确说法是最佳设计的亲和力优于 5 位冠军。",
+   "en": "The \"would have won five of six\" framing is wrong; correctly, the best designs out-bound five of the winners by affinity."
+  },
+  {
+   "zh": "该条目是赛后数据复用，不计入 benchmark 报告数。",
+   "en": "The entry is retrospective dataset use and does not count toward reported benchmarks."
+  },
+  {
+   "zh": "联合竞赛结果尚未公布，不可引。",
+   "en": "The joint competition's results are not out and cannot be cited."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
+   "title": {
+    "zh": "开发方研究博文",
+    "en": "Developer research post"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
+   "title": {
+    "zh": "合作实验室案例报告",
+    "en": "Partner laboratory case study"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design",
+   "title": {
+    "zh": "公开数据集（提示、计算模型与体外数据）",
+    "en": "Public dataset (prompts, computational models, in vitro data)"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://the-decoder.com/anthropic-says-any-lab-can-now-let-a-language-model-agent-run-the-whole-protein-design-stack/",
+   "title": {
+    "zh": "工具清单与逐靶数字的二手汇总",
+    "en": "Second-hand summary of the tool list and per-target figures"
+   },
+   "kind": "second-hand",
+   "date": null
+  },
+  {
+   "url": "https://www.selectscience.net/article/carterra-enables-anthropic-s-autonomous-ai-protein-design-study-via-its-ht-spr-binding-platforms",
+   "title": {
+    "zh": "检测平台供应商报道",
+    "en": "Assay platform vendor coverage"
+   },
+   "kind": "press",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": "354 个结合由单一供应商测得；命中率 26.8% 一个数字",
+   "now": "354/1,320 为两家供应商合并后的最终判定（单家 336）；表达 1,235/1,296=95.3%；逐配置 22.6%–35.1% 分列",
+   "source_url": "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": "本可赢下 6 场竞赛中的 5 场",
+   "now": "最佳设计的亲和力优于 6 位冠军中的 5 位，且未超过其中一场的最佳结合体",
+   "source_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 2 处错误或过时",
+    "en": "2 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.anthropic.com/news/series-h",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "training_data.a_public",
+  "training_data.b_private_licensed",
+  "background.funding",
+  "other_evaluations[0]"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-claude-protein-design/",
+  "en": "/bio/benchmark/models/claude-protein-design/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {
+   "retrospective-dataset-use": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库无该研究条目（合作方机构页另有实体）",
+  "en": "The site-wide entity library has no page for this study (the partner organisation has its own entity)"
+ },
+ "status_head": null
+}

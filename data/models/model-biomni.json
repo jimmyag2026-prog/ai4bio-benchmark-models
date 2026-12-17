@@ -1,0 +1,405 @@
+{
+ "id": "model-biomni",
+ "kind": "model",
+ "short_slug": "biomni",
+ "names": {
+  "display": {
+   "zh": "Biomni",
+   "en": "Biomni"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "Biomni",
+   "Biomni Lab",
+   "Biomni-R0"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型条目，非家族",
+  "en": "Single-model entry, not a family"
+ },
+ "domain": "text-agents",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "通用生物医学 agent：语言模型加工具库，规划并执行生信分析与实验设计",
+  "en": "General biomedical agent: an LLM plus a tool library that plans and runs bioinformatics analyses"
+ },
+ "org": {
+  "names": [
+   "Stanford University",
+   "Phylo"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "学术实验室开发，商业化主体为初创公司 Phylo",
+  "en": "Built in an academic lab; commercialized by the startup Phylo"
+ },
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "生物医学 agent",
+  "en": "Biomedical agent"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (Hugging Face model card, Biomni-R0-32B-Preview)",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0，R0 权重 MIT；集成的第三方工具与数据库许可另计；Biomni Lab 为订阅托管服务",
+   "en": "Code is Apache-2.0 and Biomni-R0 weights are MIT; integrated third-party tools and databases carry their own terms; Biomni Lab is a subscription-hosted service"
+  }
+ },
+ "first_release": {
+  "date": "2025-06-02",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "bioRxiv 预印本 v1（Crossref 登记 2025-06-02）",
+   "en": "bioRxiv preprint v1 (Crossref issued 2025-06-02)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1101/2025.05.30.656746",
+  "verification": "verified",
+  "note": {
+   "zh": "开源仓库可能早于预印本，未核实",
+   "en": "The open-source repository may predate the preprint; unverified"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-06-02",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "bioRxiv v1（Crossref 登记日）",
+    "en": "bioRxiv v1 (Crossref issued date)"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2025.05.30.656746",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-08-20",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "Science 正式发表",
+    "en": "Science publication"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1126/science.adz4351",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-02-03",
+   "precision": "day",
+   "event_kind": "product-update",
+   "basis": {
+    "zh": "Biomni Lab 上线（随 Phylo 种子轮公告）",
+    "en": "Biomni Lab launch, announced with the Phylo seed round"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://pulse2.com/phylo-13-5-million-seed-funding-raised-and-biomni-lab-launched",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-08-20",
+  "precision": "day",
+  "event_kind": "journal-publication",
+  "basis": {
+   "zh": "Science 期刊发表",
+   "en": "Science journal publication"
+  },
+  "description": {
+   "zh": "Science 正式发表；此前 Biomni Lab 于 2026-02-03 上线，GitHub v0.0.8 发布于 2025-10-27",
+   "en": "Published in Science; Biomni Lab launched 2026-02-03 and GitHub v0.0.8 came out 2025-10-27"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1126/science.adz4351",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有期刊发表与产品上线",
+  "en": "Journal publication and product launch within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把大语言模型与工具、软件包和数据库组合起来，规划并运行生物信息学分析与实验设计任务。开源平台之外，商业版 Biomni Lab 由 Phylo 提供；配套的 Biomni-R0 在 agent 轨迹上训练。",
+  "en": "Combines a large language model with tools, software packages and databases to plan and run bioinformatics analyses and experiment design. Besides the open-source platform, Phylo offers the commercial Biomni Lab; the companion Biomni-R0 is trained on agent trajectories."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "工具、软件包与数据库均为公开资源",
+    "en": "Tools, packages and databases are public resources"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "一次克隆实验用于验证",
+    "en": "One cloning experiment used for validation"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.05.30.656746v1.full"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "克隆任务（单次）",
+    "en": "Cloning task (single)"
+   },
+   "modality": "molecular biology protocol",
+   "targets": null,
+   "designs_tested": 1,
+   "hits": 1,
+   "denominator_basis": {
+    "zh": "单个克隆任务；按选择培养基长出菌落并经测序确认插入计为成功",
+    "en": "A single cloning task; success = colonies on selective media plus sequence-verified insertion"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "bioRxiv v1",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.05.30.656746v1.full",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "系统生成的方案未经修改直接使用；未给菌落数；开发方自行执行，非独立复现",
+    "en": "System-generated protocols used unmodified; colony counts not given; developer-run, not an independent replication"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-18-labbench",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "LAB-Bench DbQA/SeqQA subsets",
+   "source_url": "https://doi.org/10.1101/2025.05.30.656746",
+   "confidence": "low",
+   "verification": "partial",
+   "note": {
+    "zh": "开发方自报，只用 DbQA/SeqQA 子集，口径与官方不同",
+    "en": "Developer-reported on DbQA/SeqQA subsets only; protocol differs from official"
+   }
+  },
+  {
+   "benchmark_id": "bench-29-bixbench",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "BixBench full + verified-50",
+   "source_url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "由开发方 Phylo 自跑（全集与 verified-50 子集），且 Phylo 是 benchmark 方的竞争者",
+    "en": "Run by the developer Phylo (full set and verified-50 subset); Phylo competes with the benchmark maker"
+   }
+  },
+  {
+   "benchmark_id": "bench-41-bioml-bench",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": null,
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "benchmark 作者重跑 Biomni；站上矩阵标\"自\"，应为第三方，待改",
+    "en": "Benchmark authors re-ran Biomni; site matrix says self, should be third-party (open item)"
+   }
+  }
+ ],
+ "other_evaluations": [],
+ "claimed_advantage": {
+  "zh": "开发方称在多项生物医学任务上接近人类专家水平，并能零样本执行新任务",
+  "en": "Developers report near-expert performance on several biomedical tasks and zero-shot handling of new tasks"
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "[[b:bench-41-bioml-bench|BioML-bench]] 作者重跑时 Biomni 是少数完成全部任务的 agent 之一",
+  "en": "In a [[b:bench-41-bioml-bench|BioML-bench]] re-run by its authors, Biomni was one of few agents to complete all tasks"
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "Biomni 起源于 Stanford University 斯坦福 AI 实验室的研究项目（2024-06 起）；据 Stanford HAI 报道，团队于 2025-09 将其分拆为商业公司 Phylo（加州南旧金山）。",
+   "en": "Biomni began as a research project at the Stanford AI Lab, Stanford University (from June 2024); according to Stanford HAI, the team spun it out in September 2025 as the company Phylo, based in South San Francisco, California."
+  },
+  "funding": {
+   "zh": "Phylo 于 2026-02-03 宣布 1350 万美元种子轮，由 Andreessen Horowitz 与 Menlo Ventures 旗下 Anthology Fund（Menlo 与 Anthropic 合作设立）联合领投，Zetta Venture Partners、Conviction、SV Angel、Valkyrie 参投；资金性质为风险投资。",
+   "en": "On 2026-02-03 Phylo announced a $13.5M seed round co-led by Andreessen Horowitz and Menlo Ventures' Anthology Fund (set up with Anthropic), with Zetta Venture Partners, Conviction, SV Angel and Valkyrie participating; this is venture funding."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "Phylo 的商业产品 Biomni Lab 于 2026-02-03 以预览版上线；Ono Pharmaceutical（2026-07-28）与 Chugai Pharmaceutical（2026-08-04）先后宣布在其药物发现团队中部署 Biomni Lab。",
+   "en": "Phylo's commercial product Biomni Lab launched as a preview on 2026-02-03; Ono Pharmaceutical (2026-07-28) and Chugai Pharmaceutical (2026-08-04) later announced deployments of Biomni Lab to their drug discovery scientists."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-kosmos",
+   "model-robin",
+   "model-txagent"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "LAB-Bench 与 BixBench 数字都是开发方或其公司自跑，口径与官方不同",
+   "en": "Its LAB-Bench and BixBench numbers are developer- or company-run on modified protocols"
+  },
+  {
+   "zh": "湿实验只有一次克隆任务，是能力演示而非系统验证",
+   "en": "The only wet-lab item is one cloning task: a demonstration, not systematic validation"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "BixBench 结果由与 benchmark 方存在竞争关系的公司发布",
+   "en": "BixBench results were published by a company that competes with the benchmark maker"
+  },
+  {
+   "zh": "BioML-bench 配对的来源类型在站上矩阵中仍待改为第三方",
+   "en": "The BioML-bench pairing source type on the site matrix is still to be changed to third-party"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1126/science.adz4351",
+   "title": {
+    "zh": "期刊论文 DOI 10.1126/science.adz4351",
+    "en": "Journal article DOI 10.1126/science.adz4351"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2025.05.30.656746",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1126/science.adz4351",
+   "title": {
+    "zh": "Crossref 记录 10.1126/science.adz4351",
+    "en": "Crossref record 10.1126/science.adz4351"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/snap-stanford/Biomni/releases",
+   "title": {
+    "zh": "GitHub 仓库 snap-stanford/Biomni",
+    "en": "GitHub repository snap-stanford/Biomni"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pulse2.com/phylo-13-5-million-seed-funding-raised-and-biomni-lab-launched",
+   "title": {
+    "zh": "官方页面 pulse2.com",
+    "en": "Official page pulse2.com"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+   "title": {
+    "zh": "Phylo 博客：评测生物 agent",
+    "en": "Phylo blog: evaluating AI agents in biology"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319",
+   "title": {
+    "zh": "BioML-bench 预印本",
+    "en": "BioML-bench preprint"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.biospace.com/press-releases/ono-pharmaceutical-partners-with-phylo-to-embed-agentic-ai-with-every-discovery-scientist",
+   "date_found": "2026-12-09"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "权重开放程度写为不明，未记任何许可",
+    "en": "Weight openness was listed as unclear and no licences were recorded"
+   },
+   "now": {
+    "zh": "Biomni-R0-32B-Preview 权重在模型库以 MIT 许可公开、无门槛，代码为 Apache-2.0",
+    "en": "Biomni-R0-32B-Preview weights are public on the model hub under MIT with no gate, and the code is Apache-2.0"
+   },
+   "source_url": "https://huggingface.co/biomni/Biomni-R0-32B-Preview",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-biomni/",
+  "en": "/bio/benchmark/models/biomni/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

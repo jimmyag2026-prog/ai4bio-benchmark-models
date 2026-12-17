@@ -1,0 +1,454 @@
+{
+ "id": "model-terrabind",
+ "kind": "model",
+ "short_slug": "terrabind",
+ "names": {
+  "display": {
+   "zh": "TerraBind",
+   "en": "TerraBind"
+  },
+  "full": null,
+  "aliases": [
+   "TerraBind",
+   "EMMI Predict"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "仅一个版本（arXiv v1），无家族成员",
+  "en": "Only one version (arXiv v1); no family members"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "蛋白-配体结构与亲和力基础模型，用小 trunk 加无扩散优化换速度",
+  "en": "Protein-ligand structure and affinity foundation model trading diffusion for speed"
+ },
+ "org": {
+  "names": [
+   "Terray Therapeutics"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "共折叠 / 亲和力预测（无扩散）",
+  "en": "Co-folding / affinity prediction (diffusion-free)"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "论文未给代码或权重链接，按未开源处理；以商业产品名对外提供",
+   "en": "The paper gives no code or weights link, so it is treated as not open; it is offered under a commercial product name"
+  }
+ },
+ "first_release": {
+  "date": "2026-02-08",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv v1 提交（唯一版本）",
+   "en": "arXiv v1 submitted (the only version)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2602.07735",
+  "verification": "verified",
+  "note": {
+   "zh": "公司新闻稿晚四天，不作首发证据",
+   "en": "The company press release came four days later and is not used as first-release evidence"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-02-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2602.07735",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2026-02-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2602.07735",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-02-12",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "商业产品发布新闻稿（宣传事件，非新版本）",
+    "en": "Commercial product launch press release (a promotional event, not a new version)"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://www.businesswire.com/news/home/20260212470275/en",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-02-12",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "商业产品发布新闻稿",
+   "en": "Commercial product launch press release"
+  },
+  "event_kind": "none-since-release",
+  "timestamp_utc": null,
+  "source_url": "https://www.businesswire.com/news/home/20260212470275/en",
+  "verification": "partial",
+  "description": {
+   "zh": "最近一次有出处的事件是产品商业发布的新闻稿；未检出更晚的版本、代码或权重，arXiv 仍为 v1。该事件属宣传性质，不是新模型版本",
+   "en": "The latest sourced event is a press release for the commercial product launch; no later version, code or weights were found and the arXiv record is still v1. The event is promotional, not a new model version"
+  },
+  "note": {
+   "zh": "须标未核实：新闻稿不是模型版本事件",
+   "en": "Must display as unverified: a press release is not a model version event"
+  }
+ },
+ "status": "product-only",
+ "status_note": {
+  "zh": "无公开代码或权重，以商业产品形态提供",
+  "en": "No public code or weights; offered as a commercial product"
+ },
+ "what_it_does": {
+  "zh": "用一个较小的 pairformer trunk 加无扩散的优化方案直接输出结构与亲和力，并给出每次推理的不确定度估计；参数量对比只能按 trunk 口径，不能与对照模型的全模型参数并排。[[m:model-nesso-1|Nesso-1]] 明确参考了这条精简思路，[[m:model-aqaffinity|AQAffinity]] 则建在另一个开源共折叠模型之上，对照模型为 [[m:model-boltz-2|Boltz-2]]。",
+  "en": "Uses a smaller pairformer trunk with a diffusion-free optimisation scheme to output structure and affinity directly, plus a per-inference uncertainty estimate; parameter comparisons hold only at the trunk level and must not be set against the baseline's full model size. [[m:model-nesso-1|Nesso-1]] explicitly follows this slimming route, while [[m:model-aqaffinity|AQAffinity]] builds on another open co-folding model; the comparison baseline is [[m:model-boltz-2|Boltz-2]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开结构库与预测结构库、公开复合物集，亲和力来自多个公开活性库加约百万量级合成 decoy",
+    "en": "Public structure and predicted-structure databases, public complex sets, with affinity from several public activity databases plus around a million synthetic decoys"
+   },
+   "source_url": "https://arxiv.org/html/2602.07735"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "本体无；两个靶点共 9 个专有晶体结构仅用于单独的微调实验",
+    "en": "None for the base model; nine proprietary crystal structures across two targets were used only in a separate fine-tuning experiment"
+   },
+   "source_url": "https://arxiv.org/html/2602.07735"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "论文称本体只用公开数据",
+    "en": "The paper states the base model uses public data only"
+   },
+   "source_url": "https://arxiv.org/html/2602.07735"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "18 个内部靶点的已有生化/细胞 assay 数据仅用于评测，非新做湿实验",
+    "en": "Existing biochemical and cell assay data for 18 internal targets used for evaluation only, not new wet-lab work"
+   },
+   "source_url": "https://arxiv.org/html/2602.07735"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "自有评测数据（内部靶点 assay）",
+    "en": "Proprietary evaluation data (internal target assays)"
+   },
+   "targets": 18,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "18 个内部靶点，每靶 assay 含超过 95 个 IC50 数据点；两靶点共 9 个专有晶体只用于微调实验",
+    "en": "18 internal targets with more than 95 IC50 points each; nine proprietary crystals across two targets used only in a fine-tuning experiment"
+   },
+   "success_rate": "18 个靶点中 15 个优于对照模型（开发方自报） | better than the comparator on 15 of 18 targets (developer-reported)",
+   "affinity_best": null,
+   "version": "arXiv v1",
+   "source_type": "self",
+   "source_url": "https://arxiv.org/html/2602.07735",
+   "date": {
+    "date": "2026-02-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "arXiv v1",
+     "en": "arXiv v1"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2602.07735",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "数据属开发方自有，不是独立评测，也不是新的湿实验战役",
+    "en": "The data belong to the developer; not an independent evaluation and not a new wet-lab campaign"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "数据来自在研项目、未经整理、覆盖多个化学系列；化合物总数未给",
+    "en": "The data come from ongoing projects, are uncurated and span several chemical series; the total compound count is not given"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/abs/2602.07735",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "对已发布赛季亲和力集的事后评测，非参赛",
+    "en": "Post-hoc evaluation on a released round's affinity set, not participation"
+   }
+  },
+  {
+   "benchmark_id": "bench-05-posebusters",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2602.07735",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "只给三个结构集合并的柱状图，正文未单列该 benchmark 的数值",
+    "en": "Only a bar chart merging three structural sets is given; no standalone value for this benchmark appears in the text"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "两个结构集（站外）",
+    "en": "Two structural sets (off-site)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "与另两个公开结构集合并作图，姿态精度自报与前代对照相当",
+    "en": "Merged into the same chart with two other public structural sets; pose accuracy self-reported as comparable to an earlier baseline"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "18 个内部靶点亲和力评测",
+    "en": "Affinity evaluation on 18 internal targets"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "逐靶相关性对比，开发方自有数据，外部无法复算",
+    "en": "Per-target correlation comparison on developer-owned data that outsiders cannot recompute"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "端到端速度对比",
+    "en": "End-to-end speed comparison"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "固定显卡、固定 token 长度与每复合物采样数下的加速比；结论依赖该设置",
+    "en": "A speed-up measured at a fixed GPU, token length and sample count per complex; the conclusion depends on that setup"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "高通量活性数据集的角色",
+    "en": "Role of a high-throughput activity dataset"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "该数据集在论文中只是亲和力训练数据来源，不是评测成绩，不能与对照模型的同名评测并比",
+    "en": "In the paper that dataset is only a source of affinity training data, not a reported evaluation, so it cannot be set against the baseline's same-named result"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：以远小的 trunk 和无扩散优化达到与前代对照相当的姿态精度，端到端速度快一个量级以上，并在赛季亲和力集与内部靶点上的相关性高于对照模型。",
+  "en": "Developers report: a much smaller trunk with diffusion-free optimisation matches an earlier baseline's pose accuracy, runs more than an order of magnitude faster end to end, and correlates better than the comparator on a released affinity set and on internal targets."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "无代码与权重，未检出第三方评测；自报优势部分依赖开发方自有靶点数据",
+  "en": "With no code or weights, no third-party evaluation was found; the claimed advantage partly rests on developer-owned target data"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Terray Therapeutics 2018 年成立，技术源自希望之城（City of Hope）的实验室，总部加州 Monrovia（新闻稿落款 2022 年为 Pasadena、其后为 Los Angeles）。自有管线加药企合作，平台含自称以超微型芯片产生十亿级小分子结合测量的数据引擎。",
+   "en": "Terray Therapeutics was formed in 2018 around technology from a City of Hope laboratory and is headquartered in Monrovia, California (press releases are datelined Pasadena in 2022 and Los Angeles afterwards). It runs its own pipeline alongside pharma collaborations; its platform includes a data engine the company says produces billions of small-molecule binding measurements on ultra-miniaturised chips."
+  },
+  "funding": {
+   "zh": "风投支持：2022-02 A 轮 6,000 万美元（Madrona 领投，此前有 2,000 万美元种子轮）；2024-10-17 B 轮 1.2 亿美元，由 Bedford Ridge Capital 与 NVIDIA 风投部门 NVentures 联合领投，公司称累计股权融资超 2 亿美元。",
+   "en": "Venture-backed: a $60M Series A in 2022-02 led by Madrona, after an earlier $20M seed; a $120M Series B on 2024-10-17 co-led by Bedford Ridge Capital and NVentures, NVIDIA's venture arm, after which the company reported over $200M of equity raised."
+  },
+  "products_partnerships": {
+   "zh": "合作方：Calico（2022-10）、Bristol Myers Squibb（2023-12，多靶点）、Odyssey Therapeutics（2024-10，转录因子）与 Gilead Sciences（2024-12，多靶点），公开材料只写预付款、里程碑与分层特许权使用费，金额未披露。2026-02-12 发布 TerraBind，2026-11-16 发文介绍借助 NVIDIA 加速 TerraBind。",
+   "en": "Partners: Calico (2022-10), Bristol Myers Squibb (2023-12, multi-target), Odyssey Therapeutics (2024-10, transcription factors) and Gilead Sciences (2024-12, multi-target); public materials list upfronts, milestones and tiered royalties without amounts. TerraBind was announced on 2026-02-12, and a 2026-11-16 post describes accelerating it with NVIDIA."
+  },
+  "related_models": [
+   "model-boltz-2",
+   "model-nesso-1",
+   "model-aqaffinity"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "自报的亲和力优势有相当部分来自开发方自有靶点，外部无法复现。",
+   "en": "A substantial part of the claimed affinity advantage comes from developer-owned targets that outsiders cannot reproduce."
+  },
+  {
+   "zh": "速度结论依赖特定硬件与采样设置，换设置后不保证成立。",
+   "en": "The speed claim depends on a specific hardware and sampling setup and need not hold elsewhere."
+  },
+  {
+   "zh": "[[b:bench-05-posebusters|PoseBusters]] 只在合并柱状图里，没有单列数值，不能与他文的同名数字比较。",
+   "en": "[[b:bench-05-posebusters|PoseBusters]] appears only in a merged bar chart with no standalone value, so it cannot be compared with same-named figures elsewhere."
+  },
+  {
+   "zh": "无扩散的精简路线正被其他团队跟进，说明亲和力任务未必需要完整的原子扩散。",
+   "en": "Other teams are following the diffusion-free slimming route, suggesting affinity tasks may not need full atom-level diffusion."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "最近更新是公司新闻稿（宣传事件），不是模型版本，须标未核实。",
+   "en": "The latest update is a company press release (promotional), not a model version, and must display as unverified."
+  },
+  {
+   "zh": "无公开代码或权重，结论不可独立复算。",
+   "en": "No public code or weights, so the results cannot be independently recomputed."
+  },
+  {
+   "zh": "参数量对比只在 trunk 口径成立。",
+   "en": "Parameter comparisons hold only at the trunk level."
+  },
+  {
+   "zh": "[[b:bench-01-casp|CASP]] 条目为赛后数据复用，不计入报告数。",
+   "en": "The [[b:bench-01-casp|CASP]] entry is retrospective dataset use and does not count toward reported benchmarks."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2602.07735",
+   "title": {
+    "zh": "arXiv 2602.07735 v1",
+    "en": "arXiv 2602.07735 v1"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2602.07735",
+   "title": {
+    "zh": "论文全文（HTML）",
+    "en": "Paper full text (HTML)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260212470275/en",
+   "title": {
+    "zh": "商业产品发布新闻稿",
+    "en": "Commercial launch press release"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://terraytx.com/insights/emmi-predict-terrabind",
+   "title": {
+    "zh": "公司产品说明页",
+    "en": "Company product page"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2026-02-12 作为模型更新",
+   "now": "同日期但性质为新闻稿、kind 为未检出发布后更新，须标未核实",
+   "source_url": "https://www.businesswire.com/news/home/20260212470275/en",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "other_evaluations",
+   "was": "在一个高通量活性数据集上报告评测成绩",
+   "now": "该数据集在论文中只是训练数据来源，无评测成绩",
+   "source_url": "https://arxiv.org/html/2602.07735",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "release_milestones.official_announcement",
+  "background.funding",
+  "background.products_partnerships"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-terrabind/",
+  "en": "/bio/benchmark/models/terrabind/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文未给展开全名；商业产品名单列为别名",
+  "en": "The paper gives no expanded name; the commercial product name is listed as an alias"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1,
+   "retrospective-dataset-use": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

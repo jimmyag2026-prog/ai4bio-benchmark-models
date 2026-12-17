@@ -1,0 +1,345 @@
+{
+ "id": "model-starfunc",
+ "kind": "model",
+ "short_slug": "starfunc",
+ "names": {
+  "display": {
+   "zh": "StarFunc",
+   "en": "StarFunc"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方只用 StarFunc，无展开全名",
+   "en": "Official materials use StarFunc only; no expanded name"
+  },
+  "aliases": [
+   "StarFunc"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一方法；其前身 COFACTOR 不在本记录范围内",
+  "en": "A single method; its predecessor COFACTOR is outside this record"
+ },
+ "domain": "protein",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "融合结构、序列同源、互作、Pfam 家族与深度学习五路预测的蛋白功能（GO）预测方法",
+  "en": "Protein function (GO) predictor fusing structure, homology, interaction, Pfam-family and deep-learning predictions"
+ },
+ "org": {
+  "names": [
+   "University of Michigan (Computational Medicine and Bioinformatics; Biological Chemistry)",
+   "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "CN"
+ ],
+ "model_class": {
+  "zh": "蛋白功能预测（GO 融合）",
+  "en": "Protein function prediction (GO)"
+ },
+ "open_status": {
+  "code": "partial",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "提供 Singularity 镜像与数据库下载；下载页未列源码、版本号与许可条款",
+   "en": "A Singularity image and database archive are offered; the download page lists no source, version number or licence"
+  }
+ },
+ "first_release": {
+  "date": "2024-05-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1 posted",
+   "en": "bioRxiv preprint v1 posted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.05.15.594113",
+  "verification": "verified",
+  "note": {
+   "zh": "预印本 DOI 中的 05-15 不是发布日",
+   "en": "The 05-15 in the preprint DOI is not the posting date"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-05-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1 posted",
+    "en": "bioRxiv preprint v1 posted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.05.15.594113",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-04-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GPB 期刊版在线",
+    "en": "Genomics, Proteomics & Bioinformatics online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://academic.oup.com/gpb/advance-article/doi/10.1093/gpbjnl/qzag018/8606858",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 同为 2026-04-06",
+    "en": "Crossref gives the same date"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-04-06",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GPB 期刊版在线",
+   "en": "Journal version online"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://academic.oup.com/gpb/advance-article/doi/10.1093/gpbjnl/qzag018/8606858",
+  "verification": "verified",
+  "description": {
+   "zh": "期刊版摘要写明在大规模基准与 CAFA5 盲测中验证；服务器页脚版权年为 2025，无版本号与更新日期",
+   "en": "The journal abstract states validation in large-scale benchmarks and CAFA5 blind testing; the server footer shows copyright 2025 with no version or update date"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有期刊版发表",
+  "en": "Journal version published within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把五路独立预测——AlphaFold DB 与 BioLiP 的结构模板、UniProt-GOA 序列同源、STRING 互作伙伴、Pfam 家族和一个无模板深度学习模型——用随机森林合并成 GO 术语预测；输入为 30–1500 残基的 PDB 结构。",
+  "en": "Combines five independent predictions - structure templates from AlphaFold DB and BioLiP, UniProt-GOA sequence homologs, STRING interaction partners, Pfam families and a template-free deep-learning model - with random forests into Gene Ontology term predictions; input is a PDB structure of 30-1,500 residues."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "依赖 AlphaFold DB、BioLiP、UniProt-GOA、STRING、Pfam 等公开库",
+    "en": "Relies on public resources: AlphaFold DB, BioLiP, UniProt-GOA, STRING and Pfam"
+   },
+   "source_url": "https://seq2fun.dcmb.med.umich.edu/StarFunc"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "深度学习分支的训练数据未在已读页面中说明",
+    "en": "The deep-learning branch's training data is not described in the pages read"
+   },
+   "source_url": "https://academic.oup.com/gpb/advance-article/doi/10.1093/gpbjnl/qzag018/8606858"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://seq2fun.dcmb.med.umich.edu/StarFunc"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://seq2fun.dcmb.med.umich.edu/StarFunc"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-17-cafa",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "CAFA5 blind round, team hfm7zc (17a)",
+   "source_url": "https://seq2fun.dcmb.med.umich.edu/StarFunc",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "参赛由服务器页与论文自述；组织方评估材料是否点名未核；名次不在此转引",
+    "en": "Participation comes from the server page and the paper; whether the organizers' own materials name it is unchecked; no rank is quoted here"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "预印本的独立测试集",
+    "en": "Independent test set in the preprint"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "预印本称在独立测试集上优于对照；全文页未能打开，细节未核",
+    "en": "The preprint states it beats comparisons on an independent test set; the full-text page could not be opened, so details are unchecked"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在大规模基准与 CAFA5 盲测中优于领先的深度学习方法和传统模板方法。",
+  "en": "Developers report: it outperformed leading deep-learning methods and conventional template-based predictors in large-scale benchmarking and CAFA5 blind testing."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方评测；CAFA5 表现只见于开发方材料",
+  "en": "No third-party evaluation was found; CAFA5 performance appears only in the developers' materials"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "密歇根大学计算医学与生物信息学系、生物化学系，与中国科学院深圳先进技术研究院的学术合作；服务器托管在密歇根大学。",
+   "en": "An academic collaboration of two University of Michigan departments and the Shenzhen Institutes of Advanced Technology of the Chinese Academy of Sciences; the server is hosted at the University of Michigan."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "已读页面未列出资助方",
+   "en": "The pages read list no funders"
+  },
+  "products_partnerships": null,
+  "products_partnerships_null_reason": {
+   "zh": "已读页面未提商业产品或合作",
+   "en": "The pages read mention no product or partnership"
+  },
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "CAFA5 表现只来自开发方材料，组织方评估论文是否点名未核实，因此配对按自报且口径修改处理。",
+   "en": "CAFA5 performance comes only from the developers' materials and whether the organizers' assessment names it is unchecked, so the pairing is treated as self-reported with a modified protocol."
+  },
+  {
+   "zh": "服务器页没有版本号与更新日期，更新以论文日期为准。",
+   "en": "The server page has no version number or update date, so updates follow the paper dates."
+  },
+  {
+   "zh": "以容器镜像加数据库形式分发，未见源码与许可条款。",
+   "en": "Distributed as a container image plus database, with no source or licence terms shown."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "bioRxiv 全文页两次返回 403，CAFA5 名次与训练细节无法在本轮核对。",
+   "en": "The bioRxiv full-text page returned 403 twice, so the CAFA5 rank and training details could not be checked."
+  },
+  {
+   "zh": "期刊版页面只有摘要与元数据，方法与可用性章节未核。",
+   "en": "The journal page offers only the abstract and metadata, so methods and availability sections are unchecked."
+  },
+  {
+   "zh": "下载页没有许可条款，使用权利不明。",
+   "en": "The download page states no licence, so usage rights are unclear."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://seq2fun.dcmb.med.umich.edu/StarFunc",
+   "title": {
+    "zh": "官方服务器页",
+    "en": "Official server page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://seq2fun.dcmb.med.umich.edu/StarFunc/download.html",
+   "title": {
+    "zh": "官方下载页",
+    "en": "Official download page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://academic.oup.com/gpb/advance-article/doi/10.1093/gpbjnl/qzag018/8606858",
+   "title": {
+    "zh": "GPB 期刊版（摘要页）",
+    "en": "Journal version (abstract page)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1093/gpbjnl/qzag018",
+   "title": {
+    "zh": "期刊版（DOI）",
+    "en": "Journal version (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2024.05.15.594113",
+   "title": {
+    "zh": "预印本",
+    "en": "Preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.05.15.594113",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1093/gpbjnl/qzag018",
+   "title": {
+    "zh": "期刊版发表日（Crossref）",
+    "en": "Journal publication date (Crossref)"
+   },
+   "kind": "package-registry",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "training_data.b_private_licensed",
+  "other_evaluations[0]",
+  "benchmarks_reported[0]",
+  "open_status.weights"
+ ],
+ "as_of": "2026-12-08",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-starfunc/",
+  "en": "/bio/benchmark/models/starfunc/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

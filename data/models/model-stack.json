@@ -1,0 +1,410 @@
+{
+ "id": "model-stack",
+ "kind": "model",
+ "short_slug": "stack",
+ "names": {
+  "display": {
+   "zh": "Stack",
+   "en": "Stack"
+  },
+  "full": null,
+  "aliases": [
+   "Stack-Large"
+  ],
+  "ambiguous_aliases": [
+   "Stack"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只有一个公开规格；配套预测集不是独立模型",
+  "en": "Only one public size exists, and the companion prediction set is not a separate model"
+ },
+ "domain": "single-cell",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "单细胞基础模型，用提示中的示例细胞做上下文学习，无需微调",
+  "en": "Single-cell foundation model doing in-context learning from example cells in the prompt, without fine-tuning"
+ },
+ "org": {
+  "names": [
+   "Arc Institute"
+  ],
+  "global_entity_ids": [
+   "arc-institute"
+  ]
+ },
+ "org_type": "nonprofit-institute",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "单细胞基础模型（上下文学习）",
+  "en": "Single-cell foundation model (in-context learning)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "non-commercial",
+  "weights_license": "Arc Research Institute Stack Model Non-Commercial License (last updated 2025-06-23) plus Acceptable Use Policy",
+  "code_license": "CC BY-NC-SA 4.0 (repository LICENSE)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 CC BY-NC-SA 4.0，权重另用 Arc 非商业许可；商业实体资助的研究不算非商业；模型库无门槛",
+   "en": "Code is CC BY-NC-SA 4.0 and weights use a separate Arc non-commercial licence; research sponsored by a commercial entity does not count as non-commercial; no access gate on the model hub"
+  }
+ },
+ "first_release": {
+  "date": "2026-01-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v1 posted（10.64898/2026.01.09.698608）",
+   "en": "Preprint v1 posted (10.64898/2026.01.09.698608)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.crossref.org/works/10.64898/2026.01.09.698608",
+  "verification": "verified",
+  "note": {
+   "zh": "代码 v0.1.1 次日（2026-01-10）发布",
+   "en": "Code v0.1.1 followed the next day (2026-01-10)"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-01-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1 posted",
+    "en": "Preprint v1 posted"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.64898/2026.01.09.698608",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2026-01-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.64898/2026.01.09.698608",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-01-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub v0.1.1",
+    "en": "GitHub v0.1.1"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/ArcInstitute/stack/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2026-01-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "权重随发布上线模型库，非商业许可",
+    "en": "Weights on the model hub at launch under a non-commercial licence"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://arcinstitute.org/news/foundation-model-stack",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-01-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方发布页",
+    "en": "Developer launch page"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://arcinstitute.org/news/foundation-model-stack",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-06-08",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v2 posted",
+   "en": "Preprint v2 posted"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.crossref.org/works/10.64898/2026.01.09.698608",
+  "verification": "verified",
+  "description": {
+   "zh": "预印本 v2 上线；此前为 GitHub v0.1.3（2026-03-16，依赖修复），也是最后一个版本发布。未检出期刊版本",
+   "en": "Preprint v2 posted; the earlier event is GitHub v0.1.3 (2026-03-16, dependency fixes), the last release. No journal version found"
+  },
+  "note": {
+   "zh": "原记最近更新为仅维护提交，已改为更晚的论文修订",
+   "en": "The latest update was recorded as maintenance-only; corrected to the later paper revision"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有论文修订与版本发布",
+  "en": "Paper revision and a version release within 12 months"
+ },
+ "what_it_does": {
+  "zh": "预训练后在推理时用提示里的参考细胞表达某种条件（扰动、疾病状态等），把该条件迁移到目标细胞群而不更新权重；配套发布了约两万个「细胞类型 × 组织 × 扰动」组合的预测响应集合，组织谱系取自一个公开人体图谱。与同机构的 [[m:model-state|STATE]] 相比，它不是在扰动数据上专训的响应预测器，而是通用上下文模型。",
+  "en": "After pretraining, reference cells in the prompt express a condition (a perturbation, a disease state) that the model transfers to target cells without updating weights; a companion release contains about twenty thousand predicted responses across cell type, tissue and perturbation combinations, with tissue lineages taken from a public human atlas. Unlike the institute's [[m:model-state|STATE]], it is a general in-context model rather than a response predictor trained on perturbation data."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "预训练用一套公开计数集的 1.49 亿细胞；后训练 5,500 万细胞，来源含一个公开细胞图谱与 Parse Biosciences 产出的外周血扰动数据",
+    "en": "Pretrained on 149 million cells from a public count collection; post-trained on 55 million cells from a public cell atlas and peripheral-blood perturbation data produced by Parse Biosciences"
+   },
+   "source_url": "https://arcinstitute.org/news/foundation-model-stack"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "开发方自产无；后训练用到的扰动数据由第三方公司产出",
+    "en": "None by the developer; the perturbation data used in post-training was produced by a third-party company"
+   },
+   "source_url": "https://arcinstitute.org/news/foundation-model-stack"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "配套预测集未经湿实验验证",
+    "en": "The companion prediction set has no wet-lab validation"
+   },
+   "source_url": "https://arcinstitute.org/news/foundation-model-stack"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-24-vcc",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://doi.org/10.64898/2026.01.09.698608",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "开发方自划的扰动集，对手是各评测集上从零训练的两个传统方法与若干基础模型；发布页与预印本均无可引用数值。挑战赛主张在发布页上并不存在",
+    "en": "Developer-defined perturbation sets against two classical methods trained from scratch per set plus several foundation models; neither the launch page nor the preprint gives citable numbers. The challenge claim does not appear on the launch page"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "大规模预测响应集合",
+    "en": "Large predicted-response set"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "约两万个组合的预测响应，全部为纯预测、无湿实验验证，是假设库而非事实",
+    "en": "About twenty thousand predicted combinations, all prediction with no wet-lab validation: a hypothesis library, not facts"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "扰动数口径冲突",
+    "en": "Conflicting perturbation counts"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "不同版本材料给出两套扰动总数，发布页只给组合数而不给总数，引用时须说明来源版本",
+    "en": "Different versions of the material give two perturbation totals while the launch page gives only combination counts; cite the source version"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：上下文学习使模型无需微调即可迁移条件，并在扰动预测上一致优于从零训练的传统方法与其他基础模型。",
+  "en": "Developers report: in-context learning transfers conditions without fine-tuning and consistently beats classical methods trained from scratch and other foundation models on perturbation prediction."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出任何第三方评测或复现；独立文献对该任务的线性与均值基线结论未在本模型上验证",
+  "en": "No third-party evaluation or replication was found, and the independent literature's findings about linear and mean baselines on this task have not been tested on this model"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方 Arc Institute 是总部在加州 Palo Alto 的独立非营利研究机构，2021-12-15 启动，与 Stanford、UC Berkeley、UCSF 三校合作；核心研究员享有多年可续资助并可与大学教职并任。员工数无可引用官方口径。",
+   "en": "Arc Institute, the developer, is an independent non-profit research organisation headquartered in Palo Alto, California, launched on 2021-12-15 in partnership with Stanford, UC Berkeley and UCSF; its core investigators hold multi-year renewable funding alongside university appointments. No citable official headcount exists."
+  },
+  "funding": {
+   "zh": "非营利，由创始捐赠人长期资助；UC Berkeley 新闻稿称 Arc 启动时已从创始捐赠人处募得逾 6.5 亿美元。2024 年预算各来源口径不一，不给单一数字。",
+   "en": "Non-profit and funded long-term by founding donors; UC Berkeley's announcement says Arc had raised more than USD 650 million from them at launch. 2024 budget figures differ between sources, so no single number is given."
+  },
+  "products_partnerships": {
+   "zh": "预训练数据为 Arc 自建的 scBaseCount（属 Arc Virtual Cell Atlas）；后训练数据含 CELLxGENE 与 Parse Biosciences 的 PBMC 扰动数据集。同门模型有 [[m:model-state|STATE]] 与 [[m:model-evo-2|Evo 2]]，三者同属 Arc 的虚拟细胞计划。",
+   "en": "Pretraining used Arc's own scBaseCount (part of the Arc Virtual Cell Atlas); post-training used CELLxGENE and Parse Biosciences' PBMC perturbation dataset. Sibling models are [[m:model-state|STATE]] and [[m:model-evo-2|Evo 2]] under Arc's virtual-cell initiative."
+  },
+  "related_models": [
+   "model-state",
+   "model-evo-2",
+   "model-tahoe-x1"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "对手主要是两个传统方法与其他基础模型，独立文献显示线性与均值基线在扰动预测上很难被超过，而这些基线未被纳入对比。",
+   "en": "Comparisons are mainly against two classical methods and other foundation models; the independent literature finds linear and mean baselines hard to beat on perturbation prediction, and those baselines are absent here."
+  },
+  {
+   "zh": "约两万条预测响应没有湿实验验证，不能当作已证实的生物结论。",
+   "en": "The roughly twenty thousand predicted responses have no wet-lab validation and are not established biology."
+  },
+  {
+   "zh": "[[b:bench-24-vcc|挑战赛]]上没有公开得分，名次无从谈起。",
+   "en": "No public score exists on the [[b:bench-24-vcc|challenge]], so there is no standing to speak of."
+  },
+  {
+   "zh": "扰动数据来自第三方公司，归因时不能写成开发方自产。",
+   "en": "The perturbation data came from a third-party company and must not be attributed to the developer."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "唯一站内配对为改协议自报，且无可引用数值。",
+   "en": "The only site pairing is self-reported under a modified protocol with no citable numbers."
+  },
+  {
+   "zh": "无期刊版本，仅预印本两版。",
+   "en": "No journal version; only two preprint versions."
+  },
+  {
+   "zh": "扰动总数在不同材料间冲突。",
+   "en": "Perturbation totals conflict between materials."
+  },
+  {
+   "zh": "权重为非商业许可。",
+   "en": "Weights carry a non-commercial licence."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.64898/2026.01.09.698608",
+   "title": {
+    "zh": "预印本",
+    "en": "Preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.64898/2026.01.09.698608",
+   "title": {
+    "zh": "预印本版本记录",
+    "en": "Preprint version record"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arcinstitute.org/news/foundation-model-stack",
+   "title": {
+    "zh": "开发方发布页",
+    "en": "Developer launch page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/ArcInstitute/stack/releases",
+   "title": {
+    "zh": "代码仓库 releases",
+    "en": "Code repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2026-03-16，仅代码维护",
+   "now": "2026-06-08，预印本 v2（论文修订）",
+   "source_url": "https://api.crossref.org/works/10.64898/2026.01.09.698608",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": "[[b:bench-24-vcc|挑战赛]]相关主张",
+   "now": "发布页未提挑战赛、无得分；只保留开发方自划扰动集的改协议自报",
+   "source_url": "https://arcinstitute.org/news/foundation-model-stack",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "代码公开，许可证全文本轮未取到，只记权重为非商业许可",
+    "en": "Code was listed as public with the licence text not retrieved, and only the weights were recorded as non-commercial"
+   },
+   "now": {
+    "zh": "代码为 CC BY-NC-SA 4.0；权重为 Arc 非商业许可加可接受使用政策，商业实体资助的研究亦不属非商业",
+    "en": "The code is CC BY-NC-SA 4.0, and the weights are under the Arc non-commercial licence plus an acceptable use policy, with research sponsored by a commercial entity also excluded from non-commercial"
+   },
+   "source_url": "https://github.com/ArcInstitute/stack",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "open_status.code_license",
+  "other_evaluations[1]"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-stack/",
+  "en": "/bio/benchmark/models/stack/"
+ },
+ "names_full_null_reason": {
+  "zh": "预印本未给展开全名",
+  "en": "The preprint gives no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库有开发机构页，但无该模型自身的实体页",
+  "en": "The site-wide entity library has a page for the developing institute but none for the model itself"
+ },
+ "status_head": null
+}

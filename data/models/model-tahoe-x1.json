@@ -1,0 +1,445 @@
+{
+ "id": "model-tahoe-x1",
+ "kind": "model",
+ "short_slug": "tahoe-x1",
+ "names": {
+  "display": {
+   "zh": "Tahoe-x1",
+   "en": "Tahoe-x1"
+  },
+  "full": null,
+  "aliases": [
+   "Tahoe-x1",
+   "Tx1-70M",
+   "Tx1-1.3B",
+   "Tx1-3B"
+  ],
+  "ambiguous_aliases": [
+   "Tahoe"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "三档参数为同一模型规格，不是家族成员",
+  "en": "The three parameter sizes are configurations of one model, not family members"
+ },
+ "domain": "single-cell",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "单细胞基础模型，掩码预训练编码器，含扰动数据的大规模预训练",
+  "en": "Single-cell foundation model: masked-pretraining encoder trained at scale including perturbation data"
+ },
+ "org": {
+  "names": [
+   "Tahoe Therapeutics"
+  ],
+  "global_entity_ids": [
+   "tahoe-therapeutics"
+  ]
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "单细胞基础模型（掩码预训练编码器）",
+  "en": "Single-cell foundation model (masked-pretraining encoder)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Apache-2.0",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "三档权重与代码均以宽松许可公开",
+   "en": "All three weight sizes and the code are public under a permissive licence"
+  }
+ },
+ "first_release": {
+  "date": "2025-10-10",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "代码与权重的首个版本发布（v0.1.0）；预印本 2025-10-23 稍晚",
+   "en": "First code and weights release (v0.1.0); the preprint followed on 2025-10-23"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/tahoebio/tahoe-x1/releases",
+  "verification": "verified",
+  "note": {
+   "zh": "模型库仓库 2025-08-25 创建（当时仅 README），按口径不作首发",
+   "en": "The model-hub repository was created 2025-08-25 with a README only; repository creation is not used as first release"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-10-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "v0.1.0 发布",
+    "en": "v0.1.0 release"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/tahoebio/tahoe-x1/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-10-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1（10.1101/2025.10.23.683759）",
+    "en": "Preprint v1 (10.1101/2025.10.23.683759)"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1101/2025.10.23.683759",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-10-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub v0.1.0",
+    "en": "GitHub v0.1.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/tahoebio/tahoe-x1/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2025-10-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "权重随代码以宽松许可发布",
+    "en": "Weights released with the code under a permissive licence"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/tahoebio/Tahoe-x1",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-06-03",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "仓库新增扰动教程",
+   "en": "Perturbation tutorial added to the repository"
+  },
+  "event_kind": "code-maintenance-only",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/tahoebio/tahoe-x1/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "仓库新增扰动教程，属维护性改动；本轮未检出新版本或期刊发表。此为最近一次有出处的事件",
+   "en": "A perturbation tutorial was added to the repository, a maintenance change; no new version or journal publication was found this round. This is the latest sourced event"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "仅维护性提交，无新版本或期刊发表",
+  "en": "Maintenance commits only, with no new version or journal publication"
+ },
+ "what_it_does": {
+  "zh": "用编码器做掩码语言建模，强调以扰动数据参与预训练，下游覆盖基因必需性、细胞类型分类与扰动响应预测。开发方称计算效率比既有细胞状态模型高数倍到数十倍，属公司自述、未独立验证。与 [[m:model-state|STATE]] 共用同一套扰动语料，但本模型是表示学习型基础模型，后者是响应预测器；与 [[m:model-stack|Stack]] 的上下文学习路线亦不同。",
+  "en": "Masked language modelling with an encoder, with perturbation data deliberately included in pretraining; downstream tasks span gene essentiality, cell-type classification and perturbation response. The developers claim several-fold to tens-of-fold better compute efficiency than existing cell-state models - a company statement, not independently verified. It shares a perturbation corpus with [[m:model-state|STATE]] but is a representation-learning foundation model rather than a response predictor, and differs again from the in-context route of [[m:model-stack|Stack]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "两个公开单细胞图谱与计数集，与自产语料合计 2.66 亿条单细胞图谱",
+    "en": "Two public single-cell atlases and count collections, totalling 266 million single-cell profiles with the in-house corpus"
+   },
+   "source_url": "https://huggingface.co/tahoebio/Tahoe-x1"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "yes",
+   "detail": {
+    "zh": "自产扰动语料：约 1 亿条图谱、1,100 个小分子扰动、50 个癌细胞系；数据方与模型方为同一公司",
+    "en": "In-house perturbation corpus: about 100 million profiles, 1,100 small-molecule perturbations, 50 cancer cell lines; the data producer and the model developer are the same company"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.02.20.639398"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://doi.org/10.1101/2025.10.23.683759"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "自产扰动语料规模（训练数据，非验证实验）",
+    "en": "In-house perturbation corpus scale (training data, not a validation campaign)"
+   },
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "约 1 亿条图谱、1,100 个小分子扰动、50 个癌细胞系；预训练合计 2.66 亿细胞",
+    "en": "About 100 million profiles, 1,100 small-molecule perturbations, 50 cancer cell lines; 266 million cells in pretraining"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "primary paper v3",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.02.20.639398",
+   "date": {
+    "date": "2025-10-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "本模型预印本同期的数据描述",
+     "en": "Data description alongside this model's preprint"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://api.crossref.org/works/10.1101/2025.10.23.683759",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "开发方自有实验平台产出，用于训练而非验证",
+    "en": "Produced on the developer's own experimental platform, used for training rather than validation"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "扰动数按本轮裁定取 1,100；新闻稿流传的约 1,200 不采用，同一修正也用于 [[m:model-state|STATE]] 的训练数据行",
+    "en": "The perturbation count is 1,100 this round; the ~1,200 figure circulating in press releases is not used, and the same fix applies to the training-data line of [[m:model-state|STATE]]"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-24-vcc",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://doi.org/10.1101/2025.10.23.683759",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "留出细胞背景的扰动响应预测，开发方自建口径并明确不是挑战赛；摘要与模型卡均未给数值",
+    "en": "Held-out-context perturbation response under a developer-defined setup explicitly stated not to be the challenge; neither the abstract nor the model card gives numbers"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "公开基因必需性数据集",
+    "en": "Public gene-essentiality dataset"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "整体与细胞背景特异的必需性预测；用的是公开 CRISPR 筛选数据，与扰动响应预测不是一回事，摘要与模型卡只给结论不给数值",
+    "en": "Global and context-specific essentiality prediction on public CRISPR screening data, which is a different task from perturbation response; the abstract and model card state conclusions without numbers"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "癌症标志基因与细胞类型分类",
+    "en": "Cancer hallmark genes and cell-type classification"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "摘要称四项任务全部达到当时最好水平，无可引用数值",
+    "en": "The abstract claims state-of-the-art on all four tasks with no citable figures"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "计算效率自述",
+    "en": "Compute-efficiency claim"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "公司称效率高出数倍到数十倍，未独立验证",
+    "en": "The company claims several-fold to tens-of-fold higher efficiency, not independently verified"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：以自产扰动数据参与预训练，使模型在必需性、标志基因、细胞类型与留出背景扰动响应四项上同时达到当时最好水平，且计算效率更高。",
+  "en": "Developers report: including their own perturbation data in pretraining puts the model at state of the art on essentiality, hallmark genes, cell typing and held-out-context perturbation response at once, with better compute efficiency."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方评测或复现；同一数据方的语料也被另一机构模型使用，但那不是对本模型的评测",
+  "en": "No third-party evaluation or replication was found; another institute's model uses the same data producer's corpus, but that is not an evaluation of this model"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方 Tahoe Therapeutics 原名 Vevo Therapeutics，2022 年基于 UCSF 的科研成果创立，总部加州 South San Francisco，2025-04-23 宣布更名为 Tahoe。核心资产是其 Mosaic 实验平台与自产扰动数据集。员工数无可引用口径。",
+   "en": "Tahoe Therapeutics, the developer, was founded in 2022 as Vevo Therapeutics on research from UCSF, is headquartered in South San Francisco, California, and announced its rename to Tahoe on 2025-04-23. Its core assets are its Mosaic experimental platform and in-house perturbation datasets. No citable headcount exists."
+  },
+  "funding": {
+   "zh": "风投支持，两轮累计 4,200 万美元；最近一轮为 2025-08-11 宣布的 3,000 万美元，Amplify Partners 领投，用于建设十亿级单细胞数据集。据媒体报道公司估值约 1.2 亿美元，公司未披露。",
+   "en": "Venture-backed, with USD 42 million raised across two rounds; the latest, USD 30 million announced on 2025-08-11, was led by Amplify Partners to build a billion-cell dataset. Media reports put the valuation at about USD 120 million, which the company has not disclosed."
+  },
+  "products_partnerships": {
+   "zh": "Tahoe-100M 样本制备用 Parse Biosciences 的 GigaLab、测序用 Ultima Genomics，2025-02-25 作为 Arc Institute Virtual Cell Atlas 首个数据集开源；2026-01-12 与 Arc Institute、Biohub 宣布联合生成逾 1.2 亿单细胞测量的扰动数据集，先三方共享后开源；2026-01-13 宣布与 Alloy Therapeutics 成立抗体药物偶联物合资公司，条款未披露。[[m:model-state|STATE]] 用同一语料训练。",
+   "en": "Tahoe-100M used Parse Biosciences' GigaLab for sample preparation and Ultima Genomics for sequencing, and was open-sourced on 2025-02-25 as the first dataset of Arc Institute's Virtual Cell Atlas; on 2026-01-12 Tahoe, Arc Institute and Biohub announced a joint perturbation dataset of over 120 million single-cell measurements, shared among them before open release; on 2026-01-13 it announced an antibody-drug conjugate joint venture with Alloy Therapeutics on undisclosed terms. [[m:model-state|STATE]] trains on the same corpus."
+  },
+  "related_models": [
+   "model-state",
+   "model-stack",
+   "model-x-cell"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "必需性评测用的是公开 CRISPR 数据，与扰动响应预测不是一回事；四项「最好水平」只有结论没有数值。",
+   "en": "The essentiality evaluation uses public CRISPR data, a different task from perturbation response, and the four state-of-the-art claims come without numbers."
+  },
+  {
+   "zh": "数据自产使其不依赖第三方语料，但训练与评测同分布的风险也随之存在。",
+   "en": "Producing its own data removes third-party dependence but brings the risk that training and evaluation share one distribution."
+  },
+  {
+   "zh": "效率倍数为公司自述，未独立验证。",
+   "en": "The efficiency multiple is a company statement that has not been independently verified."
+  },
+  {
+   "zh": "没有 [[b:bench-24-vcc|盲测挑战]]得分，无法与其他扰动模型在同一盲测上比较。",
+   "en": "With no [[b:bench-24-vcc|blind challenge]] score it cannot be compared with other perturbation models on the same blind test."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "唯一站内配对为改协议自报，且开发方明确不是挑战赛口径。",
+   "en": "The only site pairing is self-reported under a modified protocol that the developers say is not the challenge."
+  },
+  {
+   "zh": "无期刊版本；最近事件仅为仓库维护。",
+   "en": "No journal version; the latest event is repository maintenance only."
+  },
+  {
+   "zh": "扰动数在新闻稿与论文间冲突，本轮取论文口径。",
+   "en": "Perturbation counts conflict between press releases and the paper; the paper's figure is used."
+  },
+  {
+   "zh": "自产数据进入训练集，评测与训练同分布的风险需在解读时注明。",
+   "en": "In-house data enters the training set, so the within-distribution risk must be stated when reading results."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1101/2025.10.23.683759",
+   "title": {
+    "zh": "预印本",
+    "en": "Preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/tahoebio/Tahoe-x1",
+   "title": {
+    "zh": "权重与模型卡",
+    "en": "Weights and model card"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://github.com/tahoebio/tahoe-x1/releases",
+   "title": {
+    "zh": "代码仓库 releases",
+    "en": "Code repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.02.20.639398",
+   "title": {
+    "zh": "自产扰动语料论文",
+    "en": "In-house perturbation corpus paper"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arcinstitute.org/news/arc-vevo",
+   "title": {
+    "zh": "语料开源公告（第三方机构）",
+    "en": "Corpus open-sourcing announcement (third-party institute)"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "training_data.c_own_wetlab_for_training",
+   "was": "约 1,100–1,200 种药物",
+   "now": "1,100 个小分子扰动（约 1,200 仅见新闻稿）",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.02.20.639398",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "first_release",
+   "was": "2025-10（预印本）",
+   "now": "2025-10-10（代码与权重首个版本）",
+   "source_url": "https://github.com/tahoebio/tahoe-x1/releases",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.weights_release",
+  "other_evaluations[2]",
+  "background.products_partnerships"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-tahoe-x1/",
+  "en": "/bio/benchmark/models/tahoe-x1/"
+ },
+ "names_full_null_reason": {
+  "zh": "预印本与模型卡只用型号名",
+  "en": "The preprint and model card use the product name only"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库有开发公司页，但无该模型自身的实体页",
+  "en": "The site-wide entity library has a page for the developing company but none for the model itself"
+ },
+ "status_head": null
+}

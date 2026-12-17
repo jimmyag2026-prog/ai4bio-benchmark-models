@@ -1,0 +1,330 @@
+{
+ "id": "model-rsalor",
+ "kind": "model",
+ "short_slug": "rsalor",
+ "names": {
+  "display": {
+   "zh": "RSALOR",
+   "en": "RSALOR"
+  },
+  "full": {
+   "zh": "相对溶剂可及性 × 对数几率比（RSA × LOR）",
+   "en": "Relative Solvent Accessibility × Log Odd Ratio (RSA × LOR)"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "RSALOR",
+   "RSA*LOR",
+   "rsalor"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖 RSALOR；同组的 StructureDCA 是另一个上位性模型，有独立仓库",
+  "en": "Covers RSALOR only; the same group's StructureDCA is a separate epistatic model with its own repository"
+ },
+ "domain": "protein",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "把比对对数几率比乘以溶剂可及性的无参数突变效应打分",
+  "en": "Parameter-free score: alignment log-odds ratio scaled by solvent accessibility"
+ },
+ "org": {
+  "names": [
+   "Université Libre de Bruxelles (Computational Biology and Bioinformatics)",
+   "Interuniversity Institute of Bioinformatics in Brussels"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "BE"
+ ],
+ "model_class": {
+  "zh": "MSA+结构打分（无训练）",
+  "en": "MSA+structure score (no training)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "GitHub 与 PyPI 的包代码为 MIT；方法无自由参数，没有权重可发布",
+   "en": "Code on GitHub and PyPI is MIT; the method has no free parameters, so there are no weights to release"
+  }
+ },
+ "first_release": {
+  "date": "2024-12-20",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "PyPI 首个发布 1.0.0",
+   "en": "First PyPI release 1.0.0"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": "2024-12-20T02:24:22Z",
+  "source_url": "https://pypi.org/project/rsalor/1.0.0/",
+  "verification": "verified",
+  "note": {
+   "zh": "早于预印本 v1（2025-02-04）",
+   "en": "Earlier than preprint v1 (2025-02-04)"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-02-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.02.03.636212",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-05-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Bioinformatics 在线发表",
+    "en": "Bioinformatics online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1093/bioinformatics/btaf322",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 在线日",
+    "en": "Crossref online date"
+   }
+  },
+  "code_release": {
+   "date": "2024-12-20",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "PyPI 首个发布 1.0.0",
+    "en": "First PyPI release 1.0.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2024-12-20T02:24:22Z",
+   "source_url": "https://pypi.org/project/rsalor/1.0.0/",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-12-02",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "PyPI 发布 1.1.13",
+   "en": "PyPI release 1.1.13"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2026-12-02T13:30:47Z",
+  "source_url": "https://pypi.org/project/rsalor/",
+  "verification": "verified",
+  "description": {
+   "zh": "1.1.12（2026-12-01）新增 MSA.eval_sequence 与路径输入；1.1.13 计算相对溶剂可及性时忽略水原子",
+   "en": "1.1.12 (2026-12-01) added MSA.eval_sequence and path inputs; 1.1.13 ignores water atoms when computing solvent accessibility"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026 年多次发布，最近 2026-12-02",
+  "en": "Several releases in 2026, latest 2026-12-02"
+ },
+ "what_it_does": {
+  "zh": "为目标蛋白的每个单点错义突变计算 RSA×LOR 分数：LOR 取自同源序列比对中野生型与突变型氨基酸频率的对数几率比，再乘以该位点相对溶剂可及性。无自由参数、无需训练；可自备比对与结构，或在 Colab 笔记本中自动获取。",
+  "en": "Computes an RSA×LOR score for every single-site missense mutation: the LOR is the log-odds ratio of wild-type and mutant residue frequencies in a homologous alignment, scaled by the site's relative solvent accessibility. No free parameters and no training; supply an alignment and structure, or let the Colab notebook fetch them."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "no",
+   "detail": {
+    "zh": "无训练；评估用 ProteinGym 提供的比对与 AlphaFold 结构",
+    "en": "No training; evaluation uses the alignments and AlphaFold structures supplied by ProteinGym"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202862/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202862/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202862/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "无湿实验；仅用既有 ProteinGym 数据",
+    "en": "No wet lab; existing ProteinGym data only"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202862/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "ProteinGym zero-shot substitutions, 217 DMS assays; board entry RSALOR (model type Structure & MSA), average Spearman 0.465, bootstrap SE 0.007 (02c)",
+   "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "条目由开发团队按 ProteinGym 仓库接口集成（README 致谢）",
+    "en": "Integrated by its developers through the ProteinGym repository (README acknowledgement)"
+   }
+  }
+ ],
+ "other_evaluations": [],
+ "claimed_advantage": {
+  "zh": "开发方称：这一简单分数在 ProteinGym 上与多数更复杂的预测器相当或略好。",
+  "en": "Developers report: this simple score performs on par with or slightly better than most benchmarked predictors, many far more complex."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "ProteinGym 官方榜单收录 RSALOR（217 个 assay 平均 Spearman 0.465）；条目由开发团队集成。",
+  "en": "The official ProteinGym board lists RSALOR (mean Spearman 0.465 over 217 assays); the entry was integrated by its developers."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "比利时布鲁塞尔自由大学计算生物学与生物信息学团队及布鲁塞尔校际生物信息学研究所；学术团队，仓库在 3BioCompBio 组织下。",
+   "en": "The Computational Biology and Bioinformatics team at Université Libre de Bruxelles and the Interuniversity Institute of Bioinformatics in Brussels; an academic team, repository under the 3BioCompBio organisation."
+  },
+  "funding": {
+   "zh": "论文致谢：比利时国家科学研究基金会（F.R.S.-FNRS）PDR 项目；两位作者另获 FNRS-FRIA 与瓦隆大区 Win4Doc 博士资助。",
+   "en": "The paper acknowledges a Belgian F.R.S.-FNRS PDR project; two authors also hold FNRS-FRIA and Walloon Region Win4Doc PhD grants."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "同组另有上位性模型 StructureDCA（独立仓库与 PyPI 包）；RSALOR 提供 Colab 笔记本作为免安装入口。",
+   "en": "The group also has the epistatic model StructureDCA (own repository and PyPI package); RSALOR offers a Colab notebook as an install-free entry."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "分数只含比对保守度与溶剂可及性两项，榜上的成绩说明简单特征已有可观信号，不代表模型更复杂就更好或更差。",
+   "en": "The score has only alignment conservation and solvent accessibility, so it shows how much signal simple features carry; it does not rank complexity."
+  },
+  {
+   "zh": "结果取决于输入比对与结构质量，ProteinGym 评估用的是榜方提供的比对和 AlphaFold 结构。",
+   "en": "Results depend on alignment and structure quality; ProteinGym uses alignments and AlphaFold structures it supplies."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "论文摘要（搜索摘要）称在 218 个数据集上平均 0.473，与榜单 217 个 assay 的 0.465 口径不同，未在全文核对。",
+   "en": "A search summary of the abstract cites 0.473 over 218 datasets versus the board's 0.465 over 217 assays; not checked in the full text."
+  },
+  {
+   "zh": "PyPI 元数据未填许可字段，许可以 GitHub 的 LICENSE 文件（MIT）为准。",
+   "en": "PyPI metadata leaves the licence field empty; the GitHub LICENSE file (MIT) is authoritative."
+  },
+  {
+   "zh": "榜单 CSV 末次提交 2025-06-13，之后的榜单变动未核。",
+   "en": "The board CSV was last committed 2025-06-13; later changes were not checked."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202862/",
+   "title": {
+    "zh": "论文全文（Bioinformatics，公共存档）",
+    "en": "Paper full text (Bioinformatics, public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1093/bioinformatics/btaf322",
+   "title": {
+    "zh": "Bioinformatics 论文（DOI）",
+    "en": "Bioinformatics paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.02.03.636212",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/3BioCompBio/RSALOR",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/rsalor/",
+   "title": {
+    "zh": "PyPI 发布页",
+    "en": "PyPI release page"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "title": {
+    "zh": "ProteinGym 零样本替换榜单 CSV",
+    "en": "ProteinGym zero-shot substitutions board CSV"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "caveats[0] (218-dataset figure from a search summary)"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-rsalor/",
+  "en": "/bio/benchmark/models/rsalor/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

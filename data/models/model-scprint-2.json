@@ -1,0 +1,392 @@
+{
+ "id": "model-scprint-2",
+ "kind": "model",
+ "short_slug": "scprint-2",
+ "names": {
+  "display": {
+   "zh": "scPRINT-2",
+   "en": "scPRINT-2"
+  },
+  "full": null,
+  "aliases": [
+   "scPRINT-2",
+   "scprint2"
+  ],
+  "ambiguous_aliases": [
+   "scPRINT"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "前作 scPRINT 未单独建档，作为背景提及",
+  "en": "The predecessor scPRINT has no record and is mentioned as background"
+ },
+ "domain": "single-cell",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "巴斯德研究所的第二代单细胞基础模型，跨 16 个物种 3.5 亿细胞预训练",
+  "en": "Institut Pasteur's second-generation single-cell foundation model pretrained on 350M cells from 16 species"
+ },
+ "org": {
+  "names": [
+   "Institut Pasteur",
+   "CNRS"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "FR"
+ ],
+ "model_class": {
+  "zh": "单细胞基础模型",
+  "en": "Single-cell FM"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Apache-2.0 (Hugging Face model-card tag on the shared scPRINT repository; no licence file there)",
+  "code_license": "GPL-3.0 (GitHub) / MIT (PyPI metadata)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 GPL-3.0（PyPI 写 MIT）；权重在 scPRINT 库，标签 Apache-2.0，与代码不同",
+   "en": "Code is GPL-3.0 while PyPI metadata say MIT; weights sit in the shared scPRINT model repository tagged Apache-2.0, a different licence from the code"
+  }
+ },
+ "first_release": {
+  "date": "2025-12-15",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1",
+   "en": "bioRxiv preprint v1"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.11.693702",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-12-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.11.693702",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-12-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1（v3 为 2026-02-11）",
+    "en": "bioRxiv preprint v1 (v3 on 2026-02-11)"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.11.693702",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-12-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "PyPI 首个版本",
+    "en": "First PyPI release"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://pypi.org/pypi/scprint2/json",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-09-26",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub release 2.3.8",
+   "en": "GitHub release 2.3.8"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/cantinilab/scPRINT-2/releases",
+  "verification": "partial",
+  "description": {
+   "zh": "GitHub 发布 2.3.8，附件未检查，不能视为新权重；PyPI 另一版本轴最新为 1.0.3（2026-02-24）",
+   "en": "GitHub release 2.3.8; assets not inspected, so not to be read as new weights. PyPI is a separate version axis, latest 1.0.3 (2026-02-24)"
+  },
+  "note": {
+   "zh": "该版本是否包含新权重未核实",
+   "en": "Whether this release contains new weights is unverified"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有代码发布",
+  "en": "Code release within 12 months"
+ },
+ "what_it_does": {
+  "zh": "Transformer 单细胞模型，预训练目标含掩码表达预测、去噪、对比式细胞嵌入与沿细胞本体的层级分类；论文先做一个\"可加性\"基准筛出有效设计再定型。主打零样本去噪、细胞嵌入、细胞类型预测与基因调控网络推断。与 [[m:model-cellfm|CellFM]]、[[m:model-scgpt-geneformer|scGPT/Geneformer]] 相比，特色是跨 16 个物种预训练与基因网络推断。",
+  "en": "A Transformer single-cell model pretrained with masked expression prediction, denoising, contrastive cell embedding and hierarchical classification along the cell ontology; the paper first builds an \"additive\" benchmark to find which design changes help. It targets zero-shot denoising, cell embedding, cell-type prediction and gene regulatory network inference. Compared with [[m:model-cellfm|CellFM]] and [[m:model-scgpt-geneformer|scGPT/Geneformer]] it stands out for 16-species pretraining and network inference."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "超过 3.5 亿个细胞、2.2 万多个数据集、16 个物种，主要来自 CZ CELLxGENE 与 scBaseCount",
+    "en": "Over 350M cells from more than 22k datasets and 16 species, mainly CZ CELLxGENE and scBaseCount"
+   },
+   "source_url": "https://github.com/cantinilab/scPRINT-2"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://github.com/cantinilab/scPRINT-2"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-09-scib",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "摘要称细胞嵌入达到最优但未点名 scIB，可核到的页面无分数；配对未证实，不计入",
+    "en": "The abstract claims state of the art on cell embedding but does not name scIB, and no score is on the readable pages; unconfirmed and not counted"
+   }
+  },
+  {
+   "benchmark_id": "bench-21-dream5",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "摘要称基因网络推断改进，仓库提到 benGRN 包，分数在预印本正文；是否按该 benchmark 协议未核实，不计入",
+    "en": "The abstract claims better network inference and the repository mentions the benGRN package, with scores in the preprint body; protocol use unverified and not counted"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "\"可加性\"设计基准",
+    "en": "\"Additive\" design benchmark"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "作者自建基准，用于比较各项设计改动并定型模型",
+    "en": "The authors' own benchmark used to compare design changes and finalise the model"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "去噪与细胞类型预测",
+    "en": "Denoising and cell-type prediction"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "零样本口径，摘要称最优，未给数值",
+    "en": "Zero-shot; the abstract claims state of the art without numbers"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在去噪、细胞嵌入与细胞类型预测上达到最优，并改进基因网络推断，且可泛化到未见模态与物种。",
+  "en": "Developers report: state of the art on denoising, cell embedding and cell-type prediction, improved gene network inference, and generalisation to unseen modalities and species."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方榜单或独立评测结果",
+  "en": "No third-party leaderboard or independent evaluation result found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "学术实验室：巴斯德研究所 Machine Learning for Integrative Genomics 青年组，隶属 CNRS UMR 3738（巴黎西岱大学），聚焦单细胞数据；合作者署名 CNRS 与巴黎高师（ENS）数学系。",
+   "en": "An academic lab: the Machine Learning for Integrative Genomics junior group at Institut Pasteur, part of CNRS UMR 3738 (Université Paris Cité), focused on single-cell data, with a collaborator affiliated with CNRS and the mathematics department of ENS."
+  },
+  "funding": {
+   "zh": "scPRINT-2 预印本登记欧洲研究理事会（ERC）项目 101115618；前作 scPRINT 另列法国国家研究署（ANR）项目 ANR-16-CONV-0005。",
+   "en": "The scPRINT-2 preprint lists European Research Council grant 101115618; the predecessor scPRINT also lists French National Research Agency (ANR) grant ANR-16-CONV-0005."
+  },
+  "products_partnerships": {
+   "zh": "前作 scPRINT 于 2025-04 发表于 Nature Communications；数据加载与管理用 LaminDB 工具；无公司或药企合作披露。",
+   "en": "The predecessor scPRINT appeared in Nature Communications in 2025-04; data loading and management use LaminDB tools; no company or pharma partnership disclosed."
+  },
+  "related_models": [
+   "model-cellfm",
+   "model-scgpt-geneformer",
+   "model-transcriptformer",
+   "model-xtrimoscperturb-scfoundation"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "先做基准再定模型，方法论较透明，但可核到的页面没有分数，不能据此排名。",
+   "en": "Building a benchmark before the model is more transparent, but the readable pages have no scores, so it cannot be ranked."
+  },
+  {
+   "zh": "最优说法为作者自报，比较范围由作者自建基准决定，需要第三方榜单复核。",
+   "en": "The state-of-the-art claim is author-reported within the authors' own benchmark scope and needs third-party confirmation."
+  },
+  {
+   "zh": "许可在 GitHub 与 PyPI 之间不一致，商业使用前须看仓库实际 LICENSE。",
+   "en": "Licences differ between GitHub and PyPI; check the repository LICENSE before commercial use."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "与 scIB、DREAM5 的配对未证实，不计入。",
+   "en": "The scIB and DREAM5 pairings are unconfirmed and not counted."
+  },
+  {
+   "zh": "GitHub 2.3.8 是否含新权重未核实。",
+   "en": "Whether GitHub 2.3.8 contains new weights is unverified."
+  },
+  {
+   "zh": "细胞数大不等于物种与组织覆盖均衡。",
+   "en": "A large cell count does not imply balanced species or tissue coverage."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/cantinilab/scPRINT-2",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/scprint2/",
+   "title": {
+    "zh": "包登记页",
+    "en": "Package registry page"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.11.693702",
+   "title": {
+    "zh": "bioRxiv 版本记录",
+    "en": "bioRxiv version record"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.nature.com/articles/s41467-025-58699-1",
+   "title": {
+    "zh": "前作期刊论文",
+    "en": "Predecessor journal paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://research.pasteur.fr/fr/team/machine-learning-for-integrative-genomics/",
+   "title": {
+    "zh": "研究组页面",
+    "en": "Research group page"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2026-02-24（PyPI 1.0.3）",
+   "now": "2026-09-26（GitHub release 2.3.8；PyPI 为另一版本轴）",
+   "source_url": "https://github.com/cantinilab/scPRINT-2/releases",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights_license",
+   "was": {
+    "zh": "权重许可未记",
+    "en": "No weights licence was recorded"
+   },
+   "now": {
+    "zh": "权重所在的 scPRINT 模型库标签为 Apache-2.0，与代码的 GPL-3.0 不同；scPRINT-2 检查点（如 small-v2.ckpt）与 v1 检查点同存此库",
+    "en": "The model repository holding the weights is tagged Apache-2.0, unlike the code's GPL-3.0, and the scPRINT-2 checkpoint (for example small-v2.ckpt) sits there alongside the v1 checkpoints"
+   },
+   "source_url": "https://huggingface.co/jkobject/scPRINT",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "open_status.code_license",
+  "benchmarks_reported[0]",
+  "benchmarks_reported[1]"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-scprint-2/",
+  "en": "/bio/benchmark/models/scprint-2/"
+ },
+ "names_full_null_reason": {
+  "zh": "预印本未给展开全名",
+  "en": "The preprint gives no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {
+   "disputed-or-unconfirmed": 2
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

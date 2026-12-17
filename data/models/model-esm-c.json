@@ -1,0 +1,554 @@
+{
+ "id": "model-esm-c",
+ "kind": "model",
+ "short_slug": "esm-c",
+ "names": {
+  "display": {
+   "zh": "ESM C",
+   "en": "ESM C"
+  },
+  "full": {
+   "zh": "ESM Cambrian",
+   "en": "ESM Cambrian"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "ESM C",
+   "ESMC",
+   "ESM Cambrian",
+   "esmc-300m",
+   "esmc-600m",
+   "ESMC 6B"
+  ],
+  "ambiguous_aliases": [
+   "ESM",
+   "ESM2"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "300M/600M/6B 是同一模型的规格，2026-05 的更新版按里程碑与注记录，不拆家族",
+  "en": "300M/600M/6B are size variants of one model and the 2026-05 refresh is recorded as a milestone and note, not a family"
+ },
+ "domain": "protein",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "纯序列表征型蛋白语言模型，定位是 ESM-2 的替代",
+  "en": "Sequence-only protein language model positioned as a replacement for ESM-2"
+ },
+ "org": {
+  "names": [
+   "EvolutionaryScale",
+   "Biohub"
+  ],
+  "global_entity_ids": [
+   "evolutionary-scale"
+  ]
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "pLM（表征）",
+  "en": "pLM (representation)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT plus third-party notice; Acceptable Use Policy applies",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与 300M/600M/6B 权重均为 MIT、无门槛，可学术与商用；须遵守可接受使用政策并核对第三方声明",
+   "en": "Code and 300M/600M/6B weights are MIT and ungated for academic and commercial use, subject to an acceptable use policy and a third-party notice"
+  }
+ },
+ "first_release": {
+  "date": "2024-12-04",
+  "precision": "day",
+  "event_kind": "new-weights",
+  "basis": {
+   "zh": "ESM Cambrian 博客，同日 300M/600M 权重首次提交到模型托管平台",
+   "en": "ESM Cambrian blog, with the 300M/600M weights first committed to a model host the same day"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://www.evolutionaryscale.ai/blog/esm-cambrian",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2024-12-04",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "博客与 300M/600M 权重，最早可证公开证据",
+    "en": "Blog plus the 300M/600M weights, the earliest provable public evidence"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.evolutionaryscale.ai/blog/esm-cambrian",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2026-06-03",
+   "precision": "day",
+   "event_kind": "paper-revision",
+   "basis": {
+    "zh": "蛋白世界模型预印本（与 Biohub 版同族发布）",
+    "en": "Protein world-model preprint released with the Biohub-era generation"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.03.729735",
+   "verification": "partial",
+   "note": {
+    "zh": "预印本全文本轮取不到，只据条目与官方页面",
+    "en": "The preprint full text was unreachable this round; only the record and official pages were used"
+   }
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": {
+   "date": "2026-05-27",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "权重轴：更新版 ESMC 权重与 SAE 模型发布；6B 另于 2025-12-01 开放，不属本次事件",
+    "en": "Weights axis: updated ESMC weights and SAE models; the 6B model opened separately on 2025-12-01 and does not belong to this event"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-05-27",
+   "precision": "day",
+   "event_kind": "product-update",
+   "basis": {
+    "zh": "机构以「蛋白生物学世界模型」口径发布 ESMC、ESMFold2 与序列图谱",
+    "en": "The institute announced ESMC, ESMFold2 and a sequence atlas as a world model of protein biology"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-08-27",
+  "precision": "day",
+  "event_kind": "code-release",
+  "basis": {
+   "zh": "esm SDK v3.4.0 加入完整 ESMC 支持（SDK 与权重分两轴）",
+   "en": "esm SDK v3.4.0 added full ESMC support (SDK and weights are two separate axes)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/Biohub/esm/releases",
+  "verification": "verified",
+  "note": {
+   "zh": "后续 SDK v3.4.1–v3.4.3 延至 2026-11-09；权重轴最近事件为 2026-05-27",
+   "en": "Later SDK releases v3.4.1-v3.4.3 run to 2026-11-09; the latest weights-axis event is 2026-05-27"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "SDK 与权重两轴 12 个月内均有事件",
+  "en": "Both the SDK and weights axes had events within 12 months"
+ },
+ "what_it_does": {
+  "zh": "纯序列的表征模型，用于嵌入、突变效应打分与下游监督任务，与 [[m:model-esm3|ESM3]] 的多模态生成路线分工不同。更新一代的 6B 版为 80 层，并被冻结后用作 [[m:model-esmfold2|ESMFold2]] 的底座。",
+  "en": "A sequence-only representation model for embeddings, mutation-effect scoring and downstream supervised tasks, a different job from the multimodal generation line of [[m:model-esm3|ESM3]]. The updated 6B version has 80 layers and is frozen to serve as the backbone of [[m:model-esmfold2|ESMFold2]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "UniRef、MGnify、JGI，按 70% 序列一致性聚类后分别约 8,300 万、3.72 亿、20 亿个簇；机构发布页另称约 28 亿条训练序列（开发方口径）",
+    "en": "UniRef, MGnify and JGI clustered at 70% identity into about 83M, 372M and 2B clusters; the institutional page separately states about 2.8B training sequences (developer framing)"
+   },
+   "source_url": "https://www.evolutionaryscale.ai/blog/esm-cambrian"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "官方页面只列上述公开库，未披露私有数据",
+    "en": "The official pages list only those public databases and disclose no private data"
+   },
+   "source_url": "https://www.evolutionaryscale.ai/blog/esm-cambrian"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "更新版发布中的 5 靶点 binder 实验，未见回灌训练的说法；分母与归属未核实",
+    "en": "Five-target binder experiments in the updated release, with no claim of feeding results back into training; denominators and attribution unverified"
+   },
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "5 靶点 binder 设计验证（未核实）",
+    "en": "Five-target binder validation (unverified)"
+   },
+   "modality": "mini-binder; antibody-derived",
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "未核实：分母、命中定义与是按设计还是按靶点计都未披露，预印本全文被限流，故不给数字",
+    "en": "Unverified: denominators, the hit definition and whether rates are per design or per target are all undisclosed and the preprint full text was rate-limited, so no figures are given"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "institutional news plus shared preprint",
+   "source_type": "self",
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "date": {
+    "date": "2026-05-27",
+    "precision": "day",
+    "event_kind": "product-update",
+    "basis": {
+     "zh": "随更新版发布公布",
+     "en": "Announced with the updated release"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "unverified",
+   "note": {
+    "zh": "未核实：该 campaign 为同一发布内多模型共享，不是 ESM C 专属结果；与 [[m:model-esmfold2|ESMFold2]] 共用的两组比率本轮不采用。",
+    "en": "Unverified: the campaign is shared across several models in the same release and is not an ESM C-specific result; the two shared rate ranges also attributed to [[m:model-esmfold2|ESMFold2]] are not adopted this round."
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "DMS substitutions zero-shot, maintainer-run summary table (updated 2025-06-13); 300M and 600M entries",
+   "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "300M 与 600M 两个条目均由维护者运行；更新版权重未见单独条目",
+    "en": "Both the 300M and 600M entries were maintainer-run; no separate entry for the updated weights was found"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "与 ESM-2 的同量级对比",
+    "en": "Size-matched comparison against ESM-2"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "官方博客称 300M 版与 ESM-2 650M 相当、600M 版可比 ESM-2 3B（开发方自报）",
+    "en": "The official blog says the 300M model matches ESM-2 650M and the 600M model compares with ESM-2 3B (developer self-report)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "binder 设计湿实验（未核实）",
+    "en": "Binder design wet lab (unverified)"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "更新版发布的 5 个靶点 binder 实验，设计总数未披露，不给数字",
+    "en": "Five-target binder experiments in the updated release; total design counts undisclosed, so no figures"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "结构榜由下游模型代为参评",
+    "en": "Structure boards entered via a downstream model"
+   },
+   "category": "related-model-evaluation",
+   "detail": {
+    "zh": "结构类榜单上由建在冻结 6B 之上的 [[m:model-esmfold2|ESMFold2]] 参评，ESM C 本身不报该榜",
+    "en": "On structure boards the entrant is [[m:model-esmfold2|ESMFold2]], built on the frozen 6B; ESM C itself does not report there"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：同量级下表征质量与成本优于 ESM-2，300M 对标 ESM-2 650M、600M 对标 ESM-2 3B（自报，未检出第三方复核）。",
+  "en": "Developers report: better representation quality per unit cost than ESM-2, with 300M matching ESM-2 650M and 600M matching ESM-2 3B (self-reported, no third-party check found)."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "[[b:bench-02-proteingym|ProteinGym]] 的两个条目由 benchmark 维护者运行；湿实验部分未检出任何独立证据。",
+  "en": "Both [[b:bench-02-proteingym|ProteinGym]] entries were run by the benchmark maintainers; no independent evidence exists for the wet-lab side."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "EvolutionaryScale 是公益公司，由 Meta 于 2023 年解散的蛋白 AI 团队成员创立（成立月份各来源不一）；2025-11-06 团队并入非营利医学研究机构 Biohub（原称 Chan Zuckerberg Biohub，由 Chan Zuckerberg Initiative 支持），条款未披露，模型、API 与代码仓库随之转到 Biohub 名下。",
+   "en": "EvolutionaryScale, a public benefit company, was founded by members of the protein AI team Meta disbanded in 2023 (sources differ on the month). On 2025-11-06 the team joined Biohub (formerly Chan Zuckerberg Biohub), a nonprofit medical research organization supported by the Chan Zuckerberg Initiative, on undisclosed terms, and the models, API and code repositories moved to Biohub."
+  },
+  "funding": {
+   "zh": "2024-06-25 据媒体报道完成超过 1.42 亿美元种子轮，由 Lux Capital 与两位个人投资者领投，Amazon 与 NVentures（NVIDIA 风投）参投，公司博客未写融资数字，估值未披露；并入 Biohub 的交易条款未披露。",
+   "en": "On 2024-06-25 media reported a seed round of over US$142M led by Lux Capital and two individual investors, joined by Amazon and NVentures (NVIDIA's venture arm); the company blog gave no figure and no valuation was disclosed. Terms of the Biohub transaction were not disclosed."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "同门有 [[m:model-esm3|ESM3]] 与 [[m:model-esmfold2|ESMFold2]]；2026-05-27 以世界模型口径一起发布 ESMC、ESMFold2 与序列图谱，模型与 API 由 Biohub 在 biohub.ai 提供。竞争方向含 [[m:model-progen3|ProGen3]] 与 [[m:model-profluent-e1|Profluent-E1]]。",
+   "en": "Siblings are [[m:model-esm3|ESM3]] and [[m:model-esmfold2|ESMFold2]]; on 2026-05-27 ESMC, ESMFold2 and a sequence atlas were announced together as a world model, with models and API served by Biohub at biohub.ai. Competing lines include [[m:model-progen3|ProGen3]] and [[m:model-profluent-e1|Profluent-E1]]."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-esm3",
+   "model-esmfold2",
+   "model-progen3",
+   "model-profluent-e1"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "300M 与 600M 在榜上几乎持平，规模加倍在零样本突变效应上没有收益。",
+   "en": "The 300M and 600M entries sit almost level on the board: doubling size buys nothing on zero-shot mutation effects."
+  },
+  {
+   "zh": "SDK 与权重是两条版本轴，读更新时要分开；6B 的开放发生在 2025-12-01，不属 2026-05-27 那次事件。",
+   "en": "The SDK and the weights are two version axes and should be read separately; the 6B model opened on 2025-12-01, not in the 2026-05-27 event."
+  },
+  {
+   "zh": "许可以现行博客与模型卡为准（MIT 加第三方声明），使用前核对声明文件。",
+   "en": "Licensing follows the current blog and model card (MIT plus a third-party notice); check that notice before use."
+  },
+  {
+   "zh": "binder 命中率为开发方口径且 campaign 多模型共享，本轮不给数字，也不能与设计模型横比。",
+   "en": "The binder rates are developer framing from a campaign shared across models; no figures are given this round and they cannot be compared with design models."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "与 [[m:model-esmfold2|ESMFold2]] 共享的两组 binder 比率不可核实，预印本全文被限流。",
+   "en": "The two binder rate ranges shared with [[m:model-esmfold2|ESMFold2]] are unverifiable; the preprint full text was rate-limited."
+  },
+  {
+   "zh": "最近更新是 SDK 事件而非新权重，站上旧记录把两者混在一起。",
+   "en": "The latest update is an SDK event, not new weights; the older record on the site conflated the two."
+  },
+  {
+   "zh": "「约 28 亿条序列」只见机构发布页，与聚类口径不同，不能与簇数相加。",
+   "en": "The figure of about 2.8B sequences appears only on the institutional page, uses a different basis from the cluster counts and must not be added to them."
+  },
+  {
+   "zh": "「ESM2」不得链到本记录，版本守卫按本轮口径执行。",
+   "en": "Per this round's version guard, 'ESM2' must not link to this record."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.evolutionaryscale.ai/blog/esm-cambrian",
+   "title": {
+    "zh": "ESM Cambrian 官方博客",
+    "en": "ESM Cambrian official blog"
+   },
+   "kind": "company-blog",
+   "date": {
+    "date": "2024-12-04",
+    "precision": "day",
+    "event_kind": "new-weights",
+    "basis": {
+     "zh": "首发",
+     "en": "first release"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://www.evolutionaryscale.ai/blog/esm-cambrian",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://huggingface.co/EvolutionaryScale/esmc-600m-2024-12",
+   "title": {
+    "zh": "ESM C 600M 模型卡",
+    "en": "ESM C 600M model card"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/biohub/ESMC-6B",
+   "title": {
+    "zh": "更新版 ESMC 6B 模型卡",
+    "en": "Updated ESMC 6B model card"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "title": {
+    "zh": "机构世界模型发布页",
+    "en": "Institutional world-model release page"
+   },
+   "kind": "official-site",
+   "date": {
+    "date": "2026-05-27",
+    "precision": "day",
+    "event_kind": "product-update",
+    "basis": {
+     "zh": "发布日",
+     "en": "release day"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.06.03.729735",
+   "title": {
+    "zh": "蛋白世界模型预印本（全文未取到）",
+    "en": "Protein world-model preprint (full text not retrieved)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/evolutionaryscale/esm/releases",
+   "title": {
+    "zh": "esm SDK release 列表",
+    "en": "esm SDK releases"
+   },
+   "kind": "repository",
+   "date": {
+    "date": "2026-08-27",
+    "precision": "day",
+    "event_kind": "code-release",
+    "basis": {
+     "zh": "v3.4.0",
+     "en": "v3.4.0"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/evolutionaryscale/esm/releases",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "title": {
+    "zh": "ProteinGym 官方汇总表",
+    "en": "ProteinGym official summary table"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": {
+    "zh": "2026-05-27（更新版权重）",
+    "en": "2026-05-27 (updated weights)"
+   },
+   "now": {
+    "zh": "2026-08-27（SDK v3.4.0 加入完整 ESMC 支持）",
+    "en": "2026-08-27 (SDK v3.4.0 added full ESMC support)"
+   },
+   "source_url": "https://github.com/evolutionaryscale/esm/releases",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.event_kind",
+   "was": {
+    "zh": "新权重",
+    "en": "new weights"
+   },
+   "now": {
+    "zh": "代码发布；SDK 与权重分两轴记",
+    "en": "code release; the SDK and weights are recorded as two axes"
+   },
+   "source_url": "https://github.com/evolutionaryscale/esm/releases",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "release_milestones.weights_release",
+   "was": {
+    "zh": "6B 随 2026-05-27 的更新一起开放",
+    "en": "The 6B model opened with the 2026-05-27 update"
+   },
+   "now": {
+    "zh": "6B 于 2025-12-01 开放，不属 2026-05-27 事件",
+    "en": "The 6B model opened on 2025-12-01 and is not part of the 2026-05-27 event"
+   },
+   "source_url": "https://huggingface.co/biohub/ESMC-6B",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation[0]",
+   "was": {
+    "zh": "5 靶点 binder 的两组比率按已证实数字发布",
+    "en": "The two binder rate ranges on five targets were published as confirmed figures"
+   },
+   "now": {
+    "zh": "不给数字：全文被限流、campaign 多模型共享，标未核实",
+    "en": "No figures: the full text was rate-limited and the campaign is shared across models, so it is marked unverified"
+   },
+   "source_url": "https://biohub.org/news/world-model-of-protein-biology/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status",
+   "was": {
+    "zh": "早期 6B 仅 API，300M/600M 另有非商用条款",
+    "en": "Early framing: 6B via API only, with non-commercial terms for 300M/600M"
+   },
+   "now": {
+    "zh": "现行博客与模型卡称三档均为开放权重、MIT 加第三方声明",
+    "en": "The current blog and model card state all three sizes are open weights under MIT plus a third-party notice"
+   },
+   "source_url": "https://www.evolutionaryscale.ai/blog/esm-cambrian",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "代码许可写作公开仓库上的 SDK，未写许可名",
+    "en": "The code licence read as an SDK on a public repository, with no licence named"
+   },
+   "now": {
+    "zh": "代码仓库（现归 Biohub 组织）LICENSE 为 MIT；权重 MIT 外另受可接受使用政策约束",
+    "en": "The code repository, now under the Biohub organisation, is MIT; weights are MIT and also subject to an acceptable use policy"
+   },
+   "source_url": "https://github.com/Biohub/esm/blob/main/LICENSE.md",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "wetlab_validation[0]",
+  "release_milestones.paper_v1",
+  "training_data.a_public"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-esm-c/",
+  "en": "/bio/benchmark/models/esm-c/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

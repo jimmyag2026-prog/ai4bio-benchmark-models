@@ -1,0 +1,471 @@
+{
+ "id": "model-origin-1",
+ "kind": "model",
+ "short_slug": "origin-1",
+ "names": {
+  "display": {
+   "zh": "Origin-1",
+   "en": "Origin-1"
+  },
+  "full": null,
+  "aliases": [
+   "Origin-1",
+   "AbsciGen",
+   "AbsciBind"
+  ],
+  "ambiguous_aliases": [
+   "Origin"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一平台，内部组件在同一记录内描述",
+  "en": "A single platform whose components are described inside one record"
+ },
+ "domain": "antibody",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "面向零先验表位从头设计全长单抗的生成平台，含扩散生成、配对 CDR 序列设计与共折叠打分三段",
+  "en": "Generative platform designing full-length antibodies de novo against zero-prior epitopes, combining diffusion generation, paired CDR sequence design and co-folding scoring"
+ },
+ "org": {
+  "names": [
+   "Absci"
+  ],
+  "global_entity_ids": [
+   "absci"
+  ]
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "设计（全原子扩散 + 序列设计 + 打分）",
+  "en": "Design (all-atom diffusion, sequence design, scoring)"
+ },
+ "open_status": {
+  "code": "partial",
+  "weights": "unclear",
+  "weights_license": "MIT label on two component checkpoints (AbsciDiff, IgDesign2); blank model cards, no licence file",
+  "code_license": "MIT (data repository only; no model code)",
+  "license_changed": null,
+  "note": {
+   "zh": "公开仓库仅数据与设计结构（MIT）；官方模型库有两个组件检查点标 MIT，未说明与平台关系",
+   "en": "Public repository holds only data and designs (MIT); the official hub has two component checkpoints tagged MIT, with no stated link to the platform"
+  }
+ },
+ "first_release": {
+  "date": "2026-01-14",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v1 上线，同日有开发方发布页",
+   "en": "Preprint v1 posted, with a developer launch page the same day"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.14.699389",
+  "verification": "verified",
+  "note": {
+   "zh": "若其他材料写 2026-03，那是业绩披露口径，不是首发",
+   "en": "Materials giving 2026-03 refer to a results-disclosure date, not first release"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-01-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.14.699389",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2026-01-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.14.699389",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-01-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "数据与评测脚本放在公开仓库，权重未含",
+    "en": "Data and evaluation scripts in a public repository; weights not included"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/AbSciBio/origin-1",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-01-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "开发方发布页",
+    "en": "Developer launch page"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://www.absci.com/denovo/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-05-05",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v2",
+   "en": "Preprint v2"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.14.699389",
+  "verification": "verified",
+  "description": {
+   "zh": "预印本更新至 v2；此后公开仓库只有数据表与说明文件的维护性改动（最近 2026-11-13），未检出期刊发表版本",
+   "en": "The preprint was revised to v2; afterwards the public repository saw only maintenance edits to data tables and the readme (latest 2026-11-13), and no journal version was found"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有预印本修订与仓库维护",
+  "en": "Preprint revision and repository maintenance within 12 months"
+ },
+ "what_it_does": {
+  "zh": "以未结合的抗原结构、抗体框架与用户指定表位为条件，用全原子扩散生成复合物，再为六个 CDR 设计配对重轻链序列，最后用共折叠打分在湿实验前筛选。与 [[m:model-rfantibody|RFantibody]] 相比它是全原子并允许抗原柔性、明确面向零先验表位；与 [[m:model-boltzgen|BoltzGen]] 相比，其抗体证据落在全长单抗而非纳米抗体。",
+  "en": "Conditions on an unbound antigen structure, an antibody framework and a user-specified epitope to generate the complex by all-atom diffusion, designs paired heavy and light chain sequences for six CDRs, then screens with co-folding scoring before the wet lab. Against [[m:model-rfantibody|RFantibody]] it is all-atom, allows antigen flexibility and explicitly targets zero-prior epitopes; against [[m:model-boltzgen|BoltzGen]] its antibody evidence lies in full-length antibodies rather than nanobodies."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "自建抗体结构集，来自 10,045 个公开结构库条目，涵盖一个专门抗体数据库的全部条目；零先验靶点的同源复合物从各划分中排除",
+    "en": "An in-house antibody structure set from 10,045 public structure-database entries, covering all entries of a dedicated antibody database, with homologous complexes of the zero-prior targets excluded from every split"
+   },
+   "source_url": "https://www.absci.com/wp-content/uploads/2026/01/260114_Origin1_Final_Submission.pdf"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://www.absci.com/wp-content/uploads/2026/01/260114_Origin1_Final_Submission.pdf"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "方法节只写公开结构数据；官网另称模型来自多年专有数据生成与闭环实验，规模与构成未给",
+    "en": "The methods section describes only public structure data, while the website also mentions years of proprietary data generation and closed-loop experiments without scale or composition"
+   },
+   "source_url": "https://www.absci.com/denovo/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "10 个靶点的结合、特异性、聚集、结构与功能检测",
+    "en": "Binding, specificity, aggregation, structural and functional assays across ten targets"
+   },
+   "source_url": "https://www.absci.com/denovo/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "零先验表位设计（10 个靶点）",
+    "en": "Zero-prior epitope design (ten targets)"
+   },
+   "targets": 10,
+   "designs_tested": null,
+   "hits": 4,
+   "denominator_basis": {
+    "zh": "10 个靶点、每靶不到 100 个设计；命中以靶点计，为通过多项正交实验的可开发抗体",
+    "en": "Ten targets with fewer than 100 designs each; hits counted per target as developable antibodies passing several orthogonal assays"
+   },
+   "success_rate": "4/10 targets",
+   "affinity_best": null,
+   "version": "preprint v1 / developer page",
+   "source_type": "self",
+   "source_url": "https://www.absci.com/denovo/",
+   "date": {
+    "date": "2026-01-14",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "预印本与发布页同日",
+     "en": "Preprint and launch page, same day"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.14.699389",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "由开发方自行执行，无独立实验臂",
+    "en": "Run by the developer; no independent experimental arm"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "其中两个靶点另有冷冻电镜结构与设计吻合（分辨率 3.0 Å 与 3.1 Å）；开发方承认每靶命中少、设计量少、判定标准较严",
+    "en": "Two of the targets also have cryo-EM structures matching the designs at 3.0 A and 3.1 A; the developers note few hits per target, few designs and stricter acceptance criteria"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "单个靶点的亲和力成熟",
+    "en": "Affinity maturation on one target"
+   },
+   "targets": 1,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "AI 引导的单点突变库，文库规模与送测数未在发布页给出",
+    "en": "An AI-guided single-mutation library whose size and number tested are not given on the launch page"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "developer page",
+   "source_type": "self",
+   "source_url": "https://www.absci.com/denovo/",
+   "date": {
+    "date": "2026-01-14",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "发布页",
+     "en": "Launch page"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://www.absci.com/denovo/",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "partial",
+   "executor": {
+    "zh": "由开发方自行执行",
+    "en": "Run by the developer"
+   },
+   "unverified_marker": {
+    "zh": "站上原给的精确效价在发布页上不存在（页面只写约数），须回到论文取证后才可显示",
+    "en": "The exact potency previously published is not on the launch page, which gives only an approximate value; it must be sourced from the paper before being shown"
+   },
+   "note": {
+    "zh": "开发方称成熟后得到功能性拮抗剂且亲和力有数十倍提升，属自报",
+    "en": "The developers report a functional antagonist after maturation with a tens-fold affinity gain; self-reported"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "与一个开源抗体设计模型的计算对比",
+    "en": "In-silico comparison with an open antibody design model"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "在 4 个零先验靶点上按开发方自家打分比较设计通过比例，不是实验命中率对比",
+    "en": "Compares the share of designs passing the developer's own score on four zero-prior targets; not an experimental hit-rate comparison"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "打分模块的判别力自评",
+    "en": "Own assessment of the scoring module"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "在 8 个抗体-抗原体系上区分结合与非结合，对照多个共折叠模型，部分对照数值引自他人论文",
+    "en": "Separates binders from non-binders across eight antibody-antigen systems against several co-folding models, with some comparator values taken from other papers"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：对没有已知复合物结构的靶点从头设计全长单抗，10 个靶点中 4 个在不到 100 个设计内得到可开发抗体。",
+  "en": "Developers report de novo full-length antibodies against targets with no known complex structure, with four of ten targets yielding developable binders from fewer than 100 designs each."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方评测或复现；此前针对该开发方的批评涉及其 2023 年另一项工作，与本模型无关",
+  "en": "No third-party assessment or replication was found; earlier critiques of this developer concern a separate 2023 piece of work, not this model"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方 Absci Corporation（纳斯达克 ABSI）是 AI 原生药物创制公司，2011 年成立，总部在华盛顿州 Vancouver，另在纽约、瑞士与塞尔维亚设点；2025-12-31 员工 140 人（FY2025 年报）。",
+   "en": "The developer, Absci Corporation (Nasdaq: ABSI), is an AI-native drug creation company founded in 2011 and headquartered in Vancouver, Washington, with sites in New York, Switzerland and Serbia; it had 140 employees on 2025-12-31 (FY2025 10-K)."
+  },
+  "funding": {
+   "zh": "上市公司，2021-07 在纳斯达克 IPO；2025-01 Advanced Micro Devices（AMD）以 PIPE 认购其股份、净额 2000 万美元；2026-06 承销增发毛额约 1 亿美元，其中 Eli Lilly and Company 认购 4000 万美元。",
+   "en": "A listed company that went public on Nasdaq in July 2021. In January 2025 Advanced Micro Devices (AMD) bought shares through a PIPE for net proceeds of $20M, and a June 2026 underwritten offering raised about $100M gross, of which Eli Lilly and Company bought $40M."
+  },
+  "products_partnerships": {
+   "zh": "FY2025 年报称与 Merck、AstraZeneca、Almirall 等有合作；临床管线以 ABS-201（抗 PRLR，雄激素性脱发 1/2a 期 HEADLINE 试验，2025-12 启动）为主，ABS-101（TL1A，2025-05 启动 1 期）拟寻找合作方；本模型相关候选尚无新药临床试验申请披露。",
+   "en": "The FY2025 10-K cites partnerships with Merck, AstraZeneca and Almirall, among others. The clinical pipeline centres on ABS-201 (anti-PRLR; Phase 1/2a HEADLINE trial in androgenetic alopecia, started December 2025), while Absci will seek a partner for ABS-101 (TL1A; Phase 1 started May 2025); no trial application tied to this model is disclosed."
+  },
+  "related_models": [
+   "model-rfantibody",
+   "model-boltzgen",
+   "model-chai-1"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "这是「零先验表位 + 全长抗体 + 结构确认」方向上较强的公开证据，但每靶命中少、设计量小。",
+   "en": "It is relatively strong public evidence for zero-prior epitopes with full-length antibodies and structural confirmation, but hits per target and design counts are small."
+  },
+  {
+   "zh": "与开源模型的差距用的是开发方自家打分、且只在 4 个靶点，不是实验命中率。",
+   "en": "The gap against the open model uses the developer's own score on only four targets and is not an experimental hit rate."
+  },
+  {
+   "zh": "站内抗体类 benchmark 上没有它的条目，泛化只能靠第三方在零先验靶点上复现。",
+   "en": "No antibody benchmark on this site lists it, so generalisation can only be judged by third parties reproducing it on zero-prior targets."
+  },
+  {
+   "zh": "权重是否公开未说明，外部复现受限。",
+   "en": "Whether weights are public is unstated, which limits external reproduction."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "全部结果为开发方自报，无同行评议版本，也无独立实验臂。",
+   "en": "All results are self-reported, with no peer-reviewed version and no independent experimental arm."
+  },
+  {
+   "zh": "亲和力成熟的精确数值在发布页上不存在，须回论文取证后才可引用。",
+   "en": "The exact affinity-maturation value is absent from the launch page and must be sourced from the paper before citation."
+  },
+  {
+   "zh": "官网提到的专有数据与闭环实验未给规模，不能据此判断训练数据构成。",
+   "en": "The proprietary data and closed-loop experiments mentioned on the website come without scale, so training data composition cannot be judged from them."
+  },
+  {
+   "zh": "按本轮关系口径，它在站内 benchmark 上没有可计入的配对。",
+   "en": "Under this round's relation rules it has no countable pairing with any benchmark on this site."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.absci.com/wp-content/uploads/2026/01/260114_Origin1_Final_Submission.pdf",
+   "title": {
+    "zh": "预印本（开发方 PDF）",
+    "en": "Preprint (developer PDF)"
+   },
+   "kind": "preprint",
+   "date": "2026-01-14"
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.14.699389",
+   "title": {
+    "zh": "预印本版本记录",
+    "en": "Preprint version record"
+   },
+   "kind": "registry",
+   "date": null
+  },
+  {
+   "url": "https://www.absci.com/denovo/",
+   "title": {
+    "zh": "开发方发布页",
+    "en": "Developer launch page"
+   },
+   "kind": "official-page",
+   "date": null
+  },
+  {
+   "url": "https://github.com/AbSciBio/origin-1",
+   "title": {
+    "zh": "数据与评测仓库",
+    "en": "Data and evaluation repository"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": "亲和力成熟给出精确效价",
+   "now": "发布页只写约数，精确值须回论文取证，暂不显示",
+   "source_url": "https://www.absci.com/denovo/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "training_data.c_own_wetlab_for_training",
+   "was": "有自产实验数据参与训练",
+   "now": "论文方法节只写公开结构数据，官网说法无规模，按未披露处理",
+   "source_url": "https://www.absci.com/denovo/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.note",
+   "was": {
+    "zh": "备注称论文与官网均未说明权重是否发布，许可字段留空",
+    "en": "The note said neither the paper nor the website states whether weights are released, and licence fields were empty"
+   },
+   "now": {
+    "zh": "备注写明数据仓库为 MIT，官方模型库有两个标 MIT 的组件检查点但未说明与平台的关系",
+    "en": "The note states the data repository is MIT and the official hub holds two MIT-tagged component checkpoints with no stated link to the platform"
+   },
+   "source_url": "https://huggingface.co/Absci/AbsciDiff",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "open_status.weights",
+  "training_data.c_own_wetlab_for_training",
+  "wetlab_validation[1]"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-origin-1/",
+  "en": "/bio/benchmark/models/origin-1/"
+ },
+ "names_full_null_reason": {
+  "zh": "名称为平台名，预印本未给展开全名",
+  "en": "The name is a platform name; the preprint gives no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {}
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应模型页面，只有开发方机构页",
+  "en": "No model page in the site-wide entity library; only the developer organisation has one"
+ },
+ "status_head": null
+}

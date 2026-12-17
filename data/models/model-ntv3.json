@@ -1,0 +1,477 @@
+{
+ "id": "model-ntv3",
+ "kind": "model",
+ "short_slug": "ntv3",
+ "names": {
+  "display": {
+   "zh": "NTv3",
+   "en": "NTv3"
+  },
+  "full": {
+   "zh": "Nucleotide Transformer v3",
+   "en": "Nucleotide Transformer v3"
+  },
+  "aliases": [
+   "NTv3",
+   "Nucleotide Transformer v3"
+  ],
+  "ambiguous_aliases": [
+   "Nucleotide Transformer",
+   "NT"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "8M/100M/650M 为同一代的规格；前两代无独立实体记录",
+  "en": "8M, 100M and 650M are sizes of one generation; the two earlier generations have no entity records"
+ },
+ "domain": "genomics-rna",
+ "domains_secondary": [
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "基因组基础模型，1 Mb 上下文，一个模型做轨迹预测、基因注释与序列生成",
+  "en": "Genome foundation model with 1 Mb context doing track prediction, gene annotation and sequence generation in one"
+ },
+ "org": {
+  "names": [
+   "InstaDeep"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "GB"
+ ],
+ "model_class": {
+  "zh": "基因组语言模型 / 序列到功能模型",
+  "en": "Genome language model / sequence-to-function model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "non-commercial",
+  "weights_license": "InstaDeep Open Model Licence v1.0 (April 2025), non-commercial purposes only; model hub label: other",
+  "code_license": "CC BY-NC-SA 4.0 (repository LICENSE.md)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 CC BY-NC-SA 4.0；权重按 InstaDeep 开放模型许可仅限非商业，主要仓库需人工审核后下载",
+   "en": "Code is CC BY-NC-SA 4.0; weights use the InstaDeep Open Model Licence for non-commercial use only, and most repositories need manual approval before download"
+  }
+ },
+ "first_release": {
+  "date": "2025-12-25",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v1 的 posted 日期（版本 API）；同期另有技术报告 PDF",
+   "en": "Preprint v1 posted date (version API); a technical report PDF appeared the same month"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+  "verification": "verified",
+  "note": {
+   "zh": "原记 2025-12-22 系由 DOI 字符串推得，按本轮口径不得作日期",
+   "en": "The earlier 2025-12-22 was inferred from the DOI string, which this round forbids as a date"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-12-25",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1 posted",
+    "en": "Preprint v1 posted"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-12-25",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1 posted",
+    "en": "Preprint v1 posted"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-02-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方博客与代码/权重发布同日",
+    "en": "Official blog with code and weights the same day"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://instadeep.com/2026/02/modelling-the-genome-with-ntv3/",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2026-02-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "全系列权重上线模型库",
+    "en": "Full model-family weights published to the model hub"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://instadeep.com/2026/02/modelling-the-genome-with-ntv3/",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-02-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方博客",
+    "en": "Official blog"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://instadeep.com/2026/02/modelling-the-genome-with-ntv3/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-10-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v2 posted",
+   "en": "Preprint v2 posted"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+  "verification": "verified",
+  "description": {
+   "zh": "预印本 v2 上线；此前为官方博客与权重发布（2026-02-18），同日另发布开发方自建的多物种任务套件。代码仓库到 2026-11-02 的同步为维护",
+   "en": "Preprint v2 posted; the earlier event is the official blog and weights release (2026-02-18), which also published the developers' own multi-species task suite. Repository syncs through 2026-11-02 are maintenance"
+  },
+  "note": {
+   "zh": "原记最近更新为 2026-02-18 产品更新，已改为更晚的论文修订",
+   "en": "The latest update was recorded as the 2026-02-18 product update; corrected to the later paper revision"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有论文修订、权重发布与仓库维护",
+  "en": "Paper revision, weights release and repository maintenance within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把前两代的短序列分类扩展到 1 Mb 上下文，一个模型同时输出功能轨迹、基因结构注释并支持条件生成；后训练使用约 16,000 条功能轨迹与注释、覆盖 24 个物种。相对 [[m:model-alphagenome|AlphaGenome]] 参数小得多但覆盖多物种，相对 [[m:model-evo-2|Evo 2]] 多了有监督的轨迹后训练。",
+  "en": "Extends the two earlier generations from short-sequence classification to a 1 Mb context, with one model emitting functional tracks and gene-structure annotation and supporting conditional generation; post-training uses about 16,000 tracks and annotations across 24 species. It is far smaller than [[m:model-alphagenome|AlphaGenome]] but covers more species, and unlike [[m:model-evo-2|Evo 2]] it adds supervised track post-training."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开泛基因组数据集预训练（技术报告称训练 9T 碱基），后训练用公开功能基因组学轨迹与注释，含人鼠轨迹集与一套植物及昆虫数据",
+    "en": "Pretrained on a public pan-genome dataset (the report cites 9T bases trained) and post-trained on public functional-genomics tracks and annotations, including human and mouse track sets plus plant and insect data"
+   },
+   "source_url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "在一种昆虫细胞系中用报告基因测序验证生成的增强子，仅作验证",
+    "en": "Generated enhancers validated by reporter sequencing in one insect cell line, for validation only"
+   },
+   "source_url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "生成增强子的报告基因测序验证",
+    "en": "Reporter-sequencing validation of generated enhancers"
+   },
+   "targets": null,
+   "designs_tested": 900,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "900 条 = 活性分档设计 600 条（每档 60 条 × 5 档 × 2 个启动子）+ 150 对 150 的正面对比；单一细胞类型",
+    "en": "900 sequences = 600 activity-bin designs (60 per bin x 5 bins x 2 promoters) + a 150 vs 150 head-to-head; one cell type"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "technical report (not peer reviewed)",
+   "source_type": "self",
+   "source_url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf",
+   "date": {
+    "date": "2025-12",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+     "zh": "技术报告（只有月级证据）",
+     "en": "Technical report (month-level evidence only)"
+    },
+    "event_kind": "product-update",
+    "timestamp_utc": null,
+    "source_url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "partial",
+   "executor": {
+    "zh": "开发方自做，未经同行评议",
+    "en": "Developer-run and not peer reviewed"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "报告自身口径冲突（一处写 1,000 条、方法部分写 900），按方法部分取 900 并注明；未报命中率，只报分层与启动子特异性倍数",
+    "en": "The source is internally inconsistent (one section says 1,000, the methods say 900); 900 is used per the methods and the discrepancy noted. No hit rate is reported, only binning and promoter-specificity ratios"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-08-enformer",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "沿用前代轨迹集的折与设置微调；只给相对提升，未与另一家大厂模型直接对比",
+    "en": "Fine-tuned on the predecessor track set's folds and settings; only relative gains are given and there is no direct comparison with the other big-lab model"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "开发方自建多物种任务套件",
+    "en": "Developer-built multi-species task suite"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "106 个任务、7 个物种、碱基分辨率输出；与模型同期发布，对手由开发方选定，胜出清单来自博客转述",
+    "en": "106 tasks across 7 species with base-resolution outputs; released alongside the model, with competitors chosen by the developers and the win list paraphrased from the blog"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "[[b:bench-16-nt_gue|GUE / NT 短序列套件]]",
+    "en": "[[b:bench-16-nt_gue|GUE / NT short-sequence suite]]"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "配对不成立：技术报告未报该套件，基因注释对比用的是另一套前代 benchmark；该 benchmark 条目的新版本随本模型预印本发布",
+    "en": "Not a pairing: the report does not use that suite and compares gene annotation on an earlier in-house benchmark instead; that benchmark entry's new version was released alongside this model's preprint"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：一个 1 Mb 上下文的模型同时覆盖轨迹预测、基因注释与生成，并在自建的多物种任务套件上优于若干专用工具与更大的序列模型。",
+  "en": "Developers report: one 1 Mb-context model covers track prediction, gene annotation and generation, beating several specialised tools and a larger sequence model on their own multi-species task suite."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方按站内 benchmark 协议的评测；自建套件亦无第三方复评",
+  "en": "No third-party evaluation under a site benchmark protocol was found, and the in-house suite has no third-party re-run"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方 InstaDeep 2014-04 在北非创办、总部伦敦，主营决策型 AI，生物方向为重点线；2023-07-31 BioNTech SE 完成收购，InstaDeep 成为其子公司。开发方 2025-10 称其核酸模型系列下载量逾百万次、被引逾五百次。员工数无可引用官方口径。",
+   "en": "InstaDeep, the developer, was founded in North Africa in 2014-04 and is headquartered in London; it builds decision-making AI with biology as a focus line, and became a subsidiary of BioNTech SE when that acquisition closed on 2023-07-31. In 2025-10 it said its nucleotide model family had over a million downloads and over five hundred citations. No citable official headcount exists."
+  },
+  "funding": {
+   "zh": "被收购前由风投支持，B 轮 1 亿美元（2022-01）由 Alpha Intelligence Capital 与 CDIB 共同领投。BioNTech 2023-01-10 宣布收购：初始对价约 3.62 亿英镑现金加股份，里程碑至多约 2 亿英镑；2023-07-31 交割，称总对价约 5 亿欧元。",
+   "en": "Before the acquisition it was venture-backed; its USD 100 million Series B (2022-01) was co-led by Alpha Intelligence Capital and CDIB. BioNTech announced the deal on 2023-01-10: about GBP 362 million upfront in cash and shares plus up to about GBP 200 million in milestones; at closing on 2023-07-31 it put the total at about EUR 500 million."
+  },
+  "products_partnerships": {
+   "zh": "前作为同系列前两代核酸模型（前代 2024-11 在期刊在线发表）；InstaDeep 另有蛋白质谱模型；母公司 BioNTech 为 mRNA 与肿瘤免疫药企。预印本合作作者单位含维也纳分子病理研究所（IMP）。同类对照为 [[m:model-evo-2|Evo 2]] 与 [[m:model-alphagenome|AlphaGenome]]。",
+   "en": "Builds on the family's two earlier nucleotide models (the previous generation was published online in a journal in 2024-11); InstaDeep also has a protein mass-spectrometry model, and its parent BioNTech is an mRNA and immuno-oncology company. Preprint co-authors include the Research Institute of Molecular Pathology (IMP) in Vienna. Comparators are [[m:model-evo-2|Evo 2]] and [[m:model-alphagenome|AlphaGenome]]."
+  },
+  "related_models": [
+   "model-evo-2",
+   "model-alphagenome",
+   "model-borzoi",
+   "model-nucleotide-transformer-v1-v2"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "106 任务的套件由开发方自建、与模型同期发布，只能说明在自家定义的任务上领先。",
+   "en": "The 106-task suite was built by the developers and released with the model, so it only shows leadership on tasks they defined."
+  },
+  {
+   "zh": "没有 [[b:bench-16-nt_gue|GUE/NT 套件]]成绩；轨迹集上只给相对提升，且未与另一家大厂模型直接对比。",
+   "en": "There is no [[b:bench-16-nt_gue|GUE/NT suite]] result; on the track set only relative gains are given and the other big-lab model is not compared directly."
+  },
+  {
+   "zh": "最大规格仅 650M，对更小规格竞品的领先不能外推到对手的最大规格。",
+   "en": "The largest size is only 650M, so an edge over a smaller competitor configuration cannot be extrapolated to that competitor's largest one."
+  },
+  {
+   "zh": "湿实验约 900 条、单一细胞类型，报告的是分层与特异性倍数而非命中率，且来源自身在条数上不一致。",
+   "en": "The wet lab covers about 900 sequences in one cell type and reports binning and specificity ratios rather than hit rates, with the source inconsistent on the count."
+  },
+  {
+   "zh": "前两代为同一开发方的 Nucleotide Transformer v1/v2，开发方称本代小模型已优于前代 500M 版本。见 [[m:model-nucleotide-transformer-v1-v2|Nucleotide Transformer v1/v2]]。",
+   "en": "The two earlier generations are the same developer's Nucleotide Transformer v1/v2; the developer reports that its small model beats the earlier 500M version. See [[m:model-nucleotide-transformer-v1-v2|Nucleotide Transformer v1/v2]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "主要评测为开发方自建套件，无第三方复评。",
+   "en": "The main evaluation is a developer-built suite with no third-party re-run."
+  },
+  {
+   "zh": "技术报告未经同行评议；预印本尚无期刊版本。",
+   "en": "The technical report is not peer reviewed and the preprint has no journal version."
+  },
+  {
+   "zh": "湿实验条数在来源内部冲突（1,000 对 900）。",
+   "en": "The wet-lab count conflicts within the source (1,000 vs 900)."
+  },
+  {
+   "zh": "权重为自定义许可，套件为非商业许可。",
+   "en": "Weights carry a custom licence and the suite is non-commercial."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf",
+   "title": {
+    "zh": "技术报告",
+    "en": "Technical report"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+   "title": {
+    "zh": "预印本版本记录",
+    "en": "Preprint version record"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://instadeep.com/2026/02/modelling-the-genome-with-ntv3/",
+   "title": {
+    "zh": "官方博客与权重发布",
+    "en": "Official blog and weights release"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://github.com/instadeepai/nucleotide-transformer",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2025-12-22（由 DOI 字符串推得）",
+   "now": "2025-12-25（预印本 v1 posted）",
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": "2026-02-18，产品更新",
+   "now": "2026-10-29，预印本 v2（论文修订）",
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": "设计 600 条",
+   "now": "900 条（600+150+150），并注明来源自身 1,000 与 900 冲突",
+   "source_url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 2 处错误或过时",
+    "en": "2 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://instadeep.com/?p=2641",
+   "date_found": "2026-12-09"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "权重写为仅研究，许可写为自定义许可，代码许可未记",
+    "en": "Weights were listed as research-only under a custom licence, and no code licence was recorded"
+   },
+   "now": {
+    "zh": "权重按 InstaDeep 开放模型许可 v1.0 仅限非商业（不限于研究），代码为 CC BY-NC-SA 4.0；主要仓库为人工审核门槛",
+    "en": "Weights follow the InstaDeep Open Model Licence v1.0 for non-commercial use (not limited to research), the code is CC BY-NC-SA 4.0, and the main repositories sit behind manual approval"
+   },
+   "source_url": "https://github.com/instadeepai/nucleotide-transformer/blob/main/MODEL-LICENSE.md",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "wetlab_validation[0]",
+  "open_status.code_license",
+  "background.funding"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-ntv3/",
+  "en": "/bio/benchmark/models/ntv3/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

@@ -1,0 +1,439 @@
+{
+ "id": "model-rfantibody",
+ "kind": "model",
+ "short_slug": "rfantibody",
+ "names": {
+  "display": {
+   "zh": "RFantibody",
+   "en": "RFantibody"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "RFantibody"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型条目，非家族",
+  "en": "Single-model entry, not a family"
+ },
+ "domain": "antibody",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "指定表位的从头抗体设计流程：生成主链、设计序列、再做结构过滤",
+  "en": "De novo antibody design pipeline for specified epitopes: generate backbones, design sequences, filter by structure"
+ },
+ "org": {
+  "names": [
+   "University of Washington Institute for Protein Design"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "从头抗体设计流程",
+  "en": "De novo antibody design pipeline"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "MIT 许可覆盖代码与权重；未提供训练代码",
+   "en": "MIT licence covers code and weights; no training code provided"
+  }
+ },
+ "first_release": {
+  "date": "2024-03-18",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "bioRxiv v1 预印本（单域抗体版本）；代码仓库创建日不作首发",
+   "en": "bioRxiv v1 preprint (single-domain antibody version); the code repository creation date is not used"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.03.14.585103",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-03-18",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "bioRxiv v1",
+    "en": "bioRxiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.03.14.585103",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-11-05",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "Nature 在线发表",
+    "en": "Nature online publication"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1038/s41586-025-09721-5",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2026-03-05",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "GitHub 新增 JSON 输入与 TCR-MHC 支持",
+    "en": "GitHub adds JSON input and TCR-MHC support"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/RosettaCommons/RFantibody",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-03-05",
+  "precision": "day",
+  "event_kind": "code-release",
+  "basis": {
+   "zh": "GitHub 代码发布：新增 JSON 输入与 TCR-MHC 支持",
+   "en": "GitHub code release adding JSON input and TCR-MHC support"
+  },
+  "description": {
+   "zh": "代码发布后另有文档站（2026-09-23）与把许可明确覆盖权重的改动（2026-11-05），是否计为更新属口径问题",
+   "en": "Later items are a docs site (2026-09-23) and a licence clarification covering weights (2026-11-05); whether these count as updates is a policy call"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/RosettaCommons/RFantibody",
+  "verification": "partial",
+  "note": {
+   "zh": "更晚的文档与许可改动未计入本字段，标未核实",
+   "en": "The later docs and licence edits are not folded into this field; marked unverified"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有代码发布",
+  "en": "Code release within 12 months"
+ },
+ "what_it_does": {
+  "zh": "先用微调过的扩散模型按指定表位生成主链，再用序列设计工具给出序列，最后用微调过的折叠模型过滤；覆盖 VHH、scFv 与全长抗体三种形式。",
+  "en": "A fine-tuned diffusion model generates backbones for a specified epitope, a sequence-design tool supplies sequences, and a fine-tuned folding model filters; it covers VHH, scFv and full-length antibody formats."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "在公开 PDB 抗体复合物上微调扩散与折叠模型",
+    "en": "Diffusion and folding models fine-tuned on public PDB antibody complexes"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "酵母展示、SPR、冷冻电镜与亲和力成熟仅用于验证",
+    "en": "Yeast display, SPR, cryo-EM and affinity maturation used for validation only"
+   },
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "VHH 设计酵母展示",
+    "en": "Yeast display of VHH designs"
+   },
+   "modality": "VHH",
+   "targets": 4,
+   "designs_tested": 9000,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "四个表位、每靶点约 9,000 个设计；开发方给出的成功率区间为 0%–2%，28 个 VHH 经 SPR 确认；逐靶点百分比在补充材料中，不引",
+    "en": "Four epitopes with about 9,000 designs per target; the developers give a 0%–2% success range and 28 VHHs confirmed by SPR; per-target percentages sit in supplementary material and are not cited"
+   },
+   "success_rate": "success rates range from 0% to 2% across targets; 28 VHHs confirmed by SPR",
+   "affinity_best": null,
+   "version": "Nature paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727541/",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "9,000 与 0%–2% 已在期刊正文核实，原未核实标记解除；开发方自行实验",
+    "en": "The 9,000 figure and the 0%–2% range are verified in the published paper, lifting the earlier unverified flag; developer-run"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "大肠杆菌表达臂",
+    "en": "E. coli expression arm"
+   },
+   "modality": "VHH",
+   "targets": 3,
+   "designs_tested": 95,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "另三个靶点、每靶点 95 个设计，单浓度 SPR 测定",
+    "en": "Three further targets with 95 designs each, measured by single-concentration SPR"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "Nature paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727541/",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "与酵母展示臂分开记；开发方自行实验",
+    "en": "Recorded separately from the yeast-display arm; developer-run"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "冷冻电镜验证",
+    "en": "Cryo-EM validation"
+   },
+   "modality": "VHH; scFv",
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "为选定复合物解析结构：一个 VHH 复合物 3.0 Å，两个 scFv 结构 3.6 Å 与 6.1 Å",
+    "en": "Structures solved for selected complexes: one VHH complex at 3.0 Å and two scFv structures at 3.6 Å and 6.1 Å"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "Nature paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727541/",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "是冷冻电镜而非负染；机构新闻页的宽泛表述不能替代论文给出的分辨率",
+    "en": "Cryo-EM, not negative stain; the institutional news page's looser wording must not replace the paper's resolutions"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "亲和力成熟",
+    "en": "Affinity maturation"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "开发方称初始结合体成熟到个位数 nM 并保持表位选择性",
+    "en": "Developers report initial binders matured to single-digit nM while keeping epitope selectivity"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "scFv 与全长 IgG 设计",
+    "en": "scFv and full-length IgG designs"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "开发方把流程扩展到 scFv 与 IgG 形式并以酵母展示确认",
+    "en": "Developers extend the pipeline to scFv and IgG formats with yeast-display confirmation"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称这是首个按指定表位做到原子级准确的从头抗体设计，并经冷冻电镜验证",
+  "en": "Developers report the first atomically accurate de novo antibody design to a specified epitope, validated by cryo-EM"
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "一家公司的竞争性预印本把它作为基线；另有独立作者的汇总显示按结构过滤的通过率很低（计算结果，非湿实验）",
+  "en": "A competitor's preprint uses it as a baseline, and an independent compilation shows a low structure-filter pass rate (computational, not wet lab)"
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "开发方是 University of Washington 的 Institute for Protein Design（IPD，2012 年成立），官网页脚将其归于 UW School of Medicine，自称非商业机构，未称独立非营利法人；代码仓库托管在 RosettaCommons 的 GitHub 组织下。",
+   "en": "The developer is the Institute for Protein Design (IPD) at the University of Washington, founded in 2012; its website places it under the UW School of Medicine and calls it a non-commercial entity, not a separate nonprofit. The code is hosted under the RosettaCommons GitHub organization."
+  },
+  "funding": {
+   "zh": "论文致谢的资助方含 Microsoft、Amgen、Gates Foundation、美国能源部、NIH、NSF、HHMI、Open Philanthropy 与 IPD 的 Audacious Project 等，属捐赠与政府科研资助，金额未披露。",
+   "en": "Funders acknowledged in the paper include Microsoft, Amgen, the Gates Foundation, the US Department of Energy, NIH, NSF, HHMI, Open Philanthropy and the Audacious Project at IPD; these are gifts and government research grants, with no amounts given."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "Xaira Therapeutics 已就本研究的技术获得授权，其联合创始人中有本文作者；多位作者现受雇于 Xaira，并为美国临时专利申请 63/607,651（涵盖该计算抗体设计流程）的共同发明人。",
+   "en": "Xaira Therapeutics, co-founded by some of the paper's authors, has licensed technology from this study; several authors now work at Xaira and are co-inventors on US provisional patent application 63/607,651, which covers the computational antibody design pipeline."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-rfdiffusion2-3",
+   "model-rf3",
+   "model-iggm",
+   "model-tfold",
+   "model-origin-1",
+   "model-rfdiffusion-v1"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "成功率只能用 0%–2% 的区间，逐靶点百分比在补充材料中不可引",
+   "en": "Only the 0%–2% range may be used; per-target percentages in the supplement cannot be cited"
+  },
+  {
+   "zh": "两条实验臂（9,000/靶点与 95/靶点）规模差别大，必须分开看",
+   "en": "The two arms (9,000 and 95 designs per target) differ greatly in scale and must be read separately"
+  },
+  {
+   "zh": "未在 44 项 benchmark 上报告结果",
+   "en": "No results reported on any of the 44 benchmarks"
+  },
+  {
+   "zh": "骨架生成使用针对抗体微调的第一代 RFdiffusion，筛选使用针对抗体微调的 RoseTTAFold2。见 [[m:model-rfdiffusion-v1|RFdiffusion (v1)]]。",
+   "en": "Backbone generation uses an antibody-fine-tuned version of first-generation RFdiffusion, and filtering uses an antibody-fine-tuned RoseTTAFold2. See [[m:model-rfdiffusion-v1|RFdiffusion (v1)]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "最近更新是否包含文档站与许可改动属口径问题，已标未核实",
+   "en": "Whether the docs site and licence edits count as updates is a policy call; marked unverified"
+  },
+  {
+   "zh": "所有实验由开发方自行执行，非独立复现",
+   "en": "All experiments were developer-run, not independent replications"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727541/",
+   "title": {
+    "zh": "PubMed/PMC 全文",
+    "en": "PubMed/PMC record"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.03.14.585103",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1038/s41586-025-09721-5",
+   "title": {
+    "zh": "Crossref 记录 10.1038/s41586-025-09721-5",
+    "en": "Crossref record 10.1038/s41586-025-09721-5"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/RosettaCommons/RFantibody",
+   "title": {
+    "zh": "GitHub 仓库 RosettaCommons/RFantibody",
+    "en": "GitHub repository RosettaCommons/RFantibody"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature",
+   "title": {
+    "zh": "官方页面 ipd.uw.edu",
+    "en": "Official page ipd.uw.edu"
+   },
+   "kind": "company-blog",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "电子显微镜验证，无分辨率",
+    "en": "Electron microscopy validation, no resolution given"
+   },
+   "now": {
+    "zh": "冷冻电镜，分辨率 3.0 Å / 3.6 Å / 6.1 Å",
+    "en": "Cryo-EM at 3.0 Å / 3.6 Å / 6.1 Å"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727541/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "9,000/靶点与 0%–2% 标为未核实",
+    "en": "The 9,000-per-target figure and 0%–2% range marked unverified"
+   },
+   "now": {
+    "zh": "已在期刊正文核实，可引；另补 95/靶点的表达臂",
+    "en": "Verified in the published paper and citable; the 95-per-target expression arm is added"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727541/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.ipd.uw.edu/about/",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-rfantibody/",
+  "en": "/bio/benchmark/models/rfantibody/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

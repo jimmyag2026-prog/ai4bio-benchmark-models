@@ -1,0 +1,370 @@
+{
+ "id": "model-p2rank",
+ "kind": "model",
+ "short_slug": "p2rank",
+ "names": {
+  "display": {
+   "zh": "P2Rank",
+   "en": "P2Rank"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文与仓库只用 P2Rank 这一名称，未给缩写展开",
+   "en": "Papers and repository use only the name P2Rank and give no expansion of the abbreviation"
+  },
+  "aliases": [
+   "P2Rank",
+   "P2RANK",
+   "prank"
+  ],
+  "ambiguous_aliases": [
+   "PRANK",
+   "PrankWeb"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "2.0 至 2.6 是同一软件的版本线；PRANK 重打分已并入其中，PrankWeb 是它的网页服务，均不拆成独立模型",
+  "en": "Versions 2.0 to 2.6 are one software line; PRANK rescoring is folded in and PrankWeb is its web service, so none is split out"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "用随机森林给蛋白表面点打配体结合性分数、预测配体结合口袋的命令行工具",
+  "en": "Command-line tool that scores protein-surface points with a random forest to predict ligand-binding pockets"
+ },
+ "org": {
+  "names": [
+   "Charles University (Faculty of Mathematics and Physics, Department of Software Engineering)",
+   "Charles University (Faculty of Science, Department of Cell Biology)",
+   "Institute of Organic Chemistry and Biochemistry of the Czech Academy of Sciences"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CZ"
+ ],
+ "model_class": {
+  "zh": "随机森林口袋预测工具",
+  "en": "Random-forest pocket predictor"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "No separate licence; the pre-trained models ship inside the MIT-licensed repository and release archives",
+  "code_license": "MIT (LICENSE.txt, confirmed by the GitHub API)",
+  "license_changed": null,
+  "note": {
+   "zh": "MIT；预训练模型随发行包分发，无需另行下载，也没有单独的权重许可",
+   "en": "MIT; pre-trained models ship inside the release package with no separate download or weights licence"
+  }
+ },
+ "first_release": {
+  "date": "2015-07-28",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "ICACB 2015 会议论文在线（算法首次发表，Springer，Crossref 在线日）",
+   "en": "ICACB 2015 conference paper online (first publication of the algorithm, Springer, Crossref online date)"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1007/978-3-319-21233-3_4",
+  "verification": "verified",
+  "note": {
+   "zh": "2018 年 J Cheminformatics 软件论文是工具的完整介绍",
+   "en": "The 2018 J Cheminformatics software article is the full tool paper"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2018-08-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "J Cheminformatics 软件论文在线（Crossref 与 Europe PMC）",
+    "en": "J Cheminformatics software article online (Crossref and Europe PMC)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1186/s13321-018-0285-8",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2016-09-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 首个发布 v2.0-rc.2（预发布）",
+    "en": "First GitHub release v2.0-rc.2 (pre-release)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2016-09-29T07:18:32Z",
+   "source_url": "https://github.com/rdk/p2rank/releases",
+   "verification": "verified",
+   "note": {
+    "zh": "首个稳定版 2.0 为 2019-05-24",
+    "en": "The first stable release, 2.0, is 2019-05-24"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-05-20",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 预发布 2.6-alpha",
+   "en": "GitHub pre-release 2.6-alpha"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2026-05-20T12:41:27Z",
+  "source_url": "https://github.com/rdk/p2rank/releases/tag/2.6-alpha",
+  "verification": "verified",
+  "description": {
+   "zh": "2.6-alpha：口袋级输出、辅因子与非标准残基处理、更多重打分支持；稳定版 2.5.1（2025-08）仅修复 cif 解析",
+   "en": "2.6-alpha adds pocket-level outputs, cofactor and non-canonical residue handling and wider rescoring; stable 2.5.1 (2025-08) only fixed cif parsing"
+  },
+  "note": {
+   "zh": "预发布，稳定版仍是 2.5.1",
+   "en": "A pre-release; the stable version is still 2.5.1"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-05 发布 2.6-alpha，仓库 2026-09 仍有提交",
+  "en": "2.6-alpha released 2026-05; commits continued in 2026-09"
+ },
+ "what_it_does": {
+  "zh": "命令行程序：对蛋白结构的溶剂可及表面取点，用随机森林学到的“配体结合性”给每个点打分，再聚类成口袋并排序；不依赖外部特征计算软件或模板库。也能给 fpocket 等其他方法的预测重打分，2.4 起支持 mmCIF 与 AlphaFold 模型专用配置。",
+  "en": "A command-line program: it samples points on a protein's solvent-accessible surface, scores each point's ligandability with a random forest, then clusters and ranks them into pockets, without external feature software or a template library. It can also rescore predictions from methods such as fpocket, and since 2.4 reads mmCIF and has a configuration for AlphaFold models."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "默认模型在 CHEN11（251 个蛋白、476 个配体）上训练，参数在 JOINED 上调整",
+    "en": "The default model is trained on CHEN11 (251 proteins, 476 ligands), with parameters tuned on JOINED"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6091426"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文只用公开数据集",
+    "en": "The paper uses only public datasets"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6091426"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "无湿实验",
+    "en": "No wet-lab data"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6091426"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "评测为计算评估",
+    "en": "Evaluations are computational"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6091426"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "COACH420 与 HOLO4K（2018 论文自评）",
+    "en": "COACH420 and HOLO4K (2018 paper self-evaluation)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "DCC≤4 Å 成功率：COACH420 top-n 72.0%、top-(n+2) 78.3%；HOLO4K 68.6%、74.0%（表 3）",
+    "en": "DCC within 4 A success: COACH420 top-n 72.0% and top-(n+2) 78.3%; HOLO4K 68.6% and 74.0% (Table 3)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "LIGYSIS 13 种方法比较（2024，第三方）",
+    "en": "LIGYSIS comparison of 13 methods (2024, third party)"
+   },
+   "category": "third-party-evaluation",
+   "detail": {
+    "zh": "默认模式：top-N 召回 46.7%、N+2 召回 51.9%、最大召回 57.0%；残基级 MCC 0.26、AUC 0.74",
+    "en": "Default mode: top-N recall 46.7%, N+2 recall 51.9%, max recall 57.0%; residue-level MCC 0.26 and AUC 0.74"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称（2018）：在 COACH420 与 HOLO4K 上，识别成功率高于所比较的 Fpocket、MetaPocket 2.0、DeepSite 等方法。",
+  "en": "Developers report (2018): higher identification success than the compared Fpocket, MetaPocket 2.0 and DeepSite on COACH420 and HOLO4K."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "2024 年第三方 LIGYSIS 评测（13 种方法）中，P2Rank 默认模式 top-N 召回 46.7%，在表内排第 3。",
+  "en": "In a 2024 third-party LIGYSIS comparison of 13 methods, P2Rank's default mode reaches 46.7% top-N recall, third in the table."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "查理大学数学与物理学院软件工程系的学术团队；PrankWeb 4 另署查理大学理学院细胞生物学系与捷克科学院有机化学与生物化学研究所。",
+   "en": "An academic team in the Department of Software Engineering, Faculty of Mathematics and Physics, Charles University; PrankWeb 4 also lists the Department of Cell Biology at its Faculty of Science and the Institute of Organic Chemistry and Biochemistry of the Czech Academy of Sciences."
+  },
+  "funding": {
+   "zh": "2018 论文致谢：查理大学项目 SVV 260451 与查理大学资助局项目 1556217；PrankWeb 4 登记了捷克科学基金会 23-07349S 与 ELIXIR CZ 基础设施 LM2018131。",
+   "en": "The 2018 paper acknowledges Charles University project SVV 260451 and Charles University Grant Agency project 1556217; PrankWeb 4 registers Czech Science Foundation 23-07349S and ELIXIR CZ infrastructure LM2018131."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "配套网页服务 PrankWeb（页面称对包括商业用户在内的所有人免费、无需登录）与数据集仓库 p2rank-datasets。",
+   "en": "Comes with the PrankWeb web service (the page says it is free for all users including commercial, with no login) and the p2rank-datasets repository."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "2018 论文的成功率用 DCC≤4 Å 与 top-n、top-(n+2) 两种口径，换数据集或口径不可直接比。",
+   "en": "The 2018 success rates use DCC within 4 A with top-n and top-(n+2) counting; they are not comparable across other datasets or criteria."
+  },
+  {
+   "zh": "站内活跃基准里没有口袋预测榜，所以零配对；全部评测记在 other_evaluations。",
+   "en": "The site's active benchmarks have no pocket-prediction board, so there are no pairings; all evaluations sit in other_evaluations."
+  },
+  {
+   "zh": "第三方 LIGYSIS 评测用的是 v2.4.2 默认模式，与 2018 论文的版本和数据集都不同。",
+   "en": "The third-party LIGYSIS comparison used v2.4.2 default mode, a different version and dataset from the 2018 paper."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "2.0 至 2.6 是版本线，2.4 起另有 AlphaFold 与保守性专用模型；引用数字须写明版本与配置。",
+   "en": "Versions 2.0 to 2.6 form one line, with AlphaFold and conservation-specific models from 2.4; cite numbers with version and configuration."
+  },
+  {
+   "zh": "2.6 目前只有预发布版；稳定版 2.5.1 的预测模型与 2.4 相同。",
+   "en": "2.6 exists only as a pre-release; stable 2.5.1 carries the same prediction models as 2.4."
+  },
+  {
+   "zh": "首发取 2015 年会议论文的在线日；GitHub 首个预发布是 2016-09，首个稳定版是 2019-05。",
+   "en": "First release uses the online date of the 2015 conference paper; the first GitHub pre-release is 2016-09 and the first stable release 2019-05."
+  },
+  {
+   "zh": "AlphaFold 配置与保守性模型的训练数据未逐一核；默认模型的训练集取自 2018 论文。",
+   "en": "Training data for the AlphaFold and conservation models was not checked one by one; the default model's training set comes from the 2018 paper."
+  },
+  {
+   "zh": "2026 年预印本里 P2Rank 与 DrugCLIP 的口袋识别对比只在搜索摘要中见到，页面未能打开，本记录未采用。",
+   "en": "A 2026 preprint comparing pocket identification for P2Rank and DrugCLIP was seen only in search summaries and could not be opened, so it is not used here."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://github.com/rdk/p2rank",
+   "title": {
+    "zh": "官方仓库（README、MIT 许可）",
+    "en": "Official repository (README, MIT licence)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/rdk/p2rank/releases",
+   "title": {
+    "zh": "官方仓库发布页",
+    "en": "Official repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1186/s13321-018-0285-8",
+   "title": {
+    "zh": "P2Rank 软件论文（J Cheminformatics 2018，DOI）",
+    "en": "P2Rank software article (J Cheminformatics 2018, DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6091426",
+   "title": {
+    "zh": "P2Rank 软件论文全文（公共存档，表 3 与数据集说明）",
+    "en": "P2Rank software article full text (public archive, Table 3 and datasets)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1007/978-3-319-21233-3_4",
+   "title": {
+    "zh": "P2RANK 算法会议论文（2015）",
+    "en": "P2RANK algorithm conference paper (2015)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1093/nar/gkaf421",
+   "title": {
+    "zh": "PrankWeb 4 论文（NAR 2025）",
+    "en": "PrankWeb 4 article (NAR 2025)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11552181",
+   "title": {
+    "zh": "LIGYSIS 13 种方法比较（J Cheminformatics 2024，第三方）",
+    "en": "LIGYSIS comparison of 13 methods (J Cheminformatics 2024, third party)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://prankweb.cz/",
+   "title": {
+    "zh": "PrankWeb 网页服务",
+    "en": "PrankWeb web service"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "training_data (AlphaFold and conservation models)",
+  "release_milestones.paper_v1 (no preprint found)",
+  "latest_update (2.6-alpha is a pre-release)",
+  "release_milestones.weights_release (models ship with code; no separate date)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-p2rank/",
+  "en": "/bio/benchmark/models/p2rank/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

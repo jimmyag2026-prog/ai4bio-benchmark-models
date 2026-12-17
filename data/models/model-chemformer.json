@@ -1,0 +1,417 @@
+{
+ "id": "model-chemformer",
+ "kind": "model",
+ "short_slug": "chemformer",
+ "names": {
+  "display": {
+   "zh": "Chemformer",
+   "en": "Chemformer"
+  },
+  "full": null,
+  "aliases": [
+   "Chemformer"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "同机构的多步逆合成搜索工具是另一个项目，不并入本记录",
+  "en": "The organisation's multi-step retrosynthesis search tool is a separate project and is not merged into this record"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "预训练的分子字符串序列模型，用于反应预测与逆合成，长期作为对照基线",
+  "en": "Pretrained molecule-string sequence model for reaction prediction and retrosynthesis, long used as a baseline"
+ },
+ "org": {
+  "names": [
+   "AstraZeneca Molecular AI (Discovery Sciences, R&D)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "pharma",
+ "org_type_note": null,
+ "country": [
+  "SE",
+  "GB"
+ ],
+ "model_class": {
+  "zh": "逆合成 / 反应预测（字符串序列模型）",
+  "en": "Retrosynthesis / reaction prediction (string sequence model)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": null,
+  "code_license": "Apache-2.0 (LICENSE file; the README text says MIT)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码已归档只读；LICENSE 为 Apache-2.0 而 README 写 MIT；权重经 README 链接公开",
+   "en": "Code is archived read-only; the LICENSE file is Apache-2.0 while the README says MIT; weights are linked from the README as public"
+  }
+ },
+ "first_release": {
+  "date": "2021-07-15",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本上线（登记机构记录）",
+   "en": "Preprint posted (per the registration agency record)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.crossref.org/works/10.1088/2632-2153/ac3ffb",
+  "verification": "verified",
+  "note": {
+   "zh": "站上以 2021-12 / 2022 期刊为发布；首发按预印本",
+   "en": "The site used the 2021-12 / 2022 journal dates as the release; first release follows the preprint"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2021-07-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本上线",
+    "en": "Preprint posted"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1088/2632-2153/ac3ffb",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2021-07-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.crossref.org/works/10.1088/2632-2153/ac3ffb",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2022-01-31",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊记录 issued 日（登记记录 created 为 2021-12-07）",
+    "en": "Journal record issued date (the registration record's created date is 2021-12-07)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1088/2632-2153/ac3ffb",
+   "verification": "partial",
+   "note": {
+    "zh": "站上写 2021-12 在线，可能是接受或登记日，两者并存",
+    "en": "The site said online in 2021-12, which may be acceptance or record creation; both coexist"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-02-11",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "代码仓库转为只读归档",
+   "en": "Code repository switched to read-only archive"
+  },
+  "event_kind": "repository-archived",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/MolecularAI/Chemformer",
+  "verification": "partial",
+  "description": {
+   "zh": "原代码仓库归档为只读；自 2022 年期刊论文后未见本模型的新版本，后续开发据称转入该组的另一个模型库。这是最近一次有出处的事件",
+   "en": "The original code repository was archived read-only; no new version of this model has appeared since the 2022 journal paper and later development is said to have moved to another model library of the same group. This is the latest sourced event"
+  },
+  "note": {
+   "zh": "原记为代码发布，且描述引的是同机构另一项目的版本发布，已删除该事件",
+   "en": "Previously recorded as a code release whose description cited another project's version release from the same organisation; that event has been removed"
+  }
+ },
+ "status": "archived",
+ "status_note": {
+  "zh": "原仓库已只读归档，无新版本",
+  "en": "The original repository is archived read-only and there is no new version"
+ },
+ "what_it_does": {
+  "zh": "在大规模分子字符串上预训练的编解码 Transformer，微调后用于正向反应预测、逆合成与分子优化；单步预测可被多步搜索工具调用拼成合成路线。相对 [[m:model-retrodfm-r|RetroDFM-R]] 与 [[m:model-uni-mol3|Uni-Mol3]]，它更多是新模型的比较对象而不是新方法。",
+  "en": "An encoder-decoder Transformer pretrained on large molecule-string corpora and fine-tuned for forward reaction prediction, retrosynthesis and molecular optimisation; its single-step predictions can be called by multi-step search tools to assemble routes. Relative to [[m:model-retrodfm-r|RetroDFM-R]] and [[m:model-uni-mol3|Uni-Mol3]] it serves mainly as the comparison target rather than a new method."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开专利反应集与公开分子字符串库用于预训练",
+    "en": "Public patent reaction sets and public molecule-string libraries for pretraining"
+   },
+   "source_url": "https://doi.org/10.1088/2632-2153/ac3ffb"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "一个公司内部反应数据集被用于对比与下游实验，规模与条款只有声明、未公开细节",
+    "en": "A company-internal reaction dataset is used for comparisons and downstream work; its scale and terms are asserted but not detailed publicly"
+   },
+   "source_url": "https://arxiv.org/abs/2308.05522"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "论文无湿实验验证",
+    "en": "The papers report no wet-lab validation"
+   },
+   "source_url": "https://doi.org/10.1088/2632-2153/ac3ffb"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-07-uspto",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://doi.org/10.1088/2632-2153/ac3ffb",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "官方小集逆合成划分，原论文自报；后续模型论文表中的转引属仅作比较引用，不另算配对。本页不转录分数",
+    "en": "The official small-set retrosynthesis split as reported in the original paper; re-quotes in later models' tables count as comparison citations only and are not separate pairings. No figures are transcribed here"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "单步逆合成第三方基准",
+    "en": "Third-party single-step retrosynthesis benchmark"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "2023 年一项第三方对比把它列为表现最好的无模板模型，并在一个公司内部反应集上做了对照；该内部集外部不可得（部分数值为二手整理）",
+    "en": "A 2023 third-party comparison ranks it the best template-free model and also evaluates a company-internal reaction set that outsiders cannot obtain (some figures are second-hand compilations)"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "多步路线成功率研究",
+    "en": "Multi-step route success study"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "同机构研究在专有化合物集上报告多步路线成功率高于模板基线，并在一个公开化合物集上得到同向结果；训练用约千万量级专有反应，外部无法复现",
+    "en": "A study from the same organisation reports higher multi-step route success than template baselines on a proprietary compound set, with a same-direction result on a public compound set; it trains on tens of millions of proprietary reactions and cannot be reproduced externally"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：大规模字符串预训练后，一个编解码模型即可覆盖正向、逆向与优化三类序列任务，并在官方逆合成划分上优于当时的无模板方法。",
+  "en": "Developers report: after large-scale string pretraining one encoder-decoder model covers forward, reverse and optimisation sequence tasks and beats the template-free methods of the time on the official retrosynthesis split."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "一项 2023 年第三方单步逆合成对比把它评为最好的无模板模型；后续模型论文在自己的表中也把它列为更高的对照项（均不转录数值）。",
+  "en": "A 2023 third-party single-step retrosynthesis comparison rates it the best template-free model, and later model papers list it as the stronger comparator in their own tables (no figures transcribed)."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "开发方是 AstraZeneca PLC 研发体系 Discovery Sciences 下的 Molecular AI 部门（瑞典哥德堡）。母公司总部英国剑桥，普通股在伦敦证交所、纳斯达克斯德哥尔摩与纽约证交所交易（代码 AZN，纽交所自 2026-02-02 起），2025 财年总收入 587.39 亿美元。",
+   "en": "The developer is the Molecular AI department in AstraZeneca PLC's R&D Discovery Sciences organisation in Gothenburg, Sweden. The parent is headquartered in Cambridge, England; its ordinary shares trade on the London Stock Exchange, Nasdaq Stockholm and, from 2026-02-02, the New York Stock Exchange (AZN). FY2025 total revenue was $58.739 billion."
+  },
+  "funding": {
+   "zh": "公司内部研发预算，无独立融资；论文未列外部基金。",
+   "en": "Funded from the company's internal R&D budget with no separate financing; the papers list no external grants."
+  },
+  "products_partnerships": {
+   "zh": "同组开源工具另有逆合成规划工具 AiZynthFinder 与分子生成工具 [[m:model-reinvent-4|REINVENT 4]]，均为独立项目。Chemformer 仓库已于 2026-02-11 归档，README 称由 AiZynthModels 取代（含更新的 Chemformer 模型）。站内 [[m:model-uni-mol3|Uni-Mol3]] 与 [[m:model-retrodfm-r|RetroDFM-R]] 以其为基线。",
+   "en": "The group's other open-source tools include the retrosynthesis planner AiZynthFinder and the molecule-generation tool [[m:model-reinvent-4|REINVENT 4]], both separate projects. The Chemformer repository was archived on 2026-02-11; its README says it is replaced by AiZynthModels, which includes an updated Chemformer model. On-site, [[m:model-uni-mol3|Uni-Mol3]] and [[m:model-retrodfm-r|RetroDFM-R]] use it as a baseline."
+  },
+  "related_models": [
+   "model-reinvent-4",
+   "model-uni-mol3",
+   "model-retrodfm-r"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "它是逆合成对照里最稳的序列基线：后续模型在自己的表里就承认其单步成绩更高。",
+   "en": "It is the steadiest sequence baseline in retrosynthesis comparisons: later models concede in their own tables that its single-step result is higher."
+  },
+  {
+   "zh": "[[b:bench-07-uspto|USPTO]] 小集上的差距很小，且该集存在模板泄漏，排名意义有限。",
+   "en": "Differences on the small [[b:bench-07-uspto|USPTO]] split are tiny and the split leaks templates, so rankings mean little."
+  },
+  {
+   "zh": "有二手报道指出仅用专利反应训练的模型在简单药化反应上表现差，基线分数不能外推到真实药化。",
+   "en": "Second-hand reports note that models trained only on patent reactions do poorly on simple medicinal-chemistry reactions, so baseline scores do not extrapolate to real chemistry."
+  },
+  {
+   "zh": "多步路线成功率来自公司专有数据，外部无法复现；仓库归档后无新版本。",
+   "en": "Multi-step route success rates come from proprietary company data and cannot be reproduced externally, and no new version has appeared since the repository was archived."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "原仓库已归档，许可证与权重状态不明。",
+   "en": "The original repository is archived and licence and weights status are unclear."
+  },
+  {
+   "zh": "站上曾把同机构另一项目的版本发布记成本模型的更新。",
+   "en": "The site previously recorded another project's release from the same organisation as an update to this model."
+  },
+  {
+   "zh": "内部反应数据集的规模与条款只有声明。",
+   "en": "The internal reaction dataset's scale and terms are asserted only."
+  },
+  {
+   "zh": "期刊上线日在两个记录间有出入，标部分核实。",
+   "en": "The journal online date differs between records and is marked partly verified."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1088/2632-2153/ac3ffb",
+   "title": {
+    "zh": "模型期刊论文",
+    "en": "Model journal paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1088/2632-2153/ac3ffb",
+   "title": {
+    "zh": "登记机构记录（日期依据）",
+    "en": "Registration agency record (date basis)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://github.com/MolecularAI/Chemformer",
+   "title": {
+    "zh": "已归档代码仓库",
+    "en": "Archived code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2308.05522",
+   "title": {
+    "zh": "第三方单步逆合成对比",
+    "en": "Third-party single-step retrosynthesis comparison"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1021/acs.jcim.3c01685",
+   "title": {
+    "zh": "同机构多步路线研究",
+    "en": "Multi-step route study from the same organisation"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2025-12-09，另一项目（多步搜索工具）的版本发布",
+   "now": "2026-02-11，本模型代码仓库只读归档；另一项目的事件已删除",
+   "source_url": "https://github.com/MolecularAI/Chemformer",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.event_kind",
+   "was": "code-release",
+   "now": "repository-archived",
+   "source_url": "https://github.com/MolecularAI/Chemformer",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "first_release",
+   "was": "2022（期刊年）",
+   "now": "2021-07-15（预印本）",
+   "source_url": "https://api.crossref.org/works/10.1088/2632-2153/ac3ffb",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://github.com/MolecularAI/Chemformer",
+   "date_found": "2026-12-09"
+  },
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "许可空缺，代码与权重均记为未明",
+    "en": "Licence blank, with code and weights both recorded as unclear"
+   },
+   "now": {
+    "zh": "LICENSE 文件为 Apache-2.0（README 写 MIT，二者矛盾），权重经 README 的共享链接公开",
+    "en": "The LICENSE file is Apache-2.0 (the README says MIT, a contradiction) and weights are linked as public from the README"
+   },
+   "source_url": "https://github.com/MolecularAI/Chemformer/blob/main/LICENSE",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.journal_online",
+  "latest_update",
+  "open_status.code",
+  "open_status.weights",
+  "training_data.b_private_licensed"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-chemformer/",
+  "en": "/bio/benchmark/models/chemformer/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文未给展开全名",
+  "en": "The paper gives no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

@@ -1,0 +1,392 @@
+{
+ "id": "model-rfaa",
+ "kind": "model",
+ "short_slug": "rfaa",
+ "names": {
+  "display": {
+   "zh": "RoseTTAFold All-Atom (RFAA)",
+   "en": "RoseTTAFold All-Atom (RFAA)"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方材料用 RoseTTAFold All-Atom，RFAA 为其缩写",
+   "en": "Official materials use RoseTTAFold All-Atom; RFAA is its abbreviation"
+  },
+  "aliases": [
+   "RoseTTAFold All-Atom",
+   "RoseTTAFold-All-Atom",
+   "RFAA",
+   "RoseTTAFold All-Atom (RFAA)"
+  ],
+  "ambiguous_aliases": [
+   "RoseTTAFold",
+   "RF2"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖结构预测网络；配套设计模型 RFdiffusion All-Atom 是另一个模型与仓库",
+  "en": "Covers the structure-prediction network only; the companion design model RFdiffusion All-Atom is a separate model and repository"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "可预测蛋白、核酸、小分子、金属与共价修饰的全原子共折叠网络",
+  "en": "Co-folding network predicting proteins, nucleic acids, small molecules, metals and covalent modifications"
+ },
+ "org": {
+  "names": [
+   "University of Washington Institute for Protein Design"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "共折叠（全原子）",
+  "en": "All-atom co-folding"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "BSD (University of Washington licence text; the file states it covers the referenced weights)",
+  "code_license": "BSD (University of Washington licence text, 3-clause form)",
+  "license_changed": null,
+  "note": {
+   "zh": "LICENSE 文件为 BSD 条款，明文覆盖源码与 README 所列权重；GitHub 因文件头未识别出 SPDX 标识",
+   "en": "The LICENSE file is BSD-style and states it covers the source and the weights named in the README; GitHub shows no SPDX identifier"
+  }
+ },
+ "first_release": {
+  "date": "2023-10-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1",
+   "en": "bioRxiv preprint v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://www.biorxiv.org/content/10.1101/2023.10.09.561603",
+  "verification": "verified",
+  "note": {
+   "zh": "机构官方稿 2023-10-30 引用该日期",
+   "en": "The institute's 2023-10-30 note cites this posting"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2023-10-09",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://www.biorxiv.org/content/10.1101/2023.10.09.561603",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2024-03-07",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Science 在线发表",
+    "en": "Science online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1126/science.adl2528",
+   "verification": "partial",
+   "note": {
+    "zh": "出版社页 403；日期取自研究组当日发布稿与 Europe PMC 索引日",
+    "en": "Publisher page returned 403; date from the lab's same-day post and the Europe PMC index date"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2023-10-30",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "研究所官方发布稿",
+    "en": "Institute announcement"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://www.ipd.uw.edu/2023/10/introducing-rosettafold-and-rfdiffusion-all-atom/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2024-03-07",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Science 在线发表（期刊版）",
+   "en": "Science paper online"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1126/science.adl2528",
+  "verification": "partial",
+  "description": {
+   "zh": "此后未见新权重或新版本；仓库 2026-05-18 合并的是缺陷修复，不计实质更新",
+   "en": "No new weights or version found since; the repository's 2026-05-18 merges are bug fixes and are not counted"
+  },
+  "note": {
+   "zh": "期刊日期同上，部分核实",
+   "en": "Same partially verified journal date"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "论文后无新权重；仓库 2026-05 仍合并缺陷修复",
+  "en": "No new weights since the paper; bug-fix merges continued in 2026-05"
+ },
+ "what_it_does": {
+  "zh": "把结构预测从纯蛋白扩展到全原子表示，可预测含蛋白、DNA/RNA、小分子、金属离子与共价修饰的复合体，并给出误差估计供筛选可信结果。配套设计模型 RFdiffusion All-Atom 另有仓库。",
+  "en": "Extends structure prediction from protein-only to an all-atom view, predicting assemblies of proteins, DNA/RNA, small molecules, metals and covalent modifications, with error estimates for picking reliable outputs. The companion design model, RFdiffusion All-Atom, has its own repository."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开 PDB 结构；另补充小分子晶体结构",
+    "en": "Public PDB structures, supplemented with small-molecule crystal structures"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819233/"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "补充的剑桥结构数据库晶体结构为订阅制资源；论文未见其他私有数据",
+    "en": "The added Cambridge Structural Database entries are a subscription resource; no other private data is described"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819233/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819233/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "论文的湿实验针对配套设计模型，不是本模型",
+    "en": "The paper's wet-lab work targets the companion design model, not this one"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819233/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "counted": false,
+   "eval_set": "CASP16 protein-ligand pose track, assessor-run baseline (01c)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "评估方事后运行的基线，论文明言非盲测、不能视作 CASP 结果",
+    "en": "Run by the assessors after the round; the assessment paper states it was not blinded and cannot be viewed as a true CASP result"
+   }
+  },
+  {
+   "benchmark_id": "bench-47-posebench",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "PoseBench suite (47a) and DockGen / DockGen-E new-pocket set run through it (47b)",
+   "source_url": "https://arxiv.org/html/2405.14108v7",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "套件论文把它列为共折叠基线并在四个数据集上运行；逐数据集成功率只在图中，本记录不转引",
+    "en": "The suite paper lists it as a co-folding baseline run on all four datasets; per-dataset rates appear only in figures and are not quoted here"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "配套设计模型的湿实验",
+    "en": "Wet-lab work on the companion design model"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "论文对 RFdiffusion All-Atom 设计做了地高辛、血红素、胆色素结合实验",
+    "en": "The paper tested RFdiffusion All-Atom designs for digoxigenin, heme and bilin binding"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：可预测含蛋白、核酸、小分子、金属与共价修饰的广泛复合体；自述并非处处准确，但提供误差估计以识别可信预测。",
+  "en": "Developers report: it predicts a broad range of assemblies; they state it is not accurate in every case but gives error estimates for spotting reliable predictions."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "CASP16 配体赛道评估方事后运行过（非盲测）；PoseBench 套件第三方在四个数据集上运行过。",
+  "en": "CASP16 ligand-track assessors ran it after the round (not blinded); the PoseBench suite ran it on four datasets as a third party."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "美国华盛顿大学医学院的蛋白设计研究所（IPD），隶属高校的学术研究所；论文作者还含该校生物化学系及多所合作机构。",
+   "en": "The Institute for Protein Design at the University of Washington School of Medicine, an academic institute; the paper's authors also come from the university's biochemistry department and several partner institutions."
+  },
+  "funding": {
+   "zh": "论文致谢列有微软、霍华德·休斯医学研究所、施密特基金会、开放慈善、盖茨基金会、Audacious 项目、美国国防威胁降低局及国立卫生研究院等。",
+   "en": "The paper's acknowledgments list Microsoft, the Howard Hughes Medical Institute, Schmidt Futures, Open Philanthropy, the Gates Foundation, the Audacious Project, the Defense Threat Reduction Agency and the US NIH, among others."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "配套设计模型 RFdiffusion All-Atom 同期发布；权重由研究所文件服务器提供，代码在 GitHub。",
+   "en": "The companion design model RFdiffusion All-Atom was released alongside it; weights are served from the institute's file server and code is on GitHub."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-rfdiffusion-v1",
+   "model-rfdiffusion2-3",
+   "model-rf3"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "CASP16 上的成绩来自评估方事后运行，论文明言不是盲测，不能当作 CASP 参赛成绩。",
+   "en": "Its CASP16 numbers come from an assessor-run baseline that the paper says was not blinded, so they are not CASP entries."
+  },
+  {
+   "zh": "PoseBench 的逐数据集成功率只在图中，本记录不转引数值。",
+   "en": "PoseBench's per-dataset rates appear only in figures, so no numbers are quoted here."
+  },
+  {
+   "zh": "论文后权重未更新，仓库近期提交以缺陷修复为主。",
+   "en": "Weights have not changed since the paper and recent repository commits are mainly bug fixes."
+  },
+  {
+   "zh": "同研究所 RoseTTAFold 结构预测系列的较新一代是 RF3，它在 AtomWorks 框架上重新训练。见 [[m:model-rf3|RF3]]。",
+   "en": "RF3 is a newer model in the same institute's RoseTTAFold structure-prediction line, retrained on the AtomWorks framework. See [[m:model-rf3|RF3]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "仓库没有打标签的发布，权重发布日期无法由仓库核实。",
+   "en": "The repository has no tagged releases, so the weights release date cannot be confirmed from it."
+  },
+  {
+   "zh": "论文的湿实验验证属于配套设计模型，不能记在本模型名下。",
+   "en": "The paper's wet-lab validation belongs to the companion design model, not this one."
+  },
+  {
+   "zh": "GitHub 未识别出许可证标识，需按 LICENSE 原文理解。",
+   "en": "GitHub shows no licence identifier, so the LICENSE text itself must be read."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2023.10.09.561603",
+   "title": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1126/science.adl2528",
+   "title": {
+    "zh": "Science 论文（DOI）",
+    "en": "Science paper (DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819233/",
+   "title": {
+    "zh": "论文作者稿（公共存档）",
+    "en": "Author manuscript (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://www.ipd.uw.edu/2023/10/introducing-rosettafold-and-rfdiffusion-all-atom/",
+   "title": {
+    "zh": "研究所官方发布稿",
+    "en": "Institute announcement"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/baker-laboratory/RoseTTAFold-All-Atom",
+   "title": {
+    "zh": "官方仓库（含 LICENSE）",
+    "en": "Official repository (with LICENSE)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
+   "title": {
+    "zh": "CASP16 配体赛道评估论文",
+    "en": "CASP16 ligand-track assessment paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2405.14108v7",
+   "title": {
+    "zh": "PoseBench 套件论文",
+    "en": "PoseBench suite paper"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.journal_online",
+  "training_data.b_private_licensed",
+  "benchmarks_reported[1]"
+ ],
+ "as_of": "2026-12-08",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-rfaa/",
+  "en": "/bio/benchmark/models/rfaa/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "retrospective-dataset-use": 1,
+   "third-party-evaluation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

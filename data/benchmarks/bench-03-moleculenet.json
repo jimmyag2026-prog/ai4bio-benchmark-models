@@ -1,0 +1,635 @@
+{
+ "id": "bench-03-moleculenet",
+ "kind": "benchmark",
+ "nn": "03",
+ "short_slug": "moleculenet",
+ "names": {
+  "display": {
+   "zh": "MoleculeNet (+OGB)",
+   "en": "MoleculeNet (+OGB)"
+  },
+  "full": {
+   "zh": "MoleculeNet 分子机器学习基准套件（含 OGB 衍生分子集）",
+   "en": "MoleculeNet: a benchmark suite for molecular machine learning (with OGB-derived molecular sets)"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "MoleculeNet",
+   "MolNet",
+   "molnet",
+   "ogbg-molhiv",
+   "ogbg-molpcba"
+  ],
+  "ambiguous_aliases": [
+   "OGB"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一数据集套件；OGB 分子集是派生切分，作为版本陷阱记录，不另立家族。",
+  "en": "Single dataset suite; OGB molecular sets are derived splits recorded as a version trap, not a family."
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "B",
+ "type_note": {
+  "zh": "静态数据集套件，无官方榜单",
+  "en": "Static dataset suite with no official leaderboard"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": [
+   "L2",
+   "L3"
+  ],
+  "qualifier": {
+   "zh": "随机切分 L2，scaffold 切分弱 OOD 为 L3",
+   "en": "Random split L2; scaffold split (weak OOD) L3"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Stanford University (academic group)",
+   "DeepChem open-source project"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "分子表示学习的历史默认套件：17 个公开数据集，适合文献对齐与回归测试，不足以支撑药研能力宣称",
+  "en": "Historical default suite for molecular representation learning: 17 public datasets, for literature alignment, not drug-discovery claims."
+ },
+ "first_release": {
+  "date": "2017-03-02",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 1703.00564 v1",
+   "en": "arXiv 1703.00564 v1"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/1703.00564",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2017-03-02",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 1703.00564 v1",
+    "en": "arXiv 1703.00564 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/1703.00564",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2018",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "Chem. Sci. 期刊版（仅年份可证，在线日未取得）",
+    "en": "Chem. Sci. journal version (year only; exact online date not retrieved)"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1039/c7sc02664a",
+   "verification": "partial",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2018-10-26",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv API 记录的最后更新日（v3）",
+   "en": "Last-updated date of v3 in the arXiv API"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/1703.00564",
+  "verification": "verified",
+  "note": {
+   "zh": "DeepChem 加载器仍在维护，属库维护而非基准变更",
+   "en": "DeepChem loaders are still maintained; library upkeep, not a benchmark change"
+  },
+  "description": {
+   "zh": "arXiv v3 发布（最后一次论文修订）；Chem. Sci. 版 2018 年发表；此后无带版本号的数据快照。",
+   "en": "arXiv v3 posted (final paper revision); Chem. Sci. version published 2018; no versioned data snapshot since."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "数据集已冻结，发布方未宣布新版本。",
+  "en": "The datasets are frozen and no new version has been announced."
+ },
+ "status": "frozen",
+ "status_note": {
+  "zh": "2018 年起事实冻结；仍被广泛用于文献对齐",
+  "en": "Effectively frozen since 2018; still widely reused for literature alignment"
+ },
+ "scale": {
+  "summary": {
+   "zh": "论文列 17 个数据集，从 FreeSolv（642）到 PCBA（437,929 个化合物）；QM9 含 133,885 个分子",
+   "en": "17 datasets in the paper, from FreeSolv (642) to PCBA (437,929 compounds); QM9 has 133,885 molecules."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "数据集数",
+     "en": "Datasets"
+    },
+    "value": "17",
+    "unit": null,
+    "version": "paper (Chem. Sci. 2018)"
+   },
+   {
+    "label": {
+     "zh": "最小数据集（FreeSolv）",
+     "en": "Smallest dataset (FreeSolv)"
+    },
+    "value": "642",
+    "unit": "molecules",
+    "version": "paper"
+   },
+   {
+    "label": {
+     "zh": "最大数据集（PCBA）",
+     "en": "Largest dataset (PCBA)"
+    },
+    "value": "437,929",
+    "unit": "compounds",
+    "version": "paper"
+   },
+   {
+    "label": {
+     "zh": "QM9 分子数",
+     "en": "QM9 molecules"
+    },
+    "value": "133,885",
+    "unit": "molecules",
+    "version": "paper"
+   },
+   {
+    "label": {
+     "zh": "DeepChem molnet 加载器",
+     "en": "DeepChem molnet loaders"
+    },
+    "value": "44",
+    "unit": null,
+    "version": "DeepChem master, checked 2026-11-16 (includes non-paper datasets)"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不新增实验；复用公开数据库，QM9 为 DFT 计算 oracle",
+  "en": "No new experiments; public databases are reused and QM9 is a computed DFT oracle."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "在 17 个公开数据集上做小分子性质预测，覆盖量子、物化、生物物理与毒性终点",
+   "en": "Small-molecule property prediction across 17 public datasets covering quantum, physical chemistry, biophysics and toxicity endpoints."
+  },
+  "truth": {
+   "zh": "QM 系列为 DFT 计算值；其余来自文献汇编、PubChem 筛选与 Tox21 细胞实验",
+   "en": "DFT values for QM sets; others from literature compilations, PubChem screens and Tox21 cell assays."
+  },
+  "metric_primary": {
+   "zh": "分类 ROC-AUC；回归 RMSE/MAE",
+   "en": "ROC-AUC (classification); RMSE/MAE (regression)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "PRC-AUC（PCBA、MUV）",
+    "en": "PRC-AUC (PCBA, MUV)"
+   }
+  ],
+  "version_traps": {
+   "zh": "同名切分实现不一；OGB 分子集固定 scaffold 切分，与原切分分数不可比；Tox21 版与原挑战赛数据不同",
+   "en": "Same-name splits differ by implementation; OGB sets use fixed scaffold splits, not comparable; Tox21 here differs from the original challenge."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "分类 ROC-AUC，回归 MAE/RMSE",
+   "en": "ROC-AUC (classification), MAE/RMSE (regression)"
+  },
+  "eval_set": "MoleculeNet 17 datasets; splits (scaffold/random) and seeds differ per paper",
+  "snapshot_date": {
+   "date": "2026-11-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "MoLFormer-XL",
+    "model_id": "model-molformer-xl",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "分类 ROC-AUC，回归 MAE/RMSE",
+     "en": "ROC-AUC (classification), MAE/RMSE (regression)"
+    },
+    "eval_set": "MoleculeNet 17 datasets; splits (scaffold/random) and seeds differ per paper",
+    "source_type": "self",
+    "date": {
+     "date": "2021-06-17",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2106.09553v3",
+     "verification": "verified",
+     "note": {
+      "zh": "（arXiv v1；取自 v3）",
+      "en": "(arXiv v1; v3 fetched)"
+     }
+    },
+    "url": "https://arxiv.org/html/2106.09553v3",
+    "note": {
+     "zh": "自报（表 1，scaffold 切分）：作者称 6 项中 3 项第一、其余 3 项接近第二；无榜单，仅为自报位次",
+     "en": "Self-reported (Table 1, scaffold splits): authors claim first on 3 of 6 sets and close second on the rest; no board, self-reported positions only."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "不可比：各论文协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+     "en": "not-comparable: protocols/subsets differ, so no score is displayed in the ranking row; the per-protocol values live on the entity page."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "Uni-Mol2",
+    "model_id": "model-uni-mol2",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "分类 ROC-AUC，回归 MAE/RMSE",
+     "en": "ROC-AUC (classification), MAE/RMSE (regression)"
+    },
+    "eval_set": "MoleculeNet 17 datasets; splits (scaffold/random) and seeds differ per paper",
+    "source_type": "self",
+    "date": {
+     "date": "2024-06-21",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2406.14969v2",
+     "verification": "verified",
+     "note": {
+      "zh": "（arXiv 2406.14969）",
+      "en": "(arXiv 2406.14969)"
+     }
+    },
+    "url": "https://arxiv.org/html/2406.14969v2",
+    "note": {
+     "zh": "仅报 QM9 的 8 个性质，用 scaffold 而非推荐的 random 切分；逐性质数值本轮未复核",
+     "en": "Reports only 8 QM9 properties with a scaffold rather than the recommended random split; per-property values not re-verified this round."
+    },
+    "second_hand": true,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "不可比：各论文协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+     "en": "not-comparable: protocols/subsets differ, so no score is displayed in the ranking row; the per-protocol values live on the entity page."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "Chemprop v2",
+    "model_id": "model-chemprop-v2",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "分类 ROC-AUC，回归 MAE/RMSE",
+     "en": "ROC-AUC (classification), MAE/RMSE (regression)"
+    },
+    "eval_set": "MoleculeNet 17 datasets; splits (scaffold/random) and seeds differ per paper",
+    "source_type": "third",
+    "date": {
+     "date": null,
+     "precision": null,
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": null,
+     "verification": "unverified",
+     "note": null
+    },
+    "url": null,
+    "note": {
+     "zh": "无 v2 专属的 MoleculeNet 数字；流传数字属 2019 年原版 D-MPNN；配对未证实",
+     "en": "No v2-specific MoleculeNet numbers exist; circulating numbers belong to the 2019 D-MPNN original; pairing unverified."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "来源不全（缺 url），按诚实规则不显示",
+     "en": "Incomplete provenance (missing url); the honesty rule forbids displaying a number."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "不可比：无官方榜单，各论文重新切分，不给头条数字。",
+   "en": "Not comparable: no official board and each paper re-splits, so no headline number."
+  },
+  "caveat": {
+   "zh": "无官方榜单；数据 2018 年起冻结、各论文重新切分，跨论文数字不构成排名；OGB 衍生集与原 MoleculeNet 数字不可比",
+   "en": "No official leaderboard; data frozen since 2018 and each paper re-splits, so cross-paper numbers are no ranking; OGB-derived sets are not comparable."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-molformer-xl",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2106.09553",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "MoleculeNet scaffold/random 切分",
+    "en": "MoleculeNet scaffold/random splits"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-uni-mol2",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2406.14969v2",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "仅 QM9，scaffold 切分",
+    "en": "QM9 only, scaffold split"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-chemprop-v2",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://arxiv.org/abs/1904.01561",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "页面标为未证实；数字属 2019 原版",
+    "en": "Page marks it unconfirmed; numbers belong to the 2019 original"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-chemberta-2",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2209.01712v1",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "论文称微调在公开 MoleculeNet 上进行；切分与子任务细节未逐项重读，按部分核实处理",
+    "en": "The paper states fine-tuning on public MoleculeNet; split and subset details were not re-read item by item and are treated as partially verified"
+   },
+   "resolution": {
+    "zh": "表中抽取的列对齐有歧义，引用单个数字前须回原 PDF 核对",
+    "en": "Column alignment in the extracted table is ambiguous; check the original PDF before citing any single number"
+   }
+  },
+  {
+   "model_id": "model-molgps",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2404.11568v4",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "对照为 GraphMVP 表中的历史最好值；未报 HIV、Tox21，也未报 OGB",
+    "en": "Comparisons are the best historical values in the GraphMVP table; HIV, Tox21 and OGB are not reported"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-clamp",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/pdf/2303.03363",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "主文表 2 用 ΔAP（例如 BACE 27.47、HIV 28.49、ToxCast 9.44）；AUROC 为附录；论文自己把微调模型列为对照并注明 LP 与微调不同",
+    "en": "Main-text Table 2 uses delta AP (for example BACE 27.47, HIV 28.49, ToxCast 9.44); AUROC is in the appendix; the paper itself marks linear-probe rows against fine-tuned ones"
+   },
+   "resolution": {
+    "zh": "开发方自报：MoleculeNet 的 scaffold 划分上对冻结嵌入做线性探针，只含 7 个分类集，主指标为 ΔAP；不是微调口径",
+    "en": "Developer-reported: linear probing of frozen embeddings on MoleculeNet scaffold splits, 7 classification sets only, with delta AP as the primary metric; not a fine-tuning protocol"
+   }
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 5,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 1,
+   "self-reported-modified-protocol": 4,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 1
+  }
+ },
+ "how_to_use": {
+  "zh": "用 DeepChem 加载器或 OGB 固定切分静态运行，无需湿实验，结论仅属回顾性证据。固定 scaffold 或聚类切分，同报 ECFP 加树模型基线，至少 10 个种子报标准差，用清洗版 BBBP/BACE，并对预训练语料去重。可搭配 [[b:bench-04-tdc|TDC]]、[[b:bench-27-polaris|Polaris]] 与 [[b:bench-44-fsmol|FS-Mol]]。",
+  "en": "Run statically via DeepChem loaders or OGB fixed splits; no wet lab, retrospective evidence only. Use fixed scaffold or cluster splits, report an ECFP plus tree-model baseline, at least 10 seeds with SD, cleaned BBBP/BACE, and deduplicate pretraining data. Pair with [[b:bench-04-tdc|TDC]], [[b:bench-27-polaris|Polaris]] and [[b:bench-44-fsmol|FS-Mol]]."
+ },
+ "pairs_with": [
+  "bench-04-tdc",
+  "bench-27-polaris",
+  "bench-44-fsmol",
+  "bench-06-casf"
+ ],
+ "caveats": [
+  {
+   "zh": "已知数据错误未修订，简单指纹基线常与预训练模型持平；切分实现各异，数字常不可比",
+   "en": "Known data errors are not corrected, and simple fingerprint baselines often match pretrained models; split implementations differ, so numbers are often not comparable."
+  },
+  {
+   "zh": "第三方分析指出 BBBP 有无法解析的 SMILES 与重复结构、BACE 存在立体异构体活性差异、ESOL 动态范围远超药企实测范围",
+   "en": "Third-party analyses report unparsable SMILES and duplicates in BBBP, stereoisomer activity gaps in BACE, and an ESOL range far beyond industrial assays."
+  },
+  {
+   "zh": "一项 2025 年预印本称 MoleculeNet 版 Tox21 的训练与测试集与原挑战赛不同",
+   "en": "A 2025 preprint reports that MoleculeNet's Tox21 training and test sets differ from the original challenge."
+  },
+  {
+   "zh": "一项 2025 年预印本检验 25 个预训练分子嵌入模型，除 1 个外均不优于 ECFP 基线",
+   "en": "A 2025 preprint found that of 25 pretrained molecular embedding models, all but one fail to beat an ECFP baseline."
+  },
+  {
+   "zh": "无盲测、无前瞻；未见其分数与前瞻命中率相关的研究",
+   "en": "No blind or prospective test; no study links its scores to prospective hit rates."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/1703.00564",
+   "title": {
+    "zh": "MoleculeNet 论文（arXiv 1703.00564）",
+    "en": "MoleculeNet paper (arXiv 1703.00564)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1039/c7sc02664a",
+   "title": {
+    "zh": "MoleculeNet 期刊版（Chem. Sci. 2018）",
+    "en": "MoleculeNet journal version (Chem. Sci. 2018)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/deepchem/deepchem/blob/master/deepchem/molnet/__init__.py",
+   "title": {
+    "zh": "DeepChem molnet 加载器源码",
+    "en": "DeepChem molnet loader source"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://practicalcheminformatics.blogspot.com/2023/08/we-need-better-benchmarks-for-machine.html",
+   "title": {
+    "zh": "化学信息学博客：基准数据质量分析（2023-08）",
+    "en": "Cheminformatics blog: benchmark data-quality analysis (2023-08)"
+   },
+   "kind": "second-hand",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2508.06199",
+   "title": {
+    "zh": "预训练分子嵌入与 ECFP 基线比较（arXiv 2508.06199）",
+    "en": "Pretrained molecular embeddings vs ECFP baseline (arXiv 2508.06199)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2511.14744",
+   "title": {
+    "zh": "Tox21 复现研究（arXiv 2511.14744）",
+    "en": "Tox21 reproduction study (arXiv 2511.14744)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://ogb.stanford.edu/docs/graphprop/",
+   "title": {
+    "zh": "OGB 图属性预测文档",
+    "en": "OGB graph property prediction docs"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2106.09553",
+   "title": {
+    "zh": "MoLFormer-XL 论文（arXiv 2106.09553）",
+    "en": "MoLFormer-XL paper (arXiv 2106.09553)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2406.14969v2",
+   "title": {
+    "zh": "Uni-Mol2 论文（arXiv 2406.14969）",
+    "en": "Uni-Mol2 paper (arXiv 2406.14969)"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "ranking.entries[2] (Chemprop v2)",
+   "was": "MoleculeNet × Chemprop v2 listed as a pairing with numbers",
+   "now": "withheld: incomplete provenance (missing url); numbers belong to the 2019 D-MPNN original",
+   "reason": {
+    "zh": "变更集 §5.3：该条目缺 url，按诚实规则扣下不显示；§4.2 该配对未证实。",
+    "en": "CHANGESET §5.3: the entry lacks a url and is withheld under the honesty rule; §4.2 marks the pairing unverified."
+   },
+   "source_url": "https://arxiv.org/abs/1904.01561",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.journal_online",
+  "ranking.entries[1]",
+  "ranking.entries[2]",
+  "models_reported[2]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-03-moleculenet/",
+  "en": "/bio/benchmark/benchmarks/moleculenet/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

@@ -1,0 +1,386 @@
+{
+ "id": "model-aizynthfinder",
+ "kind": "model",
+ "short_slug": "aizynthfinder",
+ "names": {
+  "display": {
+   "zh": "AiZynthFinder",
+   "en": "AiZynthFinder"
+  },
+  "full": null,
+  "aliases": [
+   "AiZynthFinder",
+   "aizynthfinder",
+   "AiZynthFinder 4.0"
+  ],
+  "ambiguous_aliases": [
+   "AiZynthModels"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "v1 至 v4.x 是同一软件的版本线；AiZynthModels 是另一个模型仓库",
+  "en": "Versions 1 to 4.x are one software line; AiZynthModels is a separate model repository"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "用蒙特卡洛树搜索加神经网络策略做多步逆合成规划的开源软件",
+  "en": "Open-source multi-step retrosynthesis planner using Monte Carlo tree search with neural policies"
+ },
+ "org": {
+  "names": [
+   "AstraZeneca (Molecular AI, Discovery Sciences, R&D)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "pharma",
+ "org_type_note": null,
+ "country": [
+  "SE",
+  "GB"
+ ],
+ "model_class": {
+  "zh": "逆合成规划软件（树搜索+策略网络）",
+  "en": "Retrosynthesis planning software"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "CC-BY-4.0 (Zenodo records 7797465 and 7341155: USPTO-based ONNX models and template libraries)",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT；公开的 USPTO 模型与模板库在 Zenodo，CC BY 4.0",
+   "en": "Code is MIT; the public USPTO models and template libraries are on Zenodo under CC BY 4.0"
+  }
+ },
+ "first_release": {
+  "date": "2020-06-11",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 首个发布 v1.0.0",
+   "en": "First GitHub release v1.0.0"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": "2020-06-11T16:09:34Z",
+  "source_url": "https://github.com/MolecularAI/aizynthfinder/releases",
+  "verification": "verified",
+  "note": {
+   "zh": "同日创建仓库；ChemRxiv 预印本晚三天",
+   "en": "The repository was created the same day; the ChemRxiv preprint came three days later"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2020-06-14",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "ChemRxiv 预印本",
+    "en": "ChemRxiv preprint"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.26434/chemrxiv.12465371.v1",
+   "verification": "partial",
+   "note": {
+    "zh": "取自 Crossref 的发布日期",
+    "en": "Date from Crossref"
+   }
+  },
+  "journal_online": {
+   "date": "2020-11-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Journal of Cheminformatics 发表（AiZynthFinder 论文）",
+    "en": "Journal of Cheminformatics (AiZynthFinder paper)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1186/s13321-020-00472-1",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2020-06-11",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 首个发布 v1.0.0",
+    "en": "First GitHub release v1.0.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2020-06-11T16:09:34Z",
+   "source_url": "https://github.com/MolecularAI/aizynthfinder/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-12-09",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布 v4.4.1",
+   "en": "GitHub release v4.4.1"
+  },
+  "event_kind": "patch",
+  "timestamp_utc": "2025-12-09T09:31:05Z",
+  "source_url": "https://github.com/MolecularAI/aizynthfinder/releases",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "仅升级依赖；上一功能版本 v4.4.0（2025-07）加入评分器、冻结子结构过滤与库存选项；2026-04 仍有未发版提交",
+   "en": "Dependency upgrade only; the last feature release v4.4.0 (2025-07) added scorers, a frozen-substructure filter and a stock option; unreleased commits continued in 2026-04"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2025-12 仍有发布（v4.4.1），2026-04 仍有提交",
+  "en": "Released v4.4.1 in 2025-12; commits continued in 2026-04"
+ },
+ "what_it_does": {
+  "zh": "逆合成规划软件：默认用蒙特卡洛树搜索把目标分子递归拆解到可购买前体，搜索由在反应模板库上训练的神经网络策略引导；算法与策略可替换。公开包带 USPTO 训练的模型，另附 ZINC 库存。",
+  "en": "Retrosynthesis planning software: by default a Monte Carlo tree search breaks the target molecule down to purchasable precursors, guided by a neural policy trained on a reaction-template library; algorithms and policies are replaceable. The public package ships USPTO-trained models and a ZINC stock."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开模型用 USPTO 专利反应的模板与策略；库存为 ZINC",
+    "en": "Public models use USPTO patent reaction templates and policies; the stock is ZINC"
+   },
+   "source_url": "https://doi.org/10.1186/s13321-024-00860-x"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "2024 论文的内部评估还用 Reaxys 与 Pistachio 训练的模型，不随公开包发布",
+    "en": "The 2024 paper also evaluates models trained on Reaxys and Pistachio; these are not shipped"
+   },
+   "source_url": "https://doi.org/10.1186/s13321-024-00860-x"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "yes",
+   "detail": {
+    "zh": "内部模型用 AstraZeneca 电子实验记录本的反应，不随公开包发布",
+    "en": "Internal models use AstraZeneca electronic lab notebook reactions; not shipped"
+   },
+   "source_url": "https://doi.org/10.1186/s13321-024-00860-x"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "已读论文的评估均为计算评估",
+    "en": "Evaluations in the papers read are computational"
+   },
+   "source_url": "https://doi.org/10.1186/s13321-024-00860-x"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "2020 论文：对比 ASKCOS",
+    "en": "2020 paper: comparison with ASKCOS"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "100 个 ChEMBL 化合物：解出 55 条路线，ASKCOS 为 62；平均步数 2.4 对 3.3",
+    "en": "On 100 ChEMBL compounds: 55 solved routes versus 62 for ASKCOS; average steps 2.4 versus 3.3"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "2024 论文：内部与公开化合物集",
+    "en": "2024 paper: in-house and public compound sets"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "在 AstraZeneca 设计化合物与 ChEMBL、GDB 上评估库存覆盖与求解率；本次未逐项摘数",
+    "en": "Evaluated stock coverage and solve rates on AstraZeneca designs, ChEMBL and GDB; figures not extracted"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": null,
+ "claimed_advantage_null_reason": {
+  "zh": "已读论文只给对比数据，未做优越性表述",
+  "en": "The papers read give comparison data without a superiority claim"
+ },
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出站上基准的独立成绩；第三方论文把它当基线，见检索记录",
+  "en": "No independent score on a site benchmark was found; third-party papers use it as a baseline"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "AstraZeneca 研发部 Discovery Sciences 的 Molecular AI 团队，位于瑞典哥德堡（Mölndal）与英国剑桥；GitHub 组织 MolecularAI。",
+   "en": "The Molecular AI group in Discovery Sciences, R&D, AstraZeneca, in Gothenburg (Mölndal), Sweden and Cambridge, UK; GitHub organisation MolecularAI."
+  },
+  "funding": {
+   "zh": "企业自有研发；2020 与 2024 论文致谢欧盟 Horizon 2020 玛丽·居里行动资助的博士生。",
+   "en": "Funded by the company itself; the 2020 and 2024 papers acknowledge doctoral students funded by EU Horizon 2020 Marie Sklodowska-Curie actions."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "同组另有分子生成工具 REINVENT 4、Chemformer（已归档）与模型库 AiZynthModels；提供图形与命令行界面。",
+   "en": "The same group also maintains REINVENT 4, Chemformer (archived) and the AiZynthModels repository; it offers graphical and command-line interfaces."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-reinvent-4",
+   "model-chemformer"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "公开包的 USPTO 模型与论文中的内部模型不同，成绩不能互换。",
+   "en": "The public USPTO models differ from the internal models in the papers, so results do not transfer."
+  },
+  {
+   "zh": "2020 年对比用 ChEMBL 100 例，库存与反应库也不同于 ASKCOS，不是同口径榜单。",
+   "en": "The 2020 comparison used 100 ChEMBL compounds with different stocks and reaction sets from ASKCOS, so it is not a like-for-like board."
+  },
+  {
+   "zh": "站上活跃基准中未检出它的带数值成绩。",
+   "en": "No numeric score on the site's active benchmarks was found."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "首发取 GitHub v1.0.0；ChemRxiv 日期取自 Crossref，未在预印本页核对。",
+   "en": "First release is GitHub v1.0.0; the ChemRxiv date is from Crossref and was not checked on the preprint page."
+  },
+  {
+   "zh": "参数量与 ZINC 库存文件体积未在官方页面核到。",
+   "en": "The parameter count and the ZINC stock file size were not found on official pages."
+  },
+  {
+   "zh": "2024 论文的内部评估数值本次未逐项摘取。",
+   "en": "Figures from the 2024 paper's in-house evaluations were not extracted."
+  },
+  {
+   "zh": "最新提交晚于 v4.4.1，未发版，不计作新版本。",
+   "en": "The latest commits are after v4.4.1 and unreleased, so they are not counted as a new version."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://github.com/MolecularAI/aizynthfinder",
+   "title": {
+    "zh": "官方仓库（README、MIT 许可）",
+    "en": "Official repository (README, MIT licence)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/MolecularAI/aizynthfinder/releases",
+   "title": {
+    "zh": "官方仓库发布页",
+    "en": "Official repository releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://molecularai.github.io/aizynthfinder/",
+   "title": {
+    "zh": "官方文档（4.4.1）",
+    "en": "Official documentation (4.4.1)"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1186/s13321-020-00472-1",
+   "title": {
+    "zh": "AiZynthFinder 论文（2020，期刊）",
+    "en": "AiZynthFinder paper (2020, journal)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1186/s13321-024-00860-x",
+   "title": {
+    "zh": "AiZynthFinder 4.0 论文（2024）",
+    "en": "AiZynthFinder 4.0 paper (2024)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.26434/chemrxiv.12465371.v1",
+   "title": {
+    "zh": "ChemRxiv 预印本（2020）",
+    "en": "ChemRxiv preprint (2020)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/7797465",
+   "title": {
+    "zh": "Zenodo：USPTO 的 ONNX 模型（CC BY 4.0）",
+    "en": "Zenodo: USPTO ONNX models (CC BY 4.0)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/7341155",
+   "title": {
+    "zh": "Zenodo：PaRoutes 2.0 与 USPTO 模型和模板库",
+    "en": "Zenodo: PaRoutes 2.0 and USPTO models and template libraries"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/aizynthfinder/",
+   "title": {
+    "zh": "PyPI 包页",
+    "en": "PyPI package page"
+   },
+   "kind": "package-registry",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.paper_v1 (date from Crossref)",
+  "parameter count",
+  "ZINC stock file size",
+  "other_evaluations[1] (figures not extracted)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-aizynthfinder/",
+  "en": "/bio/benchmark/models/aizynthfinder/"
+ },
+ "names_full_null_reason": {
+  "zh": "官方只用 AiZynthFinder 这一名称，未给展开",
+  "en": "Documentation and papers use only the name AiZynthFinder and give no expansion"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {}
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

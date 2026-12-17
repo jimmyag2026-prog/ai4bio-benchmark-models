@@ -1,0 +1,371 @@
+{
+ "id": "model-minimol",
+ "kind": "model",
+ "short_slug": "minimol",
+ "names": {
+  "display": {
+   "zh": "MiniMol",
+   "en": "MiniMol"
+  },
+  "full": null,
+  "aliases": [
+   "MiniMol",
+   "minimol"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型；同门前作 [[m:model-mole|MolE]] 另有记录",
+  "en": "A single model; the group's earlier [[m:model-mole|MolE]] has its own record"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "千万参数级分子基础模型，用数千个监督任务密集预训练后做性质预测",
+  "en": "Ten-million-parameter molecular foundation model densely pretrained on thousands of supervised tasks"
+ },
+ "org": {
+  "names": [
+   "Valence Labs"
+  ],
+  "global_entity_ids": [
+   "recursion-pharmaceuticals"
+  ]
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "CA"
+ ],
+ "model_class": {
+  "zh": "性质预测（分子基础模型，图模型）",
+  "en": "Property prediction (molecular foundation model, graph model)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (repository licence; weights are not separately licensed)",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "官方仓库与 PyPI 包均内含权重，仓库许可 MIT；权重经 Git LFS 提供",
+   "en": "The official repository graphcore-research/minimol and the PyPI package both include the weights, under the repository MIT licence; weights are served via Git LFS"
+  }
+ },
+ "first_release": {
+  "date": "2024-04-23",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 2404.14986 v1 提交日（另被一个机器学习会议的 workshop 收录）",
+   "en": "arXiv 2404.14986 v1 submission date (also accepted at a machine-learning conference workshop)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2404.14986",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2024-04-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2404.14986",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2024-04-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1（此后无新版本）",
+    "en": "Preprint v1 (no later version)"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2404.14986",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2024-08-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "包登记平台 1.3.5（1.3.4 为 2024-08-05）",
+    "en": "Package registry 1.3.5 (1.3.4 on 2024-08-05)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://pypi.org/project/minimol/",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2024-08-22",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "包登记平台公开版本 1.3.5",
+   "en": "Public package release 1.3.5 on the registry"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://pypi.org/project/minimol/",
+  "verification": "verified",
+  "description": {
+   "zh": "公开包版本 1.3.4（2024-08-05）与 1.3.5（2024-08-22）；对应仓库存在但无 release 或 tag，最后提交 2025-05-29 为存储路径维护。此为最近一次有出处的事件",
+   "en": "Public package releases 1.3.4 (2024-08-05) and 1.3.5 (2024-08-22); the matching repository exists with no releases or tags and a last commit of 2025-05-29 for storage-path maintenance. This is the latest sourced event"
+  },
+  "note": {
+   "zh": "订正站上「发布后无更新」的记法：该包版本晚于首发",
+   "en": "Corrects the site's \"no update since release\" wording: these package versions post-date the first release"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "仅维护性提交，最后一次为 2025-05-29",
+  "en": "Maintenance commits only, the last on 2025-05-29"
+ },
+ "what_it_does": {
+  "zh": "走「小模型加大量监督任务」的路线：约千万参数，在数百万分子、数亿标签、约三千个稀疏定义的图级与节点级任务（含量子化学与生物任务）上预训练，再用于下游性质预测。与同门 [[m:model-mole|MolE]] 相比分子集更小但标签更密；与 [[m:model-uni-mol2|Uni-Mol2]] 相比规模小两个数量级以上，强调参数效率。",
+  "en": "Takes the small-model, many-supervised-tasks route: about ten million parameters pretrained on millions of molecules, hundreds of millions of labels and roughly three thousand sparsely defined graph- and node-level tasks spanning quantum chemistry and biology, then applied to downstream property prediction. Against the group's earlier [[m:model-mole|MolE]] it uses a smaller molecule set with denser labels, and against [[m:model-uni-mol2|Uni-Mol2]] it is more than two orders of magnitude smaller, emphasising parameter efficiency."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "约 600 万分子、约 5 亿标签、约 3,300 个图级与节点级任务；摘要未列具体库名",
+    "en": "About 6 million molecules, 500 million labels and 3,300 graph- and node-level tasks; the abstract lists no database names"
+   },
+   "source_url": "https://arxiv.org/abs/2404.14986"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-04-tdc",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://arxiv.org/abs/2404.14986",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "ADMET 分组（22 个数据集）：摘要称在其中 17 个任务上显著优于此前最佳的基础模型，但未点名对照模型；另在官方分任务榜上有条目，位次落后于若干指纹与梯度提升方法",
+    "en": "ADMET group (22 datasets): the abstract claims significant gains over the previous best foundation model on 17 of them without naming the comparison model; official per-task board entries also exist, placing behind several fingerprint and gradient-boosting methods"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "参数效率对比",
+    "en": "Parameter-efficiency comparison"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "以参数量远小于同类基础模型为卖点与对照，属自报定位而非独立评测",
+    "en": "Uses a far smaller parameter count than peer foundation models as its selling point and comparison; a self-reported framing, not an independent evaluation"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：密集的多任务监督预训练让千万参数级模型在多数 ADMET 任务上显著优于此前最佳的分子基础模型。",
+  "en": "Developers report: dense multitask supervised pretraining lets a ten-million-parameter model significantly beat the previous best molecular foundation model on most ADMET tasks."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "公开 ADMET 分任务榜收录其条目，可与其他提交并列查看，但榜方未做独立复跑。",
+  "en": "The public per-task ADMET board carries its entries so they can be read alongside other submissions, though the organisers did not re-run the model independently."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "开发方 Valence Labs 是 Recursion Pharmaceuticals 旗下设在蒙特利尔的 AI 研究部门，2023-07-26 在 ICML 发布，由 Recursion 的机器学习团队与其 2023-05 收购的 Valence Discovery（蒙特利尔，源自 Mila）合并而成。母公司 2013 年成立，总部犹他州盐湖城，在纳斯达克上市（RXRX）。",
+   "en": "The developer, Valence Labs, is the Montreal-based AI research unit of Recursion Pharmaceuticals, launched at ICML on 2023-07-26 by combining Recursion's machine-learning teams with Valence Discovery (Montreal, rooted in Mila), which Recursion agreed to acquire in 2023-05. The parent was founded in 2013, is headquartered in Salt Lake City, Utah, and is listed on Nasdaq (RXRX)."
+  },
+  "funding": null,
+  "products_partnerships": {
+   "zh": "Recursion 与麻省理工学院团队共同开发共折叠与亲和力模型 [[m:model-boltz-2|Boltz-2]]；Valence Labs 后续发布 [[m:model-nesso-1|Nesso-1]]；Recursion 更早的分子图模型为 [[m:model-mole|MolE]]。",
+   "en": "Recursion co-developed the co-folding and affinity model [[m:model-boltz-2|Boltz-2]] with an MIT team; Valence Labs later released [[m:model-nesso-1|Nesso-1]]; Recursion's earlier molecular-graph model is [[m:model-mole|MolE]]."
+  },
+  "related_models": [
+   "model-mole",
+   "model-boltz-2",
+   "model-uni-mol2",
+   "model-kermt"
+  ],
+  "funding_null_reason": {
+   "zh": "Valence Labs 是 Recursion 内部部门，无独立融资，经费来自上市母公司。",
+   "en": "Valence Labs is an internal unit of Recursion with no separate financing; it is funded by its listed parent."
+  },
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "「17 个任务更好」是对「此前最佳基础模型」的对比，不等于超过所有方法：官方分任务榜上多个指纹与梯度提升模型领先。",
+   "en": "\"Better on 17 tasks\" is a comparison with the previous best foundation model, not with all methods: on the official per-task board several fingerprint and gradient-boosting models rank higher."
+  },
+  {
+   "zh": "来自 workshop 论文，未见正式期刊版，预印本只有 v1。",
+   "en": "It is a workshop paper with no journal version and only a v1 preprint."
+  },
+  {
+   "zh": "该 benchmark 的数据集小、方差大，名次间距接近噪声。",
+   "en": "The benchmark's datasets are small with high variance, so rank gaps are close to noise."
+  },
+  {
+   "zh": "官方仓库与权重本轮未定位到，开源程度按未核实处理。",
+   "en": "The official repository and weights were not located this round, so openness is treated as unverified."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "开源与权重状态未核实（预期仓库路径失效）。",
+   "en": "Open-source and weight status unverified (the expected repository path is dead)."
+  },
+  {
+   "zh": "摘要未点名被比较的基础模型。",
+   "en": "The abstract does not name the foundation model it is compared against."
+  },
+  {
+   "zh": "仅 workshop 论文，无期刊版本。",
+   "en": "Workshop paper only, no journal version."
+  },
+  {
+   "zh": "站上「发布后无更新」的记法已订正为公开包版本。",
+   "en": "The site's \"no update since release\" wording is corrected to the public package releases."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2404.14986",
+   "title": {
+    "zh": "预印本 arXiv 2404.14986",
+    "en": "Preprint arXiv 2404.14986"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://icml.cc/virtual/2024/35909",
+   "title": {
+    "zh": "会议 workshop 条目",
+    "en": "Conference workshop entry"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://pypi.org/project/minimol/",
+   "title": {
+    "zh": "包登记页",
+    "en": "Package registry page"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://github.com/graphcore-research/minimol",
+   "title": {
+    "zh": "代码仓库（无 release/tag）",
+    "en": "Code repository (no releases or tags)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+   "title": {
+    "zh": "公开 ADMET 分任务榜（示例任务）",
+    "en": "Public ADMET per-task board (sample task)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": "2024-04-23，发布后无更新",
+   "now": "2024-08-22，公开包 1.3.5（推翻「无后续」）",
+   "source_url": "https://pypi.org/project/minimol/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.event_kind",
+   "was": "none-since-release",
+   "now": "code-release",
+   "source_url": "https://pypi.org/project/minimol/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "旧路径失效，官方仓库与权重未找到，状态未核实",
+    "en": "The old path was dead and the official repository and weights were not found, so status was unverified"
+   },
+   "now": {
+    "zh": "官方仓库在 graphcore-research/minimol，MIT，权重随仓库（LFS）与 PyPI 包提供",
+    "en": "The official repository is graphcore-research/minimol under MIT, with weights served in the repository (LFS) and the PyPI package"
+   },
+   "source_url": "https://github.com/graphcore-research/minimol",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "open_status.code",
+  "open_status.weights",
+  "open_status.code_license",
+  "training_data.b_private_licensed"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": "recursion-pharmaceuticals",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-minimol/",
+  "en": "/bio/benchmark/models/minimol/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文只用模型名，无展开全名",
+  "en": "The paper uses the model name only; no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": null,
+ "status_head": null
+}

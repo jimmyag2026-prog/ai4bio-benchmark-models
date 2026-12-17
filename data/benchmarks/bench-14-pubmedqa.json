@@ -1,0 +1,802 @@
+{
+ "id": "bench-14-pubmedqa",
+ "kind": "benchmark",
+ "nn": "14",
+ "short_slug": "pubmedqa",
+ "names": {
+  "display": {
+   "zh": "PubMedQA",
+   "en": "PubMedQA"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "名称即全称，无展开形式。",
+   "en": "The name has no expanded form."
+  },
+  "aliases": [
+   "PubMedQA",
+   "PQA-L",
+   "PQA-U",
+   "PQA-A"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一静态数据集，无家族成员。",
+  "en": "Single static dataset; no family members."
+ },
+ "domain": "text-agents",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "B+E",
+ "type_note": {
+  "zh": "静态文本数据集，常作 LLM 评测行",
+  "en": "Static text dataset, a routine LLM eval row"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L1",
+  "range": null,
+  "qualifier": null
+ },
+ "publisher": {
+  "orgs": [
+   "University of Pittsburgh",
+   "Carnegie Mellon University"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "给定 PubMed 摘要回答是/否/也许的 500 题测试集；头部分数已挤在噪声内",
+  "en": "500-question yes/no/maybe test on PubMed abstracts; top scores now sit within sampling noise."
+ },
+ "first_release": {
+  "date": "2019-09-13",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "PubMedQA 论文 arXiv v1（2019-09-13）；GitHub 首次提交 2019-08-23 只作记录（仓库事件不作首发证据）。",
+   "en": "arXiv v1 of the PubMedQA paper (2019-09-13); GitHub initial commit 2019-08-23 kept as a note only (repo creation excluded as evidence)."
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/1909.06146",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": null,
+   "precision": null,
+   "year_hint": 2019,
+   "basis": {
+    "zh": "GitHub 仓库首次提交（仓库事件，不作首发证据）",
+    "en": "GitHub repository initial commit (repository event, excluded as first-release evidence)"
+   },
+   "event_kind": "first-public-evidence",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/pubmedqa/pubmedqa/commits/master",
+   "verification": "unverified",
+   "note": {
+    "zh": "首次提交 2019-08-23，仅作记录",
+    "en": "Initial commit 2019-08-23, recorded only"
+   }
+  },
+  "paper_v1": {
+   "date": "2019-09-13",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "PubMedQA 论文 arXiv v1（2019-09-13）；GitHub 首次提交 2019-08-23 只作记录（仓库事件不作首发证据）。",
+    "en": "arXiv v1 of the PubMedQA paper (2019-09-13); GitHub initial commit 2019-08-23 kept as a note only (repo creation excluded as evidence)."
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/1909.06146",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2019",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "EMNLP-IJCNLP 2019 会议论文",
+    "en": "EMNLP-IJCNLP 2019 conference paper"
+   },
+   "event_kind": "conference-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.18653/v1/d19-1259",
+   "verification": "partial",
+   "note": {
+    "zh": "会议论文，仅记年份",
+    "en": "Conference paper; year only recorded"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2023-04-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "数据仓库 README 提交",
+   "en": "README commit on the data repository"
+  },
+  "event_kind": "code-maintenance-only",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/pubmedqa/pubmedqa/commits/master",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "数据仓库 README 修改（2023-04-18）；数据集自 2019 年冻结。此为最近一次有出处的事件",
+   "en": "README edit on the data repository (2023-04-18); dataset frozen since 2019. Most recent sourced event, not a claim that nothing happened later."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "数据集已冻结，无组织方公告。",
+  "en": "Dataset frozen; nothing announced by the authors."
+ },
+ "status": "frozen",
+ "status_note": {
+  "zh": "已饱和；官方榜最新条目为 2024-04-18",
+  "en": "Saturated; newest official-board entry dated 2024-04-18"
+ },
+ "scale": {
+  "summary": {
+   "zh": "PQA-L 1.0k 专家标注（测试 500）、PQA-U 61.2k、PQA-A 211.3k",
+   "en": "PQA-L 1.0k expert-labeled (500 test), PQA-U 61.2k, PQA-A 211.3k."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "专家标注题（PQA-L）",
+     "en": "Expert-labelled questions (PQA-L)"
+    },
+    "value": "1,000",
+    "unit": null,
+    "version": "PQA-L"
+   },
+   {
+    "label": {
+     "zh": "测试集",
+     "en": "Test set"
+    },
+    "value": "500",
+    "unit": "questions",
+    "version": "PQA-L"
+   },
+   {
+    "label": {
+     "zh": "无标签题（PQA-U）",
+     "en": "Unlabelled questions (PQA-U)"
+    },
+    "value": "61.2k",
+    "unit": null,
+    "version": "PQA-U"
+   },
+   {
+    "label": {
+     "zh": "自动生成题（PQA-A）",
+     "en": "Auto-generated questions (PQA-A)"
+    },
+    "value": "211.3k",
+    "unit": null,
+    "version": "PQA-A"
+   },
+   {
+    "label": {
+     "zh": "标签分布 yes/no/maybe",
+     "en": "Label split yes/no/maybe"
+    },
+    "value": "55.2% / 33.8% / 11.0%",
+    "unit": null,
+    "version": "PQA-L"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "无；固定的专家标注文本数据",
+  "en": "None; fixed expert-labelled text data."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "根据 PubMed 摘要回答是/否/也许，测对研究结论的阅读理解",
+   "en": "Answering yes/no/maybe questions from PubMed abstracts, testing reading comprehension of study conclusions."
+  },
+  "truth": {
+   "zh": "两名标注者对作者结论方向的归类（PQA-L），作者自估残余错误约 1%",
+   "en": "Two annotators' classification of the authors' conclusion (PQA-L); authors estimate about 1% residual error."
+  },
+  "metric_primary": {
+   "zh": "accuracy（reasoning-required 设定）",
+   "en": "Accuracy (reasoning-required setting)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "macro-F1",
+    "en": "Macro-F1"
+   }
+  ],
+  "version_traps": {
+   "zh": "须写明设定（reasoning-required 或 free）、零样本或少样本、微调、检索或集成，以及是否用过 train split",
+   "en": "State setting (reasoning-required or free), zero/few-shot, fine-tuning, retrieval or ensembling, and whether the train split was used."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "accuracy（%）（macro-F1 多数未报），reasoning-required 设定",
+   "en": "Accuracy (%) (macro-F1 mostly not reported), reasoning-required setting"
+  },
+  "eval_set": "PQA-L test (500 questions)",
+  "snapshot_date": {
+   "date": "2024-04-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://pubmedqa.github.io",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://pubmedqa.github.io",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "GPT-4 (Medprompt)",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "82.0",
+    "score_unit": null,
+    "metric": {
+     "zh": "accuracy（%）（macro-F1 多数未报），reasoning-required 设定",
+     "en": "Accuracy (%) (macro-F1 mostly not reported), reasoning-required setting"
+    },
+    "eval_set": "PQA-L test (500 questions)",
+    "source_type": "board",
+    "date": {
+     "date": "2023-11-28",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pubmedqa.github.io",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pubmedqa.github.io",
+    "note": {
+     "zh": "总榜第一；提示工程加集成，自行提交",
+     "en": "Overall top-1; prompting plus ensembling, self-submitted."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 6,
+    "model_label": "GPT-4-base",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "80.4",
+    "score_unit": null,
+    "metric": {
+     "zh": "accuracy（%）（macro-F1 多数未报），reasoning-required 设定",
+     "en": "Accuracy (%) (macro-F1 mostly not reported), reasoning-required setting"
+    },
+    "eval_set": "PQA-L test (500 questions)",
+    "source_type": "board",
+    "date": {
+     "date": "2023-04-12",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pubmedqa.github.io",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pubmedqa.github.io",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 7,
+    "model_label": "Claude 3",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "79.7",
+    "score_unit": null,
+    "metric": {
+     "zh": "accuracy（%）（macro-F1 多数未报），reasoning-required 设定",
+     "en": "Accuracy (%) (macro-F1 mostly not reported), reasoning-required setting"
+    },
+    "eval_set": "PQA-L test (500 questions)",
+    "source_type": "board",
+    "date": {
+     "date": "2024-03-04",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pubmedqa.github.io",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pubmedqa.github.io",
+    "note": null,
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 16,
+    "model_label": "GPT-4",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "75.2",
+    "score_unit": null,
+    "metric": {
+     "zh": "accuracy（%）（macro-F1 多数未报），reasoning-required 设定",
+     "en": "Accuracy (%) (macro-F1 mostly not reported), reasoning-required setting"
+    },
+    "eval_set": "PQA-L test (500 questions)",
+    "source_type": "board",
+    "date": {
+     "date": "2023-03-20",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pubmedqa.github.io",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pubmedqa.github.io",
+    "note": {
+     "zh": "零样本",
+     "en": "Zero-shot"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "MedGemma 27B (text-it)",
+    "model_id": "model-medgemma-med-gemini",
+    "site_model": true,
+    "score": "76.8",
+    "score_unit": null,
+    "metric": {
+     "zh": "accuracy（%）（macro-F1 多数未报），reasoning-required 设定",
+     "en": "Accuracy (%) (macro-F1 mostly not reported), reasoning-required setting"
+    },
+    "eval_set": "PQA-L test (500 questions)",
+    "source_type": "self",
+    "date": {
+     "date": "2025-07-07",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/google/medgemma-27b-text-it",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/google/medgemma-27b-text-it",
+    "note": {
+     "zh": "不在官方榜；来自 HF 模型卡（Gemma 3 27B 为 73.4）；训练数据含 PubMedQA train split",
+     "en": "Not on board; HF model card (Gemma 3 27B: 73.4). Training data include the PubMedQA train split."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Gemini 3 Pro",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "82.2",
+    "score_unit": null,
+    "metric": {
+     "zh": "accuracy（%）（macro-F1 多数未报），reasoning-required 设定",
+     "en": "Accuracy (%) (macro-F1 mostly not reported), reasoning-required setting"
+    },
+    "eval_set": "PQA-L test (500 questions)",
+    "source_type": "self",
+    "date": {
+     "date": "2026-04",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2604.05081",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2604.05081",
+    "note": {
+     "zh": "不在官方榜；来自本站笔记，未复核",
+     "en": "Not on board; from site note, not re-verified."
+    },
+    "second_hand": true,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "榜单最新条目 2024-04-18，无更新的前沿推理模型；混合零样本、少样本、微调与集成，均为自行提交；前五名差约 1.4 点，小于 500 题约 ±1.9 点的二项标准误",
+   "en": "Newest board entry 2024-04-18; no later frontier reasoning models. Mixes zero-shot, few-shot, fine-tuned and ensembles, all self-submitted; top five within ~1.4 points vs ~±1.9-point binomial SE on 500 items."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-frontier-llms",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2604.05081",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "Gemini 3 数字为 MedGemma 1.5 报告中的自报；早期榜单条目（GPT-4、Claude 3）为自行提交",
+    "en": "Gemini 3 figures self-reported in the MedGemma 1.5 report; earlier board entries (GPT-4, Claude 3) were self-submitted."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-medgemma-med-gemini",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2507.05201",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "MedGemma 4B、27B 与 1.5 有自报；Med-Gemini 未报 PubMedQA",
+    "en": "MedGemma 4B, 27B and 1.5 reported; Med-Gemini does not report PubMedQA."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-co-scientist",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://arxiv.org/abs/2502.18864",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出相关报告",
+    "en": "No report found in official materials"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-gpt-rosalind",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "未检出报告",
+    "en": "No report found"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-intern-s",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://github.com/InternLM/Intern-S1",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出相关报告",
+    "en": "No report found in official materials"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-quine",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出相关报告",
+    "en": "No report found in official materials"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-verid",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "high",
+   "verification": "disputed",
+   "note": {
+    "zh": "官方材料中未检出相关报告",
+    "en": "No report found in official materials"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-meditron",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://pubmedqa.github.io",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单宏 F1 为 NA",
+    "en": "Macro-F1 is NA on the board"
+   },
+   "resolution": {
+    "zh": "榜单与论文数值相同；榜单未写提示方式",
+    "en": "Board and paper values are the same; the board does not state the prompting method"
+   }
+  },
+  {
+   "model_id": "model-med-palm-2",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://pubmedqa.github.io",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单条目署名 Google Research & DeepMind；论文称该数值来自提示调优并用 11 次自洽采样",
+    "en": "Listed under Google Research & DeepMind; the paper states the value comes from prompt tuning on the development set with 11-sample self-consistency"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 4,
+  "by_relation": {
+   "official-participation": 2,
+   "self-reported-official-protocol": 2,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 5
+  }
+ },
+ "how_to_use": {
+  "zh": "下载 PQA-L，在 500 题测试集上评测；报告 accuracy 与 macro-F1、提示模板与设定，并用 bootstrap 给置信区间。上榜需把预测与系统描述提交给作者。只适合粗筛与小模型对比，不适合区分前沿模型；可搭配 [[b:bench-23-bioasq|BioASQ]] 与 [[b:bench-18-labbench|LAB-Bench]] 的 LitQA。",
+  "en": "Download PQA-L and evaluate on the 500-question test set; report accuracy and macro-F1, prompt template and setting, with bootstrap confidence intervals. Board entry requires sending predictions and a system description to the authors. Useful for coarse screening and small-model comparison, not for separating frontier models; pair with [[b:bench-23-bioasq|BioASQ]] and LitQA in [[b:bench-18-labbench|LAB-Bench]]."
+ },
+ "pairs_with": [
+  "bench-23-bioasq",
+  "bench-18-labbench",
+  "bench-29-bixbench"
+ ],
+ "caveats": [
+  {
+   "zh": "500 题测试集的标准误约 ±1.9 个百分点，头部分数无法区分；榜单混合不同提示方法，公开数据可能已进入训练集",
+   "en": "The 500-question test set gives about ±1.9 points standard error, so top scores are indistinguishable; the leaderboard mixes prompting methods, and public data may be in training sets."
+  },
+  {
+   "zh": "单人标注者基线 78.0 是下界，超过不代表超人；多数 LLM 条目只报 accuracy，看不出 maybe 类是否学会",
+   "en": "The single-annotator human baseline (78.0) is a lower bound; most LLM entries report accuracy only, hiding whether the 'maybe' class is learned."
+  },
+  {
+   "zh": "[[m:model-medgemma-med-gemini|MedGemma]] 训练数据含 PubMedQA train split，此类分数不能视为零污染的泛化成绩",
+   "en": "[[m:model-medgemma-med-gemini|MedGemma]] training data include the PubMedQA train split, so such scores are not contamination-free generalization."
+  },
+  {
+   "zh": "聚合站给出的 87–95% 集成或知识图谱数字无法对原文核实，不采用",
+   "en": "Aggregator figures of 87–95% for ensembles or knowledge-graph systems cannot be traced to primary sources and are not used."
+  },
+  {
+   "zh": "只测摘要结论的阅读理解，不测实验设计或证据综合；无湿实验转化证据",
+   "en": "Tests reading comprehension of abstract conclusions only, not experimental design or evidence synthesis; no wet-lab translation evidence."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/1909.06146",
+   "title": {
+    "zh": "PubMedQA 原论文 arXiv 1909.06146",
+    "en": "PubMedQA paper, arXiv 1909.06146"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.18653/v1/d19-1259",
+   "title": {
+    "zh": "EMNLP-IJCNLP 2019 会议版",
+    "en": "EMNLP-IJCNLP 2019 version"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://pubmedqa.github.io",
+   "title": {
+    "zh": "PubMedQA 官方榜",
+    "en": "PubMedQA official leaderboard"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://github.com/pubmedqa/pubmedqa",
+   "title": {
+    "zh": "PubMedQA 数据仓库",
+    "en": "PubMedQA data repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2507.05201",
+   "title": {
+    "zh": "MedGemma 技术报告（开发方）",
+    "en": "MedGemma technical report (developer)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/google/medgemma-27b-text-it",
+   "title": {
+    "zh": "MedGemma 27B 模型卡（开发方）",
+    "en": "MedGemma 27B model card (developer)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2604.05081",
+   "title": {
+    "zh": "MedGemma 1.5 报告（含 Gemini 3 自报数字）",
+    "en": "MedGemma 1.5 report (includes Gemini 3 self-reported figures)"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2019-08-23",
+   "now": "2019-09-13",
+   "reason": {
+    "zh": "旧值是 GitHub 首次提交；按约定仓库创建或首次提交不作首发证据，改用论文 v1。",
+    "en": "Recorded value was the GitHub initial commit; repository creation or first commit is never first-release evidence, so paper v1 is used."
+   },
+   "source_url": "https://arxiv.org/abs/1909.06146",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "first_release_basis",
+   "was": "GitHub repo initial commit (data pushed 2019-08-24); arXiv/EMNLP 2019",
+   "now": "arXiv v1 of the PubMedQA paper (2019-09-13); GitHub initial commit 2019-08-23 kept as a note only (repo creation excluded as evidence).",
+   "reason": {
+    "zh": "basis 与首发口径对齐。",
+    "en": "Basis realigned with the first-release policy."
+   },
+   "source_url": "https://arxiv.org/abs/1909.06146",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update_desc",
+   "was": "README edit only; data frozen since 2019.",
+   "now": "README edit on the data repository (2023-04-18); dataset itself frozen since 2019. 'Most recent sourced event' only - no claim that nothing happened later.",
+   "reason": {
+    "zh": "按 latest_update 语义，替换'此后无更新'式表述（DATE_AUDIT）。",
+    "en": "'None since release' wording replaced per latest_update semantics (DATE_AUDIT)."
+   },
+   "source_url": "https://github.com/pubmedqa/pubmedqa/commits/master",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update_kind",
+   "was": "none-since-release",
+   "now": "code-maintenance-only",
+   "reason": {
+    "zh": "README 修改是文档维护事件，不是'发布后无更新'。",
+    "en": "A README edit is a documentation/maintenance event, not 'none since release'."
+   },
+   "source_url": "https://github.com/pubmedqa/pubmedqa/commits/master",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "status_note",
+   "was": "Official leaderboard last updated November 2023",
+   "now": "Newest official-board entry dated 2024-04-18",
+   "reason": {
+    "zh": "排名核对发现官方榜最新条目为 2024-04-18，晚于旧说明中的 2023-11。",
+    "en": "The ranking check found the newest official-board entry dated 2024-04-18, later than the November 2023 in the old note."
+   },
+   "source_url": "https://pubmedqa.github.io",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported.6",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "删除 SciReasoner 配对：该模型两代论文的正文都没有在本基准上报分",
+    "en": "SciReasoner pairing removed: neither generation's paper reports a result on this benchmark"
+   },
+   "source_url": "https://arxiv.org/abs/2607.07708",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.first_public_evidence",
+  "ranking.entries[5]",
+  "models_reported[0]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-14-pubmedqa/",
+  "en": "/bio/benchmark/benchmarks/pubmedqa/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

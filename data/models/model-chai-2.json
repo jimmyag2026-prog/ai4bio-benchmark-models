@@ -1,0 +1,511 @@
+{
+ "id": "model-chai-2",
+ "kind": "model",
+ "short_slug": "chai-2",
+ "names": {
+  "display": {
+   "zh": "Chai-2",
+   "en": "Chai-2"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "官方只用 Chai-2，内置折叠模块另名 Chai-2f",
+   "en": "Official materials use Chai-2; the built-in folding module is called Chai-2f"
+  },
+  "aliases": [
+   "Chai-2",
+   "Chai-2f"
+  ],
+  "ambiguous_aliases": [
+   "Chai"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只覆盖 Chai-2 及其折叠模块；[[m:model-chai-1|Chai-1]] 与 [[m:model-chai-3|Chai-3]] 各有记录",
+  "en": "Covers Chai-2 and its folding module only; [[m:model-chai-1|Chai-1]] and [[m:model-chai-3|Chai-3]] have their own records"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "antibody",
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "闭源零样本抗体与 binder 设计模型，内置升级的折叠模块",
+  "en": "Closed zero-shot antibody and binder design model with an upgraded folding module built in"
+ },
+ "org": {
+  "names": [
+   "Chai Discovery"
+  ],
+  "global_entity_ids": [
+   "chai-discovery"
+  ]
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "设计（抗体 / 纳米抗体 / miniprotein）+ 内置折叠",
+  "en": "Design (antibody / nanobody / miniprotein) plus built-in folding"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "闭源，仅合作伙伴可用；无公开权重与推理代码",
+   "en": "Closed and partner-only, with no public weights or inference code"
+  }
+ },
+ "first_release": {
+  "date": "2025-06-30",
+  "precision": "day",
+  "event_kind": "product-update",
+  "basis": {
+   "zh": "官方研究文章与新闻稿同日发布",
+   "en": "Official research post and press release the same day"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://www.chaidiscovery.com/news/introducing-chai-2",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-06-30",
+   "precision": "day",
+   "event_kind": "product-update",
+   "basis": {
+    "zh": "官方研究文章",
+    "en": "Official research post"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.chaidiscovery.com/news/introducing-chai-2",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-06-04",
+  "precision": "day",
+  "event_kind": "successor-model",
+  "basis": {
+   "zh": "后继模型经一纸授权公告披露",
+   "en": "The successor was disclosed through a licence announcement"
+  },
+  "description": {
+   "zh": "伙伴限定后继 [[m:model-chai-3|Chai-3]] 首次披露；此前 2025-11-19 有一篇全长抗体设计的更新文章",
+   "en": "Partner-only successor [[m:model-chai-3|Chai-3]] was first disclosed; an earlier post on 2025-11-19 covered full-length antibody design"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://www.chaidiscovery.com/news",
+  "verification": "partial",
+  "note": {
+   "zh": "官方新闻页没有后继模型的专门文章（部分核实）",
+   "en": "The official news page has no dedicated post for the successor (partially verified)"
+  }
+ },
+ "status": "product-only",
+ "status_note": {
+  "zh": "闭源伙伴限定，无公开权重；后继亦仅对伙伴开放",
+  "en": "Closed and partner-only with no public weights; the successor is partner-only too"
+ },
+ "what_it_does": {
+  "zh": "给定靶点与表位残基，零样本生成抗体、纳米抗体或 miniprotein，不需要已知起始 binder，并自带折叠模块做结构评估。与通用共折叠的 [[m:model-chai-1|Chai-1]] 分工不同；[[m:model-bindcraft|BindCraft]]、[[m:model-boltzgen|BoltzGen]]、[[m:model-rfdiffusion2-3|RFdiffusion2/3]] 是开源对照，但各家命中率定义不同。",
+  "en": "Given a target and epitope residues it generates antibodies, nanobodies or miniproteins zero-shot without a known starting binder, with a folding module included for structural assessment. Its role differs from general co-folding in [[m:model-chai-1|Chai-1]], and [[m:model-bindcraft|BindCraft]], [[m:model-boltzgen|BoltzGen]] and [[m:model-rfdiffusion2-3|RFdiffusion2/3]] are open counterparts whose hit-rate definitions differ."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "技术报告未说明是否有自产训练数据",
+    "en": "The technical report does not say whether it has own training data"
+   },
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "52 个靶点的设计验证；无回灌训练的公开说法",
+    "en": "Design validation on 52 targets; no public statement that results were fed back into training"
+   },
+   "source_url": "https://www.chaidiscovery.com/news/introducing-chai-2"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "抗体 / 纳米抗体设计战役",
+    "en": "Antibody and nanobody design campaign"
+   },
+   "modality": "VHH; scFv",
+   "targets": 52,
+   "designs_tested": 20,
+   "hits": 26,
+   "denominator_basis": {
+    "zh": "52 个新抗原，每靶点每格式最多 20 个设计（VHH 与 scFv 两种格式），以结合信号阈值判命中",
+    "en": "52 novel antigens with up to 20 designs per target per format (VHH and scFv), hits called by a binding-signal threshold"
+   },
+   "success_rate": "binders for 26/52 targets; ~16% mean per-design hit rate (self-reported)",
+   "affinity_best": null,
+   "version": "release page",
+   "source_type": "self",
+   "source_url": "https://www.chaidiscovery.com/news/introducing-chai-2",
+   "date": {
+    "date": "2025-06-30",
+    "precision": "day",
+    "event_kind": "product-update",
+    "basis": {
+     "zh": "随发布页公布",
+     "en": "Published with the release page"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://www.chaidiscovery.com/news/introducing-chai-2",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "开发方自报，自选靶点，无独立复现；逐设计与逐靶点两个口径不可混用",
+    "en": "Self-reported on self-chosen targets with no independent replication; the per-design and per-target rates must not be mixed"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "miniprotein 湿实验检测",
+    "en": "Miniprotein wet-lab test"
+   },
+   "modality": "miniprotein",
+   "targets": 5,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "5 个靶点，每靶 20–25 个设计，以结合信号判读",
+    "en": "Five targets with 20-25 designs each, read out by binding signal"
+   },
+   "success_rate": "68% success (self-reported)",
+   "affinity_best": null,
+   "version": "release page",
+   "source_type": "self",
+   "source_url": "https://www.chaidiscovery.com/news/introducing-chai-2",
+   "date": {
+    "date": "2025-06-30",
+    "precision": "day",
+    "event_kind": "product-update",
+    "basis": {
+     "zh": "随发布页公布",
+     "en": "Published with the release page"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://www.chaidiscovery.com/news/introducing-chai-2",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "与他法已发表数值的比较是引用，不是重跑；非独立复现",
+    "en": "Comparisons with other methods' published figures are citations, not re-runs; not an independent replication"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "2025-11 全长抗体更新（未核实）",
+    "en": "2025-11 full-length antibody update (unverified)"
+   },
+   "modality": "IgG",
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "仅二手报道，未检出原始文本，分子与分母都不给（未核实 / unverified）",
+    "en": "Secondary reports only with no primary text located, so neither numerator nor denominator is given (unverified)"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "2025-11 update",
+   "source_type": "self",
+   "source_url": "https://www.chaidiscovery.com/news",
+   "date": {
+    "date": "2025-11-19",
+    "precision": "month",
+    "event_kind": "product-update",
+    "basis": {
+     "zh": "开发方更新文章（二手转述）",
+     "en": "Developer update post (relayed second-hand)"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://www.chaidiscovery.com/news",
+    "verification": "unverified",
+    "note": null
+   },
+   "verification": "unverified",
+   "note": {
+    "zh": "此前发布的两组比值无法对应任何一手来源，按本轮规则不给数字（未核实 / unverified）",
+    "en": "The two ratios published earlier could not be matched to any primary source, so no figures are given under this round's rules (unverified)"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "抗体 / 纳米抗体湿实验战役",
+    "en": "Antibody and nanobody wet-lab campaign"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "52 个新抗原、每靶点每格式最多 20 个设计，以结合信号判命中，并与此前的从头抗体方法比较",
+    "en": "52 novel antigens with up to 20 designs per target per format, hits by binding signal, compared with earlier de novo antibody methods"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "miniprotein 湿实验检测",
+    "en": "Miniprotein wet-lab test"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "5 个靶点、每靶 20–25 个设计，与两个已发表方法的公布结果比较",
+    "en": "Five targets with 20-25 designs each, compared with the published results of two earlier methods"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "抗体-抗原折叠模块自评",
+    "en": "Antibody-antigen folding module self-evaluation"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "152 个低同源抗体-抗原复合物（255 个界面）上与前作及两个基线比较，分数不在此展示",
+    "en": "On 152 low-homology antibody-antigen complexes (255 interfaces) against the predecessor and two baselines; scores are not shown here"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "可开发性与多反应性自建评测",
+    "en": "Developability and polyreactivity own-task set"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "对设计做多反应性检测，并与已批准抗体及配对天然序列比可开发性与免疫原性评分",
+    "en": "Polyreactivity assays on the designs plus developability and immunogenicity scores against approved antibodies and paired natural sequences"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "2025-11 全长抗体更新",
+    "en": "2025-11 full-length antibody update"
+   },
+   "category": "user-or-partner-report",
+   "detail": {
+    "zh": "开发方关于全长抗体可开发性的更新，仅经二手报道获知，不给数字（未核实）",
+    "en": "A developer update on full-length antibody developability, known only through secondary reports; no figures given (unverified)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：零样本从小规模设计集就能拿到两位数的逐设计命中率，约一半新抗原出结合体，抗体-抗原对接精度优于前作。",
+  "en": "Developers report: zero-shot double-digit per-design hit rates from small design sets, binders for about half of the novel antigens, and antibody-antigen docking accuracy better than the predecessor."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "一份竞品报告（[[m:model-jam-2|JAM/JAM-2]]）重测了与其重叠的 16 个靶点并比较结合率；未检出中立第三方复现。",
+  "en": "A competitor report ([[m:model-jam-2|JAM/JAM-2]]) re-tested 16 overlapping targets and compares bind rates; no neutral third-party replication was found."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "Chai Discovery 2024 年在旧金山成立（城市与月份据媒体），创始团队早期在 OpenAI 位于旧金山 Mission 区的办公室办公，OpenAI 也是其首批种子轮投资方之一；公司定位 AI 原生分子设计平台，卖模型与定制模型而非自研管线，员工规模未披露。",
+   "en": "Chai Discovery was founded in 2024 in San Francisco (city and month per media). Its founders first worked out of OpenAI's offices in San Francisco's Mission district, and OpenAI became one of its first seed investors. It positions itself as an AI-native molecular design platform selling models and custom models rather than running its own pipeline; headcount undisclosed."
+  },
+  "funding": {
+   "zh": "风投支持，四轮公司稿相加约 6.3 亿美元（公司未给累计口径）。最近一轮为 2026-07-14 的 4 亿美元 C 轮、估值 38 亿美元，投资方含 Index Ventures、Kleiner Perkins、Sequoia Capital、Dimension；种子轮由 Thrive Capital、OpenAI 与 Dimension 投资，B 轮由 General Catalyst 与 Oak HC/FT 主投。",
+   "en": "Venture-backed; its four announced rounds add up to about $630M (the company gives no cumulative figure). The latest is a $400M Series C on 2026-07-14 at a $3.8B valuation from Index Ventures, Kleiner Perkins, Sequoia Capital and Dimension, among others; the seed came from Thrive Capital, OpenAI and Dimension, and the Series B mainly from General Catalyst and Oak HC/FT."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "产品线为 [[m:model-chai-1|Chai-1]]（开放权重）、本模型（设计）与 [[m:model-chai-3|Chai-3]]（伙伴限定）。公司新闻页列出的药企合作：Eli Lilly（2026-01 起两项）、Pfizer（许可协议）、Novartis、argenx、Bristol Myers Squibb、GSK、Roche、Gilead（2026-12-08），财务条款均未披露。均为新闻稿，不含可核对的性能数据。",
+   "en": "The line runs from open-weights [[m:model-chai-1|Chai-1]] through this design model to partner-only [[m:model-chai-3|Chai-3]]. The company's news page lists pharma collaborations with Eli Lilly (two deals since 2026-01), Pfizer (licence), Novartis, argenx, Bristol Myers Squibb, GSK, Roche and Gilead (2026-12-08), all with undisclosed terms. These are press releases with no verifiable performance data."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-chai-1",
+   "model-chai-3",
+   "model-bindcraft",
+   "model-boltzgen",
+   "model-latent-x2",
+   "model-jam-2"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "所有数字都是开发方在自选靶点上的自报，没有第三方复现，也没有统一的公开赛成绩。",
+   "en": "Every figure is a developer self-report on self-chosen targets, with no third-party replication and no result in a common public challenge."
+  },
+  {
+   "zh": "命中率口径（逐设计还是逐靶点、结合还是功能）与其他设计模型不同，横向排名没有依据。",
+   "en": "Its hit-rate definitions (per design or per target, binding or function) differ from other design models, so cross-model ranking has no basis."
+  },
+  {
+   "zh": "闭源且不披露训练数据，训练集与测试靶点的重叠无法评估。",
+   "en": "It is closed and discloses no training data, so overlap between training and test targets cannot be assessed."
+  },
+  {
+   "zh": "合作公告都是新闻稿，只披露合作与访问权限；后继模型没有任何公开 benchmark。",
+   "en": "The collaboration announcements are press releases covering access only, and the successor has no public benchmark at all."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "零配对：本记录没有任何站内 benchmark 条目，可比性只能靠湿实验自报。",
+   "en": "Zero pairings: this record has no site benchmark entry, so comparability rests on self-reported wet lab."
+  },
+  {
+   "zh": "2025-11 全长抗体更新按未核实处理，不给任何数字。",
+   "en": "The 2025-11 full-length antibody update is treated as unverified and carries no figures."
+  },
+  {
+   "zh": "预印本 v1 的发布日只有 DOI 字符串日期，按本轮口径不采用，该里程碑留空。",
+   "en": "Only a DOI-string date exists for the preprint v1, which this round excludes, so that milestone is left empty."
+  },
+  {
+   "zh": "后继模型的「成功率翻倍」一类二手转述口径不一，本记录不采用。",
+   "en": "Second-hand paraphrases of the successor doubling success rates are inconsistent and are not adopted here."
+  },
+  {
+   "zh": "湿实验由开发方自报，格式与靶点都由其挑选，不是独立评测。",
+   "en": "The wet lab is developer-reported with formats and targets of its own choosing, not an independent evaluation."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chaidiscovery.com/news/introducing-chai-2",
+   "title": {
+    "zh": "官方研究文章（发布页）",
+    "en": "Official research post (release page)"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.07.05.663018",
+   "title": {
+    "zh": "配套技术报告预印本",
+    "en": "Companion technical report preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.chaidiscovery.com/news",
+   "title": {
+    "zh": "官方新闻列表",
+    "en": "Official news list"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://www.biospace.com/press-releases/chai-discovery-announces-collaboration-with-roche-in-ai-driven-drug-discovery",
+   "title": {
+    "zh": "最近一次药企合作新闻稿",
+    "en": "Most recent pharma collaboration press release"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://techcrunch.com/2025/12/15/openai-backed-biotech-firm-chai-discovery-raises-130m-series-b-at-1-3b-valuation/",
+   "title": {
+    "zh": "B 轮融资报道（二手）",
+    "en": "Series B coverage (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "全长抗体更新给出两组具体比值",
+    "en": "The full-length antibody update gave two concrete ratios"
+   },
+   "now": {
+    "zh": "不给数字：无法对应任何一手来源（未核实）",
+    "en": "No figures given: they could not be matched to any primary source (unverified)"
+   },
+   "source_url": "https://www.chaidiscovery.com/news",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "other_evaluations",
+   "was": {
+    "zh": "折叠模块自评与设计命中率混在一起读",
+    "en": "The folding self-evaluation and the design hit rates were read together"
+   },
+   "now": {
+    "zh": "按类别分开：湿实验验证、仅与基线比较、自建任务集、伙伴报告各自成条",
+    "en": "Separated by category: wet-lab validation, comparison versus baseline only, own task set and partner report each stand alone"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.05.663018",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background.products_partnerships",
+   "was": {
+    "zh": "后继模型的性能转述当作事实",
+    "en": "Paraphrased performance claims for the successor were treated as fact"
+   },
+   "now": {
+    "zh": "改为：合作公告均为新闻稿，不含可核对的性能数据",
+    "en": "Changed to: the collaboration announcements are press releases with no verifiable performance data"
+   },
+   "source_url": "https://www.biospace.com/press-releases/chai-discovery-announces-collaboration-with-roche-in-ai-driven-drug-discovery",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "wetlab_validation[2]",
+  "release_milestones.paper_v1",
+  "latest_update",
+  "training_data.a_public",
+  "background.products_partnerships"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-chai-2/",
+  "en": "/bio/benchmark/models/chai-2/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

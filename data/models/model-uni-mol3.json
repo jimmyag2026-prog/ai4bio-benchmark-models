@@ -1,0 +1,383 @@
+{
+ "id": "model-uni-mol3",
+ "kind": "model",
+ "short_slug": "uni-mol3",
+ "names": {
+  "display": {
+   "zh": "Uni-Mol3",
+   "en": "Uni-Mol3"
+  },
+  "full": null,
+  "aliases": [
+   "Uni-Mol3"
+  ],
+  "ambiguous_aliases": [
+   "Uni-Mol"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "系列各代各有记录；无数字的「Uni-Mol」是歧义名，不自动链接",
+  "en": "Each generation has its own record; the bare name without a digit is ambiguous and is never auto-linked"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "generation"
+ ],
+ "one_liner": {
+  "zh": "多分子反应基础模型，覆盖产物预测、逆合成、反应条件与产率",
+  "en": "Multi-molecular reaction foundation model covering products, retrosynthesis, conditions and yield"
+ },
+ "org": {
+  "names": [
+   "DP Technology",
+   "Peking University",
+   "AI for Science Institute, Beijing"
+  ],
+  "global_entity_ids": [
+   "dp-technology"
+  ]
+ },
+ "org_type": "platform-company",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "反应模型 / 逆合成（多分子基础模型）",
+  "en": "Reaction model / retrosynthesis (multi-molecular foundation model)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (per repository)",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重按仓库 MIT 开放；授权专利反应数据集不可再分发，仓库只给预处理脚本",
+   "en": "Code and weights are MIT per the repository; the licensed patent-reaction datasets cannot be redistributed and only preprocessing scripts are provided"
+  }
+ },
+ "first_release": {
+  "date": "2025-07-30",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 2508.00920 v1 提交（v2 为 2025-08-12）",
+   "en": "arXiv 2508.00920 v1 submitted (v2 on 2025-08-12)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2508.00920",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-07-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "代码仓库初始提交（v1.0），早于论文 v1",
+    "en": "Initial code commit (v1.0), earlier than the paper's v1"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/LirongWu/Uni-Mol3",
+   "verification": "partial",
+   "note": {
+    "zh": "日期取自提交历史，标未核实；first_release 仍按论文 v1，因该提交早于公开宣布且无独立出处",
+    "en": "Date taken from commit history and marked unverified; first_release stays on the paper v1 because the commit precedes any public announcement and has no independent source"
+   }
+  },
+  "paper_v1": {
+   "date": "2025-07-30",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2508.00920",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-07-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库初始代码 v1.0",
+    "en": "Initial repository code v1.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/LirongWu/Uni-Mol3",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2026-03-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库提交加入权重下载链接",
+    "en": "Repository commit adding weight download links"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/LirongWu/Uni-Mol3",
+   "verification": "partial",
+   "note": {
+    "zh": "权重事件由提交信息推得，未核实",
+    "en": "The weights event is inferred from the commit message and unverified"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-03-24",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "仓库提交加入权重下载链接",
+   "en": "Repository commit adding weight download links"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/LirongWu/Uni-Mol3",
+  "verification": "partial",
+  "description": {
+   "zh": "仓库提交加入预训练与微调权重的下载链接；初始代码为 2025-07-18（v1.0）。未检出期刊版本。这是最近一次有出处的事件",
+   "en": "A repository commit added download links for pretrained and fine-tuned weights; initial code dates to 2025-07-18 (v1.0). No journal version was found. This is the latest sourced event"
+  },
+  "note": {
+   "zh": "事件性质由提交信息推断",
+   "en": "The nature of the event is inferred from the commit message"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有仓库实质提交",
+  "en": "Substantive repository commit within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把分子与反应当作多分子体系，先做分子预训练再做大规模反应预训练，下游统一覆盖正向产物预测、逆合成、反应条件推荐与产率预测。与 [[m:model-retrodfm-r|RetroDFM-R]] 的推理式逆合成不同，它走的是分子表示预训练加反应微调；逆合成任务上以 [[m:model-chemformer|Chemformer]] 等序列模型为主要对照，同门前作为 [[m:model-uni-mol2|Uni-Mol2]]。",
+  "en": "Treats molecules and reactions as multi-molecular systems, pretraining on molecules and then on reactions at scale, with one model covering forward product prediction, retrosynthesis, condition recommendation and yield prediction. Unlike the reasoning-style retrosynthesis of [[m:model-retrodfm-r|RetroDFM-R]] it uses representation pretraining plus reaction fine-tuning; sequence models such as [[m:model-chemformer|Chemformer]] are its main retrosynthesis comparison, and [[m:model-uni-mol2|Uni-Mol2]] is the sibling predecessor."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "分子预训练约 1,900 万分子（取自公开化合物与活性库，论文对来源的描述自相矛盾）",
+    "en": "About 19 million molecules for pretraining from public compound and bioactivity libraries; the paper's description of the sources is internally inconsistent"
+   },
+   "source_url": "https://arxiv.org/html/2508.00920v2"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "一家商业供应商授权的专利反应库，原约 1,667 万条、清洗后 11,973,789 条，按授权不可再分发",
+    "en": "A commercially licensed patent-reaction database, about 16.67 million records reduced to 11,973,789 after cleaning, not redistributable under the licence"
+   },
+   "source_url": "https://arxiv.org/html/2508.00920v2"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "论文无湿实验验证",
+    "en": "The paper reports no wet-lab validation"
+   },
+   "source_url": "https://arxiv.org/html/2508.00920v2"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-07-uspto",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2508.00920v2",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "三个官方子集：产物预测、逆合成与反应条件，均为开发方自报；同表列出的对照数字出自作者自己的运行",
+    "en": "Three official subsets - product prediction, retrosynthesis and reaction conditions - all developer-reported; comparator figures in the same table are the authors' own runs"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "授权库自带的逆合成测试集",
+    "en": "Retrosynthesis test set inside the licensed database"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "在授权专利反应库的测试划分上自报逆合成结果；外部无法取得该数据，不可复现",
+    "en": "Developer-reported retrosynthesis on a test split of the licensed patent-reaction database; outsiders cannot obtain the data, so it is not reproducible"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "反应条件与产率任务",
+    "en": "Reaction condition and yield tasks"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "多任务统一的自建评测，覆盖条件推荐与产率预测",
+    "en": "Self-built multi-task evaluation covering condition recommendation and yield prediction"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：一个模型统一产物预测、逆合成、条件与产率四类反应任务，靠分子预训练加大规模反应预训练取得全面可用的表现。",
+  "en": "Developers report: one model unifies product prediction, retrosynthesis, conditions and yield, with molecule pretraining plus large-scale reaction pretraining giving broadly usable performance."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方对该模型在站内 benchmark 上的评测",
+  "en": "No third-party evaluation of this model on a site benchmark was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方深势科技（DP Technology）2018 年成立于北京，业务覆盖药物设计、材料与电池研发。论文合作单位为北京大学（数学科学学院、机器学习研究中心与化学与分子工程学院）和北京科学智能研究院。公开材料没有可引用的员工数口径，不给数字。",
+   "en": "The developer, DP Technology, is an AI-for-Science platform company founded in Beijing in 2018, working across drug design, materials and battery research. Collaborators on the paper are Peking University (School of Mathematical Sciences; Center for Machine Learning Research; College of Chemistry and Molecular Engineering) and the AI for Science Institute, Beijing. No citable headcount exists, so none is given."
+  },
+  "funding": {
+   "zh": "风投与产业资本支持，各轮只有媒体口径：2020 年天使轮由百度风投领投，此后有高瓴创投、源码资本、启明创投等参与的多轮融资及 2024-10 北京市产业基金入股；2025-12-24 公布超 8 亿元人民币 C 轮（约 1.14 亿美元）。",
+   "en": "Backed by venture and industrial capital, with media reports only: an angel round led by Baidu Ventures in 2020, later rounds with investors such as Hillhouse Ventures, Source Code Capital and Qiming Venture Partners, Beijing municipal funds joining in 2024-10, and a Series C of over RMB 800 million (about US$114 million) announced on 2025-12-24."
+  },
+  "products_partnerships": {
+   "zh": "产品含 Bohrium 科研云平台、药物设计平台、对接与自由能工具链；模型系列开源在公开仓库。本模型的反应预训练依赖商业授权数据，外部无法复现。",
+   "en": "Products include the Bohrium research cloud, a drug-design platform and docking and free-energy tooling; the model series is open-sourced in public repositories. This model's reaction pretraining depends on commercially licensed data that outsiders cannot reproduce."
+  },
+  "related_models": [
+   "model-uni-mol2",
+   "model-chemformer",
+   "model-retrodfm-r"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "逆合成一项的自报结果低于同表中的 [[m:model-chemformer|Chemformer]]，说明卖点是多任务统一而非单项最高（本页不转录分数）。",
+   "en": "Its self-reported retrosynthesis result sits below [[m:model-chemformer|Chemformer]] in the same table, so the selling point is multi-task unification rather than a single best score (no figures are transcribed here)."
+  },
+  {
+   "zh": "反应预训练用的是商业授权库，外部无法复现，开放的只有代码与权重。",
+   "en": "Reaction pretraining uses a commercially licensed database that outsiders cannot reproduce; only code and weights are open."
+  },
+  {
+   "zh": "[[b:bench-07-uspto|USPTO]] 测试集存在模板泄漏问题，高分的含义有限。",
+   "en": "The [[b:bench-07-uspto|USPTO]] test sets suffer template leakage, which limits what high scores mean."
+  },
+  {
+   "zh": "最近更新的性质由提交信息推断，权重轴与代码轴应分开读。",
+   "en": "The nature of the latest update is inferred from a commit message; the weights and code axes should be read separately."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "全部 benchmark 结果为开发方自报，无榜单与第三方评测。",
+   "en": "All benchmark results are developer-reported; there is no board entry and no third-party evaluation."
+  },
+  {
+   "zh": "训练数据的公开部分来源描述在论文内自相矛盾。",
+   "en": "The paper's description of the public portion of the training data is internally inconsistent."
+  },
+  {
+   "zh": "授权反应库不可再分发，预训练不可复现。",
+   "en": "The licensed reaction database cannot be redistributed, so pretraining is not reproducible."
+  },
+  {
+   "zh": "权重链接事件与期刊状态均未核实。",
+   "en": "Both the weights-link event and the journal status are unverified."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2508.00920",
+   "title": {
+    "zh": "模型论文 arXiv 2508.00920",
+    "en": "Model paper, arXiv 2508.00920"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2508.00920v2",
+   "title": {
+    "zh": "论文 v2 全文",
+    "en": "Paper v2 full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/LirongWu/Uni-Mol3",
+   "title": {
+    "zh": "代码与权重仓库",
+    "en": "Code and weights repository"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://arxiv.org/html/2508.00920v2",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "release_milestones.code_release",
+  "release_milestones.weights_release",
+  "release_milestones.first_public_evidence",
+  "training_data.a_public"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-uni-mol3/",
+  "en": "/bio/benchmark/models/uni-mol3/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文只用模型名，无展开全名",
+  "en": "The paper uses the model name only; no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库有开发方公司页，但无该模型的实体页",
+  "en": "The site-wide entity library has a page for the developer company but none for this model"
+ },
+ "status_head": null
+}

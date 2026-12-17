@@ -1,0 +1,374 @@
+{
+ "id": "model-aido-cell",
+ "kind": "model",
+ "short_slug": "aido-cell",
+ "names": {
+  "display": {
+   "zh": "AIDO Cell",
+   "en": "AIDO Cell"
+  },
+  "full": null,
+  "aliases": [
+   "AIDO Cell 1.0",
+   "AIDO.Cell",
+   "GB.Cell"
+  ],
+  "ambiguous_aliases": [
+   "AIDO"
+  ]
+ },
+ "family": "AIDO",
+ "family_null_reason": null,
+ "domain": "single-cell",
+ "domains_secondary": [
+  "genomics-rna",
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "多尺度、有状态的「虚拟细胞」世界模型，目前只有两种原型细胞",
+  "en": "Multi-scale, stateful virtual-cell world model, currently with two prototype cell types"
+ },
+ "org": {
+  "names": [
+   "GenBio AI"
+  ],
+  "global_entity_ids": [
+   "genbio-ai"
+  ]
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "虚拟细胞 / 多尺度世界模型",
+  "en": "Virtual cell / multi-scale world model"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "模拟器无公开代码与权重；前一代 GB.Cell 代码与权重公开，但社区许可仅限非商业",
+   "en": "The simulator has no public code or weights; the previous-generation GB.Cell code and weights are public, but its community licence allows non-commercial use only"
+  }
+ },
+ "first_release": {
+  "date": "2026-08-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官方发布博文，同日有媒体报道",
+   "en": "Official launch post with same-day press coverage"
+  },
+  "event_kind": "official-announcement",
+  "timestamp_utc": null,
+  "source_url": "https://genbio.ai/aido-cell-simulator/",
+  "verification": "verified",
+  "note": {
+   "zh": "一家媒体写 08-19，另一家按当日报道写 08-18，取后者；前一代单细胞模型权重 2024-11 上线，属另一代产品",
+   "en": "One outlet gives 08-19 while a same-day report gives 08-18, which is used; the previous generation's single-cell weights appeared in 2024-11 and are a different product"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-08-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方发布博文",
+    "en": "Official launch post"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://genbio.ai/aido-cell-simulator/",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-08-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方发布博文",
+    "en": "Official launch post"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://genbio.ai/aido-cell-simulator/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-08-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "发布后未检出有出处的实质事件",
+   "en": "No sourced substantive event since launch"
+  },
+  "event_kind": "none-since-release",
+  "timestamp_utc": null,
+  "source_url": "https://genbio.ai/aido-cell-simulator/",
+  "verification": "verified",
+  "description": {
+   "zh": "仍只开放等候名单，早期访问计划筹备中，完整白皮书按需索取；前一代模型仓库 2026-07-25 的修改属另一条产品线",
+   "en": "Access is still a waiting list with the early-access programme in preparation and the full white paper available on request; a 2026-07-25 change to the previous generation's repository belongs to a different product line"
+  },
+  "note": null
+ },
+ "status": "product-only",
+ "status_note": {
+  "zh": "无公开权重或可复现材料，仅等候名单",
+  "en": "No public weights or reproducible materials, waiting list only"
+ },
+ "what_it_does": {
+  "zh": "把 DNA、RNA、蛋白到整细胞行为放进同一个状态里模拟，扰动效果可累积、可连续施加多步干预，目前只支持两种原型细胞。与 [[m:model-state|STATE]]、[[m:model-lingshu-cell|Lingshu-Cell]] 这类专做转录组扰动响应的模型不同，它的对照横跨结构、调控与剪接模型，例如 [[m:model-alphafold3|AlphaFold 3]] 与 [[m:model-alphagenome|AlphaGenome]]。",
+  "en": "Simulates DNA, RNA, protein and whole-cell behaviour in one shared state where perturbations accumulate and can be applied in sequence, currently for two prototype cell types only. Unlike transcriptome-perturbation models such as [[m:model-state|STATE]] and [[m:model-lingshu-cell|Lingshu-Cell]], its comparators span structure, regulation and splicing models including [[m:model-alphafold3|AlphaFold 3]] and [[m:model-alphagenome|AlphaGenome]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "本版本训练数据构成未披露；前一代单细胞模型用公开单细胞资源，属另一代产品",
+    "en": "This version's training data composition is undisclosed; the previous generation used public single-cell resources and is a different product"
+   },
+   "source_url": "https://genbio.ai/aido-cell-simulator/"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://genbio.ai/aido-cell-simulator/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://genbio.ai/aido-cell-simulator/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "公开材料只有对已知药物机理的复现演示，未提前瞻性湿实验",
+    "en": "Public material shows only a replay of a known drug mechanism, with no prospective wet-lab work mentioned"
+   },
+   "source_url": "https://genbio.ai/aido-cell-simulator/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-09-scib",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "self",
+   "evidence_url": "https://huggingface.co/genbio-ai/GB.Cell-100M",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "前一代模型的模型卡声称零样本聚类等任务领先，但未点名该评测、也没有数值，按未证实处理，不计入",
+    "en": "The previous generation's model card claims leading zero-shot clustering and related results without naming that evaluation or giving figures; treated as unconfirmed and not counted"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "厂商自建的虚拟细胞评测",
+    "en": "Vendor's own virtual-cell evaluation"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "由开发方自行设计、划分与运行，覆盖扰动、敲除、结构、剪接与调控五类，对照与指标皆自定，逐项数值只在按需索取的白皮书里",
+    "en": "Designed, split and run by the developer across perturbation, knockout, structure, splicing and regulation, with self-chosen comparators and metrics; per-item values appear only in the on-request white paper"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "已知药物机理的复现演示",
+    "en": "Replay of a known drug mechanism"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "用一个已知激酶抑制剂在一种白血病细胞中的作用做演示，属案例而非前瞻验证",
+    "en": "Demonstrates a known kinase inhibitor's action in a leukaemia cell line; a case study, not prospective validation"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：它是唯一覆盖全部五类任务的系统，并在自建评测的多数指标上达到或超过最强专用基线。",
+  "en": "Developers report it is the only system covering all five task classes and matching or beating the strongest specialist baselines on most metrics of their own evaluation."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "评测由厂商自建自评，无第三方复现；权重与白皮书均不公开",
+  "en": "The evaluation is vendor-built and vendor-run with no third-party reproduction, and neither weights nor white paper are public"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方 GenBio AI 是总部在美国加州 Palo Alto 的 AI 生物公司，2024 年成立，在巴黎与阿布扎比设实验室；2024-12 首次公开其 AI 驱动数字有机体（AIDO）计划，本模型是该计划下的虚拟细胞产品。员工数未公开。",
+   "en": "GenBio AI, the developer, is an AI biology company headquartered in Palo Alto, California, founded in 2024 with labs in Paris and Abu Dhabi. It first presented its AI-Driven Digital Organism (AIDO) programme in 2024-12, and this model is the programme's virtual-cell product. Headcount is not public."
+  },
+  "funding": {
+   "zh": "公司新闻稿只称获知名投资人支持，未披露金额、轮次与投资人。第三方数据库 Caplight 记有 2026-06-24 的 A 轮（无金额与投资人），Tracxn 记为未融资，媒体 2026 年中称公司正准备 A 轮，三者互相矛盾，均未获公司证实。",
+   "en": "Company releases say only that it is backed by leading investors, with no amounts, rounds or names. The database Caplight lists a Series A dated 2026-06-24 without amount or investors, Tracxn lists the company as unfunded, and a mid-2026 media profile said a Series A was being prepared; these conflict and none is confirmed by the company."
+  },
+  "products_partnerships": {
+   "zh": "2024-12 的第一阶段含六个基础模型（DNA、RNA、单细胞等），本模型为其后的虚拟细胞产品；有多所高校研究人员参与，药企合作无公开信息。",
+   "en": "A first phase in 2024-12 covered six foundation models across DNA, RNA and single cells, and this virtual-cell product followed; researchers from several universities took part and no pharmaceutical partnerships are public."
+  },
+  "related_models": [
+   "model-state",
+   "model-lingshu-cell",
+   "model-scgpt-geneformer",
+   "model-aido-protein"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "自建自评的评测不是盲测：任务、划分与对照都由厂商决定，逐项数值不公开。",
+   "en": "A vendor-built, vendor-run evaluation is not a blind test: tasks, splits and comparators are the vendor's and per-item values are not public."
+  },
+  {
+   "zh": "跨结构、剪接、调控与扰动的汇总计数不能折算成某一类任务的可用性。",
+   "en": "A count aggregated across structure, splicing, regulation and perturbation cannot be converted into usability on any one task class."
+  },
+  {
+   "zh": "只有两种原型细胞，且未见前瞻性湿实验验证。",
+   "en": "Only two prototype cell types exist and no prospective wet-lab validation has been seen."
+  },
+  {
+   "zh": "前一代单细胞模型与本版本是不同产品，数字不能混用。",
+   "en": "The previous-generation single-cell model and this version are different products and their figures must not be mixed."
+  },
+  {
+   "zh": "同属开发方的 AIDO 平台，蛋白模态的模型见 AIDO.Protein 页，两者不是同一模型。见 [[m:model-aido-protein|AIDO.Protein]]。",
+   "en": "It belongs to the developer's AIDO platform; the protein model is on the AIDO.Protein page and is a different model. See [[m:model-aido-protein|AIDO.Protein]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "按本轮关系口径，它进入零配对名单：模型卡的声称没有 benchmark 名称与数值。",
+   "en": "Under this round's relation rules it enters the zero-pairing list: the model card's claim names no benchmark and gives no figures."
+  },
+  {
+   "zh": "权重与完整材料不公开，外部无法复核任何声称。",
+   "en": "Weights and full materials are not public, so no claim can be checked externally."
+  },
+  {
+   "zh": "发布日有两种报道口径，本记录取同日报道的日期。",
+   "en": "Two dates circulate for the launch; this record takes the one from same-day coverage."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://genbio.ai/aido-cell-simulator/",
+   "title": {
+    "zh": "官方产品页",
+    "en": "Official product page"
+   },
+   "kind": "official-page",
+   "date": null
+  },
+  {
+   "url": "https://www.statnews.com/2026/08/18/david-baker-genbio-ai-new-virtual-model-unveiled-aido-cell/",
+   "title": {
+    "zh": "媒体报道（发布当日）",
+    "en": "Press coverage (launch day)"
+   },
+   "kind": "news",
+   "date": "2026-08-18"
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.Cell-100M",
+   "title": {
+    "zh": "前一代模型卡",
+    "en": "Previous-generation model card"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2024.11.28.625303",
+   "title": {
+    "zh": "前一代预印本",
+    "en": "Previous-generation preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "benchmarks_reported",
+   "was": "在该单细胞整合评测上自报领先（自）",
+   "now": "改为未证实：模型卡未点名该评测、无数值，且属前一代产品",
+   "source_url": "https://huggingface.co/genbio-ai/GB.Cell-100M",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.caplight.com/company/genbio",
+   "date_found": "2026-12-09"
+  },
+  {
+   "field": "open_status.note",
+   "was": {
+    "zh": "备注只写前一代权重按开发方自订社区许可，未写非商业限制，也未提前一代代码已公开",
+    "en": "The note said only that the previous generation's weights carry the developer's own community licence, with no non-commercial limit and no mention of its public code"
+   },
+   "now": {
+    "zh": "备注写明前一代 GB.Cell 的代码与权重公开、社区许可仅限非商业，模拟器本体仍无公开代码与权重",
+    "en": "The note now states that the previous-generation GB.Cell code and weights are public under a non-commercial-only community licence, and that the simulator itself still has no public code or weights"
+   },
+   "source_url": "https://huggingface.co/genbio-ai/GB.Cell-100M/raw/main/LICENSE",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "training_data.a_public",
+  "training_data.d_wetlab_validation_only",
+  "background.funding"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-aido-cell/",
+  "en": "/bio/benchmark/models/aido-cell/"
+ },
+ "names_full_null_reason": {
+  "zh": "名称为产品名，官方页未给展开全名",
+  "en": "The name is a product name; the official page gives no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {
+   "disputed-or-unconfirmed": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应模型页面，只有开发方机构页",
+  "en": "No model page in the site-wide entity library; only the developer organisation has one"
+ },
+ "status_head": null
+}

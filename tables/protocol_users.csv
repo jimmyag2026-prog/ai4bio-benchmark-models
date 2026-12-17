@@ -1,0 +1,294 @@
+benchmark_id,protocol_id,model_name,subset,grade,sources,url
+bench-01-casp,01a,AlphaFold3,,A,self; third,
+bench-01-casp,01a,MassiveFold,,A,self; third,
+bench-01-casp,01a,MULTICOM4,,A,self,
+bench-01-casp,01a,ColabFold,,A,board,
+bench-01-casp,01b,RhoFold+/DRfold2/trRosettaRNA,,A,board; self,
+bench-01-casp,01b,Vfold (Vfold-Pipeline),,A,board,
+bench-01-casp,01c,RoseTTAFold All-Atom (RFAA),CASP16 蛋白-配体位姿赛道（229 个位姿靶，5 个蛋白体系）；评估方运行的对照基线,A,third,https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/
+bench-01-casp,01c,ClusPro(kozakovvajda),CASP16 蛋白-配体位姿赛道（ClusPro 为 494 组、kozakovvajda 为 274 组，评估方指出两组同方法不同参数）,A,board,https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/
+bench-01-casp,01d,Chai-1,,A,self,
+bench-01-casp,01d,ESM3,,A,self,
+bench-01-casp,01d,OpenFold3,,A,self,
+bench-01-casp,01d,Profluent-E1,,A,self,
+bench-01-casp,01d,xTrimoPGLM,,A,self,
+bench-01-casp,01d,ColabFold,,A,self,
+bench-01-casp,01e,AlphaFold3,,A,self; third,
+bench-01-casp,01e,NeuralPLexer3,,A,self,
+bench-01-casp,01e,OpenFold3,,A,self,
+bench-01-casp,01e,RhoFold+/DRfold2/trRosettaRNA,,A,board; self,
+bench-01-casp,01f,AQAffinity,,A,self,
+bench-01-casp,01f,Boltz-2,,A,self,
+bench-01-casp,01f,IsoDDE,,A,self,
+bench-01-casp,01f,TerraBind,,A,self,
+bench-02-proteingym,02a,AutoScientists,,A,self,
+bench-02-proteingym,02a,TabPFN,,A,third,
+bench-02-proteingym,02b,AutoScientists,,A,self,
+bench-02-proteingym,02b,TabPFN,,A,third,
+bench-02-proteingym,02c,ESM C,,A,board,
+bench-02-proteingym,02c,ESM3,,A,board; self,
+bench-02-proteingym,02c,PoET-2,,A,self,
+bench-02-proteingym,02c,Profluent-E1,,A,self,
+bench-02-proteingym,02c,ProSST,,A,board,
+bench-02-proteingym,02c,SaProt,,A,board,
+bench-02-proteingym,02c,VenusREM,,A,board; self,
+bench-02-proteingym,02c,xTrimoPGLM,,A,board,
+bench-02-proteingym,02c,前沿 LLM,,A,third,
+bench-02-proteingym,02c,GEMME,,A,board,
+bench-02-proteingym,02c,ESCOTT,,A,board,
+bench-02-proteingym,02c,RSALOR,,A,board,
+bench-02-proteingym,02c,AIDO.Protein,,A,board,
+bench-02-proteingym,02c,EvoIF,,A,self,
+bench-02-proteingym,02c,Proust,,A,self,
+bench-02-proteingym,02c,Dayhoff,,A,self,
+bench-02-proteingym,02d,PoET-2,,A,self,
+bench-02-proteingym,02d,Dayhoff,,A,self,
+bench-02-proteingym,02e,PoET-2,,A,self,
+bench-03-moleculenet,03b,ChemBERTa-2,MoleculeNet 单任务子集，作者自建 DeepChem Bemis-Murcko scaffold 80/10/10 切分；分类用 BACE、BBBP、ClinTox 的 CT_TOX 单列、Tox21 的 SR-p53 单列；回归用 BACE、Clearance、Delaney(ESOL)、Lipophilicity,A,self,https://arxiv.org/html/2209.01712v1
+bench-03-moleculenet,03b,MolGPS (Graphium),MoleculeNet 4 个数据集 BACE/BBBP/ClinTox/SIDER，使用与 GraphMVP 相同的切分（论文原文只写 same split as GraphMVP，未在正文写明是否 scaffold）,A,self,https://arxiv.org/html/2404.11568v4
+bench-03-moleculenet,03b,CLAMP,,A,self,
+bench-04-tdc,04a,ADMET-AI,,A,self,
+bench-04-tdc,04a,Chemprop v2,,A,board; third,
+bench-04-tdc,04a,Enchant v1/v2,,A,self,
+bench-04-tdc,04a,MolE,,A,board; self,
+bench-04-tdc,04a,MapLight+GNN,,A,board,
+bench-04-tdc,04a,ADMET-EvO,,A,self,
+bench-04-tdc,04a,TabPFN,,A,third,
+bench-05-posebusters,05a,AlphaFold3,,A,self; third,
+bench-05-posebusters,05a,Chai-1,,A,self; third,
+bench-05-posebusters,05b,AlphaFold3,,A,self; third,
+bench-05-posebusters,05b,Boltz-1/1x,,A,third,
+bench-05-posebusters,05b,Chai-1,,A,self; third,
+bench-05-posebusters,05b,IntelliFold-2,,A,self,
+bench-05-posebusters,05b,NeuralPLexer3,,A,self,
+bench-05-posebusters,05b,Pearl,,A,self,
+bench-05-posebusters,05b,Protenix,,A,self,
+bench-05-posebusters,05b,TerraBind,,A,self,
+bench-05-posebusters,05b,Vina,,A,third,
+bench-05-posebusters,05b,GNINA,,A,self,
+bench-05-posebusters,05b,DiffDock-Pocket,,A,third,
+bench-06-casf,06a,PLANET (v1/v2.0),CASF-2016 核心集（285 复合物/57 靶）的 scoring / ranking / docking power；v1 与 v2.0 均报,A,self,https://arxiv.org/abs/2601.07415;https://doi.org/10.1021/acs.jcim.3c00253
+bench-09-scib,09a,AIDO Cell,,A,self,
+bench-09-scib,09a,scGPT/Geneformer,,A,self; third,
+bench-09-scib,09a,scPRINT-2,,A,self,
+bench-09-scib,09a,UCE,,A,self,
+bench-09-scib,09b,scPRINT-2,,A,self,
+bench-09-scib,09b,SCimilarity,,A,board,
+bench-09-scib,09b,scANVI,,A,board,
+bench-09-scib,09b,UCE,,A,board,
+bench-09-scib,09b,Harmony,,A,board,
+bench-09-scib,09b,scVI,,A,board,
+bench-11-clinvar,11c,popEVE,,A,self,
+bench-11-clinvar,11d,AlphaMissense,,A,self,
+bench-11-clinvar,11d,BioReason,,A,self,
+bench-11-clinvar,11d,GPN-MSA,,A,self,
+bench-11-clinvar,11d,Genos,,A,self,
+bench-11-clinvar,11e,AlphaGenome,,A,self,
+bench-11-clinvar,11e,Evo 2,,A,self; third,
+bench-13-cagi,13b,AlphaMissense,,A,third,
+bench-13-cagi,13b,SpliceAI,,A,third,
+bench-14-pubmedqa,14a,MedGemma/Med-Gemini,,A,self,
+bench-14-pubmedqa,14a,前沿 LLM,,A,board; self,
+bench-14-pubmedqa,14a,MEDITRON,,A,board,
+bench-14-pubmedqa,14a,Med-PaLM 2,,A,board,
+bench-15-cameo,15b,AlphaFold3,,A,third,
+bench-15-cameo,15c,Profluent-E1,,A,self,
+bench-15-cameo,15c,xTrimoPGLM,,A,self,
+bench-15-cameo,15c,ISM,,A,self,
+bench-16-nt_gue,16a,"Nucleotide Transformer v1/v2 (NT-H/MS/1000G, NT-v2)",GUE（随机折分）：NT-500M-human/NT-500M-1000g/NT-2500M-1000g/NT-2500M-multi 由 DNABERT-2 论文第三方测（GUE 未见 NT-v2）；NT benchmark 18 任务：NT v1 与 NT-v2 作者自报（注意：NT benchmark 在 Nat Methods 版本按染色体留出 chr20/21 作测试，不属于“随机折分”）,A,self; third,https://arxiv.org/html/2306.15006v2;https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/
+bench-16-nt_gue,16a,Genos,,A,self,
+bench-17-cafa,17a,StarFunc,CAFA5 当届盲测，三个 GO aspect 的 average wFmax（提交的是 preliminary 版本）,A,self,https://www.biorxiv.org/content/10.1101/2024.05.15.594113v1.full;https://doi.org/10.1093/gpbjnl/qzag018
+bench-18-labbench,18a,前沿 LLM,,A,board; self,
+bench-18-labbench,18b,Biomni,,A,self,
+bench-18-labbench,18c,GPT-Rosalind,,A,self,
+bench-18-labbench,18c,前沿 LLM,,A,board; self,
+bench-19-pmo,19a,REINVENT 4,,A,third,
+bench-19-pmo,19b,ReaSyn v2,,A,self,
+bench-21-dream5,21b,scGPT/Geneformer,,A,third,
+bench-21-dream5,21d,scPRINT-2,,A,self,
+bench-22-capri,22a,AlphaFold3,,A,third,
+bench-22-capri,22a,MassiveFold,,A,self,
+bench-23-bioasq,23a,MedGemma/Med-Gemini,,A,third,
+bench-23-bioasq,23a,前沿 LLM,,A,third,
+bench-24-vcc,24a,VCC 2025 冠军方案 BM_xTVC,H1 hESC 最终测试（100 个扰动，Challenge 主分）第 1 名；方法名 xTrimoSCPerturb（BioMap）,A,board,https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up
+bench-24-vcc,24a,TransPert (Team Outlier),H1 hESC 最终测试第 3 名（Outlier：UChicago/Dartmouth/HKU）,A,board,https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up
+bench-24-vcc,24a,Altos Labs flow-matching 'go-with-the-flow',Generalist Prize（top50 提交在 7 个指标上的平均名次第 1），非 Challenge 主分前三；作者论文 PRiMeFlow 报 100 个私有测试扰动 7 指标,A,board; self,https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up;https://arxiv.org/html/2604.13986v1;https://arxiv.org/html/2604.13986v2
+bench-24-vcc,24a,Altos Labs go-with-the-flow (PRiMeFlow),,A,board,
+bench-24-vcc,24b,Lingshu-Cell,,A,self,
+bench-24-vcc,24c,scGPT/Geneformer,,A,third,
+bench-24-vcc,24c,scLAMBDA,,A,self,
+bench-24-vcc,24d,Lingshu-Cell,,A,self,
+bench-24-vcc,24d,Stack,,A,self,
+bench-24-vcc,24d,STATE,,A,self,
+bench-24-vcc,24d,X-Cell,,A,self,
+bench-25-rnapuzzles,25b,RhoFold+/DRfold2/trRosettaRNA,,A,self; third,
+bench-25-rnapuzzles,25e,AlphaFold3,,A,third,
+bench-25-rnapuzzles,25e,RNAPro,,A,self,
+bench-26-flip,26a,xTrimoPGLM,,A,self,
+bench-26-flip,26b,SaProt,,A,self; third,
+bench-27-polaris,27a,Boltz-2,,A,self,
+bench-27-polaris,27a,Chemprop v2,,A,third,
+bench-27-polaris,27c,MolGPS (Graphium),Polaris Hub 上 ADME 或 DTI 组的 12 个任务（论文原文：12 of the top tasks from either ADME or DTI group），微调与 probing 两种设置,A,self,https://arxiv.org/html/2404.11568v4
+bench-27-polaris,27c,CheMeleon,Polaris Hub 上 28 个 benchmark（含 Hub 上由用户上传的 TDC 数据集），单任务回归/分类，指标由 Polaris 自动计算并归一到 0–1；另有 MoleculeACE 29–30 个活性集,A,self,https://arxiv.org/abs/2506.15792
+bench-27-polaris,27c,TabPFN,,A,third,
+bench-28-adaptyv,28a,BindCraft,,A,self,
+bench-28-adaptyv,28a,Mosaic,,A,self,
+bench-28-adaptyv,28c,Claude + 公开工具,,A,self,
+bench-29-bixbench,29a,Biomni,,A,self,
+bench-29-bixbench,29a,GPT-Rosalind,,A,self,
+bench-29-bixbench,29a,Kosmos/Edison Analysis,,A,self; third,
+bench-29-bixbench,29a,前沿 LLM,,A,board; self; third,
+bench-29-bixbench,29a,K-Dense,,A,self,
+bench-29-bixbench,29b,Biomni,,A,self,
+bench-29-bixbench,29b,前沿 LLM,,A,board; self; third,
+bench-29-bixbench,29b,K-Dense,,A,self,
+bench-29-bixbench,29c,Kosmos/Edison Analysis,,A,self; third,
+bench-29-bixbench,29c,前沿 LLM,,A,board; self; third,
+bench-30-plinder,30c,AlphaFold3,,A,third,
+bench-30-plinder,30c,Boltz-1/1x,,A,third,
+bench-30-plinder,30c,Boltz-2,,A,third,
+bench-30-plinder,30c,Chai-1,,A,third,
+bench-30-plinder,30c,IsoDDE,,A,self,
+bench-30-plinder,30c,OpenFold3,,A,self,
+bench-30-plinder,30c,Pearl,,A,self,
+bench-30-plinder,30c,Protenix,,A,self; third,
+bench-30-plinder,30d,AF2Dock,PINDER-AF2 benchmark：holo 180 / apo 30 / predicted 127 复合物；Top-1、Top-5、oracle 成功率（DockQ 阈值）,A,self,https://doi.org/10.1101/2025.11.28.691195
+bench-31-foldbench,31a,AlphaFold3,,A,board,
+bench-31-foldbench,31a,Boltz-1/1x,,A,board,
+bench-31-foldbench,31a,Chai-1,,A,board,
+bench-31-foldbench,31a,ESMFold2,,A,self; third,
+bench-31-foldbench,31a,IntelliFold-2,,A,self,
+bench-31-foldbench,31a,OpenDDE,,A,self,
+bench-31-foldbench,31a,OpenFold3,,A,board,
+bench-31-foldbench,31a,Protenix,,A,board,
+bench-31-foldbench,31a,SeedFold,,A,self,
+bench-31-foldbench,31b,AlphaFold3,,A,board,
+bench-31-foldbench,31b,Boltz-1/1x,,A,board,
+bench-31-foldbench,31b,Chai-1,,A,board,
+bench-31-foldbench,31b,IntelliFold-2,,A,self,
+bench-31-foldbench,31b,OpenFold3,,A,board,
+bench-31-foldbench,31b,Protenix,,A,board,
+bench-31-foldbench,31b,SeedFold,,A,self,
+bench-31-foldbench,31c,AlphaFold3,,A,board,
+bench-31-foldbench,31c,Boltz-1/1x,,A,board,
+bench-31-foldbench,31c,Chai-1,,A,board,
+bench-31-foldbench,31c,IntelliFold-2,,A,self,
+bench-31-foldbench,31c,OpenDDE,,A,self,
+bench-31-foldbench,31c,OpenFold3,,A,board,
+bench-31-foldbench,31c,Protenix,,A,board,
+bench-31-foldbench,31c,SeedFold,,A,self,
+bench-31-foldbench,31d,OpenDDE,,A,self,
+bench-31-foldbench,31d,OpenFold3,,A,board,
+bench-31-foldbench,31d,SeedFold,,A,self,
+bench-31-foldbench,31e,Boltz-2,,A,board,
+bench-31-foldbench,31e,RF3,,A,board,
+bench-31-foldbench,31f,ESMFold2,,A,self; third,
+bench-31-foldbench,31f,OpenDDE,,A,self,
+bench-33-posex,33a,AlphaFold3,,A,third,
+bench-33-posex,33a,Protenix,,A,third,
+bench-33-posex,33a,DiffDock-Pocket,,A,third,
+bench-33-posex,33b,AlphaFold3,,A,third,
+bench-33-posex,33b,GNINA,,A,third,
+bench-33-posex,33b,DiffDock-Pocket,,A,third,
+bench-34-abbibench,34a,AlphaFold3,,A,board,
+bench-34-abbibench,34a,Boltz-2,,A,board,
+bench-34-abbibench,34a,ESM3,,A,board,
+bench-34-abbibench,34a,ESMFold2,,A,board,
+bench-34-abbibench,34a,ProSST,,A,board,
+bench-34-abbibench,34a,SaProt,,A,board,
+bench-34-abbibench,34a,AntiBERTy,,A,board,
+bench-34-abbibench,34a,AntiFold,,A,board,
+bench-35-flab,35a,Chai-1,,A,third,
+bench-35-flab,35a,IgFold,,A,board,
+bench-36-aintibody,36a,IgGM/IgGM-FM,,A,self,
+bench-36-aintibody,36a,OpenDDE,,A,board,
+bench-37-traitgym,37a,AlphaGenome,,A,self,
+bench-37-traitgym,37a,Evo 2,,A,third,
+bench-37-traitgym,37a,GPN-MSA,,A,board,
+bench-37-traitgym,37b,AlphaGenome,,A,self,
+bench-37-traitgym,37b,Evo 2,,A,third,
+bench-37-traitgym,37b,GPN-MSA,,A,board,
+bench-38-bend,38a,"Nucleotide Transformer v1/v2 (NT-H/MS/1000G, NT-v2)",BEND 按染色体切分任务：增强子注释（10 折 CV）、染色质可及性、组蛋白修饰、CpG 甲基化；NT-H、NT-MS、NT-1000G、NT-V2 均有分,A,third,https://arxiv.org/html/2311.12570v4
+bench-38-bend,38a,GENA-LM,BEND 按染色体切分任务；GENA-LM BERT 与 BigBird 两版,A,third,https://arxiv.org/html/2311.12570v4
+bench-38-bend,38b,"Nucleotide Transformer v1/v2 (NT-H/MS/1000G, NT-v2)",BEND 其他任务：基因发现（80% 序列一致性分区）、变异效应·表达与·疾病（零样本）,A,third,https://arxiv.org/html/2311.12570v4
+bench-38-bend,38b,GENA-LM,BEND 其他任务；BERT 与 BigBird,A,third,https://arxiv.org/html/2311.12570v4
+bench-39-rnagym,39a,Evo 2,,A,board,
+bench-39-rnagym,39a,RIBOSPAN,,A,self,
+bench-40-motifbench,40a,ESM3,,A,board,
+bench-40-motifbench,40a,La-Proteina,,A,board,
+bench-40-motifbench,40a,RFdiffusion2/3,,A,board,
+bench-40-motifbench,40a,Proteina,,A,board,
+bench-40-motifbench,40a,Genie2,,A,board,
+bench-40-motifbench,40a,Protpardelle-1c,,A,board,
+bench-40-motifbench,40a,ODesign,,A,board,
+bench-40-motifbench,40a,RFD4-Proteina,,A,board,
+bench-40-motifbench,40a,Genie3,,A,board,
+bench-40-motifbench,40a,Dayhoff,,A,self,
+bench-42-biomysterybench,42a,前沿 LLM,,A,self; third,
+bench-42-biomysterybench,42b,前沿 LLM,,A,self; third,
+bench-43-gdpa1,43a,CrossAbSense,GDPa1，5 折层次聚类 + IgG 同型分层交叉验证（与官方推荐口径一致，论文未明说是否为官方切分文件）,A,self,https://arxiv.org/html/2604.09369v1;https://arxiv.org/abs/2604.09369
+bench-45-dart-eval,45a,GENA-LM,DART-Eval 5 任务；版本 bert-large-t2t（336M）；零样本/探针/微调,A,third,https://arxiv.org/html/2412.05430
+bench-45-dart-eval,45a,"Nucleotide Transformer v1/v2 (NT-H/MS/1000G, NT-v2)",DART-Eval 只评了 NT v2-500m-multi-species；NT v1 各版未评,A,third,https://arxiv.org/html/2412.05430
+bench-45-dart-eval,45a,Evo 2,清单内补查：DART-Eval 零样本任务 1/2/5（Evo 2 7B、40B）,A,self,https://www.nature.com/articles/s41586-026-10176-5.pdf
+bench-46-fep,46a,LigUnity,FEP+ / JACS 2015 八靶标基准（论文称 JACS benchmark），zero-shot 与 20/40/60/80% 微调设置,A,self,https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/
+bench-46-fep,46a,PLANET (v1/v2.0),FEP+ 基准八靶标的 ranking power（Spearman R）；仅 v2.0 报分,A,self,https://arxiv.org/abs/2601.07415
+bench-46-fep,46a,DrugCLIP,,A,third,
+bench-46-fep,46b,LigUnity,Merck FEP 基准（Schindler 2020，8 靶）zero-shot 与微调设置,A,self,https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/
+bench-46-fep,46b,PLANET (v1/v2.0),Merck FEP 基准 ranking power（Spearman R）；仅 v2.0 报分,A,self,https://arxiv.org/abs/2601.07415
+bench-47-posebench,47a,RoseTTAFold All-Atom (RFAA),PoseBench 套件四个数据集全部跑过：Astex Diverse、PoseBusters Benchmark、DockGen(-E)、CASP15（主配体 RMSD、PB-Valid）,A,third,https://arxiv.org/html/2405.14108v7;https://github.com/BioinfoMachineLearning/PoseBench;https://arxiv.org/html/2412.10966v3
+bench-47-posebench,47b,RoseTTAFold All-Atom (RFAA),DockGen / DockGen-E 新口袋泛化集，经 PoseBench 运行（posebench rfaa_inference dataset=dockgen）,A,third,https://github.com/BioinfoMachineLearning/PoseBench;https://arxiv.org/html/2402.18396v1
+bench-49-ntv3-bench,49a,"Nucleotide Transformer v1/v2 (NT-H/MS/1000G, NT-v2)",只有 NTv2 500M 上榜（现行修订版：人、拟南芥、玉米、水稻、番茄；初版另含牛、鸡）；NT v1 各版未上榜,A,board,https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark
+bench-49-ntv3-bench,49a,NTv3,清单内补查：现行版 NTv3 700M (tracks)，11 个物种全覆盖；初版 NTv3 8M/100M/650M pre/post,A,board,https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark
+bench-49-ntv3-bench,49a,AlphaGenome,清单内补查：现行版 11 个物种中 10 个有分（人用 fold-1 检查点）,A,board,https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark
+bench-49-ntv3-bench,49a,Evo 2,清单内补查：Evo2 1B，单 seed，仅人、拟南芥、玉米、水稻、番茄,A,board,https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark
+bench-50-motif-scaffolding,50a,RFdiffusion(v1),原始 in silico motif-scaffolding benchmark，共 25 题（每题 100 个设计）,A,self,https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/
+bench-50-motif-scaffolding,50a,Dayhoff,,A,self,
+bench-50-motif-scaffolding,50b,RFdiffusion(v1),Scaffold-Lab：条件生成（24 题，源自 RFdiffusion 题集去 6VW1）与无条件生成两条赛道,A,third,https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290;https://github.com/Immortals-33/Scaffold-Lab
+bench-50-motif-scaffolding,50b,GPDL / TDS / Chroma（条件）；FrameDiff / FrameFlow / Genie / Chroma（无条件）,Scaffold-Lab 同口径复跑的其余方法,A,third,https://github.com/Immortals-33/Scaffold-Lab;https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290
+bench-51-openadmet,51a,Inductive Bio 参赛条目,OpenADMET ExpansionRx 盲测最终榜（FINAL 标签页，对全部盲测集评分，9 个 ADMET 终点宏平均），用户名 pebble,A,board,https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge;https://docs.google.com/document/d/11YF4Izk_XffIvXf1LahnTICKf8rbdv9mcYl42-7yt8A/edit
+bench-51-openadmet,51b,Inductive Bio 参赛条目,OpenADMET PXR 盲测活性赛道最终榜（CURRENT_PHASE=0，对 Analog Set 2 评分），用户名 matcha-croissant,A,board,https://huggingface.co/spaces/openadmet/pxr-challenge;https://docs.google.com/document/d/1OY1OPicY4OD6uFvbqvXGfeLcRJbxTRY6Ds8uXZusBR4/edit
+bench-51-openadmet,51c,Inductive Bio 参赛条目,OpenADMET CYP 抑制盲测，直接抑制（回归）赛道最终榜，4 个同工酶宏平均，750 化合物测试集，用户名 whippoorwill,A,board,https://huggingface.co/spaces/openadmet/cyp-challenge;https://docs.google.com/document/d/e/2PACX-1vSZRK70q__hJXwBIMbhPn84kiJyiGpIG-owxVinMffNdif01wwz3vV-qq9GeNbQmUtDXWS4RdSZSbXq/pub
+bench-51-openadmet,51c,CheMeleon,OpenADMET CYP 盲测中期榜（interim，对全部 750 化合物评分），OpenADMET 官方基线条目 CheMeleon-baseline,A,board,https://huggingface.co/spaces/openadmet/cyp-challenge
+bench-52-biogen-adme,52a,MolGPS (Graphium),Polaris 上 Biogen adme-fang-v1 的溶解度 benchmark（adme-fang-solu-reg-v1，沿用 Fang 2023 原论文的时间/化学空间切分）,A,board,https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1
+bench-52-biogen-adme,52a,KERMT,"Biogen Fang 2023 数据集 6 个 ADMET 终点、3,521 个化合物；作者自建 80-20 聚类切分（Morgan 指纹 PCA 后 K-means 取 5 簇、留一簇作测试），不是 Polaris 官方切分",A,self,https://arxiv.org/html/2510.12719v1;https://arxiv.org/abs/2510.12719
+bench-53-unicorne,53a,BioEmu 1.x,UNICORNE-BENCH-1（829 条质检后系综，TM-align 系指标）,A,board,https://zenodo.org/records/24026394;https://unicornedb.org;https://neurips.cc/virtual/2026/loc/paris/poster/138904
+bench-53-unicorne,53a,ESMFlow,同上,A,board,https://zenodo.org/records/24026394;https://unicornedb.org
+bench-53-unicorne,53a,ESMDiff,同上,A,board,https://zenodo.org/records/24026394;https://unicornedb.org
+bench-53-unicorne,53a,AlphaFlow,同上,A,board,https://zenodo.org/records/24026394;https://unicornedb.org
+bench-53-unicorne,53a,CFrandom,同上,A,board,https://zenodo.org/records/24026394;https://unicornedb.org
+bench-53-unicorne,53a,AFsample2,同上,A,board,https://zenodo.org/records/24026394;https://unicornedb.org
+bench-53-unicorne,53a,SPEACH_AF,同上,A,board,https://zenodo.org/records/24026394;https://unicornedb.org
+bench-54-omol25,54a,UMA,"OMol25 S2EF（Test，2,805,046 条）与 Evaluations 七项任务；OMol25 论文基线 + fairchem 官方 benchmark 脚本（UMA-S-1.1 / UMA-M-1.1 / UMA-S-1.2）",A,board,https://arxiv.org/html/2505.08762v2;https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/speed.py
+bench-54-omol25,54a,MACE-OMOL,OMol25 S2EF 与 Evaluations；OMol25 论文基线（MACE-OMOL-L-0）+ fairchem benchmark 脚本（mace_omol_0 / MACE-MH-1）,A,board,https://arxiv.org/html/2505.08762v2;https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/speed.py
+bench-54-omol25,54a,DPA4,fairchem 官方 OMol benchmark 的力 MAE / 速度对比（DPA4-Nano/Mini/Neo/Air/Plus，权重 DPA4-*-OMol25-100M-v20260820.pt）,A,board,https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/speed.py;https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md
+bench-54-omol25,54a,Orb-OMol,fairchem 官方 OMol benchmark（条目名 OrbMol-v2，orb-models==0.7.0，使用其 compile 选项）,A,board,https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/speed.py;https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md
+bench-55-pdbbind-cleansplit,55a,GEMS,PDBbind-CleanSplit 训练 + CASF-2016 与独立测试集；另有第三方构建的新靶 OOD 切分,A,self; third,https://arxiv.org/html/2512.05386v1;https://www.nature.com/articles/s42256-025-01124-5
+bench-55-pdbbind-cleansplit,55a,HonestAffinity,"LP-PDBBind 三档无泄漏留出集（test_cl1–cl3）+ CASF-2016 + CASF-2016 非训练子集；训练集为 11,513 条 LP-PDBBind 复合物",A,self,https://arxiv.org/abs/2606.03422
+bench-56-protein-engineering-tournament,56a,2023 pilot 七支队伍（Nimbus、Exazyme、Marks Lab、TUM Rostlab、MediumBio、SergiR1996 等）,2023 pilot：预测轮（zero-shot 3 题 + supervised 4 题，Spearman/加权 F1）与生成轮（α-淀粉酶，约 1200 个变体实测）,A,board,https://pmc.ncbi.nlm.nih.gov/articles/PMC12517241/
+bench-57-catpred-db,57a,CatPred,CatPred-DB：随机 80-10-10 的 held-out，以及 ≤99%/80%/60%/40% 同一性的 OOD 子集,A,self,https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/
+bench-57-catpred-db,57a,UniKP,CatPred-DB：40% 同一性 OOD 档；以及 held-out,A,third,https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/;https://ar5iv.labs.arxiv.org/html/2512.00379
+bench-57-catpred-db,57a,EnzyCLIP,CatPred-DB held-out（仅 kcat 与 Km；未报 Ki，未报 OOD）,A,self,https://ar5iv.labs.arxiv.org/html/2512.00379
+bench-58-chembench,58a,前沿 LLM（通用大模型群体）,"ChemBench 全量语料（2,785 题，9 个主题 config）总分，官方 leaderboard v2.0.2",A,board,https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard;https://datasets-server.huggingface.co/rows?dataset=jablonkagroup%2FChemBench-Results&config=default&split=2.0.2
+bench-59-lifescibench,59a,GPT-Rosalind,LifeSciBench 750题全集；单轮作答，允许无限制联网；归一化rubric分+通过率(≥70%),A,self,https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf;https://api.biorxiv.org/details/biorxiv/10.64898/2026.08.13.744657
+bench-59-lifescibench,59a,前沿 LLM,同上，750题全集,A,self; third,https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf
+bench-60-terminal-bench-science,60a,OpenScience,TB-Science 0.1 共70题；OpenScience每题1次尝试（官方榜每题3次）；底座GPT-6 Astra；2题跑后重判,A,self,https://www.openscience.sh/benchmark
+bench-60-terminal-bench-science,60a,前沿 LLM,TB-Science 0.1 共70题×3次；模型+智能体外壳（Claude Code/Codex/Grok Build等）组合,A,board,https://www.terminal-bench-science.ai/announcement;https://www.openscience.sh/benchmark;https://aicost.tools/benchmarks/terminal-bench-science/
+bench-61-biomnibench,61a,Biomni,BiomniBench-DA公开50题，底座DeepSeek V4 Pro，DeepSeek v4-pro与Gemini 3.1 Pro双评分器；Biomni-Eval1 443题/10任务,A,self; third,https://github.com/omicverse/BiomniBench-AI4S;https://www.openscience.sh/benchmark;https://doi.org/10.1126/science.adz4351
+bench-61-biomnibench,61a,OpenScience,BiomniBench-DA公开50题（非全集100题）,A,self; third,https://www.openscience.sh/benchmark;https://github.com/omicverse/BiomniBench-AI4S
+bench-61-biomnibench,61a,前沿 LLM,BiomniBench-DA全集100题×3次；Terminus-2外壳及跨外壳,A,third,https://www.biorxiv.org/content/10.64898/2026.05.12.724604v2.full;https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.12.724604
+bench-62-heurekabench,62a,Biomni,sc-HeurekaBench-Lite（22 OEQ/18 MCQ，统一用Claude-4-Sonnet）；全集50 OEQ/50 MCQ做规划器消融,A,third,https://arxiv.org/html/2601.01678v2
+bench-62-heurekabench,62a,CellVoyager,仅sc-HeurekaBench-Lite,A,third,https://arxiv.org/html/2601.01678v2
+bench-62-heurekabench,62a,BixBench-Agent,仅sc-HeurekaBench-Lite,A,third,https://arxiv.org/html/2601.01678v2
+bench-62-heurekabench,62a,MedGemma/Med-Gemini,MedGemma-27B作为Biomni规划器，全集,A,third,https://arxiv.org/html/2601.01678v2
+bench-62-heurekabench,62a,前沿 LLM,全集；作为Biomni规划器（Claude-4-Sonnet、GPT-4o、GPT-OSS-120B、Qwen3）及裸模型对照,A,third,https://arxiv.org/html/2601.01678v2
+bench-64-scienceagentbench,64a,前沿 LLM,ScienceAgentBench 102题；SAB Self-Debug外壳，单次运行,A,board,https://hal.cs.princeton.edu/scienceagentbench
+bench-65-scireasoner,65a,Intern-S（S1-Pro）,SciReasoner整体分；Biology-Instruction整体分；另有与Biology-Instruction专用模型逐任务对比（表4）,A,self,https://arxiv.org/html/2603.25040
+bench-65-scireasoner,65a,Intern-S（S2-Preview）,397B版；Biology-Instructions 21任务；SciReasoner,A,self,https://arxiv.org/html/2608.13505
+bench-65-scireasoner,65a,SciReasoner,SciReasoner套件逐任务报分（含Biology-Instructions多组学回归任务）,A,self,https://arxiv.org/html/2509.21320
+bench-65-scireasoner,65a,前沿 LLM,SciReasoner/Biology-Instructions整体分,A,third,https://arxiv.org/html/2603.25040;https://arxiv.org/html/2608.13505
+bench-66-massspecgym,66a,DiffMS,MassSpecGym 官方榜 de novo 生成的 bonus 赛道（给定分子式），指标 top-k 准确率 / MCES / Tanimoto,A,board,https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/de_novo_bonus.csv;https://doi.org/10.48550/arXiv.2502.09571
+bench-66-massspecgym,66a,MADGEN,MassSpecGym 官方榜 de novo 生成 bonus 赛道（给定分子式）,A,board,https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/de_novo_bonus.csv;https://doi.org/10.48550/arXiv.2501.01950
+bench-66-massspecgym,66a,MIST,MassSpecGym 官方榜：检索赛道作为原论文基线；de novo bonus 赛道作为 MIST+MSNovelist、MIST+Neuraldecipher 两个组合的编码器,A,board,https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/retrieval.csv;https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/de_novo_bonus.csv
+bench-67-venusx,67a,多个蛋白语言模型基线（ESM2 t30/t33/t36、ESM-1b、ProtBert、ProtT5、Ankh-base、TM-vec、ProstT5、SaProt 35M_AF2/650M_PDB、ProtSSN、ESM-IF1、MIF-ST、GVP-GNN）,VenusX：mixed-family 与 cross-family 两种切分 × 50/70/90% 同一性阈值；残基级 AUPR、片段级 ACC/macro-F1、pairwise AUC,A,self,https://arxiv.org/html/2505.11812v1;https://arxiv.org/abs/2505.11812
+bench-67-venusx,67a,Foldseek,,A,third,
+bench-68-biodesignbench,68a,前沿 LLM,BioDesignBench 76题全集；guided/unguided两种工具呈现；榜单快照2026-04-14,A,board,https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json;https://github.com/RomeroLab/BioDesignBench

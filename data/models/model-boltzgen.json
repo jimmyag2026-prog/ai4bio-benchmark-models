@@ -1,0 +1,673 @@
+{
+ "id": "model-boltzgen",
+ "kind": "model",
+ "short_slug": "boltzgen",
+ "names": {
+  "display": {
+   "zh": "BoltzGen",
+   "en": "BoltzGen"
+  },
+  "full": null,
+  "aliases": [
+   "BoltzGen"
+  ],
+  "ambiguous_aliases": [
+   "Boltz"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "本记录只覆盖 BoltzGen；后继 BoltzProt-1 为闭源、未核实，不并入",
+  "en": "Record covers BoltzGen only; the closed successor BoltzProt-1 is unverified and not merged in"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "generation",
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "开源通用 binder 设计模型，在共折叠架构上按靶点与约束生成蛋白、肽与纳米抗体",
+  "en": "Open general-purpose binder design model built on a co-folding architecture"
+ },
+ "org": {
+  "names": [
+   "MIT Jameel Clinic",
+   "Boltz PBC"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "MIT 学术研究中心与其衍生的公益公司 Boltz 联合开发",
+  "en": "Jointly developed by an MIT academic centre and the public benefit company Boltz that grew out of it"
+ },
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "设计（共折叠生成：蛋白 / 肽 / 纳米抗体）",
+  "en": "Design (co-folding generation: protein / peptide / nanobody)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重均在 GitHub 公开；本轮未取到许可证文本，故两项条款留空",
+   "en": "Code and weights both public on GitHub; licence text not retrieved this round, so both terms are left empty"
+  }
+ },
+ "first_release": {
+  "date": "2025-10-26",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "代码与权重首次公开（仓库首次提交，另有两家技术媒体同期报道）",
+   "en": "First public code and weights (first repository commit, corroborated by two technology outlets)"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/HannesStark/boltzgen",
+  "verification": "partial",
+  "note": {
+   "zh": "站上原写 2025-11；手稿托管于发布页与仓库，bioRxiv 条目 2025-11-24 为后续",
+   "en": "The site said 2025-11; the manuscript sits on the release page and repository, the bioRxiv entry (2025-11-24) is later"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-10-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库首次提交，开源发布",
+    "en": "First repository commit, open-source release"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/HannesStark/boltzgen",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-11-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv v1（10.1101/2025.11.20.689494），未期刊发表",
+    "en": "bioRxiv v1 (10.1101/2025.11.20.689494), not journal-published"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697729/",
+   "verification": "partial",
+   "note": {
+    "zh": "订正站上「无 bioRxiv 条目」的说法",
+    "en": "Corrects the site's claim that no bioRxiv entry exists"
+   }
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-10-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 公开代码",
+    "en": "Code public on GitHub"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/HannesStark/boltzgen",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2025-10-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "权重随代码开放",
+    "en": "Weights released with the code"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/HannesStark/boltzgen",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-10-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "研究机构发布页",
+    "en": "Research-institute release page"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://jclinic.mit.edu/boltzgen/",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-05-01",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub release v0.3.2",
+   "en": "GitHub release v0.3.2"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/HannesStark/boltzgen/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "v0.3.2 修 binding_types；此前 v0.3.1（2026-03-06）加逐残基约束与 ipSAE，v0.3.0（2026-02-10）加对称反向折叠与共价键；提交延续至 2026-11-01",
+   "en": "v0.3.2 fixes binding_types; v0.3.1 (2026-03-06) added per-residue constraints and ipSAE, v0.3.0 (2026-02-10) symmetric inverse folding and covalent bonds; commits continue to 2026-11-01"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有版本发布与持续提交",
+  "en": "Version releases and ongoing commits within 12 months"
+ },
+ "what_it_does": {
+  "zh": "把结构预测与设计放进同一生成框架，对蛋白、肽、小分子等靶点条件生成 binder，并接受设计规格约束。与 [[m:model-boltz-2|Boltz-2]] 同源但不是结构预测模型；相对 [[m:model-bindcraft|BindCraft]] 的反传优化路线，它是训练出来的生成模型，相对闭源的 [[m:model-latent-x2|Latent-X/X2]]、[[m:model-chai-2|Chai-2]] 则权重开放、可复现。",
+  "en": "Puts structure prediction and design in one generative framework, generating binders conditioned on protein, peptide or small-molecule targets under design constraints. Shares lineage with [[m:model-boltz-2|Boltz-2]] but is not a structure predictor; unlike the backpropagation route of [[m:model-bindcraft|BindCraft]] it is a trained generative model, and unlike the closed [[m:model-latent-x2|Latent-X/X2]] and [[m:model-chai-2|Chai-2]] its weights are open and reproducible."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB、AFDB 等公开结构库（Boltz 家族口径）",
+    "en": "PDB, AFDB and similar public structure data (Boltz family)"
+   },
+   "source_url": "https://github.com/HannesStark/boltzgen"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "本模型无；Boltz 与 Pfizer 的后续合作使用其历史数据，不在此模型范围",
+    "en": "None for this model; a later collaboration with Pfizer uses Pfizer's historical data, outside this model"
+   },
+   "source_url": "https://jclinic.mit.edu/boltzgen/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "设计经湿实验检测，由 CRO 执行、第二家供应商做正交确认",
+    "en": "Designs assayed in the wet lab, run by a CRO with orthogonal confirmation by a second vendor"
+   },
+   "source_url": "https://hannes-stark.com/assets/boltzgen.pdf"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "新「难」靶点，纳米抗体臂",
+    "en": "Novel hard targets, nanobody arm"
+   },
+   "targets": 10,
+   "designs_tested": 15,
+   "hits": 6,
+   "denominator_basis": {
+    "zh": "10 个 PDB 中无结合态结构的新靶点（与任何已见结合态蛋白同一性 1%–27.9%）；每靶点设计 60,000 条纳米抗体，取每模态排名前 15 送测",
+    "en": "Ten novel targets with no bound structure in the PDB (1%-27.9% identity to any protein seen bound); 60,000 nanobodies designed per target, top 15 per modality assayed"
+   },
+   "success_rate": "6/10",
+   "affinity_best": null,
+   "version": "manuscript (paper v2 lineage)",
+   "source_type": "self",
+   "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+   "date": {
+    "date": "2025-11-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "手稿版本（与 bioRxiv v1 同期）",
+     "en": "Manuscript version (same period as bioRxiv v1)"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "CRO 执行，第二家供应商正交确认，不是独立评测",
+    "en": "CRO-executed with orthogonal confirmation by a second vendor; not an independent evaluation"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "分母按手稿（10），不按发布页（9）",
+    "en": "Denominator follows the manuscript (10), not the release page (9)"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "新「难」靶点，miniprotein 臂",
+    "en": "Novel hard targets, miniprotein arm"
+   },
+   "targets": 10,
+   "designs_tested": 15,
+   "hits": 5,
+   "denominator_basis": {
+    "zh": "同一批 10 个靶点；每靶点设计 60,000 条 miniprotein，取前 15 送测",
+    "en": "Same ten targets; 60,000 miniproteins designed per target, top 15 assayed"
+   },
+   "success_rate": "5/10",
+   "affinity_best": null,
+   "version": "manuscript (paper v2 lineage)",
+   "source_type": "self",
+   "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+   "date": {
+    "date": "2025-11-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "手稿版本",
+     "en": "Manuscript version"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "CRO 执行，第二家供应商正交确认",
+    "en": "CRO-executed with orthogonal confirmation by a second vendor"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "站上曾写第二个 6/9，无出处，已删",
+    "en": "A second 6/9 figure once published had no source and is removed"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "发布页自报（纳米抗体）",
+    "en": "Developer release page figure (nanobody)"
+   },
+   "targets": 9,
+   "designs_tested": null,
+   "hits": 6,
+   "denominator_basis": {
+    "zh": "发布页写 9 个新靶点",
+    "en": "Release page states nine novel targets"
+   },
+   "success_rate": "6/9",
+   "affinity_best": null,
+   "version": "developer release page",
+   "source_type": "self",
+   "source_url": "https://jclinic.mit.edu/boltzgen/",
+   "date": {
+    "date": "2025-10-26",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "发布页上线",
+     "en": "Release page published"
+    },
+    "event_kind": "product-update",
+    "timestamp_utc": null,
+    "source_url": "https://jclinic.mit.edu/boltzgen/",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "开发方自述",
+    "en": "Developer's own account"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "只作该版本自己的数字保留，与手稿分母（10）冲突，不得合并",
+    "en": "Kept only as that version's own figure; it disagrees with the manuscript denominator (10) and must never be merged with it"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "已知「易」靶点集（取自另一模型的 5 靶点）",
+    "en": "Known easy targets (five-target set from another model)"
+   },
+   "targets": 5,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "5 个「易」靶点，每个在至少一个结合态 PDB 结构中同一性 100%",
+    "en": "Five easy targets, each present at 100% identity in at least one bound PDB structure"
+   },
+   "success_rate": "纳米抗体 4/5（3 个确认 1:1 结合）；miniprotein 3/5 | nanobody 4/5 (1:1 binders confirmed for 3); miniprotein 3/5",
+   "affinity_best": null,
+   "version": "manuscript",
+   "source_type": "self",
+   "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+   "date": {
+    "date": "2025-11-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "手稿版本",
+     "en": "Manuscript version"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+    "verification": "partial",
+    "note": null
+   },
+   "verification": "verified",
+   "executor": {
+    "zh": "CRO 执行",
+    "en": "CRO-executed"
+   },
+   "unverified_marker": null,
+   "note": {
+    "zh": "站上的 4/5 只对纳米抗体成立",
+    "en": "The site's 4/5 holds for nanobodies only"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "合作设计战役（小分子 / 肽 / 酶 / 无序区）",
+    "en": "Partner design campaigns (small molecule / peptide / enzyme / disordered region)"
+   },
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "摘要称 8 个设计战役、跨多个靶点，有功能与亲和力读出；手稿未把全部靶点写成外部实验室工作",
+    "en": "The abstract cites eight design campaigns with functional and affinity readouts across several targets; the manuscript does not describe all of them as external partner-lab work"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "manuscript",
+   "source_type": "self",
+   "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+   "date": {
+    "date": "2025-11-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "手稿版本",
+     "en": "Manuscript version"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+    "verification": "unverified",
+    "note": null
+   },
+   "verification": "unverified",
+   "executor": {
+    "zh": "合作实验室，归属未经核实",
+    "en": "Partner laboratories, attribution unverified"
+   },
+   "unverified_marker": {
+    "zh": "未核实",
+    "en": "unverified"
+   },
+   "note": {
+    "zh": "不给数字：站上「26 个外部实验室」的表述无出处支撑",
+    "en": "No figures given: the published 'external labs' framing is unsupported"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "新靶点湿实验自建评测",
+    "en": "Own novel-target wet-lab evaluation"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "10 个新靶点、两种模态、每模态前 15 条送测，组成开发方自己的评测集",
+    "en": "Ten novel targets, two modalities, top 15 designs per modality assayed as the developers' own evaluation set"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "已知靶点对照检查",
+    "en": "Known-target check"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "沿用另一模型公开的 5 个易靶点作为对照",
+    "en": "Reuses another model's five published easy targets as a control"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "合作实验室战役",
+    "en": "Partner laboratory campaigns"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "多个战役的功能与亲和力读出，规模与执行方归属未核实",
+    "en": "Functional and affinity readouts across campaigns; scale and executor attribution unverified"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "与折叠模型持平的说法",
+    "en": "Parity with folding models"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "发布页称与同期折叠模型持平，页面无指标",
+    "en": "The release page claims parity with contemporary folding models and gives no metrics"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：一个开源模型即可对多类靶点设计蛋白、纳米抗体与肽 binder，并在无已知结合体的新靶点上拿到纳米摩尔级结合体。",
+  "en": "Developers report: one open model designs protein, nanobody and peptide binders across target types and reaches nanomolar binders on novel targets without known binders."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "湿实验由 CRO 与合作实验室执行、结果由开发方汇总，未检出独立复现或第三方评测",
+  "en": "Wet-lab work was CRO- and partner-executed but compiled by the developers; no independent replication or third-party evaluation found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "模型出自 MIT 的 Abdul Latif Jameel Clinic for Machine Learning in Health（2018 年由 MIT 与 Community Jameel 设立）与 Boltz 团队。Boltz PBC 是商业化开源 Boltz 模型的公益公司，2026-01-08 公开成立，定位开源研究模型加闭源企业模型，不自研治疗药；总部有伦敦与马萨诸塞州 Cambridge 两种说法。",
+   "en": "The model comes from MIT's Abdul Latif Jameel Clinic for Machine Learning in Health (set up in 2018 by MIT and Community Jameel) and the Boltz team. Boltz PBC, a public benefit corporation commercialising the open Boltz models, launched on 2026-01-08; it pairs open research models with closed enterprise models and develops no therapeutics. Sources give its base as London or Cambridge, Massachusetts."
+  },
+  "funding": {
+   "zh": "Boltz 2026-11-18 公布 1.1 亿美元 A 轮，Bessemer Venture Partners 领投，估值未披露；此前 2026-01-08 种子轮 2,800 万美元（Zetta、Amplify、a16z 等），两轮均为风投。1.25 亿美元估值仅见单一二手来源，不采用。",
+   "en": "Boltz announced a US$110M Series A led by Bessemer Venture Partners on 2026-11-18, valuation undisclosed, after a US$28M seed on 2026-01-08 from Zetta, Amplify, a16z and others; both are venture rounds. A US$125M valuation appears in only one second-hand source and is not adopted."
+  },
+  "products_partnerships": {
+   "zh": "2026-01-08 与 Pfizer 达成战略合作，其后与 Takeda（2026-06-18）、GSK（2026-07-02）、Bristol Myers Squibb（2026-10-21）就部署 Boltz 模型合作，另与 dsm-firmenich 做配料发现，金额均未披露。闭源后继 BoltzProt-1（2026-06-16）的命中率提升口径不一，未核实。",
+   "en": "Boltz signed a strategic collaboration with Pfizer on 2026-01-08, then deals to deploy its models with Takeda (2026-06-18), GSK (2026-07-02) and Bristol Myers Squibb (2026-10-21), plus ingredient discovery with dsm-firmenich; terms undisclosed. Claims for the closed successor BoltzProt-1 (2026-06-16) differ between sources and are unverified."
+  },
+  "related_models": [
+   "model-boltz-1-1x",
+   "model-boltz-2",
+   "model-bindcraft",
+   "model-latent-x2",
+   "model-chai-2"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "同一个战役有两套分母：发布页 9 靶点、手稿 10 靶点，必须按版本分别读，不能合并成「6/9 两模态」。",
+   "en": "The same campaign has two denominators (release page nine targets, manuscript ten); read them by version and never merge them into \"6/9 in both modalities\"."
+  },
+  {
+   "zh": "命中率是靶点级的，不是逐设计命中率：每靶点生成 60,000 条、只送测前 15 条。",
+   "en": "Rates are per target, not per design: 60,000 designs per target, only the top 15 assayed."
+  },
+  {
+   "zh": "湿实验由 CRO 与合作实验室执行、开发方汇总，不能当独立复现；「26 个外部实验室」无出处。",
+   "en": "Wet-lab work was CRO- and partner-executed and developer-compiled, so it is not independent replication; the \"26 external labs\" framing has no source."
+  },
+  {
+   "zh": "没有任何站内 benchmark 条目，可比性只能靠湿实验与 [[m:model-chai-2|Chai-2]] 的同一批易靶点。",
+   "en": "No site benchmark entry exists, so comparability rests on the wet lab and on the same easy-target set used by [[m:model-chai-2|Chai-2]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "零配对：手稿未报告任何站内公开 benchmark。",
+   "en": "Zero pairings: the manuscript reports no site benchmark."
+  },
+  {
+   "zh": "发布页与手稿的靶点数、命中数不一致，按版本分列。",
+   "en": "Release page and manuscript disagree on target and hit counts; listed per version."
+  },
+  {
+   "zh": "合作战役的靶点数与成功率不给数字（未核实）。",
+   "en": "Partner campaign target counts and success rates are not given as numbers (unverified)."
+  },
+  {
+   "zh": "后继模型 BoltzProt-1 闭源，提升幅度两套说法冲突。",
+   "en": "The successor BoltzProt-1 is closed and its claimed gain is reported two conflicting ways."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://hannes-stark.com/assets/boltzgen.pdf",
+   "title": {
+    "zh": "BoltzGen 手稿 PDF",
+    "en": "BoltzGen manuscript PDF"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697729/",
+   "title": {
+    "zh": "BoltzGen 预印本记录",
+    "en": "BoltzGen preprint record"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://jclinic.mit.edu/boltzgen/",
+   "title": {
+    "zh": "研究机构发布页",
+    "en": "Research-institute release page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/HannesStark/boltzgen/releases",
+   "title": {
+    "zh": "GitHub releases",
+    "en": "GitHub releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://www.tamarind.bio/blog/boltzmol-1-boltzprot-1-and-the-boltz-api-are-live-on-tamarind-on-day-0",
+   "title": {
+    "zh": "第三方平台转载的 BoltzProt-1 说明（二手）",
+    "en": "BoltzProt-1 note reposted by a third-party platform (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": "两种模态均 6/9",
+   "now": "手稿：纳米抗体 6/10、miniprotein 5/10；发布页另记 6/9（纳米抗体），按版本分列",
+   "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": "易靶点 4/5",
+   "now": "纳米抗体 4/5、miniprotein 3/5",
+   "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": "26 个靶点由 26 个外部实验室验证",
+   "now": "不给数字：手稿无「外部实验室」表述，CRO 执行",
+   "source_url": "https://hannes-stark.com/assets/boltzgen.pdf",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "release_milestones.paper_v1",
+   "was": "无 bioRxiv 条目",
+   "now": "bioRxiv v1 存在（2025-11-24），未期刊发表",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697729/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "first_release",
+   "was": "2025-11",
+   "now": "2025-10-26（代码与权重公开）",
+   "source_url": "https://github.com/HannesStark/boltzgen",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 3 处错误或过时",
+    "en": "3 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://boltz.com/series-a",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "wetlab_validation[4]",
+  "background.funding",
+  "background.products_partnerships",
+  "first_release",
+  "open_status.code_license",
+  "open_status.weights_license"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-boltzgen/",
+  "en": "/bio/benchmark/models/boltzgen/"
+ },
+ "names_full_null_reason": {
+  "zh": "无展开全名，发布页只用 BoltzGen",
+  "en": "No expanded name; the release page uses BoltzGen only"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {}
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

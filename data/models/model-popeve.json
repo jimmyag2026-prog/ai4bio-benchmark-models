@@ -1,0 +1,390 @@
+{
+ "id": "model-popeve",
+ "kind": "model",
+ "short_slug": "popeve",
+ "names": {
+  "display": {
+   "zh": "popEVE",
+   "en": "popEVE"
+  },
+  "full": null,
+  "aliases": [
+   "popEVE"
+  ],
+  "ambiguous_aliases": [
+   "EVE"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "前作 EVE 无独立实体记录，不建家族条目",
+  "en": "The predecessor EVE has no entity record, so no family entry"
+ },
+ "domain": "genomics-rna",
+ "domains_secondary": [
+  "protein"
+ ],
+ "one_liner": {
+  "zh": "蛋白组范围错义变异致病性模型，分数跨基因可比，用于罕见病诊断排序",
+  "en": "Proteome-wide missense pathogenicity model with scores comparable across genes"
+ },
+ "org": {
+  "names": [
+   "Harvard Medical School (Blavatnik Institute)",
+   "Centre for Genomic Regulation (CRG)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "ES"
+ ],
+ "model_class": {
+  "zh": "错义变异致病性预测（进化 + 人群约束）",
+  "en": "Missense pathogenicity prediction (evolution + population constraint)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": "GPL-3.0 (LICENSE file; GitHub and Zenodo v1.0.0 record); README text says MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "仓库无权重文件，预测分数经在线门户批量下载；代码 LICENSE 为 GPL-3.0，README 却写 MIT",
+   "en": "No weight files are published and predicted scores are downloadable from the online portal; the code LICENSE is GPL-3.0 although the README says MIT"
+  }
+ },
+ "first_release": {
+  "date": "2023-11-28",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "medRxiv v1（10.1101/2023.11.27.23299062）",
+   "en": "medRxiv v1 (10.1101/2023.11.27.23299062)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://www.medrxiv.org/content/10.1101/2023.11.27.23299062",
+  "verification": "verified",
+  "note": {
+   "zh": "站上只写「预印本 2023」；v1 原题与 v2（2025-03 改题）不同",
+   "en": "The site said only \"preprint 2023\"; v1 carried a different title from the retitled v2 (2025-03)"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2023-11-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "medRxiv v1",
+    "en": "medRxiv v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://www.medrxiv.org/content/10.1101/2023.11.27.23299062",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2023-11-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "medRxiv v1",
+    "en": "medRxiv v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://www.medrxiv.org/content/10.1101/2023.11.27.23299062",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-11-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "期刊上线（收稿 2025-02-26、接受 2025-10-08）",
+    "en": "Journal online (received 2025-02-26, accepted 2025-10-08)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41588-025-02400-1",
+   "verification": "partial",
+   "note": {
+    "zh": "上线日取自机构新闻稿，不是文章页头",
+    "en": "The online date comes from an institutional press release, not the article header"
+   }
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-11-24",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "期刊正式发表",
+   "en": "Journal publication"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s41588-025-02400-1",
+  "verification": "partial",
+  "description": {
+   "zh": "期刊发表（DOI 10.1038/s41588-025-02400-1）；medRxiv v2 于 2025-03 改题；代码仓库最后提交 2024-07-01",
+   "en": "Journal publication (DOI 10.1038/s41588-025-02400-1); medRxiv v2 retitled 2025-03; last code commit 2024-07-01"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有期刊发表；代码自 2024-07 无提交",
+  "en": "Journal publication within 12 months; no code commits since 2024-07"
+ },
+ "what_it_does": {
+  "zh": "在进化变分模型之上加蛋白语言模型与人群约束（公共人群频率库与一项大型队列），用高斯过程把分数校准到蛋白组范围，使不同基因的变异能放在同一标尺上排序，适配「单个患者基因组里哪个变异最可能致病」的场景。与 [[m:model-alphamissense|AlphaMissense]] 同为错义预测，区别是本模型强调跨基因校准与罕见病诊断队列，后者提供全蛋白组预计算目录。",
+  "en": "Adds a protein language model and population constraint (a public allele-frequency resource and a large cohort) on top of an evolutionary variational model, then calibrates scores proteome-wide with a Gaussian process so variants in different genes sit on one scale - built for ranking which variant in a patient genome is most likely causal. Like [[m:model-alphamissense|AlphaMissense]] it predicts missense effects, but it emphasises cross-gene calibration and rare-disease cohorts rather than a precomputed proteome-wide catalogue."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "进化序列 MSA、公共人群频率库、一项大型人群队列的约束，以及公开 DMS 数据",
+    "en": "Evolutionary MSAs, a public allele-frequency resource, constraint from a large population cohort, and public DMS data"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "无自做湿实验；新候选基因的确认来自外部独立研究",
+    "en": "No own wet lab; new candidate genes were confirmed by external studies"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-11-clinvar",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "专家整理的 2019 与 2020 子集（每基因至少 5 良性 + 5 致病），指标 AUC；逐模型值只在扩展数据图",
+    "en": "Expert-curated 2019 and 2020 subsets (at least five benign and five pathogenic per gene), metric AUC; per-model values appear only in extended data figures"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "严重发育障碍家系队列",
+    "en": "Severe developmental disorder cohort"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "逾 31,000 个家系；自报多数案例中致病变异排首位，识别数百个基因与上百个新候选基因，媒体转述称部分关联已被独立确认",
+    "en": "More than 31,000 families; the developers report the causal variant ranked first in most cases, hundreds of genes and over a hundred new candidates, with some associations reported as independently confirmed in press coverage"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "跨基因可比性自评",
+    "en": "Cross-gene comparability assessment"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "论文自评该公开留出协议分辨力不足、区分不开头部模型，并以两个年份间排名变动为证",
+    "en": "The paper argues the public held-out protocol lacks resolution between leading models, citing rank changes between the two years"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：把分数校准到蛋白组范围后，不同基因的变异可直接排序，在大规模发育障碍队列中多数案例把致病变异排在首位。",
+  "en": "Developers report: once scores are calibrated proteome-wide, variants in different genes can be ranked directly, putting the causal variant first in most cases of a large developmental-disorder cohort."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方在站内 benchmark 上的独立评测；新候选基因的外部确认属基因关联而非模型评测",
+  "en": "No third-party evaluation on a site benchmark was found; external confirmation of candidate genes concerns gene associations, not model evaluation"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "学术项目：哈佛医学院系统生物学系团队（兼署 Broad Institute 与哈佛 Kempner Institute）与巴塞罗那基因组调控中心（CRG，兼署 Barcelona Collaboratorium 与庞培法布拉大学）合作，方向为进化序列模型与变异效应预测。非公司项目。",
+   "en": "An academic project: a team in the Department of Systems Biology at Harvard Medical School (also affiliated with the Broad Institute and Harvard's Kempner Institute) working with the Centre for Genomic Regulation in Barcelona (also listing the Barcelona Collaboratorium and Pompeu Fabra University) on evolutionary sequence models and variant-effect prediction. Not a company project."
+  },
+  "funding": {
+   "zh": "据论文致谢，资助来自陈-扎克伯格倡议（CZI）神经退行性疾病挑战网络、美国 NIH 转化研究奖（R01 CA260415）与 NSF 研究生奖学金、西班牙科学与创新部，以及加泰罗尼亚政府 CERCA 计划。",
+   "en": "Per the paper's acknowledgements, funding came from the Chan Zuckerberg Initiative's Neurodegeneration Challenge Network, an NIH Transformational Research Award (R01 CA260415) and an NSF Graduate Research Fellowship, Spain's Ministry of Science and Innovation, and the Generalitat de Catalunya's CERCA programme."
+  },
+  "products_partnerships": {
+   "zh": "前作为同组的进化变分模型 EVE；分数正接入 ProtVar 与 UniProt，并与波士顿儿童医院、费城儿童医院的罕见病团队及 Genomics England（与 Wellcome Sanger Institute 合作）协作；临床部署仍需安全性与准确性验证。",
+   "en": "Builds on the group's earlier evolutionary variational model EVE; scores are being integrated into ProtVar and UniProt, with collaborations involving rare-disease teams at Boston Children's Hospital and the Children's Hospital of Philadelphia and Genomics England in partnership with the Wellcome Sanger Institute. Clinical deployment still needs safety and accuracy validation."
+  },
+  "related_models": [
+   "model-alphamissense"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "[[b:bench-11-clinvar|ClinVar]] 协议上只有「相当」的定性结论、正文无 AUC 数字，不能据此说胜过 [[m:model-alphamissense|AlphaMissense]]。",
+   "en": "On the [[b:bench-11-clinvar|ClinVar]] protocol only a qualitative \"comparable\" claim appears and the text gives no AUC, so it cannot be read as beating [[m:model-alphamissense|AlphaMissense]]."
+  },
+  {
+   "zh": "变异标签与预测器之间可能互相污染，该协议的数字要结合基因级评估看。",
+   "en": "Variant labels and predictors can contaminate each other, so the protocol's numbers need gene-level assessment alongside."
+  },
+  {
+   "zh": "队列结果更接近真实使用场景，但基因数与命中口径有多个版本，引用必须写明分母。",
+   "en": "The cohort results are closer to real use, but gene counts and hit definitions appear in several framings, so always state the denominator."
+  },
+  {
+   "zh": "[[b:bench-13-cagi|CAGI]] 在全文中未出现，旧候选配对不成立。",
+   "en": "[[b:bench-13-cagi|CAGI]] does not appear in the full text, so the old candidate pairing does not hold."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "逐模型 AUC 只在扩展数据图，正文未列。",
+   "en": "Per-model AUC values sit only in extended data figures, not the main text."
+  },
+  {
+   "zh": "队列基因数有两个口径，媒体口径与论文口径不同。",
+   "en": "The cohort gene count has two framings and press coverage differs from the paper."
+  },
+  {
+   "zh": "期刊上线日取自机构新闻稿，非文章页头，标部分核实。",
+   "en": "The journal online date comes from a press release, not the article header; partly verified."
+  },
+  {
+   "zh": "代码自 2024-07 无提交，临床部署尚需验证。",
+   "en": "No code commits since 2024-07, and clinical deployment still needs validation."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/s41588-025-02400-1",
+   "title": {
+    "zh": "期刊论文 2025",
+    "en": "Journal paper 2025"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/",
+   "title": {
+    "zh": "期刊全文（公开库）",
+    "en": "Journal full text (public archive)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://www.medrxiv.org/content/10.1101/2023.11.27.23299062",
+   "title": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/debbiemarkslab/popEVE",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://hms.harvard.edu/news/new-artificial-intelligence-model-could-speed-rare-disease-diagnosis",
+   "title": {
+    "zh": "机构新闻稿",
+    "en": "Institutional press release"
+   },
+   "kind": "press",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "预印本 2023（无日期）",
+   "now": "2023-11-28（medRxiv v1）",
+   "source_url": "https://www.medrxiv.org/content/10.1101/2023.11.27.23299062",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": "候选配对 [[b:bench-13-cagi|CAGI]]",
+   "now": "非配对：全文未出现该 benchmark",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "权重是否单独发布写为不明，备注未提许可文件与说明文字不一致",
+    "en": "Whether weights are released separately was listed as unclear, and the note did not mention the licence file and README disagreeing"
+   },
+   "now": {
+    "zh": "未见独立权重文件，预测分数经门户批量下载；LICENSE 为 GPL-3.0 而 README 称 MIT",
+    "en": "No standalone weight files exist, predicted scores are downloadable from the portal, and the LICENSE file is GPL-3.0 while the README says MIT"
+   },
+   "source_url": "https://github.com/debbiemarkslab/popEVE",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "release_milestones.journal_online",
+  "open_status.weights"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-popeve/",
+  "en": "/bio/benchmark/models/popeve/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文未给展开全名",
+  "en": "The paper gives no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

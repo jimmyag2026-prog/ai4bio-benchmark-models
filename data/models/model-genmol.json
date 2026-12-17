@@ -1,0 +1,367 @@
+{
+ "id": "model-genmol",
+ "kind": "model",
+ "short_slug": "genmol",
+ "names": {
+  "display": {
+   "zh": "GenMol",
+   "en": "GenMol"
+  },
+  "full": null,
+  "aliases": [
+   "GenMol",
+   "NV-GenMol",
+   "NV-GenMol-89M-v2",
+   "GenMol NIM"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "v1 与 v2 为同一记录内的版本轴",
+  "en": "v1 and v2 are version axes within one record"
+ },
+ "domain": "generation",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "NVIDIA 的掩码离散扩散分子生成器，一个模型覆盖多类生成任务",
+  "en": "NVIDIA's masked discrete-diffusion molecule generator covering several generation tasks in one model"
+ },
+ "org": {
+  "names": [
+   "NVIDIA"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "分子生成（离散扩散）",
+  "en": "Molecule generation (discrete diffusion)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "NVIDIA Open Model License",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0，权重为 NVIDIA 开放模型许可；NIM 微服务适用 NVIDIA 软件许可",
+   "en": "Code Apache-2.0 and weights under the NVIDIA Open Model License; the NIM microservice uses the NVIDIA software licence"
+  }
+ },
+ "first_release": {
+  "date": "2025-01-10",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 预印本 v1 提交",
+   "en": "arXiv preprint v1 submitted"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2501.06158",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-01-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1",
+    "en": "arXiv preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2501.06158",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-01-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1（v3 为 2025-07-22）",
+    "en": "arXiv preprint v1 (v3 on 2025-07-22)"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2501.06158",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": {
+   "date": "2025-01",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "NGC 上 v1 权重（只有月级证据）",
+    "en": "v1 weights on NGC (month-level evidence only)"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://catalog.ngc.nvidia.com/orgs/nvidia/clara/resources/genmol_v1",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-04-24",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GenMol NIM 2.0.0 版本说明",
+   "en": "GenMol NIM 2.0.0 release notes"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://docs.nvidia.com/nim/bionemo/genmol/2.0.0/release-notes.html",
+  "verification": "partial",
+  "description": {
+   "zh": "NIM 2.0.0 升级到 NV-GenMol-89M-v2 检查点；此后 GitHub 只有维护提交",
+   "en": "NIM 2.0.0 moves to the NV-GenMol-89M-v2 checkpoint; GitHub has had only maintenance commits since"
+  },
+  "note": {
+   "zh": "版本说明写 2026-04-24，NGC 容器页写 2026-05-07，两处不一致；v2 权重在此之前已在仓库出现",
+   "en": "Release notes say 2026-04-24 and the NGC container listing 2026-05-07; v2 weights had appeared in the repository earlier"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-04 官方推理服务 2.0.0 换用 v2 检查点；v2 权重本身 2025-10 已公开，GitHub 2026 年只有文档修改",
+  "en": "The official inference service 2.0.0 (2026-04) switched to the v2 checkpoint; the v2 weights were already public in 2025-10, and GitHub has had only documentation edits in 2026"
+ },
+ "what_it_does": {
+  "zh": "把分子写成 SAFE 片段序列，用掩码离散扩散并行生成，配合片段重掩码探索化学空间；一个预训练模型通过提示切换 de novo 生成、片段约束生成和先导优化。与 [[m:model-reinvent-4|REINVENT 4]] 这类强化学习框架不同，任务切换不需重训；属 NVIDIA BioNeMo / Clara 产品线。",
+  "en": "Writes molecules as SAFE fragment sequences and generates them in parallel by masked discrete diffusion, with fragment remasking to explore chemical space; one pretrained model switches by prompting between de novo, fragment-constrained generation and lead optimisation. Unlike reinforcement-learning frameworks such as [[m:model-reinvent-4|REINVENT 4]] it needs no retraining per task; it belongs to the NVIDIA BioNeMo / Clara line."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "SAFE 数据集，来自 ZINC 与 UniChem，约 9.46 亿个分子",
+    "en": "The SAFE dataset from ZINC and UniChem, about 946 million molecules"
+   },
+   "source_url": "https://arxiv.org/abs/2501.06158"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2501.06158"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2501.06158"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-19-pmo",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2501.06158",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "按 PMO 原协议在 23 个任务上自报，3 次运行均值；基线数字取自各自论文而非同环境重跑；仓库称 v2 低于 v1",
+    "en": "Self-reported on the 23 PMO tasks under the original protocol, mean of 3 runs; baseline numbers are copied from other papers rather than rerun; the repository says v2 scores below v1"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "de novo 与片段约束生成",
+    "en": "De novo and fragment-constrained generation"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "报告有效率、唯一性与质量指标，作者自报；这类指标多数模型接近饱和",
+    "en": "Validity, uniqueness and quality metrics, author-reported; most models are near saturation on these"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "先导优化任务",
+    "en": "Lead optimisation tasks"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "在 30 个先导优化任务上自报成功情况，作者自报",
+    "en": "Success on 30 lead-optimisation tasks, author-reported"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：一个离散扩散模型统一多类分子生成任务，在 PMO 上领先此前方法，并开放权重。",
+  "en": "Developers report: one discrete-diffusion model unifies several molecule-generation tasks, leads prior methods on PMO and ships open weights."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方在同一环境下的重跑或湿实验验证",
+  "en": "No third-party rerun in a shared environment or wet-lab validation was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "NVIDIA 1993 年成立，总部加州 Santa Clara，纳斯达克上市（NVDA），GPU 与加速计算公司；Clara 与 BioNeMo 是其面向生物与药物发现的开放模型与工具平台，GenMol 属 BioNeMo 体系。",
+   "en": "NVIDIA, founded in 1993 and based in Santa Clara, California, is a Nasdaq-listed (NVDA) GPU and accelerated-computing company; Clara and BioNeMo are its open model and tool platforms for biology and drug discovery, and GenMol belongs to BioNeMo."
+  },
+  "funding": {
+   "zh": "上市公司，药物发现工作由内部医疗健康团队承担；NVIDIA 另投资药物发现公司，如 2023-10 参投 Iambic Therapeutics 的 1 亿美元 B 轮，其风投部门 NVentures 于 2024-10 与 Bedford Ridge Capital 共同领投 Terray Therapeutics 的 1.2 亿美元 B 轮。",
+   "en": "A listed company whose drug-discovery work sits in its internal healthcare team. NVIDIA also invests in drug-discovery companies: it joined Iambic Therapeutics' $100M Series B in October 2023, and its venture arm NVentures co-led Terray Therapeutics' $120M Series B with Bedford Ridge Capital in October 2024."
+  },
+  "products_partnerships": {
+   "zh": "GenMol 以 NIM 微服务形式在 build.nvidia.com 与 NGC 提供；同属 BioNeMo 体系的还有 Merck & Co. 与 NVIDIA 合作开发的 KERMT（Kinetic GROVER Multi-Task）。",
+   "en": "GenMol is offered as a NIM microservice on build.nvidia.com and NGC; the BioNeMo line also includes KERMT (Kinetic GROVER Multi-Task), developed by Merck & Co. in collaboration with NVIDIA."
+  },
+  "related_models": [
+   "model-reinvent-4",
+   "model-saturn",
+   "model-kermt"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "PMO 成绩是作者自报，基线数字抄自其他论文，领先幅度要打折扣。",
+   "en": "The PMO result is author-reported with baselines copied from other papers, so the margin should be discounted."
+  },
+  {
+   "zh": "v2 在 PMO 上低于 v1，引用时要写明版本。",
+   "en": "v2 scores below v1 on PMO; cite the version."
+  },
+  {
+   "zh": "没有湿实验，生成分子的可合成性与活性未知。",
+   "en": "There is no wet lab, so synthesisability and activity of generated molecules are unknown."
+  },
+  {
+   "zh": "优势在统一多任务与开放权重，而不是单项最优。",
+   "en": "The strength is multitask unification and open weights rather than best-in-class on any one task."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "基线未在同一环境重跑。",
+   "en": "Baselines were not rerun in the same environment."
+  },
+  {
+   "zh": "最新版本日期两处来源不一致（2026-04-24 与 2026-05-07）。",
+   "en": "Two sources disagree on the latest version date (2026-04-24 vs 2026-05-07)."
+  },
+  {
+   "zh": "GuacaMol 与 MOSES 未见报分。",
+   "en": "No GuacaMol or MOSES results are reported."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2501.06158",
+   "title": {
+    "zh": "arXiv 预印本",
+    "en": "arXiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/NVIDIA-Digital-Bio/genmol",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://docs.nvidia.com/nim/bionemo/genmol/2.0.0/release-notes.html",
+   "title": {
+    "zh": "NIM 2.0.0 版本说明",
+    "en": "NIM 2.0.0 release notes"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/clara/resources/genmol_v1",
+   "title": {
+    "zh": "NGC v1 资源页",
+    "en": "NGC v1 resource page"
+   },
+   "kind": "package-registry",
+   "date": null
+  },
+  {
+   "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/clara/resources/genmol_v2?version=1.0",
+   "title": {
+    "zh": "NGC v2 资源页",
+    "en": "NGC v2 resource page"
+   },
+   "kind": "package-registry",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2025-01",
+   "now": "2025-01-10（arXiv v1 提交日）",
+   "source_url": "https://arxiv.org/abs/2501.06158",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": "NGC v2 权重 2025-10 更新",
+   "now": "2026-04-24 NIM 2.0.0（NGC 容器页写 2026-05-07）",
+   "source_url": "https://docs.nvidia.com/nim/bionemo/genmol/2.0.0/release-notes.html",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "release_milestones.weights_release"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-genmol/",
+  "en": "/bio/benchmark/models/genmol/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文未给展开全名",
+  "en": "The paper gives no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

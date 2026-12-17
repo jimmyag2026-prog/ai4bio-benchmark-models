@@ -1,0 +1,538 @@
+{
+ "id": "bench-52-biogen-adme",
+ "kind": "benchmark",
+ "nn": "52",
+ "short_slug": "biogen-adme",
+ "names": {
+  "display": {
+   "zh": "Biogen ADME",
+   "en": "Biogen ADME"
+  },
+  "full": {
+   "zh": "Biogen 公开 ADME 数据集（Fang 2023）及其 Polaris 版基准",
+   "en": "The public Biogen ADME dataset of Fang et al. 2023 and its Polaris benchmarks"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "adme-fang-v1",
+   "adme-fang-solu-reg-v1",
+   "Fang 2023 ADME"
+  ],
+  "ambiguous_aliases": [
+   "ADME",
+   "Biogen"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "原论文数据集与 Polaris 上的各单终点基准是同一数据的不同封装，不是家族。",
+  "en": "The paper's dataset and the per-endpoint Polaris benchmarks are packagings of one dataset, not a family."
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "inclusion": "added-2026-11",
+ "type": "B",
+ "type_note": {
+  "zh": "固定数据集，按原论文时间切分分成单终点基准",
+  "en": "A fixed dataset split by the paper's time cut into per-endpoint benchmarks"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L3",
+  "range": null,
+  "qualifier": {
+   "zh": "按时间切分的回顾性评测，非盲测",
+   "en": "Retrospective with a time split, not blind"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Biogen",
+   "Polaris (Valence Labs)"
+  ],
+  "org_type": "mixed"
+ },
+ "one_liner": {
+  "zh": "药企公开的六个体外 ADME 终点，按时间切分做回顾评测",
+  "en": "Six in vitro ADME endpoints released by a pharma company, evaluated retrospectively on a time split"
+ },
+ "first_release": {
+  "date": "2023-05-22",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "原论文在期刊上线（JCIM 63:3263-3274）",
+   "en": "Journal publication of the source paper, JCIM 63:3263-3274"
+  },
+  "event_kind": "data-release",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1021/acs.jcim.3c00160",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2023-05-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "JCIM 网络版上线日",
+    "en": "Online publication date in JCIM"
+   },
+   "event_kind": "data-release",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1021/acs.jcim.3c00160",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2024-02-13",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方数据与建模代码仓库的最近提交",
+    "en": "Most recent commit to the official data and modelling repository"
+   },
+   "event_kind": "code-maintenance-only",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/molecularinformatics/Computational-ADME",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2024-07-16",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Polaris 上 v1 版各单终点基准的创建时间",
+   "en": "Creation time of the v1 per-endpoint benchmarks on Polaris"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "Polaris 建立 v1 版单终点基准（溶解度、渗透、人/鼠微粒体清除、人/鼠血浆蛋白结合）；此后未见数据或切分更新。",
+   "en": "Polaris created the v1 per-endpoint benchmarks for solubility, permeability, human and rat microsomal clearance and human and rat plasma protein binding; no later change to the data or splits was found."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "数据方与平台方都未公告新版本或新批次数据。",
+  "en": "Neither the data owner nor the platform has announced a new version or batch."
+ },
+ "status": "frozen",
+ "status_note": {
+  "zh": "数据与切分冻结；榜上条目稀少，四个终点为空",
+  "en": "Data and splits are frozen; the boards are sparse and four endpoints are empty"
+ },
+ "scale": {
+  "summary": {
+   "zh": "6 个体外 ADME 终点，各终点 885 至 3,087 条测量，共约 3,521 个化合物。",
+   "en": "Six in vitro ADME endpoints with 885 to 3,087 measurements each, over roughly 3,521 compounds."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "体外终点数",
+     "en": "In vitro endpoints"
+    },
+    "value": "6",
+    "unit": null,
+    "version": "Fang 2023"
+   },
+   {
+    "label": {
+     "zh": "各终点测量数范围",
+     "en": "Measurements per endpoint"
+    },
+    "value": "885-3,087",
+    "unit": null,
+    "version": "Fang 2023"
+   },
+   {
+    "label": {
+     "zh": "溶解度基准：训练 / 测试",
+     "en": "Solubility benchmark: train / test"
+    },
+    "value": "1,578 / 400",
+    "unit": null,
+    "version": "adme-fang-solu-reg-v1"
+   },
+   {
+    "label": {
+     "zh": "渗透基准：训练 / 测试",
+     "en": "Permeability benchmark: train / test"
+    },
+    "value": "1,920 / 483",
+    "unit": null,
+    "version": "adme-fang-perm-reg-v1"
+   },
+   {
+    "label": {
+     "zh": "人血浆蛋白结合基准：训练 / 测试",
+     "en": "Human plasma protein binding: train / test"
+    },
+    "value": "126 / 34",
+    "unit": null,
+    "version": "adme-fang-hppb-1"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不做新实验；数据是 20 个月内一次性公开的内部 DMPK 测量。",
+  "en": "No new experiments; the data is a one-off release of 20 months of internal DMPK measurements."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "用结构预测六个体外 ADME 终点：溶解度、MDR1-MDCK 外排比、人与大鼠肝微粒体清除、人与大鼠血浆蛋白结合。",
+   "en": "Predict six in vitro ADME endpoints from structure: solubility, MDR1-MDCK efflux ratio, human and rat liver microsomal clearance, and human and rat plasma protein binding."
+  },
+  "truth": {
+   "zh": "同一家公司在 20 个月内用统一方案测得并公开的 DMPK 实验值。",
+   "en": "DMPK measurements made under one protocol at a single company over 20 months and then released."
+  },
+  "metric_primary": {
+   "zh": "Pearson 相关",
+   "en": "Pearson correlation"
+  },
+  "metric_secondary": [
+   {
+    "zh": "R² 与 MAE",
+    "en": "R-squared and MAE"
+   },
+   {
+    "zh": "Spearman 相关",
+    "en": "Spearman correlation"
+   }
+  ],
+  "version_traps": {
+   "zh": "原论文时间切分、Polaris v1 基准与各家自建聚类切分三者数字不可互比；还要写明是哪个终点。",
+   "en": "Numbers from the paper's time split, the Polaris v1 benchmarks and papers' own cluster splits are not interchangeable, and the endpoint must be named."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "Pearson 相关（榜单主指标），另给 R²、MAE、Spearman",
+   "en": "Pearson correlation as the board's main metric, with R-squared, MAE and Spearman alongside"
+  },
+  "eval_set": "Polaris biogen/adme-fang-solu-reg-v1：溶解度单终点，沿用原论文的时间切分，测试集 400 个分子",
+  "snapshot_date": {
+   "date": "2026-11-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单页面读取日（条目未标日期）",
+    "en": "The day the board was read; entries carry no date"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+   "verification": "partial",
+   "note": {
+    "zh": "榜单不显示条目提交日期，取读取日",
+    "en": "The board shows no submission dates, so the retrieval date is used"
+   }
+  },
+  "board_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "1B_MolGPS-ens_LargeMix-and-Phenomics",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.781",
+    "score_unit": null,
+    "metric": {
+     "zh": "Pearson 相关（榜单主指标），另给 R²、MAE、Spearman",
+     "en": "Pearson correlation as the board's main metric, with R-squared, MAE and Spearman alongside"
+    },
+    "eval_set": "Polaris biogen/adme-fang-solu-reg-v1：溶解度单终点，沿用原论文的时间切分，测试集 400 个分子",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11-18",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单页面读取日（条目未标日期）",
+      "en": "The day the board was read; entries carry no date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单不显示条目提交日期，取读取日",
+      "en": "The board shows no submission dates, so the retrieval date is used"
+     }
+    },
+    "url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+    "note": {
+     "zh": "溶解度榜第 1：Pearson 0.781、R² 0.605、MAE 0.304；非本站模型。",
+     "en": "First on the solubility board with Pearson 0.781, R-squared 0.605 and MAE 0.304; not a site model."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "3B_e50_MPNN_LargeMix-and-Phenomics",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.772",
+    "score_unit": null,
+    "metric": {
+     "zh": "Pearson 相关（榜单主指标），另给 R²、MAE、Spearman",
+     "en": "Pearson correlation as the board's main metric, with R-squared, MAE and Spearman alongside"
+    },
+    "eval_set": "Polaris biogen/adme-fang-solu-reg-v1：溶解度单终点，沿用原论文的时间切分，测试集 400 个分子",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11-18",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单页面读取日（条目未标日期）",
+      "en": "The day the board was read; entries carry no date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单不显示条目提交日期，取读取日",
+      "en": "The board shows no submission dates, so the retrieval date is used"
+     }
+    },
+    "url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+    "note": {
+     "zh": "同一团队的另一条目；该榜一共只有 3 条。",
+     "en": "Another entry from the same team; the board has only three entries in all."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 3,
+    "model_label": "vidraft-solu-structure-only-ensemble",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.608",
+    "score_unit": null,
+    "metric": {
+     "zh": "Pearson 相关（榜单主指标），另给 R²、MAE、Spearman",
+     "en": "Pearson correlation as the board's main metric, with R-squared, MAE and Spearman alongside"
+    },
+    "eval_set": "Polaris biogen/adme-fang-solu-reg-v1：溶解度单终点，沿用原论文的时间切分，测试集 400 个分子",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11-18",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "榜单页面读取日（条目未标日期）",
+      "en": "The day the board was read; entries carry no date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+     "verification": "partial",
+     "note": {
+      "zh": "榜单不显示条目提交日期，取读取日",
+      "en": "The board shows no submission dates, so the retrieval date is used"
+     }
+    },
+    "url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+    "note": {
+     "zh": "仅用结构信息的集成条目，无论文或代码链接。",
+     "en": "A structure-only ensemble entry with no linked paper or code."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "头条只是六个终点里溶解度一项，全榜仅 3 条；四个终点的榜为空，本站模型均未上榜。",
+   "en": "The headline covers solubility alone, one of six endpoints, on a board of three entries; four endpoint boards are empty and no site model appears on any."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-kermt",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2510.12719",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "用本数据 6 个终点自报，但按自建的 80-20 聚类切分，不是榜上的时间切分。",
+    "en": "Self-reports on the six endpoints of this dataset using its own 80-20 cluster split, not the board's time split."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-chemprop-v2",
+   "relation_type": "cited-as-comparison-only",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/abs/2510.12719",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "作为另一模型论文里的多任务对照出现，没有以本基准名义提交的条目。",
+    "en": "Appears as a multitask comparison inside another model's paper, with no entry submitted under this benchmark."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-molgps",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "榜单页的条目代码与论文引用指向该模型，但提交方栏为空；只有溶解度一项有该模型条目",
+    "en": "The entry's code and paper references point to this model but the contributor column is empty; only the solubility benchmark was found to hold an entry"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [
+  {
+   "model_id": "model-admet-ai",
+   "note": {
+    "zh": "未检出该模型在本数据集或 Polaris 对应榜上的分数。",
+    "en": "No score for this model on this dataset or its Polaris boards was found."
+   },
+   "source_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1"
+  }
+ ],
+ "n_models_reported": {
+  "counted": 2,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 1,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 1,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从平台或原始仓库取数据，严格沿用原论文的时间切分按终点分别建模，并报 Pearson、R² 与 MAE 三项。数字必须注明终点与切分来源；自建聚类切分的结果不能与榜上分数同表比较。血浆蛋白结合两个终点测试集只有二三十条，误差棒很大，不宜据此排名。可与 [[b:bench-27-polaris|Polaris]]、[[b:bench-51-openadmet|OpenADMET 盲测系列]] 配套。",
+  "en": "Take the data from the platform or the original repository, keep the paper's time split, model each endpoint separately and report Pearson, R-squared and MAE. Every number must name the endpoint and the split; results from a self-made cluster split cannot be tabled against board scores. The two plasma-protein-binding test sets hold only a few dozen points, so their error bars rule out ranking. Pair with [[b:bench-27-polaris|Polaris]] and [[b:bench-51-openadmet|the OpenADMET blind challenges]]."
+ },
+ "pairs_with": [
+  "bench-27-polaris",
+  "bench-51-openadmet",
+  "bench-04-tdc",
+  "bench-03-moleculenet",
+  "bench-44-fsmol"
+ ],
+ "caveats": [
+  {
+   "zh": "六个终点里只有溶解度和渗透两个榜有条目，各 3 条，其余四个为空。",
+   "en": "Only the solubility and permeability boards carry entries, three each, while the other four are empty."
+  },
+  {
+   "zh": "血浆蛋白结合终点测试集仅二三十条，统计上无法区分方法优劣。",
+   "en": "The plasma-protein-binding test sets hold only a few dozen points, too few to separate methods statistically."
+  },
+  {
+   "zh": "2023 年底与 2024 年中存在两套同名基准，切分与条目数不同，容易混引。",
+   "en": "Two sets of similarly named benchmarks exist, from late 2023 and mid-2024, with different splits and entry counts."
+  },
+  {
+   "zh": "多数论文用自建聚类或随机切分报分，与榜上的时间切分不可比。",
+   "en": "Most papers report on their own cluster or random splits, which are not comparable to the board's time split."
+  },
+  {
+   "zh": "单一公司、单一测定方案的数据，换一家实验室的测值未必保持同样排序。",
+   "en": "The data comes from one company under one assay protocol, so rankings need not hold against another lab's measurements."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1021/acs.jcim.3c00160",
+   "title": {
+    "zh": "原始数据来源论文",
+    "en": "The paper that released the data"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://polarishub.io/datasets/biogen/adme-fang-v1",
+   "title": {
+    "zh": "平台上的数据集页面",
+    "en": "The dataset page on the platform"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+   "title": {
+    "zh": "溶解度终点的官方榜单",
+    "en": "Official leaderboard for the solubility endpoint"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://github.com/molecularinformatics/Computational-ADME",
+   "title": {
+    "zh": "官方数据与建模代码仓库",
+    "en": "Official data and modelling repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2510.12719",
+   "title": {
+    "zh": "在本数据集上自报结果的模型论文",
+    "en": "A model paper self-reporting results on this dataset"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "ranking.snapshot_date",
+  "models_reported[1]"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-52-biogen-adme/",
+  "en": "/bio/benchmark/benchmarks/biogen-adme/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

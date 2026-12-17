@@ -1,0 +1,740 @@
+{
+ "id": "bench-21-dream5",
+ "kind": "benchmark",
+ "nn": "21",
+ "short_slug": "dream5",
+ "names": {
+  "display": {
+   "zh": "DREAM5 / BEELINE / CausalBench",
+   "en": "DREAM5 / BEELINE / CausalBench"
+  },
+  "full": {
+   "zh": "基因调控网络推断评测家族：DREAM5 网络推断挑战、BEELINE、CausalBench",
+   "en": "Gene regulatory network inference family: the DREAM5 network inference challenge, BEELINE and CausalBench"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "DREAM5",
+   "DREAM5 network inference challenge",
+   "BEELINE",
+   "Beeline",
+   "CausalBench"
+  ],
+  "ambiguous_aliases": [
+   "DREAM",
+   "DREAM challenges"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "DREAM5 network inference challenge",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2010",
+     "precision": "year",
+     "year_hint": null,
+     "basis": {
+      "zh": "首届 DREAM5 挑战年份；结果论文 2012-07-15",
+      "en": "Year of the first DREAM5 challenge; results paper 2012-07-15"
+     },
+     "event_kind": "challenge-open",
+     "timestamp_utc": null,
+     "source_url": "https://dreamchallenges.org/dream-5-network-inference-challenge/",
+     "verification": "partial",
+     "note": null
+    }
+   },
+   {
+    "name": "DREAM5 results paper",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2012-07-15",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Nature Methods 在线发表",
+      "en": "Nature Methods online publication"
+     },
+     "event_kind": "journal-online",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1038/nmeth.2016",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "BEELINE",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2019-05-20",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "bioRxiv v1（Nature Methods 2020-01-06）",
+      "en": "bioRxiv v1; Nature Methods 2020-01-06"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1038/s41592-019-0690-6",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "CausalBench",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2022-10-31",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "arXiv 2210.17283 v1",
+      "en": "arXiv 2210.17283 v1"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2210.17283",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "三代不同口径：DREAM5 是 2010 年的盲测挑战，BEELINE 是单细胞评测框架，CausalBench 是 CRISPRi 扰动因果套件；分数不可跨成员比较。",
+   "en": "Three different protocols: DREAM5 is a 2010 blind challenge, BEELINE a single-cell evaluation framework and CausalBench a CRISPRi perturbation causal suite; scores do not compare across members."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "genomics-rna",
+ "domains_secondary": [
+  "single-cell"
+ ],
+ "inclusion": "original-30",
+ "type": "A+B+C",
+ "type_note": {
+  "zh": "已结束的盲测加评测框架与扰动套件",
+  "en": "A closed blind challenge plus an evaluation framework and a perturbation suite"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": [
+   "L2",
+   "L5"
+  ],
+  "qualifier": {
+   "zh": "主体为回顾性比对；DREAM5 的一次实验检验达 L5",
+   "en": "Mostly retrospective comparison; one DREAM5 experimental check reaches L5"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "DREAM Challenges",
+   "Virginia Tech",
+   "GSK.ai"
+  ],
+  "org_type": "mixed"
+ },
+ "one_liner": {
+  "zh": "基因调控网络推断的三代评测，分数主要反映金标准网络的质量",
+  "en": "Three generations of GRN inference evaluation whose scores mainly reflect gold-standard quality"
+ },
+ "first_release": {
+  "date": "2010",
+  "precision": "year",
+  "year_hint": null,
+  "basis": {
+   "zh": "家族中最早成员：DREAM5 挑战年份（会议在当年 11 月，开赛月份无出处）",
+   "en": "Earliest family member: the year of the DREAM5 challenge; the conference was in November 2010 and the launch month is unsourced"
+  },
+  "event_kind": "challenge-open",
+  "timestamp_utc": null,
+  "source_url": "https://dreamchallenges.org/dream-5-network-inference-challenge/",
+  "verification": "partial",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2019-05-20",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "BEELINE bioRxiv v1",
+    "en": "BEELINE bioRxiv v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41592-019-0690-6",
+   "verification": "partial",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2012-07-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "DREAM5 结果论文 Nature Methods 在线",
+    "en": "DREAM5 results paper, Nature Methods online"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/nmeth.2016",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": {
+   "date": "2010",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "DREAM5 挑战年份",
+    "en": "Year of the DREAM5 challenge"
+   },
+   "event_kind": "challenge-open",
+   "timestamp_utc": null,
+   "source_url": "https://dreamchallenges.org/dream-5-network-inference-challenge/",
+   "verification": "partial",
+   "note": null
+  },
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-03-11",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "CausalBench 在 Communications Biology 正式发表",
+   "en": "CausalBench published in Communications Biology"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s42003-025-07764-y",
+  "verification": "partial",
+  "note": {
+   "zh": "本站笔记写 PMLR 版 2025-05，本轮只核到期刊版。",
+   "en": "The site note cites a 2025-05 PMLR version; only the journal version was verified this round."
+  },
+  "description": {
+   "zh": "CausalBench 在 Communications Biology 正式发表（arXiv v1 为 2022-10-31，挑战赛 2023 年举办）。",
+   "en": "CausalBench was published in Communications Biology; its arXiv v1 is from 2022-10-31 and the challenge ran in 2023."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "三个成员均无新一轮或新版本公告。",
+  "en": "None of the three members has announced a new round or version."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "DREAM5 冻结；BEELINE 低频维护；CausalBench 挑战 2023 年结束",
+  "en": "DREAM5 frozen; BEELINE lightly maintained; the CausalBench challenge ended in 2023"
+ },
+ "scale": {
+  "summary": {
+   "zh": "DREAM5：4 个网络、35 种方法；BEELINE：12 个算法、400 多个模拟数据集；CausalBench：2 个 CRISPRi 数据集、20 万以上样本。",
+   "en": "DREAM5: 4 networks, 35 methods; BEELINE: 12 algorithms, 400+ simulated datasets; CausalBench: 2 CRISPRi datasets, over 200,000 samples."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "网络数",
+     "en": "Networks"
+    },
+    "value": "4",
+    "unit": null,
+    "version": "DREAM5"
+   },
+   {
+    "label": {
+     "zh": "方法数（29 个参赛提交加 6 个现成工具）",
+     "en": "Methods: 29 submissions plus 6 off-the-shelf tools"
+    },
+    "value": "35",
+    "unit": null,
+    "version": "DREAM5"
+   },
+   {
+    "label": {
+     "zh": "算法数",
+     "en": "Algorithms"
+    },
+    "value": "12",
+    "unit": null,
+    "version": "BEELINE"
+   },
+   {
+    "label": {
+     "zh": "模拟数据集",
+     "en": "Simulated datasets"
+    },
+    "value": "400+",
+    "unit": null,
+    "version": "BEELINE"
+   },
+   {
+    "label": {
+     "zh": "实验 scRNA-seq 数据集",
+     "en": "Experimental scRNA-seq datasets"
+    },
+    "value": "5",
+    "unit": null,
+    "version": "BEELINE"
+   },
+   {
+    "label": {
+     "zh": "CRISPRi 数据集（K562、RPE1）",
+     "en": "CRISPRi datasets, K562 and RPE1"
+    },
+    "value": "2",
+    "unit": null,
+    "version": "CausalBench"
+   },
+   {
+    "label": {
+     "zh": "干预样本",
+     "en": "Interventional samples"
+    },
+    "value": "200000+",
+    "unit": {
+     "zh": "个细胞",
+     "en": "cells"
+    },
+    "version": "CausalBench"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "否：DREAM5 当年对 53 条新预测做过一次实验检验，23 条获支持；此后无新增。",
+  "en": "No: DREAM5 once tested 53 new predictions and 23 were supported; nothing has been added since."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "给定表达数据，推断转录因子到靶基因的有向调控边；无监督，无训练测试切分。",
+   "en": "Given expression data, infer directed regulator-to-target edges; unsupervised, with no train/test split."
+  },
+  "truth": {
+   "zh": "已知网络或通路库：GeneNetWeaver 模拟网络、RegulonDB、ChIP 加基序，以及 STRING、CORUM 等互作库。",
+   "en": "Known networks and pathway libraries: GeneNetWeaver simulations, RegulonDB, ChIP plus motifs, and interaction libraries such as STRING and CORUM."
+  },
+  "metric_primary": {
+   "zh": "AUPR/AUROC 综合分（DREAM5）",
+   "en": "Combined AUPR/AUROC score in DREAM5"
+  },
+  "metric_secondary": [
+   {
+    "zh": "AUPRC ratio 与 EPR（BEELINE）",
+    "en": "AUPRC ratio and EPR in BEELINE"
+   },
+   {
+    "zh": "mean Wasserstein 与 false omission rate（CausalBench）",
+    "en": "Mean Wasserstein and false omission rate in CausalBench"
+   },
+   {
+    "zh": "对通路库的 precision/recall",
+    "en": "Precision and recall against pathway libraries"
+   }
+  ],
+  "version_traps": {
+   "zh": "必须写明是哪一代、哪个数据集与哪个金标准库；BEELINE 数据公开可调参，DREAM5 为盲测，两者不可混比。",
+   "en": "State which generation, dataset and gold-standard library: BEELINE data are public and tunable while DREAM5 was blind, so the two do not mix."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "DREAM5：AUPR/AUROC 综合分；BEELINE：AUPRC ratio 与 EPR",
+   "en": "DREAM5: combined AUPR/AUROC; BEELINE: AUPRC ratio and EPR"
+  },
+  "eval_set": "DREAM5 network inference (frozen), BEELINE and CausalBench suites",
+  "snapshot_date": {
+   "date": "2012-07-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期；自报或第三方排名取最新条目日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://dreamchallenges.org/dream-5-network-inference-challenge/",
+   "verification": "partial",
+   "note": {
+    "zh": "取 DREAM5 结果论文在线日作为快照。",
+    "en": "The DREAM5 results paper's online date serves as the snapshot."
+   }
+  },
+  "board_url": "https://dreamchallenges.org/dream-5-network-inference-challenge/",
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "Community (consensus) network",
+    "model_id": null,
+    "site_model": false,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "DREAM5：AUPR/AUROC 综合分；BEELINE：AUPRC ratio 与 EPR",
+     "en": "DREAM5: combined AUPR/AUROC; BEELINE: AUPRC ratio and EPR"
+    },
+    "eval_set": "DREAM5 network inference (frozen), BEELINE and CausalBench suites",
+    "source_type": "board",
+    "date": {
+     "date": "2012-07-15",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "DREAM5 结果论文在线日",
+      "en": "Online date of the DREAM5 results paper"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://www.nature.com/articles/nmeth.2016",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://www.nature.com/articles/nmeth.2016",
+    "note": {
+     "zh": "非本站模型；把各方法的边排名平均得到的社区网络稳健优于任何单一方法；未复核数值，不给分数。",
+     "en": "Not a site model; averaging edge ranks across methods gave a consensus network that robustly beat any single method. No value was re-verified, so no score is shown."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "口径不可比且数值未复核，不显示分数。",
+     "en": "Protocols are not comparable and the value is unverified, so no score is shown."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "scGPT / Geneformer, attention-edge GRN inference",
+    "model_id": "model-scgpt-geneformer",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "DREAM5：AUPR/AUROC 综合分；BEELINE：AUPRC ratio 与 EPR",
+     "en": "DREAM5: combined AUPR/AUROC; BEELINE: AUPRC ratio and EPR"
+    },
+    "eval_set": "DREAM5 network inference (frozen), BEELINE and CausalBench suites",
+    "source_type": "third",
+    "date": {
+     "date": "2026-02",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "预印本月份",
+      "en": "Month of the preprint"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2602.17532",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2602.17532",
+    "note": {
+     "zh": "BEELINE 口径的第三方预印本：注意力边主要反映共表达，无数值分数。",
+     "en": "A third-party preprint using the BEELINE protocol: attention edges mostly reflect co-expression, with no numeric score."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "来源未给数值，且为未经同行评审的预印本。",
+     "en": "The source gives no number and is a preprint without peer review."
+    }
+   },
+   {
+    "rank": null,
+    "model_label": "scPRINT-2",
+    "model_id": "model-scprint-2",
+    "site_model": true,
+    "score": null,
+    "score_unit": null,
+    "metric": {
+     "zh": "DREAM5：AUPR/AUROC 综合分；BEELINE：AUPRC ratio 与 EPR",
+     "en": "DREAM5: combined AUPR/AUROC; BEELINE: AUPRC ratio and EPR"
+    },
+    "eval_set": "DREAM5 network inference (frozen), BEELINE and CausalBench suites",
+    "source_type": "self",
+    "date": {
+     "date": "2025-12",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "预印本月份",
+      "en": "Month of the preprint"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702.full.pdf",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702.full.pdf",
+    "note": {
+     "zh": "[[m:model-scprint-2|scPRINT-2]] 自报在自建 GRN 评测上有提升，非 DREAM5 或 BEELINE 协议，本轮未找到数值。",
+     "en": "[[m:model-scprint-2|scPRINT-2]] self-reports gains on its own GRN benchmark rather than the DREAM5 or BEELINE protocol, and no number was located this round."
+    },
+    "second_hand": false,
+    "withheld": true,
+    "withheld_reason": {
+     "zh": "协议不同且无可引数值。",
+     "en": "A different protocol, with no citable number."
+    }
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "口径不可比，且无任何条目带可显示的分数。",
+   "en": "Protocols are not comparable and no entry carries a displayable score."
+  },
+  "caveat": {
+   "zh": "DREAM5 自 2012 年冻结且无本站模型参赛；BEELINE 与 CausalBench 无在线榜；基础模型的结果用的是自建划分，不构成可比排名。",
+   "en": "DREAM5 has been frozen since 2012 with no site model entered, BEELINE and CausalBench have no live board, and foundation-model results use their own splits, so no comparable ranking exists."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-scgpt-geneformer",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://arxiv.org/abs/2602.17532",
+   "evidence_site_page_only": false,
+   "confidence": "low",
+   "verification": "disputed",
+   "note": {
+    "zh": "第三方注意力边研究，只读到摘要。",
+    "en": "A third-party attention-edge study, read in abstract only."
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-scprint-2",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "disputed",
+   "note": {
+    "zh": "预印本提到自建 GRN 评测，分数在正文中，未按本家族协议。",
+    "en": "The preprint mentions its own GRN benchmark with scores in the body, not under this family's protocol."
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 0,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 2
+  }
+ },
+ "how_to_use": {
+  "zh": "静态跑即可，不需自补湿实验：BEELINE 自带 Docker 与配置，跑一个整理好的数据集并对比 AUPRC ratio；必须同时报共表达或相关基线，并用 CausalBench 检验因果方法的可扩展性。要证明预测边是真实调控，需自补 CRISPRi 或 ChIP 抽检；不要只报 AUROC。",
+  "en": "Run it statically with no wet lab: BEELINE ships Docker images and configs, so run one curated dataset and compare AUPRC ratios, always alongside a co-expression or correlation baseline, and use CausalBench to test scalability of causal methods. Proving an edge is real regulation needs a CRISPRi or ChIP spot check; do not report AUROC alone."
+ },
+ "pairs_with": [
+  "bench-24-vcc",
+  "bench-09-scib",
+  "bench-08-enformer"
+ ],
+ "caveats": [
+  {
+   "zh": "金标准只含已知边，预测中的假阳性可能是未知真边，分数主要反映真值质量。",
+   "en": "Gold standards contain only known edges, so a predicted false positive may be a real unknown edge and scores mainly reflect truth quality."
+  },
+  {
+   "zh": "多数方法只略优于随机；BEELINE 实验数据上 EPR 多数接近 1，无一超过 1.5。",
+   "en": "Most methods are only slightly better than random; on BEELINE's experimental data most EPR values sit near 1 and none exceeds 1.5."
+  },
+  {
+   "zh": "CausalBench 发现利用干预信息的方法并不优于只用观测数据的方法，与合成基准结论相反。",
+   "en": "CausalBench found interventional methods no better than observational ones, contradicting synthetic benchmarks."
+  },
+  {
+   "zh": "基础模型的预训练语料含这些公开数据与 ChIP 库，污染风险未被系统评估。",
+   "en": "Foundation models pretrain on these public datasets and ChIP libraries, and the contamination risk has not been systematically assessed."
+  },
+  {
+   "zh": "湿实验转化只有 DREAM5 的 53 条预测（23 条获支持），此后无新证据。",
+   "en": "The only wet-lab translation is DREAM5's 53 predictions, of which 23 were supported, with no later evidence."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/nmeth.2016",
+   "title": {
+    "zh": "DREAM5 结果论文（Nature Methods）",
+    "en": "DREAM5 results paper in Nature Methods"
+   },
+   "kind": "journal",
+   "date": {
+    "date": "2012-07-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "期刊在线",
+     "en": "Journal online"
+    },
+    "event_kind": "journal-online",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/nmeth.2016",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://dreamchallenges.org/dream-5-network-inference-challenge/",
+   "title": {
+    "zh": "DREAM5 挑战官方页",
+    "en": "Official DREAM5 challenge page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7098173",
+   "title": {
+    "zh": "BEELINE 全文",
+    "en": "BEELINE full text"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41592-019-0690-6",
+   "title": {
+    "zh": "BEELINE 期刊版",
+    "en": "BEELINE journal version"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2210.17283",
+   "title": {
+    "zh": "CausalBench 论文",
+    "en": "CausalBench paper"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2022-10-31",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "arXiv v1",
+     "en": "arXiv v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2210.17283",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://doi.org/10.1038/s42003-025-07764-y",
+   "title": {
+    "zh": "CausalBench 期刊版",
+    "en": "CausalBench journal version"
+   },
+   "kind": "journal",
+   "date": {
+    "date": "2025-03-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "期刊在线",
+     "en": "Journal online"
+    },
+    "event_kind": "journal-online",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s42003-025-07764-y",
+    "verification": "partial",
+    "note": null
+   }
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2012",
+   "now": "2010 (the DREAM5 challenge year; 2012-07-15 is the results paper)",
+   "reason": {
+    "zh": "站上把结果论文年份当作首发；首发应是挑战举办年，论文在线日单列为里程碑。",
+    "en": "The site used the results paper's year as first release; the first release is the year the challenge ran, with the paper's online date kept as a separate milestone."
+   },
+   "source_url": "https://dreamchallenges.org/dream-5-network-inference-challenge/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": "CausalBench PMLR paper, 2025-05",
+   "now": "2025-03-11, CausalBench published in Communications Biology (kind: paper-revision)",
+   "reason": {
+    "zh": "本轮只核到期刊版；PMLR 版日期未能复现，故改用可证事件并标未核实。",
+    "en": "Only the journal version was verified this round; the PMLR date could not be reproduced, so a sourced event is used and flagged unverified."
+   },
+   "source_url": "https://doi.org/10.1038/s42003-025-07764-y",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "family",
+   "was": "three generations described in prose only",
+   "now": "explicit family entry with four members and a boundary statement",
+   "reason": {
+    "zh": "家族边界必须写明，避免跨成员比分数。",
+    "en": "The family boundary must be stated so scores are not compared across members."
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7098173",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "models_reported",
+   "was": "scPRINT-2 counted as reporting this family",
+   "now": "disputed-or-unconfirmed: its own GRN benchmark, not the DREAM5/BEELINE protocol",
+   "reason": {
+    "zh": "该模型因此进入零配对名单；自建评测不算本家族配对。",
+    "en": "This moves the model onto the zero-pairing list, since an own benchmark is not a pairing with this family."
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "first_release",
+  "latest_update",
+  "ranking.entries[0]",
+  "ranking.entries[1]",
+  "ranking.entries[2]",
+  "ranking.snapshot_date",
+  "release_milestones.challenge_open"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-21-dream5/",
+  "en": "/bio/benchmark/benchmarks/dream5/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

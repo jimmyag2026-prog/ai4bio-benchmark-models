@@ -1,0 +1,409 @@
+{
+ "id": "model-planet",
+ "kind": "model",
+ "short_slug": "planet",
+ "names": {
+  "display": {
+   "zh": "PLANET (v1/v2.0)",
+   "en": "PLANET (v1/v2.0)"
+  },
+  "full": {
+   "zh": "Protein-Ligand Affinity prediction NETwork",
+   "en": "Protein-Ligand Affinity prediction NETwork"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "PLANET",
+   "PLANET v1",
+   "PLANET v2.0",
+   "PLANET (v1/v2.0)"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "PLANET v1",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2023-02-03",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "bioRxiv 预印本 v1",
+      "en": "bioRxiv preprint v1"
+     },
+     "event_kind": "preprint-posted",
+     "timestamp_utc": null,
+     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.02.01.526585",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "PLANET v2.0",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-01-12",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "arXiv 预印本 v1",
+      "en": "arXiv preprint v1"
+     },
+     "event_kind": "preprint-posted",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2601.07415",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "v1 是图神经网络，v2.0 改用混合密度网络；两代共用名称，结果须分开读",
+   "en": "v1 is a graph neural network and v2.0 uses a mixture density network; the two share a name and results must be read separately"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "用多目标训练预测蛋白-配体结合亲和力的模型，v2.0 改用混合密度网络",
+  "en": "Protein-ligand affinity predictor trained with multiple objectives; v2.0 adds a mixture density network"
+ },
+ "org": {
+  "names": [
+   "Fudan University (School of Pharmacy)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "亲和力打分（图网络 / 混合密度）",
+  "en": "Affinity scoring (graph / mixture density)"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "v2.0 论文称可在课题组网站免费使用；未检出公开源码仓库与可下载权重",
+   "en": "The v2.0 paper says it is freely available on the group's website; no public source repository or downloadable weights were found"
+  }
+ },
+ "first_release": {
+  "date": "2023-02-03",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "v1 的 bioRxiv 预印本 v1",
+   "en": "bioRxiv preprint v1 of PLANET v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.02.01.526585",
+  "verification": "verified",
+  "note": {
+   "zh": "v1 为系列首版；v2.0 为 2026-01-12",
+   "en": "v1 is the series' first version; v2.0 is 2026-01-12"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2023-02-03",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "v1 的 bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1 of PLANET v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.02.01.526585",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2023-06-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "v1 在 JCIM 在线发表（卷期 2024-04-08）",
+    "en": "v1 online in JCIM (issue dated 2024-04-08)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1021/acs.jcim.3c00253",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-01-12",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "v2.0 预印本给出网络服务地址",
+    "en": "The v2.0 preprint gives the web-service address"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2601.07415",
+   "verification": "partial",
+   "note": {
+    "zh": "网页本身未取到内容",
+    "en": "The page itself returned no content"
+   }
+  }
+ },
+ "latest_update": {
+  "date": "2026-01-12",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "v2.0 预印本 v1 提交",
+   "en": "v2.0 preprint v1 submitted"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2601.07415",
+  "verification": "verified",
+  "description": {
+   "zh": "v2.0 为同名新一代（混合密度网络）；arXiv 页面仅列 v1，未见期刊版",
+   "en": "v2.0 is a new generation under the same name (mixture density network); the arXiv page lists only v1 and no journal version"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有 v2.0 预印本",
+  "en": "A v2.0 preprint falls within 12 months"
+ },
+ "what_it_does": {
+  "zh": "v1 用图神经网络从口袋结构与配体二维图预测亲和力，并在训练中加入大量非结合诱饵。v2.0 用混合密度网络预测相互作用的距离分布，再以高斯混合描述距离-能量关系并取期望得到亲和力。",
+  "en": "v1 predicts affinity from the pocket structure and the ligand's 2D graph with a graph neural network, adding many non-binder decoys to training. v2.0 predicts interaction distance distributions with a mixture density network and takes the expectation of a Gaussian-mixture distance-energy relation as affinity."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "v2.0：PDBbind v2021 通用集，加约 100 万个由 ChEMBL 31 选出的非结合诱饵",
+    "en": "v2.0: the PDBbind v2021 general set plus about one million non-binder decoys selected from ChEMBL 31"
+   },
+   "source_url": "https://arxiv.org/pdf/2601.07415"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "商业化合物库只用于构造评测诱饵，不进训练",
+    "en": "A commercial compound library is used only to build evaluation decoys, not for training"
+   },
+   "source_url": "https://arxiv.org/pdf/2601.07415"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/pdf/2601.07415"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/pdf/2601.07415"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-06-casf",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "CASF-2016 core set (285 complexes / 57 targets): scoring, ranking, docking power; v1 and v2.0 both reported (06a)",
+   "source_url": "https://arxiv.org/pdf/2601.07415",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "v2.0 训练集剔除了与 CASF-2016 相似的数据，论文指出多数对照方法未做此步",
+    "en": "The v2.0 training set removed data similar to CASF-2016, and the paper notes most compared methods did not"
+   }
+  },
+  {
+   "benchmark_id": "bench-46-fep",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "FEP+ benchmark, eight targets (46a) and Merck FEP benchmark (46b); ranking power, v2.0 only",
+   "source_url": "https://arxiv.org/pdf/2601.07415",
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "只有 v2.0 报了这两个协议；v1 原文未报；两个协议合并为同一 benchmark 的一条配对",
+    "en": "Only v2.0 reports these two protocols and the v1 paper does not; both fold into one pairing on the same benchmark"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "LIT-PCBA 与超大规模筛选",
+    "en": "LIT-PCBA and an ultra-large screening set"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "v2.0 在 LIT-PCBA 及加入约 1900 万商业化合物作诱饵的改造集上评测筛选能力",
+    "en": "v2.0 tests screening on LIT-PCBA and a modified set using about 19 million commercial compounds as decoys"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "PDBbind v2024 新数据",
+    "en": "New PDBbind v2024 data"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "v2.0 在 PDBbind v2024 的新增数据上检验打分能力，论文称相对 CASF-2016 有所下降",
+    "en": "v2.0 checks scoring on new PDBbind v2024 data; the paper reports a drop relative to CASF-2016"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：v2.0 在 CASF-2016 上有较好的打分、排序与对接能力，筛选能力较 v1 与 Glide SP 提升，并在商业超大规模集上稳健。",
+  "en": "Developers report: v2.0 shows good scoring, ranking and docking power on CASF-2016, improved screening over v1 and Glide SP, and robustness on a commercial ultra-large set."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方对 v2.0 的独立评测；v1 被后续论文用作对照",
+  "en": "No third-party evaluation of v2.0 was found; later papers use v1 as a comparison"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "复旦大学药学院药物化学系的学术研究组；v2.0 网络服务部署在 pdbbind-plus.org.cn 域名下。",
+   "en": "An academic group in the Department of Medicinal Chemistry, School of Pharmacy, Fudan University; the v2.0 web service sits under the pdbbind-plus.org.cn domain."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "已读部分未列出资助方",
+   "en": "The parts read list no funders"
+  },
+  "products_partnerships": {
+   "zh": "v2.0 以免费网页服务形式提供，地址见预印本摘要。",
+   "en": "v2.0 is offered as a free web service at the address in the preprint's abstract."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "v1 与 v2.0 是不同代际：v1 的 FEP 基准与 CASF 对接结果不能记到 v2.0，反之亦然。",
+   "en": "v1 and v2.0 are different generations; v1 results cannot be assigned to v2.0 or the reverse."
+  },
+  {
+   "zh": "v2.0 训练集剔除了与 CASF-2016 相似的数据，论文指出多数对照方法没有这样处理，跨模型比较须注明。",
+   "en": "The v2.0 training set removed data similar to CASF-2016, which the paper says most compared methods did not, so cross-model comparison needs that noted."
+  },
+  {
+   "zh": "v2.0 只有预印本，未见同行评议版。",
+   "en": "v2.0 exists only as a preprint, with no peer-reviewed version found."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "机构取自论文题头；服务页面本身未返回内容，访问与许可条款未核实。",
+   "en": "The institution is taken from the paper's title block; the service page returned no content, so access and licence terms are unverified."
+  },
+  {
+   "zh": "v2.0 的 FEP 两个协议成绩依据论文表格，本轮未逐项重读。",
+   "en": "The v2.0 scores on the two FEP protocols rest on the paper's tables and were not re-read item by item this round."
+  },
+  {
+   "zh": "未检出 v1 的公开代码仓库。",
+   "en": "No public code repository for v1 was found."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2601.07415",
+   "title": {
+    "zh": "PLANET v2.0 预印本（摘要页）",
+    "en": "PLANET v2.0 preprint (abstract page)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2601.07415",
+   "title": {
+    "zh": "PLANET v2.0 预印本（全文）",
+    "en": "PLANET v2.0 preprint (full text)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1021/acs.jcim.3c00253",
+   "title": {
+    "zh": "PLANET v1 论文（JCIM，DOI）",
+    "en": "PLANET v1 paper (JCIM, DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.02.01.526585",
+   "title": {
+    "zh": "PLANET v1 预印本版本记录（API）",
+    "en": "PLANET v1 preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.pdbbind-plus.org.cn/planetv2",
+   "title": {
+    "zh": "v2.0 网络服务地址",
+    "en": "v2.0 web-service address"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "open_status.weights",
+  "release_milestones.official_announcement",
+  "benchmarks_reported[1]"
+ ],
+ "as_of": "2026-12-08",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-planet/",
+  "en": "/bio/benchmark/models/planet/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 2,
+  "by_relation": {
+   "self-reported-official-protocol": 2
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

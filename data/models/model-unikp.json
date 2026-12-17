@@ -1,0 +1,550 @@
+{
+ "id": "model-unikp",
+ "kind": "model",
+ "short_slug": "unikp",
+ "names": {
+  "display": {
+   "zh": "UniKP",
+   "en": "UniKP"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "名称取自论文标题 UniKP: a unified framework for the prediction of enzyme kinetic parameters，未另给缩写展开",
+   "en": "The name comes from the paper title UniKP: a unified framework for the prediction of enzyme kinetic parameters; no letter-by-letter expansion is given"
+  },
+  "aliases": [
+   "UniKP"
+  ],
+  "ambiguous_aliases": [
+   "EF-UniKP"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "kcat、Km、kcat/Km 三组预测器与环境因子两层版本 EF-UniKP 同出一篇论文，合为一条，不单列成员",
+  "en": "The kcat, Km and kcat/Km predictors and the two-layer environment-factor version EF-UniKP come from one paper and are covered together, not split out as members"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "用预训练语言模型表示酶序列与底物、预测 kcat、Km 与 kcat/Km 的统一框架",
+  "en": "Unified framework that predicts kcat, Km and kcat/Km from pretrained language-model representations of enzyme sequence and substrate"
+ },
+ "org": {
+  "names": [
+   "Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences (Shenzhen Institute of Synthetic Biology)",
+   "University of Chinese Academy of Sciences",
+   "Joint BioEnergy Institute",
+   "Lawrence Berkeley National Laboratory",
+   "University of California, Berkeley (Departments of Chemical and Biomolecular Engineering and of Bioengineering)",
+   "Technical University of Denmark (Novo Nordisk Foundation Center for Biosustainability)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CN",
+  "US",
+  "DK"
+ ],
+ "model_class": {
+  "zh": "酶动力学参数回归框架",
+  "en": "Enzyme kinetic-parameter regression framework"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "GPL-3.0 (Hugging Face model card tag; the README also declares GPL-3.0)",
+  "code_license": "GPL-3.0 declared in the README; the repository has no LICENSE file (GitHub reports none). The Zenodo code archive is tagged CC BY 4.0; this is inferred to be the default Zenodo fills in for a GitHub archive without a licence file, not a separate grant by the authors (the authors do not say).",
+  "license_changed": null,
+  "note": {
+   "zh": "README 与 HF 卡写 GPL-3.0，无 LICENSE 文件；Zenodo 的 CC BY 4.0 推断为默认值",
+   "en": "README and Hugging Face card say GPL-3.0; no LICENSE file; the Zenodo archive's CC BY 4.0 is inferred to be a platform default"
+  }
+ },
+ "first_release": {
+  "date": "2023-05-18",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Research Square 预印本（Crossref 登记为期刊版的前身稿）",
+   "en": "Research Square preprint (Crossref records it as the journal version's preprint)"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.21203/rs.3.rs-2749688/v1",
+  "verification": "verified",
+  "note": {
+   "zh": "早先的 bioRxiv 稿（2022-11-23）见首次公开证据",
+   "en": "An earlier bioRxiv draft (2022-11-23) is listed under first public evidence"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2022-11-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 稿（仅 kcat，标题不同；通讯单位相同）",
+    "en": "bioRxiv draft (kcat only, different title, same corresponding institution)"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2022.11.23.517595",
+   "verification": "partial",
+   "note": {
+    "zh": "与期刊版的链接未获出版方登记，不作首发依据",
+    "en": "Not registered by the publisher as the journal version's preprint, so not used as first release"
+   }
+  },
+  "paper_v1": {
+   "date": "2023-05-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Research Square 预印本",
+    "en": "Research Square preprint"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.21203/rs.3.rs-2749688/v1",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2023-12-11",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature Communications 在线发表",
+    "en": "Nature Communications online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41467-023-44113-1",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 与论文页一致",
+    "en": "Crossref and the article page agree"
+   }
+  },
+  "code_release": {
+   "date": "2023-11-12",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 v1",
+    "en": "GitHub release v1"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2023-11-12T10:09:18Z",
+   "source_url": "https://github.com/Luo-SynBioLab/UniKP/releases/tag/v1",
+   "verification": "verified",
+   "note": {
+    "zh": "仓库 2023-05-10 创建，不作依据",
+    "en": "The repository created on 2023-05-10 is not used"
+   }
+  },
+  "weights_release": {
+   "date": "2023-05-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Hugging Face 模型仓库创建日",
+    "en": "Hugging Face model repository creation date"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": "2023-05-28T07:21:38Z",
+   "source_url": "https://huggingface.co/HanselYu/UniKP",
+   "verification": "partial",
+   "note": {
+    "zh": "仓库创建日，非逐文件上传日；不作首发依据",
+    "en": "Repository creation date, not per-file upload dates; not used as first release"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-12-30",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 提交：README 更新",
+   "en": "GitHub commit: README update"
+  },
+  "event_kind": "documentation-update",
+  "timestamp_utc": "2025-12-30T04:43:18Z",
+  "source_url": "https://github.com/Luo-SynBioLab/UniKP/commits/main",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "README 更新；最近发布仍是 2023-11 的 v1，无新权重或代码版本",
+   "en": "README update; the latest release is still v1 from 2023-11 with no new weights or code version"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近发布 v1（2023-11）；此后只有 README 提交，最近一次 2025-12",
+  "en": "Latest release v1 (2023-11); only README commits since, the last in 2025-12"
+ },
+ "what_it_does": {
+  "zh": "酶动力学参数预测：用 ProtT5-XL-UniRef50 编码酶序列、预训练 SMILES 变换器编码底物，拼接后回归 kcat、Km 与 kcat/Km；另有考虑 pH 与温度的两层版本 EF-UniKP，并比较了高值样本的重加权方法。",
+  "en": "Enzyme kinetic-parameter prediction: ProtT5-XL-UniRef50 encodes the enzyme sequence and a pretrained SMILES transformer encodes the substrate; the concatenated features regress kcat, Km and kcat/Km. A two-layer version, EF-UniKP, adds pH and temperature, and re-weighting methods for high-value samples are compared."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "DLKcat 数据集（BRENDA 与 SABIO-RK，过滤后 16,838 条）、Km 11,722 条、kcat/Km 910 条等公开库数据",
+    "en": "DLKcat dataset (BRENDA and SABIO-RK, 16,838 after filtering), 11,722 Km entries, 910 kcat/Km entries and other public-database data"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713628/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713628/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713628/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "对酪氨酸氨裂合酶（TAL）做候选挖掘与突变体实验，用作验证，见 wetlab_validation",
+    "en": "Candidate mining and mutant experiments on tyrosine ammonia lyase (TAL) used for validation; see wetlab_validation"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713628/"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "TAL 同源序列挖掘（自报）",
+    "en": "TAL-analogue mining (self-reported)"
+   },
+   "modality": "enzyme",
+   "targets": 1,
+   "designs_tested": 5,
+   "hits": 4,
+   "denominator_basis": {
+    "zh": "按预测 kcat 取前 5 条序列送测；5 条均表达成功，其中 4 条有催化活性",
+    "en": "The top 5 sequences by predicted kcat were tested; all 5 expressed and 4 showed catalytic activity"
+   },
+   "success_rate": "4/5 有催化活性 | 4 of 5 showed catalytic activity",
+   "affinity_best": null,
+   "version": "Nature Communications 论文 | Nature Communications paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713628/",
+   "date": {
+    "date": "2023-12-11",
+    "precision": "day",
+    "event_kind": "journal-publication",
+    "basis": {
+     "zh": "Nature Communications 在线发表",
+     "en": "Nature Communications online"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41467-023-44113-1",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "开发方自报，无独立复现",
+    "en": "Self-reported with no independent replication"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "RgTAL 点突变体（自报）",
+    "en": "RgTAL point mutants (self-reported)"
+   },
+   "modality": "enzyme",
+   "targets": 1,
+   "designs_tested": 10,
+   "hits": 9,
+   "denominator_basis": {
+    "zh": "按预测 kcat 与 kcat/Km 各取前 5 个突变体共 10 个送测；表 1 中 9 个有实测值，1 个不溶且无活性",
+    "en": "10 mutants were tested, the top 5 by predicted kcat and the top 5 by predicted kcat/Km; Table 1 lists measured values for 9 and one was insoluble and inactive"
+   },
+   "success_rate": "9/10 有实测值（表 1 读数，正文未单独给计数） | 9 of 10 with measured values (read from Table 1; the text gives no separate count)",
+   "affinity_best": null,
+   "version": "Nature Communications 论文 | Nature Communications paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713628/",
+   "date": {
+    "date": "2023-12-11",
+    "precision": "day",
+    "event_kind": "journal-publication",
+    "basis": {
+     "zh": "Nature Communications 在线发表",
+     "en": "Nature Communications online"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41467-023-44113-1",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "partial",
+   "note": {
+    "zh": "“有实测值”不等于活性提高；开发方自报",
+    "en": "Having a measured value does not mean improved activity; self-reported"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "EF-UniKP 候选（TALclu，自报）",
+    "en": "EF-UniKP candidates (TALclu, self-reported)"
+   },
+   "modality": "enzyme",
+   "targets": 1,
+   "designs_tested": 5,
+   "hits": 5,
+   "denominator_basis": {
+    "zh": "EF-UniKP 按预测 kcat 取前 5 条序列送测；5 条的 kcat 与 kcat/Km 均高于对照 TALclu",
+    "en": "The top 5 sequences by EF-UniKP predicted kcat were tested; all 5 had kcat and kcat/Km above the TALclu control"
+   },
+   "success_rate": "5/5 高于对照 TALclu | 5 of 5 above the TALclu control",
+   "affinity_best": null,
+   "version": "Nature Communications 论文 | Nature Communications paper",
+   "source_type": "self",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713628/",
+   "date": {
+    "date": "2023-12-11",
+    "precision": "day",
+    "event_kind": "journal-publication",
+    "basis": {
+     "zh": "Nature Communications 在线发表",
+     "en": "Nature Communications online"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41467-023-44113-1",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified",
+   "note": {
+    "zh": "开发方自报，无独立复现",
+    "en": "Self-reported with no independent replication"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-57-catpred-db",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "CatPred-DB (57a), UniKP retrained by the CatPred authors: out-of-distribution subset at <=40% sequence identity, kcat R2 0.260 and Km R2 0.449 (CatPred 0.365 and 0.475), Ki no significant difference (Welch p = 0.526)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+   "confidence": "medium",
+   "verification": "verified",
+   "note": {
+    "zh": "由竞争模型 CatPred 的作者重训，并调了 n_estimators；Ki 的 p 值正文 0.526、图例 0.539",
+    "en": "Run by the authors of the competing CatPred model, who retrained it and tuned n_estimators; the Ki p-value is 0.526 in the text and 0.539 in the legend"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "原论文：DLKcat 数据集",
+    "en": "Original paper: DLKcat dataset"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "五次随机划分的测试集平均 R² 0.68，论文称比 DLKcat 提高 20%",
+    "en": "Mean test R2 of 0.68 over five random splits, which the paper calls a 20% improvement over DLKcat"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：DLKcat 数据集上平均 R² 0.68，较 DLKcat 提高 20%；测试集 PCC 0.85，较 DLKcat 高 14%。",
+  "en": "Developers report: mean R2 of 0.68 on the DLKcat dataset, 20% above DLKcat, and test PCC of 0.85, 14% higher than DLKcat."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "CatPred 论文（竞争模型作者）重训：≤40% 同一性外推档 kcat R² 0.260、Km 0.449。",
+  "en": "CatPred paper (authors of a competing model) retrained it: kcat R2 0.260 and Km 0.449 at <=40% identity."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "中国科学院深圳先进技术研究院（深圳合成生物学研究所）与中国科学院大学团队，合作者来自美国联合生物能源研究所、劳伦斯伯克利国家实验室、加州大学伯克利分校与丹麦技术大学诺和诺德基金会生物可持续中心。",
+   "en": "A team at the Shenzhen Institute of Advanced Technology (Shenzhen Institute of Synthetic Biology) of the Chinese Academy of Sciences and the University of Chinese Academy of Sciences, with collaborators at the Joint BioEnergy Institute, Lawrence Berkeley National Laboratory, UC Berkeley and the Technical University of Denmark."
+  },
+  "funding": {
+   "zh": "论文致谢：国家重点研发计划（2018YFA0903200）、国家自然科学基金（32071421）、广东省基础与应用基础研究基金、深圳市科技计划与深圳合成生物学研究所科研计划。",
+   "en": "The paper acknowledges the National Key R&D Program of China (2018YFA0903200), NSFC (32071421), a Guangdong basic research fund, Shenzhen science and technology programmes and a Shenzhen Institute of Synthetic Biology research programme."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "GitHub 仓库含训练推理代码与预训练 SMILES 变换器；权重经 Hugging Face（个人账号）分发；README 列有多篇用 UniKP 做酶挖掘与进化的应用论文。",
+   "en": "The repository holds training and inference code and a pretrained SMILES transformer; weights are shared via a personal Hugging Face account; the README lists several application papers that used UniKP for enzyme mining and evolution."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "UniKP 在 CatPred-DB 上的成绩来自两篇竞争模型论文，不是 UniKP 作者自报。",
+   "en": "UniKP's CatPred-DB scores come from two papers on competing models, not from the UniKP authors."
+  },
+  {
+   "zh": "同一模型在 OOD 与 held-out 的数值差距很大，引用须写明是哪一档与出处。",
+   "en": "The same model scores very differently on OOD and held-out sets, so a citation must name the tier and the source."
+  },
+  {
+   "zh": "附带说明：EnzyCLIP 预印本的图注列出 UniKP 在 CatPred-DB held-out 集上 kcat R² 0.591、MAE 0.737，Km R² 0.594、MAE 0.606；同图中 CatPred 的值与 CatPred 论文表 2 完全相同，基线可能为转引，且未说明是否重训，故不计作独立评测。",
+   "en": "Side note: figure captions in the EnzyCLIP preprint list UniKP on the CatPred-DB held-out set at kcat R2 0.591 and MAE 0.737, Km R2 0.594 and MAE 0.606; the CatPred values in the same figures equal the CatPred paper's Table 2, so the baselines may be quoted rather than rerun, and retraining is not stated, so these are not counted as an independent evaluation."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "许可不一致：README 与 Hugging Face 卡写 GPL-3.0，仓库无 LICENSE 文件，Zenodo 存档标 CC BY 4.0（推断为 Zenodo 对无许可文件的 GitHub 存档所填默认值，未见作者说明）。",
+   "en": "Licences disagree: README and Hugging Face card say GPL-3.0, the repository has no LICENSE file and the Zenodo archive says CC BY 4.0 (inferred to be the default Zenodo fills in for a GitHub archive without a licence file; the authors do not say)."
+  },
+  {
+   "zh": "UniKP 原论文预测 kcat、Km、kcat/Km，不含 Ki；CatPred 论文的 Ki 比较是其重训所得，p 值正文与图例不同。",
+   "en": "The original paper predicts kcat, Km and kcat/Km, not Ki; the CatPred paper's Ki comparison comes from its own retraining and its p-values differ between text and legend."
+  },
+  {
+   "zh": "首发取 Research Square 预印本；更早的 bioRxiv 稿（2022-11，仅 kcat，标题不同）与期刊版的链接未获出版方登记。",
+   "en": "First release uses the Research Square preprint; the earlier bioRxiv draft (2022-11, kcat only, different title) is not registered by the publisher as the journal version's preprint."
+  },
+  {
+   "zh": "权重在作者个人 Hugging Face 账号下；另有第三方镜像仓库 OneScience-Group/UniKP，不是官方来源。",
+   "en": "Weights sit under a personal Hugging Face account; a third-party mirror, OneScience-Group/UniKP, also exists and is not an official source."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/s41467-023-44113-1",
+   "title": {
+    "zh": "UniKP 论文（Nature Communications，DOI）",
+    "en": "UniKP paper (Nature Communications, DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713628/",
+   "title": {
+    "zh": "UniKP 论文全文（PMC）",
+    "en": "UniKP paper full text (PMC)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.21203/rs.3.rs-2749688/v1",
+   "title": {
+    "zh": "Research Square 预印本（Crossref 登记的前身稿）",
+    "en": "Research Square preprint (preprint registered in Crossref)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2022.11.23.517595",
+   "title": {
+    "zh": "bioRxiv 早期稿（2022-11-23）",
+    "en": "Earlier bioRxiv draft (2022-11-23)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/Luo-SynBioLab/UniKP",
+   "title": {
+    "zh": "官方仓库（README、发布、提交记录）",
+    "en": "Official repository (README, release, commit history)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/HanselYu/UniKP",
+   "title": {
+    "zh": "Hugging Face 权重仓库（卡片标注 GPL-3.0）",
+    "en": "Hugging Face weights repository (card tagged GPL-3.0)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.5281/zenodo.10115498",
+   "title": {
+    "zh": "Zenodo 代码存档（v1）",
+    "en": "Zenodo code archive (v1)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+   "title": {
+    "zh": "CatPred 论文（UniKP 在 CatPred-DB 上的重训对比）",
+    "en": "CatPred paper (retrained UniKP comparison on CatPred-DB)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2512.00379",
+   "title": {
+    "zh": "EnzyCLIP 论文（held-out 对比）",
+    "en": "EnzyCLIP paper (held-out comparison)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "EnzyCLIP 数值由配对成绩降为附带说明；Zenodo 存档的 CC BY 4.0 注明为推断的平台默认值。",
+    "en": "The EnzyCLIP values move from the paired result to a side note, and the Zenodo archive's CC BY 4.0 is marked as an inferred platform default."
+   },
+   "source_url": "https://arxiv.org/html/2512.00379",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "reading_notes (EnzyCLIP values read from figure captions; whether baselines were rerun is not stated)",
+  "release_milestones.first_public_evidence (bioRxiv draft not registered as the journal version's preprint)",
+  "wetlab_validation[1] (count read from Table 1, not from text)",
+  "claimed_advantage (DLKcat comparison values read through a page-level summary)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-unikp/",
+  "en": "/bio/benchmark/models/unikp/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "third-party-evaluation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

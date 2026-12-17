@@ -1,0 +1,408 @@
+{
+ "id": "model-mist",
+ "kind": "model",
+ "short_slug": "mist",
+ "names": {
+  "display": {
+   "zh": "MIST",
+   "en": "MIST"
+  },
+  "full": {
+   "zh": "谱图 Transformer 代谢物推断（Metabolite Inference with Spectrum Transformers）",
+   "en": "Metabolite Inference with Spectrum Transformers"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "MIST",
+   "Metabolite Inference with Spectrum Transformers"
+  ],
+  "ambiguous_aliases": [
+   "MIST-CF",
+   "MIST + MSNovelist",
+   "MIST + Neuraldecipher"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "v1.0.x（论文版）与 v2.0.0（简化重写）是同一代码线；MIST-CF 是预测前体分子式的另一个后续模型",
+  "en": "v1.0.x (paper version) and v2.0.0 (simplified rewrite) are one code line; MIST-CF is a separate later model that predicts precursor formulae"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "用化学式 Transformer 编码串联质谱峰，预测分子指纹并检索注释结构",
+  "en": "Chemical-formula transformer that encodes MS/MS peaks to predict molecular fingerprints and retrieve structure annotations"
+ },
+ "org": {
+  "names": [
+   "Massachusetts Institute of Technology (Department of Chemical Engineering; Department of Electrical Engineering and Computer Science; Computational and Systems Biology; Abdul Latif Jameel Clinic for Machine Learning in Health)",
+   "Broad Institute of MIT and Harvard",
+   "Massachusetts General Hospital and Harvard Medical School (Center for Computational and Integrative Biology; Department of Molecular Biology)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "谱图到分子指纹 Transformer",
+  "en": "Spectrum-to-fingerprint transformer"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Zenodo record 8316682 carries the licence field 'other-open' with no licence text; the repository is MIT",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT；预训练权重在 Zenodo，许可字段为 other-open、无条款全文",
+   "en": "Code is MIT; pretrained weights are on Zenodo with the licence field other-open and no licence text"
+  }
+ },
+ "first_release": {
+  "date": "2022-12-29",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布 v1.0.0（论文代码，早于预印本两天）",
+   "en": "GitHub release v1.0.0 (the paper's code, two days before the preprint)"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": "2022-12-29T17:41:40Z",
+  "source_url": "https://github.com/samgoldman97/mist/releases",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2022-12-31",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.12.30.522318",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2023-08-17",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature Machine Intelligence 在线发表",
+    "en": "Nature Machine Intelligence online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s42256-023-00708-3",
+   "verification": "verified",
+   "note": {
+    "zh": "期刊页面与 Crossref 均为 2023-08-17",
+    "en": "Journal page and Crossref both give 2023-08-17"
+   }
+  },
+  "code_release": {
+   "date": "2022-12-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 v1.0.0（论文代码，早于预印本两天）",
+    "en": "GitHub release v1.0.0 (the paper's code, two days before the preprint)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2022-12-29T17:41:40Z",
+   "source_url": "https://github.com/samgoldman97/mist/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2023-09-07",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Zenodo 记录发布预训练检查点（v2.0.0，替代此前的网盘链接）",
+    "en": "Zenodo record publishes the pretrained checkpoints (v2.0.0, replacing earlier cloud-drive links)"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://zenodo.org/records/8316682",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2023-09-07",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布 v2.0.0",
+   "en": "GitHub release v2.0.0"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2023-09-07T13:43:59Z",
+  "source_url": "https://github.com/samgoldman97/mist/releases",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "去掉对 SIRIUS 的依赖、简化架构、不再提供集成模型；其后只有脚本与依赖修正（至 2024-06）",
+   "en": "Drops the SIRIUS dependency, simplifies the architecture and removes ensembles; later changes are script and dependency fixes (to 2024-06)"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近发布是 2023-09 的 v2.0.0；2024-06 后无提交",
+  "en": "Latest release is v2.0.0 of 2023-09; no commits since 2024-06"
+ },
+ "what_it_does": {
+  "zh": "把谱图表示为各峰的化学式集合，用 Transformer 编码并预测分子指纹；经对比学习训练后，可把谱与候选分子嵌入同一空间，在 PubChem、HMDB 等候选库中检索注释结构。训练时使用前向模型生成的增广谱。",
+  "en": "Represents a spectrum as the set of chemical formulae of its peaks, encodes it with a transformer and predicts a molecular fingerprint; trained contrastively it embeds spectra and candidate molecules together to retrieve structure annotations from libraries such as PubChem and HMDB. Training uses augmented spectra from a forward model."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开的 NPLIB1（canopus_train，取自 GNPS）；候选库用 PubChem 与 HMDB；预训练权重文件名为 canopus_pretrain",
+    "en": "Public NPLIB1 (canopus_train, from GNPS); PubChem and HMDB as candidate libraries; the weight files are named canopus_pretrain"
+   },
+   "source_url": "https://www.nature.com/articles/s42256-023-00708-3"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "论文的 CSI:FingerID 对比用到 NIST20 等受许可数据，不可再分发",
+    "en": "The paper's CSI:FingerID comparison used licensed data such as NIST20, which cannot be redistributed"
+   },
+   "source_url": "https://www.nature.com/articles/s42256-023-00708-3"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://www.nature.com/articles/s42256-023-00708-3"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "前瞻性分析重分析公开的 MassIVE 队列数据，未见新实验",
+    "en": "The prospective analysis reanalyses a public MassIVE cohort; no new experiments seen"
+   },
+   "source_url": "https://www.nature.com/articles/s42256-023-00708-3"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-66-massspecgym",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "MassSpecGym official results tables (protocol 66a). Retrieval track, MIST (MassSpecGym paper, listed 2025-01-14): hit rate @1 14.64% (CI 13.82-15.54), @5 34.87% (33.69-36.10), @20 59.15% (57.89-60.39), MCES @1 15.37 (15.12-15.62). De novo bonus track (DiffMS paper, listed 2025-05-27): MIST + MSNovelist Top-1 accuracy 0.00, Top-1 MCES 45.55; MIST + Neuraldecipher* Top-1 accuracy 0.00, Top-1 MCES 33.19",
+   "source_url": "https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/retrieval.csv;https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/de_novo_bonus.csv",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "检索行是基准论文自己运行的 MIST；de novo 两行是以 MIST 为编码器的组合系统，不是 MIST 单独的成绩",
+    "en": "The retrieval row is MIST as run in the benchmark paper; the two de novo rows are combined systems using MIST as the encoder, not MIST alone"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "NMI 论文：指纹预测与检索",
+    "en": "NMI paper: fingerprint prediction and retrieval"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "指纹预测在逾 70% 的标准品上优于基线；检索逾 66% 持平或更好、29% 严格更好（摘要）",
+    "en": "Fingerprint prediction beats baselines for over 70% of standards; retrieval equals or improves 66% and is strictly better for 29% (abstract)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "NMI 论文：炎症性肠病队列前瞻分析",
+    "en": "NMI paper: prospective IBD cohort analysis"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "识别新的差异代谢物结构，并注释二肽与生物碱类化合物（摘要）",
+    "en": "Identifies new differentially abundant metabolite structures and annotates dipeptides and alkaloids (abstract)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "安特卫普大学复现报告",
+    "en": "University of Antwerp reusability report"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "大体复现原结果，并在 CASMI 2022 外部数据集上评估（摘要）",
+    "en": "Largely reproduces the original results and evaluates on the external CASMI 2022 dataset (abstract)"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：指纹预测在逾 70% 的代谢物标准品上优于标准神经架构与最强核方法，检索逾 66% 持平或更好。",
+  "en": "Developers report better fingerprint prediction than standard neural architectures and the best kernel method for over 70% of standards, and equal or better retrieval for over 66%."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "安特卫普大学的复现报告（2024-09）称大体复现原结果；MassSpecGym 官方榜列有 MIST 的检索成绩。",
+  "en": "A University of Antwerp reusability report (2024-09) largely reproduces the original results; the MassSpecGym board lists MIST's retrieval result."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "麻省理工学院化学工程系、电气工程与计算机科学系、计算与系统生物学及 Jameel 诊所的学术团队，合作单位含 Broad 研究所与麻省总医院、哈佛医学院；代码在第一作者个人 GitHub 账号下。",
+   "en": "An academic team across MIT's chemical engineering, electrical engineering and computer science, computational and systems biology and the Jameel Clinic, with the Broad Institute and Massachusetts General Hospital and Harvard Medical School; the code is under the first author's personal GitHub account."
+  },
+  "funding": {
+   "zh": "论文致谢：MLPDS 联盟、美国 NIH（P30DK043351、R01AI172147）与武田医疗 AI 奖学金。",
+   "en": "The paper acknowledges the MLPDS consortium, US NIH (P30DK043351, R01AI172147) and the Takeda Healthcare AI Fellowship."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "无商业产品；后继有预测前体分子式的 MIST-CF，前向谱图预测库 MS-pred 供增广训练；权重放在 Zenodo。",
+   "en": "No commercial product; the follow-up MIST-CF predicts precursor formulae, the forward spectrum-prediction library MS-pred supplies augmentation, and weights sit on Zenodo."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "MassSpecGym 检索行的 MIST 来自基准论文自己的运行，不是 MIST 作者提交。",
+   "en": "The MIST retrieval row on MassSpecGym comes from the benchmark paper's own run, not a submission by MIST's authors."
+  },
+  {
+   "zh": "de novo 赛道的 MIST + MSNovelist 等是组合系统，Top-1 准确率为 0.00，不能记作 MIST 自身。",
+   "en": "MIST + MSNovelist and similar rows on the de novo track are combined systems with Top-1 accuracy 0.00 and are not MIST itself."
+  },
+  {
+   "zh": "v2.0.0 简化了架构并改用最坏情况的检索统计，与论文数字口径不同。",
+   "en": "v2.0.0 simplifies the architecture and counts retrieval ties in the worst case, so its numbers differ in basis from the paper's."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "首发取 GitHub v1.0.0，早于 bioRxiv v1 两天；论文于 2023-08-17 在 NMI 发表。",
+   "en": "First release uses GitHub v1.0.0, two days before bioRxiv v1; the paper appeared in NMI on 2023-08-17."
+  },
+  {
+   "zh": "论文的 CSI:FingerID 对比含 NIST20 等受许可数据，无法复现；公开权重对应公开的 NPLIB1。",
+   "en": "The paper's CSI:FingerID comparison uses licensed data such as NIST20 and cannot be reproduced; the public weights correspond to the public NPLIB1."
+  },
+  {
+   "zh": "Zenodo 权重记录只写许可字段 other-open，没有条款全文；仓库为 MIT。",
+   "en": "The Zenodo weights record gives only the licence field other-open with no text; the repository is MIT."
+  },
+  {
+   "zh": "MIST 是常见缩写，勿与其他同名方法混淆；MIST-CF 是另一个模型。",
+   "en": "MIST is a common abbreviation and should not be confused with other methods of the same name; MIST-CF is a separate model."
+  },
+  {
+   "zh": "原论文通讯作者所在课题组于 2026 年另发布 MIST 的改进实现（MIT 许可）；本页成绩均为原版 MIST。",
+   "en": "The original paper's corresponding author's group released an improved implementation of MIST in 2026 (MIT licence); the results on this page are for the original MIST."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1038/s42256-023-00708-3",
+   "title": {
+    "zh": "Nature Machine Intelligence 论文",
+    "en": "Nature Machine Intelligence paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2022.12.30.522318",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/samgoldman97/mist",
+   "title": {
+    "zh": "官方仓库（README、发布页、MIT 许可）",
+    "en": "Official repository (README, releases, MIT licence)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/8316682",
+   "title": {
+    "zh": "Zenodo：预训练权重与数据（v2.0.0）",
+    "en": "Zenodo: pretrained weights and data (v2.0.0)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://github.com/pluskal-lab/MassSpecGym",
+   "title": {
+    "zh": "MassSpecGym 官方仓库（结果表）",
+    "en": "MassSpecGym official repository (results tables)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s42256-024-00909-4",
+   "title": {
+    "zh": "安特卫普大学复现报告",
+    "en": "University of Antwerp reusability report"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/coleygroup/MIST",
+   "title": {
+    "zh": "MIST 的改进实现（2026，课题组仓库）",
+    "en": "Improved implementation of MIST (2026, group repository)"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "open_status.weights_license (no licence text on the Zenodo record)",
+  "reusability report details (abstract only)",
+  "parameter count",
+  "third-party hosting"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-mist/",
+  "en": "/bio/benchmark/models/mist/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

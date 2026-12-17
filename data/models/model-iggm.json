@@ -1,0 +1,418 @@
+{
+ "id": "model-iggm",
+ "kind": "model",
+ "short_slug": "iggm",
+ "names": {
+  "display": {
+   "zh": "IgGM / IgGM-FM",
+   "en": "IgGM / IgGM-FM"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "IgGM",
+   "IgGM-FM"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "IgGM",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-09-22",
+     "precision": "day",
+     "event_kind": "preprint-posted",
+     "basis": {
+      "zh": "bioRxiv v1",
+      "en": "bioRxiv v1"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.19.613838",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "IgGM-FM",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-09-16",
+     "precision": "day",
+     "event_kind": "preprint-posted",
+     "basis": {
+      "zh": "抗体设计基础模型版预印本",
+      "en": "Foundation-model version preprint"
+     },
+     "timestamp_utc": null,
+     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.12.675771",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "含原始 IgGM 与其基础模型版 IgGM-FM；湿实验结果出自 IgGM-FM 预印本",
+   "en": "Covers the original IgGM and its foundation-model version IgGM-FM; the wet-lab results come from the IgGM-FM preprint"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "antibody",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "抗体与纳米抗体生成模型，一个模型覆盖结构预测、从头设计、亲和力成熟与人源化",
+  "en": "Generative model for antibodies and nanobodies covering structure prediction, de novo design, maturation and humanization"
+ },
+ "org": {
+  "names": [
+   "Tencent AI for Life Sciences Lab"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "抗体生成模型",
+  "en": "Antibody generative model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重在 GitHub，MIT 许可",
+   "en": "Code and weights on GitHub under the MIT licence"
+  }
+ },
+ "first_release": {
+  "date": "2024-09-22",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "bioRxiv v1 预印本（仓库创建日不作首发；早于会议论文）",
+   "en": "bioRxiv v1 preprint (repository creation date not used; earlier than the conference paper)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.19.613838",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-09-22",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "bioRxiv v1",
+    "en": "bioRxiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.19.613838",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-09-16",
+  "precision": "day",
+  "event_kind": "new-version",
+  "basis": {
+   "zh": "IgGM-FM 预印本发布",
+   "en": "IgGM-FM preprint posted"
+  },
+  "description": {
+   "zh": "抗体设计基础模型版 IgGM-FM 预印本发布；此后 GitHub 只有小修（最后一次 2026-05-28）",
+   "en": "The IgGM-FM foundation-model preprint was posted; later GitHub activity is small fixes (last 2026-05-28)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.12.675771",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "2025-09 后仅小修提交",
+  "en": "Only small fixes after 2025-09"
+ },
+ "what_it_does": {
+  "zh": "一个模型覆盖抗体与纳米抗体的复合物结构预测、从头设计、亲和力成熟、反向设计与人源化；基础模型版扩展了任务范围。",
+  "en": "One model covers complex structure prediction, de novo design, affinity maturation, inverse design and humanization for antibodies and nanobodies; the foundation-model version broadens the task range."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "2022-12-31 前发布的公开抗体复合物：6,448 个重轻链与 1,907 个单链复合物，聚为 2,436 组",
+    "en": "Public antibody complexes released before 2022-12-31: 6,448 heavy-light and 1,907 single-chain complexes in 2,436 clusters"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "若干抗原上的亲和力测定用于验证",
+    "en": "Affinity measurements on several antigens used for validation"
+   },
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "PD-L1 从头抗体",
+    "en": "PD-L1 de novo antibodies"
+   },
+   "modality": "antibody",
+   "targets": null,
+   "designs_tested": 60,
+   "hits": 7,
+   "denominator_basis": {
+    "zh": "每个 CDR 长度组合各生成 10,000 个候选（共 24 个组合），经编辑距离与结构/频率筛选后测试 60 条序列，7/60 为结合体",
+    "en": "10,000 candidates were generated per CDR-length combination (24 combinations), filtered by edit distance and structure/frequency, and 60 sequences were tested, with 7/60 binders"
+   },
+   "success_rate": "7/60 binders",
+   "affinity_best": "KD 0.084–2.89 nM / KD 0.084–2.89 nM",
+   "version": "bioRxiv v1",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.12.675771v1.full",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "10,000 是每个长度组合的生成量，不是 60 条的抽取池；7 条中 6 条在 ELISA 中阻断配体结合；开发方自行实验",
+    "en": "The 10,000 figure is per length combination, not the pool the 60 were drawn from; 6 of the 7 blocked ligand binding in ELISA; developer-run"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "PD-L1 抗体抑制活性（未核实）",
+    "en": "PD-L1 antibody inhibition (unverified)"
+   },
+   "modality": "antibody",
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "未核实：此前发布的最低 IC50 数值在预印本 v1 全文中查不到，故不给数字",
+    "en": "Unverified: the previously published lowest IC50 value cannot be found in the v1 full text, so no figure is given"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "bioRxiv v1",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.12.675771v1.full",
+   "date": null,
+   "verification": "unverified",
+   "note": {
+    "zh": "站上原有数值已撤回，按未核实处理",
+    "en": "The earlier published figure is withdrawn and treated as unverified"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "亲和力成熟与人源化",
+    "en": "Affinity maturation and humanization"
+   },
+   "modality": "antibody",
+   "targets": null,
+   "designs_tested": 20,
+   "hits": 5,
+   "denominator_basis": {
+    "zh": "按生成频率选 20 个候选，得到 5 个人源化抗体",
+    "en": "20 candidates selected by generation frequency, yielding 5 humanized antibodies"
+   },
+   "success_rate": null,
+   "affinity_best": "KD 由 52.02 nM 降至 9.753 nM（5.3 倍）；人源化变体 0.139–0.486 nM / KD from 52.02 nM to 9.753 nM (5.3x); humanized variants 0.139–0.486 nM",
+   "version": "bioRxiv v1",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.12.675771v1.full",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "全部数值已核实；开发方自行实验",
+    "en": "All figures verified; developer-run"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-36-aintibody",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": null,
+   "source_url": "https://github.com/TencentAI4S/IgGM",
+   "confidence": "low",
+   "verification": "partial",
+   "note": {
+    "zh": "团队自称在亲和力优化赛道获前三，组织方的逐队排名未引，置信度低",
+    "en": "The team states a top-three placement in the affinity-optimization track; the organizer's per-team ranking is not cited and confidence is low"
+   }
+  }
+ ],
+ "other_evaluations": [],
+ "claimed_advantage": {
+  "zh": "开发方称单一模型即可完成抗体结构预测、从头设计、亲和力成熟与人源化，并在 PD-L1 上得到 nM 级结合体",
+  "en": "Developers report one model handles antibody structure prediction, de novo design, maturation and humanization, with nM-level PD-L1 binders"
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出独立评测",
+  "en": "No independent evaluation found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方 Tencent AI for Life Sciences Lab（腾讯生命科学实验室，深圳）是腾讯的内部实验室；IgGM 论文发表于 ICLR 2025，多位作者同为该实验室 [[m:model-tfold|tFold]] 论文的通讯作者。",
+   "en": "The developer, Tencent AI for Life Sciences Lab in Shenzhen, is an in-house Tencent lab; the IgGM paper appeared at ICLR 2025, and several of its authors are also corresponding authors of the lab's [[m:model-tfold|tFold]] paper."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "腾讯内部实验室，未见独立融资或资助声明",
+   "en": "An in-house Tencent lab; no separate financing or funding statement found"
+  },
+  "products_partnerships": {
+   "zh": "代码在 GitHub 组织 TencentAI4S 下开源；姊妹系统 [[m:model-tfold|tFold]] 与其共享作者与评测对象。",
+   "en": "The code is released under the TencentAI4S GitHub organization; the sister system [[m:model-tfold|tFold]] shares authors and comparison targets."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-tfold",
+   "model-rfantibody",
+   "model-origin-1"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "IgGM 的 7/60 与 nM 级亲和力绝不能归给 [[m:model-tfold|tFold]]，两者曾在站上被混用",
+   "en": "IgGM's 7/60 and nM affinities must never be attributed to [[m:model-tfold|tFold]]; the two were previously mixed up on the site"
+  },
+  {
+   "zh": "AIntibody 的名次只有团队自述，未经组织方材料确认",
+   "en": "The AIntibody placement is only self-stated and not confirmed by organizer material"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "最低 IC50 的旧数值在全文中查不到，已撤回",
+   "en": "The old lowest-IC50 figure cannot be found in the full text and is withdrawn"
+  },
+  {
+   "zh": "生成量按长度组合计，不能与\"筛选池\"混算",
+   "en": "Generation counts are per length combination and must not be read as a screening pool"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.19.613838",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.12.675771",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/TencentAI4S/IgGM",
+   "title": {
+    "zh": "GitHub 仓库 TencentAI4S/IgGM",
+    "en": "GitHub repository TencentAI4S/IgGM"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://iclr.cc/virtual/2025/poster/27650",
+   "title": {
+    "zh": "官方页面 iclr.cc",
+    "en": "Official page iclr.cc"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.09.12.675771.full.pdf",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "10,000 是 60 条的抽取池",
+    "en": "The 10,000 figure was the pool the 60 were drawn from"
+   },
+   "now": {
+    "zh": "10,000 是每个 CDR 长度组合的生成量（24 个组合）",
+    "en": "The 10,000 figure is per CDR-length combination (24 combinations)"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.12.675771v1.full",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": {
+    "zh": "最低 IC50 5.29 nM",
+    "en": "Lowest IC50 5.29 nM"
+   },
+   "now": {
+    "zh": "全文查不到该数值，按未核实不给数字",
+    "en": "The value is not in the full text; treated as unverified with no figure"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.09.12.675771v1.full",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "wetlab_validation[1]"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-iggm/",
+  "en": "/bio/benchmark/models/iggm/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

@@ -1,0 +1,327 @@
+{
+ "id": "model-robin",
+ "kind": "model",
+ "short_slug": "robin",
+ "names": {
+  "display": {
+   "zh": "Robin",
+   "en": "Robin"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [],
+  "ambiguous_aliases": [
+   "Robin"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型条目，非家族",
+  "en": "Single-model entry, not a family"
+ },
+ "domain": "text-agents",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "FutureHouse 多 agent 发现系统，串联文献综述、候选提出与实验数据分析",
+  "en": "FutureHouse multi-agent discovery system linking literature review, candidate proposal and data analysis"
+ },
+ "org": {
+  "names": [
+   "FutureHouse"
+  ],
+  "global_entity_ids": [
+   "futurehouse"
+  ]
+ },
+ "org_type": "nonprofit-institute",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "多 agent 科研发现系统",
+  "en": "Multi-agent discovery system"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": "Apache-2.0 (repository LICENSE file)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0，无自有权重；依赖 Edison 平台（购买额度，数据分析必需）与第三方大模型密钥",
+   "en": "Code is Apache-2.0 with no weights of its own; it depends on the Edison platform (purchased credits, required for data analysis) and third-party LLM API keys"
+  }
+ },
+ "first_release": {
+  "date": "2025-05-19",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "arXiv 2505.13400 v1 提交",
+   "en": "arXiv 2505.13400 v1 submitted"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2505.13400",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2025-05-19",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2505.13400",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-05-19",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "Nature 发表",
+    "en": "Nature publication"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.nature.com/articles/s41586-026-10652-y",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-05-19",
+  "precision": "day",
+  "event_kind": "journal-publication",
+  "basis": {
+   "zh": "Nature 期刊发表",
+   "en": "Nature journal publication"
+  },
+  "description": {
+   "zh": "论文正式发表于 Nature",
+   "en": "Paper published in Nature"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://www.nature.com/articles/s41586-026-10652-y",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有期刊发表",
+  "en": "Journal publication within 12 months"
+ },
+ "what_it_does": {
+  "zh": "由三个 agent（Crow、Falcon、Finch）组成，分别负责文献综述、候选提出和实验数据分析；在干性年龄相关性黄斑变性上做了演示，提出的候选药由湿实验检验。",
+  "en": "Three agents (Crow, Falcon, Finch) handle literature review, candidate proposal and experimental data analysis; demonstrated on dry age-related macular degeneration, with proposed candidates tested in the wet lab."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "基座模型与检索工具使用公开文献",
+    "en": "Base model and retrieval tools use public literature"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "细胞吞噬实验检验候选",
+    "en": "Cell phagocytosis assays tested candidates"
+   },
+   "source_url": "https://arxiv.org/html/2505.13400"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "干性 AMD 闭环（两轮）",
+    "en": "Dry-AMD lab-in-the-loop (two rounds)"
+   },
+   "modality": "small molecule",
+   "targets": null,
+   "designs_tested": 10,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "第 1 轮从 30 个候选中测 5 个，第 2 轮测 10 个；不报命中率",
+    "en": "Round 1 tested 5 of 30 proposed candidates, round 2 tested 10; no hit rate reported"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "paper",
+   "source_type": "self",
+   "source_url": "https://arxiv.org/html/2505.13400",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "团队自行实验与分析，非独立复现；agent 与人工对同一效应的估计不一致（7.5 倍 vs 1.75 倍），作者称需更多剂量与时间实验",
+    "en": "Team-run experiments and analysis, not independent; agent and human estimates of the same effect differ (7.5x vs 1.75x); authors call for more dose/time testing"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "干性 AMD 闭环",
+    "en": "Dry-AMD lab-in-the-loop"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "两轮细胞实验，第 1 轮测 30 个候选中的 5 个，第 2 轮测 10 个",
+    "en": "Two rounds of cell assays: 5 of 30 candidates, then 10"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "效应量冲突",
+    "en": "Effect size conflict"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "同一效应 agent 分析 7.5 倍、人工分析 1.75 倍，作者称需更多实验",
+    "en": "Same effect: agent analysis 7.5x, human 1.75x; authors call for more testing"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称这是首个自主生成假设、规划实验并分析数据、提出经验证新候选药的多 agent 系统",
+  "en": "Developers report the first multi-agent system to autonomously hypothesize, plan, analyze and propose a validated new candidate"
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出独立证据",
+  "en": "No independent evidence found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "FutureHouse 是总部在旧金山的 501(c)(3) 非营利 AI 科学实验室，官网称 2023 年成立（2023-11-01 公开宣布）；其商业分支 Edison Scientific 于 2025-11 分拆，两者为独立组织、共用办公室。",
+   "en": "FutureHouse is a San Francisco 501(c)(3) nonprofit AI-science lab that its website says was founded in 2023 (publicly announced on 2023-11-01); its commercial arm Edison Scientific was spun out in November 2025, and the two are independent organizations sharing office space."
+  },
+  "funding": {
+   "zh": "非营利机构，经费来自慈善捐赠与资助：官网称头两年由创始捐赠人资助，另获 Open Philanthropy、National Science Foundation、AI Safety Institute 等支持；无商业融资轮次。",
+   "en": "A nonprofit funded through philanthropy and grants: its website says founding donors funded its first two years, with further support from Open Philanthropy, the National Science Foundation and the AI Safety Institute, among others; it has no commercial financing rounds."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "Robin 的 arXiv 预印本作者单位为 FutureHouse 与 University of Oxford；相关产品 [[m:model-kosmos|Kosmos]] 自 2025-11 起由 Edison Scientific 运营，另有 Finch。",
+   "en": "The Robin preprint lists author affiliations at FutureHouse and the University of Oxford; the related product [[m:model-kosmos|Kosmos]] has been run by Edison Scientific since November 2025, alongside Finch."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-kosmos",
+   "model-biomni"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "湿实验由开发团队自己做，规模小，属于演示",
+   "en": "Wet-lab work is small and team-run: a demonstration"
+  },
+  {
+   "zh": "agent 与人工分析的效应量差约 4 倍，两者都应展示",
+   "en": "Agent and human effect sizes differ about 4-fold; both should be shown"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "未在 44 项 benchmark 上报告结果",
+   "en": "No results reported on any of the 44 benchmarks"
+  },
+  {
+   "zh": "第 2 轮实验规模的命中情况未报告",
+   "en": "Round-2 hit outcomes not reported"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://api.crossref.org/works/10.1038/s41586-026-10652-y",
+   "title": {
+    "zh": "Crossref 记录 10.1038/s41586-026-10652-y",
+    "en": "Crossref record 10.1038/s41586-026-10652-y"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://futurehouse.org/research-announcements/demonstrating-end-to-end-scientific-discovery-with-robin-a-multi-agent-system",
+   "title": {
+    "zh": "官方页面 futurehouse.org",
+    "en": "Official page futurehouse.org"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2505.13400",
+   "title": {
+    "zh": "arXiv 预印本 2505.13400",
+    "en": "arXiv preprint 2505.13400"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.nature.com/articles/s41586-026-10652-y",
+   "title": {
+    "zh": "期刊/会议论文页",
+    "en": "Journal or proceedings page"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "open_status.note",
+   "was": {
+    "zh": "备注称运行需 FutureHouse 平台密钥，代码许可未记",
+    "en": "The note said running it needs a FutureHouse platform key, and no code licence was recorded"
+   },
+   "now": {
+    "zh": "代码为 Apache-2.0，系统无自有权重；所依赖的平台现为 Edison 平台，需购买额度，数据分析环节必需",
+    "en": "The code is Apache-2.0 and the system has no weights of its own; the platform it depends on is now the Edison platform, which needs purchased credits and is required for data analysis"
+   },
+   "source_url": "https://github.com/Future-House/robin",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-robin/",
+  "en": "/bio/benchmark/models/robin/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

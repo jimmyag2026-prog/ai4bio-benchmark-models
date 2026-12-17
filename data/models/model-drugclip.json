@@ -1,0 +1,493 @@
+{
+ "id": "model-drugclip",
+ "kind": "model",
+ "short_slug": "drugclip",
+ "names": {
+  "display": {
+   "zh": "DrugCLIP",
+   "en": "DrugCLIP"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文与仓库只用 DrugCLIP 这一名称，未给展开",
+   "en": "Papers and repository use only the name DrugCLIP and give no expansion"
+  },
+  "aliases": [
+   "DrugCLIP"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "2023 年 NeurIPS 版与 2026 年 Science 版是同一方法线的两个版本，不拆成独立模型",
+  "en": "The 2023 NeurIPS version and the 2026 Science version are one method line and are not split into separate models"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "用对比学习把蛋白口袋与分子放进同一向量空间、以检索方式做虚拟筛选",
+  "en": "Contrastive-learning model that embeds protein pockets and molecules together and runs virtual screening as retrieval"
+ },
+ "org": {
+  "names": [
+   "Tsinghua University (Institute for AI Industry Research; School of Life Sciences; School of Pharmaceutical Sciences)",
+   "Peking University (School of Pharmaceutical Sciences)",
+   "Beijing Academy of Artificial Intelligence"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "对比学习的虚拟筛选模型",
+  "en": "Contrastive virtual-screening model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "CC-BY-4.0 (Hugging Face dataset repository THU-ATOM/DrugCLIP_data)",
+  "code_license": "MIT (GitHub repository LICENSE)",
+  "license_changed": null,
+  "note": {
+   "zh": "GitHub 代码为 MIT；权重与数据在 Hugging Face，标注 CC-BY-4.0；Zenodo 上的源码存档标 CC-BY-4.0，与 GitHub 仓库的 MIT 不一致，代码以 GitHub LICENSE 文件为准",
+   "en": "GitHub code is MIT; weights and data on Hugging Face are marked CC-BY-4.0; the source-code archive on Zenodo is marked CC-BY-4.0, which differs from the MIT licence of the GitHub repository, and the GitHub LICENSE file governs the code"
+  }
+ },
+ "first_release": {
+  "date": "2023-10-10",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv v1（NeurIPS 2023 版）",
+   "en": "arXiv v1 (NeurIPS 2023 version)"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2310.06367",
+  "verification": "verified",
+  "note": {
+   "zh": "Science 版的 bioRxiv 预印本 v1 为 2024-09-03",
+   "en": "The bioRxiv preprint of the Science version is v1, 2024-09-03"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2023-10-10",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1（NeurIPS 2023 版）",
+    "en": "arXiv v1 (NeurIPS 2023 version)"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2310.06367",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2026-01-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Science 在线发表（Crossref 日期）",
+    "en": "Science online (Crossref date)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1126/science.ads9530",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2025-06-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Zenodo 记录 v1（Science 论文源代码存档）",
+    "en": "Zenodo record v1 (source-code archive for the Science paper)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://zenodo.org/records/15727400",
+   "verification": "verified",
+   "note": {
+    "zh": "GitHub 仓库 2025-10 才创建，不作依据",
+    "en": "The GitHub repository was only created in 2025-10 and is not used"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-01-08",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Science 在线发表（Crossref 日期）",
+   "en": "Science online (Crossref date)"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1126/science.ads9530",
+  "verification": "verified",
+  "description": {
+   "zh": "Science 正式版把方法扩展到全基因组筛选并发布 GenomeScreenDB；此后 GitHub dev 分支只有缺陷修复",
+   "en": "The Science paper extends the method to genome-wide screening and releases GenomeScreenDB; later dev-branch commits are bug fixes"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-01 Science 正式发表；dev 分支 2026-06 仍有修复提交",
+  "en": "Published in Science 2026-01; dev branch still had fixes in 2026-06"
+ },
+ "what_it_does": {
+  "zh": "把蛋白结合口袋与小分子分别编码成向量并放入同一空间，用对比学习训练，使虚拟筛选变成向量近邻检索，而不是逐个分子对接；论文称速度比对接快至多一千万倍。Science 版另配口袋检测模块，并公开预计算结果库 GenomeScreenDB。",
+  "en": "Encodes protein binding pockets and small molecules into one vector space and trains them contrastively, so virtual screening becomes nearest-neighbour retrieval rather than docking molecule by molecule; the paper reports up to 10 million times the speed of docking. The Science version adds a pocket-detection module and a precomputed results database, GenomeScreenDB."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "NeurIPS 版：PDBbind 2019、BioLip（过滤后 122,861 对）、ChEMBL，并用 AlphaFold DB 结构做 HomoAug 扩增",
+    "en": "NeurIPS version: PDBbind 2019, BioLip (122,861 pairs after filtering) and ChEMBL, augmented with AlphaFold DB structures via HomoAug"
+   },
+   "source_url": "https://arxiv.org/html/2310.06367v1"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "NeurIPS 版论文未描述私有或商业训练数据；Science 版未核",
+    "en": "The NeurIPS paper describes no private or licensed training data; the Science version was not checked"
+   },
+   "source_url": "https://arxiv.org/html/2310.06367v1"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "NeurIPS 版论文无湿实验",
+    "en": "The NeurIPS paper has no wet-lab experiments"
+   },
+   "source_url": "https://arxiv.org/html/2310.06367v1"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "Science 摘要报告对两个靶标的湿实验验证",
+    "en": "The Science abstract reports wet-lab validation on two targets"
+   },
+   "source_url": "https://doi.org/10.1126/science.ads9530"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "去甲肾上腺素转运体（NET）湿实验验证",
+    "en": "Norepinephrine transporter (NET) wet-lab validation"
+   },
+   "targets": 1,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "摘要只给命中率，未给测试化合物数；本轮未打开正文",
+    "en": "The abstract gives only a hit rate, not the number of compounds tested; the full text was not opened"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "Science 2026",
+   "source_type": "self",
+   "source_url": "https://doi.org/10.1126/science.ads9530",
+   "date": {
+    "date": "2026-01-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "Science 在线发表（Crossref 日期）",
+     "en": "Science online (Crossref date)"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1126/science.ads9530",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "unverified"
+  },
+  {
+   "campaign": {
+    "zh": "TRIP12 湿实验验证（仅用预测结构）",
+    "en": "TRIP12 wet-lab validation (predicted structures only)"
+   },
+   "targets": 1,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "摘要只给命中率，未给测试化合物数；本轮未打开正文",
+    "en": "The abstract gives only a hit rate, not the number of compounds tested; the full text was not opened"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "Science 2026",
+   "source_type": "self",
+   "source_url": "https://doi.org/10.1126/science.ads9530",
+   "date": {
+    "date": "2026-01-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "Science 在线发表（Crossref 日期）",
+     "en": "Science online (Crossref date)"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1126/science.ads9530",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "unverified"
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-46-fep",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "FEP+ benchmark, 4-target subset (CDK2, TYK2, JNK1, P38) following Boltz-2; DrugCLIP retrained and run by the BindCLIP authors, 5 seeds: pairwise accuracy 56.4%, Kendall tau 0.14 (arXiv 2602.15236 v1, Sec. 4.2, Fig. 5)",
+   "source_url": "https://arxiv.org/pdf/2602.15236",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "数值取自正文文字（成对准确率 56.4%；Kendall tau 由 0.14 升至 0.31，前者为 DrugCLIP）；图 5 本身未读，且是第三方重训的四靶子集，非官方八靶口径",
+    "en": "Values are from the body text (pairwise accuracy 56.4%; Kendall tau rises from 0.14 for DrugCLIP to 0.31); Fig. 5 itself was not read, and this is a third-party retraining on a four-target subset, not the eight-target protocol"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "DUD-E 零样本与微调（NeurIPS 版）",
+    "en": "DUD-E zero-shot and fine-tuned (NeurIPS version)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "零样本 AUROC 80.93%、EF1% 31.89；微调 AUROC 96.59%；DUD-E 已停更，未登记配对",
+    "en": "Zero-shot AUROC 80.93%, EF1% 31.89; fine-tuned AUROC 96.59%; DUD-E is frozen, no pairing registered"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "LIT-PCBA（NeurIPS 版）",
+    "en": "LIT-PCBA (NeurIPS version)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "零样本 AUROC 57.17%、EF1% 5.51；LIT-PCBA 已停更，未登记配对",
+    "en": "Zero-shot AUROC 57.17%, EF1% 5.51; LIT-PCBA is frozen, no pairing registered"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "BindCLIP 预印本重跑 DUD-E 与 LIT-PCBA",
+    "en": "BindCLIP preprint re-run on DUD-E and LIT-PCBA"
+   },
+   "category": "third-party-evaluation",
+   "detail": {
+    "zh": "官方代码重训五个种子：DUD-E AUROC 79.29、EF1% 30.52；LIT-PCBA AUROC 55.45、EF1% 5.21",
+    "en": "Official code retrained over five seeds: DUD-E AUROC 79.29, EF1% 30.52; LIT-PCBA AUROC 55.45, EF1% 5.21"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：虚拟筛选比对接快至多一千万倍，并在计算基准上稳定优于多种基线。",
+  "en": "Developers report: virtual screening up to 10 million times faster than docking, consistently outperforming various baselines on in silico benchmarks."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "第三方预印本 BindCLIP 用官方代码重训：DUD-E AUROC 79.29，LIT-PCBA AUROC 55.45，均低于原文自报。",
+  "en": "A third-party preprint, BindCLIP, retrained it with the official code: DUD-E AUROC 79.29 and LIT-PCBA AUROC 55.45, both below the original self-reports."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "清华大学的学术团队，署名单位含智能产业研究院（AIR）、生命科学学院与药学院，另有北京大学药学院和北京智源人工智能研究院。",
+   "en": "An academic team at Tsinghua University (Institute for AI Industry Research, School of Life Sciences, School of Pharmaceutical Sciences), with Peking University's School of Pharmaceutical Sciences and the Beijing Academy of Artificial Intelligence."
+  },
+  "funding": {
+   "zh": "Science 论文经 Crossref 登记的资助：国家自然科学基金与国家重点研发计划多项课题。",
+   "en": "Funding registered for the Science paper in Crossref: several National Natural Science Foundation of China grants and National Key R&D Program of China projects."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "配套 GenomeScreenDB（约 1 万个人类蛋白对 5 亿化合物的预计算结果）；权重与数据托管在 Hugging Face 的 THU-ATOM 组织。",
+   "en": "Ships GenomeScreenDB (precomputed results for about 10,000 human proteins against 500 million compounds); weights and data are hosted under the THU-ATOM organisation on Hugging Face."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "2023 年 NeurIPS 版与 2026 年 Science 版的权重和数据划分各自独立，引用数字须注明版本。",
+   "en": "The 2023 NeurIPS and 2026 Science versions have separate weights and data splits, so cite numbers with the version."
+  },
+  {
+   "zh": "DUD-E 与 LIT-PCBA 属已停更基准，本站未登记配对；第三方重跑数值低于自报，原因未核。",
+   "en": "DUD-E and LIT-PCBA are frozen benchmarks and no pairing is registered here; third-party re-runs score below the self-reports, for reasons not checked."
+  },
+  {
+   "zh": "FEP+ 配对来自第三方预印本的四靶子集，指标是成对准确率与 Kendall tau，不是站内常用的每靶相关系数。",
+   "en": "The FEP+ pairing comes from a third-party preprint's four-target subset and uses pairwise accuracy and Kendall tau, not the per-target correlation used elsewhere on the site."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "首发日期取 NeurIPS 版 arXiv v1；GitHub 仓库 2025-10 才创建，历史提交更早，不作依据。",
+   "en": "First release uses the NeurIPS-version arXiv v1; the GitHub repository was created in 2025-10 with earlier history and is not used."
+  },
+  {
+   "zh": "GitHub 主分支停在 2024-04，更新在 dev 分支；README 称 NeurIPS 版代码为原始版本。",
+   "en": "The GitHub main branch stops at 2024-04 and updates sit on dev; the README calls the NeurIPS-version code a raw version."
+  },
+  {
+   "zh": "唯一登记的配对来自第三方预印本，且是重训后的四靶子集，仅部分核实。",
+   "en": "The only registered pairing comes from a third-party preprint's retrained four-target subset and is partly verified."
+  },
+  {
+   "zh": "Science 版的训练数据与 GenomeScreenDB 访问地址未核：Science 与 bioRxiv 原文本轮无法打开。",
+   "en": "The Science version's training data and the GenomeScreenDB address are unchecked: the Science and bioRxiv full texts could not be opened."
+  },
+  {
+   "zh": "湿实验命中率只见摘要，测试化合物数未读，故不当作数值呈现。",
+   "en": "Wet-lab hit rates appear only in the abstract and the numbers of compounds tested were not read, so they are not shown as figures."
+  },
+  {
+   "zh": "GitHub LICENSE 的版权人写的是 DP Technology，沿用自上游代码，而非清华大学。",
+   "en": "The copyright holder in the GitHub LICENSE is DP Technology, carried over from upstream code, not Tsinghua University."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2310.06367",
+   "title": {
+    "zh": "DrugCLIP 论文（arXiv，NeurIPS 2023 版）",
+    "en": "DrugCLIP paper (arXiv, NeurIPS 2023 version)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2310.06367v1",
+   "title": {
+    "zh": "DrugCLIP 论文 v1 全文",
+    "en": "DrugCLIP paper v1 full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1126/science.ads9530",
+   "title": {
+    "zh": "Science 论文（DOI，经 Crossref 与 Europe PMC 核对）",
+    "en": "Science paper (DOI, checked via Crossref and Europe PMC)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2024.09.02.610777",
+   "title": {
+    "zh": "Science 版的 bioRxiv 预印本（仅用其版本日期）",
+    "en": "bioRxiv preprint of the Science version (version dates only)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/THU-ATOM/DrugCLIP",
+   "title": {
+    "zh": "官方仓库（MIT 许可，dev 分支为活跃分支）",
+    "en": "Official repository (MIT licence; dev is the active branch)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/15727400",
+   "title": {
+    "zh": "Zenodo：Science 论文源代码存档（CC-BY-4.0）",
+    "en": "Zenodo: source-code archive for the Science paper (CC-BY-4.0)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/THU-ATOM/DrugCLIP_data",
+   "title": {
+    "zh": "Hugging Face：权重与数据（CC-BY-4.0）",
+    "en": "Hugging Face: weights and data (CC-BY-4.0)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2602.15236",
+   "title": {
+    "zh": "BindCLIP 预印本（第三方重训 DrugCLIP）",
+    "en": "BindCLIP preprint (third-party retraining of DrugCLIP)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "open_status.weights_license",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "更正权重许可出处：权重在 Hugging Face（CC-BY-4.0）；Zenodo 15727400 存的是源码，不含权重。",
+    "en": "Corrected the weights licence source: the weights are on Hugging Face (CC-BY-4.0); Zenodo record 15727400 holds source code, not weights."
+   },
+   "source_url": "https://zenodo.org/records/15727400",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "training_data (Science version)",
+  "wetlab_validation[0..1] (hit rates only in abstract; counts not read)",
+  "benchmarks_reported[0] (Fig. 5 not read; figure-to-method mapping inferred from text)",
+  "release_milestones.weights_release (no dated weights release found)",
+  "background.products_partnerships (GenomeScreenDB address)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-drugclip/",
+  "en": "/bio/benchmark/models/drugclip/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "third-party-evaluation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

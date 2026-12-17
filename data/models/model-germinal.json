@@ -1,0 +1,491 @@
+{
+ "id": "model-germinal",
+ "kind": "model",
+ "short_slug": "germinal",
+ "names": {
+  "display": {
+   "zh": "Germinal",
+   "en": "Germinal"
+  },
+  "full": null,
+  "aliases": [
+   "Germinal"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一流程，无版本族",
+  "en": "A single pipeline with no family of versions"
+ },
+ "domain": "antibody",
+ "domains_secondary": [
+  "protein"
+ ],
+ "one_liner": {
+  "zh": "开源 de novo 抗体/纳米抗体设计流程，只重设计 CDR",
+  "en": "Open-source de novo antibody and nanobody design pipeline that redesigns only the CDRs"
+ },
+ "org": {
+  "names": [
+   "Stanford University (Department of Chemical Engineering)",
+   "Arc Institute"
+  ],
+  "global_entity_ids": [
+   "arc-institute"
+  ]
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "设计（抗体/纳米抗体 CDR 重设计）",
+  "en": "Design (antibody and nanobody CDR redesign)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": "Apache-2.0 (repository LICENSE; README notes IgLM and PyRosetta need separate non-commercial licences, not included)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0；无自有权重，依赖 AF-Multimer 参数及非商业许可的 IgLM、PyRosetta",
+   "en": "Code is Apache-2.0; no own weights; relies on AF-Multimer parameters (CC BY 4.0) plus IgLM and PyRosetta, both under non-commercial licences"
+  }
+ },
+ "first_release": {
+  "date": "2025-09-24",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "预印本 v1 posted（版本接口）",
+   "en": "Preprint v1 posted (version API)"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.19.677421",
+  "verification": "verified",
+  "note": {
+   "zh": "站上原写 2025-09-19，那是 DOI 字符串里的日期",
+   "en": "The site recorded 2025-09-19, which is the date inside the DOI string"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-09-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1 posted",
+    "en": "Preprint v1 posted"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.19.677421",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-09-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "预印本 v1 posted",
+    "en": "Preprint v1 posted"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.19.677421",
+   "verification": "verified",
+   "note": {
+    "zh": "v2 为 2025-09-25",
+    "en": "v2 was posted 2025-09-25"
+   }
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-04-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "仓库最近一次提交（无打标发布）",
+    "en": "Latest repository commit (no tagged release)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/SantiagoMille/germinal",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-09-24",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "参与机构的新闻稿",
+    "en": "News post from one of the participating institutes"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://arcinstitute.org/news/building-germinal-for-ai-designed-antibody-molecules",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-04-24",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "仓库提交（无打标发布）",
+   "en": "Repository commits with no tagged release"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/SantiagoMille/germinal",
+  "verification": "partial",
+  "description": {
+   "zh": "仓库提交加入 scFv 修复、两个抗体语言模型与打分工具的依赖，以及共折叠约束修复；无打标版本，也未检出期刊版本。",
+   "en": "Repository commits add scFv fixes, dependencies on an antibody language model and a scoring tool, and co-folding restraint fixes; there is no tagged release and no journal version was found."
+  },
+  "note": {
+   "zh": "提交内容混合修复与依赖，是否算实质更新存疑",
+   "en": "The commits mix fixes and dependencies, so whether this is a substantive update is arguable"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有仓库提交，但无打标版本",
+  "en": "Repository commits within 12 months but no tagged release"
+ },
+ "what_it_does": {
+  "zh": "在固定框架上重设计互补决定区，用共折叠模型评估结合，同时用抗体语言模型约束序列的抗体样性质，目标是对指定表位出抗体而不依赖动物免疫。与 [[m:model-bindcraft|BindCraft]] 同属反传结构模型的路线，差别在面向抗体并加了抗体语言模型；相对 [[m:model-jam-2|JAM-2]]、[[m:model-latent-x2|Latent-X2]] 等闭源商业模型，它是开源学术对照。",
+  "en": "Redesigns the complementarity-determining regions on a fixed framework, scores binding with a co-folding model and constrains antibody-likeness with an antibody language model, aiming at epitope-directed antibodies without animal immunisation. It follows the same backpropagation-through-a-structure-model route as [[m:model-bindcraft|BindCraft]], differing in its antibody focus and the added language model, and serves as the open academic counterpart to closed commercial models such as [[m:model-jam-2|JAM-2]] and [[m:model-latent-x2|Latent-X2]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "无专门训练，直接使用共折叠模型与两个抗体语言模型的现成权重，其数据为公开序列与结构库",
+    "en": "No dedicated training; it reuses off-the-shelf weights from a co-folding model and two antibody language models, built on public sequence and structure archives"
+   },
+   "source_url": "https://doi.org/10.1101/2025.09.19.677421"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "湿实验只用于验证，测试据二手来源由一家基因合成公司参与",
+    "en": "Wet lab is for validation only, with testing described second-hand as involving a gene-synthesis company"
+   },
+   "source_url": "https://arcinstitute.org/news/building-germinal-for-ai-designed-antibody-molecules"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "四靶点纳米抗体实验",
+    "en": "Four-target nanobody campaign"
+   },
+   "targets": 4,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "四个靶点，每靶数十个设计先经报告基因筛选再做结合测量；具体分子分母本轮不可核",
+    "en": "Four targets with dozens of designs each, first screened by a reporter assay then measured for binding; the exact numerator and denominator could not be verified this round"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "bioRxiv v1/v2",
+   "source_type": "self",
+   "source_url": "https://arcinstitute.org/news/building-germinal-for-ai-designed-antibody-molecules",
+   "date": {
+    "date": "2025-09-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "机构新闻稿",
+     "en": "Institute news post"
+    },
+    "event_kind": "product-update",
+    "timestamp_utc": null,
+    "source_url": "https://arcinstitute.org/news/building-germinal-for-ai-designed-antibody-molecules",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "unverified",
+   "executor": {
+    "zh": "预印本称实验在学术实验室完成，测试环节据二手来源有一家基因合成公司参与",
+    "en": "The preprint places the experiments in academic labs, with a gene-synthesis company involved in testing per second-hand sources"
+   },
+   "unverified_marker": {
+    "zh": "分子分母、成功率区间与亲和力数值本轮不可核，不给数字",
+    "en": "Numerators, denominators, the success-rate range and affinity values could not be verified this round, so no numbers are given"
+   },
+   "note": {
+    "zh": "站上曾发布逐靶点命中数、4–22% 成功率与纳摩尔亲和力，本轮全文受限无法复核",
+    "en": "The site previously published per-target hit counts, a 4-22% success range and nanomolar affinities; the full text was inaccessible this round"
+   }
+  },
+  {
+   "campaign": {
+    "zh": "表位核查实验",
+    "en": "Epitope check"
+   },
+   "targets": 1,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "在预测界面残基上做丙氨酸替换，观察结合是否下降；未给设计数",
+    "en": "Alanine substitutions at predicted interface residues to see whether binding drops; no design count is given"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "bioRxiv",
+   "source_type": "self",
+   "source_url": "https://arcinstitute.org/news/building-germinal-for-ai-designed-antibody-molecules",
+   "date": {
+    "date": "2025-09-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "机构新闻稿",
+     "en": "Institute news post"
+    },
+    "event_kind": "product-update",
+    "timestamp_utc": null,
+    "source_url": "https://arcinstitute.org/news/building-germinal-for-ai-designed-antibody-molecules",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "unverified",
+   "executor": {
+    "zh": "与主实验同一批学术实验室",
+    "en": "The same academic labs as the main campaign"
+   },
+   "unverified_marker": {
+    "zh": "结合下降幅度本轮不可核，不给数字",
+    "en": "The size of the drop in binding could not be verified this round, so no number is given"
+   },
+   "note": {
+    "zh": "该实验用于说明设计结合在预测的表位上，不是成功率证据",
+    "en": "The experiment speaks to where the designs bind, not to a success rate"
+   }
+  }
+ ],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "四靶点纳米抗体实验",
+    "en": "Four-target nanobody campaign"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "四个靶点各数十个设计，先报告基因筛选后做结合测量；数值本轮不可核",
+    "en": "Dozens of designs on each of four targets, reporter screen then binding measurement; values unverifiable this round"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "表位核查",
+    "en": "Epitope check"
+   },
+   "category": "wet-lab-validation",
+   "detail": {
+    "zh": "在预测界面残基做丙氨酸替换，观察结合变化",
+    "en": "Alanine substitutions at predicted interface residues to observe the change in binding"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "内部消融",
+    "en": "Internal ablations"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "比较只用共折叠引导与加入自定义损失，以及抗体语言模型权重开关对可成药性与人源化指标的影响",
+    "en": "Compares co-folding guidance alone with added custom losses, and the antibody-language-model weight on developability and humanness measures"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：开源流程不经动物免疫，在四个受测靶点上每靶不到约一百个设计即得到纳摩尔级结合体，并因抗体语言模型引导而提高人源化程度。",
+  "en": "Developers report: an open pipeline that, without animal immunisation, yields nanomolar binders on all four tested targets from under about a hundred designs each, with humanness improved by antibody-language-model guidance."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方评测或独立复现；站内 44 个 benchmark 上无配对",
+  "en": "No third-party evaluation or independent reproduction was found, and it has no pairing among the 44 benchmarks here"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "项目由 Stanford University 化学工程系的学术实验室与 Arc Institute（加州 Palo Alto 的独立非营利研究机构，2021 年成立）合作完成，无公司实体；第一作者为该系博士生，Arc Institute 的访谈稿称项目由学生主导。",
+   "en": "A collaboration between an academic lab in Stanford University's Department of Chemical Engineering and Arc Institute, an independent nonprofit research organization in Palo Alto, California, founded in 2021; there is no company entity. The first author is a PhD student in the department, and Arc Institute's interview post describes the project as student-driven."
+  },
+  "funding": {
+   "zh": "资助列于预印本致谢，未单列金额。",
+   "en": "Funding is listed in the preprint acknowledgements with no amounts given."
+  },
+  "products_partnerships": {
+   "zh": "成果为开源流程本身；Arc Institute 另有基因组与单细胞方向的模型，如 [[m:model-evo-2|Evo 2]] 与 [[m:model-state|State]]。",
+   "en": "The output is the open pipeline itself; Arc Institute also produces genome and single-cell models such as [[m:model-evo-2|Evo 2]] and [[m:model-state|State]]."
+  },
+  "related_models": [
+   "model-bindcraft",
+   "model-jam-2",
+   "model-latent-x2",
+   "model-evo-2"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "只有四个靶点、每靶数十个设计，样本小，且为预印本、未经同行评议。",
+   "en": "Four targets with dozens of designs each is a small sample, and the work is an unreviewed preprint."
+  },
+  {
+   "zh": "站上曾发布的命中数与成功率区间本轮不可核，引用前须重取全文。",
+   "en": "The hit counts and success range previously published here could not be verified this round; the full text must be re-obtained before citing."
+  },
+  {
+   "zh": "靶点含已知较易的对象，难靶上的泛化没有证据。",
+   "en": "The target list includes known easier cases, and generalisation to hard targets is unevidenced."
+  },
+  {
+   "zh": "它是闭源商业抗体设计模型的开源对照，价值在可复核而非规模。",
+   "en": "Its value is as an open, inspectable counterpart to closed commercial antibody design models rather than scale."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "湿实验数字本轮全部不可核，页面不给数值。",
+   "en": "All wet-lab figures were unverifiable this round, so the page gives no numbers."
+  },
+  {
+   "zh": "首发日订正自 DOI 字符串日期。",
+   "en": "The first-release date is corrected away from the date inside the DOI string."
+  },
+  {
+   "zh": "仓库无打标版本，最近更新取提交日。",
+   "en": "The repository has no tagged release, so the latest update is a commit date."
+  },
+  {
+   "zh": "流程不训练自有权重，能力受上游模型限制。",
+   "en": "The pipeline trains no weights of its own and is bounded by its upstream models."
+  },
+  {
+   "zh": "站内 44 个 benchmark 上无任何配对。",
+   "en": "It has no pairing among the 44 benchmarks covered here."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1101/2025.09.19.677421",
+   "title": {
+    "zh": "预印本 2025",
+    "en": "Preprint 2025"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.19.677421",
+   "title": {
+    "zh": "预印本版本接口记录",
+    "en": "Preprint version API record"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://arcinstitute.org/news/building-germinal-for-ai-designed-antibody-molecules",
+   "title": {
+    "zh": "机构新闻稿",
+    "en": "Institute news post"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/SantiagoMille/germinal",
+   "title": {
+    "zh": "代码仓库",
+    "en": "Code repository"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2025-09-19（DOI 字符串日期）",
+   "now": "2025-09-24（预印本 v1 posted，版本接口）",
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.09.19.677421",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "wetlab_validation",
+   "was": "逐靶点命中数、4–22% 成功率与 140–560 nM 亲和力",
+   "now": "本轮全文受限，全部标未核实并撤下数字",
+   "source_url": "https://arcinstitute.org/news/building-germinal-for-ai-designed-antibody-molecules",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "代码许可留空，依赖项许可写作二手说法",
+    "en": "The code licence was blank and dependency licences were described as second-hand"
+   },
+   "now": {
+    "zh": "代码为 Apache-2.0；README 写明 IgLM 与 PyRosetta 为非商业许可、商用须另获授权",
+    "en": "Code is Apache-2.0; the README states IgLM and PyRosetta are non-commercial and commercial use needs separate licences"
+   },
+   "source_url": "https://github.com/SantiagoMille/germinal/blob/main/LICENSE",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "wetlab_validation",
+  "release_milestones.code_release",
+  "latest_update",
+  "open_status.code_license",
+  "open_status.weights",
+  "background.funding"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": "arc-institute",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-germinal/",
+  "en": "/bio/benchmark/models/germinal/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文以单词命名，无展开全名",
+  "en": "The paper uses a single word as the name with no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {}
+ },
+ "global_entity_null_reason": null,
+ "status_head": null
+}

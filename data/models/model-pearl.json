@@ -1,0 +1,465 @@
+{
+ "id": "model-pearl",
+ "kind": "model",
+ "short_slug": "pearl",
+ "names": {
+  "display": {
+   "zh": "Pearl",
+   "en": "Pearl"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无展开全名，官方只用 Pearl",
+   "en": "No expanded name; official materials use Pearl"
+  },
+  "aliases": [
+   "Pearl",
+   "Pearl-2026.1.dev",
+   "Pearl system",
+   "DeCAF-Pearl"
+  ],
+  "ambiguous_aliases": [
+   "Pearl"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型线；Pearl system 与 DeCAF-Pearl 为其推理系统与蒸馏版",
+  "en": "Single model line; Pearl system and DeCAF-Pearl are its inference system and distilled variant"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "Genesis Molecular AI 的闭源蛋白-配体共折叠模型，主打大规模物理合成结构训练",
+  "en": "Genesis Molecular AI's closed protein-ligand co-folding model, trained on large-scale physics-based synthetic structures"
+ },
+ "org": {
+  "names": [
+   "Genesis Molecular AI"
+  ],
+  "global_entity_ids": [
+   "genesis-molecular-ai"
+  ]
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "共折叠（蛋白-配体，SO(3) 等变扩散）",
+  "en": "Co-folding (protein-ligand, SO(3)-equivariant diffusion)"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "论文与官方发布页均无权重或推理代码入口，也未见 API",
+   "en": "Neither the paper nor the release page offers weights or inference code; no API found"
+  }
+ },
+ "first_release": {
+  "date": "2025-10-28",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "arXiv v1，Genesis 官方发布文同日",
+   "en": "arXiv v1, with the Genesis release post the same day"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2510.24670",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-10-28",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2510.24670",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-10-28",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "arXiv 2510.24670 v1",
+    "en": "arXiv 2510.24670 v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2510.24670",
+   "verification": "verified",
+   "note": {
+    "zh": "v2 次日发布，评测口径以 v2 正文为准",
+    "en": "v2 followed the next day; evaluation protocol is stated in the v2 text"
+   }
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-10-28",
+   "precision": "day",
+   "event_kind": "official-announcement",
+   "basis": {
+    "zh": "Genesis 官方发布文，同日公司改名新闻稿",
+    "en": "Genesis release post, with the same-day company rename press release"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://www.genesis.ml/news/introducing-pearl",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-06-10",
+  "precision": "day",
+  "event_kind": "product-update",
+  "basis": {
+   "zh": "Genesis 官方博客：DeCAF-Pearl 蒸馏",
+   "en": "Genesis blog post: DeCAF-Pearl distillation"
+  },
+  "description": {
+   "zh": "发布 DeCAF-Pearl（在 Pearl-2026.1.dev 检查点上做 flow-map 蒸馏）；此前 06-03 发布带推理时扩展与 pose 排序的 Pearl system",
+   "en": "Announced DeCAF-Pearl (flow-map distillation on the Pearl-2026.1.dev checkpoint), after the 06-03 Pearl system with inference-time scaling and pose ranking"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://www.genesis.ml/news/genesis-model-distillation",
+  "verification": "verified",
+  "note": {
+   "zh": "博客页日期取自检索结果；模型仍为专有，未见权重或 API",
+   "en": "Blog page dates taken from search results; the model remains proprietary, with no weights or API found"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有官方产品更新，模型本身闭源",
+  "en": "Official product updates within 12 months; the model itself is closed"
+ },
+ "what_it_does": {
+  "zh": "预测蛋白-配体复合物结构，推理时支持口袋条件与模板等控制；论文称性能随合成数据规模提升，并承认分布外精度下降、置信度选 pose 仍不可靠。相对 [[m:model-boltz-2|Boltz-2]] 主打 pose 精度而非亲和力；相对 [[m:model-alphafold3|AlphaFold 3]] 走合成数据路线。",
+  "en": "Predicts protein-ligand complex structures, with pocket conditioning and templates at inference. The paper says performance scales with synthetic data, and concedes out-of-distribution accuracy drops and confidence-based pose selection is unreliable. Unlike [[m:model-boltz-2|Boltz-2]] it targets pose accuracy, not affinity; unlike [[m:model-alphafold3|AlphaFold 3]] it relies on synthetic data."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB（截至 2021-09-30）加 OpenFold / AFDB 单体蒸馏；另有物理方法合成结构",
+    "en": "PDB (to 2021-09-30) plus OpenFold / AFDB monomer distillation, and physics-generated synthetic structures"
+   },
+   "source_url": "https://arxiv.org/html/2510.24670v2"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文称未使用专有实验数据",
+    "en": "The paper says no proprietary experimental data was used"
+   },
+   "source_url": "https://arxiv.org/html/2510.24670v2"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "合成结构由物理方法生成（scaling 实验 582,065 个），不是湿实验；旗舰模型合成集规模未披露",
+    "en": "Synthetic structures are physics-generated (582,065 in the scaling experiment), not wet lab; flagship set size undisclosed"
+   },
+   "source_url": "https://arxiv.org/html/2510.24670v2"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "111 个已有内部晶体结构仅作评测，非新做湿实验",
+    "en": "111 existing internal crystal structures used for evaluation only, not new wet lab"
+   },
+   "source_url": "https://arxiv.org/html/2510.24670v2"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "内部晶体结构留出评测（已有数据）",
+    "en": "Internal crystal-structure holdout (existing data)"
+   },
+   "modality": "structure",
+   "targets": null,
+   "designs_tested": null,
+   "hits": null,
+   "denominator_basis": {
+    "zh": "111 个内部晶体结构，仅作评测；训练严格只用公开数据",
+    "en": "111 internal crystal structures used for evaluation only; training strictly on public data"
+   },
+   "success_rate": null,
+   "affinity_best": null,
+   "version": "arXiv v2",
+   "source_type": "self",
+   "source_url": "https://arxiv.org/html/2510.24670v2",
+   "date": null,
+   "verification": "verified",
+   "note": {
+    "zh": "开发方自报；集合非公开、无法外部复现，不是独立复现；合成结构集不属湿实验",
+    "en": "Developer-reported; the set is private and cannot be reproduced externally, not an independent replication; the synthetic set is not wet lab"
+   }
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-05-posebusters",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "PoseBusters V2, best@5 with PB-valid filter",
+   "source_url": "https://arxiv.org/html/2510.24670v2",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "自报 best@5 加 PB-valid 口径；AlphaFold 3 取其官方 max-confidence 数字，口径混合；Boltz-2 因训练截止较晚被排除",
+    "en": "Self-reported best@5 with PB-valid; AlphaFold 3 taken from its official max-confidence figure, a mixed protocol; Boltz-2 excluded for its later training cutoff"
+   }
+  },
+  {
+   "benchmark_id": "bench-30-plinder",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "Runs N' Poses, best@5 with PB-valid filter",
+   "source_url": "https://arxiv.org/html/2510.24670v2",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "论文自报；对比基线由 Pearl 团队自行重跑",
+    "en": "Self-reported in the paper; baselines were re-run by the Pearl team"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "InternalXtals 内部晶体集",
+    "en": "InternalXtals internal crystal set"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "111 个内部晶体结构，含无条件与口袋条件两种设置；非公开、无法复现",
+    "en": "111 internal crystal structures, unconditioned and pocket-conditioned; private and not reproducible"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "OpenBind 零样本评测（Pearl system）",
+    "en": "OpenBind zero-shot evaluation (Pearl system)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "公司博客称 Pearl system 零样本超过所有共折叠模型；仅公司自述",
+    "en": "Company blog says Pearl system beats all co-folding models zero-shot; company account only"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在 [[b:bench-05-posebusters|PoseBusters]] 与 [[b:bench-30-plinder|Runs N' Poses]] 上均高于 [[m:model-alphafold3|AlphaFold 3]] 与开源模型（best@5 加 PB-valid 口径），且性能随合成数据规模提升。",
+  "en": "Developers report: it beats [[m:model-alphafold3|AlphaFold 3]] and open models on [[b:bench-05-posebusters|PoseBusters]] and [[b:bench-30-plinder|Runs N' Poses]] (best@5 with PB-valid), with performance scaling with synthetic data."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "无第三方复现；权重未公开，无法外部复核",
+  "en": "No third-party replication; weights unreleased"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Genesis Molecular AI（前身 Genesis Therapeutics）2019 年创立，总部旧金山湾区（官网联系页列 San Mateo），在 San Diego 与纽约另有据点，定位 AI 原生小分子药物发现；2025-10-28 改名并同日发布 Pearl。",
+   "en": "Genesis Molecular AI (formerly Genesis Therapeutics), founded in 2019, is headquartered in the San Francisco Bay Area (its contact page lists San Mateo) with further sites in San Diego and New York; an AI-native small-molecule drug discovery company, it renamed itself and released Pearl on 2025-10-28."
+  },
+  "funding": {
+   "zh": "风投支持，公司 2024-11 与 2025-10 稿称累计融资超 3 亿美元。2023-08 的 2 亿美元 B 轮由 a16z Bio + Health 与另一未具名生命科学投资方共同领投，Fidelity、BlackRock、NVentures 等参投；2026-05-20 Incyte 另以 4,000 万美元认购股权。",
+   "en": "Venture-backed; company releases of 2024-11 and 2025-10 state over $300M raised. The $200M Series B of 2023-08 was co-led by a16z Bio + Health and an unnamed life-sciences investor, with Fidelity, BlackRock and NVentures among participants; on 2026-05-20 Incyte also bought $40M of equity."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "Pearl 是 GEMS 平台的结构预测引擎；NVIDIA 工程合作提速训练与推理（公司口径）。药企合作有 Gilead 与 Incyte：2026-05-20 Incyte 扩展合作，首付 1.2 亿美元（8,000 万现金加 4,000 万股权），另付算力研究经费，每个项目里程碑最高 2.32 亿美元，并共享专有实验数据训练下一代 GEMS。",
+   "en": "Pearl is the structure engine of the GEMS platform; NVIDIA engineering work speeds training and inference (company figures). Pharma partners include Gilead and Incyte, whose 2026-05-20 expansion brings $120M upfront ($80M cash plus $40M equity), ongoing compute funding, up to $232M in milestones per programme and proprietary experimental data to train the next GEMS models."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-alphafold3",
+   "model-boltz-2",
+   "model-boltz-1-1x",
+   "model-chai-1",
+   "model-protenix"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "两项头条成绩都是作者自报，口径为 best@5 加 PB-valid；换成单次预测或不要求 PB-valid，数字与排序都会变。",
+   "en": "Both headline results are author-reported under best@5 with PB-valid; with single predictions or without PB-valid, both numbers and ranking change."
+  },
+  {
+   "zh": "对比中 [[m:model-alphafold3|AlphaFold 3]] 取其官方 max-confidence 口径，低于其他论文的复算值，领先幅度被口径放大。",
+   "en": "The comparison takes [[m:model-alphafold3|AlphaFold 3]] at its official max-confidence protocol, below other papers' re-runs, which inflates the margin."
+  },
+  {
+   "zh": "合成数据路线值得关注，但论文自承分布外退化，与 [[b:bench-30-plinder|Runs N' Poses]] 相似度越低越差的现象一致。",
+   "en": "The synthetic-data route is notable, but the paper admits out-of-distribution decline, matching the [[b:bench-30-plinder|Runs N' Poses]] pattern of lower similarity, worse results."
+  },
+  {
+   "zh": "内部晶体集上的优势无法外部复现，只能当作公司自述。",
+   "en": "Gains on the internal crystal set cannot be reproduced externally and are company claims only."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "论文中其他模型的成绩由 Pearl 团队重跑或引用，本页不转载这些他方数字。",
+   "en": "Other models' results in the paper were re-run or cited by the Pearl team; this page does not reproduce them."
+  },
+  {
+   "zh": "权重与推理代码均未公开，第三方无法复核。",
+   "en": "Neither weights nor inference code are public, so third parties cannot check the results."
+  },
+  {
+   "zh": "Pearl 是常用词，检索与自动链接时需防误配同名项目。",
+   "en": "Pearl is a common word; searches and auto-linking can hit unrelated projects of the same name."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2510.24670",
+   "title": {
+    "zh": "Pearl 论文（arXiv 2510.24670）",
+    "en": "Pearl paper (arXiv 2510.24670)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2510.24670v2",
+   "title": {
+    "zh": "Pearl 论文 v2 全文",
+    "en": "Pearl paper v2 full text"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.genesis.ml/news/introducing-pearl",
+   "title": {
+    "zh": "Genesis：Introducing Pearl",
+    "en": "Genesis: Introducing Pearl"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://genesis.ml/wp-content/uploads/2025/10/pearl_technical_report-1-1.pdf",
+   "title": {
+    "zh": "Pearl 技术报告 PDF",
+    "en": "Pearl technical report PDF"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://www.genesis.ml/news/genesis-model-distillation",
+   "title": {
+    "zh": "Genesis：DeCAF-Pearl 模型蒸馏",
+    "en": "Genesis: DeCAF-Pearl model distillation"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://www.genesis.ml/news/zero-shot-pearl-system-surpasses-all-cofolding-models-on-openbind",
+   "title": {
+    "zh": "Genesis：Pearl system 的 OpenBind 零样本评测",
+    "en": "Genesis: Pearl system zero-shot on OpenBind"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20251028030745/en/Genesis-Molecular-AI-Unveils-Pearl-a-Field-Leading-Foundation-Model-that-Achieves-Unprecedented-Performance-in-Drug-Protein-Structure-Prediction",
+   "title": {
+    "zh": "Genesis Molecular AI 发布 Pearl 新闻稿（2025-10-28）",
+    "en": "Genesis Molecular AI Pearl launch press release (2025-10-28)"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20230821419353/en/Genesis-Therapeutics-Closes-Oversubscribed-$200-Million-Series-B",
+   "title": {
+    "zh": "Genesis B 轮公告",
+    "en": "Genesis Series B announcement"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://techcrunch.com/2020/12/02/genesis-therapeutics-raises-52m-a-round-for-its-ai-focused-drug-discovery-mission/",
+   "title": {
+    "zh": "TechCrunch：Genesis A 轮",
+    "en": "TechCrunch: Genesis Series A"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20241113952492/en/Genesis-Therapeutics-Announces-New-Equity-Investment-and-Collaboration-with-NVIDIA-to-Optimize-Key-Computational-Methods-for-AI-powered-Drug-Discovery",
+   "title": {
+    "zh": "Genesis 与 NVIDIA 投资及合作公告",
+    "en": "Genesis NVIDIA investment and collaboration announcement"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://investor.incyte.com/news-releases/news-release-details/incyte-and-genesis-expand-molecular-ai-collaboration-accelerate",
+   "title": {
+    "zh": "Incyte 与 Genesis 扩展合作新闻稿",
+    "en": "Incyte and Genesis collaboration expansion press release"
+   },
+   "kind": "press",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 2 处错误或过时",
+    "en": "2 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.biospace.com/genesis-therapeutics-closes-oversubscribed-200-million-series-b",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-pearl/",
+  "en": "/bio/benchmark/models/pearl/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

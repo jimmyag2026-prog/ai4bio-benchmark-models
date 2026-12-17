@@ -1,0 +1,529 @@
+{
+ "id": "model-dayhoff",
+ "kind": "model",
+ "short_slug": "dayhoff",
+ "names": {
+  "display": {
+   "zh": "Dayhoff",
+   "en": "Dayhoff"
+  },
+  "full": {
+   "zh": "Dayhoff Atlas protein language models",
+   "en": "Dayhoff Atlas protein language models"
+  },
+  "aliases": [
+   "Dayhoff",
+   "Dayhoff Atlas",
+   "Dayhoff-3b-GR-HM-c",
+   "Dayhoff-3b-GR-HM",
+   "Dayhoff-3b-UR90",
+   "Dayhoff-170m-UR50",
+   "Dayhoff-170m-UR90",
+   "Dayhoff-170m-GR",
+   "Dayhoff-170m-UR50-BRu",
+   "Dayhoff-170m-UR50-BRq",
+   "Dayhoff-170m-UR50-BRn"
+  ],
+  "ambiguous_aliases": [
+   "GigaRef",
+   "BackboneRef",
+   "DayhoffRef"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "同一论文发布的 9 个变体（170M 与 3B 两个规模），按一条记录收录，数字须对应具体变体",
+  "en": "Nine variants (170M and 3B scales) released with one paper are kept in one record; numbers must be read per variant"
+ },
+ "domain": "protein",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "混合 Mamba 与 Transformer、在 GigaRef 与合成序列上训练的蛋白语言模型",
+  "en": "Hybrid Mamba and Transformer protein language models trained on GigaRef and synthetic sequences"
+ },
+ "org": {
+  "names": [
+   "Microsoft Research",
+   "Microsoft Cloud & AI"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "混合 Mamba-Transformer 蛋白语言模型",
+  "en": "Hybrid Mamba-Transformer protein language model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (Hugging Face model cards)",
+  "code_license": "MIT (GitHub repository)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重 MIT，Hugging Face 免登录；数据集另为 CC BY",
+   "en": "Code and weights are MIT and download from Hugging Face without login; the datasets are CC BY"
+  }
+ },
+ "first_release": {
+  "date": "2025-07-22",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 首个发布 v.0.1.0",
+   "en": "First GitHub release v.0.1.0"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": "2025-07-22T17:22:30Z",
+  "source_url": "https://github.com/microsoft/dayhoff/releases",
+  "verification": "verified",
+  "note": {
+   "zh": "Hugging Face 权重仓库 2025-07-04 创建，不作依据",
+   "en": "Hugging Face weight repositories were created 2025-07-04; not used"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-07-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Hugging Face Dayhoff 权重仓库创建日（当时是否公开未知）",
+    "en": "Hugging Face Dayhoff weight repositories created (visibility at that time unknown)"
+   },
+   "event_kind": "weights-release",
+   "timestamp_utc": "2025-07-04T18:12:37Z",
+   "source_url": "https://huggingface.co/api/models?author=microsoft&search=dayhoff",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-07-25",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1（bioRxiv 版本接口）",
+    "en": "bioRxiv preprint v1 (bioRxiv version API)"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.07.21.665991",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-07-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 首个发布 v.0.1.0",
+    "en": "First GitHub release v.0.1.0"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2025-07-22T17:22:30Z",
+   "source_url": "https://github.com/microsoft/dayhoff/releases",
+   "verification": "verified",
+   "note": {
+    "zh": "Hugging Face 权重仓库 2025-07-04 创建，不作依据",
+    "en": "Hugging Face weight repositories were created 2025-07-04; not used"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-07-25",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Microsoft Research 官方文章",
+    "en": "Microsoft Research article"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://www.microsoft.com/en-us/research/articles/the-dayhoff-atlas/",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-10-06",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布 v.0.1.3（发布说明称“发表版”）",
+   "en": "GitHub release v.0.1.3 (release note says 'for the Dayhoff publication')"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2026-10-06T17:38:06Z",
+  "source_url": "https://github.com/microsoft/dayhoff/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "此前 2026-07-09 预印本 v2；2026-01 起另上传训练中间检查点，已读页面未见期刊版",
+   "en": "Preprint v2 came on 2026-07-09 and intermediate training checkpoints were uploaded from 2026-01; no journal version seen"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-10 仍发布代码版本，预印本 v2 在 2026-07",
+  "en": "Code release in 2026-10 and preprint v2 in 2026-07"
+ },
+ "what_it_does": {
+  "zh": "自回归蛋白语言模型，混合 Mamba 状态空间层、Transformer 自注意力与专家混合模块，在 UniRef、GigaRef（33.4 亿条自然序列）与 BackboneRef（4,600 万条结构来源合成序列）上训练，支持双向解码。可零样本给突变打分（含插入缺失）、按同源序列条件生成；共 170M 与 3B 两个规模、9 个变体。",
+  "en": "Autoregressive protein language models mixing Mamba state-space layers, Transformer self-attention and mixture-of-experts modules, trained on UniRef, GigaRef (3.34 billion natural sequences) and BackboneRef (46 million structure-derived synthetic sequences) with decoding in both directions. They score mutations zero-shot (including indels) and generate sequences conditioned on homologs, in 170M and 3B sizes and nine variants."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "UniRef50/90、GigaRef（9 个公共宏基因组等数据库）、BackboneRef 合成序列与 OpenProteinSet 比对",
+    "en": "UniRef50/90, GigaRef (nine public metagenomic and related databases), BackboneRef synthetic sequences and OpenProteinSet alignments"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文只用公开数据库",
+    "en": "The paper uses public databases only"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf"
+  },
+  "d_wetlab_validation_only": {
+   "value": "yes",
+   "detail": {
+    "zh": "大肠杆菌表达筛选由 Ginkgo Bioworks 完成，未用于训练",
+    "en": "E. coli expression screens run by Ginkgo Bioworks and not used for training"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf"
+  }
+ },
+ "wetlab_validation": [
+  {
+   "campaign": {
+    "zh": "人工挑选序列的大肠杆菌表达",
+    "en": "Curated sequences, E. coli expression"
+   },
+   "targets": null,
+   "designs_tested": 25,
+   "hits": 16,
+   "denominator_basis": {
+    "zh": "25 条 Dayhoff-3b-UR90 人工挑选序列；两株大肠杆菌任一株在预期分子量处检出即算表达成功",
+    "en": "25 curated Dayhoff-3b-UR90 sequences; success means a band at the expected size in either of two E. coli strains"
+   },
+   "success_rate": "16/25 (64%)",
+   "affinity_best": null,
+   "version": "bioRxiv v2",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+   "date": {
+    "date": "2026-07-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv 预印本 v2",
+     "en": "bioRxiv preprint v2"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.07.21.665991",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified"
+  },
+  {
+   "campaign": {
+    "zh": "五个变体的无偏表达对比",
+    "en": "Unbiased expression comparison of five variants"
+   },
+   "targets": null,
+   "designs_tested": 144,
+   "hits": 55,
+   "denominator_basis": {
+    "zh": "每个变体各 28 至 29 条、共 144 条序列，未按结构或同源性筛选；各变体 8/29（170m-UR90）至 15/29（170m-UR50-BRn）",
+    "en": "28 to 29 sequences per variant, 144 in total, with no structure or homology filtering; per variant from 8/29 (170m-UR90) to 15/29 (170m-UR50-BRn)"
+   },
+   "success_rate": "55/144 (38.2%)",
+   "affinity_best": null,
+   "version": "bioRxiv v2",
+   "source_type": "self",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+   "date": {
+    "date": "2026-07-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "bioRxiv 预印本 v2",
+     "en": "bioRxiv preprint v2"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.07.21.665991",
+    "verification": "verified",
+    "note": null
+   },
+   "verification": "verified"
+  }
+ ],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "ProteinGym zero-shot, Table 1 of the bioRxiv preprint (v1 and v2 identical): substitutions 0.417 and indels 0.466 for Dayhoff-3b-GR-HM-c, indels 0.497 for Dayhoff-3b-UR90 (02c, 02d)",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "对照 PoET、VespaG、VESPA 的数值与官方榜单 CSV 一致；论文未写 assay 数，官方榜无 Dayhoff 条目",
+    "en": "Comparator values for PoET, VespaG and VESPA match the official board CSV; the paper gives no assay count and the board has no Dayhoff entry"
+   }
+  },
+  {
+   "benchmark_id": "bench-40-motifbench",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "MotifBench 30 problems, authors' own run with ESMFold and a BLAST novelty filter, Table S33: MotifBench score 8.36 for Dayhoff-3b-UR90 and 4.48 for Dayhoff-3b-GR-HM-c (40a)",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "成功判据含 pLDDT、基序 RMSD 与 BLAST 新颖性，非官方榜单提交",
+    "en": "Success criteria combine pLDDT, motif RMSD and BLAST novelty; not an official board submission"
+   }
+  },
+  {
+   "benchmark_id": "bench-50-motif-scaffolding",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "RFdiffusion 25-problem set, authors' own run, Table S32: 10 of 25 problems solved by Dayhoff-3b-UR90 (MotifBench score 16.32) and 9 of 25 by Dayhoff-3b-GR-HM-c (14.14) (50a)",
+   "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "判据与原论文的回折设置不同，题数口径为论文自定",
+    "en": "Criteria differ from the original paper's refolding setup; counts follow the paper's own rules"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "同源条件生成对比",
+    "en": "Homolog-conditioned generation comparison"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "对 226 个测试 MSA，与 CCMgen、EvoDiff-MSA、Prot-xLSTM 比较",
+    "en": "On 226 test MSAs, compared with CCMgen, EvoDiff-MSA and Prot-xLSTM"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "生成序列的计算质量指标",
+    "en": "In silico quality metrics of generated sequences"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "ESMFold pLDDT、自洽困惑度、FPD；论文称这些指标不能预测表达",
+    "en": "ESMFold pLDDT, self-consistency perplexity and FPD; the paper says they did not predict expression"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：Dayhoff-3b-GR-HM-c 的 ProteinGym 替换项零样本 Spearman 为 0.417，除 VESPA、VespaG 外优于其他单序列模型。",
+  "en": "Developers report: Dayhoff-3b-GR-HM-c reaches 0.417 zero-shot Spearman on ProteinGym substitutions, ahead of every single-sequence model except VESPA and VespaG."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "检索未发现第三方对 Dayhoff 的独立评测",
+  "en": "No independent third-party evaluation of Dayhoff was found in the searches"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Microsoft Research（美国马萨诸塞州剑桥）的团队，署名另含 Microsoft Cloud & AI（华盛顿州雷德蒙德）。",
+   "en": "A team at Microsoft Research (Cambridge, Massachusetts, USA), with a co-author unit at Microsoft Cloud & AI (Redmond, Washington)."
+  },
+  "funding": {
+   "zh": "论文未写资助来源，只声明无竞争利益；署名机构均为 Microsoft。",
+   "en": "The paper names no funding source and only declares no competing interests; all named institutions are Microsoft units."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "模型与数据集在 Hugging Face 与 Microsoft Foundry 提供；表达实验由 Ginkgo Bioworks 完成；GigaRef、BackboneRef、DayhoffRef 数据集为 CC BY。",
+   "en": "Models and datasets are offered on Hugging Face and Microsoft Foundry; Ginkgo Bioworks ran the expression experiments; the GigaRef, BackboneRef and DayhoffRef datasets are CC BY."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "ProteinGym 数字是单序列打分；提供同源序列时论文报告成绩反而下降。",
+   "en": "The ProteinGym figures are single-sequence scores; the paper reports lower scores when homologs are supplied."
+  },
+  {
+   "zh": "MotifBench 分数由论文自行计算，不是官方榜单提交。",
+   "en": "The MotifBench scores are computed in the paper itself and are not an official board submission."
+  },
+  {
+   "zh": "表达实验每个变体仅 28 至 29 条，论文称样本量不足以给变体排序。",
+   "en": "Only 28 to 29 sequences per variant were tested, and the paper says this is too few to rank the variants."
+  },
+  {
+   "zh": "九个变体共用一条记录，引用数字须对应具体变体。",
+   "en": "Nine variants share one record, so any figure must be read for its specific variant."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "ProteinGym 的 assay 数论文未写；与官方 CSV 一致的对照数值是推断同一版本的依据。",
+   "en": "The paper gives no ProteinGym assay count; matching comparator values are the basis for assuming the same version."
+  },
+  {
+   "zh": "MotifBench 与 RFdiffusion 题集的“成功”判据含 BLAST 新颖性，与官方流程不同。",
+   "en": "Success on the MotifBench and RFdiffusion sets includes a BLAST novelty filter, unlike the official pipelines."
+  },
+  {
+   "zh": "论文为预印本；GitHub v.0.1.3 称“发表版”，但已读页面未见期刊版本。",
+   "en": "The paper is a preprint; GitHub v.0.1.3 says 'for the publication' but no journal version was seen."
+  },
+  {
+   "zh": "Foundry 目录页为前端渲染，只读到页面标题，部署条件与价格未核。",
+   "en": "The Foundry catalogue page is rendered client-side and only its title was read; deployment terms and price were not checked."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1101/2025.07.21.665991",
+   "title": {
+    "zh": "Dayhoff Atlas 预印本（bioRxiv）",
+    "en": "Dayhoff Atlas preprint (bioRxiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+   "title": {
+    "zh": "预印本 v2 全文 PDF（Table 1、S32 至 S35、表达实验）",
+    "en": "Preprint v2 full-text PDF (Table 1, S32 to S35, expression experiments)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v1.full.pdf",
+   "title": {
+    "zh": "预印本 v1 全文 PDF",
+    "en": "Preprint v1 full-text PDF"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.07.21.665991",
+   "title": {
+    "zh": "bioRxiv 版本接口（v1 2025-07-25、v2 2026-07-09）",
+    "en": "bioRxiv version API (v1 2025-07-25, v2 2026-07-09)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://github.com/microsoft/dayhoff",
+   "title": {
+    "zh": "官方仓库（MIT）",
+    "en": "Official repository (MIT)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/microsoft/dayhoff/releases",
+   "title": {
+    "zh": "仓库发布页（v.0.1.0 至 v.0.1.3）",
+    "en": "Repository releases (v.0.1.0 to v.0.1.3)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/collections/microsoft/dayhoff-atlas-6866d679465a2685b06ee969",
+   "title": {
+    "zh": "Hugging Face Dayhoff Atlas 合集",
+    "en": "Hugging Face Dayhoff Atlas collection"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/articles/the-dayhoff-atlas/",
+   "title": {
+    "zh": "Microsoft Research 官方文章（2025-07-25）",
+    "en": "Microsoft Research article (2025-07-25)"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://raw.githubusercontent.com/OATML-Markslab/ProteinGym/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "title": {
+    "zh": "ProteinGym 零样本替换榜单 CSV（核对无 Dayhoff 条目、对照数值一致）",
+    "en": "ProteinGym zero-shot substitution board CSV (no Dayhoff entry; comparator values match)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/15265289",
+   "title": {
+    "zh": "Zenodo：复现分析所用序列与指标",
+    "en": "Zenodo: sequences and metrics for the analyses"
+   },
+   "kind": "archive",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "benchmarks_reported[0] (ProteinGym assay counts not stated)",
+  "release_milestones.first_public_evidence (repository creation date, visibility unknown)",
+  "latest_update (journal version not located)",
+  "background.funding (no funding statement)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-dayhoff/",
+  "en": "/bio/benchmark/models/dayhoff/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 3,
+  "by_relation": {
+   "self-reported-official-protocol": 1,
+   "self-reported-modified-protocol": 2
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

@@ -1,0 +1,442 @@
+{
+ "id": "model-xtrimopglm",
+ "kind": "model",
+ "short_slug": "xtrimopglm",
+ "names": {
+  "display": {
+   "zh": "xTrimoPGLM",
+   "en": "xTrimoPGLM"
+  },
+  "full": null,
+  "aliases": [
+   "xTrimoPGLM",
+   "xTrimoPGLM-100B",
+   "xT-Fold",
+   "xTrimoPGLM-Fold"
+  ],
+  "ambiguous_aliases": [
+   "xTrimo"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "多个参数规格与折叠分支作为同一记录内的版本处理",
+  "en": "Several sizes and the folding branch are treated as versions within one record"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "百图生科等提出的 100B 统一蛋白语言模型，兼做理解与生成，带折叠分支",
+  "en": "A 100B unified protein language model from BioMap and partners for understanding and generation, with a folding branch"
+ },
+ "org": {
+  "names": [
+   "BioMap",
+   "Tsinghua University",
+   "MBZUAI"
+  ],
+  "global_entity_ids": [
+   "biomap"
+  ]
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "AI 生命科学公司与两所大学的联合论文",
+  "en": "A joint paper by an AI life-science company and two universities"
+ },
+ "country": [
+  "CN",
+  "US",
+  "AE"
+ ],
+ "model_class": {
+  "zh": "蛋白语言模型 / 折叠",
+  "en": "Protein LM / folding"
+ },
+ "open_status": {
+  "code": "partial",
+  "weights": "non-commercial",
+  "weights_license": "CC-BY-NC-4.0",
+  "code_license": "CC-BY-NC-4.0",
+  "license_changed": null,
+  "note": {
+   "zh": "四档 MLM/INT4 权重无门槛公开（库名改为 proteinglm-*）；CLM 版不可访问；均非商用",
+   "en": "1B/3B/10B MLM and 100B-INT4 weights are public without a gate, repos renamed proteinglm-*; CLM versions are inaccessible; inference code only; all non-commercial"
+  }
+ },
+ "first_release": {
+  "date": "2023-07-06",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "bioRxiv 预印本 v1",
+   "en": "bioRxiv preprint v1"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.07.05.547496",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2023-07-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.07.05.547496",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2023-07-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1（arXiv 版 2024-01）",
+    "en": "bioRxiv preprint v1 (arXiv version 2024-01)"
+   },
+   "event_kind": "paper-revision",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.07.05.547496",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-04-03",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature Methods 在线发表",
+    "en": "Nature Methods online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41592-025-02636-z",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2025-03",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 仓库首次提交（仅作参考，不作首发依据）",
+    "en": "First GitHub commit (reference only, not used as first release)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/biomap-research/xTrimoPGLM",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-04-03",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Nature Methods 在线发表",
+   "en": "Nature Methods online"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s41592-025-02636-z",
+  "verification": "verified",
+  "description": {
+   "zh": "期刊版发表；此前 arXiv v2 于 2024-12-09 发布",
+   "en": "Journal version published; arXiv v2 had been posted on 2024-12-09"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近一次有出处的事件为 2025-04 期刊发表",
+  "en": "Most recent sourced event is the 2025-04 journal paper"
+ },
+ "what_it_does": {
+  "zh": "把掩码语言模型与自回归（GLM）目标放进同一个 100B 参数模型，既做蛋白表征又做序列生成；折叠分支 xT-Fold 用语言模型表征预测结构。与 [[m:model-esm3|ESM3]] 相比走\"单一超大模型\"路线，参数量远大于同期 ESM 系。",
+  "en": "Combines masked-language and autoregressive (GLM) objectives in one 100B-parameter model for both protein representation and sequence generation; the xT-Fold branch predicts structure from language-model representations. Compared with [[m:model-esm3|ESM3]] it takes the single very large model route, far larger than contemporaneous ESM models."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "约 9.39 亿条蛋白序列、2000 亿 token：UniRef90 加 ColabFoldDB 的簇与成员",
+    "en": "About 939M protein sequences, 200B tokens: UniRef90 plus ColabFoldDB clusters and members"
+   },
+   "source_url": "https://arxiv.org/abs/2401.06199"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文只列两个公开库",
+    "en": "The paper lists only two public databases"
+   },
+   "source_url": "https://arxiv.org/abs/2401.06199"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2401.06199"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2401.06199"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "多个规格被收入 ProteinGym 零样本替换官方汇总表；100B 规格不优于自家较小规格，CLM 分支明显更低",
+    "en": "Several sizes appear in the ProteinGym zero-shot substitution summary table; the 100B size does not beat the group's smaller ones and the CLM branch is much lower"
+   }
+  },
+  {
+   "benchmark_id": "bench-26-flip",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2401.06199",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "只用 FLIP 的 GB1 sampled split，且为微调后结果，不是零样本，也不是 FLIP 全套",
+    "en": "Only the FLIP GB1 sampled split, after fine-tuning; not zero-shot and not the full FLIP suite"
+   }
+  },
+  {
+   "benchmark_id": "bench-01-casp",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2401.06199",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "折叠分支在 CASP15 的 56 个目标上事后评测，不是参赛",
+    "en": "Folding branch evaluated post hoc on 56 CASP15 targets; not participation"
+   }
+  },
+  {
+   "benchmark_id": "bench-15-cameo",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2401.06199",
+   "confidence": "high",
+   "second_hand": false,
+   "note": {
+    "zh": "折叠分支在 2022-04 至 06 的 194 个 CAMEO 静态目标上事后评测",
+    "en": "Folding branch evaluated post hoc on a static set of 194 CAMEO targets from 2022-04 to 06"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "18 个蛋白理解任务",
+    "en": "18 protein understanding tasks"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "作者称 18 项中 15 项超过此前最优；多为微调口径，不能与零样本榜单混比",
+    "en": "The authors report beating prior state of the art on 15 of 18; mostly fine-tuned, not comparable with zero-shot boards"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "折叠分支与单序列方法对比",
+    "en": "Folding branch vs single-sequence methods"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "与 ESMFold、OmegaFold 比较，仍落后于使用 MSA/模板的方法（作者自报）",
+    "en": "Compared with ESMFold and OmegaFold; still behind MSA/template methods (author-reported)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：单一 100B 模型同时覆盖理解与生成，在大多数蛋白理解任务上超过此前最优，折叠分支优于其他单序列方法。",
+  "en": "Developers report: one 100B model covers understanding and generation, beats prior state of the art on most understanding tasks, and its folding branch beats other single-sequence methods."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "ProteinGym 维护方的官方汇总表收录多个规格，显示 100B 规格不优于较小规格，与\"规模在约 1B–4B 后进入平台\"的观察一致。",
+  "en": "The ProteinGym maintainers' summary table lists several sizes and shows the 100B size no better than smaller ones, consistent with the observation that pLM scaling plateaus after roughly 1B to 4B."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "百图生科（BioMap）2020 年成立，官网所列办公地依次为北京、苏州、香港科学园与美国 Palo Alto（香港科技园稿称总部在美国，口径不一），定位行业使能者、不自研药物。论文 2025-04-03 发表于 Nature Methods，署名 BioMap Research（Palo Alto）、清华大学与 MBZUAI。",
+   "en": "BioMap, founded in 2020, lists offices in Beijing, Suzhou, Hong Kong Science Park and Palo Alto (a Hong Kong Science Park release calls it US-headquartered, so accounts differ); it positions itself as an enabler rather than a drug developer. The paper appeared in Nature Methods on 2025-04-03, credited to BioMap Research (Palo Alto), Tsinghua University and MBZUAI."
+  },
+  "funding": {
+   "zh": "2021-08 据财新报道完成超过 1 亿美元 A 轮，GGV 纪源资本领投，百度、君联资本、蓝驰创投、襄禾资本参投；2024-06-24 与港投公司签署战略合作，媒体称其将领投新一轮，金额与交割未公告；2026-03 媒体称已秘密递交港股上市申请，公司未回应。",
+   "en": "Caixin reported in 2021-08 a Series A of over US$100M led by GGV Capital with Baidu, Legend Capital, Bluerun Ventures and Xianghe Capital. On 2024-06-24 it signed a strategic agreement with HKIC, which media said would lead a new round; size and closing were not announced. In 2026-03 media reported a confidential Hong Kong IPO filing, which the company did not confirm."
+  },
+  "products_partnerships": {
+   "zh": "2023-10 与赛诺菲合作开发 AI 模块（首付 1,000 万美元，里程碑最高超 10 亿美元）；同系列有 xTrimoSCPerturb/scFoundation，2026-10 另发布多模态 xTrimo V3。",
+   "en": "A 2023-10 Sanofi deal for AI modules ($10M upfront, milestones over $1B); the series also includes xTrimoSCPerturb/scFoundation, and a multimodal xTrimo V3 was announced in 2026-10."
+  },
+  "related_models": [
+   "model-esm3",
+   "model-xtrimoscperturb-scfoundation"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "100B 规模在 ProteinGym 上没有优势，官方表里大规格低于自家 3B 规格。",
+   "en": "The 100B scale shows no edge on ProteinGym; in the official table it trails the group's own 3B size."
+  },
+  {
+   "zh": "折叠成绩是小样本自报的事后评测，不是 CASP/CAMEO 参赛结果。",
+   "en": "Folding results are small-sample, self-reported post-hoc evaluations, not CASP/CAMEO entries."
+  },
+  {
+   "zh": "FLIP 只用 GB1 子任务且经微调，不等于在 FLIP 全套上领先。",
+   "en": "FLIP covers only the GB1 subtask after fine-tuning and does not mean leading on the full suite."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "\"18 项中 15 项领先\"为作者自报，多为微调口径。",
+   "en": "\"Ahead on 15 of 18\" is author-reported and mostly fine-tuned."
+  },
+  {
+   "zh": "CASP15 与 CAMEO 为赛后数据复用，不计为参赛。",
+   "en": "CASP15 and CAMEO are post-hoc data reuse, not counted as participation."
+  },
+  {
+   "zh": "权重开放范围与许可证未逐项核实。",
+   "en": "Weight availability and licences were not checked item by item."
+  },
+  {
+   "zh": "站上旧写法\"约 94B 唯一序列\"为量级错误，已按论文订正。",
+   "en": "An earlier site figure of \"about 94B unique sequences\" was an order-of-magnitude error and is corrected from the paper."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2401.06199",
+   "title": {
+    "zh": "arXiv 预印本",
+    "en": "arXiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41592-025-02636-z",
+   "title": {
+    "zh": "Nature Methods 论文",
+    "en": "Nature Methods paper"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.07.05.547496",
+   "title": {
+    "zh": "bioRxiv 版本记录",
+    "en": "bioRxiv version record"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "title": {
+    "zh": "ProteinGym 官方汇总表",
+    "en": "ProteinGym official summary table"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20231010485897/en",
+   "title": {
+    "zh": "赛诺菲合作新闻稿",
+    "en": "Sanofi collaboration press release"
+   },
+   "kind": "press",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": "2024-01-11（arXiv v1）",
+   "now": "2023-07-06（bioRxiv v1）",
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.07.05.547496",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "training_data.a_public",
+   "was": "约 94B 唯一序列",
+   "now": "约 9.39 亿条序列、2000 亿 token",
+   "source_url": "https://arxiv.org/abs/2401.06199",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.weights",
+   "was": {
+    "zh": "权重记为不明，代码与权重许可均未取到",
+    "en": "Weights were listed as unclear and neither licence had been retrieved"
+   },
+   "now": {
+    "zh": "四个权重仓库无门槛公开，代码与权重均为 CC BY-NC 4.0（非商用）；GitHub 仓库只有说明与许可文件",
+    "en": "Four weight repositories are public without a gate; code and weights are both CC BY-NC 4.0 (non-commercial); the GitHub repository holds only a readme and licence"
+   },
+   "source_url": "https://huggingface.co/biomap-research/proteinglm-10b-mlm",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "open_status.weights",
+  "open_status.code_license",
+  "release_milestones.code_release"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-xtrimopglm/",
+  "en": "/bio/benchmark/models/xtrimopglm/"
+ },
+ "names_full_null_reason": {
+  "zh": "论文未给展开全名",
+  "en": "The paper gives no expanded name"
+ },
+ "n_benchmarks_reported": {
+  "counted": 2,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 1,
+   "retrospective-dataset-use": 2
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库有开发公司页，但无该模型自身的实体页",
+  "en": "The site-wide entity library has a page for the developer but none for the model itself"
+ },
+ "status_head": null
+}

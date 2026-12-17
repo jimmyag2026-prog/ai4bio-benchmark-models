@@ -1,0 +1,363 @@
+{
+ "id": "model-autoscientists",
+ "kind": "model",
+ "short_slug": "autoscientists",
+ "names": {
+  "display": {
+   "zh": "AutoScientists",
+   "en": "AutoScientists"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文与仓库只用 AutoScientists 这一名称，未给展开",
+   "en": "Paper and repository use only the name AutoScientists and give no expansion"
+  },
+  "aliases": [
+   "AutoScientists",
+   "mims-harvard/AutoScientists",
+   "AutoScientists-Kermut"
+  ],
+  "ambiguous_aliases": [
+   "Autoresearch",
+   "OpenScientist"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "只有一个系统；AutoScientists-Kermut 是它在 ProteinGym 上发现的方法，不是独立模型",
+  "en": "There is one system; AutoScientists-Kermut is a method it discovered on ProteinGym, not a separate model"
+ },
+ "domain": "text-agents",
+ "domains_secondary": [
+  "protein"
+ ],
+ "one_liner": {
+  "zh": "去中心化的多智能体系统，自组织成小队做长时间的计算型科学实验",
+  "en": "Decentralized multi-agent system whose agents self-organize into teams for long-running computational experiments"
+ },
+ "org": {
+  "names": [
+   "Harvard Medical School",
+   "Kempner Institute for the Study of Natural and Artificial Intelligence at Harvard University",
+   "Broad Institute of MIT and Harvard",
+   "Harvard Data Science Initiative"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "多智能体科研实验系统",
+  "en": "Multi-agent experimentation system"
+ },
+ "open_status": {
+  "code": "unclear",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "仓库公开但没有 LICENSE 文件；系统自身不含权重，靠外部编码智能体运行",
+   "en": "The repository is public but has no LICENSE file; the system ships no weights and runs on external coding agents"
+  }
+ },
+ "first_release": {
+  "date": "2026-05-27",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv v1",
+   "en": "arXiv v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": "2026-05-27T15:56:12Z",
+  "source_url": "https://arxiv.org/abs/2605.28655",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2026-05-27",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv v1",
+    "en": "arXiv v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": "2026-05-27T15:56:12Z",
+   "source_url": "https://arxiv.org/abs/2605.28655",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-05-28",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 首个提交 “Initial public release”（无标签发布）",
+    "en": "First GitHub commit, 'Initial public release' (no tagged release)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2026-05-28T05:00:17Z",
+   "source_url": "https://github.com/mims-harvard/AutoScientists/commits/main",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-11-10",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv v2 修订版",
+   "en": "arXiv v2 revision"
+  },
+  "event_kind": "paper-revision",
+  "timestamp_utc": "2026-11-10T18:31:13Z",
+  "source_url": "https://arxiv.org/abs/2605.28655",
+  "verification": "verified",
+  "description": {
+   "zh": "论文 v2 修订（NeurIPS 2026 格式）；仓库自 2026-05-28 起仍只有首个提交，未核是否与 v2 同步",
+   "en": "Paper revised to v2 in NeurIPS 2026 format; the repository still holds only its first commit from 2026-05-28, and sync with v2 is unchecked"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-11 论文 v2；NeurIPS 2026 海报页已列出",
+  "en": "Paper v2 in 2026-11; listed as a NeurIPS 2026 poster"
+ },
+ "what_it_does": {
+  "zh": "去中心化的科研智能体系统：各智能体读取共享的实验状态，围绕有希望的假设自组织成小队，在占用实验算力前互相评审提案，并共享成败记录以减少重复探索。仓库把它打包成外部编码智能体加本地协调服务器的形式运行，自身没有训练权重。",
+  "en": "A decentralized research-agent system: agents read a shared experimental state, self-organize into teams around promising hypotheses, critique proposals before using experimental compute, and share successes and failures to cut redundant exploration. The repository packages it as external coding agents plus a local coordination server and ships no trained weights."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "系统是对现成编码智能体的编排；底层大模型的训练数据论文未披露",
+    "en": "The system orchestrates existing coding agents; the paper does not disclose their underlying training data"
+   },
+   "source_url": "https://arxiv.org/pdf/2605.28655"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": "https://arxiv.org/pdf/2605.28655"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": {
+    "zh": "评测均为计算实验",
+    "en": "Evaluations are computational experiments"
+   },
+   "source_url": "https://arxiv.org/pdf/2605.28655"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "论文无湿实验验证",
+    "en": "The paper has no wet-lab validation"
+   },
+   "source_url": "https://arxiv.org/pdf/2605.28655"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "ProteinGym v1.3 supervised substitution benchmark, 217 DMS assays, 5-fold CV (random, modulo, contiguous); frozen AutoScientists-Kermut recipe: mean Spearman 0.700 (random 0.783, modulo 0.681, contiguous 0.635), mean MSE 0.611; official Kermut baseline 0.657 (arXiv 2605.28655 v2, Table 2)",
+   "source_url": "https://arxiv.org/pdf/2605.28655",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "评测对象是系统发现的 AutoScientists-Kermut 方法（开发只用 ACE2-Spike 一个 assay，之后冻结），不是智能体系统本身；未收录进官方榜单",
+    "en": "What was evaluated is the AutoScientists-Kermut method the system discovered (developed on one assay, ACE2-Spike, then frozen), not the agent system itself; it is not on the official board"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "BioML-Bench 24 个任务",
+    "en": "BioML-Bench, 24 tasks"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "平均榜单百分位 74.4%（SE 6.20），Autoresearch 66.07%；该基准已停更，未登记配对",
+    "en": "Mean leaderboard percentile 74.4% (SE 6.20) versus 66.07% for Autoresearch; the benchmark is frozen, no pairing registered"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "GPT 训练优化（nanochat）",
+    "en": "GPT training optimization (nanochat)"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "达到目标 val_bpb 比 Autoresearch 快 1.9 倍；从冠军起点 93 次实验接受 7 项改进，对照 100 次为 0 项",
+    "en": "Reaches the target val_bpb 1.9x faster than Autoresearch; from a champion start it accepts 7 improvements in 93 experiments versus 0 in 100"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：BioML-Bench 24 个任务的平均榜单百分位 74.4%，比最强的对比智能体高 8.33 个百分点。",
+  "en": "Developers report: a 74.4% mean leaderboard percentile across 24 BioML-Bench tasks, 8.33 points above the strongest compared agent."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "检索未发现独立复现或第三方评测，现有数字全部来自论文与实验室页面",
+  "en": "No independent replication or third-party evaluation was found; all numbers come from the paper and lab pages"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "哈佛医学院的学术团队，论文署名单位只写哈佛大学；项目页列出的机构含哈佛医学院、Kempner 研究所、Broad 研究所与哈佛数据科学计划，自称开放科学学术项目。",
+   "en": "An academic team at Harvard Medical School; the paper byline gives only Harvard University, while the project page lists Harvard Medical School, the Kempner Institute, the Broad Institute and the Harvard Data Science Initiative, and calls it an open-science academic project."
+  },
+  "funding": {
+   "zh": "论文致谢：Kempner 研究所奖学金、NSF CAREER 奖、ARPA-H 项目，另有 Amazon、Google 与多家药企的研究奖励及盖茨基金会等资助。",
+   "en": "The paper acknowledges a Kempner fellowship, an NSF CAREER award and an ARPA-H programme, plus research awards from Amazon, Google and several pharma companies and funding from the Gates Foundation and others."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "配套项目页 autoscientists.openscientist.ai；README 指向 ClawInstitute 本地协调服务器与 ToolUniverse 工具库。",
+   "en": "Comes with the project page autoscientists.openscientist.ai; the README points to the ClawInstitute local coordination server and the ToolUniverse tool library."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-biomni"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "ProteinGym 数字来自系统发现并冻结的 AutoScientists-Kermut 方法，不是智能体系统本身，也不在官方榜单上。",
+   "en": "The ProteinGym figures belong to the AutoScientists-Kermut method the system discovered and froze, not to the agent system itself, and are not on the official board."
+  },
+  {
+   "zh": "开发阶段只用 ACE2-Spike 一个 assay；217 个 assay 上 0.657 到 0.700 是冻结后的迁移结果。",
+   "en": "Development used a single assay, ACE2-Spike; the rise from 0.657 to 0.700 over 217 assays is the frozen method's transfer result."
+  },
+  {
+   "zh": "论文按匹配的实验算力而非匹配的 token 用量比较各智能体，作者自己写明了这一点。",
+   "en": "The paper compares agents under matched experimental compute, not matched token usage, and says so itself."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "仓库公开但没有 LICENSE 文件，代码许可未声明；外部模型的条款另计。",
+   "en": "The repository is public with no LICENSE file, so the code licence is not stated; external model terms apply separately."
+  },
+  {
+   "zh": "仓库只有 2026-05-28 一个提交；论文 v2（2026-11-10）是否与代码同步未核。",
+   "en": "The repository has one commit, from 2026-05-28; whether the code matches paper v2 (2026-11-10) is unchecked."
+  },
+  {
+   "zh": "ProteinGym 数字取自论文所称表现最好的冠军方案，选自三次运行；未经官方榜单收录。",
+   "en": "The ProteinGym figures come from the best-performing champion the paper analyses, chosen from three runs, and are not on the official board."
+  },
+  {
+   "zh": "BioML-Bench 已停更，本站未登记其配对；NeurIPS 2026 仅见海报页，页面未列机构。",
+   "en": "BioML-Bench is frozen and no pairing is registered; NeurIPS 2026 shows only a poster page that lists no affiliations."
+  },
+  {
+   "zh": "项目页域名 openscientist.ai 属于哈佛项目，与站内 OpenScience（Synthetic Sciences 公司）是不同条目。",
+   "en": "The project page domain openscientist.ai belongs to the Harvard project and is a different entry from the site's OpenScience (Synthetic Sciences company)."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2605.28655",
+   "title": {
+    "zh": "AutoScientists 论文（arXiv 摘要页，v1 与 v2 日期）",
+    "en": "AutoScientists paper (arXiv abstract page, v1 and v2 dates)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2605.28655",
+   "title": {
+    "zh": "AutoScientists 论文（arXiv v2 全文）",
+    "en": "AutoScientists paper (arXiv v2 full text)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/mims-harvard/AutoScientists",
+   "title": {
+    "zh": "官方仓库（README、提交记录）",
+    "en": "Official repository (README and commit history)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://autoscientists.openscientist.ai/",
+   "title": {
+    "zh": "项目页",
+    "en": "Project page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://neurips.cc/virtual/2026/poster/151734",
+   "title": {
+    "zh": "NeurIPS 2026 海报页",
+    "en": "NeurIPS 2026 poster page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_supervised/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+   "title": {
+    "zh": "ProteinGym 官方监督榜 CSV（用于核对 Kermut 基线 0.657）",
+    "en": "ProteinGym official supervised board CSV (used to check the Kermut baseline of 0.657)"
+   },
+   "kind": "leaderboard",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "open_status.code_license (no LICENSE file)",
+  "benchmarks_reported[0] (which of the three runs the frozen champion comes from)",
+  "release_milestones.official_announcement (lab blog post seen in search results, not opened)",
+  "latest_update (code-to-v2 sync)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-autoscientists/",
+  "en": "/bio/benchmark/models/autoscientists/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-official-protocol": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

@@ -1,0 +1,395 @@
+{
+ "id": "model-protpardelle-1c",
+ "kind": "model",
+ "short_slug": "protpardelle-1c",
+ "names": {
+  "display": {
+   "zh": "Protpardelle-1c",
+   "en": "Protpardelle-1c"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "模型名，无展开全名",
+   "en": "Model name with no expanded form"
+  },
+  "aliases": [
+   "Protpardelle-1c",
+   "Protpardelle-1C"
+  ],
+  "ambiguous_aliases": [
+   "Protpardelle"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "作为一组检查点（cc58、cc83、cc89、cc91 等）整体记录；原版 Protpardelle（PNAS 2024）是前代，另属不同模型",
+  "en": "Recorded as one set of checkpoints (cc58, cc83, cc89, cc91 and others); the original Protpardelle (PNAS 2024) is the predecessor and a separate model"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "斯坦福的条件蛋白结构生成模型组，侧重基序支架与多链热点条件生成",
+  "en": "Stanford's conditional protein structure generators, focused on motif scaffolding and multi-chain hotspot-conditioned generation"
+ },
+ "org": {
+  "names": [
+   "Stanford University",
+   "Czech Technical University in Prague (CIIRC)",
+   "Masaryk University (Loschmidt Laboratories)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "CZ"
+ ],
+ "model_class": {
+  "zh": "条件蛋白结构生成（扩散）",
+  "en": "Conditional protein structure generation"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "CC BY 4.0 (Zenodo record)",
+  "code_license": "MIT (repository licence)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT；权重在 Zenodo（CC BY 4.0），推理另需下载 ProteinMPNN、LigandMPNN 与 ESMFold 权重",
+   "en": "Code is MIT; weights are on Zenodo (CC BY 4.0), and inference also needs ProteinMPNN, LigandMPNN and ESMFold weights"
+  }
+ },
+ "first_release": {
+  "date": "2025-08-12",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Zenodo 发布 Protpardelle-1c 权重记录",
+   "en": "Zenodo record for the Protpardelle-1c weights"
+  },
+  "event_kind": "new-weights",
+  "timestamp_utc": null,
+  "source_url": "https://zenodo.org/records/16817230",
+  "verification": "verified",
+  "note": {
+   "zh": "Zenodo 公开日期；CC BY 4.0",
+   "en": "Zenodo publication date; CC BY 4.0"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-06-07",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Zenodo 上的 MotifBench 样本记录（原版 Protpardelle 题名）",
+    "en": "Zenodo MotifBench samples record, titled for the original Protpardelle"
+   },
+   "event_kind": "results-published",
+   "timestamp_utc": null,
+   "source_url": "https://zenodo.org/records/15612060",
+   "verification": "partial",
+   "note": {
+    "zh": "记录题名未带 1c，与榜单条目的对应为推断",
+    "en": "The record title does not say 1c; the link to the leaderboard entry is inferred"
+   }
+  },
+  "paper_v1": {
+   "date": "2025-08-18",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "bioRxiv 预印本 v1 发布",
+    "en": "bioRxiv preprint v1 posted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.08.18.670959",
+   "verification": "verified",
+   "note": {
+    "zh": "v2 于次日 2025-08-19 发布",
+    "en": "v2 followed on 2025-08-19"
+   }
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-08-25",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 v1.3.0（最早的标签）",
+    "en": "GitHub release v1.3.0, the earliest tag"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/ProteinDesignLab/protpardelle-1c/releases",
+   "verification": "verified",
+   "note": {
+    "zh": "仓库创建日 2025-06-30 不作依据",
+    "en": "The 2025-06-30 repository creation date is not used"
+   }
+  },
+  "weights_release": {
+   "date": "2025-08-12",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Zenodo 发布 Protpardelle-1c 权重记录",
+    "en": "Zenodo record for the Protpardelle-1c weights"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://zenodo.org/records/16817230",
+   "verification": "verified",
+   "note": {
+    "zh": "Zenodo 公开日期；CC BY 4.0",
+    "en": "Zenodo publication date; CC BY 4.0"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-09-24",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布 v1.3.1",
+   "en": "GitHub release v1.3.1"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/ProteinDesignLab/protpardelle-1c/releases",
+  "verification": "verified",
+  "description": {
+   "zh": "此后仅有代码维护提交（至 2026-05-01）；2026-04 的榜单条目用较大的 cc91-large，未检出其公开权重",
+   "en": "Only code-maintenance commits followed (to 2026-05-01); a 2026-04 leaderboard entry uses a larger cc91-large for which no public weights were found"
+  },
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "最近标签 2025-09；2026-05 仍有维护提交；预印本",
+  "en": "Latest tag 2025-09 with maintenance commits to 2026-05; preprint only"
+ },
+ "what_it_does": {
+  "zh": "Protpardelle 系列的条件蛋白结构生成模型：支持带侧链条件的基序支架、全原子条件生成、多链复合物的热点条件生成与部分扩散；约 2,200 万参数，提供 cc58（骨架）、cc83（多链）、cc89（精修）、cc91（全原子）等检查点。",
+  "en": "Conditional protein structure generators in the Protpardelle line: motif scaffolding with side-chain conditioning, all-atom conditional generation, hotspot-conditioned multi-chain generation and partial diffusion; about 22M parameters, with checkpoints cc58 (backbone), cc83 (multi-chain), cc89 (refinement) and cc91 (all-atom)."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "AI-CATH（CATH 加 ESMFold 预测与 ProteinMPNN 序列）、PDB 链对界面 1,593,738 个、mdCATH 子集",
+    "en": "AI-CATH (CATH with ESMFold predictions and ProteinMPNN sequences), 1,593,738 PDB chain-pair interfaces and an mdCATH subset"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12393353/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文未提及私有数据",
+    "en": "The paper mentions no private data"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12393353/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12393353/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "评测为计算，论文称基序支架评估需实验数据但此处用 ESMFold",
+    "en": "Computational evaluation; the paper notes experimental data would be needed but uses ESMFold here"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12393353/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-40-motifbench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "MotifBench 30 problems, entries \"Protpardelle-1c\" and \"Protpardelle-1c (cc91-large)\" (40a)",
+   "source_url": "https://github.com/blt2114/MotifBench",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "榜单两个条目分数 27.83（2025-07）与 33.81（2026-04，cc91-large）；均由开发组提交",
+    "en": "Two leaderboard entries scoring 27.83 (2025-07) and 33.81 (2026-04, cc91-large), both submitted by the developers"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "RFdiffusion 与 La-Proteina 全原子基序基准",
+    "en": "RFdiffusion and La-Proteina all-atom motif benchmark"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "预印本称 cc91 在 26 个任务中解出 22 个、208 个独特解（开发方自报）",
+    "en": "The preprint says cc91 solves 22 of 26 tasks with 208 unique solutions (self-reported)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "BindCraft 轨迹对照（计算）",
+    "en": "BindCraft trajectory comparison (in silico)"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "预印本在结合体设计上与 BindCraft 做了计算对照，无湿实验",
+    "en": "The preprint compares with BindCraft on binder design in silico, with no wet-lab work"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：加入侧链条件后 MotifBench 分数由 4.97 升至 28.16，高于 RFdiffusion 的 21.27；2,200 万参数，约 40 分钟采完 3,000 个骨架，RFdiffusion 约 31 小时。",
+  "en": "Developers report: side-chain conditioning lifts the MotifBench score from 4.97 to 28.16, above RFdiffusion's 21.27; at 22M parameters it samples 3,000 backbones in about 40 minutes against about 31 hours for RFdiffusion."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "榜单条目均由开发组提交；检索未发现第三方独立复测",
+  "en": "Leaderboard entries were all submitted by the developers; no third-party re-evaluation was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "美国斯坦福大学生物工程系、生物物理系等院系的蛋白设计课题组；捷克技术大学 CIIRC 与马萨里克大学 Loschmidt 实验室成员参与。",
+   "en": "A protein-design group in Stanford University's Departments of Bioengineering and Biophysics and others, with members from CIIRC at the Czech Technical University in Prague and the Loschmidt Laboratories at Masaryk University."
+  },
+  "funding": {
+   "zh": "论文致谢列 NIH R01、NSF 研究生奖学金、默克 SEEDS 项目、斯坦福研究生奖学金、欧盟 CLARA 与 ERC FRONTIER 项目等；声明无竞争利益。",
+   "en": "Acknowledgments list an NIH R01, an NSF Graduate Research Fellowship, Merck's SEEDS Program, Stanford Graduate Fellowships and the EU CLARA and ERC FRONTIER projects among others; no competing interest is declared."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "原版 Protpardelle 发表于 PNAS 2024；1c 提供 Colab 笔记本。",
+   "en": "The original Protpardelle appeared in PNAS in 2024; a Colab notebook is provided for 1c."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "MotifBench 分数是计算自洽指标，不是实验成功率。",
+   "en": "The MotifBench score is an in-silico self-consistency metric, not an experimental success rate."
+  },
+  {
+   "zh": "榜上的 cc91-large 条目与 README 公开的检查点不是同一份，权重可得性未核。",
+   "en": "The cc91-large entry is not among the checkpoints listed in the README, and its weights availability was not checked."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "预印本最新为 v2（2025-08-19），未经同行评审；Crossref 未检出期刊版。",
+   "en": "The latest preprint is v2 (2025-08-19) without peer review; Crossref shows no journal version."
+  },
+  {
+   "zh": "首发取 Zenodo 权重记录（2025-08-12），早于预印本 v1（2025-08-18）。",
+   "en": "First release uses the Zenodo weights record (2025-08-12), earlier than preprint v1 (2025-08-18)."
+  },
+  {
+   "zh": "论文正文 MotifBench 28.16 与榜单 27.83 来自不同样本集，引用时注明来源。",
+   "en": "The paper text reports 28.16 on MotifBench while the board lists 27.83 from different samples; cite the source."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12393353/",
+   "title": {
+    "zh": "Protpardelle-1c 预印本全文（NIH 预印本存档）",
+    "en": "Protpardelle-1c preprint full text (NIH preprint archive)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.08.18.670959",
+   "title": {
+    "zh": "预印本版本记录（API）",
+    "en": "Preprint version record (API)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/ProteinDesignLab/protpardelle-1c",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/16817230",
+   "title": {
+    "zh": "权重（Zenodo）",
+    "en": "Weights (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/19828416",
+   "title": {
+    "zh": "cc91-large 的 MotifBench 样本（Zenodo）",
+    "en": "cc91-large MotifBench samples (Zenodo)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://github.com/blt2114/MotifBench",
+   "title": {
+    "zh": "MotifBench 官方榜单",
+    "en": "MotifBench official leaderboard"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11228509/",
+   "title": {
+    "zh": "原版 Protpardelle 论文（PNAS）",
+    "en": "Original Protpardelle paper (PNAS)"
+   },
+   "kind": "journal",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.first_public_evidence (link to leaderboard entry inferred)",
+  "open_status.weights for cc91-large"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-protpardelle-1c/",
+  "en": "/bio/benchmark/models/protpardelle-1c/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

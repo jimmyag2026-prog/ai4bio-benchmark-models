@@ -1,0 +1,428 @@
+{
+ "id": "model-gpt-rosalind",
+ "kind": "model",
+ "short_slug": "gpt-rosalind",
+ "names": {
+  "display": {
+   "zh": "GPT-Rosalind",
+   "en": "GPT-Rosalind"
+  },
+  "full": null,
+  "aliases": [
+   "GPT-Rosalind"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "开发方称其为生命科学系列的第一个模型，尚无其他成员",
+  "en": "The developer calls it the first model in a life-sciences series with no other members yet"
+ },
+ "domain": "text-agents",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "生命科学专用推理模型，受控准入提供",
+  "en": "Life-sciences reasoning model offered through controlled access"
+ },
+ "org": {
+  "names": [
+   "OpenAI"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "生命科学专用推理大模型",
+  "en": "Life-sciences reasoning LLM"
+ },
+ "open_status": {
+  "code": "closed",
+  "weights": "closed",
+  "weights_license": null,
+  "code_license": null,
+  "license_changed": null,
+  "note": {
+   "zh": "不公开权重，按受控准入提供；配套的生命科学插件在公开仓库",
+   "en": "No public weights and access is controlled; the companion life-sciences plugin sits in a public repository"
+  }
+ },
+ "first_release": {
+  "date": "2026-04-16",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "开发方发布公告",
+   "en": "Developer launch announcement"
+  },
+  "event_kind": "product-update",
+  "timestamp_utc": null,
+  "source_url": "https://openai.com/index/introducing-gpt-rosalind",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2026-04-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "发布公告",
+    "en": "Launch announcement"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://openai.com/index/introducing-gpt-rosalind",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2026-04-16",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "发布公告",
+    "en": "Launch announcement"
+   },
+   "event_kind": "product-update",
+   "timestamp_utc": null,
+   "source_url": "https://openai.com/index/introducing-gpt-rosalind",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-09-11",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "开发方更新公告",
+   "en": "Developer update announcement"
+  },
+  "event_kind": "product-update",
+  "timestamp_utc": null,
+  "source_url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind",
+  "verification": "partial",
+  "description": {
+   "zh": "结束研究预览，面向合格机构经受控准入全球开放，覆盖企业版助手、编码 agent 与内部工具接口。",
+   "en": "Exits research preview and opens globally to eligible organisations through controlled access, covering the enterprise assistant, the coding agent and an interface for internal tools."
+  },
+  "note": {
+   "zh": "官方页对抓取返回 403，该事件经搜索摘要确认；另有一则相关公告日期未取到",
+   "en": "The official page returns 403 to fetching and the event was confirmed through a search summary; a further related announcement's date was not retrieved"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有发布与产品更新",
+  "en": "Launch and a product update within 12 months"
+ },
+ "what_it_does": {
+  "zh": "面向生物学、药物发现与转化医学的推理模型，用于综合证据、提出假设、设计实验与完成多步研究任务；配套插件在推理时接入五十多个公共多组学数据库、文献源与生物工具。与 [[m:model-biomni|Biomni]]、[[m:model-kosmos|Kosmos]] 这类开源 agent 不同，它是基座模型加受控准入；与 [[m:model-frontier-llms|前沿通用模型]]的差别在于针对生命科学做过后训练，方法未公开。",
+  "en": "A reasoning model for biology, drug discovery and translational medicine, used to weigh evidence, propose hypotheses, design experiments and carry out multi-step research tasks, with a companion plugin reaching more than fifty public multi-omics databases, literature sources and biology tools at inference time. Unlike open agents such as [[m:model-biomni|Biomni]] and [[m:model-kosmos|Kosmos]] it is a base model behind controlled access, and unlike [[m:model-frontier-llms|frontier general models]] it has undergone life-sciences post-training by undisclosed means."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "插件接入的公共数据库是推理时的工具，不等于训练数据",
+    "en": "The databases the plugin reaches are inference-time tools, not training data"
+   },
+   "source_url": "https://openai.com/index/introducing-gpt-rosalind"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "not-disclosed",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "无公开湿实验验证；合作方只称在自身研究流程中应用或评估",
+    "en": "No public wet-lab validation; partners describe only applying or assessing it in their own workflows"
+   },
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-18-labbench",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://openai.com/index/introducing-gpt-rosalind",
+   "confidence": "medium",
+   "second_hand": false,
+   "note": {
+    "zh": "只覆盖该评测第二版 15 项中的 11 项，官方只给定性结论，无公开分数，官方榜单亦未收录",
+    "en": "Covers 11 of the second version's 15 tasks, with only qualitative statements, no published scores and no entry on the official board"
+   }
+  },
+  {
+   "benchmark_id": "bench-29-bixbench",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "second-hand",
+   "evidence_url": "https://the-decoder.com/openai-launches-gpt-rosalind-a-reasoning-model-built-for-life-sciences-research/",
+   "confidence": "medium",
+   "second_hand": true,
+   "note": {
+    "zh": "官方文字只称在有公开分数的模型中领先，未注明评测版本；具体数值只见于二手转述且各家不一致",
+    "en": "The official text claims only a lead among models with public scores and names no version; the figures appear solely in second-hand reports that disagree with each other"
+   }
+  },
+  {
+   "benchmark_id": "bench-14-pubmedqa",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "second-hand",
+   "evidence_url": "https://openai.com/index/introducing-gpt-rosalind",
+   "confidence": "high",
+   "second_hand": true,
+   "note": {
+    "zh": "官方页与转述均无报告，该格仅据本站页面判定，须显示未证实",
+    "en": "Neither the official page nor reports mention it; the cell rests on this site's own pages and must display as unconfirmed"
+   }
+  },
+  {
+   "benchmark_id": "bench-23-bioasq",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "second-hand",
+   "evidence_url": "https://openai.com/index/introducing-gpt-rosalind",
+   "confidence": "high",
+   "second_hand": true,
+   "note": {
+    "zh": "官方页与转述均无报告，该格仅据本站页面判定，须显示未证实",
+    "en": "Neither the official page nor reports mention it; the cell rests on this site's own pages and must display as unconfirmed"
+   }
+  },
+  {
+   "benchmark_id": "bench-41-bioml-bench",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "second-hand",
+   "evidence_url": "https://openai.com/index/introducing-gpt-rosalind",
+   "confidence": "high",
+   "second_hand": true,
+   "note": {
+    "zh": "官方页与转述均无报告，该格仅据本站页面判定，须显示未证实",
+    "en": "Neither the official page nor reports mention it; the cell rests on this site's own pages and must display as unconfirmed"
+   }
+  },
+  {
+   "benchmark_id": "bench-42-biomysterybench",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "second-hand",
+   "evidence_url": "https://openai.com/index/introducing-gpt-rosalind",
+   "confidence": "high",
+   "second_hand": true,
+   "note": {
+    "zh": "官方页与转述均无报告，该格仅据本站页面判定，须显示未证实",
+    "en": "Neither the official page nor reports mention it; the cell rests on this site's own pages and must display as unconfirmed"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "开发方自建生命科学评测",
+    "en": "Developer's own life-sciences evaluation"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "750 项专家编写任务，评分细则由外部专家设计、由该机构自家的另一模型按细则打分",
+    "en": "750 expert-written tasks with rubrics designed by outside experts and scored against them by another model from the same organisation"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "内部方向性评测",
+    "en": "Internal capability evaluations"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "在化学、蛋白理解、系统发育、实验设计与工具使用五个方向上与自家前几代模型对比，仅见二手转述",
+    "en": "Compared with the organisation's earlier models across chemistry, protein understanding, phylogenetics, experiment design and tool use, reported only second-hand"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "官方榜单未收录",
+    "en": "Absent from the official boards"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "两个相关评测的官方榜单均无本模型条目，自报数字无从对照",
+    "en": "Neither of the two relevant official boards lists it, so the self-reported figures cannot be checked against them"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：首个生命科学专用推理模型，在一个生物信息分析评测上于有公开分数的模型中领先，并在某实验协议评测的部分任务上胜过自家上一代，提升最明显的是分子克隆类问答。",
+  "en": "Developers report: the first life-sciences-specific reasoning model, leading among models with public scores on one bioinformatics analysis evaluation and beating their own previous model on part of a lab-protocol evaluation, with the clearest gain on molecular cloning questions."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "两个相关官方榜单均未收录本模型，未检出任何第三方评测",
+  "en": "Neither relevant official board lists it and no third-party evaluation was found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "开发方是总部在美国旧金山的 OpenAI（营利实体 OpenAI Group PBC，由非营利 OpenAI Foundation 控制）；本模型是 OpenAI 生命科学产品线的第一个模型。",
+   "en": "The developer is OpenAI, based in San Francisco (its for-profit entity OpenAI Group PBC is controlled by the nonprofit OpenAI Foundation); this is the first model in OpenAI's life-sciences line."
+  },
+  "funding": {
+   "zh": "OpenAI 于 2026-03-31 宣布完成 1220 亿美元承诺融资、投后估值 8520 亿美元，Amazon、NVIDIA、SoftBank 为 anchor 投资方，SoftBank 与 a16z、D. E. Shaw Ventures、MGX、TPG 等联合领投，Microsoft 继续参与；另有超 30 亿美元来自个人投资者。",
+   "en": "On 2026-03-31 OpenAI announced $122B in committed capital at an $852B post-money valuation, anchored by Amazon, NVIDIA and SoftBank; SoftBank co-led with a16z, D. E. Shaw Ventures, MGX, TPG and others, Microsoft continued to participate, and over $3B came from individual investors."
+  },
+  "products_partnerships": {
+   "zh": "2026-04-16 发布页点名的客户含 Amgen、Moderna、Thermo Fisher Scientific 与 Allen Institute，合作方含 Dyno Therapeutics 与 Los Alamos National Laboratory，咨询合作方为 McKinsey & Company、BCG 与 Bain & Company；2026-06-03 的更新点名 Novo Nordisk。此前 OpenAI 与 Retro Biosciences 合作开发蛋白工程模型 GPT-4b micro。",
+   "en": "The 2026-04-16 launch page names customers including Amgen, Moderna, Thermo Fisher Scientific and the Allen Institute, partners Dyno Therapeutics and Los Alamos National Laboratory, and advisory partners McKinsey & Company, BCG and Bain & Company; the 2026-06-03 update names Novo Nordisk. Earlier, OpenAI and Retro Biosciences built the protein-engineering model GPT-4b micro."
+  },
+  "related_models": [
+   "model-biomni",
+   "model-kosmos",
+   "model-co-scientist",
+   "model-frontier-llms"
+  ],
+  "funding_null_reason": null,
+  "products_partnerships_null_reason": null
+ },
+ "reading_notes": [
+  {
+   "zh": "两个评测的结果都由开发方自己运行，版本、提示与工具设置未公开，官方榜单未收录，无法与榜上分数直接比较。",
+   "en": "Both evaluations were run by the developer with version, prompts and tool settings undisclosed, and neither official board lists it, so nothing can be compared with board scores."
+  },
+  {
+   "zh": "官方文字只给定性结论，具体数值仅见于互相矛盾的二手转述，应按二手处理。",
+   "en": "The official text is qualitative and the figures appear only in second-hand reports that contradict each other, so they must be treated as second-hand."
+  },
+  {
+   "zh": "实验协议评测只在部分任务上领先，更像在某类协议设计上更强，而非全面领先。",
+   "en": "It leads on only part of the protocol evaluation, which reads as strength in one kind of protocol design rather than an across-the-board lead."
+  },
+  {
+   "zh": "受控准入使外部复现困难，自建评测由同机构的另一模型打分，裁判与被评者同源。",
+   "en": "Controlled access makes outside reproduction hard, and the in-house evaluation is scored by another model from the same organisation, so judge and subject share a source."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "权重与训练数据均不公开，无系统卡。",
+   "en": "Neither weights nor training data are public and there is no system card."
+  },
+  {
+   "zh": "官方页对抓取返回 403，多处只能经缓存或搜索摘要核对。",
+   "en": "The official page returns 403 to fetching, so several points could be checked only via cache or search summaries."
+  },
+  {
+   "zh": "四个 benchmark 的配对仅据本站页面判定，须显示未证实。",
+   "en": "Four benchmark pairings rest on this site's own pages and must display as unconfirmed."
+  },
+  {
+   "zh": "无公开湿实验验证，合作方只称在自身流程中应用。",
+   "en": "There is no public wet-lab validation; partners describe only use within their own workflows."
+  },
+  {
+   "zh": "自建评测的打分者与被评模型来自同一机构。",
+   "en": "The in-house evaluation's scorer and the model under test come from the same organisation."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://openai.com/index/introducing-gpt-rosalind",
+   "title": {
+    "zh": "开发方发布公告",
+    "en": "Developer launch announcement"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind",
+   "title": {
+    "zh": "开发方更新公告",
+    "en": "Developer update announcement"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://the-decoder.com/openai-launches-gpt-rosalind-a-reasoning-model-built-for-life-sciences-research/",
+   "title": {
+    "zh": "媒体转述（二手）",
+    "en": "Media report (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  },
+  {
+   "url": "https://help.openai.com/en/articles/20001193",
+   "title": {
+    "zh": "开发方帮助页",
+    "en": "Developer help page"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "training_data.a_public",
+  "training_data.b_private_licensed",
+  "training_data.c_own_wetlab_for_training",
+  "benchmarks_reported",
+  "other_evaluations"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-gpt-rosalind/",
+  "en": "/bio/benchmark/models/gpt-rosalind/"
+ },
+ "names_full_null_reason": {
+  "zh": "产品名，无展开全名",
+  "en": "A product name with no expanded form"
+ },
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "self-reported-modified-protocol": 1,
+   "disputed-or-unconfirmed": 5
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

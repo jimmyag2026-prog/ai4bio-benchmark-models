@@ -1,0 +1,700 @@
+{
+ "id": "bench-51-openadmet",
+ "kind": "benchmark",
+ "nn": "51",
+ "short_slug": "openadmet",
+ "names": {
+  "display": {
+   "zh": "OpenADMET 盲测系列",
+   "en": "OpenADMET blind challenges"
+  },
+  "full": {
+   "zh": "OpenADMET 盲测挑战系列（ExpansionRx / PXR 诱导 / CYP 抑制）",
+   "en": "The OpenADMET blind challenge series: ExpansionRx, PXR induction and CYP inhibition"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "OpenADMET ExpansionRx Blind Challenge",
+   "OpenADMET PXR Induction Blind Challenge",
+   "OpenADMET CYP Inhibition Blind Challenge"
+  ],
+  "ambiguous_aliases": [
+   "OpenADMET"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "ExpansionRx Blind Challenge",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-10-27",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "挑战赛开放投稿（官方时间线）",
+      "en": "Challenge opens for submissions, per the official timeline"
+     },
+     "event_kind": "challenge-open",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "PXR Induction Blind Challenge",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-04-01",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "训练与测试集发布、投稿开放（官方时间线）",
+      "en": "Training and test sets released and submissions opened, per the official timeline"
+     },
+     "event_kind": "challenge-open",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/openadmet/pxr-challenge",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "CYP Inhibition Blind Challenge",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-08-17",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "投稿开放（官方时间线）",
+      "en": "Submissions open, per the official timeline"
+     },
+     "event_kind": "challenge-open",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "三场是不同主办数据、不同终点、不同榜单的盲测；同组织发布的 AHR、pKa 等只有数据没有榜，不算成员。",
+   "en": "The three rounds use different data, endpoints and boards; other releases from the same group, such as AHR and pKa, are data without a board and are not members."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "inclusion": "added-2026-11",
+ "type": "A",
+ "type_note": {
+  "zh": "盲测挑战：真值预先测好并封存到截止",
+  "en": "Blind challenges: truth measured in advance and withheld until the deadline"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L4",
+  "range": null,
+  "qualifier": {
+   "zh": "盲测，但真值在开赛前已测得",
+   "en": "Blind, though the truth was measured before the round"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "OpenADMET",
+   "Octant Bio",
+   "Expansion Therapeutics",
+   "University of California, San Francisco"
+  ],
+  "org_type": "mixed"
+ },
+ "one_liner": {
+  "zh": "用未公开的药企与高通量实测数据，做 ADMET 预测的盲测打榜",
+  "en": "Blind ADMET prediction rounds scored against unpublished industry and high-throughput assay data"
+ },
+ "first_release": {
+  "date": "2025-10-27",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "首场（ExpansionRx）开放投稿",
+   "en": "The first round, ExpansionRx, opens for submissions"
+  },
+  "event_kind": "challenge-open",
+  "timestamp_utc": null,
+  "source_url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-08-20",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "首场榜单页面创建",
+    "en": "Creation of the first round's leaderboard page"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": {
+   "date": "2025-10-27",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "首场开放投稿（官方时间线）",
+    "en": "The first round opens for submissions, per the official timeline"
+   },
+   "event_kind": "challenge-open",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
+   "verification": "verified",
+   "note": null
+  },
+  "official_announcement": {
+   "date": "2025-08-20",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单页面创建日",
+    "en": "The day the leaderboard page was created"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
+   "verification": "verified",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-11-05",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "榜单页面与数据集的提交记录",
+   "en": "Commit history of the leaderboard page and the dataset"
+  },
+  "event_kind": "results-published",
+  "timestamp_utc": null,
+  "source_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "CYP 盲测 11-03 截止投稿，11-04 关闭提交，11-05 发布最终榜并揭盲活性数据与部分结构。",
+   "en": "The CYP round closed to submissions on 3 November, locked on the 4th, and on the 5th the final boards were published and the activity data and some structures unblinded."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "主办方未公告下一场盲测的日期或靶点。",
+  "en": "The organizers have announced no date or target for a next round."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "三场已结束并出最终榜；下一场未公告",
+  "en": "Three rounds have closed with final boards; no next round announced"
+ },
+ "scale": {
+  "summary": {
+   "zh": "ExpansionRx 9 个终点、2,281 个盲测分子；PXR 513 活性加 184 结构；CYP 4 个同工酶、750 化合物。",
+   "en": "ExpansionRx: nine endpoints over 2,281 blinded molecules; PXR: 513 activity plus 184 structures; CYP: four isoforms over 750 compounds."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "终点数 / 盲测分子数",
+     "en": "Endpoints / blinded molecules"
+    },
+    "value": "9 / 2,281",
+    "unit": null,
+    "version": "ExpansionRx"
+   },
+   {
+    "label": {
+     "zh": "最终榜条目数",
+     "en": "Entries on the final board"
+    },
+    "value": "103",
+    "unit": null,
+    "version": "ExpansionRx"
+   },
+   {
+    "label": {
+     "zh": "活性盲测化合物 / 结构盲测化合物",
+     "en": "Blinded activity compounds / structure compounds"
+    },
+    "value": "513 / 184",
+    "unit": null,
+    "version": "PXR"
+   },
+   {
+    "label": {
+     "zh": "活性榜 / 结构榜最终条目数",
+     "en": "Final entries on the activity / structure boards"
+    },
+    "value": "103 / 30",
+    "unit": null,
+    "version": "PXR"
+   },
+   {
+    "label": {
+     "zh": "同工酶数 / 盲测化合物数",
+     "en": "Isoforms / blinded compounds"
+    },
+    "value": "4 / 750",
+    "unit": null,
+    "version": "CYP"
+   },
+   {
+    "label": {
+     "zh": "直接抑制 / TDI / 结构三榜最终条目数",
+     "en": "Final entries on the direct-inhibition, TDI and structure boards"
+    },
+    "value": "103 / 62 / 38",
+    "unit": null,
+    "version": "CYP"
+   }
+  ]
+ },
+ "wetlab_refresh": "new",
+ "wetlab_note": {
+  "zh": "每场用新测的实验数据：药企先导优化批次，或高通量剂量反应与晶体结构。",
+  "en": "Each round uses freshly measured data: an industry lead-optimization batch, or high-throughput dose-response and crystal structures."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "在真值封存的前提下预测 ADMET 终点：理化与代谢性质、PXR 诱导 pEC50、四个 CYP 同工酶的抑制与时间依赖抑制，另有配体结构赛道。",
+   "en": "Predict ADMET endpoints while the truth stays sealed: physicochemical and metabolic properties, PXR induction pEC50, inhibition and time-dependent inhibition for four CYP isoforms, plus a ligand-structure track."
+  },
+  "truth": {
+   "zh": "主办方在赛前测好并封存的实验值：微粒体清除、渗透、结合率、剂量反应 pEC50/pIC50 与 X 射线结构。",
+   "en": "Experimental values measured and sealed before the round: microsomal clearance, permeability, binding, dose-response pEC50 or pIC50 and X-ray structures."
+  },
+  "metric_primary": {
+   "zh": "相对绝对误差（RAE，按终点宏平均）",
+   "en": "Relative absolute error, macro-averaged over endpoints"
+  },
+  "metric_secondary": [
+   {
+    "zh": "MAE、R²、Spearman、Kendall",
+    "en": "MAE, R-squared, Spearman and Kendall"
+   },
+   {
+    "zh": "TDI 分类的 MCC；结构赛道 LDDT-PLI",
+    "en": "MCC for the TDI classification and LDDT-PLI for structures"
+   },
+   {
+    "zh": "自助法得到的显著性分层",
+    "en": "Significance tiers from bootstrapping"
+   }
+  ],
+  "version_traps": {
+   "zh": "每场的终点、指标与测试集都不同，三场分数不可互比；中期榜与最终榜的评分集合也不同。",
+   "en": "Endpoints, metrics and test sets differ between rounds, so scores are not comparable across them, and interim and final boards score different sets."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "各场不同：ExpansionRx 宏平均 RAE、PXR pEC50 的 RAE、CYP 四同工酶宏平均 ST-RAE",
+   "en": "Differs by round: macro-averaged RAE for ExpansionRx, RAE on pEC50 for PXR, macro-averaged ST-RAE over four isoforms for CYP"
+  },
+  "eval_set": "三场盲测各自的最终榜：ExpansionRx 9 终点全盲测集、PXR Analog Set 2（513 中的第二阶段）、CYP 750 化合物",
+  "snapshot_date": {
+   "date": "2026-11-05",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "最终榜发布的提交时间",
+    "en": "Commit releasing the final leaderboards"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "CYP 直接抑制最终榜第 1（用户名 whippoorwill）",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.3409",
+    "score_unit": null,
+    "metric": {
+     "zh": "各场不同：ExpansionRx 宏平均 RAE、PXR pEC50 的 RAE、CYP 四同工酶宏平均 ST-RAE",
+     "en": "Differs by round: macro-averaged RAE for ExpansionRx, RAE on pEC50 for PXR, macro-averaged ST-RAE over four isoforms for CYP"
+    },
+    "eval_set": "三场盲测各自的最终榜：ExpansionRx 9 终点全盲测集、PXR Analog Set 2（513 中的第二阶段）、CYP 750 化合物",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "最终榜发布的提交时间",
+      "en": "Commit releasing the final leaderboards"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+    "note": {
+     "zh": "宏平均 ST-RAE；榜上只显示用户名，其模型报告写明参赛方为 Inductive Bio，报告中没有产品名。",
+     "en": "Macro-averaged ST-RAE; the board shows a username only, and the linked model report names Inductive Bio as the entrant without giving a product name."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "CYP 直接抑制最终榜第 2（用户名 preheat-to-450）",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.3431",
+    "score_unit": null,
+    "metric": {
+     "zh": "各场不同：ExpansionRx 宏平均 RAE、PXR pEC50 的 RAE、CYP 四同工酶宏平均 ST-RAE",
+     "en": "Differs by round: macro-averaged RAE for ExpansionRx, RAE on pEC50 for PXR, macro-averaged ST-RAE over four isoforms for CYP"
+    },
+    "eval_set": "三场盲测各自的最终榜：ExpansionRx 9 终点全盲测集、PXR Analog Set 2（513 中的第二阶段）、CYP 750 化合物",
+    "source_type": "board",
+    "date": {
+     "date": "2026-11-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "最终榜发布的提交时间",
+      "en": "Commit releasing the final leaderboards"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+    "note": {
+     "zh": "与第 1 名相差 0.0022，两条同列显著性第一层。",
+     "en": "0.0022 behind first place, with both entries in the top significance tier."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 1,
+    "model_label": "PXR 活性最终榜第 1（用户名 matcha-croissant）",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.4061",
+    "score_unit": null,
+    "metric": {
+     "zh": "各场不同：ExpansionRx 宏平均 RAE、PXR pEC50 的 RAE、CYP 四同工酶宏平均 ST-RAE",
+     "en": "Differs by round: macro-averaged RAE for ExpansionRx, RAE on pEC50 for PXR, macro-averaged ST-RAE over four isoforms for CYP"
+    },
+    "eval_set": "三场盲测各自的最终榜：ExpansionRx 9 终点全盲测集、PXR Analog Set 2（513 中的第二阶段）、CYP 750 化合物",
+    "source_type": "board",
+    "date": {
+     "date": "2026-07-03",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "最终榜发布的提交时间",
+      "en": "Commit releasing the final leaderboards"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/openadmet/pxr-challenge",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/openadmet/pxr-challenge",
+    "note": {
+     "zh": "分数为 Analog Set 2 上的 MAE（RAE 0.5631）；模型报告标题写明参赛方为 Inductive Bio。",
+     "en": "The score is MAE on Analog Set 2, with RAE 0.5631; the model report's title names Inductive Bio as the entrant."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 1,
+    "model_label": "PXR 结构赛道最终榜第 1（用户名 willvith）",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.5302",
+    "score_unit": null,
+    "metric": {
+     "zh": "各场不同：ExpansionRx 宏平均 RAE、PXR pEC50 的 RAE、CYP 四同工酶宏平均 ST-RAE",
+     "en": "Differs by round: macro-averaged RAE for ExpansionRx, RAE on pEC50 for PXR, macro-averaged ST-RAE over four isoforms for CYP"
+    },
+    "eval_set": "三场盲测各自的最终榜：ExpansionRx 9 终点全盲测集、PXR Analog Set 2（513 中的第二阶段）、CYP 750 化合物",
+    "source_type": "board",
+    "date": {
+     "date": "2026-07-03",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "最终榜发布的提交时间",
+      "en": "Commit releasing the final leaderboards"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/openadmet/pxr-challenge",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/openadmet/pxr-challenge",
+    "note": {
+     "zh": "LDDT-PLI；该赛道最终榜共 30 条，与活性赛道不是同一批参赛者。",
+     "en": "LDDT-PLI; this board has 30 entries and a different field from the activity track."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 1,
+    "model_label": "ExpansionRx 最终榜第 1（用户名 pebble）",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.5113",
+    "score_unit": null,
+    "metric": {
+     "zh": "各场不同：ExpansionRx 宏平均 RAE、PXR pEC50 的 RAE、CYP 四同工酶宏平均 ST-RAE",
+     "en": "Differs by round: macro-averaged RAE for ExpansionRx, RAE on pEC50 for PXR, macro-averaged ST-RAE over four isoforms for CYP"
+    },
+    "eval_set": "三场盲测各自的最终榜：ExpansionRx 9 终点全盲测集、PXR Analog Set 2（513 中的第二阶段）、CYP 750 化合物",
+    "source_type": "board",
+    "date": {
+     "date": "2026-02-03",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "最终榜加入榜单页面的提交时间",
+      "en": "Commit that added the final boards to the leaderboard page"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
+    "note": {
+     "zh": "九终点宏平均 RAE，置信字母独占首位；其模型报告自述参赛方为 Inductive Bio。",
+     "en": "Macro-averaged RAE over nine endpoints with a compact-letter group of its own; the model report states Inductive Bio as the entrant."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 132,
+    "model_label": "CYP 中期榜上的组织方基线 CheMeleon-baseline",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.771",
+    "score_unit": null,
+    "metric": {
+     "zh": "各场不同：ExpansionRx 宏平均 RAE、PXR pEC50 的 RAE、CYP 四同工酶宏平均 ST-RAE",
+     "en": "Differs by round: macro-averaged RAE for ExpansionRx, RAE on pEC50 for PXR, macro-averaged ST-RAE over four isoforms for CYP"
+    },
+    "eval_set": "三场盲测各自的最终榜：ExpansionRx 9 终点全盲测集、PXR Analog Set 2（513 中的第二阶段）、CYP 750 化合物",
+    "source_type": "board",
+    "date": {
+     "date": "2026-09-25",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "中期榜发布日（官方时间线）",
+      "en": "The interim board's release date, per the official timeline"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+    "note": {
+     "zh": "组织方基线只出现在中期榜（219 条），最终榜没有基线条目。",
+     "en": "The organizers' baselines appear only on the interim board of 219 entries; the final board carries none."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": null,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "头条取最近结束的 CYP 直接抑制榜；三场口径不同不可互比，榜上只有用户名，公司对应关系以模型报告为准。",
+   "en": "The headline is the most recent round, CYP direct inhibition; the three rounds are not comparable, the boards show usernames only, and any company attribution rests on the linked model reports."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-chemeleon",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "条目是赛事方运行的基线，不是参赛者提交；数值未在本轮重读，不录入",
+    "en": "The entry is an organizer-run baseline rather than a participant submission; values were not re-read this round and are not recorded"
+   },
+   "resolution": {
+    "zh": "同赛事的 PXR 发布模型是赛后用挑战数据重训的版本，不是盲测条目，不计入",
+    "en": "The same organizer's PXR release models were retrained on challenge data afterwards and are not blind-board entries, so they do not count"
+   }
+  }
+ ],
+ "non_pairings": [
+  {
+   "model_id": "model-beacon",
+   "note": {
+    "zh": "三场官方最终榜只列用户名，相关模型报告署名为 Inductive Bio，未出现该产品名；产品层面的第一只见公司新闻稿。",
+    "en": "The three official final boards list usernames only and the linked reports are signed Inductive Bio without naming this product; the product-level claim appears only in company press."
+   },
+   "source_url": "https://huggingface.co/spaces/openadmet/cyp-challenge"
+  },
+  {
+   "model_id": "model-chemprop-v2",
+   "note": {
+    "zh": "参赛者大量使用该工具，但官方榜上没有以它名义提交的条目，不构成配对。",
+    "en": "Entrants used this tool widely, but no board entry was submitted under its name, so there is no pairing."
+   },
+   "source_url": "https://openadmet.ghost.io/lessons-learned-from-the-openadmet-expansionrx-blind-challenge/"
+  }
+ ],
+ "n_models_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "赛后仍可用：从公开的训练集与已揭盲的测试集复现，按各场的官方指标自评，并与最终榜上的分数同表对照。引用名次必须写明是哪一场、哪条赛道、中期榜还是最终榜；榜上只有用户名，不要把用户名当成公司或产品。结构赛道须另报覆盖率。可与 [[b:bench-27-polaris|Polaris]]、[[b:bench-52-biogen-adme|Biogen ADME]] 配套。",
+  "en": "Still usable after the fact: rebuild from the public training sets and the unblinded test sets, score with each round's official metric and table the result against the final board. Any rank must name the round, the track and whether it is interim or final; the boards carry usernames, not companies or products. Structure entries must also report coverage. Pair with [[b:bench-27-polaris|Polaris]] and [[b:bench-52-biogen-adme|Biogen ADME]]."
+ },
+ "pairs_with": [
+  "bench-27-polaris",
+  "bench-52-biogen-adme",
+  "bench-04-tdc",
+  "bench-03-moleculenet",
+  "bench-20-cache"
+ ],
+ "caveats": [
+  {
+   "zh": "榜上参赛者多为用户名，公司归属只能靠自愿提交的模型报告，不能由用户名推断。",
+   "en": "Entrants appear as usernames, so any company attribution rests on a voluntary model report and cannot be inferred from the name."
+  },
+  {
+   "zh": "头部条目常标注使用了专有数据，与只用公开数据的条目并非同一起点。",
+   "en": "Top entries are often flagged as using proprietary data, so they do not start from the same place as public-data-only entries."
+  },
+  {
+   "zh": "中期榜与最终榜的评分集合与条目数不同，混用两者会读错差距。",
+   "en": "Interim and final boards score different sets and have different entry counts, so mixing them misreads the gaps."
+  },
+  {
+   "zh": "组织方基线只在部分中期榜出现，不能用最终名次来谈基线差距。",
+   "en": "Organizer baselines appear on some interim boards only, so final ranks cannot be used to size the gap to a baseline."
+  },
+  {
+   "zh": "真值在开赛前已测得，属封存盲测，不等于对未来新化学的前瞻验证。",
+   "en": "The truth was measured before each round, so this is sealed-blind rather than prospective validation on future chemistry."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
+   "title": {
+    "zh": "首场官方榜单页面",
+    "en": "The first round's official leaderboard page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/spaces/openadmet/pxr-challenge",
+   "title": {
+    "zh": "PXR 盲测官方榜单页面",
+    "en": "The PXR round's official leaderboard page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+   "title": {
+    "zh": "CYP 盲测官方榜单页面",
+    "en": "The CYP round's official leaderboard page"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/openadmet/cyp-challenge-train-test",
+   "title": {
+    "zh": "CYP 盲测训练与揭盲测试数据",
+    "en": "Training and unblinded test data for the CYP round"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://openadmet.ghost.io/lessons-learned-from-the-openadmet-expansionrx-blind-challenge/",
+   "title": {
+    "zh": "主办方对首场参赛方法的复盘",
+    "en": "The organizers' review of the methods used in the first round"
+   },
+   "kind": "company-blog",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-51-openadmet/",
+  "en": "/bio/benchmark/benchmarks/openadmet/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

@@ -1,0 +1,501 @@
+{
+ "id": "model-genos",
+ "kind": "model",
+ "short_slug": "genos",
+ "names": {
+  "display": {
+   "zh": "Genos",
+   "en": "Genos"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文与仓库只用 Genos 一名，未给展开",
+   "en": "The paper and repository use only the name Genos and give no expansion"
+  },
+  "aliases": [
+   "Genos",
+   "Genos-1.2B",
+   "Genos-10B",
+   "Genos-10B-v2",
+   "Genos-Megatron-10B"
+  ],
+  "ambiguous_aliases": [
+   "Genos-m",
+   "Gengram"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "Genos-1.2B",
+    "id_or_null": "model-genos",
+    "first_release": {
+     "date": "2025-10-23",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "官方发布 Genos-1.2B 与 Genos-10B",
+      "en": "Official release of Genos-1.2B and Genos-10B"
+     },
+     "event_kind": "official-announcement",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BGI-HangzhouAI/Genos",
+     "verification": "verified",
+     "note": {
+      "zh": "仓库 README 更新速览与人民网英文版转载的环球时报稿同日报道；仓库与 HF 页 10 月上旬创建，不作依据",
+      "en": "The README news list and a Global Times report reposted by People's Daily English agree; the repository and Hugging Face pages were created in early October, which is not used"
+     }
+    }
+   },
+   {
+    "name": "Genos-10B",
+    "id_or_null": "model-genos",
+    "first_release": {
+     "date": "2025-10-23",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "官方发布 Genos-1.2B 与 Genos-10B",
+      "en": "Official release of Genos-1.2B and Genos-10B"
+     },
+     "event_kind": "official-announcement",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BGI-HangzhouAI/Genos",
+     "verification": "verified",
+     "note": {
+      "zh": "仓库 README 更新速览与人民网英文版转载的环球时报稿同日报道；仓库与 HF 页 10 月上旬创建，不作依据",
+      "en": "The README news list and a Global Times report reposted by People's Daily English agree; the repository and Hugging Face pages were created in early October, which is not used"
+     }
+    }
+   },
+   {
+    "name": "Genos-10B-v2",
+    "id_or_null": "model-genos",
+    "first_release": {
+     "date": "2025-12-18",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "仓库 README 记 Genos-10B-v2 发布",
+      "en": "Repository README records the release of Genos-10B-v2"
+     },
+     "event_kind": "new-weights",
+     "timestamp_utc": null,
+     "source_url": "https://github.com/BGI-HangzhouAI/Genos",
+     "verification": "verified",
+     "note": {
+      "zh": "Hugging Face 仓库 2025-12-17 创建",
+      "en": "The Hugging Face repository was created on 2025-12-17"
+     }
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "Genos-m（人类相关微生物）与 Gengram（检索模块）是同组织的另外项目，不在本条内",
+   "en": "Genos-m (human-associated microbes) and Gengram (a retrieval module) are separate projects of the same organisations and are not covered here"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "genomics-rna",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "面向人类基因组、上下文达 100 万碱基的混合专家基础模型",
+  "en": "Mixture-of-experts foundation model for the human genome with a context of up to one million bases"
+ },
+ "org": {
+  "names": [
+   "BGI-Research (Hangzhou)",
+   "Zhejiang Lab"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "BGI-Research 与之江实验室联合发布；论文署名只写 Genos Team",
+  "en": "Released jointly by BGI-Research and Zhejiang Lab; the paper is signed only as the Genos Team"
+ },
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "人类基因组混合专家基础模型",
+  "en": "MoE human-genome foundation model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Weight cards differ: MIT on the BGI-HangzhouAI Hugging Face cards of Genos-1.2B and Genos-10B (the paper also says MIT); Apache-2.0 on Zhejiang Lab's Hugging Face copies, including Genos-10B-v2; the BGI Genos-10B-v2 page carries no licence tag. Both licences permit commercial use",
+  "code_license": "Apache-2.0 (GitHub LICENSE and README); the paper's availability section says MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重公开、无申请门槛；代码 Apache-2.0；权重卡写法不一（MIT 或 Apache-2.0），两者均允许商用",
+   "en": "Code and weights are public with no gate; code is Apache-2.0; weight cards say MIT or Apache-2.0, and both permit commercial use"
+  }
+ },
+ "first_release": {
+  "date": "2025-10-23",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官方发布 Genos-1.2B 与 Genos-10B",
+   "en": "Official release of Genos-1.2B and Genos-10B"
+  },
+  "event_kind": "official-announcement",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/BGI-HangzhouAI/Genos",
+  "verification": "verified",
+  "note": {
+   "zh": "仓库 README 更新速览与人民网英文版转载的环球时报稿同日报道；仓库与 HF 页 10 月上旬创建，不作依据",
+   "en": "The README news list and a Global Times report reposted by People's Daily English agree; the repository and Hugging Face pages were created in early October, which is not used"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2025-10-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GigaScience 论文上线（Crossref 版本许可起始日）",
+    "en": "GigaScience paper online (Crossref version-of-record licence start date)"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1093/gigascience/giaf132",
+   "verification": "partial",
+   "note": {
+    "zh": "OUP 页面标 2026-01-01，Europe PMC 首次收录 2025-10-22",
+    "en": "The OUP page shows 2026-01-01; Europe PMC first indexed it on 2025-10-22"
+   }
+  },
+  "code_release": null,
+  "weights_release": {
+   "date": "2025-10-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方发布 Genos-1.2B 与 Genos-10B",
+    "en": "Official release of Genos-1.2B and Genos-10B"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/BGI-HangzhouAI/Genos",
+   "verification": "verified",
+   "note": {
+    "zh": "仓库 README 更新速览与人民网英文版转载的环球时报稿同日报道；仓库与 HF 页 10 月上旬创建，不作依据",
+    "en": "The README news list and a Global Times report reposted by People's Daily English agree; the repository and Hugging Face pages were created in early October, which is not used"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-10-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "官方发布 Genos-1.2B 与 Genos-10B",
+    "en": "Official release of Genos-1.2B and Genos-10B"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/BGI-HangzhouAI/Genos",
+   "verification": "verified",
+   "note": {
+    "zh": "仓库 README 更新速览与人民网英文版转载的环球时报稿同日报道；仓库与 HF 页 10 月上旬创建，不作依据",
+    "en": "The README news list and a Global Times report reposted by People's Daily English agree; the repository and Hugging Face pages were created in early October, which is not used"
+   }
+  }
+ },
+ "latest_update": {
+  "date": "2026-11-02",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "README 记变异致病性评分 API 换用新模型",
+   "en": "README records a new model behind the variant pathogenicity scoring API"
+  },
+  "event_kind": "product-update",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/BGI-HangzhouAI/Genos",
+  "verification": "partial",
+  "note": null,
+  "description": {
+   "zh": "托管 API 的评分模型更新（2026-11-04 仓库升至 1.0.2）；开放权重末次新增是 Genos-10B-v2（2025-12-18）",
+   "en": "The hosted API's scoring model was updated (repository at 1.0.2 on 2026-11-04); the last new open weights are Genos-10B-v2 (2025-12-18)"
+  }
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-11 仍更新 API 与仓库；末次新开放权重为 2025-12",
+  "en": "API and repository updated in 2026-11; last new open weights in 2025-12"
+ },
+ "what_it_does": {
+  "zh": "基于混合专家（MoE）结构的人类基因组基础模型，单碱基分辨率、最长 100 万碱基上下文，提供 1.2B（激活约 0.33B）与 10B（激活约 2.87B）两种规模及加入非人物种数据的 10B-v2。输出序列嵌入，可接下游头做功能预测。",
+  "en": "A mixture-of-experts human-genome foundation model with single-base resolution and a context of up to one million bases, offered as 1.2B (about 0.33B active), 10B (about 2.87B active) and a 10B-v2 trained with added non-human genomes. It outputs sequence embeddings that downstream heads can use for functional prediction."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "636 个人类基因组：HPRC v2 的 231 个、HGSVC 的 65 个、CEPH 的 21 个及 GRCh38、CHM13",
+    "en": "636 human genomes: 231 from HPRC v2, 65 from HGSVC, 21 from CEPH, plus GRCh38 and CHM13"
+   },
+   "source_url": "https://github.com/BGI-HangzhouAI/Genos"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "README 所列来源均为公共联盟与 RefSeq",
+    "en": "The sources listed in the README are public consortia and RefSeq"
+   },
+   "source_url": "https://github.com/BGI-HangzhouAI/Genos"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "yes",
+   "detail": {
+    "zh": "仅 v2：BGI CycloneSeq 平台生成的约 600 亿碱基东亚人类基因组（README）",
+    "en": "v2 only: about 60 billion bases of East Asian human genomes generated on BGI's CycloneSeq platform (README)"
+   },
+   "source_url": "https://github.com/BGI-HangzhouAI/Genos"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "论文评测与两个应用案例均为计算评估",
+    "en": "The paper's evaluations and two application cases are computational"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-16-nt_gue",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "Nucleotide Transformer benchmark, three tasks (Table 2 of the GigaScience paper; frozen embeddings plus a fixed simple downstream network, AUC): splice_sites_all 0.7819 (Genos-1.2B) and 0.7990 (Genos-10B); H3 0.8944 and 0.9400; H3K36me3 0.6883 and 0.7658",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "只取 NT 基准 18 项中的 3 项，指标为 AUC 而非 MCC，下游是固定简单网络，与原协议不同",
+    "en": "Only 3 of the 18 NT tasks, scored by AUC rather than MCC with a fixed simple downstream network, which differs from the original protocol"
+   }
+  },
+  {
+   "benchmark_id": "bench-11-clinvar",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": "Genomics Long-Range Benchmark task variant_effect_pathogenic_clinvar_8K (8,192-bp sequences; Table 2 of the GigaScience paper; frozen embeddings plus a fixed simple downstream network, AUC): 0.6907 (Genos-1.2B) and 0.9326 (Genos-10B), against 0.9167 for Evo2-40b in the same table",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "长程基准自带的改编 ClinVar 任务集，非 ClinVar 官方切分；同表 Evo2-7b 为 0.7308",
+    "en": "An adapted ClinVar task set from the long-range benchmark, not an official ClinVar split; Evo2-7b scores 0.7308 in the same table"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "Genomics Benchmark 三项人类任务",
+    "en": "Genomics Benchmark, three human tasks"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "Genos-10B 的 AUC：编码对非编码 0.9914、增强子 0.8552、开放染色质 0.7623（1.2B 为 0.9708、0.8715、0.7569）",
+    "en": "Genos-10B AUC: coding versus noncoding 0.9914, enhancer 0.8552, open chromatin 0.7623 (1.2B: 0.9708, 0.8715, 0.7569)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "长程基准与突变热点",
+    "en": "Long-range benchmark and mutation hotspots"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "8K 的增强子 0.7532、启动子 0.9249、eQTL 0.6773；热点分类在 128K 序列上 AUC 0.9911（10B，自报）",
+    "en": "At 8K: enhancer 0.7532, promoter 0.9249, eQTL 0.6773; hotspot classification at 128K reaches AUC 0.9911 (10B, self-reported)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "文本-基因融合的疾病推理",
+    "en": "Text-gene fusion for disease reasoning"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "KEGG 题上 021-8B 与 Genos-1.2B 融合准确率 98.28%，比单用 Genos-1.2B 高约 7 点（README 自报）",
+    "en": "On KEGG questions the 021-8B plus Genos-1.2B fusion reaches 98.28%, about 7 points above Genos-1.2B alone (README, self-reported)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在人类基因组基准上一致超过现有最强模型；10B 在改编 ClinVar 任务上 AUC 0.9326。",
+  "en": "Developers report that it uniformly surpasses state-of-the-art models on human genomics benchmarks; the 10B reaches AUC 0.9326 on the adapted ClinVar task."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方独立评测；只查了论文、官方仓库与新闻报道",
+  "en": "No independent evaluation was found; only the paper, official repositories and news reports were checked"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "由 BGI-Research 与之江实验室联合发布（2025-10-23 公告）；论文署名只写 Genos Team，地址为杭州西湖区；GitHub 组织为 BGI-HangzhouAI。",
+   "en": "Jointly released by BGI-Research and Zhejiang Lab (announced 2025-10-23); the paper is signed only as the Genos Team in West Lake District, Hangzhou; GitHub organisation BGI-HangzhouAI."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "论文无资助声明；致谢只写训练在之江实验室的 021 科学大模型与 Zero2X 平台上完成",
+   "en": "The paper has no funding statement; the acknowledgements only say training ran on Zhejiang Lab's 021 Science Foundation Model and Zero2X platform"
+  },
+  "products_partnerships": {
+   "zh": "另有变异致病性评分 API 与 Python SDK、Gengram 检索模块、微生物模型 Genos-m；权重同步发布在 ModelScope。",
+   "en": "Also offers a variant pathogenicity scoring API with a Python SDK, the Gengram retrieval module and the microbe model Genos-m; weights are also on ModelScope."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "表 2 的数字都是冻结嵌入加固定简单下游网络的 AUC，不是微调结果。",
+   "en": "All Table 2 figures are AUC from frozen embeddings and a fixed simple downstream network, not fine-tuning results."
+  },
+  {
+   "zh": "表 2 的 splice_sites_all 一行：Genos-10B 0.7990、NT-2.5b-multi 0.8603、Evo2-40b 0.9138。",
+   "en": "In the splice_sites_all row of Table 2: Genos-10B 0.7990, NT-2.5b-multi 0.8603, Evo2-40b 0.9138."
+  },
+  {
+   "zh": "改编 ClinVar 任务上 1.2B 与 10B 差距很大（0.6907 对 0.9326）。",
+   "en": "On the adapted ClinVar task the 1.2B and 10B differ widely (0.6907 versus 0.9326)."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "许可写法不一：GitHub 与之江 HF 副本为 Apache-2.0，BGI 的 HF 卡片与论文为 MIT；两种许可均允许商用。",
+   "en": "Licence statements differ: Apache-2.0 on GitHub and Zhejiang Lab's Hugging Face copies, MIT on BGI's Hugging Face cards and in the paper; both permit commercial use."
+  },
+  {
+   "zh": "首发取 2025-10-23 发布公告；论文在 Crossref 显示 2025-10-22 已上线，OUP 页标 2026-01-01。",
+   "en": "First release uses the 2025-10-23 announcement; Crossref shows the paper online on 2025-10-22 while the OUP page says 2026-01-01."
+  },
+  {
+   "zh": "NT 与 ClinVar 数字是论文自定口径（AUC、固定下游网络），不是原协议的 MCC。",
+   "en": "The NT and ClinVar figures follow the paper's own setup (AUC, fixed downstream network), not the original protocol's MCC."
+  },
+  {
+   "zh": "论文署名只写 Genos Team，机构名取自官方公告与 README。",
+   "en": "The paper is signed only as the Genos Team; organisation names come from official announcements and the README."
+  },
+  {
+   "zh": "README 里 API 敏感性 80.3% 等新数字是开发方自报，针对托管 API 而非开放权重。",
+   "en": "Figures such as the API's 80.3% sensitivity in the README are developer-reported and concern the hosted API, not the open weights."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
+   "title": {
+    "zh": "Genos 论文全文（公共存档）",
+    "en": "Genos paper full text (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1093/gigascience/giaf132",
+   "title": {
+    "zh": "Genos 论文（GigaScience，DOI）",
+    "en": "Genos paper (GigaScience, DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/BGI-HangzhouAI/Genos",
+   "title": {
+    "zh": "官方仓库（README、LICENSE）",
+    "en": "Official repository (README, LICENSE)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/BGI-HangzhouAI/Genos-10B",
+   "title": {
+    "zh": "Hugging Face 模型页（Genos-10B）",
+    "en": "Hugging Face model page (Genos-10B)"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/BGI-HangzhouAI/Genos-1.2B",
+   "title": {
+    "zh": "Hugging Face 模型页（Genos-1.2B）",
+    "en": "Hugging Face model page (Genos-1.2B)"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/BGI-HangzhouAI/Genos-10B-v2",
+   "title": {
+    "zh": "Hugging Face 模型页（Genos-10B-v2）",
+    "en": "Hugging Face model page (Genos-10B-v2)"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/zhejianglab/Genos",
+   "title": {
+    "zh": "之江实验室的仓库副本",
+    "en": "Zhejiang Lab's repository copy"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://en.people.cn/n3/2025/1023/c90000-20380904.html",
+   "title": {
+    "zh": "环球时报稿（人民网英文版转载，2025-10-23）",
+    "en": "Global Times report reposted by People's Daily English (2025-10-23)"
+   },
+   "kind": "press",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "release_milestones.journal_online (OUP page says 2026-01-01; 2025-10-22 from Crossref and Europe PMC)",
+  "latest_update (README statement about the hosted API only)",
+  "background.org_profile (company and institute facts beyond the announcement and README not checked)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-genos/",
+  "en": "/bio/benchmark/models/genos/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 2,
+  "by_relation": {
+   "self-reported-modified-protocol": 2
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

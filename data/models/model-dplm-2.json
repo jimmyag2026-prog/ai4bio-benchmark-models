@@ -1,0 +1,445 @@
+{
+ "id": "model-dplm-2",
+ "kind": "model",
+ "short_slug": "dplm-2",
+ "names": {
+  "display": {
+   "zh": "DPLM-2",
+   "en": "DPLM-2"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "论文只用型号名，无展开全名",
+   "en": "The paper uses the model name only, with no expanded form"
+  },
+  "aliases": [
+   "DPLM-2"
+  ],
+  "ambiguous_aliases": [
+   "DPLM",
+   "DPLM-2.1"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "序列版前作与 DPLM-2.1 为独立条目，本记录只覆盖 DPLM-2",
+  "en": "The sequence-only predecessor and DPLM-2.1 are separate items; this record covers DPLM-2 only"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "generation",
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "多模态离散扩散蛋白语言模型，同时生成互相匹配的序列与结构",
+  "en": "Multimodal discrete-diffusion protein language model generating matched sequence and structure"
+ },
+ "org": {
+  "names": [
+   "ByteDance Research",
+   "Nanjing University"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "字节跳动研究部门与南京大学计算机系的联合项目，无独立公司实体",
+  "en": "A joint project of ByteDance's research arm and Nanjing University's computer-science department, with no separate corporate entity"
+ },
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "设计（序列加结构联合扩散）",
+  "en": "Design (joint sequence-structure diffusion)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": null,
+  "code_license": "Apache-2.0（据镜像站标注，未核实）/ Apache-2.0 (per a mirror site, unverified)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与权重公开，仓库已归档为只读；许可标注来自镜像站（未核实）",
+   "en": "Code and weights are public and the repository is archived read-only; the licence label comes from a mirror site (unverified)"
+  }
+ },
+ "first_release": {
+  "date": "2024-10-17",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "预印本 v1 提交",
+   "en": "Preprint v1 submission"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2410.13782",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2024-10-17",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2410.13782",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2024-10-17",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "预印本 v1",
+    "en": "Preprint v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2410.13782",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-05-15",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "仓库提交「release of dplm-2」",
+    "en": "Repository commit \"release of dplm-2\""
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/bytedance/dplm",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2024-10-17",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "项目页与预印本同期上线",
+    "en": "Project page published with the preprint"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://bytedance.github.io/dplm",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2025-07-25",
+  "precision": "day",
+  "event_kind": "code-maintenance-only",
+  "basis": {
+   "zh": "仓库归档前的最后一次提交",
+   "en": "The final commit before the repository was archived"
+  },
+  "description": {
+   "zh": "最后一次提交为采样默认值微调，其后仓库转为只读归档（归档日期本身无出处）；后继 DPLM-2.1 的论文事件单列，不计为本模型更新",
+   "en": "The final commit tweaked a sampling default, after which the repository became read-only (the archive date itself is unsourced); the successor DPLM-2.1 paper is listed separately and is not an update to this model"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://github.com/bytedance/dplm",
+  "verification": "partial",
+  "note": {
+   "zh": "归档日期未取到出处（未核实）",
+   "en": "No source found for the archive date (unverified)"
+  }
+ },
+ "status": "archived",
+ "status_note": {
+  "zh": "仓库已归档只读，开发转向后继模型",
+  "en": "Repository archived read-only; development moved to the successor"
+ },
+ "what_it_does": {
+  "zh": "把三维坐标用无查找量化转成离散结构 token，在序列加结构的联合分布上做离散扩散，一步生成互相匹配的序列与结构，并支持折叠、逆折叠与 motif scaffolding；由序列版前作热启动。同属序列加结构联合建模的站内模型可参考 [[m:model-esm3|ESM3]]。",
+  "en": "Turns 3D coordinates into discrete structure tokens with lookup-free quantization and runs discrete diffusion over the joint sequence-structure distribution, generating matched sequence and structure in one pass while supporting folding, inverse folding and motif scaffolding; it is warm-started from the sequence-only predecessor. [[m:model-esm3|ESM3]] is the comparable joint sequence-structure model on this site."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "公开序列库、实验结构库、注释蛋白库，加合成结构",
+    "en": "Public sequence and experimental-structure databases, an annotated protein database and synthetic structures"
+   },
+   "source_url": "https://arxiv.org/abs/2410.13782"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "未见私有或授权数据",
+    "en": "No private or licensed data reported"
+   },
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-15-cameo",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "冻结的 2022 目标集，折叠与逆折叠 / frozen 2022 target set, folding and inverse folding",
+   "source_url": "https://arxiv.org/html/2410.13782v1",
+   "confidence": "high",
+   "verification": "partial",
+   "note": {
+    "zh": "赛后数据复用：用的是服务方某年已发布目标集的冻结快照，无在线提交、无服务方排名，不得当作参赛",
+    "en": "Retrospective dataset use: a frozen snapshot of a released target set from the service, with no live submission and no service-assigned ranking, so it must not be read as participation"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "结构预测（折叠）",
+    "en": "Structure prediction (folding)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "序列到结构，用冻结目标集与按日期切分的结构库，与多个折叠与多模态模型比",
+    "en": "Sequence-to-structure on a frozen target set and a date-split structure database, against several folding and multimodal models"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "逆折叠",
+    "en": "Inverse folding"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "氨基酸恢复率与自一致性，同样用冻结目标集与日期切分",
+    "en": "Amino-acid recovery and self-consistency on the same frozen target set and date split"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "无条件共生成",
+    "en": "Unconditional co-generation"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "五个长度各 100 个样本，比可设计性与多样性，对照多个生成模型",
+    "en": "One hundred samples at each of five lengths, comparing designability and diversity against several generative models"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "Motif scaffolding",
+    "en": "Motif scaffolding"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "取自既有工作的 24 个 motif 问题，每题 100 个支架，与多个生成模型对照",
+    "en": "Twenty-four motif problems taken from prior work with 100 scaffolds each, against several generative models"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "表示学习任务",
+    "en": "Representation-learning tasks"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "定位、热稳定性、蛋白互作与金属离子结合四项，与前作等对照，并非全部占优",
+    "en": "Localization, thermostability, protein interaction and metal-ion binding against the predecessor and others, not winning on all of them"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：一个多模态序列-结构扩散模型即可兼顾折叠、逆折叠与 motif scaffolding，共生成样本多样且结构合理，结构感知表示还能帮助预测类任务。",
+  "en": "Developers report that one multimodal sequence-structure diffusion model handles folding, inverse folding and motif scaffolding competitively, with diverse and structurally plausible co-generated samples, and that structure-aware representations also help predictive tasks."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方评测或独立复现",
+  "en": "No third-party evaluation or independent replication found"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "字节跳动研究部门与南京大学计算机系的联合项目，无独立公司实体。DPLM-2 论文（ICLR 2025）署名 ByteDance Research 与南京大学计算机系；同一课题组的后继 DPLM-2.1（ICML 2025）改署 ByteDance Seed，另有南京大学与罗格斯大学作者。字节跳动未上市。",
+   "en": "A joint project of ByteDance's research arm and Nanjing University's computer-science department, with no separate corporate entity. The DPLM-2 paper (ICLR 2025) is credited to ByteDance Research and Nanjing University; the same group's successor DPLM-2.1 (ICML 2025) is credited to ByteDance Seed, with Nanjing University and Rutgers University co-authors. ByteDance is privately held."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "资金来自字节跳动内部研发预算，论文未单列外部基金",
+   "en": "Funded from ByteDance's internal R&D budget; no external grants itemised"
+  },
+  "products_partnerships": {
+   "zh": "前作为序列版离散扩散蛋白语言模型 DPLM（ICML 2024）；后继 DPLM-2.1（2025-04 预印本 v1，2025-06 v3）探讨多模态设计空间，与本模型的仓库事件分开记。",
+   "en": "The predecessor is the sequence-only discrete-diffusion protein language model DPLM (ICML 2024); the successor DPLM-2.1 (preprint v1 2025-04, v3 2025-06) explores the multimodal design space and is recorded separately from this model's repository events."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-esm3",
+   "model-la-proteina",
+   "model-rfdiffusion2-3"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "唯一的站内配对是赛后数据复用（冻结目标集），不是参赛，也没有服务方排名。",
+   "en": "Its only site pairing is retrospective dataset use on a frozen target set: not participation, and with no service-assigned ranking."
+  },
+  {
+   "zh": "评测全部为计算指标，没有湿实验验证。",
+   "en": "All evaluation is computational, with no wet-lab validation."
+  },
+  {
+   "zh": "价值在方法：证明离散扩散可以统一序列与结构生成。",
+   "en": "The value is methodological: it shows discrete diffusion can unify sequence and structure generation."
+  },
+  {
+   "zh": "合成结构进入训练，生成质量上限受其来源模型影响。",
+   "en": "Synthetic structures enter training, so generation quality is capped by the model that produced them."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "仓库已归档只读，不要期待后续修复；后继型号另有条目。",
+   "en": "The repository is archived read-only, so expect no further fixes; the successor has its own entry."
+  },
+  {
+   "zh": "归档日期无出处（未核实），最近更新按归档前最后一次提交记。",
+   "en": "The archive date is unsourced (unverified), so the latest update is the final commit before archiving."
+  },
+  {
+   "zh": "按本轮口径它离开零配对名单，但那一条是赛后复用，不得写成参赛。",
+   "en": "Under this round's rules it leaves the zero-pairing list, but that pairing is retrospective reuse and must not be written as participation."
+  },
+  {
+   "zh": "许可标注来自镜像站（未核实）。",
+   "en": "The licence label comes from a mirror site (unverified)."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2410.13782",
+   "title": {
+    "zh": "DPLM-2 预印本",
+    "en": "DPLM-2 preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2410.13782v1",
+   "title": {
+    "zh": "预印本 v1 全文（评测设置）",
+    "en": "Preprint v1 full text with the evaluation setup"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/bytedance/dplm",
+   "title": {
+    "zh": "官方仓库（已归档）",
+    "en": "Official repository (archived)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://bytedance.github.io/dplm",
+   "title": {
+    "zh": "项目页",
+    "en": "Project page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2504.11454",
+   "title": {
+    "zh": "后继 DPLM-2.1 预印本",
+    "en": "Successor DPLM-2.1 preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update.date",
+   "was": {
+    "zh": "2025-04-15（后继论文 DPLM-2.1 v1 的日期）",
+    "en": "2025-04-15, the date of the successor paper DPLM-2.1 v1"
+   },
+   "now": {
+    "zh": "2025-07-25：本模型仓库归档前的最后一次提交，后继论文事件分开记",
+    "en": "2025-07-25, the final commit before this model's repository was archived, with the successor paper recorded separately"
+   },
+   "source_url": "https://github.com/bytedance/dplm",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.event_kind",
+   "was": {
+    "zh": "标为后继模型",
+    "en": "Recorded as a successor model"
+   },
+   "now": {
+    "zh": "改为仅代码维护：对应的是仓库提交，不是新模型",
+    "en": "Changed to code maintenance only: the event is a repository commit, not a new model"
+   },
+   "source_url": "https://github.com/bytedance/dplm",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": {
+    "zh": "站上写它在站内 benchmark 上没有报分，并列入零配对名单",
+    "en": "The site said it reported no site benchmark and listed it as zero-pairing"
+   },
+   "now": {
+    "zh": "按本轮口径它与一项评测服务构成赛后数据复用关系，因此离开零配对名单",
+    "en": "Under this round's rules it has a retrospective-dataset-use relation with one evaluation service and therefore leaves the zero-pairing list"
+   },
+   "source_url": "https://arxiv.org/html/2410.13782v1",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "open_status.code_license",
+  "release_milestones.code_release",
+  "release_milestones.official_announcement",
+  "benchmarks_reported[0]"
+ ],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-dplm-2/",
+  "en": "/bio/benchmark/models/dplm-2/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

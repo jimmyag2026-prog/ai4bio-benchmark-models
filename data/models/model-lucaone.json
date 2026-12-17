@@ -1,0 +1,338 @@
+{
+ "id": "model-lucaone",
+ "kind": "model",
+ "short_slug": "lucaone",
+ "names": {
+  "display": {
+   "zh": "LucaOne",
+   "en": "LucaOne"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "LucaOne"
+  ],
+  "ambiguous_aliases": [
+   "LucaCell",
+   "LucaVirus"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型条目，非家族",
+  "en": "Single-model entry, not a family"
+ },
+ "domain": "protein",
+ "domains_secondary": [
+  "genomics-rna"
+ ],
+ "one_liner": {
+  "zh": "统一预训练 DNA、RNA 与蛋白序列的基础模型，约 18 亿参数",
+  "en": "Unified pretrained foundation model for DNA, RNA and protein sequences, about 1.8B parameters"
+ },
+ "org": {
+  "names": [
+   "Alibaba Cloud",
+   "Sun Yat-sen University"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "阿里云研究团队与高校的合作项目",
+  "en": "A collaboration between an Alibaba Cloud research team and universities"
+ },
+ "country": [
+  "CN"
+ ],
+ "model_class": {
+  "zh": "核酸-蛋白统一基础模型",
+  "en": "Unified nucleic-acid and protein model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "MIT (Hugging Face LucaGroup tags and model cards); Apache-2.0 (Zenodo record 15171943 and author FTP copy)",
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 Apache-2.0；权重模型库标 MIT、Zenodo 标 Apache-2.0，均允许商用，以下载渠道为准",
+   "en": "Code is Apache-2.0; weights are tagged MIT on the model hub and Apache-2.0 on Zenodo, both permissive; the download channel's licence applies"
+  }
+ },
+ "first_release": {
+  "date": "2024-05-14",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "bioRxiv v1 预印本（仓库创建日不作首发）",
+   "en": "bioRxiv v1 preprint (repository creation date not used)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.05.10.592927",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-05-14",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "bioRxiv v1",
+    "en": "bioRxiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.05.10.592927",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-06-18",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "期刊在线发表（按原记录，Crossref 未取到）",
+    "en": "Journal online publication (per the earlier record; Crossref fetch failed)"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s42256-025-01044-4",
+   "verification": "partial",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": {
+   "date": "2025-08-12",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "LucaOne 权重上传 Hugging Face",
+    "en": "LucaOne weights uploaded to Hugging Face"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://huggingface.co/api/models?author=LucaGroup",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-09-08",
+  "precision": "day",
+  "event_kind": "successor-model",
+  "basis": {
+   "zh": "后继模型 LucaCell 权重加入 Hugging Face",
+   "en": "Successor LucaCell weights added on Hugging Face"
+  },
+  "description": {
+   "zh": "后继 LucaCell 权重发布；此前 LucaVirus 在 2025 年发布，GitHub 最后提交为缺陷修复",
+   "en": "Successor LucaCell weights released; LucaVirus came earlier in 2025 and the last GitHub commit is bug fixes"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://huggingface.co/api/models?author=LucaGroup",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有后继模型权重发布",
+  "en": "Successor weights released within 12 months"
+ },
+ "what_it_does": {
+  "zh": "用半监督多任务目标统一预训练 DNA、RNA 与蛋白序列，约 18 亿参数，语料覆盖 169,861 个物种；下游任务只接简单头部使用。",
+  "en": "Unified semi-supervised multi-task pretraining over DNA, RNA and protein sequences at about 1.8B parameters, with a corpus spanning 169,861 species; downstream tasks use simple heads."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "169,861 个物种的 DNA、RNA 与蛋白序列，存档于公共基因库；总条数论文未确认",
+    "en": "DNA, RNA and protein sequences from 169,861 species archived in a public genome database; total counts not confirmed in the paper"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "八项下游验证任务",
+    "en": "Eight downstream validation tasks"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "作者自选的 DNA、RNA、蛋白与混合输入任务，与若干对照模型比较",
+    "en": "Author-chosen DNA, RNA, protein and mixed-input tasks compared with several reference models"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "中心法则少样本分析",
+    "en": "Central-dogma few-shot analysis"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "展示模型在少样本设置下学到的 DNA 与蛋白对应关系",
+    "en": "Shows the DNA-protein correspondence the model learned in few-shot settings"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称这是覆盖 169,861 个物种的核酸-蛋白统一基础模型，能捕捉中心法则关系，并在八项下游任务上有竞争力",
+  "en": "Developers report a unified nucleic-acid and protein foundation model over 169,861 species that captures central-dogma relations and is competitive on eight downstream tasks"
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "两项第三方评测（2026）给出分化结果：监督随机划分下靠前，零样本设置下明显偏弱；病毒分类任务按划分方式结果不一，且有榜单把其数值标为自报",
+  "en": "Two third-party evaluations (2026) split: strong under supervised random splits but clearly weak zero-shot; viral-taxonomy results vary by split, and one listing marks its numbers as self-reported"
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "由阿里云智能 Apsara Lab 的 AI for Life Science 研究组（杭州）与中山大学（深圳）主导，作者另来自浙江大学、阿里健康、复旦大学、悉尼大学、香港城市大学与中国医学科学院；论文 2025-06-18 发表于 Nature Machine Intelligence（7 卷 942–953 页）。",
+   "en": "Led by the AI for Life Science group of Apsara Lab, Alibaba Cloud Intelligence (Hangzhou) and Sun Yat-sen University (Shenzhen), with co-authors from Zhejiang University, Alibaba Health, Fudan University, the University of Sydney, City University of Hong Kong and the Chinese Academy of Medical Sciences. Published in Nature Machine Intelligence on 2025-06-18 (vol. 7, pp. 942–953)."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "阿里巴巴集团内部研发与高校科研经费，无独立融资轮次",
+   "en": "Alibaba Group internal R&D and university research funding; no separate funding rounds"
+  },
+  "products_partnerships": {
+   "zh": "同一团队另有病毒发现模型与后继的 LucaVirus、LucaCell",
+   "en": "The same team also built a virus-discovery model and the successors LucaVirus and LucaCell"
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-evo-2",
+   "model-ntv3",
+   "model-xtrimopglm"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "自评任务全部自建，不在 44 项之内；按本轮口径在零配对名单上",
+   "en": "All self-evaluations are bespoke and outside the 44 benchmarks; on the zero-pairing list under this round's rules"
+  },
+  {
+   "zh": "第三方评测显示监督与零样本表现差距大，不能只引其中一面",
+   "en": "Third-party work shows a large gap between supervised and zero-shot settings; do not cite only one side"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "期刊在线日期取自原记录，未经 Crossref 复核",
+   "en": "The journal online date comes from the earlier record and was not re-checked via Crossref"
+  },
+  {
+   "zh": "训练语料总条数未在论文中确认",
+   "en": "Total corpus counts are not confirmed in the paper"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://huggingface.co/api/models?author=LucaGroup",
+   "title": {
+    "zh": "Hugging Face 页面 api/models?author=LucaGroup",
+    "en": "Hugging Face page api/models?author=LucaGroup"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.05.10.592927",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/LucaOne/LucaOne",
+   "title": {
+    "zh": "GitHub 仓库 LucaOne/LucaOne",
+    "en": "GitHub repository LucaOne/LucaOne"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s42256-025-01044-4",
+   "title": {
+    "zh": "期刊论文 DOI 10.1038/s42256-025-01044-4",
+    "en": "Journal article DOI 10.1038/s42256-025-01044-4"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2511.02888",
+   "title": {
+    "zh": "第三方核酸模型评测",
+    "en": "Third-party nucleic-acid model benchmark"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2605.25388",
+   "title": {
+    "zh": "第三方病毒基因组评测",
+    "en": "Third-party viral genomics benchmark"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "open_status.weights_license",
+   "was": {
+    "zh": "权重许可记为 Apache-2.0",
+    "en": "The weights licence was recorded as Apache-2.0"
+   },
+   "now": {
+    "zh": "模型库上的检查点标 MIT，Zenodo 存档标 Apache-2.0，两处许可不同但均为宽松许可",
+    "en": "Checkpoints on the model hub are tagged MIT and the Zenodo archive is Apache-2.0; the two differ but both are permissive"
+   },
+   "source_url": "https://huggingface.co/api/models/LucaGroup/LucaOne-default-step36M",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.journal_online"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-lucaone/",
+  "en": "/bio/benchmark/models/lucaone/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

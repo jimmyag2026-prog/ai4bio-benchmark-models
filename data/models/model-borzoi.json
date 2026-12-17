@@ -1,0 +1,338 @@
+{
+ "id": "model-borzoi",
+ "kind": "model",
+ "short_slug": "borzoi",
+ "names": {
+  "display": {
+   "zh": "Borzoi",
+   "en": "Borzoi"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "无单独全称",
+   "en": "No separate expanded name"
+  },
+  "aliases": [
+   "Borzoi"
+  ],
+  "ambiguous_aliases": [
+   "Flashzoi",
+   "Borzoi Prime"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型条目，非家族",
+  "en": "Single-model entry, not a family"
+ },
+ "domain": "genomics-rna",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "从 DNA 序列预测 RNA-seq 覆盖度并评估转录、剪接与多聚腺苷酸化变异效应",
+  "en": "Predicts RNA-seq coverage from DNA and scores variant effects on transcription, splicing, polyadenylation"
+ },
+ "org": {
+  "names": [
+   "Calico Life Sciences"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "big-tech-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "序列到功能模型",
+  "en": "Sequence-to-function model"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": null,
+  "code_license": "Apache-2.0",
+  "license_changed": null,
+  "note": {
+   "zh": "开源，代码 Apache-2.0",
+   "en": "Open source; code under Apache-2.0"
+  }
+ },
+ "first_release": {
+  "date": "2023-09-01",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "bioRxiv v1 发布（Crossref 同日登记）",
+   "en": "bioRxiv v1 posted (Crossref issued the same day)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.08.30.555582",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2023-09-01",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "bioRxiv v1",
+    "en": "bioRxiv v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.08.30.555582",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-01-08",
+   "precision": "day",
+   "event_kind": "journal-publication",
+   "basis": {
+    "zh": "Nature Genetics 发表",
+    "en": "Nature Genetics publication"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41588-024-02053-6",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": {
+   "date": "2024-10-23",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "GitHub v1.0.0",
+    "en": "GitHub v1.0.0"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://github.com/calico/borzoi/releases",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-01-08",
+  "precision": "day",
+  "event_kind": "journal-publication",
+  "basis": {
+   "zh": "Nature Genetics 期刊发表",
+   "en": "Nature Genetics publication"
+  },
+  "description": {
+   "zh": "Nature Genetics 正式发表；其后到 2026-09-30 只有 CI 与依赖维护提交",
+   "en": "Published in Nature Genetics; later commits to 2026-09-30 are CI and dependency maintenance only"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s41588-024-02053-6",
+  "verification": "verified",
+  "note": null
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "发表后仅有维护性提交",
+  "en": "Only maintenance commits after publication"
+ },
+ "what_it_does": {
+  "zh": "从 DNA 序列直接预测 RNA-seq 覆盖度，并据此对变异在转录、剪接和多聚腺苷酸化上的效应打分；是 Basenji/[[b:bench-08-enformer|Enformer]] 路线的延续，与 [[m:model-alphagenome|AlphaGenome]] 同类。",
+  "en": "Predicts RNA-seq coverage directly from DNA sequence and uses it to score variant effects on transcription, splicing and polyadenylation; continues the Basenji/[[b:bench-08-enformer|Enformer]] line and is in the same class as [[m:model-alphagenome|AlphaGenome]]."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "ENCODE RNA-seq、GTEx v8、FANTOM5 CAGE、DNase、ChIP-seq 等，7,611 条人类输出轨迹",
+    "en": "ENCODE RNA-seq, GTEx v8, FANTOM5 CAGE, DNase, ChIP-seq etc.; 7,611 human output tracks"
+   },
+   "source_url": null
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-08-enformer",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "counted": true,
+   "eval_set": null,
+   "source_url": "https://doi.org/10.1038/s41588-024-02053-6",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "开发方自报，论文用自建 eQTL/sQTL 任务与 Enformer 轨迹测试",
+    "en": "Developer-reported; paper uses its own eQTL/sQTL tasks and the Enformer track test"
+   }
+  },
+  {
+   "benchmark_id": "bench-37-traitgym",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": null,
+   "source_url": "https://doi.org/10.1101/2025.02.11.637758",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "TraitGym 作者事后评测 Borzoi",
+    "en": "TraitGym authors evaluated Borzoi after the fact"
+   }
+  }
+ ],
+ "other_evaluations": [],
+ "claimed_advantage": null,
+ "claimed_advantage_null_reason": {
+  "zh": "来源未给出开发方优势表述",
+  "en": "Source states no developer claim"
+ },
+ "independent_evidence": {
+  "zh": "[[b:bench-37-traitgym|TraitGym]] 作者评测：在复杂非疾病性状上较好，在孟德尔与复杂疾病性状上落后于基于比对的模型",
+  "en": "[[b:bench-37-traitgym|TraitGym]] authors find it stronger on complex non-disease traits but behind alignment-based models on Mendelian and disease traits"
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "开发方 Calico Life Sciences 是 Alphabet 旗下研究衰老生物学的公司，2013 年在 Google 支持下成立，运营地在加州 South San Francisco；序列到功能模型 Basenji 与 Borzoi 均出自其团队。",
+   "en": "Calico Life Sciences, the developer, is an Alphabet company studying the biology of aging, launched in 2013 with Google's support and operating in South San Francisco, California; the sequence-to-function models Basenji and Borzoi come from its team."
+  },
+  "funding": {
+   "zh": "资金来自 Alphabet：Calico 官网称公司以 Alphabet 的长期资金正式成立；未见独立对外融资。",
+   "en": "Funded by Alphabet: Calico's website says it was founded with long-term funding from Alphabet; no separate outside financing has been found."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "与 AbbVie 自 2014 年起的研发合作已结束：STAT 于 2025-11-12 报道 AbbVie 终止这一持续约十年的合作。",
+   "en": "The research collaboration with AbbVie, in place since 2014, has ended: STAT reported on 2025-11-12 that AbbVie was ending the decade-long partnership."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-alphagenome",
+   "model-ntv3",
+   "model-flashzoi"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "Enformer 测试集上的比较由开发方自己完成",
+   "en": "Enformer test-set comparisons were run by the developers"
+  },
+  {
+   "zh": "TraitGym 的结果说明不同性状类别差异明显",
+   "en": "TraitGym results show clear differences across trait classes"
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "bioRxiv 发布日 2023-08-31 与 09-01 有出入，按 API 记录取 09-01",
+   "en": "bioRxiv posting day 2023-08-31 vs 09-01 is uncertain; API record gives 09-01"
+  },
+  {
+   "zh": "Flashzoi（慕尼黑工业大学团队以本模型权重初始化的 FlashAttention 版）已另立条目；Borzoi Prime 未并入本条",
+   "en": "Flashzoi, a FlashAttention variant initialised from these weights by a Technical University of Munich team, has its own entry; Borzoi Prime is not merged here"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://api.crossref.org/works/10.1038/s41588-024-02053-6",
+   "title": {
+    "zh": "Crossref 记录 10.1038/s41588-024-02053-6",
+    "en": "Crossref record 10.1038/s41588-024-02053-6"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1101/2023.08.30.555582",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/calico/borzoi/releases",
+   "title": {
+    "zh": "GitHub 仓库 calico/borzoi",
+    "en": "GitHub repository calico/borzoi"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41588-024-02053-6",
+   "title": {
+    "zh": "期刊论文 DOI 10.1038/s41588-024-02053-6",
+    "en": "Journal article DOI 10.1038/s41588-024-02053-6"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1101/2023.08.30.555582",
+   "title": {
+    "zh": "bioRxiv 预印本",
+    "en": "bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "first_release",
+   "was": {
+    "zh": "2023-08-31",
+    "en": "2023-08-31"
+   },
+   "now": {
+    "zh": "2023-09-01（bioRxiv v1 与 Crossref 登记日）",
+    "en": "2023-09-01 (bioRxiv v1 and Crossref issued date)"
+   },
+   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.08.30.555582",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "background",
+   "was": {
+    "zh": "机构、融资或合作信息有 1 处错误或过时",
+    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+   },
+   "now": {
+    "zh": "按一手来源改正，机构改为直接点名",
+    "en": "Corrected against primary sources; organizations are now named"
+   },
+   "source_url": "https://www.statnews.com/2025/11/12/abbvie-calico-layoffs/",
+   "date_found": "2026-12-09"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-12-09",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-borzoi/",
+  "en": "/bio/benchmark/models/borzoi/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

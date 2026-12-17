@@ -1,0 +1,363 @@
+{
+ "id": "model-altos-flow-matching",
+ "kind": "model",
+ "short_slug": "altos-flow-matching",
+ "names": {
+  "display": {
+   "zh": "Altos Labs go-with-the-flow (PRiMeFlow)",
+   "en": "Altos Labs go-with-the-flow (PRiMeFlow)"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "赛事名 go-with-the-flow，论文名 PRiMeFlow；无展开全名",
+   "en": "Challenge name go-with-the-flow and paper name PRiMeFlow; no expanded name"
+  },
+  "aliases": [
+   "go-with-the-flow",
+   "PRiMeFlow",
+   "Altos Labs flow-matching",
+   "Altos Labs flow-matching 'go-with-the-flow'"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "赛事方案与其论文版本视为同一模型，只写 PRiMeFlow 一代",
+  "en": "The challenge entry and its paper version are treated as one model, covering the single PRiMeFlow generation"
+ },
+ "domain": "single-cell",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "在基因表达空间做条件流匹配、以 U-Net 为速度场的扰动响应生成模型，获 VCC 2025 通才奖",
+  "en": "Perturbation-response generator doing conditional flow matching in expression space with a U-Net velocity field; the Generalist Prize entry of VCC 2025"
+ },
+ "org": {
+  "names": [
+   "Altos Labs"
+  ],
+  "global_entity_ids": [
+   "altos-labs"
+  ]
+ },
+ "org_type": "ai-native-biotech",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "扰动响应生成（流匹配）",
+  "en": "Perturbation response (flow matching)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "unclear",
+  "weights_license": null,
+  "code_license": "Altos Labs Academic Research License (non-commercial)",
+  "license_changed": null,
+  "note": {
+   "zh": "代码为学术非商业许可；预处理数据集在 CC BY 4.0 下提供；未找到公开检查点",
+   "en": "Code is under an academic non-commercial licence; the preprocessed datasets are CC BY 4.0; no public checkpoint was found"
+  }
+ },
+ "first_release": {
+  "date": "2026-04-15",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 预印本 v1 提交",
+   "en": "arXiv preprint v1 submitted"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2604.13986",
+  "verification": "verified",
+  "note": {
+   "zh": "组织方 2025-12-06 总结页更早提及该模型",
+   "en": "The organizer's 2025-12-06 wrap-up names the model earlier"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-12-06",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "组织方总结页公布通才奖与方法描述",
+    "en": "Organizer's wrap-up announces the Generalist Prize with a method description"
+   },
+   "event_kind": "results-published",
+   "timestamp_utc": null,
+   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2026-04-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 预印本 v1 提交",
+    "en": "arXiv preprint v1 submitted"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2604.13986",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2026-08-11",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 首次公开提交（无标签发布）",
+    "en": "First public GitHub commit (no tagged release)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": null,
+   "source_url": "https://github.com/altoslabs/primeflow",
+   "verification": "verified",
+   "note": {
+    "zh": "仓库创建与首次提交同日",
+    "en": "The repository was created on the same day"
+   }
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-08-11",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "仓库首次公开并附预处理数据集",
+   "en": "Repository made public with preprocessed datasets"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": null,
+  "source_url": "https://github.com/altoslabs/primeflow",
+  "verification": "verified",
+  "description": {
+   "zh": "论文 v2 为 2026-05-13；ICML 2026 研讨会 spotlight；预训练图谱中的专有数据未随仓库发布",
+   "en": "Paper v2 is 2026-05-13 and the work is an ICML 2026 workshop spotlight; the proprietary data in the pretraining atlas is not released with the repository"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "12 个月内有论文修订与代码首次公开",
+  "en": "A paper revision and the first public code both fall within 12 months"
+ },
+ "what_it_does": {
+  "zh": "直接在基因表达空间做条件流匹配，用 U-Net 参数化速度场，条件含基因身份、扰动、协变量与时间；先在约 700 万细胞的扰动图谱上预训练，再用 H1 数据微调，生成基因敲低或小分子扰动后的单细胞表达分布。",
+  "en": "Does conditional flow matching directly in gene-expression space with a U-Net velocity field conditioned on gene identity, perturbation, covariates and time; it is pretrained on a perturbation atlas of about seven million cells, then fine-tuned on H1 data, to generate single-cell expression distributions after gene knockdown or small-molecule perturbation."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "图谱含七个公开数据集（含挑战训练数据）约占 89%，覆盖 14 个细胞系",
+    "en": "Seven public datasets, including the challenge training data, make up about 89% of the atlas and cover 14 cell lines"
+   },
+   "source_url": "https://arxiv.org/html/2604.13986v2"
+  },
+  "b_private_licensed": {
+   "value": "yes",
+   "detail": {
+    "zh": "图谱含一份内部生成的专有数据，约 11%；公开仓库不含",
+    "en": "The atlas includes one internally generated proprietary dataset, about 11%, which the public repository excludes"
+   },
+   "source_url": "https://arxiv.org/html/2604.13986v2"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "yes",
+   "detail": {
+    "zh": "组织方页面称含内部筛选数据，论文称为内部生成的专有数据",
+    "en": "The organizer's page cites internal screens and the paper calls it internally generated proprietary data"
+   },
+   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-24-vcc",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "VCC 2025 Generalist Prize: highest average rank over seven metrics among the 50 entries with the highest Challenge scores (24a)",
+   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "通才奖不是主分前三；论文另报 PRiMeFlow 在私有测试集上的指标，数值此处不转引",
+    "en": "The Generalist Prize is not a top-three finish on the main score; the paper also reports PRiMeFlow on the private test set, with values not quoted here"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "PerturBench 多数据集比较",
+    "en": "Comparisons across PerturBench datasets"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "论文在 PerturBench 的小分子与基因敲低数据集上与基线比较；这些未登记为配对",
+    "en": "The paper compares against baselines on PerturBench small-molecule and gene-knockdown datasets; these are not registered as pairings"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在 PerturBench 的小分子与基因敲低扰动上达到当前最优，并在 Arc 挑战的通才排名榜上表现最佳。",
+  "en": "Developers report: state-of-the-art on PerturBench small-molecule and gene-knockdown perturbations, and the best on the Arc challenge's Generalist rank board."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方复评；通才奖由组织方评定，论文与仓库为开发方材料",
+  "en": "No third-party re-evaluation was found; the Generalist Prize is the organizer's call and the paper and repository are the developers' materials"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "Altos Labs 的研究团队，论文首署名单位为 Altos Labs；部分作者现隶属其他公司。队伍成员姓名不收录。",
+   "en": "A research team at Altos Labs, the paper's primary affiliation; some authors are now at other companies. Member names are not recorded."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "已读页面未列出资助方",
+   "en": "The pages read list no funders"
+  },
+  "products_partnerships": {
+   "zh": "仓库依赖同机构的开源扰动基准框架 PerturBench；预处理数据集在 Hugging Face，含上游数据许可文件。",
+   "en": "The repository depends on the same organisation's open PerturBench framework; the preprocessed datasets sit on Hugging Face with upstream licence files."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "通才奖按 7 项指标平均名次在挑战主分最高的 50 个提交中评出，不是主分前三。",
+   "en": "The Generalist Prize is judged on average rank over seven metrics among the 50 entries with the highest challenge scores, not as a top-three finish."
+  },
+  {
+   "zh": "赛事名 go-with-the-flow 见于组织方总结页，论文用名 PRiMeFlow，二者对应关系来自论文自述。",
+   "en": "The challenge name go-with-the-flow comes from the organizer's page and the paper uses PRiMeFlow, linked by the paper's own statement."
+  },
+  {
+   "zh": "预训练图谱含一份专有数据，公开仓库不含，复现论文预训练结果需注意。",
+   "en": "The pretraining atlas includes a proprietary dataset that the public repository excludes, which matters for reproducing the pretraining results."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "v1 称该方法是获奖模型的基础，v2 全文页未再提奖项，对应关系依 v1 表述。",
+   "en": "v1 says the method is the basis of the prize-winning model while the v2 full-text page no longer mentions the prize, so the link rests on v1's wording."
+  },
+  {
+   "zh": "国家与机构类型未在已读页面中核实。",
+   "en": "Country and organisation type were not verified in the pages read."
+  },
+  {
+   "zh": "ICML 研讨会页只列为 spotlight，日期与是否有会议论文集未核。",
+   "en": "The ICML page lists only a workshop spotlight, and its date and any proceedings are unchecked."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+   "title": {
+    "zh": "Arc 研究所 VCC 2025 总结页",
+    "en": "Arc Institute VCC 2025 wrap-up page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2604.13986",
+   "title": {
+    "zh": "PRiMeFlow 预印本摘要页",
+    "en": "PRiMeFlow preprint abstract page"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2604.13986v2",
+   "title": {
+    "zh": "PRiMeFlow 预印本全文（v2）",
+    "en": "PRiMeFlow preprint full text (v2)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/altoslabs/primeflow",
+   "title": {
+    "zh": "官方仓库",
+    "en": "Official repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/altoslabs/primeflow/blob/main/LICENSE.md",
+   "title": {
+    "zh": "仓库许可文件",
+    "en": "Repository licence file"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/datasets/altoslabs/primeflow-vcc-datasets",
+   "title": {
+    "zh": "预处理数据集（Hugging Face）",
+    "en": "Preprocessed datasets (Hugging Face)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://icml.cc/virtual/2026/70796",
+   "title": {
+    "zh": "ICML 2026 研讨会页",
+    "en": "ICML 2026 workshop page"
+   },
+   "kind": "official-site",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "country",
+  "org_type",
+  "open_status.weights"
+ ],
+ "as_of": "2026-12-08",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-altos-flow-matching/",
+  "en": "/bio/benchmark/models/altos-flow-matching/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 1,
+  "by_relation": {
+   "official-participation": 1
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

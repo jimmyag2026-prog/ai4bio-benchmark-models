@@ -1,0 +1,411 @@
+{
+ "id": "model-rf3",
+ "kind": "model",
+ "short_slug": "rf3",
+ "names": {
+  "display": {
+   "zh": "RF3",
+   "en": "RF3"
+  },
+  "full": "RoseTTAFold3",
+  "full_null_reason": null,
+  "aliases": [
+   "RF3",
+   "RoseTTAFold3",
+   "RoseTTAFold 3"
+  ],
+  "ambiguous_aliases": [
+   "RoseTTAFold"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "单一模型；同仓库的设计模型另有条目",
+  "en": "Single model; design models sharing the repository have their own entries"
+ },
+ "domain": "structure",
+ "domains_secondary": [
+  "small-molecule"
+ ],
+ "one_liner": {
+  "zh": "蛋白设计研究所的开源共折叠模型，与 AtomWorks 数据框架一同以 BSD 许可发布",
+  "en": "Open co-folding model from a protein design institute, released under BSD with the AtomWorks data framework"
+ },
+ "org": {
+  "names": [
+   "University of Washington Institute for Protein Design (IPD)",
+   "Rosetta Commons"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US"
+ ],
+ "model_class": {
+  "zh": "共折叠（任意生物分子复合物）",
+  "en": "Co-folding (arbitrary biomolecular complexes)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "BSD-3-Clause (LICENSE.md states it covers the source code and the model weights referenced in the README)",
+  "code_license": "BSD-3-Clause",
+  "license_changed": null,
+  "note": {
+   "zh": "代码与 README 所列权重同为 BSD-3-Clause，LICENSE.md 明文覆盖权重",
+   "en": "Code and the weights listed in the README are both BSD-3-Clause, with LICENSE.md explicitly covering the weights"
+  }
+ },
+ "first_release": {
+  "date": "2025-08-14",
+  "precision": "day",
+  "event_kind": "preprint-posted",
+  "basis": {
+   "zh": "bioRxiv 预印本 v1（AtomWorks 与 RF3）",
+   "en": "bioRxiv preprint v1 (AtomWorks and RF3)"
+  },
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1101/2025.08.14.670328",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2025-08-14",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2025.08.14.670328",
+   "verification": "verified",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2025-08-14",
+   "precision": "day",
+   "event_kind": "preprint-posted",
+   "basis": {
+    "zh": "bioRxiv 预印本 v1",
+    "en": "bioRxiv preprint v1"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1101/2025.08.14.670328",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": {
+   "date": "2025-09-15",
+   "precision": "day",
+   "event_kind": "code-release",
+   "basis": {
+    "zh": "代码在 Foundry 仓库开源的公告",
+    "en": "Announcement of open-source code in the Foundry repository"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://rosettacommons.org/2025/09/15/atomworks-rf3-in-foundry-now-open-source-on-github/",
+   "verification": "partial",
+   "note": null
+  },
+  "weights_release": {
+   "date": "2025-09-15",
+   "precision": "day",
+   "event_kind": "new-weights",
+   "basis": {
+    "zh": "权重随 Foundry 开源公告公开",
+    "en": "Weights public with the Foundry open-source announcement"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://rosettacommons.org/2025/09/15/atomworks-rf3-in-foundry-now-open-source-on-github/",
+   "verification": "partial",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2025-09-15",
+   "precision": "day",
+   "event_kind": "product-update",
+   "basis": {
+    "zh": "RosettaCommons 公告",
+    "en": "RosettaCommons announcement"
+   },
+   "timestamp_utc": null,
+   "source_url": "https://rosettacommons.org/2025/09/15/atomworks-rf3-in-foundry-now-open-source-on-github/",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-11-25",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Foundry 仓库 v1.0.0 发布",
+   "en": "Foundry repository release v1.0.0"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": "2026-11-25T17:42:30Z",
+  "source_url": "https://github.com/RosettaCommons/foundry/releases/tag/v1.0.0",
+  "verification": "verified",
+  "description": {
+   "zh": "Foundry v1.0.0 把共享设施移入各模型包，并加入批量推理与快速执行预设；其后提交为 RFD3 对称性修复；RF3 检查点文件最后修改于 2025-12-03",
+   "en": "Foundry v1.0.0 moves shared infrastructure into the model packages and adds batched inference and fast execution presets; later commits are RFD3 symmetry fixes; the RF3 checkpoint file was last modified on 2025-12-03"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "共享仓库 12 个月内有版本与维护提交",
+  "en": "Shared repository has a release and maintenance commits within 12 months"
+ },
+ "what_it_does": {
+  "zh": "同一研究所 RoseTTAFold 结构预测系列的较新一代，在 AtomWorks 框架上重新训练，预测任意生物分子复合物并改进手性处理；AtomWorks 也服务 [[m:model-rfdiffusion2-3|RFdiffusion2/3]]。与 [[m:model-openfold3|OpenFold3]] 同属开源路线，但出自设计实验室。",
+  "en": "A newer model in the same institute's RoseTTAFold structure-prediction line, retrained on the AtomWorks data framework to predict arbitrary biomolecular complexes with better chirality handling. AtomWorks serves both structure prediction and design and is also used by [[m:model-rfdiffusion2-3|RFdiffusion2/3]]. Like [[m:model-openfold3|OpenFold3]] and [[m:model-protenix|Protenix]] it is an open reproduction route, but it comes from a design lab sharing one data pipeline with design models."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDB，经 AtomWorks 管线处理",
+    "en": "PDB, processed through the AtomWorks pipeline"
+   },
+   "source_url": "https://doi.org/10.1101/2025.08.14.670328"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": null,
+   "source_url": null
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-31-foldbench",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "counted": true,
+   "eval_set": "maintainer leaderboard (2024-01+ subset)",
+   "source_url": "https://github.com/BEAM-Labs/FoldBench",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "维护方榜单收录",
+    "en": "Listed on the maintainer leaderboard"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "与 AF3 的差距对比",
+    "en": "Gap to AlphaFold 3"
+   },
+   "category": "comparison-vs-baseline-only",
+   "detail": {
+    "zh": "预印本称缩小了闭源 AF3 与开源实现的差距，本轮未取数值",
+    "en": "The preprint says it narrows the gap between closed AF3 and open implementations; no values taken this round"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：缩小闭源 AlphaFold 3 与开源实现的差距，并改进手性处理与原子距离条件化。",
+  "en": "Developers report: it narrows the gap between closed AlphaFold 3 and open implementations and improves chirality handling and atom-distance conditioning."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "[[b:bench-31-foldbench|FoldBench]] 维护方榜单收录，属榜单方运行。",
+  "en": "Listed on the [[b:bench-31-foldbench|FoldBench]] maintainer leaderboard, run by the board."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "华盛顿大学蛋白质设计研究所（IPD）2012 年成立，隶属华盛顿大学医学院，下设多个课题组；RF3（AtomWorks 论文，2025-08 预印本）由 IPD 的两个课题组开发，Microsoft Research 登记的合作研究组为 AI For Good Lab。代码经 Rosetta Commons 发布。",
+   "en": "The University of Washington Institute for Protein Design (IPD), founded in 2012, is part of the UW School of Medicine and houses several research groups. RF3 (the AtomWorks paper, 2025-08 preprint) was developed by two IPD groups, with Microsoft Research listing its AI For Good Lab as the collaborating group. The code is distributed through Rosetta Commons."
+  },
+  "funding": {
+   "zh": "前作致谢 The Audacious Project、HHMI、盖茨基金会、Open Philanthropy、Schmidt Futures、Helmsley 基金会与 Microsoft 捐赠；RF3 资助声明本轮未抄录。",
+   "en": "Predecessor RoseTTAFold All-Atom acknowledged The Audacious Project, HHMI, the Gates Foundation, Open Philanthropy, Schmidt Futures, the Helmsley Trust and a Microsoft donation; RF3's full funding statement was not transcribed."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "产品线：RoseTTAFold All-Atom（前作）、RFdiffusion 系列（设计）、RF3（开放权重共折叠）。AtomWorks 与 RF3 于 2025-09-15 经 Rosetta Commons GitHub 的 Foundry 仓库开源，RFdiffusion3 于 2025-12 并入 Foundry；Rosetta Commons 是百余个实验室组成的蛋白科学开源社区。",
+   "en": "Product line: RoseTTAFold All-Atom (predecessor), the RFdiffusion series (design) and RF3 (open-weight co-folding). AtomWorks and RF3 were open-sourced on 2025-09-15 in the Foundry repository on the Rosetta Commons GitHub, and RFdiffusion3 joined Foundry in 2025-12; Rosetta Commons is an open-source protein science community of over 100 labs."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-rfdiffusion2-3",
+   "model-openfold3",
+   "model-protenix",
+   "model-alphafold3",
+   "model-rfaa"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "没有可核的自报数值，不能说它比 AlphaFold 3 或 Boltz 更好或更差。",
+   "en": "No verifiable self-reported numbers exist, so it cannot be called better or worse than AlphaFold 3 or Boltz."
+  },
+  {
+   "zh": "重点在 AtomWorks：统一数据与训练管线对设计类模型意义更大。",
+   "en": "The point is AtomWorks: a unified data and training pipeline matters more for design models."
+  },
+  {
+   "zh": "Foundry 只有 v0.2.0 等 tag，「Foundry 1.0 已发布」的说法无依据。",
+   "en": "Foundry has tags up to v0.2.0 only; the claim that 'Foundry 1.0 was released' is unsupported."
+  },
+  {
+   "zh": "设计侧酶活性位点结果属 [[m:model-rfdiffusion2-3|RFdiffusion2/3]]，不是 RF3 本身。",
+   "en": "Design-side enzyme active-site results belong to [[m:model-rfdiffusion2-3|RFdiffusion2/3]], not RF3 itself."
+  },
+  {
+   "zh": "同研究所 RoseTTAFold 系列的前一代全原子预测网络是 RoseTTAFold All-Atom；已读官方材料未说明本模型沿用其代码或权重。见 [[m:model-rfaa|RoseTTAFold All-Atom (RFAA)]]。",
+   "en": "The previous all-atom network in the same RoseTTAFold line is RoseTTAFold All-Atom; the official pages read do not say this model reuses its code or weights. See [[m:model-rfaa|RoseTTAFold All-Atom (RFAA)]]."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "日期以 bioRxiv 2025-08-14 为准，部分二手来源写 2025-09。",
+   "en": "The date follows bioRxiv (2025-08-14); some second-hand sources say 2025-09."
+  },
+  {
+   "zh": "未见 [[b:bench-05-posebusters|PoseBusters]] 结果，两轮检索均未找到。",
+   "en": "No [[b:bench-05-posebusters|PoseBusters]] result was found in two search rounds."
+  },
+  {
+   "zh": "未见期刊版本，也未见 RF3 专属的新权重。",
+   "en": "No journal version and no RF3-specific new weights found."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1101/2025.08.14.670328",
+   "title": {
+    "zh": "AtomWorks 与 RF3 bioRxiv 预印本",
+    "en": "AtomWorks and RF3 bioRxiv preprint"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://rosettacommons.org/2025/09/15/atomworks-rf3-in-foundry-now-open-source-on-github/",
+   "title": {
+    "zh": "RosettaCommons：AtomWorks 与 RF3 在 Foundry 开源",
+    "en": "RosettaCommons: AtomWorks and RF3 open-sourced in Foundry"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://github.com/RosettaCommons/foundry/releases",
+   "title": {
+    "zh": "Foundry GitHub releases",
+    "en": "Foundry GitHub releases"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/RosettaCommons/foundry/commits/main",
+   "title": {
+    "zh": "Foundry 提交记录",
+    "en": "Foundry commit log"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://neurosnap.ai/service/RoseTTAFold3",
+   "title": {
+    "zh": "第三方服务页：RoseTTAFold3（二手）",
+    "en": "Third-party service page: RoseTTAFold3 (second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update",
+   "was": {
+    "zh": "2026-06-05（v0.2.0）",
+    "en": "2026-06-05 (v0.2.0)"
+   },
+   "now": {
+    "zh": "2026-10-16（仓库重构提交）",
+    "en": "2026-10-16 (repository restructure commit)"
+   },
+   "source_url": "https://github.com/RosettaCommons/foundry/commits/main",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update.description",
+   "was": {
+    "zh": "Foundry 1.0 重构 / Foundry 1.0 已发布",
+    "en": "Foundry 1.0 restructure / Foundry 1.0 released"
+   },
+   "now": {
+    "zh": "删除：无 Foundry 1.0 tag，最新为 v0.2.0（2026-06-05）",
+    "en": "Removed: no Foundry 1.0 tag exists; latest is v0.2.0 (2026-06-05)"
+   },
+   "source_url": "https://github.com/RosettaCommons/foundry/releases",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "benchmarks_reported",
+   "was": {
+    "zh": "站内 benchmark 无已核配对",
+    "en": "No verified site benchmark pairing"
+   },
+   "now": {
+    "zh": "[[b:bench-31-foldbench|FoldBench]] 维护方榜单收录（官方参赛）",
+    "en": "Listed on the [[b:bench-31-foldbench|FoldBench]] maintainer leaderboard (official participation)"
+   },
+   "source_url": "https://github.com/BEAM-Labs/FoldBench",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "open_status.code_license",
+   "was": {
+    "zh": "BSD（具体变体本轮未记录）",
+    "en": "BSD (exact variant not recorded)"
+   },
+   "now": {
+    "zh": "BSD-3-Clause；LICENSE.md 明文写明覆盖源码与 README 所列权重",
+    "en": "BSD-3-Clause; LICENSE.md explicitly states it covers the source code and the weights listed in the README"
+   },
+   "source_url": "https://github.com/RosettaCommons/foundry/blob/production/LICENSE.md",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.code_release",
+  "release_milestones.weights_release",
+  "open_status.code_license"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-rf3/",
+  "en": "/bio/benchmark/models/rf3/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": null,
+ "global_entity_null_reason": null,
+ "status_head": null
+}

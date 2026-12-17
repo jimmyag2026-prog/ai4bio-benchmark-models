@@ -1,0 +1,715 @@
+{
+ "id": "bench-12-dude",
+ "kind": "benchmark",
+ "nn": "12",
+ "short_slug": "dude",
+ "names": {
+  "display": {
+   "zh": "DUD-E / LIT-PCBA",
+   "en": "DUD-E / LIT-PCBA"
+  },
+  "full": {
+   "zh": "有用诱饵目录增强版 / 无偏虚拟筛选数据集（PubChem 来源）",
+   "en": "Directory of Useful Decoys, Enhanced / Literature-derived unbiased PubChem set for virtual screening"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "DUD-E",
+   "DUDE",
+   "LIT-PCBA",
+   "DUDE-Z",
+   "Directory of Useful Decoys, Enhanced"
+  ],
+  "ambiguous_aliases": [
+   "DUD",
+   "MUV",
+   "DEKOIS"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "MUV",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2009-01-22",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "MUV 论文期刊在线",
+      "en": "MUV paper online"
+     },
+     "event_kind": "journal-online",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8352508",
+     "verification": "partial",
+     "note": {
+      "zh": "成员日期取自既有记录",
+      "en": "Member date from the existing record"
+     }
+    }
+   },
+   {
+    "name": "DUD-E",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2012-07-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "DUD-E 论文 JMC 在线",
+      "en": "DUD-E paper online in JMC"
+     },
+     "event_kind": "journal-online",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1021/jm300687e",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "LIT-PCBA",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2020-04-13",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "LIT-PCBA 论文 JCIM 在线",
+      "en": "LIT-PCBA paper online in JCIM"
+     },
+     "event_kind": "journal-online",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1021/acs.jcim.0c00155",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "DUDE-Z",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2021",
+     "precision": "year",
+     "year_hint": null,
+     "basis": {
+      "zh": "DUDE-Z 论文 JCIM 2021（在线日未取得）",
+      "en": "DUDE-Z paper, JCIM 2021 (online date not retrieved)"
+     },
+     "event_kind": "journal-online",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1021/acs.jcim.0c00598",
+     "verification": "partial",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "家族条目：MUV、DUD-E、LIT-PCBA 与后继 DUDE-Z；DEKOIS 2.0 仅作相关集提及；2006 年原版 DUD 未核查、未列为成员",
+   "en": "Family: MUV, DUD-E, LIT-PCBA and successor DUDE-Z; DEKOIS 2.0 is only a related set; the original 2006 DUD was not checked or listed."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "B",
+ "type_note": {
+  "zh": "静态虚拟筛选数据集套件，无官方榜单",
+  "en": "Static virtual-screening dataset suite, no official board"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "回顾性，随机或聚类切分",
+   "en": "Retrospective, random or clustered splits"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "University of California, San Francisco (academic group)",
+   "University of Strasbourg (academic group)"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "虚拟筛选富集的两代静态集：DUD-E 用构造诱饵，LIT-PCBA 用 PubChem 实测非活性；二者都有已知偏置或泄漏",
+  "en": "Two generations of virtual-screening enrichment sets: constructed decoys (DUD-E) and PubChem inactives (LIT-PCBA); both have known bias or leakage."
+ },
+ "first_release": {
+  "date": "2012-07-05",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "DUD-E 论文（JMC 在线）",
+   "en": "DUD-E paper (JMC online)"
+  },
+  "event_kind": "journal-online",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1021/jm300687e",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2012-07-05",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "DUD-E 论文 JMC 在线",
+    "en": "DUD-E paper online in JMC"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1021/jm300687e",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-02-05",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "DUDE-Z 页面更新说明",
+   "en": "DUDE-Z page update note"
+  },
+  "event_kind": "code-maintenance-only",
+  "timestamp_utc": null,
+  "source_url": "https://dudez.docking.org",
+  "verification": "partial",
+  "note": {
+   "zh": "2025 年 LIT-PCBA 第三方审计不是数据集更新",
+   "en": "The 2025 third-party LIT-PCBA audit is not a dataset update"
+  },
+  "description": {
+   "zh": "DUDE-Z 页面：推荐网格与配体/诱饵文件按论文用 DOCK3.8 复核；未检出 DUD-E 或 LIT-PCBA 的新数据版本。",
+   "en": "DUDE-Z page: recommended grids and ligand/decoy files re-checked against the paper with DOCK3.8; no new DUD-E or LIT-PCBA data version found."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "两个数据集均无版本迭代计划公布。",
+  "en": "Neither dataset has an announced versioning plan."
+ },
+ "status": "frozen",
+ "status_note": {
+  "zh": "2026 年内无实质更新：DUD-E 约 2012、LIT-PCBA 约 2020 后未再发版",
+  "en": "No substantive update in 2026: DUD-E c. 2012, LIT-PCBA c. 2020; the 2025 audit is third-party work"
+ },
+ "scale": {
+  "summary": {
+   "zh": "DUD-E：102 个靶点、22,886 个活性分子；LIT-PCBA：15 个靶点、7,761 个活性、382,674 个非活性（官网计数）",
+   "en": "DUD-E: 102 targets, 22,886 actives; LIT-PCBA: 15 targets, 7,761 actives, 382,674 inactives (official site count)."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "靶点",
+     "en": "Targets"
+    },
+    "value": "102",
+    "unit": null,
+    "version": "DUD-E"
+   },
+   {
+    "label": {
+     "zh": "活性分子",
+     "en": "Actives"
+    },
+    "value": "22,886",
+    "unit": null,
+    "version": "DUD-E"
+   },
+   {
+    "label": {
+     "zh": "每个活性的诱饵",
+     "en": "Decoys per active"
+    },
+    "value": "50",
+    "unit": null,
+    "version": "DUD-E"
+   },
+   {
+    "label": {
+     "zh": "靶点",
+     "en": "Targets"
+    },
+    "value": "15",
+    "unit": null,
+    "version": "LIT-PCBA"
+   },
+   {
+    "label": {
+     "zh": "活性分子",
+     "en": "Actives"
+    },
+    "value": "7,761",
+    "unit": null,
+    "version": "LIT-PCBA (official site; some sources give 7,844)"
+   },
+   {
+    "label": {
+     "zh": "唯一非活性分子",
+     "en": "Unique inactives"
+    },
+    "value": "382,674",
+    "unit": null,
+    "version": "LIT-PCBA (official site; some sources give 407,381)"
+   },
+   {
+    "label": {
+     "zh": "靶点",
+     "en": "Targets"
+    },
+    "value": "43",
+    "unit": null,
+    "version": "DUDE-Z"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "不新增实验；DUD-E 用构造诱饵，LIT-PCBA 用 PubChem 实测数据",
+  "en": "None; DUD-E uses constructed decoys, LIT-PCBA uses PubChem measured data."
+ },
+ "needs_own_wetlab": "yes-for-real-generalization",
+ "what_it_measures": {
+  "task": {
+   "zh": "虚拟筛选富集：把真活性分子排在诱饵或实测非活性分子之前",
+   "en": "Virtual screening enrichment: ranking true actives above decoys or measured inactives."
+  },
+  "truth": {
+   "zh": "DUD-E：ChEMBL 活性加理化匹配的 ZINC 诱饵；LIT-PCBA：PubChem 剂量-反应实验标签",
+   "en": "DUD-E: ChEMBL actives plus property-matched ZINC decoys; LIT-PCBA: PubChem dose-response labels."
+  },
+  "metric_primary": {
+   "zh": "AUROC、EF1%",
+   "en": "AUROC, EF1%"
+  },
+  "metric_secondary": [
+   {
+    "zh": "BEDROC",
+    "en": "BEDROC"
+   },
+   {
+    "zh": "logAUC",
+    "en": "logAUC"
+   }
+  ],
+  "version_traps": {
+   "zh": "DUD-E、DUDE-Z、LIT-PCBA 不可混报；LIT-PCBA 的 validation 实为留出测试，需另切内部验证集；计数口径有两套",
+   "en": "Do not mix DUD-E, DUDE-Z and LIT-PCBA; LIT-PCBA's 'validation' is a held-out test needing a separate internal split; two count versions exist."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "third-party",
+  "metric": {
+   "zh": "中位 EF1%（LIT-PCBA）",
+   "en": "Median EF1% (LIT-PCBA)"
+  },
+  "eval_set": "LIT-PCBA, 15 targets (DUD-E: no current site-model numbers)",
+  "snapshot_date": {
+   "date": "2026-05-05",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": null,
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "Supervised ML re-ranking (best)",
+    "model_id": null,
+    "site_model": false,
+    "score": "median EF1% 4.49",
+    "score_unit": null,
+    "metric": {
+     "zh": "中位 EF1%（LIT-PCBA）",
+     "en": "Median EF1% (LIT-PCBA)"
+    },
+    "eval_set": "LIT-PCBA, 15 targets (DUD-E: no current site-model numbers)",
+    "source_type": "third",
+    "date": {
+     "date": "2026-05-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2605.01681",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2605.01681",
+    "note": {
+     "zh": "非本站模型；该研究中最佳",
+     "en": "Not a site model; best in that study"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "AutoDock-GPU + GNINA rescoring",
+    "model_id": null,
+    "site_model": false,
+    "score": "median EF1% 2.14",
+    "score_unit": null,
+    "metric": {
+     "zh": "中位 EF1%（LIT-PCBA）",
+     "en": "Median EF1% (LIT-PCBA)"
+    },
+    "eval_set": "LIT-PCBA, 15 targets (DUD-E: no current site-model numbers)",
+    "source_type": "third",
+    "date": {
+     "date": "2026-05-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2605.01681",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2605.01681",
+    "note": {
+     "zh": "非本站模型；最佳单一打分器",
+     "en": "Not a site model; best single scorer"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "DiffDock",
+    "model_id": "model-diffdock",
+    "site_model": true,
+    "score": "median EF1% 1.17",
+    "score_unit": null,
+    "metric": {
+     "zh": "中位 EF1%（LIT-PCBA）",
+     "en": "Median EF1% (LIT-PCBA)"
+    },
+    "eval_set": "LIT-PCBA, 15 targets (DUD-E: no current site-model numbers)",
+    "source_type": "third",
+    "date": {
+     "date": "2026-05-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2605.01681",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2605.01681",
+    "note": {
+     "zh": "DiffDock-GNINA 变体更低；在 OPRK1 上所有变体为零",
+     "en": "The DiffDock-GNINA variant scores lower; all variants score zero on OPRK1"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "AutoDock Vina",
+    "model_id": "model-vina",
+    "site_model": true,
+    "score": "median EF1% 1.3, median AUROC 0.61",
+    "score_unit": null,
+    "metric": {
+     "zh": "中位 EF1%（LIT-PCBA）",
+     "en": "Median EF1% (LIT-PCBA)"
+    },
+    "eval_set": "LIT-PCBA, 15 targets (DUD-E: no current site-model numbers)",
+    "source_type": "third",
+    "date": {
+     "date": "2026-05-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/abs/2605.01681",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/abs/2605.01681",
+    "note": {
+     "zh": "该预印本引自文献、非作者自跑；作者自跑 AutoDock-GPU 另列",
+     "en": "Cited from literature in that preprint, not run by its authors; their own AutoDock-GPU run differs"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "无头条数字：排名来源没有第 1 名条目（均为未排名或特定协议条目），按不可比方式显示说明文字。",
+   "en": "No headline number: the ranking source gives no rank-1 entry (all entries are unranked or protocol-specific); the caveat text is shown instead, as for a not-comparable cell."
+  },
+  "caveat": {
+   "zh": "两集均无官方榜单；来源为未经同行评议的预印本；[[m:model-alphafold3|AlphaFold 3]]、[[m:model-protenix|Protenix]]、[[m:model-boltz-2|Boltz-2]] 只有二手定性说法、无数字；已知偏置与泄漏",
+   "en": "No official board for either set; source is a non-peer-reviewed preprint; [[m:model-alphafold3|AlphaFold 3]], [[m:model-protenix|Protenix]], [[m:model-boltz-2|Boltz-2]] have only second-hand qualitative claims; known bias and leakage."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-diffdock",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/abs/2605.01681",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "第三方 LIT-PCBA 研究（arXiv 2605.01681）",
+    "en": "Third-party LIT-PCBA study (arXiv 2605.01681)"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-vina",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/pdf/2605.01681",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "第三方 LIT-PCBA 研究自跑 AutoDock/GNINA",
+    "en": "Third-party LIT-PCBA study ran AutoDock/GNINA"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-alphafold3",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "low",
+   "verification": "disputed",
+   "note": {
+    "zh": "仅 RSC 2026 论文中的二手位姿说法，无数字；基准论文未评 AF3",
+    "en": "Only a second-hand pose claim in an RSC 2026 paper; no numbers; the benchmark paper does not evaluate AF3"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-boltz-2",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": "https://pubs.rsc.org/en/content/articlelanding/2026/sc/d5sc06481c",
+   "evidence_site_page_only": false,
+   "confidence": "low",
+   "verification": "disputed",
+   "note": {
+    "zh": "第三方论文用 DEKOIS 2.0 等，未明确为 DUD-E/LIT-PCBA；二手",
+    "en": "Third-party paper uses DEKOIS 2.0 etc., not clearly DUD-E/LIT-PCBA; second-hand"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-protenix",
+   "relation_type": "disputed-or-unconfirmed",
+   "source_type": "unknown",
+   "evidence_url": null,
+   "evidence_site_page_only": true,
+   "confidence": "low",
+   "verification": "disputed",
+   "note": {
+    "zh": "二手提及 LIT-PCBA，无数字",
+    "en": "Second-hand LIT-PCBA mention, no numbers"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 2,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 2,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 3
+  }
+ },
+ "how_to_use": {
+  "zh": "静态下载即可运行，无需湿实验。用 LIT-PCBA 前先对训练/验证去重并做近邻分析，另切内部验证集；报告 EF1% 时给置信区间与逐靶点分布，并加仅配体基线与近邻记忆基线。新骨架发现须自补前瞻测定或参加 [[b:bench-20-cache|CACHE]]；可搭配 [[b:bench-06-casf|CASF-2016]] 与 [[b:bench-30-plinder|PLINDER]]。",
+  "en": "Download and run statically; no wet lab. Before LIT-PCBA, deduplicate train/validation, run a near-neighbour analysis and carve an internal validation split; report EF1% with intervals and per-target spread plus ligand-only and memorisation baselines. Novel-scaffold claims need prospective assays or [[b:bench-20-cache|CACHE]]; pair with [[b:bench-06-casf|CASF-2016]] and [[b:bench-30-plinder|PLINDER]]."
+ },
+ "pairs_with": [
+  "bench-20-cache",
+  "bench-06-casf",
+  "bench-30-plinder",
+  "bench-05-posebusters"
+ ],
+ "caveats": [
+  {
+   "zh": "DUD-E 存在诱饵与类似物偏置，会抬高 ML 结果；一项 2025 年预印本报告 LIT-PCBA 跨切分重复与近邻泄漏（单篇、未经同行评议）",
+   "en": "DUD-E has decoy and analogue biases that inflate ML results. A 2025 preprint reports cross-split duplicates and near-neighbour leakage in LIT-PCBA (single preprint, not peer-reviewed)."
+  },
+  {
+   "zh": "该审计称零学习的记忆基线可追平或超过 SOTA；未见 LIT-PCBA 作者回应",
+   "en": "The audit claims a no-learning memorisation baseline matches or beats SOTA; no response from the LIT-PCBA authors was found."
+  },
+  {
+   "zh": "2026 年一项预印本称对接与 ML 重排序在 LIT-PCBA 上只比随机略好（未经同行评议）",
+   "en": "A 2026 preprint finds docking and ML re-ranking only slightly better than random on LIT-PCBA (not peer-reviewed)."
+  },
+  {
+   "zh": "LIT-PCBA 计数有两套（官网与部分档案不同），本条目按官网",
+   "en": "LIT-PCBA has two count versions (official site vs some archives); this entry follows the official site."
+  },
+  {
+   "zh": "回顾性基准；未找到分数提升带来实验命中率提升的系统证据",
+   "en": "Retrospective; no systematic evidence that score gains raise experimental hit rates."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://doi.org/10.1021/jm300687e",
+   "title": {
+    "zh": "DUD-E 论文（J Med Chem 2012）",
+    "en": "DUD-E paper (J Med Chem 2012)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://dude.docking.org/",
+   "title": {
+    "zh": "DUD-E 官网",
+    "en": "DUD-E official site"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://dudez.docking.org",
+   "title": {
+    "zh": "DUDE-Z 官网",
+    "en": "DUDE-Z official site"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1021/acs.jcim.0c00155",
+   "title": {
+    "zh": "LIT-PCBA 论文（JCIM 2020）",
+    "en": "LIT-PCBA paper (JCIM 2020)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://lab.drugdesign.unistra.fr/datasets/lit-pcba/",
+   "title": {
+    "zh": "LIT-PCBA 数据页",
+    "en": "LIT-PCBA data page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2507.21404",
+   "title": {
+    "zh": "LIT-PCBA 审计预印本（arXiv 2507.21404）",
+    "en": "LIT-PCBA audit preprint (arXiv 2507.21404)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2605.01681",
+   "title": {
+    "zh": "LIT-PCBA 对接基准预印本（arXiv 2605.01681）",
+    "en": "LIT-PCBA docking benchmark preprint (arXiv 2605.01681)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701836",
+   "title": {
+    "zh": "DUD-E 偏置分析（PLoS ONE 2019）",
+    "en": "DUD-E bias analysis (PLoS ONE 2019)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://pubs.rsc.org/en/content/articlelanding/2026/sc/d5sc06481c",
+   "title": {
+    "zh": "共折叠模型虚筛评估（Chem Sci 2026，二手引用）",
+    "en": "Co-folding models in virtual screening (Chem Sci 2026, cited second-hand)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "latest_update",
+  "family.members[0]",
+  "family.members[3]",
+  "family.boundary",
+  "models_reported[2]",
+  "models_reported[3]",
+  "models_reported[4]"
+ ],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-12-dude/",
+  "en": "/bio/benchmark/benchmarks/dude/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

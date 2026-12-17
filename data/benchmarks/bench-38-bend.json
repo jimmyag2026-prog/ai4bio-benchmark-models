@@ -1,0 +1,622 @@
+{
+ "id": "bench-38-bend",
+ "kind": "benchmark",
+ "nn": "38",
+ "short_slug": "bend",
+ "names": {
+  "display": {
+   "zh": "BEND",
+   "en": "BEND"
+  },
+  "full": {
+   "zh": "DNA 语言模型基准（Benchmarking DNA Language Models on Biologically Meaningful Tasks）",
+   "en": "Benchmarking DNA Language Models on Biologically Meaningful Tasks"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "BEND",
+   "BEND 2.0"
+  ],
+  "ambiguous_aliases": [
+   "bend"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "BEND 2.0 按同一 benchmark 的新版本处理，不另立家族成员。",
+  "en": "BEND 2.0 is treated as a new version of the same benchmark, not a separate family member."
+ },
+ "domain": "genomics-rna",
+ "domains_secondary": [],
+ "inclusion": "supplementary",
+ "type": "B",
+ "type_note": {
+  "zh": "固定数据集，冻结表示加轻量下游头。",
+  "en": "Fixed datasets with frozen representations and a light downstream head."
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "回顾性；变异效应任务为零样本，无盲测。",
+   "en": "Retrospective; the variant-effect tasks are zero-shot and nothing is blind."
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Technical University of Denmark",
+   "University of Copenhagen"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "用人类基因组功能任务评测 DNA 语言模型的冻结表示。",
+  "en": "Evaluates DNA language models' frozen representations on human-genome functional tasks."
+ },
+ "first_release": {
+  "date": "2023-11-21",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "arXiv 2311.12570 v1",
+   "en": "arXiv 2311.12570 v1"
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2311.12570v1",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2023-11-21",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "arXiv 2311.12570 v1",
+    "en": "arXiv 2311.12570 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": null,
+   "source_url": "https://arxiv.org/abs/2311.12570v1",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2024",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "ICLR 2024 会议论文（仅有年份可证）",
+    "en": "ICLR 2024 conference paper (only the year is sourced)"
+   },
+   "event_kind": "conference-publication",
+   "timestamp_utc": null,
+   "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/429e7b31625a8b7839f9e4d6e2aa9bb9-Abstract-Conference.html",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-11-02",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "BEND 2.0 预印本（arXiv 2611.03806 v1）",
+   "en": "BEND 2.0 preprint (arXiv 2611.03806 v1)"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://arxiv.org/abs/2611.03806",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "BEND 2.0 预印本发布，改按 DNA 设计所需能力组织：8 个任务、5 个实验数据集；原版仓库最后提交 2024-10-31。",
+   "en": "BEND 2.0 preprint released, reorganized around capabilities needed for DNA design: 8 tasks and 5 experimental datasets; the original repository's last commit was 2024-10-31."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "作者未公告下一版本的时间。",
+  "en": "The authors have announced no date for a next version."
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-11-02 发布 2.0；原版与 2.0 口径不同，须分开引用。",
+  "en": "Version 2.0 released 2026-11-02; the original and 2.0 use different scopes and must be cited separately."
+ },
+ "scale": {
+  "summary": {
+   "zh": "原版 7 个任务，样本 285 至 2,005,617，序列 512 至 100,096 bp；2.0 为 8 个任务、5 个实验数据集。",
+   "en": "Original: 7 tasks, 285 to 2,005,617 samples, 512 to 100,096 bp. BEND 2.0: 8 tasks over 5 experimental datasets."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "任务数",
+     "en": "Tasks"
+    },
+    "value": "7",
+    "unit": null,
+    "version": "BEND v4"
+   },
+   {
+    "label": {
+     "zh": "样本数范围",
+     "en": "Sample-count range"
+    },
+    "value": "285-2,005,617",
+    "unit": null,
+    "version": "BEND v4"
+   },
+   {
+    "label": {
+     "zh": "序列长度范围",
+     "en": "Sequence-length range"
+    },
+    "value": "512-100,096",
+    "unit": "bp",
+    "version": "BEND v4"
+   },
+   {
+    "label": {
+     "zh": "任务数",
+     "en": "Tasks"
+    },
+    "value": "8",
+    "unit": null,
+    "version": "BEND 2.0"
+   },
+   {
+    "label": {
+     "zh": "实验数据集",
+     "en": "Experimental datasets"
+    },
+    "value": "5",
+    "unit": null,
+    "version": "BEND 2.0"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "复用已发表的基因组注释与功能基因组数据，不新增实验。",
+  "en": "Reuses published genome annotations and functional genomics data; no new experiments."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "冻结预训练模型的嵌入，接轻量头做人类基因组功能任务：基因发现、增强子注释、染色质可及性、组蛋白修饰、甲基化与两类变异效应。",
+   "en": "Freeze pretrained embeddings and train a light head on human-genome functional tasks: gene finding, enhancer annotation, chromatin accessibility, histone modification, methylation and two variant-effect tasks."
+  },
+  "truth": {
+   "zh": "已发表的基因组注释与功能基因组测量，变异效应任务用公开标注。",
+   "en": "Published genome annotations and functional genomics measurements, with public labels for the variant-effect tasks."
+  },
+  "metric_primary": {
+   "zh": "按任务不同：MCC、AUPRC 或 AUROC。",
+   "en": "Per task: MCC, AUPRC or AUROC."
+  },
+  "metric_secondary": [
+   {
+    "zh": "2.0 另用相关系数与设计任务指标。",
+    "en": "BEND 2.0 adds correlation and design-task metrics."
+   }
+  ],
+  "version_traps": {
+   "zh": "原版与 2.0 的任务定义不同，数字不可混用；须写明嵌入分块长度、是否用官方头配置，以及是原生输出还是拟合读出。",
+   "en": "The original and 2.0 define tasks differently and their numbers cannot be mixed; state the embedding chunk length, whether the official head configuration is used, and whether a readout is native or fitted."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "按任务分列的指标（无统一官方排名指标）：如条件对数损失（bits/base，越低越好）、宏平均 Spearman 相关、top-1 组织识别准确率",
+   "en": "Per-task metrics with no single official ranking metric: conditional log loss (bits/base, lower better), macro Spearman correlation, top-1 tissue identification accuracy"
+  },
+  "eval_set": "BEND 2.0 Table 1 snapshot: 8 endpoints across 5 capability categories, 17 model-interface rows",
+  "snapshot_date": {
+   "date": "2026-10-22",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+    "en": "board snapshot date, or the newest entry date for self/third-party standings"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://machinelearninglifescience.github.io/BEND2",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://machinelearninglifescience.github.io/BEND2",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "SpliceAI",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.674",
+    "score_unit": null,
+    "metric": {
+     "zh": "按任务分列的指标（无统一官方排名指标）：如条件对数损失（bits/base，越低越好）、宏平均 Spearman 相关、top-1 组织识别准确率",
+     "en": "Per-task metrics with no single official ranking metric: conditional log loss (bits/base, lower better), macro Spearman correlation, top-1 tissue identification accuracy"
+    },
+    "eval_set": "BEND 2.0 Table 1 snapshot: 8 endpoints across 5 capability categories, 17 model-interface rows",
+    "source_type": "board",
+    "date": {
+     "date": "2026-10-22",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://machinelearninglifescience.github.io/BEND2",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://machinelearninglifescience.github.io/BEND2",
+    "note": {
+     "zh": "非站内模型；该端点第 1，为专用模型的原生输出。",
+     "en": "Not a site model; first on this endpoint, as a specialist model's native output."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "AlphaGenome",
+    "model_id": "model-alphagenome",
+    "site_model": true,
+    "score": "0.650",
+    "score_unit": null,
+    "metric": {
+     "zh": "按任务分列的指标（无统一官方排名指标）：如条件对数损失（bits/base，越低越好）、宏平均 Spearman 相关、top-1 组织识别准确率",
+     "en": "Per-task metrics with no single official ranking metric: conditional log loss (bits/base, lower better), macro Spearman correlation, top-1 tissue identification accuracy"
+    },
+    "eval_set": "BEND 2.0 Table 1 snapshot: 8 endpoints across 5 capability categories, 17 model-interface rows",
+    "source_type": "board",
+    "date": {
+     "date": "2026-10-22",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://machinelearninglifescience.github.io/BEND2",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://machinelearninglifescience.github.io/BEND2",
+    "note": {
+     "zh": "该端点拟合读出第 2，原生输出 0.621；在 8 个端点中 5 个为第 1。",
+     "en": "Second on this endpoint with a fitted readout and 0.621 native; first on five of the eight endpoints."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 4,
+    "model_label": "NTv3 650M post",
+    "model_id": "model-ntv3",
+    "site_model": true,
+    "score": "0.564",
+    "score_unit": null,
+    "metric": {
+     "zh": "按任务分列的指标（无统一官方排名指标）：如条件对数损失（bits/base，越低越好）、宏平均 Spearman 相关、top-1 组织识别准确率",
+     "en": "Per-task metrics with no single official ranking metric: conditional log loss (bits/base, lower better), macro Spearman correlation, top-1 tissue identification accuracy"
+    },
+    "eval_set": "BEND 2.0 Table 1 snapshot: 8 endpoints across 5 capability categories, 17 model-interface rows",
+    "source_type": "board",
+    "date": {
+     "date": "2026-10-22",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://machinelearninglifescience.github.io/BEND2",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://machinelearninglifescience.github.io/BEND2",
+    "note": {
+     "zh": "该端点第 4；序列先验端点第 1（1.375 bits/base，越低越好）。",
+     "en": "Fourth on this endpoint; first on the sequence-prior endpoint at 1.375 bits/base, where lower is better."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 9,
+    "model_label": "Evo2 20B",
+    "model_id": "model-evo-2",
+    "site_model": true,
+    "score": "0.367",
+    "score_unit": null,
+    "metric": {
+     "zh": "按任务分列的指标（无统一官方排名指标）：如条件对数损失（bits/base，越低越好）、宏平均 Spearman 相关、top-1 组织识别准确率",
+     "en": "Per-task metrics with no single official ranking metric: conditional log loss (bits/base, lower better), macro Spearman correlation, top-1 tissue identification accuracy"
+    },
+    "eval_set": "BEND 2.0 Table 1 snapshot: 8 endpoints across 5 capability categories, 17 model-interface rows",
+    "source_type": "board",
+    "date": {
+     "date": "2026-10-22",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "排名来源给出的条目日期",
+      "en": "entry date as given by the ranking source"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://machinelearninglifescience.github.io/BEND2",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://machinelearninglifescience.github.io/BEND2",
+    "note": {
+     "zh": "该端点第 9；先验损失 1.388 bits/base（第 3）；设计类端点垫底。",
+     "en": "Ninth on this endpoint; prior loss 1.388 bits/base (rank 3); last on the design endpoints."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": 1,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "数值属 BEND 2.0（2026-11 预印本），取自其站点数据文件的表 1 快照；无官方总分，名次仅就单个端点而言，原生与拟合读出分列。",
+   "en": "Values belong to BEND 2.0 (a 2026-11 preprint) and come from its site data file's Table 1 snapshot; there is no official aggregate, ranks hold per endpoint only, and native and fitted readouts are separate rows."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-nucleotide-transformer-v1-v2",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2311.12570v4",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "涉及 NT-H、NT-MS、NT-1000G、NT-V2；数值此处不转引",
+    "en": "Covers NT-H, NT-MS, NT-1000G and NT-V2; values are not quoted here"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-gena-lm",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/html/2311.12570v4",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "涉及 GENA-LM 的 BERT 与 BigBird 两版；数值此处不转引",
+    "en": "Covers the GENA-LM BERT and BigBird versions; values are not quoted here"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-spliceai",
+   "relation_type": "official-participation",
+   "source_type": "board",
+   "evidence_url": "https://arxiv.org/abs/2611.03806",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "95% 基因自助区间 0.659–0.689；榜单数据文件 benchmark.paper.json 与 Table 1 的 LaTeX 均给出 0.674",
+    "en": "95% gene-bootstrap interval 0.659-0.689; both the leaderboard data file benchmark.paper.json and the Table 1 LaTeX give 0.674"
+   },
+   "resolution": {
+    "zh": "BEND 2.0 官方表把 SpliceAI 列为专用模型一行（由组织方运行原生输出，不是开发方提交，仅剪接效应端点有值）；这是 BEND 2.0 而非原版 38a/38b 协议",
+    "en": "BEND 2.0's own table lists SpliceAI as a specialist row (native output run by the organisers, not a developer submission, with a value only on the splicing-effects endpoint); this is BEND 2.0, not the original 38a/38b protocols"
+   }
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 3,
+  "by_relation": {
+   "official-participation": 1,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 2,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "从官方仓库取数据与配置，按任务提取冻结嵌入再训小头，计算量远低于微调。写明嵌入分块长度与是否用官方头配置；比较时同时给平均秩与分任务数值，不要只报单个任务；原版与 2.0 分开写，不混用两版数字；零样本变异任务可与 [[b:bench-37-traitgym|TraitGym]] 配套报告。",
+  "en": "Take data and configs from the official repository, extract frozen embeddings per task and train a small head, which costs far less than fine-tuning. State the embedding chunk length and whether the official head configuration is used; report both mean rank and per-task values rather than a single task; keep the original and 2.0 apart; and report the zero-shot variant tasks alongside [[b:bench-37-traitgym|TraitGym]]."
+ },
+ "pairs_with": [
+  "bench-16-nt_gue",
+  "bench-08-enformer",
+  "bench-37-traitgym",
+  "bench-11-clinvar"
+ ],
+ "caveats": [
+  {
+   "zh": "只覆盖人类基因组；冻结嵌入的结果不等于微调上限。",
+   "en": "Human genome only, and frozen-embedding results are not a fine-tuning ceiling."
+  },
+  {
+   "zh": "增强子任务样本少且稀疏，所有模型都很差；论文正文与表格在组蛋白修饰上有出入。",
+   "en": "The enhancer task is small and sparse and all models do poorly; text and tables disagree on histone modification."
+  },
+  {
+   "zh": "原版基线以 2023 年前后模型为主，较新的 DNA 模型未在原榜中。",
+   "en": "The original baselines are mostly models from around 2023, so newer DNA models are absent from that board."
+  },
+  {
+   "zh": "两版口径不同：2.0 改按设计能力组织，不能与原版数字并列。",
+   "en": "The two versions differ in scope: 2.0 is organized around design capabilities and its numbers cannot sit beside the original's."
+  },
+  {
+   "zh": "2.0 榜上的站内模型尚未登记为配对关系，关系类型待下一轮核定。",
+   "en": "The site models on the 2.0 board are not yet recorded as pairings; their relation type awaits the next round."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2311.12570v1",
+   "title": {
+    "zh": "BEND 论文（arXiv 2311.12570 v1）",
+    "en": "BEND paper (arXiv 2311.12570 v1)"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2023-11-21",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "arXiv v1",
+     "en": "arXiv v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2311.12570v1",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://arxiv.org/html/2311.12570v4",
+   "title": {
+    "zh": "BEND 论文全文 v4",
+    "en": "BEND paper full text v4"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2024-04-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "arXiv v4",
+     "en": "arXiv v4"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/html/2311.12570v4",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/429e7b31625a8b7839f9e4d6e2aa9bb9-Abstract-Conference.html",
+   "title": {
+    "zh": "ICLR 2024 会议论文页",
+    "en": "ICLR 2024 conference paper page"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/frederikkemarin/BEND",
+   "title": {
+    "zh": "官方仓库 frederikkemarin/BEND",
+    "en": "Official repository frederikkemarin/BEND"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2611.03806",
+   "title": {
+    "zh": "BEND 2.0 预印本（arXiv 2611.03806）",
+    "en": "BEND 2.0 preprint (arXiv 2611.03806)"
+   },
+   "kind": "preprint",
+   "date": {
+    "date": "2026-11-02",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "arXiv v1",
+     "en": "arXiv v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2611.03806",
+    "verification": "verified",
+    "note": null
+   }
+  },
+  {
+   "url": "https://machinelearninglifescience.github.io/BEND2",
+   "title": {
+    "zh": "BEND 2.0 榜单页",
+    "en": "BEND 2.0 leaderboard page"
+   },
+   "kind": "leaderboard",
+   "date": {
+    "date": "2026-10-22",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+     "zh": "站点数据文件的表 1 快照日",
+     "en": "Table 1 snapshot date in the site data file"
+    },
+    "event_kind": "leaderboard-entry",
+    "timestamp_utc": null,
+    "source_url": "https://machinelearninglifescience.github.io/BEND2",
+    "verification": "verified",
+    "note": null
+   }
+  }
+ ],
+ "corrections": [
+  {
+   "field": "ranking.eval_set",
+   "was": "original BEND standing",
+   "now": "BEND 2.0 Table 1 snapshot (2026-10-22), per endpoint",
+   "reason": {
+    "zh": "原版无在线榜单，现有名次全部来自 2.0 的站点数据文件，且仅就单个端点成立。",
+    "en": "The original has no live board; all current standings come from the 2.0 site data file and hold per endpoint only."
+   },
+   "source_url": "https://machinelearninglifescience.github.io/BEND2",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "release_milestones.official_announcement",
+  "ranking.entries"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-38-bend/",
+  "en": "/bio/benchmark/benchmarks/bend/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

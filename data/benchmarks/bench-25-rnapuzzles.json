@@ -1,0 +1,718 @@
+{
+ "id": "bench-25-rnapuzzles",
+ "kind": "benchmark",
+ "nn": "25",
+ "short_slug": "rnapuzzles",
+ "names": {
+  "display": {
+   "zh": "RNA-Puzzles",
+   "en": "RNA-Puzzles"
+  },
+  "full": {
+   "zh": "RNA-Puzzles：RNA 三维结构预测社区盲测",
+   "en": "RNA-Puzzles: community blind assessment of RNA 3D structure prediction"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "RNA-Puzzles",
+   "RNA-Puzzles Round V",
+   "Stanford RNA 3D Folding"
+  ],
+  "ambiguous_aliases": [
+   "Ribonanza",
+   "bpRNA",
+   "ArchiveII"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "RNA-Puzzles 各轮是同一盲测的届次；Kaggle 与 CASP RNA 赛道为相关评测，记在规模与注释中，不作家族成员。",
+  "en": "RNA-Puzzles rounds are editions of one blind test; the Kaggle and CASP RNA tracks are related evaluations recorded in scale and notes, not family members."
+ },
+ "domain": "structure",
+ "domains_secondary": [],
+ "inclusion": "original-30",
+ "type": "A+B",
+ "type_note": {
+  "zh": "周期盲测加静态二级结构集",
+  "en": "Periodic blind test plus static secondary-structure sets"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L4",
+  "range": [
+   "L2",
+   "L4"
+  ],
+  "qualifier": {
+   "zh": "3D 盲测 L4；二级结构静态集 L2",
+   "en": "3D blind test L4; static 2D sets L2"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "RNA-Puzzles consortium (academic groups)",
+   "Stanford University (Kaggle RNA 3D Folding)"
+  ],
+  "org_type": "academic-lab"
+ },
+ "one_liner": {
+  "zh": "RNA 三维结构社区盲测；准确率取决于有无近缘模板，而非模型范式。",
+  "en": "Community blind test of RNA 3D structure; accuracy tracks template availability more than model type."
+ },
+ "first_release": {
+  "date": "2012-02-23",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "RNA-Puzzles 创立论文（RNA 2012，PubMed 在线 2012-02-23）；puzzle 约 2010-11 起开始运行",
+   "en": "RNA-Puzzles founding paper (RNA 2012, PubMed epub 2012-02-23); puzzles began around 2010-11"
+  },
+  "event_kind": "journal-online",
+  "timestamp_utc": null,
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/22361291/",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2012-02-23",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "创立论文在线（RNA 2012）",
+    "en": "Founding paper online (RNA 2012)"
+   },
+   "event_kind": "journal-online",
+   "timestamp_utc": null,
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22361291/",
+   "verification": "verified",
+   "note": null
+  },
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": {
+   "date": "2010-11",
+   "precision": "month",
+   "year_hint": null,
+   "basis": {
+    "zh": "首批 puzzle 开始运行（据创立论文与站内笔记）",
+    "en": "First puzzles began running (per founding paper and site notes)"
+   },
+   "event_kind": "challenge-open",
+   "timestamp_utc": null,
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22361291/",
+   "verification": "unverified",
+   "note": {
+    "zh": "仅为约略月份，未单独核实",
+    "en": "Approximate month only, not separately verified"
+   }
+  },
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-04-02",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官网条目\"PZ74–PZ79 更新：DNA 残基名\"，日期仅由 URL 推得",
+   "en": "Official-site item \"PZ74-PZ79 update: DNA residue names\", date derived from its URL only"
+  },
+  "event_kind": "new-round",
+  "timestamp_utc": null,
+  "source_url": "https://www.rnapuzzles.org/",
+  "verification": "unverified",
+  "note": {
+   "zh": "复查时官网未复现该日期；最近一轮 Round V 论文 2024-12-02 在线",
+   "en": "Date not reproduced on re-check; the last round, Round V, went online 2024-12-02"
+  },
+  "description": {
+   "zh": "官网 PZ74–PZ79 的 DNA 残基名更新，日期仅由 URL 推得、未核实；最近正式一轮为 Round V（论文 2024-12-02 在线）。",
+   "en": "Official-site PZ74-PZ79 DNA residue-name update, date URL-derived and unverified; last formal round is Round V (paper online 2024-12-02)."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "截至 2026-11-16 未见 Round VI 公告。",
+  "en": "No Round VI announced as of 2026-11-16."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "Round V 已于 2025 年发表；CASP RNA 与 Kaggle 轮次继续",
+  "en": "Round V published 2025; CASP RNA and Kaggle rounds continue"
+ },
+ "scale": {
+  "summary": {
+   "zh": "Round V：23 个 puzzle、18 组；CASP16 核酸 42 靶；Kaggle 私榜 20 靶。",
+   "en": "Round V: 23 puzzles, 18 groups; CASP16: 42 targets; Kaggle: 20 private targets."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "Puzzle 数",
+     "en": "Puzzles"
+    },
+    "value": "23",
+    "unit": "puzzles",
+    "version": "Round V"
+   },
+   {
+    "label": {
+     "zh": "参赛组",
+     "en": "Participating groups"
+    },
+    "value": "18",
+    "unit": "groups",
+    "version": "Round V"
+   },
+   {
+    "label": {
+     "zh": "CASP15 RNA 靶 / 组",
+     "en": "CASP15 RNA targets / groups"
+    },
+    "value": "12 / 42",
+    "unit": null,
+    "version": "CASP15"
+   },
+   {
+    "label": {
+     "zh": "CASP16 核酸靶 / 组",
+     "en": "CASP16 nucleic-acid targets / groups"
+    },
+    "value": "42 / 65",
+    "unit": null,
+    "version": "CASP16"
+   },
+   {
+    "label": {
+     "zh": "Kaggle 私榜靶（含 10 个 RNA-Puzzles）",
+     "en": "Kaggle private targets (10 from RNA-Puzzles)"
+    },
+    "value": "20",
+    "unit": "targets",
+    "version": "Kaggle RNA 3D Folding Part 1"
+   },
+   {
+    "label": {
+     "zh": "Kaggle 参赛队",
+     "en": "Kaggle teams"
+    },
+    "value": "1,700+",
+    "unit": "teams",
+    "version": "Kaggle RNA 3D Folding Part 1"
+   }
+  ]
+ },
+ "wetlab_refresh": "new",
+ "wetlab_note": {
+  "zh": "轮次制，每轮 12–42 靶，真值为发表前提供的实验结构；新真值只能通过参加下一轮获得。",
+  "en": "Round-based, 12-42 targets per round from pre-publication experimental structures; new truth only by entering the next round."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "从序列预测 RNA 三维结构，另有二级结构与化学反应性的相关静态集。",
+   "en": "RNA 3D structure prediction from sequence, with related static sets for secondary structure and chemical reactivity."
+  },
+  "truth": {
+   "zh": "评估前未公开的 X 射线、冷冻电镜或 NMR 实验结构。",
+   "en": "X-ray, cryo-EM or NMR structures unpublished before assessment."
+  },
+  "metric_primary": {
+   "zh": "RMSD、INF 与 DI（RNA-Puzzles）",
+   "en": "RMSD, INF and DI (RNA-Puzzles)"
+  },
+  "metric_secondary": [
+   {
+    "zh": "TM-score（US-align，C1′）",
+    "en": "TM-score (US-align, C1')"
+   },
+   {
+    "zh": "GDT_TS、lDDT（CASP 与 Kaggle）",
+    "en": "GDT_TS, lDDT (CASP and Kaggle)"
+   }
+  ],
+  "version_traps": {
+   "zh": "RNA-Puzzles、[[b:bench-01-casp|CASP]] RNA 与 Kaggle 的靶集、指标与赛制不同；人工组可用文献与实验约束，与服务器不是同一赛道。",
+   "en": "RNA-Puzzles, [[b:bench-01-casp|CASP]] RNA and Kaggle differ in targets, metrics and rules; human groups may use literature and constraints, unlike servers."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "board",
+  "metric": {
+   "zh": "平均 TM-align（US-align，C1′）",
+   "en": "Mean TM-align (US-align, C1')"
+  },
+  "eval_set": "Kaggle Stanford RNA 3D Folding Part 1 private board: 20 targets incl. 10 RNA-Puzzles",
+  "snapshot_date": {
+   "date": "2025-12-30",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "竞赛论文（预印本）发布日，该论文复现 Kaggle 私榜",
+    "en": "Date of the competition paper (preprint) that reproduces the Kaggle private board"
+   },
+   "event_kind": "leaderboard-entry",
+   "timestamp_utc": null,
+   "source_url": "https://www.kaggle.com/competitions/stanford-rna-3d-folding",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": "https://www.kaggle.com/competitions/stanford-rna-3d-folding",
+  "entries": [
+   {
+    "rank": 1,
+    "model_label": "Kaggle private-board rank 1 team",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.578 (all, n=20); 0.491 (RNA-Puzzles, n=10)",
+    "score_unit": null,
+    "metric": {
+     "zh": "平均 TM-align（US-align，C1′）",
+     "en": "Mean TM-align (US-align, C1')"
+    },
+    "eval_set": "Kaggle Stanford RNA 3D Folding Part 1 private board: 20 targets incl. 10 RNA-Puzzles",
+    "source_type": "board",
+    "date": {
+     "date": "2025-12-30",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "竞赛论文预印本日期",
+      "en": "Competition paper preprint date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+    "note": {
+     "zh": "非本站模型；总榜第一，为不用深度学习的模板发现管线。",
+     "en": "Not a site model; overall first; a template-discovery pipeline without deep learning."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": 2,
+    "model_label": "Kaggle private-board rank 2 team",
+    "model_id": null,
+    "site_model": false,
+    "score": "0.562 (all, n=20); 0.418 (RNA-Puzzles, n=10)",
+    "score_unit": null,
+    "metric": {
+     "zh": "平均 TM-align（US-align，C1′）",
+     "en": "Mean TM-align (US-align, C1')"
+    },
+    "eval_set": "Kaggle Stanford RNA 3D Folding Part 1 private board: 20 targets incl. 10 RNA-Puzzles",
+    "source_type": "board",
+    "date": {
+     "date": "2025-12-30",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "竞赛论文预印本日期",
+      "en": "Competition paper preprint date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+    "note": {
+     "zh": "非本站模型。",
+     "en": "Not a site model."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "AlphaFold 3",
+    "model_id": "model-alphafold3",
+    "site_model": true,
+    "score": "0.464 (all, n=20); 0.396 (RNA-Puzzles, n=10)",
+    "score_unit": null,
+    "metric": {
+     "zh": "平均 TM-align（US-align，C1′）",
+     "en": "Mean TM-align (US-align, C1')"
+    },
+    "eval_set": "Kaggle Stanford RNA 3D Folding Part 1 private board: 20 targets incl. 10 RNA-Puzzles",
+    "source_type": "third",
+    "date": {
+     "date": "2025-12-30",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "竞赛论文预印本日期",
+      "en": "Competition paper preprint date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+    "note": {
+     "zh": "论文表 2 的参照对比行，不是参赛排名条目。",
+     "en": "Reference comparison row in Table 2, not a ranked competition entry."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "trRosettaRNA server",
+    "model_id": "model-rna-structure-models",
+    "site_model": true,
+    "score": "0.438 (all, n=20); 0.340 (RNA-Puzzles, n=10)",
+    "score_unit": null,
+    "metric": {
+     "zh": "平均 TM-align（US-align，C1′）",
+     "en": "Mean TM-align (US-align, C1')"
+    },
+    "eval_set": "Kaggle Stanford RNA 3D Folding Part 1 private board: 20 targets incl. 10 RNA-Puzzles",
+    "source_type": "third",
+    "date": {
+     "date": "2025-12-30",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "竞赛论文预印本日期",
+      "en": "Competition paper preprint date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+    "note": {
+     "zh": "论文表 2 的参照对比行，不是参赛排名条目。",
+     "en": "Reference comparison row in Table 2, not a ranked competition entry."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "RNAPro",
+    "model_id": "model-rnapro",
+    "site_model": true,
+    "score": "0.648 (all, n=20); 0.541 (RNA-Puzzles, n=10)",
+    "score_unit": null,
+    "metric": {
+     "zh": "平均 TM-align（US-align，C1′）",
+     "en": "Mean TM-align (US-align, C1')"
+    },
+    "eval_set": "Kaggle Stanford RNA 3D Folding Part 1 private board: 20 targets incl. 10 RNA-Puzzles",
+    "source_type": "self",
+    "date": {
+     "date": "2025-12-30",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "竞赛论文预印本日期",
+      "en": "Competition paper preprint date"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+    "note": {
+     "zh": "赛后回溯模型，不是榜单条目，需前瞻验证。",
+     "en": "Post-competition retrospective model, not a board entry; needs prospective validation."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "NeuralPLexer3",
+    "model_id": "model-neuralplexer3",
+    "site_model": true,
+    "score": "mean RNA lDDT 46.5 (AF3 47.3, AIchemy_RNA2 54.8)",
+    "score_unit": null,
+    "metric": {
+     "zh": "平均 RNA lDDT",
+     "en": "Mean RNA lDDT"
+    },
+    "eval_set": "CASP15 RNA, 8-target subset used in the AlphaFold 3 paper",
+    "source_type": "self",
+    "date": {
+     "date": "2024-12",
+     "precision": "month",
+     "year_hint": null,
+     "basis": {
+      "zh": "模型论文 arXiv 版本月份",
+      "en": "Model paper arXiv month"
+     },
+     "event_kind": "leaderboard-entry",
+     "timestamp_utc": null,
+     "source_url": "https://arxiv.org/html/2412.10743",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2412.10743",
+    "note": {
+     "zh": "[[b:bench-01-casp|CASP]]15 RNA 8 靶子集，协议与指标不同，不可与 Kaggle TM-align 列比较。",
+     "en": "[[b:bench-01-casp|CASP]]15 RNA 8-target subset with a different protocol and metric; not comparable with the Kaggle TM-align column."
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": 0,
+  "best_site_model": 2,
+  "headline_null_reason": null,
+  "caveat": {
+   "zh": "数字取自竞赛论文表 2（预印本），复现 Kaggle Part 1 私榜；Part 2 榜单未能读取，名次未知；RNA-Puzzles 本身无常设榜单。",
+   "en": "Numbers from Table 2 of the competition preprint, reproducing the Kaggle Part 1 private board; Part 2 standings unknown; RNA-Puzzles itself has no standing board."
+  },
+  "retrieved": "2026-11-16"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-neuralplexer3",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2412.10743v2",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "[[b:bench-01-casp|CASP]]15 RNA 8 靶子集；[[m:model-alphafold3|AF3]] 基线取自其论文，未重跑",
+    "en": "[[b:bench-01-casp|CASP]]15 RNA 8-target subset; [[m:model-alphafold3|AF3]] baseline copied from its paper, not rerun"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-rnapro",
+   "relation_type": "self-reported-modified-protocol",
+   "source_type": "self",
+   "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696949.full.pdf",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "Kaggle 私榜中的 10 靶 RNA-Puzzles 子集",
+    "en": "10-target RNA-Puzzles subset inside Kaggle private leaderboard"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-rna-structure-models",
+   "relation_type": "retrospective-dataset-use",
+   "source_type": "third",
+   "evidence_url": "https://www.nature.com/articles/s41592-024-02487-0",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "家族条目：RhoFold+ 在 24 个 RNA-Puzzles 靶上回溯；DRfold2 与 trRosettaRNA2 未证实",
+    "en": "RhoFold+ retrospective on 24 RNA-Puzzles; DRfold2/trRosettaRNA2 unconfirmed; family cell"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-alphafold3",
+   "relation_type": "cited-as-comparison-only",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/abs/2412.10743",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "[[b:bench-01-casp|CASP]]15 RNA 数值取自其论文、由 [[m:model-neuralplexer3|NeuralPLexer3]] 转引，非 RNA-Puzzles 本身",
+    "en": "[[b:bench-01-casp|CASP]]15 RNA value from its own paper, quoted by [[m:model-neuralplexer3|NeuralPLexer3]]; not RNA-Puzzles proper"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 3,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 0,
+   "self-reported-modified-protocol": 2,
+   "third-party-evaluation": 0,
+   "retrospective-dataset-use": 1,
+   "cited-as-comparison-only": 1,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "用 RNA_assessment 脚本与 US-align 静态跑已揭盲的历史靶点；真盲测只能等下一届 [[b:bench-01-casp|CASP]] 或 Kaggle。报告须按有无近缘模板分层，附\"检索最近 PDB 模板\"基线，写明靶点集与每靶模型数；不要用随机切分的二级结构集宣称泛化。",
+  "en": "Run released targets statically with the RNA_assessment scripts and US-align; true blind tests require the next [[b:bench-01-casp|CASP]] or Kaggle round. Stratify by template availability, add a nearest-PDB-template baseline, state target set and models per target; do not claim 2D generalization from random splits."
+ },
+ "pairs_with": [
+  "bench-01-casp",
+  "bench-39-rnagym",
+  "bench-31-foldbench"
+ ],
+ "caveats": [
+  {
+   "zh": "准确率取决于可用模板而非模型类型；2025 年 Kaggle 头名为非深度学习的模板管线；二级结构集存在同家族序列泄漏。",
+   "en": "Accuracy depends on available templates rather than model type; the 2025 Kaggle winner was a non-deep-learning template pipeline; secondary-structure sets leak same-family sequences."
+  },
+  {
+   "zh": "靶点极少（一轮最多 23 个，Kaggle 私榜 20 个），无置信区间。",
+   "en": "Very few targets (at most 23 per round, 20 on the Kaggle private board), with no confidence intervals."
+  },
+  {
+   "zh": "[[b:bench-01-casp|CASP]]16 评估称控制模板后无显著进步，无模板靶几乎无成功；RNA-蛋白复合物仍失败。",
+   "en": "The [[b:bench-01-casp|CASP]]16 assessment reports no significant progress once templates are controlled, almost no success on template-free targets; RNA-protein complexes still fail."
+  },
+  {
+   "zh": "TM-score 只用 C1′ 原子，忽略非典型相互作用。",
+   "en": "TM-score uses C1' atoms only and ignores non-canonical interactions."
+  },
+  {
+   "zh": "最近更新日期仅由 URL 推得，未核实；Kaggle Part 2 结果未取到。",
+   "en": "The latest-update date is URL-derived and unverified; Kaggle Part 2 results were not retrieved."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22361291/",
+   "title": {
+    "zh": "RNA-Puzzles 创立论文（RNA 2012）",
+    "en": "RNA-Puzzles founding paper (RNA 2012)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39623050/",
+   "title": {
+    "zh": "RNA-Puzzles Round V（Nat Methods 2025）",
+    "en": "RNA-Puzzles Round V (Nat Methods 2025)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://www.rnapuzzles.org/",
+   "title": {
+    "zh": "RNA-Puzzles 官网",
+    "en": "RNA-Puzzles official site"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12776560/",
+   "title": {
+    "zh": "Kaggle Stanford RNA 3D Folding 竞赛论文（预印本）",
+    "en": "Kaggle Stanford RNA 3D Folding competition paper (preprint)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://www.kaggle.com/competitions/stanford-rna-3d-folding",
+   "title": {
+    "zh": "Kaggle RNA 3D Folding Part 1",
+    "en": "Kaggle RNA 3D Folding Part 1"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://www.kaggle.com/competitions/stanford-rna-3d-folding-2",
+   "title": {
+    "zh": "Kaggle RNA 3D Folding Part 2",
+    "en": "Kaggle RNA 3D Folding Part 2"
+   },
+   "kind": "leaderboard",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168427/",
+   "title": {
+    "zh": "CASP15 RNA 评估",
+    "en": "CASP15 RNA assessment"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248019/",
+   "title": {
+    "zh": "CASP16 核酸评估",
+    "en": "CASP16 nucleic-acid assessment"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://github.com/RNA-Puzzles/RNA_assessment",
+   "title": {
+    "zh": "RNA_assessment 评估脚本",
+    "en": "RNA_assessment scripts"
+   },
+   "kind": "repository",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "latest_update_desc",
+   "was": "Kaggle Stanford RNA 3D Folding Part 2 final submission deadline; RNA-Puzzles proper last round V paper (online 2024-12-02). No Round VI announced.",
+   "now": "Site item 'PZ74-PZ79 update: DNA residue names' dated 2026-04-02 from its URL only; the official site did not return this date or a dated news entry on re-check, so the date must display as unverified. Last RNA-Puzzles round proper: Round V paper online 2024-12-02. The 2026-03-25 Kaggle deadline belongs to the Kaggle component, not RNA-Puzzles.",
+   "reason": {
+    "zh": "审阅：该日期在官网无法复现，由 URL 推得的日期不算证据。",
+    "en": "Review: date not reproducible from the site; URL-derived dates are not evidence."
+   },
+   "source_url": "https://www.rnapuzzles.org/",
+   "date_found": "2026-11-16"
+  },
+  {
+   "field": "latest_update",
+   "was": "2026-03-25",
+   "now": "2026-04-02",
+   "reason": {
+    "zh": "2026-03-25 是 Kaggle 组件的截止日，不是 RNA-Puzzles 轮次；改为官网条目日期，但该日期仅由 URL 推得，显示为未核实。",
+    "en": "The 2026-03-25 date is a Kaggle component deadline, not an RNA-Puzzles round; replaced by the site item date, which is URL-derived and shown as unverified."
+   },
+   "source_url": "https://www.rnapuzzles.org/",
+   "date_found": "2026-11-16"
+  }
+ ],
+ "unverified_fields": [
+  "latest_update",
+  "release_milestones.challenge_open",
+  "models_reported[1]",
+  "models_reported[2]",
+  "models_reported[3]"
+ ],
+ "as_of": "2026-11-16",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-25-rnapuzzles/",
+  "en": "/bio/benchmark/benchmarks/rnapuzzles/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

@@ -1,0 +1,658 @@
+{
+ "id": "bench-65-scireasoner",
+ "kind": "benchmark",
+ "nn": "65",
+ "short_slug": "scireasoner",
+ "names": {
+  "display": {
+   "zh": "SciReasoner / Biology-Instructions",
+   "en": "SciReasoner / Biology-Instructions"
+  },
+  "full": {
+   "zh": "SciReasoner 科学推理评测套件与 Biology-Instructions 多组学序列基准",
+   "en": "The SciReasoner scientific-reasoning suite and the Biology-Instructions multi-omics sequence benchmark"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "Biology-Instructions",
+   "Biology-Instruction",
+   "SciReasoner benchmark"
+  ],
+  "ambiguous_aliases": [
+   "SciReasoner"
+  ]
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "Biology-Instructions",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2024-12-26",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Biology-Instructions 预印本 arXiv 2412.19191 v1",
+      "en": "Biology-Instructions preprint arXiv 2412.19191 v1"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": "2024-12-26T12:12:23Z",
+     "source_url": "https://arxiv.org/abs/2412.19191",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "SciReasoner evaluation suite",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-09-25",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "SciReasoner 技术报告 arXiv 2509.21320 v1（套件随同名模型发布）",
+      "en": "SciReasoner technical report arXiv 2509.21320 v1 (suite released with the same-named model)"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": "2025-09-25T17:52:06Z",
+     "source_url": "https://arxiv.org/abs/2509.21320",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "两者同出上海人工智能实验室：Biology-Instructions 是 21 项多组学序列任务，SciReasoner 套件随同名模型发布并纳入其测试集；首发取较早成员。",
+   "en": "Both come from Shanghai AI Laboratory: Biology-Instructions has 21 multi-omics tasks; the SciReasoner suite, released with the same-named model, includes its test sets. First release is the earlier member."
+  }
+ },
+ "family_null_reason": null,
+ "domain": "text-agents",
+ "domains_secondary": [
+  "genomics-rna",
+  "protein",
+  "small-molecule"
+ ],
+ "inclusion": "added-2026-11",
+ "type": "B+E",
+ "type_note": {
+  "zh": "静态序列问答套件，常作科学大模型评测行",
+  "en": "Static sequence Q&A suite, often a row in science-LLM reports"
+ },
+ "type_note_null_reason": null,
+ "evidence_level": {
+  "primary": "L2",
+  "range": null,
+  "qualifier": {
+   "zh": "回顾性公开数据，测试集与训练集同分布",
+   "en": "Retrospective public data; test matches training distribution"
+  }
+ },
+ "publisher": {
+  "orgs": [
+   "Shanghai Artificial Intelligence Laboratory"
+  ],
+  "org_type": "nonprofit-institute"
+ },
+ "one_liner": {
+  "zh": "把 DNA、RNA、蛋白与分子序列任务改写成文本问答，测大模型的序列理解",
+  "en": "Rewrites DNA, RNA, protein and molecule sequence tasks as text Q&A to test LLM sequence understanding."
+ },
+ "first_release": {
+  "date": "2024-12-26",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "家族中较早成员：Biology-Instructions 预印本 arXiv v1；SciReasoner 套件 2025-09-25 随同名模型报告发布。",
+   "en": "Earlier family member: the Biology-Instructions preprint v1; the SciReasoner suite followed on 2025-09-25 with the same-named model's report."
+  },
+  "event_kind": "paper-v1",
+  "timestamp_utc": "2024-12-26T12:12:23Z",
+  "source_url": "https://arxiv.org/abs/2412.19191",
+  "verification": "verified",
+  "note": null
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": {
+   "date": "2024-12-26",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Biology-Instructions 预印本 arXiv 2412.19191 v1",
+    "en": "Biology-Instructions preprint arXiv 2412.19191 v1"
+   },
+   "event_kind": "paper-v1",
+   "timestamp_utc": "2024-12-26T12:12:23Z",
+   "source_url": "https://arxiv.org/abs/2412.19191",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": null,
+  "code_release": null,
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-08-13",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Intern-S2-Preview 技术报告 arXiv v1",
+   "en": "Intern-S2-Preview technical report, arXiv v1"
+  },
+  "event_kind": "results-published",
+  "timestamp_utc": "2026-08-13T17:31:28Z",
+  "source_url": "https://arxiv.org/abs/2608.13505",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "同机构 Intern-S2-Preview 报告给出两套评测的新自报分；SciReasoner 评测仓库最后更新于 2025-12-26。",
+   "en": "The same institution's Intern-S2-Preview report gives new self-reported scores on both; the SciReasoner evaluation repository was last updated on 2025-12-26."
+  }
+ },
+ "next_expected": null,
+ "next_expected_null_reason": {
+  "zh": "组织方未公告新一版或新一轮评测。",
+  "en": "The organisers have not announced a new version or round."
+ },
+ "status": "low-frequency",
+ "status_note": {
+  "zh": "低频；套件 2025-12 后未更新，仅见同机构报告引用",
+  "en": "Low frequency; suite unchanged since Dec 2025, cited only by its institution"
+ },
+ "scale": {
+  "summary": {
+   "zh": "Biology-Instructions 21 项任务、训练样本逾 300 万；SciReasoner 套件约 103 项任务，另有报告称 149 项。",
+   "en": "Biology-Instructions: 21 tasks and over 3 million training samples. SciReasoner suite: up to 103 tasks, or 149 in later reports."
+  },
+  "items": [
+   {
+    "label": {
+     "zh": "任务数",
+     "en": "Tasks"
+    },
+    "value": "21",
+    "unit": null,
+    "version": "Biology-Instructions"
+   },
+   {
+    "label": {
+     "zh": "DNA / RNA / 蛋白 / 多分子任务",
+     "en": "DNA / RNA / protein / multi-molecule tasks"
+    },
+    "value": "6 / 6 / 5 / 4",
+    "unit": null,
+    "version": "Biology-Instructions"
+   },
+   {
+    "label": {
+     "zh": "训练样本",
+     "en": "Training samples"
+    },
+    "value": "> 3 million",
+    "unit": null,
+    "version": "Biology-Instructions"
+   },
+   {
+    "label": {
+     "zh": "任务数（技术报告）",
+     "en": "Tasks (technical report)"
+    },
+    "value": "up to 103",
+    "unit": null,
+    "version": "SciReasoner suite, arXiv 2509.21320"
+   },
+   {
+    "label": {
+     "zh": "任务数（Intern 报告的描述）",
+     "en": "Tasks (as described in Intern reports)"
+    },
+    "value": "149",
+    "unit": null,
+    "version": "SciReasoner suite, arXiv 2603.25040 / 2608.13505"
+   },
+   {
+    "label": {
+     "zh": "闭源模型每任务抽样上限",
+     "en": "Per-task sample cap for closed models"
+    },
+    "value": "1,000",
+    "unit": null,
+    "version": "SciReasoner suite, arXiv 2509.21320"
+   }
+  ]
+ },
+ "wetlab_refresh": "static",
+ "wetlab_note": {
+  "zh": "无实验；标签取自既有公开实验数据集，问答文本由模板生成。",
+  "en": "No experiments; labels come from existing public datasets and the Q&A text is templated."
+ },
+ "needs_own_wetlab": "no",
+ "what_it_measures": {
+  "task": {
+   "zh": "给模型序列与文本指令，输出分类标签、数值或描述，覆盖 DNA、RNA、蛋白及多分子相互作用任务。",
+   "en": "Given a sequence and a text instruction, the model returns a label, value or description across DNA, RNA, protein and interaction tasks."
+  },
+  "truth": {
+   "zh": "既有公开实验数据集的标签与测量值，问答文本由模板生成。",
+   "en": "Labels and measurements from existing public datasets, wrapped in templated Q&A."
+  },
+  "metric_primary": {
+   "zh": "各任务原生指标的平均分",
+   "en": "Average of per-task native metrics"
+  },
+  "metric_secondary": [
+   {
+    "zh": "逐任务分数（MCC、PCC、Spearman 等）",
+    "en": "Per-task scores (MCC, PCC, Spearman, etc.)"
+   },
+   {
+    "zh": "与专用序列模型的逐任务对照",
+    "en": "Per-task comparison with specialist models"
+   }
+  ],
+  "version_traps": {
+   "zh": "两份同机构报告给通用前沿模型的分数相差数倍，口径未说明；须写明评测脚本版本、抽样规模与是否做过同分布训练。",
+   "en": "Two reports from the same institution give frontier models scores several-fold apart without explanation; state the script version, sampling and any same-distribution training."
+  },
+  "version_traps_null_reason": null
+ },
+ "ranking": {
+  "status": "not-comparable",
+  "metric": {
+   "zh": "总分（各任务原生指标的平均）",
+   "en": "Overall score, averaged over per-task native metrics"
+  },
+  "eval_set": "SciReasoner suite / Biology-Instructions (21 tasks), as run in each report",
+  "snapshot_date": {
+   "date": "2026-08-13",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "最新条目的日期",
+    "en": "Date of the newest entry"
+   },
+   "event_kind": "results-published",
+   "timestamp_utc": "2026-08-13T17:31:28Z",
+   "source_url": "https://arxiv.org/abs/2608.13505",
+   "verification": "verified",
+   "note": null
+  },
+  "board_url": null,
+  "entries": [
+   {
+    "rank": null,
+    "model_label": "Intern-S2-Preview-397B",
+    "model_id": "model-intern-s",
+    "site_model": true,
+    "score": "SciReasoner 63.97; Biology-Instructions 56.92 (60.32 with Intern-MemDec-4B)",
+    "score_unit": null,
+    "metric": {
+     "zh": "总分（各任务原生指标的平均）",
+     "en": "Overall score, averaged over per-task native metrics"
+    },
+    "eval_set": "SciReasoner suite; Biology-Instructions (21 tasks)",
+    "source_type": "self",
+    "date": {
+     "date": "2026-08-13",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Intern-S2-Preview 技术报告 arXiv v1",
+      "en": "Intern-S2-Preview technical report, arXiv v1"
+     },
+     "event_kind": "results-published",
+     "timestamp_utc": "2026-08-13T17:31:28Z",
+     "source_url": "https://arxiv.org/abs/2608.13505",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2608.13505",
+    "note": {
+     "zh": "出题方同机构自报，训练数据与测试集同分布",
+     "en": "Self-report from the benchmark's institution; training data share the test distribution"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "Intern-S1-Pro",
+    "model_id": "model-intern-s",
+    "site_model": true,
+    "score": "SciReasoner 55.5; Biology-Instruction 52.5",
+    "score_unit": null,
+    "metric": {
+     "zh": "总分（各任务原生指标的平均）",
+     "en": "Overall score, averaged over per-task native metrics"
+    },
+    "eval_set": "SciReasoner suite; Biology-Instruction",
+    "source_type": "self",
+    "date": {
+     "date": "2026-03-26",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Intern-S1-Pro 技术报告 arXiv v1",
+      "en": "Intern-S1-Pro technical report, arXiv v1"
+     },
+     "event_kind": "results-published",
+     "timestamp_utc": "2026-03-26T05:21:45Z",
+     "source_url": "https://arxiv.org/abs/2603.25040",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2603.25040",
+    "note": {
+     "zh": "报告称与 Biology-Instruction 模型在同一底层数据上训练",
+     "en": "The report says it shares underlying training data with the Biology-Instruction model"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "GPT-5.5",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "SciReasoner 61.15; Biology-Instructions 10.52",
+    "score_unit": null,
+    "metric": {
+     "zh": "总分（各任务原生指标的平均）",
+     "en": "Overall score, averaged over per-task native metrics"
+    },
+    "eval_set": "SciReasoner suite; Biology-Instructions (21 tasks)",
+    "source_type": "third",
+    "date": {
+     "date": "2026-08-13",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Intern-S2-Preview 技术报告 arXiv v1",
+      "en": "Intern-S2-Preview technical report, arXiv v1"
+     },
+     "event_kind": "results-published",
+     "timestamp_utc": "2026-08-13T17:31:28Z",
+     "source_url": "https://arxiv.org/abs/2608.13505",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2608.13505",
+    "note": {
+     "zh": "由出题方同机构团队代测",
+     "en": "Run by a team from the benchmark's own institution"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "GPT-5.2",
+    "model_id": "model-frontier-llms",
+    "site_model": true,
+    "score": "SciReasoner 13.6",
+    "score_unit": null,
+    "metric": {
+     "zh": "总分（各任务原生指标的平均）",
+     "en": "Overall score, averaged over per-task native metrics"
+    },
+    "eval_set": "SciReasoner suite",
+    "source_type": "third",
+    "date": {
+     "date": "2026-03-26",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Intern-S1-Pro 技术报告 arXiv v1",
+      "en": "Intern-S1-Pro technical report, arXiv v1"
+     },
+     "event_kind": "results-published",
+     "timestamp_utc": "2026-03-26T05:21:45Z",
+     "source_url": "https://arxiv.org/abs/2603.25040",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2603.25040",
+    "note": {
+     "zh": "同为该机构代测；与上一行的同类模型相差约 4 倍，原因未说明",
+     "en": "Also run by that institution; about 4x below the row above, unexplained"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   },
+   {
+    "rank": null,
+    "model_label": "SciReasoner-8B (2025 version)",
+    "model_id": "model-scireasoner",
+    "site_model": true,
+    "score": "Per-task only, no overall score (e.g. BBBP ACC 82.74%)",
+    "score_unit": null,
+    "metric": {
+     "zh": "逐任务原生指标",
+     "en": "Per-task native metrics"
+    },
+    "eval_set": "SciReasoner suite (per task)",
+    "source_type": "self",
+    "date": {
+     "date": "2025-09-25",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "SciReasoner 技术报告 arXiv 2509.21320 v1（套件随同名模型发布）",
+      "en": "SciReasoner technical report arXiv 2509.21320 v1 (suite released with the same-named model)"
+     },
+     "event_kind": "paper-v1",
+     "timestamp_utc": "2025-09-25T17:52:06Z",
+     "source_url": "https://arxiv.org/abs/2509.21320",
+     "verification": "verified",
+     "note": null
+    },
+    "url": "https://arxiv.org/html/2509.21320",
+    "note": {
+     "zh": "[[m:model-scireasoner|SciReasoner]] 的 2025 版，与套件同一报告发布，微调用了同源训练集",
+     "en": "The 2025 version of [[m:model-scireasoner|SciReasoner]], released in the same report as the suite and fine-tuned on same-source training sets"
+    },
+    "second_hand": false,
+    "withheld": false,
+    "withheld_reason": null
+   }
+  ],
+  "headline": null,
+  "best_site_model": null,
+  "headline_null_reason": {
+   "zh": "不可比：只有同机构自报与代测，前沿模型分数在两份报告间口径不一，不给头条数字。",
+   "en": "Not comparable: only same-institution self-reports and runs, with frontier-model scores inconsistent across reports, so no headline."
+  },
+  "caveat": {
+   "zh": "只有同机构自报与代测；被测同机构模型在同分布训练集上训练，前沿模型分数在两份报告间相差约 4 倍，不给头条数字。",
+   "en": "Only same-institution reports exist; its own models trained on same-distribution data, and frontier scores differ about 4x between reports. No headline."
+  },
+  "retrieved": "2026-11-18"
+ },
+ "models_reported": [
+  {
+   "model_id": "model-intern-s",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/abs/2608.13505",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "verified",
+   "note": {
+    "zh": "出题方同机构自报；报告称其与 Biology-Instruction 模型在同一底层数据上训练",
+    "en": "Self-report from the benchmark's own institution; the report says it was trained on the same underlying data as the Biology-Instruction model"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-frontier-llms",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "evidence_url": "https://arxiv.org/abs/2608.13505",
+   "evidence_site_page_only": false,
+   "confidence": "medium",
+   "verification": "verified",
+   "note": {
+    "zh": "由出题方同机构团队代测，两份报告口径不一",
+    "en": "Run by a team from the benchmark's own institution; the two reports disagree in protocol"
+   },
+   "resolution": null
+  },
+  {
+   "model_id": "model-scireasoner",
+   "relation_type": "self-reported-official-protocol",
+   "source_type": "self",
+   "evidence_url": "https://arxiv.org/html/2509.21320",
+   "evidence_site_page_only": false,
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "2025 版逐任务自报、无总分；套件、训练数据与模型同出一个团队，2026 版未在本套件上报分",
+    "en": "The 2025 version reports per task with no overall score; suite, training data and model come from one team, and the 2026 version reports nothing on this suite"
+   },
+   "resolution": null
+  }
+ ],
+ "non_pairings": [],
+ "n_models_reported": {
+  "counted": 3,
+  "by_relation": {
+   "official-participation": 0,
+   "self-reported-official-protocol": 2,
+   "self-reported-modified-protocol": 0,
+   "third-party-evaluation": 1,
+   "retrospective-dataset-use": 0,
+   "cited-as-comparison-only": 0,
+   "disputed-or-unconfirmed": 0
+  }
+ },
+ "how_to_use": {
+  "zh": "用官方评测仓库与托管测试集逐任务计分，报告逐任务指标而非只给平均分；须写明是否在 Biology-Instructions 或 Mol-Instructions 训练集上训练过、大测试集的抽样规模与答案解析规则，并与专用序列模型对照。可搭配 [[b:bench-16-nt_gue|GUE + NT]] 与 [[b:bench-38-bend|BEND]]。",
+  "en": "Score task by task with the official evaluation repository and hosted test sets, and report per-task metrics, not only the average. State any training on Biology-Instructions or Mol-Instructions data, sampling of large test sets and answer-parsing rules, and compare with specialist sequence models. Pair with [[b:bench-16-nt_gue|GUE + NT]] and [[b:bench-38-bend|BEND]]."
+ },
+ "pairs_with": [
+  "bench-16-nt_gue",
+  "bench-38-bend",
+  "bench-26-flip"
+ ],
+ "caveats": [
+  {
+   "zh": "出题、训练与自评同属上海人工智能实验室：被测的 SciReasoner 与 Intern 系列用了同分布训练集，高分主要反映是否见过同分布数据。",
+   "en": "Benchmark, training and self-evaluation all come from Shanghai AI Laboratory; SciReasoner and Intern models trained on same-distribution data, so high scores mainly reflect that exposure."
+  },
+  {
+   "zh": "未在这些训练集上训练的通用模型在 Biology-Instructions 上只有约 4–14 分，差距不能读成生物理解力的差距。",
+   "en": "General models not trained on these sets score about 4–14 on Biology-Instructions; the gap is not a measure of biological understanding."
+  },
+  {
+   "zh": "两份同机构报告给前沿模型的 SciReasoner 分数相差约 4 倍（13.6 对 61.15），原因未说明。",
+   "en": "Two same-institution reports give frontier models SciReasoner scores about 4x apart (13.6 vs 61.15), unexplained."
+  },
+  {
+   "zh": "总分把 MCC、PCC、Spearman 等不同指标平均，掩盖逐任务差异；原文对照中专用小模型在多数任务上更高。",
+   "en": "The overall score averages MCC, PCC, Spearman and other metrics, hiding per-task gaps; in the source comparison, specialist models lead on most tasks."
+  },
+  {
+   "zh": "没有官方榜单与独立复现；名称 SciReasoner 同时指模型、评测套件和一个无关的物理推理项目。",
+   "en": "There is no official board or independent reproduction; the name SciReasoner covers models, this suite and an unrelated physics project."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2412.19191",
+   "title": {
+    "zh": "Biology-Instructions 论文（EMNLP 2025 Findings）",
+    "en": "Biology-Instructions paper (EMNLP 2025 Findings)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/hhnqqq/Biology-Instructions",
+   "title": {
+    "zh": "Biology-Instructions 仓库",
+    "en": "Biology-Instructions repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2509.21320",
+   "title": {
+    "zh": "SciReasoner 技术报告",
+    "en": "SciReasoner technical report"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/InternScience/SciReason",
+   "title": {
+    "zh": "SciReasoner 评测仓库",
+    "en": "SciReasoner evaluation repository"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/SciReason",
+   "title": {
+    "zh": "SciReasoner 测试集托管页",
+    "en": "SciReasoner test-set hosting page"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2603.25040",
+   "title": {
+    "zh": "Intern-S1-Pro 技术报告（同机构自报）",
+    "en": "Intern-S1-Pro technical report (same-institution self-report)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2608.13505",
+   "title": {
+    "zh": "Intern-S2-Preview 技术报告（同机构自报）",
+    "en": "Intern-S2-Preview technical report (same-institution self-report)"
+   },
+   "kind": "preprint",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "ranking.entries.4.model_label",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "SciReasoner 页改为两代并列后，2025 版在本套件上的自报登记为该页配对，原来的不配对说明删除",
+    "en": "With the SciReasoner page now covering both generations, the 2025 version's self-report on this suite is recorded as a pairing and the former non-pairing note is removed"
+   },
+   "source_url": "https://arxiv.org/abs/2509.21320",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [],
+ "as_of": "2026-11-18",
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/bench-65-scireasoner/",
+  "en": "/bio/benchmark/benchmarks/scireasoner/"
+ },
+ "global_entity": null,
+ "global_entity_null_reason": {
+  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
+  "en": "No site-wide /entities/ page exists for this benchmark."
+ }
+}

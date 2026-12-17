@@ -1,0 +1,400 @@
+{
+ "id": "model-rsgpt",
+ "kind": "model",
+ "short_slug": "rsgpt",
+ "names": {
+  "display": {
+   "zh": "RSGPT",
+   "en": "RSGPT"
+  },
+  "full": {
+   "zh": "逆合成生成式预训练 Transformer（Retro Synthesis Generative Pre-Trained Transformer）",
+   "en": "Retro Synthesis Generative Pre-Trained Transformer"
+  },
+  "full_null_reason": null,
+  "aliases": [
+   "RSGPT"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "论文与仓库只有一个 RSGPT；50k、MIT、FULL 三个微调检查点属同一模型",
+  "en": "The paper and repository describe a single RSGPT; the 50k, MIT and FULL fine-tuned checkpoints belong to one model"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [],
+ "one_liner": {
+  "zh": "在百亿级合成反应上预训练、做无模板逆合成预测的 LLaMA2 式生成模型",
+  "en": "Template-free retrosynthesis model: a LLaMA2-style generator pre-trained on ten billion synthetic reactions"
+ },
+ "org": {
+  "names": [
+   "Tsinghua University (Department of Automation)",
+   "Hangzhou Carbonsilicon AI Technology Co., Ltd",
+   "Institute of Materia Medica, Peking Union Medical College and Chinese Academy of Medical Sciences",
+   "Zhejiang University (Innovation Institute for Artificial Intelligence in Medicine)",
+   "Princess Nourah bint Abdulrahman University (Department of Chemistry)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "论文署名含高校与研究所（清华大学、协和医学院药物研究所、浙江大学等）以及杭州碳硅智慧科技公司",
+  "en": "The paper is signed by universities and an institute (Tsinghua, the Institute of Materia Medica, Zhejiang University and others) together with the company Hangzhou Carbonsilicon AI"
+ },
+ "country": [
+  "CN",
+  "SA"
+ ],
+ "model_class": {
+  "zh": "无模板逆合成的生成式大模型",
+  "en": "Generative LLM for template-free retrosynthesis"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "CC-BY-4.0 (Zenodo record 15304009: fine-tuned checkpoints, USPTO data and synthetic-data files)",
+  "code_license": "MIT (GitHub LICENSE; earlier LICENSE.md was CC BY-NC 4.0)",
+  "license_changed": {
+   "date": "2025-05-04",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 提交：CC BY-NC 4.0 的 LICENSE.md 换成 MIT 的 LICENSE",
+    "en": "GitHub commits: the CC BY-NC 4.0 LICENSE.md was replaced by an MIT LICENSE"
+   },
+   "event_kind": "documentation-update",
+   "timestamp_utc": "2025-05-04T11:12:08Z",
+   "source_url": "https://github.com/jogjogee/RSGPT/commits/main",
+   "verification": "verified",
+   "note": {
+    "zh": "旧许可自 2025-01-20 的提交起存在",
+    "en": "The old licence was present from the 2025-01-20 commit"
+   }
+  },
+  "note": {
+   "zh": "代码 MIT；Zenodo 上的微调权重与数据 CC BY 4.0，无申请门槛；论文本身为 CC BY-NC-ND 4.0",
+   "en": "Code is MIT; fine-tuned weights and data on Zenodo are CC BY 4.0 with no gate; the paper itself is CC BY-NC-ND 4.0"
+  }
+ },
+ "first_release": {
+  "date": "2024-11-08",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 发布 v1.0.0（推理代码）",
+   "en": "GitHub release v1.0.0 (inference code)"
+  },
+  "event_kind": "code-release",
+  "timestamp_utc": "2024-11-08T11:46:33Z",
+  "source_url": "https://github.com/jogjogee/RSGPT/releases/tag/v1.0.0",
+  "verification": "verified",
+  "note": {
+   "zh": "仓库同日创建；论文 2024-11-11 收稿，未检出预印本",
+   "en": "Repository created the same day; paper received 2024-11-11; no preprint found"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": {
+   "date": "2025-07-31",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Nature Communications 在线发表",
+    "en": "Nature Communications online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41467-025-62308-6",
+   "verification": "verified",
+   "note": {
+    "zh": "Crossref 与 Europe PMC 一致；2024-11-11 收稿、2025-07-07 接收",
+    "en": "Crossref and Europe PMC agree; received 2024-11-11, accepted 2025-07-07"
+   }
+  },
+  "code_release": {
+   "date": "2024-11-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 v1.0.0（推理代码）",
+    "en": "GitHub release v1.0.0 (inference code)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2024-11-08T11:46:33Z",
+   "source_url": "https://github.com/jogjogee/RSGPT/releases/tag/v1.0.0",
+   "verification": "verified",
+   "note": {
+    "zh": "仓库同日创建；论文 2024-11-11 收稿，未检出预印本",
+    "en": "Repository created the same day; paper received 2024-11-11; no preprint found"
+   }
+  },
+  "weights_release": {
+   "date": "2025-04-29",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "Zenodo 记录 15304009（微调检查点、数据）声明的发布日",
+    "en": "Release date declared on Zenodo record 15304009 (fine-tuned checkpoints and data)"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": null,
+   "source_url": "https://zenodo.org/records/15304009",
+   "verification": "partial",
+   "note": {
+    "zh": "记录对象的创建时间戳为 2025-06-05，与声明日不同",
+    "en": "The record object carries a creation timestamp of 2025-06-05, which differs from the declared date"
+   }
+  },
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2025-07-31",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "Nature Communications 在线发表",
+   "en": "Nature Communications online"
+  },
+  "event_kind": "journal-publication",
+  "timestamp_utc": null,
+  "source_url": "https://doi.org/10.1038/s41467-025-62308-6",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "期刊版发表；此后仅有 2025-09-09 合并的推理性能优化，无新权重",
+   "en": "Journal version published; later only a 2025-09-09 merge optimising inference, with no new weights"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "末次发布 2025-05、论文 2025-07；仓库 2025-09 后无提交",
+  "en": "Last release 2025-05, paper 2025-07; no commits since 2025-09"
+ },
+ "what_it_does": {
+  "zh": "基于 LLaMA2 架构（32.27 亿参数）的无模板单步逆合成模型：先用 RDChiral 模板与分子片段生成约 109 亿条合成反应做预训练，再以模板合理性校验作反馈做 RLAIF，最后在 USPTO 数据集上微调。输入产物，输出反应物。",
+  "en": "A template-free single-step retrosynthesis model on a LLaMA2 architecture (3.227 billion parameters). It is pre-trained on about 10.9 billion synthetic reactions generated with RDChiral templates and molecular fragments, then trained with RLAIF using template-validity feedback and fine-tuned on USPTO datasets. It takes a product and outputs reactants."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "USPTO 反应与模板；PubChem、ChEMBL、Enamine 的分子片段合成约 109 亿条反应",
+    "en": "USPTO reactions and templates; fragments of PubChem, ChEMBL and Enamine molecules used to synthesise about 10.9 billion reactions"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314115/"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "论文所列来源均为公开库或专利数据；Enamine 条目的使用条款未说明",
+    "en": "All listed sources are public databases or patent data; the terms for the Enamine entries are not stated"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314115/"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314115/"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "案例研究是多步路线的计算预测，与文献路线对照",
+    "en": "The case study is a computational multi-step route prediction compared with literature routes"
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314115/"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "消融：预训练与 RLAIF",
+    "en": "Ablation: pre-training and RLAIF"
+   },
+   "category": "own-task-set",
+   "detail": {
+    "zh": "USPTO-50k Top-1：完整 63.4%，去 RLAIF 59.9%，两者都去 26.4%（自报）",
+    "en": "USPTO-50k Top-1: full 63.4%, without RLAIF 59.9%, without both 26.4% (self-reported)"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "临床药物多步路线案例",
+    "en": "Multi-step routes for clinical drugs"
+   },
+   "category": "case-study",
+   "detail": {
+    "zh": "逐步单步预测延伸为多步，与文献路线对照；无定量指标（自报）",
+    "en": "Single-step predictions chained into multi-step routes and compared with literature routes; no quantitative metric (self-reported)"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：USPTO-50k 在反应类别未知下 Top-1 为 63.4%，高于此前各类方法；20 倍增强后为 77.0%。",
+  "en": "Developers report USPTO-50k Top-1 of 63.4% with reaction class unknown, above earlier methods, and 77.0% with 20-fold augmentation."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": null,
+ "independent_evidence_null_reason": {
+  "zh": "未检出第三方重新运行的评测；他人论文表格只转引论文数值",
+  "en": "No third-party re-run was found; other papers' tables only re-quote the paper's figures"
+ },
+ "background": {
+  "org_profile": {
+   "zh": "清华大学自动化系与杭州碳硅智慧科技公司共同署名，合作单位含协和医学院药物研究所、浙江大学医学人工智能创新研究院、努拉公主大学化学系。",
+   "en": "Signed by Tsinghua University's Department of Automation and Hangzhou Carbonsilicon AI, with the Institute of Materia Medica (PUMC and CAMS), Zhejiang University and Princess Nourah bint Abdulrahman University."
+  },
+  "funding": {
+   "zh": "论文致谢：国家自然科学基金 82373718、中国医学科学院创新基金 2021-1-2M-028、澳门科技发展基金 006/2023/SKL；算力来自中国医学科学院生物医学高性能计算平台。",
+   "en": "Acknowledged: NSFC 82373718, CAMS Innovation Fund for Medical Sciences 2021-1-2M-028 and Macau Science and Technology Development Fund 006/2023/SKL; computing from the CAMS biomedical HPC platform."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": null,
+  "products_partnerships_null_reason": {
+   "zh": "公司官网本次无法打开，未核到其产品与融资信息",
+   "en": "The company website did not load, so its products and financing were not checked"
+  },
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "63.4% 是反应类别未知、不做增强的 USPTO-50k Top-1；20 倍增强的 77.0% 口径不同。",
+   "en": "The 63.4% is USPTO-50k Top-1 with class unknown and no augmentation; the 77.0% uses 20-fold augmentation."
+  },
+  {
+   "zh": "USPTO-MIT 63.9% 与 USPTO-FULL 59.2% 来自同一论文的另两个微调检查点。",
+   "en": "USPTO-MIT 63.9% and USPTO-FULL 59.2% come from two further fine-tuned checkpoints in the same paper."
+  },
+  {
+   "zh": "消融表中不预训练也不做 RLAIF 的 Top-1 为 26.4%，论文归因于去掉了原子映射信息。",
+   "en": "In the ablation table Top-1 is 26.4% with neither pre-training nor RLAIF; the paper attributes this to removing atom-mapping information."
+  },
+  {
+   "zh": "站内 USPTO 基准页已停止更新，不登记新配对；上述 USPTO 数字为论文自报，作为事实陈述保留。",
+   "en": "The site's USPTO benchmark page is no longer updated, so no pairing is registered; the USPTO figures above are self-reported in the paper and kept as statements of fact."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "首发取 GitHub v1.0.0（仅推理代码，2024-11-08）；未检出预印本，训练代码 2025-01-20 才入库。",
+   "en": "First release is GitHub v1.0.0 (inference code only, 2024-11-08); no preprint found, and training code arrived on 2025-01-20."
+  },
+  {
+   "zh": "代码许可 2025-05-04 由 CC BY-NC 4.0 改为 MIT；更早取得的副本可能适用旧条款。",
+   "en": "The code licence changed from CC BY-NC 4.0 to MIT on 2025-05-04; copies obtained earlier may fall under the old terms."
+  },
+  {
+   "zh": "USPTO 各论文的数字设置不同（反应类别、增强、预处理），不能与他论文数字直接并列。",
+   "en": "USPTO figures differ across papers in class disclosure, augmentation and preprocessing and should not be set side by side."
+  },
+  {
+   "zh": "README 仍指向 Zenodo 测试站点的旧链接；论文指向的正式记录是 Zenodo 15304009。",
+   "en": "The README still points to old Zenodo sandbox links; the record cited by the paper is Zenodo 15304009."
+  },
+  {
+   "zh": "合成数据与测试集无重叠一说出自作者自查，未见独立复核。",
+   "en": "That the synthetic data do not overlap the test sets is the authors' own check, with no independent verification found."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314115/",
+   "title": {
+    "zh": "RSGPT 论文全文（公共存档）",
+    "en": "RSGPT paper full text (public archive)"
+   },
+   "kind": "paper",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41467-025-62308-6",
+   "title": {
+    "zh": "RSGPT 论文（Nature Communications，DOI）",
+    "en": "RSGPT paper (Nature Communications, DOI)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://github.com/jogjogee/RSGPT",
+   "title": {
+    "zh": "官方仓库（含 LICENSE）",
+    "en": "Official repository (with LICENSE)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/jogjogee/RSGPT/releases",
+   "title": {
+    "zh": "官方仓库发布页（v1.0.0、v1.0.1）",
+    "en": "Official repository releases (v1.0.0, v1.0.1)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/15304009",
+   "title": {
+    "zh": "Zenodo：微调检查点与数据（CC BY 4.0）",
+    "en": "Zenodo: fine-tuned checkpoints and data (CC BY 4.0)"
+   },
+   "kind": "archive",
+   "date": null
+  },
+  {
+   "url": "https://zenodo.org/records/15336226",
+   "title": {
+    "zh": "Zenodo：代码 v1.0.1 归档（MIT）",
+    "en": "Zenodo: code v1.0.1 archive (MIT)"
+   },
+   "kind": "archive",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "n_benchmarks_reported",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "自报配对计数由 1 改为 0，与配对表一致（USPTO 基准页已停更，不登记配对）。",
+    "en": "The self-reported pairing count was changed from 1 to 0 to match the pairing table (the USPTO benchmark page is frozen and takes no pairings)."
+   },
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314115/",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "background.funding (company financing and founding date not found; grants only)",
+  "background.products_partnerships (company website did not load)",
+  "release_milestones.weights_release (Zenodo record timestamp differs from declared date)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-rsgpt/",
+  "en": "/bio/benchmark/models/rsgpt/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 0,
+  "by_relation": {}
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

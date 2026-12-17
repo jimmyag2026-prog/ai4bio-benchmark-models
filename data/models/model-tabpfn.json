@@ -1,0 +1,673 @@
+{
+ "id": "model-tabpfn",
+ "kind": "model",
+ "short_slug": "tabpfn",
+ "names": {
+  "display": {
+   "zh": "TabPFN",
+   "en": "TabPFN"
+  },
+  "full": null,
+  "full_null_reason": {
+   "zh": "已读页面只用 TabPFN 这一名称，未给展开",
+   "en": "The pages read use only the name TabPFN and give no expansion"
+  },
+  "aliases": [
+   "TabPFN",
+   "TabPFN v1",
+   "TabPFN v2",
+   "TabPFNv2",
+   "TabPFN-2.5",
+   "TabPFN-2.6",
+   "TabPFN-3",
+   "TabPFN3",
+   "TabPFN-3.5",
+   "TabPFN-3.5-Fast",
+   "TabPFN-4",
+   "TabPFN-4-Plus",
+   "TabPFN-4-Thinking",
+   "Real-TabPFN-2.5"
+  ],
+  "ambiguous_aliases": []
+ },
+ "family": {
+  "is_family": true,
+  "members": [
+   {
+    "name": "TabPFN v1",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2022-07-05",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "arXiv 预印本 v1",
+      "en": "arXiv preprint v1"
+     },
+     "event_kind": "preprint-posted",
+     "timestamp_utc": "2022-07-05T07:17:43Z",
+     "source_url": "https://arxiv.org/abs/2207.01848",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "TabPFN v2",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-01-08",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "Nature 在线发表",
+      "en": "Nature online"
+     },
+     "event_kind": "journal-publication",
+     "timestamp_utc": null,
+     "source_url": "https://doi.org/10.1038/s41586-024-08328-6",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "TabPFN-2.5",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2025-11-11",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "arXiv 技术报告 v1",
+      "en": "arXiv technical report v1"
+     },
+     "event_kind": "preprint-posted",
+     "timestamp_utc": "2025-11-11T18:57:15Z",
+     "source_url": "https://arxiv.org/abs/2511.08667",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "TabPFN-2.6",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-03-24",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "GitHub v7.0.0 加入 TabPFN-2.6",
+      "en": "GitHub v7.0.0 introduces TabPFN-2.6"
+     },
+     "event_kind": "new-version",
+     "timestamp_utc": "2026-03-24T19:53:12Z",
+     "source_url": "https://github.com/PriorLabs/TabPFN/releases",
+     "verification": "verified",
+     "note": null
+    }
+   },
+   {
+    "name": "TabPFN-3",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-05-12",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "GitHub v8.0.0 设 TabPFN-3 为默认（技术报告 2026-05-13）",
+      "en": "GitHub v8.0.0 makes TabPFN-3 the default (technical report 2026-05-13)"
+     },
+     "event_kind": "new-version",
+     "timestamp_utc": "2026-05-12T09:09:06Z",
+     "source_url": "https://github.com/PriorLabs/TabPFN/releases",
+     "verification": "verified",
+     "note": {
+      "zh": "Hugging Face 仓库 2026-05-05 创建，不作依据",
+      "en": "Hugging Face repo created 2026-05-05; not used"
+     }
+    }
+   },
+   {
+    "name": "TabPFN-3.5",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-09-15",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "GitHub v9.0.0 设 TabPFN-3.5 为默认",
+      "en": "GitHub v9.0.0 makes TabPFN-3.5 the default"
+     },
+     "event_kind": "new-version",
+     "timestamp_utc": "2026-09-15T12:29:28Z",
+     "source_url": "https://github.com/PriorLabs/TabPFN/releases",
+     "verification": "verified",
+     "note": {
+      "zh": "Hugging Face 仓库 2026-09-09 创建，不作依据",
+      "en": "Hugging Face repo created 2026-09-09; not used"
+     }
+    }
+   },
+   {
+    "name": "TabPFN-4",
+    "id_or_null": null,
+    "first_release": {
+     "date": "2026-12-01",
+     "precision": "day",
+     "year_hint": null,
+     "basis": {
+      "zh": "官方博客发布，仅 API",
+      "en": "Official blog announcement, API only"
+     },
+     "event_kind": "official-announcement",
+     "timestamp_utc": null,
+     "source_url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+     "verification": "verified",
+     "note": null
+    }
+   }
+  ],
+  "boundary": {
+   "zh": "覆盖 v1 至 TabPFN-4 七代；v1 至 3.5 有公开权重（2.5 起非商用），TabPFN-4 仅 API",
+   "en": "Covers seven generations, v1 to TabPFN-4; weights are public up to 3.5 (non-commercial from 2.5) and TabPFN-4 is API only"
+  }
+ },
+ "family_null_reason": null,
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "protein"
+ ],
+ "one_liner": {
+  "zh": "在合成数据上预训练、一次前向传播完成预测的通用表格基础模型",
+  "en": "General tabular foundation model pretrained on synthetic data that predicts in one forward pass"
+ },
+ "org": {
+  "names": [
+   "Prior Labs GmbH",
+   "University of Freiburg (TabPFN v1 and v2 papers)",
+   "Charité - Universitätsmedizin Berlin and Berlin Institute of Health (TabPFN v1 paper)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "mixed",
+ "org_type_note": {
+  "zh": "v1 论文署名弗莱堡大学与柏林夏里特医学院、柏林健康研究所；v2 起以公司名义发布，2026-07-17 起属 SAP SE",
+  "en": "The v1 paper is signed by the University of Freiburg and Charité / Berlin Institute of Health; releases from v2 carry the company name, owned by SAP SE since 2026-07-17"
+ },
+ "country": [
+  "DE"
+ ],
+ "model_class": {
+  "zh": "通用表格基础模型（上下文学习）",
+  "en": "Tabular foundation model (in-context)"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "non-commercial",
+  "weights_license": "TabPFN-2.5 to TabPFN-3.5: Prior Labs non-commercial licences (2.5 v1.1, 2.6 v1.0, 3 v1.0, 3.5 v1.0), login and acceptance of terms required; TabPFN v2: Prior Labs Licence (Apache 2.0 plus attribution); TabPFN-4: no weights released (API only, open weights announced for 2027)",
+  "code_license": "Apache-2.0 (tabpfn package on GitHub)",
+  "license_changed": {
+   "date": "2025-11-03",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "TabPFN-2.5 权重仓库起改用非商用许可（许可 v1.1 修订于 2025-12-09）",
+    "en": "Weights from TabPFN-2.5 on move to a non-commercial licence (v1.1 revised 2025-12-09)"
+   },
+   "event_kind": "documentation-update",
+   "timestamp_utc": "2025-11-03T10:09:58Z",
+   "source_url": "https://huggingface.co/api/models/Prior-Labs/tabpfn_2_5",
+   "verification": "partial",
+   "note": {
+    "zh": "日期取 Hugging Face 仓库创建日",
+    "en": "Date is the Hugging Face repository creation"
+   }
+  },
+  "note": {
+   "zh": "包为 Apache-2.0；2.5 起权重非商用、需登录接受条款；TabPFN-4 仅 API",
+   "en": "The package is Apache-2.0; weights from 2.5 are non-commercial with login; TabPFN-4 is API only"
+  }
+ },
+ "first_release": {
+  "date": "2022-07-05",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "TabPFN v1 论文 arXiv v1",
+   "en": "TabPFN v1 paper, arXiv v1"
+  },
+  "event_kind": "preprint-posted",
+  "timestamp_utc": "2022-07-05T07:17:43Z",
+  "source_url": "https://arxiv.org/abs/2207.01848",
+  "verification": "verified",
+  "note": {
+   "zh": "GitHub 仓库 2022-07-01 创建，不作依据",
+   "en": "The GitHub repository was created 2022-07-01; not used"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": {
+   "date": "2022-07-01",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 仓库创建日（当时是否公开未知）",
+    "en": "GitHub repository creation (visibility at that time unknown)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2022-07-01T11:54:47Z",
+   "source_url": "https://api.github.com/repos/PriorLabs/TabPFN",
+   "verification": "partial",
+   "note": null
+  },
+  "paper_v1": {
+   "date": "2022-07-05",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "TabPFN v1 论文 arXiv v1",
+    "en": "TabPFN v1 paper, arXiv v1"
+   },
+   "event_kind": "preprint-posted",
+   "timestamp_utc": "2022-07-05T07:17:43Z",
+   "source_url": "https://arxiv.org/abs/2207.01848",
+   "verification": "verified",
+   "note": null
+  },
+  "journal_online": {
+   "date": "2025-01-08",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "TabPFN v2 的 Nature 论文在线发表",
+    "en": "Nature paper on TabPFN v2 online"
+   },
+   "event_kind": "journal-publication",
+   "timestamp_utc": null,
+   "source_url": "https://doi.org/10.1038/s41586-024-08328-6",
+   "verification": "verified",
+   "note": {
+    "zh": "v1 的会议发表日期未核",
+    "en": "The v1 conference date was not checked"
+   }
+  },
+  "code_release": {
+   "date": "2022-10-11",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "PyPI 首个版本 0.1",
+    "en": "First PyPI release 0.1"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2022-10-11T11:16:02Z",
+   "source_url": "https://pypi.org/pypi/tabpfn/json",
+   "verification": "verified",
+   "note": null
+  },
+  "weights_release": null,
+  "challenge_open": null,
+  "official_announcement": null
+ },
+ "latest_update": {
+  "date": "2026-12-01",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "官方博客发布 TabPFN-4（仅 API）",
+   "en": "Official blog announces TabPFN-4 (API only)"
+  },
+  "event_kind": "new-version",
+  "timestamp_utc": null,
+  "source_url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+  "verification": "verified",
+  "description": {
+   "zh": "GitHub 包 v10.3.0 在 2026-11-26；公开权重最新为 TabPFN-3.5，TabPFN-4 暂仅 API",
+   "en": "GitHub package v10.3.0 came on 2026-11-26; the newest public weights are TabPFN-3.5 and TabPFN-4 is API only for now"
+  },
+  "note": null
+ },
+ "status": "active",
+ "status_note": {
+  "zh": "2026-12-01 发布 TabPFN-4；软件包 2026-11 仍在发版",
+  "en": "TabPFN-4 announced 2026-12-01; the package still released in 2026-11"
+ },
+ "what_it_does": {
+  "zh": "表格数据基础模型：Transformer 在合成表格任务上预训练，推理时把训练行与待预测行一起输入，一次前向传播给出分类或回归结果，无需按任务训练。它不是生物专用模型；用于分子或蛋白时需配合描述符或其他模型提供的特征。",
+  "en": "A tabular foundation model: a transformer pretrained on synthetic tabular tasks that takes training rows and query rows together and predicts classification or regression in one forward pass, with no per-task training. It is not biology-specific; for molecules or proteins it needs descriptors or embeddings from other models as features."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "基座只用合成数据；Real-TabPFN-2.5 另用 OpenML 与 Kaggle 的 43 个真实表格数据集微调",
+    "en": "Base models use synthetic data only; Real-TabPFN-2.5 is also fine-tuned on 43 real tabular datasets from OpenML and Kaggle"
+   },
+   "source_url": "https://arxiv.org/abs/2511.08667"
+  },
+  "b_private_licensed": {
+   "value": "not-disclosed",
+   "detail": {
+    "zh": "2.5 与 3 的报告称基座仅用合成数据；TabPFN-4 与 API 线的训练数据未读到",
+    "en": "The 2.5 and 3 reports say base models use synthetic data only; training data for TabPFN-4 and the API lines was not read"
+   },
+   "source_url": "https://arxiv.org/abs/2605.13986"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://arxiv.org/abs/2605.13986"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "全为计算评估",
+    "en": "Computational evaluation only"
+   },
+   "source_url": "https://arxiv.org/abs/2605.13986"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-02-proteingym",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "ProteinGym supervised substitutions, 217 assays, official random, modulo and contiguous folds; TabPFN3 with ESM C 600M mutation-aware features: overall Spearman 0.642 and MSE 0.591 in the ProteinGym aggregation of Table 3 (02a, 02b)",
+   "source_url": "https://arxiv.org/pdf/2606.31126",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "论文为 CSIRO 团队的评测，不是榜单提交；官方监督榜单（2025-03-05 版）无 TabPFN 条目",
+    "en": "A CSIRO team's evaluation, not a leaderboard submission; the official supervised board (2025-03-05 version) has no TabPFN entry"
+   }
+  },
+  {
+   "benchmark_id": "bench-27-polaris",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "28 Polaris tasks with the original expert-curated splits, TabPFN-2.6 with molecular features, Table S3: TabPFN with CheMeleon embeddings is best or tied on 20 of 28 tasks (71.4%), average rank 7.11 (27c)",
+   "source_url": "https://arxiv.org/pdf/2604.16123",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "胜场指与最优无统计差异；对照集合与排名由论文自定，不是 Polaris 榜单名次",
+    "en": "A win means no significant difference from the best; the comparison set and ranks are the paper's own, not a Polaris leaderboard rank"
+   }
+  },
+  {
+   "benchmark_id": "bench-04-tdc",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "13 TDC ADMET classification endpoints with benchmark train/test splits, test ROC-AUC for all 13: TabPFN3 with RDKit descriptors 0.843 ± 0.113, Table 7 (04a)",
+   "source_url": "https://arxiv.org/pdf/2606.31126",
+   "confidence": "medium",
+   "verification": "partial",
+   "note": {
+    "zh": "只覆盖 13 个分类终点且统一用 ROC-AUC，与榜单 22 项口径不同",
+    "en": "Only 13 classification endpoints, all scored with ROC-AUC, unlike the board's 22-endpoint setting"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "MoleculeNet 667 个二分类终点",
+    "en": "MoleculeNet, 667 binary endpoints"
+   },
+   "category": "third-party-evaluation",
+   "detail": {
+    "zh": "TabPFN3 RDKit 平均 ROC-AUC 0.754（TabICL RDKit 0.753）；缺 128 个 PCBA 终点，切分类型未写，故未登记",
+    "en": "TabPFN3 RDKit mean ROC-AUC 0.754 (TabICL RDKit 0.753); 128 PCBA endpoints missing and split type not stated, so not registered"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "ASAP×Polaris 抗病毒 ADMET 赛道",
+    "en": "ASAP×Polaris antiviral ADMET track"
+   },
+   "category": "third-party-evaluation",
+   "detail": {
+    "zh": "参赛队论文称其第三名方案以 TabPFN 为学习器之一，MAE 相对 CatBoost 最多降 44%；名次未在榜单核到",
+    "en": "A team paper says its third-place solution used TabPFN as one learner, with up to 44% lower MAE than CatBoost; the rank was not found on a board"
+   },
+   "source_type": "third"
+  },
+  {
+   "label": {
+    "zh": "TabArena 等通用表格基准",
+    "en": "General tabular benchmarks such as TabArena"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "TabPFN-2.5 与 TabPFN-3 技术报告在 TabArena 上自报领先；与本站基准无关",
+    "en": "The TabPFN-2.5 and TabPFN-3 reports claim the lead on TabArena; unrelated to the site's benchmarks"
+   },
+   "source_type": "self"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：TabPFN-2.5 在 TabArena 领先；TabPFN-4 可用 1,000 万行上下文，比 TabPFN-3.5 快 100 倍。",
+  "en": "Developers report: TabPFN-2.5 leads TabArena, and TabPFN-4 takes 10 million rows of context and runs 100 times faster than TabPFN-3.5."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "第三方论文在 ProteinGym 监督折、Polaris、TDC 上评测了 TabPFN 系列（见配对），均非榜单提交。",
+  "en": "Third-party papers evaluated TabPFN models on ProteinGym supervised folds, Polaris and TDC (see pairings); none is a leaderboard submission."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "早期版本出自弗莱堡大学团队，v1 论文另署柏林夏里特医学院与柏林健康研究所；Prior Labs GmbH 为其后成立的公司，总部在德国弗莱堡；SAP SE 于 2026-07-17 宣布完成收购，Prior Labs 作为独立实体运营。",
+   "en": "Early versions came from a University of Freiburg team, with Charité and the Berlin Institute of Health also on the v1 paper; Prior Labs GmbH, founded later and headquartered in Freiburg, Germany; SAP SE announced completion of its acquisition on 2026-07-17 and Prior Labs continues as an independent entity."
+  },
+  "funding": {
+   "zh": "2025-02-05 宣布 900 万欧元种子前轮，Balderton Capital 领投；SAP 承诺四年投入逾 10 亿欧元（SAP 新闻稿，2026-07-17）。",
+   "en": "Announced a EUR 9M pre-seed on 2025-02-05 led by Balderton Capital; SAP committed more than EUR 1 billion over four years (SAP release, 2026-07-17)."
+  },
+  "funding_null_reason": null,
+  "products_partnerships": {
+   "zh": "开源 tabpfn 包、托管 API（含 Plus、Thinking 线）、私有云与本地部署；官方称 TabPFN-4 将上线 SageMaker、Azure AI Foundry、SAP AI Core。",
+   "en": "Open-source tabpfn package, a hosted API (with Plus and Thinking lines), private-cloud and on-prem deployment; the company says TabPFN-4 will reach SageMaker, Azure AI Foundry and SAP AI Core."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": []
+ },
+ "reading_notes": [
+  {
+   "zh": "ProteinGym 数字是 TabPFN3 接 ESM C 嵌入、官方折上的结果：随机折 0.782，模量折 0.633，连续折 0.570。",
+   "en": "The ProteinGym figures are TabPFN3 on ESM C embeddings with official folds: 0.782 random, 0.633 modulo and 0.570 contiguous."
+  },
+  {
+   "zh": "Polaris 的胜场数是与论文自选对照比出的“最佳或无显著差异”次数，不是榜单名次。",
+   "en": "Polaris win counts are 'best or not significantly different' tallies against the paper's chosen comparators, not leaderboard ranks."
+  },
+  {
+   "zh": "成绩多是 TabPFN 加外部特征（CheMeleon 嵌入、RDKit 描述符、ESM C 嵌入）的组合，不是单独的 TabPFN。",
+   "en": "Most scores are TabPFN combined with external features (CheMeleon embeddings, RDKit descriptors, ESM C embeddings), not TabPFN alone."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "它是通用表格模型而非生物专用模型；本站 domain 按其被评测的场景暂记 small-molecule。",
+   "en": "It is a general tabular model, not biology-specific; the domain small-molecule follows where it was evaluated."
+  },
+  {
+   "zh": "两篇评测论文用的版本不同：Polaris 为 TabPFN-2.6，ProteinGym 与 TDC 为 TabPFN-3；各版本数字不可互比。",
+   "en": "The two evaluation papers use different versions: TabPFN-2.6 for Polaris and TabPFN-3 for ProteinGym and TDC; figures are not interchangeable."
+  },
+  {
+   "zh": "许可随版本变化：v2 为 Apache-2.0 加署名；2.5 起权重非商用，TabPFN-4 暂只有 API。",
+   "en": "Licences vary by version: v2 is Apache-2.0 plus attribution; weights from 2.5 are non-commercial and TabPFN-4 is API only for now."
+  },
+  {
+   "zh": "ASAP×Polaris 抗病毒赛道（27a）此前核为部分成立，本次未找到榜单证据；OpenADMET PXR（51b）核为不成立。",
+   "en": "The ASAP×Polaris antiviral track (27a) was earlier judged partial and no board evidence was found this time; OpenADMET PXR (51b) was judged not established."
+  },
+  {
+   "zh": "TabPFN-4 开放权重“2027 年发布”是公司博客的表述，尚未兑现。",
+   "en": "Open weights for TabPFN-4 'in 2027' is the company blog's statement and has not happened yet."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2207.01848",
+   "title": {
+    "zh": "TabPFN v1 论文（arXiv）",
+    "en": "TabPFN v1 paper (arXiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://doi.org/10.1038/s41586-024-08328-6",
+   "title": {
+    "zh": "TabPFN v2 论文（Nature）",
+    "en": "TabPFN v2 paper (Nature)"
+   },
+   "kind": "journal",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2511.08667",
+   "title": {
+    "zh": "TabPFN-2.5 技术报告（arXiv）",
+    "en": "TabPFN-2.5 technical report (arXiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2605.13986",
+   "title": {
+    "zh": "TabPFN-3 技术报告（arXiv）",
+    "en": "TabPFN-3 technical report (arXiv)"
+   },
+   "kind": "preprint",
+   "date": null
+  },
+  {
+   "url": "https://github.com/PriorLabs/TabPFN",
+   "title": {
+    "zh": "官方仓库（Apache-2.0）",
+    "en": "Official repository (Apache-2.0)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/PriorLabs/TabPFN/releases",
+   "title": {
+    "zh": "仓库发布页（v6 至 v10.3.0）",
+    "en": "Repository releases (v6 to v10.3.0)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/Prior-Labs/tabpfn_3_5",
+   "title": {
+    "zh": "Hugging Face 模型页 TabPFN-3.5（含许可文本）",
+    "en": "Hugging Face model page TabPFN-3.5 (with licence text)"
+   },
+   "kind": "model-hub",
+   "date": null
+  },
+  {
+   "url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+   "title": {
+    "zh": "官方博客：TabPFN-4（2026-12-01）",
+    "en": "Official blog: TabPFN-4 (2026-12-01)"
+   },
+   "kind": "company-blog",
+   "date": null
+  },
+  {
+   "url": "https://priorlabs.ai/pricing",
+   "title": {
+    "zh": "官方定价页",
+    "en": "Official pricing page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://news.sap.com/2026/07/sap-completes-prior-labs-acquisition/",
+   "title": {
+    "zh": "SAP 新闻稿：完成收购（2026-07-17）",
+    "en": "SAP press release: acquisition completed (2026-07-17)"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://fortune.com/2025/02/05/prior-labs-9-million-euro-preseed-funding-tabular-data-ai/",
+   "title": {
+    "zh": "Fortune：Prior Labs 900 万欧元种子前轮（2025-02-05）",
+    "en": "Fortune: Prior Labs EUR 9M pre-seed (2025-02-05)"
+   },
+   "kind": "press",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2606.31126",
+   "title": {
+    "zh": "论文：表格上下文学习器能否推广到生物分子性质预测（CSIRO，ACML 2026）",
+    "en": "Paper: can tabular in-context learners generalize to biomolecular property prediction (CSIRO, ACML 2026)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/pdf/2604.16123",
+   "title": {
+    "zh": "论文：用于分子性质上下文预测的表格基础模型（RWTH Aachen）",
+    "en": "Paper: tabular foundation models for in-context prediction of molecular properties (RWTH Aachen)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  }
+ ],
+ "corrections": [
+  {
+   "field": "org.names",
+   "was": {
+    "zh": "此前写法与一手来源不符",
+    "en": "The earlier wording did not match the primary source"
+   },
+   "now": {
+    "zh": "机构补列 TabPFN v1 论文署名单位弗莱堡大学与柏林夏里特医学院、柏林健康研究所。",
+    "en": "Organisations now include the TabPFN v1 paper's affiliations: the University of Freiburg and Charité / Berlin Institute of Health."
+   },
+   "source_url": "https://arxiv.org/abs/2207.01848v1",
+   "date_found": "2026-12-13"
+  }
+ ],
+ "unverified_fields": [
+  "benchmarks_reported[2] (13-endpoint subset and metric differ from the Benchmark Group)",
+  "family.members[5].first_release (Hugging Face creation 2026-09-09 vs GitHub default 2026-09-15)",
+  "open_status.weights (Hugging Face API gating flag is false while the README has gating fields)",
+  "release_milestones.journal_online (v1 conference date)"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-tabpfn/",
+  "en": "/bio/benchmark/models/tabpfn/"
+ },
+ "names_full_null_reason": null,
+ "n_benchmarks_reported": {
+  "counted": 3,
+  "by_relation": {
+   "third-party-evaluation": 3
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}

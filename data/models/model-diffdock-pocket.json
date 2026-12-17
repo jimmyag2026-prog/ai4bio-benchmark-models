@@ -1,0 +1,420 @@
+{
+ "id": "model-diffdock-pocket",
+ "kind": "model",
+ "short_slug": "diffdock-pocket",
+ "names": {
+  "display": {
+   "zh": "DiffDock-Pocket",
+   "en": "DiffDock-Pocket"
+  },
+  "full": null,
+  "aliases": [
+   "DiffDock-Pocket",
+   "DiffDock Pocket",
+   "DD-Pocket"
+  ],
+  "ambiguous_aliases": [
+   "DiffDock",
+   "DiffDock-Pocket RL",
+   "nvDock"
+  ]
+ },
+ "family": null,
+ "family_null_reason": {
+  "zh": "评分模型加置信模型构成单一模型；DiffDock、第三方 RL 微调版与 nvDock 是另外的模型",
+  "en": "One model made of a score model and a confidence model; DiffDock, the third-party RL fine-tune and nvDock are separate models"
+ },
+ "domain": "small-molecule",
+ "domains_secondary": [
+  "structure"
+ ],
+ "one_liner": {
+  "zh": "已知口袋时用扩散模型预测配体姿态与口袋侧链构象的对接模型",
+  "en": "Docking model that diffuses ligand pose and pocket sidechains when the pocket is known"
+ },
+ "org": {
+  "names": [
+   "Massachusetts Institute of Technology (Computer Science and Artificial Intelligence Laboratory)",
+   "Technical University of Munich (Chair of Bioinformatics; Munich Data Science Institute)"
+  ],
+  "global_entity_ids": []
+ },
+ "org_type": "academic-lab",
+ "org_type_note": null,
+ "country": [
+  "US",
+  "DE"
+ ],
+ "model_class": {
+  "zh": "口袋级扩散对接",
+  "en": "Pocket-level diffusion docking"
+ },
+ "open_status": {
+  "code": "open",
+  "weights": "open",
+  "weights_license": "Not stated separately; checkpoints are assets of the GitHub release v1.0.0 (repository licence MIT)",
+  "code_license": "MIT",
+  "license_changed": null,
+  "note": {
+   "zh": "代码 MIT；权重作为 GitHub 发布页附件提供，未另行声明许可",
+   "en": "Code is MIT; checkpoints are release assets with no separate licence stated"
+  }
+ },
+ "first_release": {
+  "date": "2023",
+  "precision": "year",
+  "year_hint": null,
+  "basis": {
+   "zh": "NeurIPS 2023 研讨会论文（会议页登记）",
+   "en": "NeurIPS 2023 workshop paper (conference listing)"
+  },
+  "event_kind": "official-announcement",
+  "timestamp_utc": null,
+  "source_url": "https://neurips.cc/virtual/2023/74880",
+  "verification": "partial",
+  "note": {
+   "zh": "页面未写具体日期，只确认年份；首个带权重的 GitHub 发布见 code_release",
+   "en": "The page gives no day; only the year is confirmed. The first GitHub release with weights is under code_release"
+  }
+ },
+ "release_milestones": {
+  "first_public_evidence": null,
+  "paper_v1": null,
+  "journal_online": null,
+  "code_release": {
+   "date": "2024-01-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "GitHub 发布 v1.0.0（含评分与置信模型权重）",
+    "en": "GitHub release v1.0.0 (score and confidence model weights)"
+   },
+   "event_kind": "code-release",
+   "timestamp_utc": "2024-01-15T13:16:36Z",
+   "source_url": "https://github.com/plainerman/DiffDock-Pocket/releases/tag/v1.0.0",
+   "verification": "verified",
+   "note": {
+    "zh": "检索 arXiv 未检出对应预印本",
+    "en": "No matching arXiv preprint was found"
+   }
+  },
+  "weights_release": {
+   "date": "2024-01-15",
+   "precision": "day",
+   "year_hint": null,
+   "basis": {
+    "zh": "同一发布页附件 score_model.zip 与 confidence_model.zip",
+    "en": "Same release: assets score_model.zip and confidence_model.zip"
+   },
+   "event_kind": "new-weights",
+   "timestamp_utc": "2024-01-15T13:16:36Z",
+   "source_url": "https://github.com/plainerman/DiffDock-Pocket/releases/tag/v1.0.0",
+   "verification": "verified",
+   "note": null
+  },
+  "challenge_open": null,
+  "official_announcement": {
+   "date": "2023",
+   "precision": "year",
+   "year_hint": null,
+   "basis": {
+    "zh": "NeurIPS 2023 研讨会论文（会议页登记）",
+    "en": "NeurIPS 2023 workshop paper (conference listing)"
+   },
+   "event_kind": "official-announcement",
+   "timestamp_utc": null,
+   "source_url": "https://neurips.cc/virtual/2023/74880",
+   "verification": "partial",
+   "note": null
+  }
+ },
+ "latest_update": {
+  "date": "2026-10-02",
+  "precision": "day",
+  "year_hint": null,
+  "basis": {
+   "zh": "GitHub 合并修复（第 13 号拉取请求）",
+   "en": "GitHub merged fix (pull request 13)"
+  },
+  "event_kind": "patch",
+  "timestamp_utc": "2026-10-02T11:27:55Z",
+  "source_url": "https://github.com/plainerman/DiffDock-Pocket/pull/13",
+  "verification": "verified",
+  "note": null,
+  "description": {
+   "zh": "修复超过 1,022 残基的链 ESM 嵌入被截断；无新权重或新版本，最近发布仍是 2024-01 的 v1.0.0",
+   "en": "Fixes ESM embeddings being cut at 1,022 residues per chain; no new weights or version, the latest release is still v1.0.0 from 2024-01"
+  }
+ },
+ "status": "maintained",
+ "status_note": {
+  "zh": "近期只有修补提交；最近发布仍是 v1.0.0（2024-01）",
+  "en": "Only fix commits recently; the latest release is still v1.0.0 (2024-01)"
+ },
+ "what_it_does": {
+  "zh": "口袋级分子对接模型：口袋已知时，用扩散过程联合预测配体的平移、旋转、扭转以及口袋附近受体侧链的扭转角，再由置信模型给多个采样姿态排序。以 PDBBind 训练，针对计算预测的蛋白结构做了优化。",
+  "en": "A pocket-level docking model: with the pocket known, a diffusion process jointly predicts ligand translation, rotation and torsions plus the torsions of receptor sidechains near the pocket, and a confidence model ranks the sampled poses. Trained on PDBBind and tuned for computationally predicted protein structures."
+ },
+ "training_data": {
+  "a_public": {
+   "value": "yes",
+   "detail": {
+    "zh": "PDBBind（时间切分）；训练命令引用 ESMFold 预测结构并与晶体结构对齐",
+    "en": "PDBBind with a time split; the training command uses ESMFold structures aligned to the crystal ones"
+   },
+   "source_url": "https://github.com/plainerman/DiffDock-Pocket#readme"
+  },
+  "b_private_licensed": {
+   "value": "no",
+   "detail": {
+    "zh": "README 只列 PDBBind，未提私有数据",
+    "en": "The README lists only PDBBind and mentions no private data"
+   },
+   "source_url": "https://github.com/plainerman/DiffDock-Pocket#readme"
+  },
+  "c_own_wetlab_for_training": {
+   "value": "no",
+   "detail": null,
+   "source_url": "https://github.com/plainerman/DiffDock-Pocket#readme"
+  },
+  "d_wetlab_validation_only": {
+   "value": "no",
+   "detail": {
+    "zh": "已读材料中的评估均为计算评估",
+    "en": "Evaluations in the material read are computational"
+   },
+   "source_url": "https://github.com/plainerman/DiffDock-Pocket#readme"
+  }
+ },
+ "wetlab_validation": [],
+ "benchmarks_reported": [
+  {
+   "benchmark_id": "bench-05-posebusters",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "PoseBusters benchmark set, n=308 (V2 count); baseline DiffDock-Pocket in a 2026 reinforcement-learning fine-tuning paper: Top-1 RMSD <= 2 A 66.8 +/- 0.5%; with PB-valid 46.2 +/- 1.0%; Oracle RMSD <= 2 A 78.0 +/- 1.4% (Oracle with PB-valid 66.1 +/- 0.7%) (05b)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531412",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "论文写 308 例，未写 V2，对应按数量推定；基线是否用官方发布权重未写明",
+    "en": "The paper says 308 complexes and not V2, so the V2 match is inferred from the count; it does not say whether the released weights were used"
+   }
+  },
+  {
+   "benchmark_id": "bench-33-posex",
+   "relation_type": "third-party-evaluation",
+   "source_type": "third",
+   "counted": true,
+   "eval_set": "PoseX arXiv v3 Table S4, RMSD < 2 A success: self-docking (718) 52.83 +/- 0.69% without and 52.65 +/- 0.59% with relaxation; cross-docking (1,312) 58.02 +/- 0.38% and 58.53 +/- 0.77% (33a, 33b)",
+   "source_url": "https://arxiv.org/html/2505.01700v3",
+   "confidence": "high",
+   "verification": "verified",
+   "note": {
+    "zh": "三次独立运行均值；与 PB-valid 联合要求时数字更低，见论文表 S4",
+    "en": "Means of three independent runs; the joint RMSD-plus-PB-valid criterion gives lower values, see Table S4"
+   }
+  }
+ ],
+ "other_evaluations": [
+  {
+   "label": {
+    "zh": "原论文：PDBBind 测试集（Holo 与 Apo）",
+    "en": "Original paper: PDBBind test set (holo and apo)"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "转引：Holo 上 Top-1 RMSD<2Å 为 49.8%，Apo（预测结构）为 41.7%；本次未开原文",
+    "en": "As cited by another paper: top-1 RMSD<2Å 49.8% holo and 41.7% apo (predicted structures); original not opened"
+   },
+   "source_type": "self"
+  },
+  {
+   "label": {
+    "zh": "PoseX 中的 Astex Diverse 子集",
+    "en": "Astex Diverse set inside PoseX"
+   },
+   "category": "public-benchmark-not-on-site",
+   "detail": {
+    "zh": "RMSD<2Å 成功率：未松弛 83.60%，松弛后 84.90%（PoseX 作者运行）",
+    "en": "RMSD<2Å success 83.60% without and 84.90% with relaxation (run by the PoseX authors)"
+   },
+   "source_type": "third"
+  }
+ ],
+ "claimed_advantage": {
+  "zh": "开发方称：在计算生成的蛋白结构上，性能超过现有方法的两倍，且比其他柔性对接方法快 20 倍以上。",
+  "en": "Developers report: on computationally generated protein structures it reaches more than twice the performance of current methods and runs over 20 times faster than other flexible approaches."
+ },
+ "claimed_advantage_null_reason": null,
+ "independent_evidence": {
+  "zh": "PoseX v3 口袋给定赛道：自对接 52.65%、交叉对接 58.53%；2026 年一篇论文在 PoseBusters 308 例上测得 Top-1 66.8%。",
+  "en": "PoseX v3 pocket-given track: 52.65% self-docking, 58.53% cross-docking; a 2026 paper measures 66.8% top-1 on 308 PoseBusters complexes."
+ },
+ "independent_evidence_null_reason": null,
+ "background": {
+  "org_profile": {
+   "zh": "学术团队。2023 年论文属 NeurIPS 研讨会；其前身是慕尼黑工业大学数据创新实验室与麻省理工学院计算机科学与人工智能实验室的联合项目。",
+   "en": "An academic team. The 2023 paper is a NeurIPS workshop paper; it grew out of a joint project of the Technical University of Munich Data Innovation Lab and the MIT Computer Science and Artificial Intelligence Laboratory."
+  },
+  "funding": null,
+  "funding_null_reason": {
+   "zh": "已读页面未披露资助信息",
+   "en": "The pages read do not disclose funding"
+  },
+  "products_partnerships": {
+   "zh": "官方 Hugging Face 网页演示由麻省理工一课题组的组织账号托管，接口显示运行错误；英伟达 2026-07 发布基于它的全原子衍生模型 nvDock。",
+   "en": "An official Hugging Face web demo sits under an MIT group account and its API reports a runtime error; NVIDIA released the derived all-atom model nvDock in 2026-07."
+  },
+  "products_partnerships_null_reason": null,
+  "related_models": [
+   "model-diffdock"
+  ]
+ },
+ "reading_notes": [
+  {
+   "zh": "PoseX 的 52.65% 与 58.53% 取自口袋给定赛道；盲对接与共折叠方法在另一赛道，不宜并排比较。",
+   "en": "PoseX 52.65% and 58.53% come from the pocket-given track; blind-docking and co-folding methods sit in another track and should not be read side by side."
+  },
+  {
+   "zh": "PoseBusters 的 66.8% 是第三方论文对基线的复跑，原论文未在该基准上报告。",
+   "en": "The PoseBusters 66.8% is a third-party rerun of the baseline; the original paper does not report on that benchmark."
+  },
+  {
+   "zh": "它与 DiffDock、DiffDock-L 是不同程序，README 明确提醒不要混用。",
+   "en": "It is a different program from DiffDock and DiffDock-L; the README warns against mixing them up."
+  }
+ ],
+ "caveats": [
+  {
+   "zh": "原论文只见于 NeurIPS 2023 研讨会，未检出预印本；本次未能打开论文正文。",
+   "en": "The original paper appears only at a NeurIPS 2023 workshop with no preprint found; its full text was not opened."
+  },
+  {
+   "zh": "首发只确认到年份 2023；首个带权重的 GitHub 发布是 2024-01-15。",
+   "en": "First release is confirmed only to the year 2023; the first GitHub release with weights is 2024-01-15."
+  },
+  {
+   "zh": "权重许可未单独声明，仓库为 MIT；PDBBind 数据的使用条款未核。",
+   "en": "The weights licence is not stated separately (repository MIT); the terms of the PDBBind data were not checked."
+  },
+  {
+   "zh": "机构取自前身项目报告与演示账号，论文署名栏未核；参数量未在官方页面找到。",
+   "en": "Organizations come from a precursor project report and the demo account, not the paper byline; the parameter count is not on any official page."
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://github.com/plainerman/DiffDock-Pocket",
+   "title": {
+    "zh": "DiffDock-Pocket 官方仓库（README、MIT 许可）",
+    "en": "DiffDock-Pocket official repository (README, MIT licence)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/plainerman/DiffDock-Pocket/releases/tag/v1.0.0",
+   "title": {
+    "zh": "GitHub 发布页 v1.0.0（权重与预处理数据附件）",
+    "en": "GitHub release v1.0.0 (weights and preprocessed data assets)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://github.com/plainerman/DiffDock-Pocket/pull/13",
+   "title": {
+    "zh": "GitHub 第 13 号拉取请求（最近一次合并修复）",
+    "en": "GitHub pull request 13 (latest merged fix)"
+   },
+   "kind": "repository",
+   "date": null
+  },
+  {
+   "url": "https://neurips.cc/virtual/2023/74880",
+   "title": {
+    "zh": "NeurIPS 2023 研讨会论文页",
+    "en": "NeurIPS 2023 workshop paper page"
+   },
+   "kind": "official-site",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/html/2505.01700v3",
+   "title": {
+    "zh": "PoseX 基准论文 v3（表 S4）",
+    "en": "PoseX benchmark paper v3 (Table S4)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531412",
+   "title": {
+    "zh": "Chemical Science 论文：以 DiffDock-Pocket 为基线的强化学习微调",
+    "en": "Chemical Science paper: reinforcement-learning fine-tuning with DiffDock-Pocket as baseline"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://arxiv.org/abs/2404.06481",
+   "title": {
+    "zh": "GeoDirDock 研讨会论文（转引原论文数值）",
+    "en": "GeoDirDock workshop paper (cites the original numbers)"
+   },
+   "kind": "third-party-paper",
+   "date": null
+  },
+  {
+   "url": "https://www.mdsi.tum.de/fileadmin/w00cet/di-lab/pdf/TUM-DI-LAB___MIT_WS2022_Final_Report.pdf",
+   "title": {
+    "zh": "前身项目报告（慕尼黑工业大学数据创新实验室）",
+    "en": "Precursor project report (TUM Data Innovation Lab)"
+   },
+   "kind": "second-hand",
+   "date": null
+  },
+  {
+   "url": "https://huggingface.co/nvidia/nvDock",
+   "title": {
+    "zh": "nvDock 模型卡（第三方衍生模型）",
+    "en": "nvDock model card (derived third-party model)"
+   },
+   "kind": "second-hand",
+   "date": null
+  }
+ ],
+ "corrections": [],
+ "unverified_fields": [
+  "org.names (affiliations taken from the precursor project report and the demo account; paper byline not opened)",
+  "first_release (year only; workshop page gives no day)",
+  "other_evaluations[0] (numbers cited second-hand; original paper not opened)",
+  "open_status.weights_license (not stated)",
+  "benchmarks_reported[0] (V2 mapping inferred from n=308; weights used for the baseline not stated)",
+  "parameter count"
+ ],
+ "as_of": "2026-12-13",
+ "global_entity": null,
+ "site_urls": {
+  "zh": "/AI4S/bio/benchmarks/model-diffdock-pocket/",
+  "en": "/bio/benchmark/models/diffdock-pocket/"
+ },
+ "names_full_null_reason": {
+  "zh": "官方只用 DiffDock-Pocket 这一名称，论文标题另见来源",
+  "en": "Documentation and the paper use only the name DiffDock-Pocket; the paper title is under sources"
+ },
+ "n_benchmarks_reported": {
+  "counted": 2,
+  "by_relation": {
+   "third-party-evaluation": 2
+  }
+ },
+ "global_entity_null_reason": {
+  "zh": "全站实体库未检出对应页面",
+  "en": "No matching page found in the site-wide entity library"
+ },
+ "status_head": null
+}
