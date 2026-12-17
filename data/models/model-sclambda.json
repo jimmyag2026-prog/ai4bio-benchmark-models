@@ -1,326 +1,319 @@
 {
- "id": "model-sclambda",
- "kind": "model",
- "short_slug": "sclambda",
- "names": {
-  "display": {
-   "zh": "scLAMBDA",
-   "en": "scLAMBDA"
+  "id": "model-sclambda",
+  "kind": "model",
+  "short_slug": "sclambda",
+  "names": {
+    "display": {
+      "zh": "scLAMBDA",
+      "en": "scLAMBDA"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "已读页面未给出缩写的展开",
+      "en": "The pages read give no expansion of the acronym"
+    },
+    "aliases": [
+      "scLAMBDA"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "已读页面未给出缩写的展开",
-   "en": "The pages read give no expansion of the acronym"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖 scLAMBDA 一个模型；每个数据集单独训练，不存在家族成员",
+    "en": "Covers scLAMBDA only; it is trained per dataset and has no family members"
   },
-  "aliases": [
-   "scLAMBDA"
+  "domain": "single-cell",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "用大模型基因嵌入预测单细胞遗传扰动响应的解耦生成模型",
+    "en": "Disentangled generative model predicting single-cell responses to genetic perturbations from LLM gene embeddings"
+  },
+  "org": {
+    "names": [
+      "Yale University"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖 scLAMBDA 一个模型；每个数据集单独训练，不存在家族成员",
-  "en": "Covers scLAMBDA only; it is trained per dataset and has no family members"
- },
- "domain": "single-cell",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "用大模型基因嵌入预测单细胞遗传扰动响应的解耦生成模型",
-  "en": "Disentangled generative model predicting single-cell responses to genetic perturbations from LLM gene embeddings"
- },
- "org": {
-  "names": [
-   "Yale University"
+  "model_class": {
+    "zh": "单细胞扰动响应预测（解耦生成）",
+    "en": "Single-cell perturbation response prediction"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "GPL-3.0",
+    "license_changed": null,
+    "note": {
+      "zh": "仓库为 GPL-3.0；未发现预训练权重，使用者按自己的数据训练，默认基因嵌入来自 GenePT",
+      "en": "Repository is GPL-3.0; no pretrained weights found, users train on their own data and the default gene embeddings come from GenePT"
+    }
+  },
+  "first_release": {
+    "date": "2024-12-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1 发布",
+      "en": "bioRxiv preprint v1 posted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.04.626878",
+    "verification": "verified",
+    "note": {
+      "zh": "DOI 中的日期是 2024-12-04，v1 发布日为 12-08",
+      "en": "The DOI carries 2024-12-04; v1 was posted on 12-08"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-12-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1 发布",
+        "en": "bioRxiv preprint v1 posted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.04.626878",
+      "verification": "verified",
+      "note": {
+        "zh": "DOI 中的日期是 2024-12-04，v1 发布日为 12-08",
+        "en": "The DOI carries 2024-12-04; v1 was posted on 12-08"
+      }
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-03-20",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 提交：新增扰动效应重复性与可靠性评分工具",
+      "en": "GitHub commit adding perturbation-replicability and reliability-score utilities"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/gefeiwang/scLAMBDA/commits",
+    "verification": "partial",
+    "description": {
+      "zh": "2026-01-14 另新增多细胞系上下文模型 Model_context；未见新论文或期刊版",
+      "en": "Multi-cell-line Model_context was added on 2026-01-14; no new paper or journal version found"
+    },
+    "note": {
+      "zh": "无版本标签与发布说明，依据提交内容",
+      "en": "No version tag or release notes; based on commit content"
+    }
+  },
+  "status": "maintained",
+  "status_note": {
+    "zh": "无标签发布与新论文；2026-03 仍有功能性提交",
+    "en": "No tagged release or new paper; functional commits continued in 2026-03"
+  },
+  "what_it_does": {
+    "zh": "用大语言模型得到的基因嵌入表示扰动靶基因，把单细胞表达拆成基础细胞状态与扰动相关的显著表示，可预测未见基因或基因组合的单细胞响应。无预训练权重，需用扰动数据集自行训练。",
+    "en": "Represents perturbed target genes with LLM-derived gene embeddings and splits single-cell expression into a basal cell state and a perturbation-specific salient representation, to predict responses to unseen genes or gene combinations. No pretrained weights; it is trained on a perturbation dataset."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "Adamson、Replogle、Norman 三个公开 Perturb-seq 数据集；基因嵌入用 GenePT",
+        "en": "Public Perturb-seq sets (Adamson, Replogle, Norman); GenePT gene embeddings"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文称所用数据均可公开获取",
+        "en": "The paper states all data used are publicly available"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "全部为计算评测，无新实验",
+        "en": "Computational evaluation only, no new experiments"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-24-vcc",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "Public perturbation sets (Adamson, Replogle RPE1, Norman), own splits and PCC / 2-Wasserstein metrics (24c)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
+      "confidence": "medium",
+      "verification": "verified",
+      "note": {
+        "zh": "开发方自报；单基因数据集用自己的 75/25 划分，仅 Norman 沿用 GEARS 划分；预印本",
+        "en": "Self-reported; single-gene sets use its own 75/25 split and only Norman follows the GEARS split; preprint"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "单细胞扰动响应预测（解耦生成）",
-  "en": "Single-cell perturbation response prediction"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "GPL-3.0",
-  "license_changed": null,
-  "note": {
-   "zh": "仓库为 GPL-3.0；未发现预训练权重，使用者按自己的数据训练，默认基因嵌入来自 GenePT",
-   "en": "Repository is GPL-3.0; no pretrained weights found, users train on their own data and the default gene embeddings come from GenePT"
-  }
- },
- "first_release": {
-  "date": "2024-12-08",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1 发布",
-   "en": "bioRxiv preprint v1 posted"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "VCBench 在野外扰动基准",
+        "en": "VCBench in-the-wild perturbation benchmark"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "第三方基准把 scLAMBDA 列为被比较模型之一，设未见细胞背景与未见扰动",
+        "en": "A third-party benchmark lists scLAMBDA among compared models, with unseen cell backgrounds and perturbations"
+      },
+      "source_type": "third"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在多个 Perturb-seq 数据集上预测精度高于对比方法，并能泛化到未见靶基因与扰动。",
+    "en": "Developers report: higher prediction accuracy than compared methods on several Perturb-seq datasets, generalising to unseen target genes and perturbations."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.04.626878",
-  "verification": "verified",
-  "note": {
-   "zh": "DOI 中的日期是 2024-12-04，v1 发布日为 12-08",
-   "en": "The DOI carries 2024-12-04; v1 was posted on 12-08"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-12-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1 发布",
-    "en": "bioRxiv preprint v1 posted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.04.626878",
-   "verification": "verified",
-   "note": {
-    "zh": "DOI 中的日期是 2024-12-04，v1 发布日为 12-08",
-    "en": "The DOI carries 2024-12-04; v1 was posted on 12-08"
-   }
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "第三方基准 VCBench（arXiv 2026-04-30）评测了含 scLAMBDA 的多个模型；本记录不转引其名次。",
+    "en": "The third-party VCBench benchmark (arXiv 2026-04-30) evaluates several models including scLAMBDA; its rankings are not quoted here."
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-03-20",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 提交：新增扰动效应重复性与可靠性评分工具",
-   "en": "GitHub commit adding perturbation-replicability and reliability-score utilities"
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "美国耶鲁大学生物统计系与计算生物学和生物信息学项目的研究团队。",
+      "en": "A research team in the Department of Biostatistics and the Program of Computational Biology and Bioinformatics at Yale University, USA."
+    },
+    "funding": {
+      "zh": "论文致谢列出美国国立卫生研究院（NIH）的 R01、U24、P50 三项资助。",
+      "en": "The acknowledgments list three US National Institutes of Health (NIH) grants of types R01, U24 and P50."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": null,
+    "products_partnerships_null_reason": {
+      "zh": "已读页面未提商业产品或合作",
+      "en": "The pages read mention no product or partnership"
+    },
+    "related_models": []
   },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/gefeiwang/scLAMBDA/commits",
-  "verification": "partial",
-  "description": {
-   "zh": "2026-01-14 另新增多细胞系上下文模型 Model_context；未见新论文或期刊版",
-   "en": "Multi-cell-line Model_context was added on 2026-01-14; no new paper or journal version found"
+  "reading_notes": [
+    {
+      "zh": "预印本未经同行评审，也未检出期刊版；成绩均为开发方自报。",
+      "en": "Preprint without peer review and no journal version found; all results are self-reported."
+    },
+    {
+      "zh": "评测用 PCC 与 2-Wasserstein 距离，并非 GEARS 的指标，不能与 GEARS 论文的数字并排。",
+      "en": "It uses PCC and 2-Wasserstein distance rather than the GEARS metrics, so values do not line up with GEARS-paper numbers."
+    },
+    {
+      "zh": "无预训练权重；结果取决于每个数据集上的自行训练与划分。",
+      "en": "No pretrained weights; results depend on per-dataset training and splits."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "配对成立，但划分与指标和 GEARS 口径不同，只能在论文内部比较。",
+      "en": "The pairing holds but splits and metrics differ from the GEARS protocol, so comparisons are valid only within the paper."
+    },
+    {
+      "zh": "基因嵌入默认用 GenePT；论文还试过 scGPT 与基因组序列模型的嵌入。",
+      "en": "Gene embeddings default to GenePT; the paper also tried scGPT and genome-sequence-model embeddings."
+    },
+    {
+      "zh": "首发日期取 bioRxiv v1（2024-12-08），不取 DOI 中的 2024-12-04。",
+      "en": "First release uses bioRxiv v1 (2024-12-08), not the 2024-12-04 in the DOI."
+    },
+    {
+      "zh": "最近更新依据 GitHub 提交内容判断，仓库无版本标签与发布说明。",
+      "en": "The latest update is judged from GitHub commit content; the repository has no version tags or release notes."
+    },
+    {
+      "zh": "同行评审状态：检索与 Crossref 均未见期刊版，不能证明不存在。",
+      "en": "Peer-review status: no journal version found by search or Crossref, which does not prove none exists."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
+      "title": {
+        "zh": "预印本全文（公共存档）",
+        "en": "Preprint full text (public archive)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.12.04.626878",
+      "title": {
+        "zh": "bioRxiv 预印本页",
+        "en": "bioRxiv preprint page"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.04.626878",
+      "title": {
+        "zh": "预印本版本记录（API）",
+        "en": "Preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/gefeiwang/scLAMBDA",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.27646",
+      "title": {
+        "zh": "VCBench 第三方基准论文",
+        "en": "VCBench third-party benchmark paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "release_milestones.code_release",
+    "release_milestones.weights_release",
+    "open_status.weights (no pretrained weights found)",
+    "journal publication status"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/sclambda/"
   },
-  "note": {
-   "zh": "无版本标签与发布说明，依据提交内容",
-   "en": "No version tag or release notes; based on commit content"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "无标签发布与新论文；2026-03 仍有功能性提交",
-  "en": "No tagged release or new paper; functional commits continued in 2026-03"
- },
- "what_it_does": {
-  "zh": "用大语言模型得到的基因嵌入表示扰动靶基因，把单细胞表达拆成基础细胞状态与扰动相关的显著表示，可预测未见基因或基因组合的单细胞响应。无预训练权重，需用扰动数据集自行训练。",
-  "en": "Represents perturbed target genes with LLM-derived gene embeddings and splits single-cell expression into a basal cell state and a perturbation-specific salient representation, to predict responses to unseen genes or gene combinations. No pretrained weights; it is trained on a perturbation dataset."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "Adamson、Replogle、Norman 三个公开 Perturb-seq 数据集；基因嵌入用 GenePT",
-    "en": "Public Perturb-seq sets (Adamson, Replogle, Norman); GenePT gene embeddings"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-modified-protocol": 1
+    }
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文称所用数据均可公开获取",
-    "en": "The paper states all data used are publicly available"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "全部为计算评测，无新实验",
-    "en": "Computational evaluation only, no new experiments"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-24-vcc",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "Public perturbation sets (Adamson, Replogle RPE1, Norman), own splits and PCC / 2-Wasserstein metrics (24c)",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
-   "confidence": "medium",
-   "verification": "verified",
-   "note": {
-    "zh": "开发方自报；单基因数据集用自己的 75/25 划分，仅 Norman 沿用 GEARS 划分；预印本",
-    "en": "Self-reported; single-gene sets use its own 75/25 split and only Norman follows the GEARS split; preprint"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "VCBench 在野外扰动基准",
-    "en": "VCBench in-the-wild perturbation benchmark"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "第三方基准把 scLAMBDA 列为被比较模型之一，设未见细胞背景与未见扰动",
-    "en": "A third-party benchmark lists scLAMBDA among compared models, with unseen cell backgrounds and perturbations"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在多个 Perturb-seq 数据集上预测精度高于对比方法，并能泛化到未见靶基因与扰动。",
-  "en": "Developers report: higher prediction accuracy than compared methods on several Perturb-seq datasets, generalising to unseen target genes and perturbations."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "第三方基准 VCBench（arXiv 2026-04-30）评测了含 scLAMBDA 的多个模型；本记录不转引其名次。",
-  "en": "The third-party VCBench benchmark (arXiv 2026-04-30) evaluates several models including scLAMBDA; its rankings are not quoted here."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "美国耶鲁大学生物统计系与计算生物学和生物信息学项目的研究团队。",
-   "en": "A research team in the Department of Biostatistics and the Program of Computational Biology and Bioinformatics at Yale University, USA."
-  },
-  "funding": {
-   "zh": "论文致谢列出美国国立卫生研究院（NIH）的 R01、U24、P50 三项资助。",
-   "en": "The acknowledgments list three US National Institutes of Health (NIH) grants of types R01, U24 and P50."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": null,
-  "products_partnerships_null_reason": {
-   "zh": "已读页面未提商业产品或合作",
-   "en": "The pages read mention no product or partnership"
-  },
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "预印本未经同行评审，也未检出期刊版；成绩均为开发方自报。",
-   "en": "Preprint without peer review and no journal version found; all results are self-reported."
-  },
-  {
-   "zh": "评测用 PCC 与 2-Wasserstein 距离，并非 GEARS 的指标，不能与 GEARS 论文的数字并排。",
-   "en": "It uses PCC and 2-Wasserstein distance rather than the GEARS metrics, so values do not line up with GEARS-paper numbers."
-  },
-  {
-   "zh": "无预训练权重；结果取决于每个数据集上的自行训练与划分。",
-   "en": "No pretrained weights; results depend on per-dataset training and splits."
-  }
- ],
- "caveats": [
-  {
-   "zh": "配对成立，但划分与指标和 GEARS 口径不同，只能在论文内部比较。",
-   "en": "The pairing holds but splits and metrics differ from the GEARS protocol, so comparisons are valid only within the paper."
-  },
-  {
-   "zh": "基因嵌入默认用 GenePT；论文还试过 scGPT 与基因组序列模型的嵌入。",
-   "en": "Gene embeddings default to GenePT; the paper also tried scGPT and genome-sequence-model embeddings."
-  },
-  {
-   "zh": "首发日期取 bioRxiv v1（2024-12-08），不取 DOI 中的 2024-12-04。",
-   "en": "First release uses bioRxiv v1 (2024-12-08), not the 2024-12-04 in the DOI."
-  },
-  {
-   "zh": "最近更新依据 GitHub 提交内容判断，仓库无版本标签与发布说明。",
-   "en": "The latest update is judged from GitHub commit content; the repository has no version tags or release notes."
-  },
-  {
-   "zh": "同行评审状态：检索与 Crossref 均未见期刊版，不能证明不存在。",
-   "en": "Peer-review status: no journal version found by search or Crossref, which does not prove none exists."
-  }
- ],
- "sources": [
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
-   "title": {
-    "zh": "预印本全文（公共存档）",
-    "en": "Preprint full text (public archive)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2024.12.04.626878",
-   "title": {
-    "zh": "bioRxiv 预印本页",
-    "en": "bioRxiv preprint page"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.04.626878",
-   "title": {
-    "zh": "预印本版本记录（API）",
-    "en": "Preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/gefeiwang/scLAMBDA",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2604.27646",
-   "title": {
-    "zh": "VCBench 第三方基准论文",
-    "en": "VCBench third-party benchmark paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "release_milestones.code_release",
-  "release_milestones.weights_release",
-  "open_status.weights (no pretrained weights found)",
-  "journal publication status"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-sclambda/",
-  "en": "/bio/benchmark/models/sclambda/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-modified-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

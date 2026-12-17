@@ -1,414 +1,407 @@
 {
- "id": "model-esmdiff",
- "kind": "model",
- "short_slug": "esmdiff",
- "names": {
-  "display": {
-   "zh": "ESMDiff",
-   "en": "ESMDiff"
+  "id": "model-esmdiff",
+  "kind": "model",
+  "short_slug": "esmdiff",
+  "names": {
+    "display": {
+      "zh": "ESMDiff",
+      "en": "ESMDiff"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文与仓库只用 ESMDiff 这一名称；所属框架名为 Structure Language Models（SLM）",
+      "en": "The paper and repository use only the name ESMDiff; the framework it belongs to is called Structure Language Models (SLM)"
+    },
+    "aliases": [
+      "ESMDiff"
+    ],
+    "ambiguous_aliases": [
+      "SLM"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文与仓库只用 ESMDiff 这一名称；所属框架名为 Structure Language Models（SLM）",
-   "en": "The paper and repository use only the name ESMDiff; the framework it belongs to is called Structure Language Models (SLM)"
+  "family": null,
+  "family_null_reason": {
+    "zh": "SLM 是同一论文的建模框架，ESMDiff 是其中发布权重的离散扩散实现，不拆成家族成员",
+    "en": "SLM is the modelling framework of the same paper and ESMDiff is its weight-releasing discrete-diffusion implementation, so no family members are split out"
   },
-  "aliases": [
-   "ESMDiff"
+  "domain": "structure",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": [
-   "SLM"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "SLM 是同一论文的建模框架，ESMDiff 是其中发布权重的离散扩散实现，不拆成家族成员",
-  "en": "SLM is the modelling framework of the same paper and ESMDiff is its weight-releasing discrete-diffusion implementation, so no family members are split out"
- },
- "domain": "structure",
- "domains_secondary": [
-  "protein"
- ],
- "one_liner": {
-  "zh": "在 ESM3 上做掩码离散扩散微调、由序列生成蛋白多构象的结构语言模型",
-  "en": "Structure language model that fine-tunes ESM3 with masked discrete diffusion to generate protein conformations from sequence"
- },
- "org": {
-  "names": [
-   "Mila - Québec AI Institute",
-   "Université de Montréal",
-   "McGill University",
-   "University of Ottawa",
-   "National Research Council Canada",
-   "HEC Montréal"
+  "one_liner": {
+    "zh": "在 ESM3 上做掩码离散扩散微调、由序列生成蛋白多构象的结构语言模型",
+    "en": "Structure language model that fine-tunes ESM3 with masked discrete diffusion to generate protein conformations from sequence"
+  },
+  "org": {
+    "names": [
+      "Mila - Québec AI Institute",
+      "Université de Montréal",
+      "McGill University",
+      "University of Ottawa",
+      "National Research Council Canada",
+      "HEC Montréal"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CA"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CA"
- ],
- "model_class": {
-  "zh": "离散扩散结构语言模型",
-  "en": "Discrete-diffusion structure language model"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "No separate licence file for the ESMDiff checkpoint. The README says: 'The source code and model of ESMDiff can be freely used for non-commerical purpose. For any components related to ESM3, please refer to the license of Biohub/ESM.' The base ESM3-open weights carry their own terms.",
-  "code_license": "LICENSE file: MIT text with an added clause, 'If this Software uses or incorporates the ESM Model, use of the ESM Model must also comply with the terms and conditions of the Biohub/ESM License' (the referenced Biohub/ESM LICENSE.md is currently MIT); GitHub reports no recognised licence. The README separately says the source code and model are for non-commercial use; for the code, the LICENSE file is the more likely legally operative text.",
-  "license_changed": {
-   "date": "2026-05-27",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "LICENSE 文件更新提交（同日另有 README 编辑）",
-    "en": "Commit updating the LICENSE file (README also edited the same day)"
-   },
-   "event_kind": "documentation-update",
-   "timestamp_utc": "2026-05-27T14:39:28Z",
-   "source_url": "https://github.com/lujiarui/esmdiff/commit/9444710e4e7ae2b238fb0260b2cdfebd0926cb70",
-   "verification": "verified",
-   "note": null
+  "model_class": {
+    "zh": "离散扩散结构语言模型",
+    "en": "Discrete-diffusion structure language model"
   },
-  "note": {
-   "zh": "代码按 LICENSE 为 MIT 加 ESM 条款；README 称代码与模型仅限非商业，检查点无单独许可，记为非商业",
-   "en": "Code follows the LICENSE (MIT plus an ESM clause); the README says code and model are non-commercial only, and the checkpoint has no licence of its own, so weights are non-commercial"
-  }
- },
- "first_release": {
-  "date": "2024-10-24",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv v1",
-   "en": "arXiv v1"
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "No separate licence file for the ESMDiff checkpoint. The README says: 'The source code and model of ESMDiff can be freely used for non-commerical purpose. For any components related to ESM3, please refer to the license of Biohub/ESM.' The base ESM3-open weights carry their own terms.",
+    "code_license": "LICENSE file: MIT text with an added clause, 'If this Software uses or incorporates the ESM Model, use of the ESM Model must also comply with the terms and conditions of the Biohub/ESM License' (the referenced Biohub/ESM LICENSE.md is currently MIT); GitHub reports no recognised licence. The README separately says the source code and model are for non-commercial use; for the code, the LICENSE file is the more likely legally operative text.",
+    "license_changed": {
+      "date": "2026-05-27",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "LICENSE 文件更新提交（同日另有 README 编辑）",
+        "en": "Commit updating the LICENSE file (README also edited the same day)"
+      },
+      "event_kind": "documentation-update",
+      "timestamp_utc": "2026-05-27T14:39:28Z",
+      "source_url": "https://github.com/lujiarui/esmdiff/commit/9444710e4e7ae2b238fb0260b2cdfebd0926cb70",
+      "verification": "verified",
+      "note": null
+    },
+    "note": {
+      "zh": "代码按 LICENSE 为 MIT 加 ESM 条款；README 称代码与模型仅限非商业，检查点无单独许可，记为非商业",
+      "en": "Code follows the LICENSE (MIT plus an ESM clause); the README says code and model are non-commercial only, and the checkpoint has no licence of its own, so weights are non-commercial"
+    }
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": "2024-10-24T03:38:51Z",
-  "source_url": "https://arxiv.org/abs/2410.18403",
-  "verification": "verified",
-  "note": {
-   "zh": "取自 arXiv 接口 v1 提交时间；仓库 2024-10-13 创建不作依据",
-   "en": "From the arXiv API v1 submission time; the repository created on 2024-10-13 is not used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-10-23",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 首次提交（仓库初始化）",
-    "en": "First GitHub commit (repository initialisation)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2024-10-23T05:57:30Z",
-   "source_url": "https://github.com/lujiarui/esmdiff",
-   "verification": "partial",
-   "note": {
-    "zh": "仅为首次提交，公开时点未知，不作首发依据",
-    "en": "A first commit only; the time it became public is unknown, so it is not used as first release"
-   }
+  "first_release": {
+    "date": "2024-10-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv v1",
+      "en": "arXiv v1"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": "2024-10-24T03:38:51Z",
+    "source_url": "https://arxiv.org/abs/2410.18403",
+    "verification": "verified",
+    "note": {
+      "zh": "取自 arXiv 接口 v1 提交时间；仓库 2024-10-13 创建不作依据",
+      "en": "From the arXiv API v1 submission time; the repository created on 2024-10-13 is not used"
+    }
   },
-  "paper_v1": {
-   "date": "2024-10-24",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": "2024-10-24T03:38:51Z",
-   "source_url": "https://arxiv.org/abs/2410.18403",
-   "verification": "verified",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-10-23",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 首次提交（仓库初始化）",
+        "en": "First GitHub commit (repository initialisation)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2024-10-23T05:57:30Z",
+      "source_url": "https://github.com/lujiarui/esmdiff",
+      "verification": "partial",
+      "note": {
+        "zh": "仅为首次提交，公开时点未知，不作首发依据",
+        "en": "A first commit only; the time it became public is unknown, so it is not used as first release"
+      }
+    },
+    "paper_v1": {
+      "date": "2024-10-24",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": "2024-10-24T03:38:51Z",
+      "source_url": "https://arxiv.org/abs/2410.18403",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-03-12",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv v2（页面注明发表于 ICLR 2025）",
-   "en": "arXiv v2 (page states publication at ICLR 2025)"
+  "latest_update": {
+    "date": "2025-03-12",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv v2（页面注明发表于 ICLR 2025）",
+      "en": "arXiv v2 (page states publication at ICLR 2025)"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": "2025-03-12T19:06:38Z",
+    "source_url": "https://arxiv.org/html/2410.18403v2",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "论文终稿修订；此后只有 2026-05 的许可证与 README 编辑，不计更新",
+      "en": "Camera-ready paper revision; the only later edits are the 2026-05 licence and README changes, which do not count"
+    }
   },
-  "event_kind": "paper-revision",
-  "timestamp_utc": "2025-03-12T19:06:38Z",
-  "source_url": "https://arxiv.org/html/2410.18403v2",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "论文终稿修订；此后只有 2026-05 的许可证与 README 编辑，不计更新",
-   "en": "Camera-ready paper revision; the only later edits are the 2026-05 licence and README changes, which do not count"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "最近实质更新是 2025-03 论文修订；之后仅许可证与 README 编辑",
-  "en": "Last substantive update was the 2025-03 paper revision; later edits touch only licence and README"
- },
- "what_it_does": {
-  "zh": "结构语言模型（SLM）框架中发布权重的离散扩散实现：用冻结的结构分词器把结构编成离散词元，对 ESM3-open（1.4B）做掩码扩散微调，再按序列条件采样多个构象。训练集为 2020-05-01 前的 PDB 单体链。",
-  "en": "The weight-releasing discrete-diffusion implementation of the Structure Language Models (SLM) framework: a frozen structure tokenizer turns structures into discrete tokens, ESM3-open (1.4B) is fine-tuned with masked diffusion, and conformations are sampled conditioned on sequence. Training uses PDB monomer chains released by 2020-05-01."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PDB 条目（2020-05-01 前发布，单体、分辨率 ≤5.0 Å、长度 10–1000，共 112.4k 个结构）",
-    "en": "PDB entries released by 2020-05-01: monomers, resolution up to 5.0 Å, length 10 to 1000, 112.4k structures"
-   },
-   "source_url": "https://arxiv.org/html/2410.18403v2"
+  "status": "maintained",
+  "status_note": {
+    "zh": "最近实质更新是 2025-03 论文修订；之后仅许可证与 README 编辑",
+    "en": "Last substantive update was the 2025-03 paper revision; later edits touch only licence and README"
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "微调只用 PDB；基座 ESM3 的预训练数据未在此核实",
-    "en": "Fine-tuning uses PDB only; the pretraining data of the ESM3 base were not checked here"
-   },
-   "source_url": "https://arxiv.org/html/2410.18403v2"
+  "what_it_does": {
+    "zh": "结构语言模型（SLM）框架中发布权重的离散扩散实现：用冻结的结构分词器把结构编成离散词元，对 ESM3-open（1.4B）做掩码扩散微调，再按序列条件采样多个构象。训练集为 2020-05-01 前的 PDB 单体链。",
+    "en": "The weight-releasing discrete-diffusion implementation of the Structure Language Models (SLM) framework: a frozen structure tokenizer turns structures into discrete tokens, ESM3-open (1.4B) is fine-tuned with masked diffusion, and conformations are sampled conditioned on sequence. Training uses PDB monomer chains released by 2020-05-01."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2410.18403v2"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PDB 条目（2020-05-01 前发布，单体、分辨率 ≤5.0 Å、长度 10–1000，共 112.4k 个结构）",
+        "en": "PDB entries released by 2020-05-01: monomers, resolution up to 5.0 Å, length 10 to 1000, 112.4k structures"
+      },
+      "source_url": "https://arxiv.org/html/2410.18403v2"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "微调只用 PDB；基座 ESM3 的预训练数据未在此核实",
+        "en": "Fine-tuning uses PDB only; the pretraining data of the ESM3 base were not checked here"
+      },
+      "source_url": "https://arxiv.org/html/2410.18403v2"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2410.18403v2"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "评测用公开 MD、构象变化对与 PED 无序蛋白集，无自产湿实验",
+        "en": "Evaluation uses public MD, conformation-change pairs and PED disordered-protein sets; no wet lab of their own"
+      },
+      "source_url": "https://arxiv.org/html/2410.18403v2"
+    }
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "评测用公开 MD、构象变化对与 PED 无序蛋白集，无自产湿实验",
-    "en": "Evaluation uses public MD, conformation-change pairs and PED disordered-protein sets; no wet lab of their own"
-   },
-   "source_url": "https://arxiv.org/html/2410.18403v2"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-53-unicorne",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "UNICORNE-BENCH-1, 829 evaluated ensembles, 1,000 samples per ensemble, run by the benchmark organizers with the released checkpoint release_v0.pt (53a); computed from the organizers' per-ensemble results.csv with the official summary method: Recall@0.9 22.7 +/- 27.0 %, full-recovery rate 3.3 % (27 of 829), TM-bar 0.780 +/- 0.118, EMD 0.426 +/- 0.209",
-   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmdiff/results.csv",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。",
-    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public."
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "原论文：BPTI 动力学、构象变化对、PED 无序蛋白",
-    "en": "Original paper: BPTI dynamics, conformation-change pairs, PED disordered proteins"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "评测集含 BPTI 分子动力学、折叠转换与 apo/holo 构象对、114 条 PED 无序蛋白；数值未转引",
-    "en": "Sets include BPTI molecular dynamics, fold-switching and apo/holo pairs and 114 PED disordered proteins; values not quoted"
-   },
-   "source_type": "self"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-53-unicorne",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "UNICORNE-BENCH-1, 829 evaluated ensembles, 1,000 samples per ensemble, run by the benchmark organizers with the released checkpoint release_v0.pt (53a); computed from the organizers' per-ensemble results.csv with the official summary method: Recall@0.9 22.7 +/- 27.0 %, full-recovery rate 3.3 % (27 of 829), TM-bar 0.780 +/- 0.118, EMD 0.426 +/- 0.209",
+      "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmdiff/results.csv",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。",
+        "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public."
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "原论文：BPTI 动力学、构象变化对、PED 无序蛋白",
+        "en": "Original paper: BPTI dynamics, conformation-change pairs, PED disordered proteins"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "评测集含 BPTI 分子动力学、折叠转换与 apo/holo 构象对、114 条 PED 无序蛋白；数值未转引",
+        "en": "Sets include BPTI molecular dynamics, fold-switching and apo/holo pairs and 114 PED disordered proteins; values not quoted"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "原论文：纳米抗体结构补全案例",
+        "en": "Original paper: nanobody structure-inpainting case study"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "以预训练 ESM3 做结构补全的计算案例；无实验验证",
+        "en": "A computational case of structure inpainting with pretrained ESM3; no experimental validation"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：SLM 框架比现有构象生成方法快 20–100 倍，并在其评测集上达到最优表现。",
+    "en": "Developers report: the SLM framework is 20 to 100 times faster than existing conformation generators and reaches state-of-the-art results on its test sets."
   },
-  {
-   "label": {
-    "zh": "原论文：纳米抗体结构补全案例",
-    "en": "Original paper: nanobody structure-inpainting case study"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "以预训练 ESM3 做结构补全的计算案例；无实验验证",
-    "en": "A computational case of structure inpainting with pretrained ESM3; no experimental validation"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：SLM 框架比现有构象生成方法快 20–100 倍，并在其评测集上达到最优表现。",
-  "en": "Developers report: the SLM framework is 20 to 100 times faster than existing conformation generators and reaches state-of-the-art results on its test sets."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "UNICORNE-BENCH-1 由基准作者统一运行：完全恢复率 3.3%（27/829）；同表 BioEmu 6.1%，最高 8.2%。",
-  "en": "In UNICORNE-BENCH-1, run by the benchmark authors: full-recovery rate 3.3% (27 of 829); on the same table BioEmu has 6.1% and the highest is 8.2%."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "学术团队：作者来自 Mila（魁北克人工智能研究所）、蒙特利尔大学、麦吉尔大学、渥太华大学、加拿大国家研究委员会与蒙特利尔高等商学院（HEC Montréal）。",
-   "en": "An academic team with authors at Mila - Québec AI Institute, Université de Montréal, McGill University, the University of Ottawa, the National Research Council Canada and HEC Montréal."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "UNICORNE-BENCH-1 由基准作者统一运行：完全恢复率 3.3%（27/829）；同表 BioEmu 6.1%，最高 8.2%。",
+    "en": "In UNICORNE-BENCH-1, run by the benchmark authors: full-recovery rate 3.3% (27 of 829); on the same table BioEmu has 6.1% and the highest is 8.2%."
   },
-  "funding": {
-   "zh": "论文致谢：NSERC 发现基金、CIFAR AI 讲席计划、微软研究院–Mila 合作基金、腾讯 AI Lab 犀牛鸟基金、NRC 合作研发项目与 IVADO 基金；算力来自 Mila、加拿大数字研究联盟与 NRC。",
-   "en": "The paper acknowledges an NSERC Discovery Grant, the CIFAR AI Chair programme, Microsoft Research-Mila collaboration grants, the Tencent AI Lab Rhino-Bird fund, an NRC collaborative project and an IVADO grant; compute came from Mila, the Digital Research Alliance of Canada and NRC."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "学术团队：作者来自 Mila（魁北克人工智能研究所）、蒙特利尔大学、麦吉尔大学、渥太华大学、加拿大国家研究委员会与蒙特利尔高等商学院（HEC Montréal）。",
+      "en": "An academic team with authors at Mila - Québec AI Institute, Université de Montréal, McGill University, the University of Ottawa, the National Research Council Canada and HEC Montréal."
+    },
+    "funding": {
+      "zh": "论文致谢：NSERC 发现基金、CIFAR AI 讲席计划、微软研究院–Mila 合作基金、腾讯 AI Lab 犀牛鸟基金、NRC 合作研发项目与 IVADO 基金；算力来自 Mila、加拿大数字研究联盟与 NRC。",
+      "en": "The paper acknowledges an NSERC Discovery Grant, the CIFAR AI Chair programme, Microsoft Research-Mila collaboration grants, the Tencent AI Lab Rhino-Bird fund, an NRC collaborative project and an IVADO grant; compute came from Mila, the Digital Research Alliance of Canada and NRC."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "仓库提供训练与推理代码及 ESMDiff 检查点（经 Google Drive 分发）；基座 ESM3-open 现托管于 Hugging Face 的 biohub 账号。",
+      "en": "The repository offers training and inference code and the ESMDiff checkpoint (shared via Google Drive); the ESM3-open base is now hosted under the biohub account on Hugging Face."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-esm3"
+    ]
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "仓库提供训练与推理代码及 ESMDiff 检查点（经 Google Drive 分发）；基座 ESM3-open 现托管于 Hugging Face 的 biohub 账号。",
-   "en": "The repository offers training and inference code and the ESMDiff checkpoint (shared via Google Drive); the ESM3-open base is now hosted under the biohub account on Hugging Face."
+  "reading_notes": [
+    {
+      "zh": "榜上数值由基准作者运行得到，不是开发方自报；3.3% 等数值按官方汇总口径计算，README 与榜站未直接印出。",
+      "en": "Board values come from runs by the benchmark authors, not developer self-reports; the 3.3% and similar figures are computed with the official summary method and are not printed in the README or on the leaderboard page."
+    },
+    {
+      "zh": "官方运行脚本指向仓库发布的 release_v0.pt，每条序列采样 1000 个结构，不读 MSA。",
+      "en": "The organizers' runner points to the released release_v0.pt, samples 1000 structures per sequence and reads no MSA."
+    },
+    {
+      "zh": "训练集含 2020-05-01 前的 PDB 条目，基准真值也取自 PDB；公开材料未说明二者是否隔离。",
+      "en": "Training includes PDB entries up to 2020-05-01 and the benchmark truths also come from the PDB; public material does not say whether the two were separated."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "许可写法不一致：LICENSE 为 MIT 加 ESM 模型条款（所引 Biohub/ESM 许可现为 MIT，GitHub 记为未识别），README 称代码与模型仅限非商业；代码以 LICENSE 文件为准，检查点无单独许可文件，按 README 记为非商业。",
+      "en": "Licence texts disagree: the LICENSE is MIT plus an ESM-model clause (the referenced Biohub/ESM licence is currently MIT; GitHub shows no recognised licence) while the README says code and model are non-commercial only; the code follows the LICENSE file, and the checkpoint, which has no licence file of its own, is recorded as non-commercial per the README."
+    },
+    {
+      "zh": "榜上数值按官方汇总口径计算，README 与榜站页面未直接印出；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。",
+      "en": "Board values are computed with the official summary method and are not printed in the README or on the leaderboard page; the same method reproduces the printed BioEmu and AFsample3 rows exactly."
+    },
+    {
+      "zh": "检查点托管在 Google Drive，体积与是否需申请未经核实。",
+      "en": "The checkpoint sits on Google Drive; its size and any access conditions are unverified."
+    },
+    {
+      "zh": "20–100 倍加速见论文摘要原文；所称最优表现未对照论文表格核对。",
+      "en": "The 20 to 100 times speed-up is stated in the paper's abstract; the state-of-the-art claim was not checked against the paper's tables."
+    },
+    {
+      "zh": "首发取 arXiv v1；仓库 2024-10-13 创建、10-23 首次提交，不作首发依据。",
+      "en": "First release uses arXiv v1; the repository created 2024-10-13 with a first commit on 10-23 is not used."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2410.18403",
+      "title": {
+        "zh": "ESMDiff 论文摘要页（arXiv，v1 与 v2 日期）",
+        "en": "ESMDiff paper abstract page (arXiv, v1 and v2 dates)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2410.18403v2",
+      "title": {
+        "zh": "ESMDiff 论文全文（arXiv v2：单位、训练数据、致谢）",
+        "en": "ESMDiff paper full text (arXiv v2: affiliations, training data, acknowledgements)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/lujiarui/esmdiff",
+      "title": {
+        "zh": "官方仓库（README、LICENSE、提交记录）",
+        "en": "Official repository (README, LICENSE, commit history)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/lujiarui/esmdiff/commit/9444710e4e7ae2b238fb0260b2cdfebd0926cb70",
+      "title": {
+        "zh": "LICENSE 更新提交（2026-05-27）",
+        "en": "LICENSE update commit (2026-05-27)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+      "title": {
+        "zh": "UNICORNE-BENCH 官方仓库（README、运行脚本与配置）",
+        "en": "UNICORNE-BENCH official repository (README, runner and config)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmdiff/results.csv",
+      "title": {
+        "zh": "UNICORNE-BENCH-1 中 ESMDiff 的逐系综结果",
+        "en": "Per-ensemble results for ESMDiff in UNICORNE-BENCH-1"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://unicornedb.org",
+      "title": {
+        "zh": "UNICORNE 官网（列出被评的七个工具）",
+        "en": "UNICORNE website (lists the seven evaluated tools)"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Biohub/esm/main/LICENSE.md",
+      "title": {
+        "zh": "ESM 官方仓库许可文本（基座许可）",
+        "en": "ESM official repository licence text (base-model licence)"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "benchmarks_reported.0.note",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "权重开放程度由 unclear 改为非商业（依据 README 原文），代码许可按 LICENSE 文件写并并列两处原文；UNICORNE 成绩说明改为官方汇总口径。",
+        "en": "Weights openness changes from unclear to non-commercial based on the README text, the code licence follows the LICENSE file with both texts quoted, and the UNICORNE result is described with the official summary method."
+      },
+      "source_url": "https://raw.githubusercontent.com/lujiarui/esmdiff/main/LICENSE",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "open_status.weights_license (no licence file for the checkpoint; recorded from the README's non-commercial statement; Google Drive page not opened)",
+    "release_milestones.weights_release (checkpoint date not found)",
+    "benchmarks_reported[0] (computed from the official results file with the official summary method; not printed in the README or on the leaderboard page)",
+    "claimed_advantage (state-of-the-art claim not checked against the paper's tables)",
+    "other_evaluations (dataset list read from a page-level summary; values not quoted)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/esmdiff/"
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-esm3"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "榜上数值由基准作者运行得到，不是开发方自报；3.3% 等数值按官方汇总口径计算，README 与榜站未直接印出。",
-   "en": "Board values come from runs by the benchmark authors, not developer self-reports; the 3.3% and similar figures are computed with the official summary method and are not printed in the README or on the leaderboard page."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "官方运行脚本指向仓库发布的 release_v0.pt，每条序列采样 1000 个结构，不读 MSA。",
-   "en": "The organizers' runner points to the released release_v0.pt, samples 1000 structures per sequence and reads no MSA."
-  },
-  {
-   "zh": "训练集含 2020-05-01 前的 PDB 条目，基准真值也取自 PDB；公开材料未说明二者是否隔离。",
-   "en": "Training includes PDB entries up to 2020-05-01 and the benchmark truths also come from the PDB; public material does not say whether the two were separated."
-  }
- ],
- "caveats": [
-  {
-   "zh": "许可写法不一致：LICENSE 为 MIT 加 ESM 模型条款（所引 Biohub/ESM 许可现为 MIT，GitHub 记为未识别），README 称代码与模型仅限非商业；代码以 LICENSE 文件为准，检查点无单独许可文件，按 README 记为非商业。",
-   "en": "Licence texts disagree: the LICENSE is MIT plus an ESM-model clause (the referenced Biohub/ESM licence is currently MIT; GitHub shows no recognised licence) while the README says code and model are non-commercial only; the code follows the LICENSE file, and the checkpoint, which has no licence file of its own, is recorded as non-commercial per the README."
-  },
-  {
-   "zh": "榜上数值按官方汇总口径计算，README 与榜站页面未直接印出；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。",
-   "en": "Board values are computed with the official summary method and are not printed in the README or on the leaderboard page; the same method reproduces the printed BioEmu and AFsample3 rows exactly."
-  },
-  {
-   "zh": "检查点托管在 Google Drive，体积与是否需申请未经核实。",
-   "en": "The checkpoint sits on Google Drive; its size and any access conditions are unverified."
-  },
-  {
-   "zh": "20–100 倍加速见论文摘要原文；所称最优表现未对照论文表格核对。",
-   "en": "The 20 to 100 times speed-up is stated in the paper's abstract; the state-of-the-art claim was not checked against the paper's tables."
-  },
-  {
-   "zh": "首发取 arXiv v1；仓库 2024-10-13 创建、10-23 首次提交，不作首发依据。",
-   "en": "First release uses arXiv v1; the repository created 2024-10-13 with a first commit on 10-23 is not used."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2410.18403",
-   "title": {
-    "zh": "ESMDiff 论文摘要页（arXiv，v1 与 v2 日期）",
-    "en": "ESMDiff paper abstract page (arXiv, v1 and v2 dates)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2410.18403v2",
-   "title": {
-    "zh": "ESMDiff 论文全文（arXiv v2：单位、训练数据、致谢）",
-    "en": "ESMDiff paper full text (arXiv v2: affiliations, training data, acknowledgements)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/lujiarui/esmdiff",
-   "title": {
-    "zh": "官方仓库（README、LICENSE、提交记录）",
-    "en": "Official repository (README, LICENSE, commit history)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/lujiarui/esmdiff/commit/9444710e4e7ae2b238fb0260b2cdfebd0926cb70",
-   "title": {
-    "zh": "LICENSE 更新提交（2026-05-27）",
-    "en": "LICENSE update commit (2026-05-27)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-   "title": {
-    "zh": "UNICORNE-BENCH 官方仓库（README、运行脚本与配置）",
-    "en": "UNICORNE-BENCH official repository (README, runner and config)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmdiff/results.csv",
-   "title": {
-    "zh": "UNICORNE-BENCH-1 中 ESMDiff 的逐系综结果",
-    "en": "Per-ensemble results for ESMDiff in UNICORNE-BENCH-1"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://unicornedb.org",
-   "title": {
-    "zh": "UNICORNE 官网（列出被评的七个工具）",
-    "en": "UNICORNE website (lists the seven evaluated tools)"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://raw.githubusercontent.com/Biohub/esm/main/LICENSE.md",
-   "title": {
-    "zh": "ESM 官方仓库许可文本（基座许可）",
-    "en": "ESM official repository licence text (base-model licence)"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "benchmarks_reported.0.note",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "权重开放程度由 unclear 改为非商业（依据 README 原文），代码许可按 LICENSE 文件写并并列两处原文；UNICORNE 成绩说明改为官方汇总口径。",
-    "en": "Weights openness changes from unclear to non-commercial based on the README text, the code licence follows the LICENSE file with both texts quoted, and the UNICORNE result is described with the official summary method."
-   },
-   "source_url": "https://raw.githubusercontent.com/lujiarui/esmdiff/main/LICENSE",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "open_status.weights_license (no licence file for the checkpoint; recorded from the README's non-commercial statement; Google Drive page not opened)",
-  "release_milestones.weights_release (checkpoint date not found)",
-  "benchmarks_reported[0] (computed from the official results file with the official summary method; not printed in the README or on the leaderboard page)",
-  "claimed_advantage (state-of-the-art claim not checked against the paper's tables)",
-  "other_evaluations (dataset list read from a page-level summary; values not quoted)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-esmdiff/",
-  "en": "/bio/benchmark/models/esmdiff/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

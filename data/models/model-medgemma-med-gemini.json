@@ -1,405 +1,401 @@
 {
- "id": "model-medgemma-med-gemini",
- "kind": "model",
- "short_slug": "medgemma-med-gemini",
- "names": {
-  "display": {
-   "zh": "MedGemma / Med-Gemini",
-   "en": "MedGemma / Med-Gemini"
+  "id": "model-medgemma-med-gemini",
+  "kind": "model",
+  "short_slug": "medgemma-med-gemini",
+  "names": {
+    "display": {
+      "zh": "MedGemma / Med-Gemini",
+      "en": "MedGemma / Med-Gemini"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "无单独全称",
+      "en": "No separate expanded name"
+    },
+    "aliases": [
+      "MedGemma",
+      "Med-Gemini",
+      "MedGemma 1.5"
+    ],
+    "ambiguous_aliases": [
+      "Gemma"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "无单独全称",
-   "en": "No separate expanded name"
-  },
-  "aliases": [
-   "MedGemma",
-   "Med-Gemini",
-   "MedGemma 1.5"
-  ],
-  "ambiguous_aliases": [
-   "Gemma"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "Med-Gemini",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2024-04-29",
-     "precision": "day",
-     "event_kind": "preprint-posted",
-     "basis": {
-      "zh": "arXiv 2404.18416 v1（无公开权重）",
-      "en": "arXiv 2404.18416 v1 (no public weights)"
-     },
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2404.18416",
-     "verification": "partial",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "Med-Gemini",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2024-04-29",
+          "precision": "day",
+          "event_kind": "preprint-posted",
+          "basis": {
+            "zh": "arXiv 2404.18416 v1（无公开权重）",
+            "en": "arXiv 2404.18416 v1 (no public weights)"
+          },
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2404.18416",
+          "verification": "partial",
+          "note": null
+        }
+      },
+      {
+        "name": "MedGemma 4B / 27B",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-07",
+          "precision": "month",
+          "event_kind": "preprint-posted",
+          "basis": {
+            "zh": "技术报告 arXiv 2507.05201；HF 仓库创建日不作首发",
+            "en": "Technical report arXiv 2507.05201; HF repo creation date not used"
+          },
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2507.05201",
+          "verification": "partial",
+          "note": null
+        }
+      },
+      {
+        "name": "MedGemma 1.5 4B",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-01-13",
+          "precision": "day",
+          "event_kind": "new-weights",
+          "basis": {
+            "zh": "官方博客与权重发布",
+            "en": "Official blog and weights release"
+          },
+          "timestamp_utc": null,
+          "source_url": "https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "包括闭源 Med-Gemini（基于 Gemini）与开放权重 MedGemma 各版本（基于 Gemma 3）；两者首发与开放程度不同，分开看",
+      "en": "Covers closed Med-Gemini (Gemini-based) and open-weight MedGemma versions (Gemma 3-based); dates and openness differ"
     }
-   },
-   {
-    "name": "MedGemma 4B / 27B",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-07",
-     "precision": "month",
-     "event_kind": "preprint-posted",
-     "basis": {
-      "zh": "技术报告 arXiv 2507.05201；HF 仓库创建日不作首发",
-      "en": "Technical report arXiv 2507.05201; HF repo creation date not used"
-     },
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2507.05201",
-     "verification": "partial",
-     "note": null
-    }
-   },
-   {
-    "name": "MedGemma 1.5 4B",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-01-13",
-     "precision": "day",
-     "event_kind": "new-weights",
-     "basis": {
-      "zh": "官方博客与权重发布",
-      "en": "Official blog and weights release"
-     },
-     "timestamp_utc": null,
-     "source_url": "https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/",
-     "verification": "verified",
-     "note": null
-    }
-   }
+  },
+  "family_null_reason": null,
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "Google 医学语言模型家族：闭源 Med-Gemini 与开放权重 MedGemma",
+    "en": "Google medical language-model family: closed Med-Gemini and open-weight MedGemma"
+  },
+  "org": {
+    "names": [
+      "Google Research",
+      "Google DeepMind"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "boundary": {
-   "zh": "包括闭源 Med-Gemini（基于 Gemini）与开放权重 MedGemma 各版本（基于 Gemma 3）；两者首发与开放程度不同，分开看",
-   "en": "Covers closed Med-Gemini (Gemini-based) and open-weight MedGemma versions (Gemma 3-based); dates and openness differ"
-  }
- },
- "family_null_reason": null,
- "domain": "text-agents",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "Google 医学语言模型家族：闭源 Med-Gemini 与开放权重 MedGemma",
-  "en": "Google medical language-model family: closed Med-Gemini and open-weight MedGemma"
- },
- "org": {
-  "names": [
-   "Google Research",
-   "Google DeepMind"
+  "model_class": {
+    "zh": "医学多模态语言模型",
+    "en": "Medical multimodal LLM"
+  },
+  "open_status": {
+    "code": "partial",
+    "weights": "open",
+    "weights_license": "Health AI Developer Foundations terms (not Apache-2.0)",
+    "code_license": "Apache-2.0 (repository notebooks and example code only)",
+    "license_changed": null,
+    "note": {
+      "zh": "示例代码 Apache-2.0；权重按 Google 健康 AI 条款，点同意即得；Med-Gemini 闭源",
+      "en": "Example and notebook code is Apache-2.0; weights fall under Google's health AI terms with click-through access on the model hub; Med-Gemini is closed"
+    }
+  },
+  "first_release": {
+    "date": "2024-04-29",
+    "precision": "day",
+    "event_kind": "preprint-posted",
+    "basis": {
+      "zh": "家族最早成员 Med-Gemini 的 arXiv v1",
+      "en": "arXiv v1 of the earliest member, Med-Gemini"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2404.18416",
+    "verification": "partial",
+    "note": {
+      "zh": "此日属 Med-Gemini（无公开权重），而最近更新属 MedGemma，按成员分别看",
+      "en": "This date is Med-Gemini (no public weights) while the latest update is MedGemma; read per member"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-04-29",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "Med-Gemini arXiv v1",
+        "en": "Med-Gemini arXiv v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2404.18416",
+      "verification": "partial",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2026-10-06",
+      "precision": "day",
+      "event_kind": "journal-publication",
+      "basis": {
+        "zh": "MedGemma 发表于 Nature Medicine",
+        "en": "MedGemma published in Nature Medicine"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.1038/s41591-026-04626-w",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": {
+      "date": "2026-01-13",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "MedGemma 1.5 4B 权重",
+        "en": "MedGemma 1.5 4B weights"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/google/medgemma-1.5-4b-it",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-12-03",
+    "precision": "day",
+    "event_kind": "successor-model",
+    "basis": {
+      "zh": "Google Research 博客发布 MedGemma 2",
+      "en": "Google Research blog announcing MedGemma 2"
+    },
+    "description": {
+      "zh": "发布基于 Gemma 4 的 MedGemma 2，加入原生医疗工具调用与 grounding；此前 2026-10-06 MedGemma 论文发表于 Nature Medicine，2026-01-13 发布 MedGemma 1.5 4B",
+      "en": "MedGemma 2, built on Gemma 4, adds native medical tool calling and grounding; earlier, the MedGemma paper appeared in Nature Medicine on 2026-10-06 and MedGemma 1.5 4B came out on 2026-01-13"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "verification": "verified",
+    "note": null
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有新权重与期刊发表",
+    "en": "New weights and journal publication within 12 months"
+  },
+  "what_it_does": {
+    "zh": "Google 的医学语言模型：MedGemma（4B 多模态、27B 文本）基于 Gemma 3 并开放权重，较早的 Med-Gemini 基于 Gemini 且闭源。本站主要把它们作为生物医学问答的对照。",
+    "en": "Google medical language models: MedGemma (4B multimodal, 27B text) is built on Gemma 3 with open weights; the earlier Med-Gemini is built on Gemini and closed. This site uses them mainly as biomedical QA comparators."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "公开医学文本与图像，含 MedQA、MedMCQA、PubMedQA 训练划分",
+        "en": "Public medical text and images, including MedQA, MedMCQA and PubMedQA training splits"
+      },
+      "source_url": null
+    },
+    "b_private_licensed": {
+      "value": "yes",
+      "detail": {
+        "zh": "更大规模内部非公开数据，如约 3250 万病理图块-文本对；外部授权未说明",
+        "en": "Larger internal non-public data, e.g. ~32.5M pathology patch-text pairs; licensing not stated"
+      },
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-14-pubmedqa",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": null,
+      "source_url": "https://arxiv.org/html/2507.05201",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "开发方按官方口径自报（MedGemma 各版本）；Med-Gemini 未报",
+        "en": "Developer-reported on the official protocol (MedGemma versions); Med-Gemini not reported"
+      }
+    },
+    {
+      "benchmark_id": "bench-23-bioasq",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "counted": false,
+      "eval_set": null,
+      "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "confidence": "high",
+      "verification": "unverified",
+      "note": {
+        "zh": "BioASQ 综述只排系统，未报 MedGemma 单模型结果；站上矩阵\"三\"无依据",
+        "en": "The BioASQ overview ranks systems, with no single-model MedGemma result; the site matrix entry is unsupported"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "医学多模态语言模型",
-  "en": "Medical multimodal LLM"
- },
- "open_status": {
-  "code": "partial",
-  "weights": "open",
-  "weights_license": "Health AI Developer Foundations terms (not Apache-2.0)",
-  "code_license": "Apache-2.0 (repository notebooks and example code only)",
-  "license_changed": null,
-  "note": {
-   "zh": "示例代码 Apache-2.0；权重按 Google 健康 AI 条款，点同意即得；Med-Gemini 闭源",
-   "en": "Example and notebook code is Apache-2.0; weights fall under Google's health AI terms with click-through access on the model hub; Med-Gemini is closed"
-  }
- },
- "first_release": {
-  "date": "2024-04-29",
-  "precision": "day",
-  "event_kind": "preprint-posted",
-  "basis": {
-   "zh": "家族最早成员 Med-Gemini 的 arXiv v1",
-   "en": "arXiv v1 of the earliest member, Med-Gemini"
+  "other_evaluations": [],
+  "claimed_advantage": null,
+  "claimed_advantage_null_reason": {
+    "zh": "来源未给出开发方优势表述",
+    "en": "Source states no developer claim"
   },
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2404.18416",
-  "verification": "partial",
-  "note": {
-   "zh": "此日属 Med-Gemini（无公开权重），而最近更新属 MedGemma，按成员分别看",
-   "en": "This date is Med-Gemini (no public weights) while the latest update is MedGemma; read per member"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-04-29",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "Med-Gemini arXiv v1",
-    "en": "Med-Gemini arXiv v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2404.18416",
-   "verification": "partial",
-   "note": null
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出独立证据",
+    "en": "No independent evidence found"
   },
-  "journal_online": {
-   "date": "2026-10-06",
-   "precision": "day",
-   "event_kind": "journal-publication",
-   "basis": {
-    "zh": "MedGemma 发表于 Nature Medicine",
-    "en": "MedGemma published in Nature Medicine"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.1038/s41591-026-04626-w",
-   "verification": "verified",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "Google DeepMind 由 DeepMind 与 Google Brain 于 2023-04 合并而成；Google Research 是另一研究部门，二者同属 Google（Alphabet）；MedGemma 属 Google Research 主导的 Health AI Developer Foundations（HAI-DEF）项目。",
+      "en": "Google DeepMind was formed in April 2023 by merging DeepMind and Google Brain; Google Research is a separate research division, and both belong to Google (Alphabet). MedGemma belongs to the Health AI Developer Foundations (HAI-DEF) program led by Google Research."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "Alphabet 内部研究部门，无独立融资",
+      "en": "Internal Alphabet research units with no separate funding"
+    },
+    "products_partnerships": {
+      "zh": "MedGemma 经 HAI-DEF 项目以开放权重提供；Google Research 于 2026-01-13 发布 MedGemma 1.5 4B 与医疗语音转文字模型 MedASR，并于 2026-12-03 发布基于 Gemma 4 的 MedGemma 2。",
+      "en": "MedGemma is released with open weights through the HAI-DEF program; Google Research released MedGemma 1.5 4B and the medical speech-to-text model MedASR on 2026-01-13, and MedGemma 2, built on Gemma 4, on 2026-12-03."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-txgemma",
+      "model-c2s-scale",
+      "model-frontier-llms"
+    ]
   },
-  "code_release": null,
-  "weights_release": {
-   "date": "2026-01-13",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "MedGemma 1.5 4B 权重",
-    "en": "MedGemma 1.5 4B weights"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/google/medgemma-1.5-4b-it",
-   "verification": "verified",
-   "note": null
+  "reading_notes": [
+    {
+      "zh": "首发日与最近更新分属不同成员，不能当作同一个模型的时间线",
+      "en": "First release and latest update belong to different members; not one model's timeline"
+    },
+    {
+      "zh": "BioASQ 配对未证实，只有 PubMedQA 计入",
+      "en": "The BioASQ pairing is unconfirmed; only PubMedQA counts"
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "家族条目：Med-Gemini 闭源无权重，MedGemma 开放权重",
+      "en": "Family entry: Med-Gemini is closed with no weights; MedGemma has open weights"
+    },
+    {
+      "zh": "MedGemma 训练含 PubMedQA 训练划分，评测数字需结合这一点读",
+      "en": "MedGemma training includes PubMedQA training splits; read its numbers with that in mind"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41591-026-04626-w",
+      "title": {
+        "zh": "Crossref 记录 10.1038/s41591-026-04626-w",
+        "en": "Crossref record 10.1038/s41591-026-04626-w"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.05201",
+      "title": {
+        "zh": "arXiv 预印本 2507.05201",
+        "en": "arXiv preprint 2507.05201"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/google/medgemma-1.5-4b-it",
+      "title": {
+        "zh": "Hugging Face 页面 google/medgemma-1.5-4b-it",
+        "en": "Hugging Face page google/medgemma-1.5-4b-it"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/",
+      "title": {
+        "zh": "官方页面 research.google",
+        "en": "Official page research.google"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.18416",
+      "title": {
+        "zh": "arXiv 预印本 2404.18416",
+        "en": "arXiv preprint 2404.18416"
+      },
+      "kind": "preprint",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "date_found": "2026-12-09"
+    },
+    {
+      "field": "open_status.code_license",
+      "was": {
+        "zh": "代码许可未记，备注只说权重按 Google 条款、非 Apache-2.0",
+        "en": "No code licence was recorded, and the note said only that the weights follow Google's terms rather than Apache-2.0"
+      },
+      "now": {
+        "zh": "仓库内示例与笔记本代码为 Apache-2.0；包括 MedGemma 2 在内的权重在模型库点同意即得（自动放行）",
+        "en": "The repository's example and notebook code is Apache-2.0; the weights, MedGemma 2 included, are available after a click-through acceptance on the model hub"
+      },
+      "source_url": "https://github.com/google-health/medgemma",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "benchmarks_reported[1]"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/medgemma-med-gemini/"
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-12-03",
-  "precision": "day",
-  "event_kind": "successor-model",
-  "basis": {
-   "zh": "Google Research 博客发布 MedGemma 2",
-   "en": "Google Research blog announcing MedGemma 2"
-  },
-  "description": {
-   "zh": "发布基于 Gemma 4 的 MedGemma 2，加入原生医疗工具调用与 grounding；此前 2026-10-06 MedGemma 论文发表于 Nature Medicine，2026-01-13 发布 MedGemma 1.5 4B",
-   "en": "MedGemma 2, built on Gemma 4, adds native medical tool calling and grounding; earlier, the MedGemma paper appeared in Nature Medicine on 2026-10-06 and MedGemma 1.5 4B came out on 2026-01-13"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-  "verification": "verified",
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有新权重与期刊发表",
-  "en": "New weights and journal publication within 12 months"
- },
- "what_it_does": {
-  "zh": "Google 的医学语言模型：MedGemma（4B 多模态、27B 文本）基于 Gemma 3 并开放权重，较早的 Med-Gemini 基于 Gemini 且闭源。本站主要把它们作为生物医学问答的对照。",
-  "en": "Google medical language models: MedGemma (4B multimodal, 27B text) is built on Gemma 3 with open weights; the earlier Med-Gemini is built on Gemini and closed. This site uses them mainly as biomedical QA comparators."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "公开医学文本与图像，含 MedQA、MedMCQA、PubMedQA 训练划分",
-    "en": "Public medical text and images, including MedQA, MedMCQA and PubMedQA training splits"
-   },
-   "source_url": null
-  },
-  "b_private_licensed": {
-   "value": "yes",
-   "detail": {
-    "zh": "更大规模内部非公开数据，如约 3250 万病理图块-文本对；外部授权未说明",
-    "en": "Larger internal non-public data, e.g. ~32.5M pathology patch-text pairs; licensing not stated"
-   },
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-14-pubmedqa",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": null,
-   "source_url": "https://arxiv.org/html/2507.05201",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "开发方按官方口径自报（MedGemma 各版本）；Med-Gemini 未报",
-    "en": "Developer-reported on the official protocol (MedGemma versions); Med-Gemini not reported"
-   }
-  },
-  {
-   "benchmark_id": "bench-23-bioasq",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "counted": false,
-   "eval_set": null,
-   "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "confidence": "high",
-   "verification": "unverified",
-   "note": {
-    "zh": "BioASQ 综述只排系统，未报 MedGemma 单模型结果；站上矩阵\"三\"无依据",
-    "en": "The BioASQ overview ranks systems, with no single-model MedGemma result; the site matrix entry is unsupported"
-   }
-  }
- ],
- "other_evaluations": [],
- "claimed_advantage": null,
- "claimed_advantage_null_reason": {
-  "zh": "来源未给出开发方优势表述",
-  "en": "Source states no developer claim"
- },
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出独立证据",
-  "en": "No independent evidence found"
- },
- "background": {
-  "org_profile": {
-   "zh": "Google DeepMind 由 DeepMind 与 Google Brain 于 2023-04 合并而成；Google Research 是另一研究部门，二者同属 Google（Alphabet）；MedGemma 属 Google Research 主导的 Health AI Developer Foundations（HAI-DEF）项目。",
-   "en": "Google DeepMind was formed in April 2023 by merging DeepMind and Google Brain; Google Research is a separate research division, and both belong to Google (Alphabet). MedGemma belongs to the Health AI Developer Foundations (HAI-DEF) program led by Google Research."
-  },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "Alphabet 内部研究部门，无独立融资",
-   "en": "Internal Alphabet research units with no separate funding"
-  },
-  "products_partnerships": {
-   "zh": "MedGemma 经 HAI-DEF 项目以开放权重提供；Google Research 于 2026-01-13 发布 MedGemma 1.5 4B 与医疗语音转文字模型 MedASR，并于 2026-12-03 发布基于 Gemma 4 的 MedGemma 2。",
-   "en": "MedGemma is released with open weights through the HAI-DEF program; Google Research released MedGemma 1.5 4B and the medical speech-to-text model MedASR on 2026-01-13, and MedGemma 2, built on Gemma 4, on 2026-12-03."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-txgemma",
-   "model-c2s-scale",
-   "model-frontier-llms"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "首发日与最近更新分属不同成员，不能当作同一个模型的时间线",
-   "en": "First release and latest update belong to different members; not one model's timeline"
-  },
-  {
-   "zh": "BioASQ 配对未证实，只有 PubMedQA 计入",
-   "en": "The BioASQ pairing is unconfirmed; only PubMedQA counts"
-  }
- ],
- "caveats": [
-  {
-   "zh": "家族条目：Med-Gemini 闭源无权重，MedGemma 开放权重",
-   "en": "Family entry: Med-Gemini is closed with no weights; MedGemma has open weights"
-  },
-  {
-   "zh": "MedGemma 训练含 PubMedQA 训练划分，评测数字需结合这一点读",
-   "en": "MedGemma training includes PubMedQA training splits; read its numbers with that in mind"
-  }
- ],
- "sources": [
-  {
-   "url": "https://api.crossref.org/works/10.1038/s41591-026-04626-w",
-   "title": {
-    "zh": "Crossref 记录 10.1038/s41591-026-04626-w",
-    "en": "Crossref record 10.1038/s41591-026-04626-w"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2507.05201",
-   "title": {
-    "zh": "arXiv 预印本 2507.05201",
-    "en": "arXiv preprint 2507.05201"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/google/medgemma-1.5-4b-it",
-   "title": {
-    "zh": "Hugging Face 页面 google/medgemma-1.5-4b-it",
-    "en": "Hugging Face page google/medgemma-1.5-4b-it"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/",
-   "title": {
-    "zh": "官方页面 research.google",
-    "en": "Official page research.google"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2404.18416",
-   "title": {
-    "zh": "arXiv 预印本 2404.18416",
-    "en": "arXiv preprint 2404.18416"
-   },
-   "kind": "preprint",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-   "date_found": "2026-12-09"
-  },
-  {
-   "field": "open_status.code_license",
-   "was": {
-    "zh": "代码许可未记，备注只说权重按 Google 条款、非 Apache-2.0",
-    "en": "No code licence was recorded, and the note said only that the weights follow Google's terms rather than Apache-2.0"
-   },
-   "now": {
-    "zh": "仓库内示例与笔记本代码为 Apache-2.0；包括 MedGemma 2 在内的权重在模型库点同意即得（自动放行）",
-    "en": "The repository's example and notebook code is Apache-2.0; the weights, MedGemma 2 included, are available after a click-through acceptance on the model hub"
-   },
-   "source_url": "https://github.com/google-health/medgemma",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "benchmarks_reported[1]"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-medgemma-med-gemini/",
-  "en": "/bio/benchmark/models/medgemma-med-gemini/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

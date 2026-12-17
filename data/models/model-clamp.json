@@ -1,401 +1,394 @@
 {
- "id": "model-clamp",
- "kind": "model",
- "short_slug": "clamp",
- "names": {
-  "display": {
-   "zh": "CLAMP",
-   "en": "CLAMP"
+  "id": "model-clamp",
+  "kind": "model",
+  "short_slug": "clamp",
+  "names": {
+    "display": {
+      "zh": "CLAMP",
+      "en": "CLAMP"
+    },
+    "full": {
+      "zh": "对比式语言-分析-分子预训练（Contrastive Language-Assay Molecule Pre-Training）",
+      "en": "Contrastive Language-Assay Molecule Pre-Training"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "CLAMP",
+      "ml-jku/clamp"
+    ],
+    "ambiguous_aliases": [
+      "CLAMP (clinical NLP toolkit)",
+      "CLaMP (language-music pretraining)"
+    ]
   },
-  "full": {
-   "zh": "对比式语言-分析-分子预训练（Contrastive Language-Assay Molecule Pre-Training）",
-   "en": "Contrastive Language-Assay Molecule Pre-Training"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只有一个预训练版本（README 称目前仅此一版），同仓库的 FH 是对照基线，不是 CLAMP 的变体",
+    "en": "Only one pretrained version exists (the README says so); the FH model in the same repository is a baseline, not a CLAMP variant"
   },
-  "full_null_reason": null,
-  "aliases": [
-   "CLAMP",
-   "ml-jku/clamp"
+  "domain": "small-molecule",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "用对比学习对齐分子与生物测定文字描述，可零样本预测活性的模型",
+    "en": "Contrastive model that aligns molecules with bioassay text so activity can be predicted zero-shot"
+  },
+  "org": {
+    "names": [
+      "Johannes Kepler University Linz (Institute for Machine Learning; ELLIS Unit Linz)",
+      "IARAI (Institute of Advanced Research in Artificial Intelligence), Vienna"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "AT"
   ],
-  "ambiguous_aliases": [
-   "CLAMP (clinical NLP toolkit)",
-   "CLaMP (language-music pretraining)"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只有一个预训练版本（README 称目前仅此一版），同仓库的 FH 是对照基线，不是 CLAMP 的变体",
-  "en": "Only one pretrained version exists (the README says so); the FH model in the same repository is a baseline, not a CLAMP variant"
- },
- "domain": "small-molecule",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "用对比学习对齐分子与生物测定文字描述，可零样本预测活性的模型",
-  "en": "Contrastive model that aligns molecules with bioassay text so activity can be predicted zero-shot"
- },
- "org": {
-  "names": [
-   "Johannes Kepler University Linz (Institute for Machine Learning; ELLIS Unit Linz)",
-   "IARAI (Institute of Advanced Research in Artificial Intelligence), Vienna"
+  "model_class": {
+    "zh": "零样本活性预测（对比学习）",
+    "en": "Contrastive zero-shot activity predictor"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "No separate weights licence; the repository LICENSE has a MODEL clause (no use to exploit or harm) and applies GPL-3.0 to the software",
+    "code_license": "GPL-3.0 for the software part of the repository LICENSE (GitHub reports NOASSERTION because the file also holds a custom MODEL clause)",
+    "license_changed": {
+      "date": "2023-09-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "LICENSE 提交：由“仅供评审、不得再分发”改为模型使用条款加 GPL-3.0",
+        "en": "LICENSE commit: from review-only, no redistribution, to a model-use clause plus GPL-3.0"
+      },
+      "event_kind": "documentation-update",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/ml-jku/clamp/commits/main/LICENSE",
+      "verification": "verified",
+      "note": null
+    },
+    "note": {
+      "zh": "LICENSE 分两部分：模型条款禁止用于利用或伤害，软件部分为 GPL-3.0；检查点从机构云盘脚本下载",
+      "en": "LICENSE has two parts: a model clause against exploiting or harming use, and GPL-3.0 for software; the checkpoint is fetched by script from the institute's cloud"
+    }
+  },
+  "first_release": {
+    "date": "2023-03-06",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv v1",
+      "en": "arXiv v1"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2303.03363",
+    "verification": "verified",
+    "note": {
+      "zh": "ICML 版为 v2（2023-06-16）",
+      "en": "The ICML version is v2 (2023-06-16)"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2023-03-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2303.03363",
+      "verification": "verified",
+      "note": {
+        "zh": "ICML 版为 v2（2023-06-16）",
+        "en": "The ICML version is v2 (2023-06-16)"
+      }
+    },
+    "journal_online": {
+      "date": "2023-07",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "ICML 2023 论文集（PMLR v202）",
+        "en": "ICML 2023 proceedings (PMLR v202)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://proceedings.mlr.press/v202/seidl23a.html",
+      "verification": "partial",
+      "note": {
+        "zh": "页面元数据 2023-07-03，会议 7 月 23-29 日；精确在线日未核",
+        "en": "Page metadata says 2023-07-03 and the conference ran 23-29 July; exact online date unchecked"
+      }
+    },
+    "code_release": {
+      "date": "2023-06-15",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 首个提交（无标签发布）",
+        "en": "First GitHub commit (no tagged release)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2023-06-15T11:17:40Z",
+      "source_url": "https://github.com/ml-jku/clamp/commits/main",
+      "verification": "partial",
+      "note": {
+        "zh": "当时 LICENSE 为仅供评审、不得再分发",
+        "en": "The LICENSE then said review-only, no redistribution"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2023-11-02",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 提交：加入 FH（频繁命中者）基线权重的加载类",
+      "en": "GitHub commit adding the loader for the FH (frequent hitter) baseline weights"
+    },
+    "event_kind": "new-weights",
+    "timestamp_utc": "2023-11-02T13:14:26Z",
+    "source_url": "https://github.com/ml-jku/clamp/commits/main/clamp/models/pretrained.py",
+    "verification": "verified",
+    "description": {
+      "zh": "此后只有辅助脚本（2024-04）、依赖与加载修补（2025-12、2026-02），不计新版本",
+      "en": "Since then only a helper script (2024-04) and dependency and loading fixes (2025-12, 2026-02), none counted as a new version"
+    },
+    "note": {
+      "zh": "FH 是对照基线，不是 CLAMP 权重",
+      "en": "FH is a baseline, not CLAMP weights"
+    }
+  },
+  "status": "maintained",
+  "status_note": {
+    "zh": "最近的实质更新是 2023-11；仓库 2026-02 仍有修补提交",
+    "en": "Last substantive update was 2023-11; repository still had fixes in 2026-02"
+  },
+  "what_it_does": {
+    "zh": "把分子（指纹）与生物测定的文字描述分别编码，用对比学习在 PubChem 测定上预训练，使模型读到新测定的描述就能给分子打活性分，无需该测定的训练样本。论文另用其分子嵌入做线性探针，并支持少样本设定。",
+    "en": "Encodes molecules (fingerprints) and bioassay text description separately and pre-trains them contrastively on PubChem assays, so a new assay's description is enough to score molecules without training samples for that assay. The paper also probes its molecule embeddings linearly and supports few-shot use."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "预训练用 PubChem 生物测定（21,002 个 assay、约 212 万分子）；FS-Mol 实验用 ChEMBL27",
+        "en": "Pre-trained on PubChem bioassays (21,002 assays, about 2.12 million molecules); FS-Mol experiments use ChEMBL27"
+      },
+      "source_url": "https://arxiv.org/pdf/2303.03363"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文未提私有或授权数据",
+        "en": "The paper mentions no private or licensed data"
+      },
+      "source_url": "https://arxiv.org/pdf/2303.03363"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "论文无湿实验",
+        "en": "The paper has no wet-lab experiments"
+      },
+      "source_url": "https://arxiv.org/pdf/2303.03363"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "评测均为计算评估",
+        "en": "Evaluations are computational"
+      },
+      "source_url": "https://arxiv.org/pdf/2303.03363"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-03-moleculenet",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "MoleculeNet scaffold split, 7 classification sets, linear probing on frozen CLAMP embeddings; ROC-AUC (Table A10; mean in Table A11): BACE 84.28, BBBP 68.22, ClinTox 75.31, HIV 76.34, SIDER 65.15, Tox21 78.23, ToxCast 74.00, mean 74.50",
+      "source_url": "https://arxiv.org/pdf/2303.03363",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "冻结嵌入加线性探针，不是微调；预训练前剔除了测试分子；论文主指标是 ΔAP，AUROC 在附录表 A10；只含 7 个分类集",
+        "en": "Frozen embeddings with a linear probe, not fine-tuning; test molecules were removed from pre-training; the paper's primary metric is delta AP, with AUROC in appendix Table A10; only 7 classification sets"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "AT"
- ],
- "model_class": {
-  "zh": "零样本活性预测（对比学习）",
-  "en": "Contrastive zero-shot activity predictor"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "No separate weights licence; the repository LICENSE has a MODEL clause (no use to exploit or harm) and applies GPL-3.0 to the software",
-  "code_license": "GPL-3.0 for the software part of the repository LICENSE (GitHub reports NOASSERTION because the file also holds a custom MODEL clause)",
-  "license_changed": {
-   "date": "2023-09-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "LICENSE 提交：由“仅供评审、不得再分发”改为模型使用条款加 GPL-3.0",
-    "en": "LICENSE commit: from review-only, no redistribution, to a model-use clause plus GPL-3.0"
-   },
-   "event_kind": "documentation-update",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/ml-jku/clamp/commits/main/LICENSE",
-   "verification": "verified",
-   "note": null
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "FS-Mol 零样本",
+        "en": "FS-Mol zero-shot"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "默认划分 ΔAP 19.37±0.2、AUROC 69.26±0.2（表 1）；FS-Mol 已停更，未登记配对",
+        "en": "Default split delta AP 19.37±0.2 and AUROC 69.26±0.2 (Table 1); FS-Mol is frozen, no pairing registered"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "PubChem 零样本检索（作者自建划分）",
+        "en": "PubChem zero-shot retrieval (author-built splits)"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "100 万分子库、2,543 个测试 assay：称富集比次优方法 KV-PLM 高 50 倍",
+        "en": "1M-molecule library, 2,543 test assays: reported as 50x better enrichment than the next best method, KV-PLM"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：对未见测定的活性分子富集比最强的科学语言模型 KV-PLM 高 50 倍，并在 FS-Mol 零样本上领先。",
+    "en": "Developers report: 50x better enrichment of actives for unseen assays than the best scientific language model, KV-PLM, and a lead on FS-Mol zero-shot."
   },
-  "note": {
-   "zh": "LICENSE 分两部分：模型条款禁止用于利用或伤害，软件部分为 GPL-3.0；检查点从机构云盘脚本下载",
-   "en": "LICENSE has two parts: a model clause against exploiting or harming use, and GPL-3.0 for software; the checkpoint is fetched by script from the institute's cloud"
-  }
- },
- "first_release": {
-  "date": "2023-03-06",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv v1",
-   "en": "arXiv v1"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "本轮检索未发现第三方在本站基准上的独立评测",
+    "en": "No third-party evaluation on the site's benchmarks was found in this round's searches"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2303.03363",
-  "verification": "verified",
-  "note": {
-   "zh": "ICML 版为 v2（2023-06-16）",
-   "en": "The ICML version is v2 (2023-06-16)"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2023-03-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2303.03363",
-   "verification": "verified",
-   "note": {
-    "zh": "ICML 版为 v2（2023-06-16）",
-    "en": "The ICML version is v2 (2023-06-16)"
-   }
+  "background": {
+    "org_profile": {
+      "zh": "奥地利林茨约翰内斯·开普勒大学机器学习研究所（含 ELLIS Linz 单元）的学术团队；一位作者另属维也纳的 IARAI 研究所。",
+      "en": "An academic team at Johannes Kepler University Linz's Institute for Machine Learning (with the ELLIS Unit Linz); one author is also at IARAI in Vienna."
+    },
+    "funding": {
+      "zh": "论文致谢：上奥地利州资助 ELLIS Linz 等单位，IARAI 由 Here Technologies 支持，另列多项 FFG、FWF 与欧盟项目，并感谢 Merck Healthcare KGaA、UCB Biopharma 等企业。",
+      "en": "The paper acknowledges Upper Austria funding for the ELLIS Unit Linz and related units, Here Technologies for IARAI, several FFG, FWF and EU projects, and companies including Merck Healthcare KGaA and UCB Biopharma."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "仓库另附 FH 基线权重与 2023 年版预处理 PubChem 数据集（README 称超 50 万个测定）。",
+      "en": "The repository also ships FH baseline weights and a 2023 preprocessed PubChem dataset (the README cites over 500k assays)."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "journal_online": {
-   "date": "2023-07",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "ICML 2023 论文集（PMLR v202）",
-    "en": "ICML 2023 proceedings (PMLR v202)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://proceedings.mlr.press/v202/seidl23a.html",
-   "verification": "partial",
-   "note": {
-    "zh": "页面元数据 2023-07-03，会议 7 月 23-29 日；精确在线日未核",
-    "en": "Page metadata says 2023-07-03 and the conference ran 23-29 July; exact online date unchecked"
-   }
+  "reading_notes": [
+    {
+      "zh": "MoleculeNet 数值来自冻结嵌入加线性探针，不是微调；论文主指标是 ΔAP，AUROC 只在附录。",
+      "en": "MoleculeNet numbers come from frozen embeddings with a linear probe, not fine-tuning; the paper's primary metric is delta AP, with AUROC only in the appendix."
+    },
+    {
+      "zh": "FS-Mol 零样本与 PubChem 检索是论文自建的设定；FS-Mol 已停更，本站未登记配对。",
+      "en": "FS-Mol zero-shot and PubChem retrieval are settings built in the paper; FS-Mol is frozen and no pairing is registered here."
+    },
+    {
+      "zh": "LICENSE 在 2023-09 由仅供评审改为 GPL-3.0 加模型使用条款，更早的克隆许可状态不同。",
+      "en": "The LICENSE changed in 2023-09 from review-only to GPL-3.0 plus a model-use clause, so earlier clones carry different terms."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发取 arXiv v1（2023-03-06）；数值读自 ICML 版 v2（2023-06-16）。",
+      "en": "First release is arXiv v1 (2023-03-06); numbers were read from the ICML version, v2 (2023-06-16)."
+    },
+    {
+      "zh": "唯一登记的配对是自报、线性探针、7 个分类集；不含回归集，也不含 Tox21-10k。",
+      "en": "The one registered pairing is self-reported, linear-probe, over 7 classification sets; no regression sets and no Tox21-10k."
+    },
+    {
+      "zh": "LICENSE 含自拟模型条款与 GPL-3.0，GitHub 标为 NOASSERTION；权重没有单独的许可声明。",
+      "en": "The LICENSE holds a custom model clause plus GPL-3.0 and GitHub reports NOASSERTION; the weights carry no separate licence statement."
+    },
+    {
+      "zh": "最近更新是 FH 基线权重（2023-11），不是 CLAMP 本身；README 称目前只有一个预训练版本。",
+      "en": "The latest update is the FH baseline weights (2023-11), not CLAMP itself; the README says only one pretrained version exists."
+    },
+    {
+      "zh": "论文未给参数量；检查点约 667 MB，存放在机构自建云盘，不在 Hugging Face。",
+      "en": "The paper gives no parameter count; the checkpoint is about 667 MB and sits on the institute's own cloud, not Hugging Face."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2303.03363",
+      "title": {
+        "zh": "CLAMP 论文（arXiv 摘要页，v1 日期）",
+        "en": "CLAMP paper (arXiv abstract page, v1 date)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.03363",
+      "title": {
+        "zh": "CLAMP 论文（arXiv v2 全文，ICML 版）",
+        "en": "CLAMP paper (arXiv v2 full text, ICML version)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://proceedings.mlr.press/v202/seidl23a.html",
+      "title": {
+        "zh": "ICML 2023 论文集页面（PMLR v202）",
+        "en": "ICML 2023 proceedings page (PMLR v202)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ml-jku/clamp",
+      "title": {
+        "zh": "官方仓库（README、提交记录）",
+        "en": "Official repository (README and commit history)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ml-jku/clamp/blob/main/LICENSE",
+      "title": {
+        "zh": "官方仓库 LICENSE（模型条款与 GPL-3.0）",
+        "en": "Official repository LICENSE (model clause and GPL-3.0)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ml-jku/clamp/blob/main/clamp/models/pretrained.py",
+      "title": {
+        "zh": "官方仓库：检查点下载地址所在文件",
+        "en": "Official repository: file holding the checkpoint download addresses"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "release_milestones.journal_online (exact ICML online date)",
+    "release_milestones.weights_release (no dated CLAMP weights release found)",
+    "release_milestones.code_release (repository history before the first public commit)",
+    "independent_evidence (only search results checked)",
+    "open_status.weights_license (no separate weights licence)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/clamp/"
   },
-  "code_release": {
-   "date": "2023-06-15",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 首个提交（无标签发布）",
-    "en": "First GitHub commit (no tagged release)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2023-06-15T11:17:40Z",
-   "source_url": "https://github.com/ml-jku/clamp/commits/main",
-   "verification": "partial",
-   "note": {
-    "zh": "当时 LICENSE 为仅供评审、不得再分发",
-    "en": "The LICENSE then said review-only, no redistribution"
-   }
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-modified-protocol": 1
+    }
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2023-11-02",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 提交：加入 FH（频繁命中者）基线权重的加载类",
-   "en": "GitHub commit adding the loader for the FH (frequent hitter) baseline weights"
-  },
-  "event_kind": "new-weights",
-  "timestamp_utc": "2023-11-02T13:14:26Z",
-  "source_url": "https://github.com/ml-jku/clamp/commits/main/clamp/models/pretrained.py",
-  "verification": "verified",
-  "description": {
-   "zh": "此后只有辅助脚本（2024-04）、依赖与加载修补（2025-12、2026-02），不计新版本",
-   "en": "Since then only a helper script (2024-04) and dependency and loading fixes (2025-12, 2026-02), none counted as a new version"
-  },
-  "note": {
-   "zh": "FH 是对照基线，不是 CLAMP 权重",
-   "en": "FH is a baseline, not CLAMP weights"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "最近的实质更新是 2023-11；仓库 2026-02 仍有修补提交",
-  "en": "Last substantive update was 2023-11; repository still had fixes in 2026-02"
- },
- "what_it_does": {
-  "zh": "把分子（指纹）与生物测定的文字描述分别编码，用对比学习在 PubChem 测定上预训练，使模型读到新测定的描述就能给分子打活性分，无需该测定的训练样本。论文另用其分子嵌入做线性探针，并支持少样本设定。",
-  "en": "Encodes molecules (fingerprints) and bioassay text description separately and pre-trains them contrastively on PubChem assays, so a new assay's description is enough to score molecules without training samples for that assay. The paper also probes its molecule embeddings linearly and supports few-shot use."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "预训练用 PubChem 生物测定（21,002 个 assay、约 212 万分子）；FS-Mol 实验用 ChEMBL27",
-    "en": "Pre-trained on PubChem bioassays (21,002 assays, about 2.12 million molecules); FS-Mol experiments use ChEMBL27"
-   },
-   "source_url": "https://arxiv.org/pdf/2303.03363"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文未提私有或授权数据",
-    "en": "The paper mentions no private or licensed data"
-   },
-   "source_url": "https://arxiv.org/pdf/2303.03363"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "论文无湿实验",
-    "en": "The paper has no wet-lab experiments"
-   },
-   "source_url": "https://arxiv.org/pdf/2303.03363"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "评测均为计算评估",
-    "en": "Evaluations are computational"
-   },
-   "source_url": "https://arxiv.org/pdf/2303.03363"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-03-moleculenet",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "MoleculeNet scaffold split, 7 classification sets, linear probing on frozen CLAMP embeddings; ROC-AUC (Table A10; mean in Table A11): BACE 84.28, BBBP 68.22, ClinTox 75.31, HIV 76.34, SIDER 65.15, Tox21 78.23, ToxCast 74.00, mean 74.50",
-   "source_url": "https://arxiv.org/pdf/2303.03363",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "冻结嵌入加线性探针，不是微调；预训练前剔除了测试分子；论文主指标是 ΔAP，AUROC 在附录表 A10；只含 7 个分类集",
-    "en": "Frozen embeddings with a linear probe, not fine-tuning; test molecules were removed from pre-training; the paper's primary metric is delta AP, with AUROC in appendix Table A10; only 7 classification sets"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "FS-Mol 零样本",
-    "en": "FS-Mol zero-shot"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "默认划分 ΔAP 19.37±0.2、AUROC 69.26±0.2（表 1）；FS-Mol 已停更，未登记配对",
-    "en": "Default split delta AP 19.37±0.2 and AUROC 69.26±0.2 (Table 1); FS-Mol is frozen, no pairing registered"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "PubChem 零样本检索（作者自建划分）",
-    "en": "PubChem zero-shot retrieval (author-built splits)"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "100 万分子库、2,543 个测试 assay：称富集比次优方法 KV-PLM 高 50 倍",
-    "en": "1M-molecule library, 2,543 test assays: reported as 50x better enrichment than the next best method, KV-PLM"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：对未见测定的活性分子富集比最强的科学语言模型 KV-PLM 高 50 倍，并在 FS-Mol 零样本上领先。",
-  "en": "Developers report: 50x better enrichment of actives for unseen assays than the best scientific language model, KV-PLM, and a lead on FS-Mol zero-shot."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "本轮检索未发现第三方在本站基准上的独立评测",
-  "en": "No third-party evaluation on the site's benchmarks was found in this round's searches"
- },
- "background": {
-  "org_profile": {
-   "zh": "奥地利林茨约翰内斯·开普勒大学机器学习研究所（含 ELLIS Linz 单元）的学术团队；一位作者另属维也纳的 IARAI 研究所。",
-   "en": "An academic team at Johannes Kepler University Linz's Institute for Machine Learning (with the ELLIS Unit Linz); one author is also at IARAI in Vienna."
-  },
-  "funding": {
-   "zh": "论文致谢：上奥地利州资助 ELLIS Linz 等单位，IARAI 由 Here Technologies 支持，另列多项 FFG、FWF 与欧盟项目，并感谢 Merck Healthcare KGaA、UCB Biopharma 等企业。",
-   "en": "The paper acknowledges Upper Austria funding for the ELLIS Unit Linz and related units, Here Technologies for IARAI, several FFG, FWF and EU projects, and companies including Merck Healthcare KGaA and UCB Biopharma."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "仓库另附 FH 基线权重与 2023 年版预处理 PubChem 数据集（README 称超 50 万个测定）。",
-   "en": "The repository also ships FH baseline weights and a 2023 preprocessed PubChem dataset (the README cites over 500k assays)."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "MoleculeNet 数值来自冻结嵌入加线性探针，不是微调；论文主指标是 ΔAP，AUROC 只在附录。",
-   "en": "MoleculeNet numbers come from frozen embeddings with a linear probe, not fine-tuning; the paper's primary metric is delta AP, with AUROC only in the appendix."
-  },
-  {
-   "zh": "FS-Mol 零样本与 PubChem 检索是论文自建的设定；FS-Mol 已停更，本站未登记配对。",
-   "en": "FS-Mol zero-shot and PubChem retrieval are settings built in the paper; FS-Mol is frozen and no pairing is registered here."
-  },
-  {
-   "zh": "LICENSE 在 2023-09 由仅供评审改为 GPL-3.0 加模型使用条款，更早的克隆许可状态不同。",
-   "en": "The LICENSE changed in 2023-09 from review-only to GPL-3.0 plus a model-use clause, so earlier clones carry different terms."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发取 arXiv v1（2023-03-06）；数值读自 ICML 版 v2（2023-06-16）。",
-   "en": "First release is arXiv v1 (2023-03-06); numbers were read from the ICML version, v2 (2023-06-16)."
-  },
-  {
-   "zh": "唯一登记的配对是自报、线性探针、7 个分类集；不含回归集，也不含 Tox21-10k。",
-   "en": "The one registered pairing is self-reported, linear-probe, over 7 classification sets; no regression sets and no Tox21-10k."
-  },
-  {
-   "zh": "LICENSE 含自拟模型条款与 GPL-3.0，GitHub 标为 NOASSERTION；权重没有单独的许可声明。",
-   "en": "The LICENSE holds a custom model clause plus GPL-3.0 and GitHub reports NOASSERTION; the weights carry no separate licence statement."
-  },
-  {
-   "zh": "最近更新是 FH 基线权重（2023-11），不是 CLAMP 本身；README 称目前只有一个预训练版本。",
-   "en": "The latest update is the FH baseline weights (2023-11), not CLAMP itself; the README says only one pretrained version exists."
-  },
-  {
-   "zh": "论文未给参数量；检查点约 667 MB，存放在机构自建云盘，不在 Hugging Face。",
-   "en": "The paper gives no parameter count; the checkpoint is about 667 MB and sits on the institute's own cloud, not Hugging Face."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2303.03363",
-   "title": {
-    "zh": "CLAMP 论文（arXiv 摘要页，v1 日期）",
-    "en": "CLAMP paper (arXiv abstract page, v1 date)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/pdf/2303.03363",
-   "title": {
-    "zh": "CLAMP 论文（arXiv v2 全文，ICML 版）",
-    "en": "CLAMP paper (arXiv v2 full text, ICML version)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://proceedings.mlr.press/v202/seidl23a.html",
-   "title": {
-    "zh": "ICML 2023 论文集页面（PMLR v202）",
-    "en": "ICML 2023 proceedings page (PMLR v202)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ml-jku/clamp",
-   "title": {
-    "zh": "官方仓库（README、提交记录）",
-    "en": "Official repository (README and commit history)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ml-jku/clamp/blob/main/LICENSE",
-   "title": {
-    "zh": "官方仓库 LICENSE（模型条款与 GPL-3.0）",
-    "en": "Official repository LICENSE (model clause and GPL-3.0)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ml-jku/clamp/blob/main/clamp/models/pretrained.py",
-   "title": {
-    "zh": "官方仓库：检查点下载地址所在文件",
-    "en": "Official repository: file holding the checkpoint download addresses"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "release_milestones.journal_online (exact ICML online date)",
-  "release_milestones.weights_release (no dated CLAMP weights release found)",
-  "release_milestones.code_release (repository history before the first public commit)",
-  "independent_evidence (only search results checked)",
-  "open_status.weights_license (no separate weights licence)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-clamp/",
-  "en": "/bio/benchmark/models/clamp/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-modified-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

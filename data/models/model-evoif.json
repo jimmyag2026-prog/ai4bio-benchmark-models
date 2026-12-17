@@ -1,357 +1,350 @@
 {
- "id": "model-evoif",
- "kind": "model",
- "short_slug": "evoif",
- "names": {
-  "display": {
-   "zh": "EvoIF",
-   "en": "EvoIF"
+  "id": "model-evoif",
+  "kind": "model",
+  "short_slug": "evoif",
+  "names": {
+    "display": {
+      "zh": "EvoIF",
+      "en": "EvoIF"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文只给出题名《Evolutionary Profiles for Protein Fitness Prediction》，未展开缩写",
+      "en": "The paper gives only its title, 'Evolutionary Profiles for Protein Fitness Prediction', and does not expand the abbreviation"
+    },
+    "aliases": [
+      "EvoIF"
+    ],
+    "ambiguous_aliases": [
+      "EvoIF-MSA"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文只给出题名《Evolutionary Profiles for Protein Fitness Prediction》，未展开缩写",
-   "en": "The paper gives only its title, 'Evolutionary Profiles for Protein Fitness Prediction', and does not expand the abbreviation"
+  "family": null,
+  "family_null_reason": {
+    "zh": "EvoIF-MSA 是同一模型叠加比对信息的变体，不单列",
+    "en": "EvoIF-MSA is a variant of the same model with alignment information added and is not listed separately"
   },
-  "aliases": [
-   "EvoIF"
+  "domain": "protein",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "EvoIF-MSA"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "EvoIF-MSA 是同一模型叠加比对信息的变体，不单列",
-  "en": "EvoIF-MSA is a variant of the same model with alignment information added and is not listed separately"
- },
- "domain": "protein",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "融合同源序列谱与逆折叠结构谱的零样本蛋白适应度预测模型",
-  "en": "Zero-shot protein fitness model fusing homolog profiles with inverse-folding structural profiles"
- },
- "org": {
-  "names": [
-   "Zhejiang University",
-   "East China University of Science and Technology",
-   "Peking University",
-   "Chengdu University of Information Technology",
-   "Massachusetts Institute of Technology (CSAIL)"
+  "one_liner": {
+    "zh": "融合同源序列谱与逆折叠结构谱的零样本蛋白适应度预测模型",
+    "en": "Zero-shot protein fitness model fusing homolog profiles with inverse-folding structural profiles"
+  },
+  "org": {
+    "names": [
+      "Zhejiang University",
+      "East China University of Science and Technology",
+      "Peking University",
+      "Chengdu University of Information Technology",
+      "Massachusetts Institute of Technology (CSAIL)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CN",
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CN",
-  "US"
- ],
- "model_class": {
-  "zh": "进化谱+逆折叠融合的适应度模型",
-  "en": "Fitness model fusing evolutionary and inverse-folding profiles"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": null,
-  "code_license": "MIT (README licence section and Zenodo metadata; the LICENSE file it cites is missing from the repository)",
-  "license_changed": null,
-  "note": {
-   "zh": "检查点经第三方网盘公开下载、无门槛，未单独声明权重许可；代码 MIT 仅见 README 与 Zenodo",
-   "en": "Checkpoint is freely downloadable from third-party file hosts with no stated weights licence; code MIT appears only in the README and Zenodo"
-  }
- },
- "first_release": {
-  "date": "2025-10-08",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1",
-   "en": "arXiv preprint v1"
+  "model_class": {
+    "zh": "进化谱+逆折叠融合的适应度模型",
+    "en": "Fitness model fusing evolutionary and inverse-folding profiles"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2510.07286v1",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-10-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1",
-    "en": "arXiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2510.07286v1",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": null,
+    "code_license": "MIT (README licence section and Zenodo metadata; the LICENSE file it cites is missing from the repository)",
+    "license_changed": null,
+    "note": {
+      "zh": "检查点经第三方网盘公开下载、无门槛，未单独声明权重许可；代码 MIT 仅见 README 与 Zenodo",
+      "en": "Checkpoint is freely downloadable from third-party file hosts with no stated weights licence; code MIT appears only in the README and Zenodo"
+    }
   },
-  "journal_online": {
-   "date": "2026-07-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Bioinformatics 在线发表",
-    "en": "Bioinformatics online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1093/bioinformatics/btag525",
-   "verification": "verified",
-   "note": {
-    "zh": "Crossref 在线日；卷期 42(8) 标 2026-08",
-    "en": "Crossref online date; issue 42(8) is dated 2026-08"
-   }
+  "first_release": {
+    "date": "2025-10-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1",
+      "en": "arXiv preprint v1"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2510.07286v1",
+    "verification": "verified",
+    "note": null
   },
-  "code_release": {
-   "date": "2026-05-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Zenodo 代码存档",
-    "en": "Zenodo code archive"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://zenodo.org/records/20139484",
-   "verification": "verified",
-   "note": {
-    "zh": "GitHub 首次提交 2026-04-12 且无标签；arXiv 原指向的仓库返回 404",
-    "en": "First GitHub commit 2026-04-12 with no tags; the repository named on arXiv returns 404"
-   }
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-10-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1",
+        "en": "arXiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2510.07286v1",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2026-07-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Bioinformatics 在线发表",
+        "en": "Bioinformatics online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1093/bioinformatics/btag525",
+      "verification": "verified",
+      "note": {
+        "zh": "Crossref 在线日；卷期 42(8) 标 2026-08",
+        "en": "Crossref online date; issue 42(8) is dated 2026-08"
+      }
+    },
+    "code_release": {
+      "date": "2026-05-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Zenodo 代码存档",
+        "en": "Zenodo code archive"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://zenodo.org/records/20139484",
+      "verification": "verified",
+      "note": {
+        "zh": "GitHub 首次提交 2026-04-12 且无标签；arXiv 原指向的仓库返回 404",
+        "en": "First GitHub commit 2026-04-12 with no tags; the repository named on arXiv returns 404"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-07-20",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "Bioinformatics 期刊版发表",
-   "en": "Journal version published in Bioinformatics"
+  "latest_update": {
+    "date": "2026-07-20",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "Bioinformatics 期刊版发表",
+      "en": "Journal version published in Bioinformatics"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1093/bioinformatics/btag525",
+    "verification": "verified",
+    "description": {
+      "zh": "同年另有 arXiv v2（2025-11-11）、v3（2026-04-11）与 Zenodo 代码存档；未见新权重",
+      "en": "Also arXiv v2 (2025-11-11), v3 (2026-04-11) and a Zenodo code archive; no new weights found"
+    },
+    "note": null
   },
-  "event_kind": "journal-publication",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1093/bioinformatics/btag525",
-  "verification": "verified",
-  "description": {
-   "zh": "同年另有 arXiv v2（2025-11-11）、v3（2026-04-11）与 Zenodo 代码存档；未见新权重",
-   "en": "Also arXiv v2 (2025-11-11), v3 (2026-04-11) and a Zenodo code archive; no new weights found"
+  "status": "active",
+  "status_note": {
+    "zh": "2026-07 期刊发表，2026-05 代码存档",
+    "en": "Journal paper 2026-07, code archive 2026-05"
   },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-07 期刊发表，2026-05 代码存档",
-  "en": "Journal paper 2026-07, code archive 2026-05"
- },
- "what_it_does": {
-  "zh": "把两类进化信号并入序列-结构表示：检索到的同源序列谱（家族内）与由逆折叠 logits 蒸馏的跨家族结构-进化谱，经紧凑融合模块以对数几率打分。ESM-2 与 ProteinMPNN 冻结，只训练 GVP 层与谱转换块。",
-  "en": "Fuses two evolutionary signals into a sequence-structure representation: within-family profiles from retrieved homologs and cross-family structural-evolutionary profiles distilled from inverse-folding logits, scored as log-odds through a compact fusion module. ESM-2 and ProteinMPNN are frozen; only GVP layers and profile transition blocks are trained."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "在 CATH v4.3.0 非冗余子集 30,948 个结构上自监督预训练",
-    "en": "Self-supervised pre-training on a 30,948-structure non-redundant CATH v4.3.0 subset"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/"
+  "what_it_does": {
+    "zh": "把两类进化信号并入序列-结构表示：检索到的同源序列谱（家族内）与由逆折叠 logits 蒸馏的跨家族结构-进化谱，经紧凑融合模块以对数几率打分。ESM-2 与 ProteinMPNN 冻结，只训练 GVP 层与谱转换块。",
+    "en": "Fuses two evolutionary signals into a sequence-structure representation: within-family profiles from retrieved homologs and cross-family structural-evolutionary profiles distilled from inverse-folding logits, scored as log-odds through a compact fusion module. ESM-2 and ProteinMPNN are frozen; only GVP layers and profile transition blocks are trained."
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "在 CATH v4.3.0 非冗余子集 30,948 个结构上自监督预训练",
+        "en": "Self-supervised pre-training on a 30,948-structure non-redundant CATH v4.3.0 subset"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "预训练不用 DMS 标签",
+        "en": "DMS labels are not used in pre-training"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "无湿实验；作者把缺少湿实验验证列为局限",
+        "en": "No wet lab; the authors list the absence of wet-lab validation as a limitation"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/"
+    }
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "预训练不用 DMS 标签",
-    "en": "DMS labels are not used in pre-training"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-02-proteingym",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "ProteinGym zero-shot substitutions, 217 DMS assays; paper Table 1: EvoIF Spearman 0.489, EvoIF-MSA 0.519; not on the official board CSV (02c)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "论文称用 ProteinGym 标准脚本，未说明提交官方榜单；官方 CSV 中没有 EvoIF",
+        "en": "The paper uses the standard ProteinGym scripts and does not say it was submitted to the board; the official CSV has no EvoIF"
+      }
+    }
+  ],
+  "other_evaluations": [],
+  "claimed_advantage": {
+    "zh": "开发方称：仅用约 3 万个预训练样本，EvoIF 的 Spearman 为 0.489（无 MSA），EvoIF-MSA 为 0.519，达到最优或有竞争力水平。",
+    "en": "Developers report: with about 30K pre-training samples, EvoIF reaches Spearman 0.489 (no MSA) and EvoIF-MSA 0.519, state-of-the-art or competitive."
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "无湿实验；作者把缺少湿实验验证列为局限",
-    "en": "No wet lab; the authors list the absence of wet-lab validation as a limitation"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-02-proteingym",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "ProteinGym zero-shot substitutions, 217 DMS assays; paper Table 1: EvoIF Spearman 0.489, EvoIF-MSA 0.519; not on the official board CSV (02c)",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "论文称用 ProteinGym 标准脚本，未说明提交官方榜单；官方 CSV 中没有 EvoIF",
-    "en": "The paper uses the standard ProteinGym scripts and does not say it was submitted to the board; the official CSV has no EvoIF"
-   }
-  }
- ],
- "other_evaluations": [],
- "claimed_advantage": {
-  "zh": "开发方称：仅用约 3 万个预训练样本，EvoIF 的 Spearman 为 0.489（无 MSA），EvoIF-MSA 为 0.519，达到最优或有竞争力水平。",
-  "en": "Developers report: with about 30K pre-training samples, EvoIF reaches Spearman 0.489 (no MSA) and EvoIF-MSA 0.519, state-of-the-art or competitive."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "官方榜单 CSV 未收录 EvoIF；未检出第三方在站内协议上的复现",
-  "en": "The official board CSV does not list EvoIF; no third-party reproduction under the site protocol was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "论文署名来自浙江大学、华东理工大学、北京大学、成都信息工程大学和麻省理工学院计算机科学与人工智能实验室（CSAIL）；学术团队。",
-   "en": "Authors come from Zhejiang University, East China University of Science and Technology, Peking University, Chengdu University of Information Technology and MIT CSAIL; an academic team."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "官方榜单 CSV 未收录 EvoIF；未检出第三方在站内协议上的复现",
+    "en": "The official board CSV does not list EvoIF; no third-party reproduction under the site protocol was found"
   },
-  "funding": {
-   "zh": "Bioinformatics 版的资助声明为“未声明”。",
-   "en": "The Bioinformatics version's funding statement reads 'None declared'."
+  "background": {
+    "org_profile": {
+      "zh": "论文署名来自浙江大学、华东理工大学、北京大学、成都信息工程大学和麻省理工学院计算机科学与人工智能实验室（CSAIL）；学术团队。",
+      "en": "Authors come from Zhejiang University, East China University of Science and Technology, Peking University, Chengdu University of Information Technology and MIT CSAIL; an academic team."
+    },
+    "funding": {
+      "zh": "Bioinformatics 版的资助声明为“未声明”。",
+      "en": "The Bioinformatics version's funding statement reads 'None declared'."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": null,
+    "products_partnerships_null_reason": {
+      "zh": "已读页面未提商业产品或合作",
+      "en": "The pages read mention no product or partnership"
+    },
+    "related_models": [
+      "model-gemme"
+    ]
   },
-  "funding_null_reason": null,
-  "products_partnerships": null,
-  "products_partnerships_null_reason": {
-   "zh": "已读页面未提商业产品或合作",
-   "en": "The pages read mention no product or partnership"
+  "reading_notes": [
+    {
+      "zh": "榜单上没有 EvoIF，0.489 与 0.519 是论文自报，与榜单口径只是同一套 217 个 assay。",
+      "en": "EvoIF is not on the board; 0.489 and 0.519 are paper-reported on the same 217 assays."
+    },
+    {
+      "zh": "README 把 0.519 的变体写成与 GEMME 的集成，论文正文称其为带 MSA 的变体，使用时需看清组成。",
+      "en": "The README ties the 0.519 variant to a GEMME ensemble while the paper calls it an MSA-enabled variant; check its composition before use."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "arXiv 原指向的 aim-uofa/EvoIF 返回 404，实际仓库是 EvoIF/EvoIF（2026-04 创建）。",
+      "en": "The aim-uofa/EvoIF repository named on arXiv returns 404; the actual repository is EvoIF/EvoIF, created 2026-04."
+    },
+    {
+      "zh": "GitHub 仓库没有 LICENSE 文件，MIT 只见于 Zenodo 元数据。",
+      "en": "The GitHub repository has no LICENSE file; MIT appears only in Zenodo metadata."
+    },
+    {
+      "zh": "检查点通过第三方文件托管与网盘链接提供，不在 Hugging Face，长期可得性未知。",
+      "en": "Checkpoints are offered through third-party file hosts and a drive link, not Hugging Face; long-term availability is unknown."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2510.07286v1",
+      "title": {
+        "zh": "预印本 v1（arXiv）",
+        "en": "Preprint v1 (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/",
+      "title": {
+        "zh": "Bioinformatics 论文全文（公共存档）",
+        "en": "Bioinformatics paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1093/bioinformatics/btag525",
+      "title": {
+        "zh": "Bioinformatics 论文（DOI）",
+        "en": "Bioinformatics paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/EvoIF/EvoIF",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://zenodo.org/records/20139484",
+      "title": {
+        "zh": "Zenodo 代码存档",
+        "en": "Zenodo code archive"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "title": {
+        "zh": "ProteinGym 零样本替换榜单 CSV（核对未收录）",
+        "en": "ProteinGym zero-shot substitutions board CSV (checked for absence)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "open_status.weights",
+      "was": {
+        "zh": "权重记为不明，代码许可只注明见于 Zenodo 元数据",
+        "en": "Weights were marked unclear and the code licence was sourced only to Zenodo metadata"
+      },
+      "now": {
+        "zh": "权重记为公开（网盘链接无门槛，许可未声明），代码许可注明 README 与 Zenodo 均写 MIT 但仓库缺 LICENSE 文件",
+        "en": "Weights are marked open (ungated file-host links, no stated licence) and the code licence notes MIT in both the README and Zenodo, with no LICENSE file in the repository"
+      },
+      "source_url": "https://github.com/EvoIF/EvoIF",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "release_milestones.weights_release",
+    "open_status.weights_license",
+    "reading_notes[1] (ensemble composition)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/evoif/"
   },
-  "related_models": [
-   "model-gemme"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "榜单上没有 EvoIF，0.489 与 0.519 是论文自报，与榜单口径只是同一套 217 个 assay。",
-   "en": "EvoIF is not on the board; 0.489 and 0.519 are paper-reported on the same 217 assays."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-official-protocol": 1
+    }
   },
-  {
-   "zh": "README 把 0.519 的变体写成与 GEMME 的集成，论文正文称其为带 MSA 的变体，使用时需看清组成。",
-   "en": "The README ties the 0.519 variant to a GEMME ensemble while the paper calls it an MSA-enabled variant; check its composition before use."
-  }
- ],
- "caveats": [
-  {
-   "zh": "arXiv 原指向的 aim-uofa/EvoIF 返回 404，实际仓库是 EvoIF/EvoIF（2026-04 创建）。",
-   "en": "The aim-uofa/EvoIF repository named on arXiv returns 404; the actual repository is EvoIF/EvoIF, created 2026-04."
-  },
-  {
-   "zh": "GitHub 仓库没有 LICENSE 文件，MIT 只见于 Zenodo 元数据。",
-   "en": "The GitHub repository has no LICENSE file; MIT appears only in Zenodo metadata."
-  },
-  {
-   "zh": "检查点通过第三方文件托管与网盘链接提供，不在 Hugging Face，长期可得性未知。",
-   "en": "Checkpoints are offered through third-party file hosts and a drive link, not Hugging Face; long-term availability is unknown."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2510.07286v1",
-   "title": {
-    "zh": "预印本 v1（arXiv）",
-    "en": "Preprint v1 (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/",
-   "title": {
-    "zh": "Bioinformatics 论文全文（公共存档）",
-    "en": "Bioinformatics paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1093/bioinformatics/btag525",
-   "title": {
-    "zh": "Bioinformatics 论文（DOI）",
-    "en": "Bioinformatics paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/EvoIF/EvoIF",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://zenodo.org/records/20139484",
-   "title": {
-    "zh": "Zenodo 代码存档",
-    "en": "Zenodo code archive"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "title": {
-    "zh": "ProteinGym 零样本替换榜单 CSV（核对未收录）",
-    "en": "ProteinGym zero-shot substitutions board CSV (checked for absence)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "open_status.weights",
-   "was": {
-    "zh": "权重记为不明，代码许可只注明见于 Zenodo 元数据",
-    "en": "Weights were marked unclear and the code licence was sourced only to Zenodo metadata"
-   },
-   "now": {
-    "zh": "权重记为公开（网盘链接无门槛，许可未声明），代码许可注明 README 与 Zenodo 均写 MIT 但仓库缺 LICENSE 文件",
-    "en": "Weights are marked open (ungated file-host links, no stated licence) and the code licence notes MIT in both the README and Zenodo, with no LICENSE file in the repository"
-   },
-   "source_url": "https://github.com/EvoIF/EvoIF",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "release_milestones.weights_release",
-  "open_status.weights_license",
-  "reading_notes[1] (ensemble composition)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-evoif/",
-  "en": "/bio/benchmark/models/evoif/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-official-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

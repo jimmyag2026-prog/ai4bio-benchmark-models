@@ -1,421 +1,412 @@
 {
- "id": "model-xtrimoscperturb-scfoundation",
- "kind": "model",
- "short_slug": "xtrimoscperturb-scfoundation",
- "names": {
-  "display": {
-   "zh": "xTrimoSCPerturb / scFoundation",
-   "en": "xTrimoSCPerturb / scFoundation"
+  "id": "model-xtrimoscperturb-scfoundation",
+  "kind": "model",
+  "short_slug": "xtrimoscperturb-scfoundation",
+  "names": {
+    "display": {
+      "zh": "xTrimoSCPerturb / scFoundation",
+      "en": "xTrimoSCPerturb / scFoundation"
+    },
+    "full": null,
+    "aliases": [
+      "xTrimoSCPerturb",
+      "scFoundation",
+      "xTrimoscFoundationα",
+      "BM_xTVC",
+      "VCC 2025 冠军方案 BM_xTVC"
+    ],
+    "ambiguous_aliases": [
+      "xTrimo"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "xTrimoSCPerturb",
-   "scFoundation",
-   "xTrimoscFoundationα",
-   "BM_xTVC",
-   "VCC 2025 冠军方案 BM_xTVC"
-  ],
-  "ambiguous_aliases": [
-   "xTrimo"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "scFoundation",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2023-05-31",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "bioRxiv 预印本 v1",
-      "en": "bioRxiv preprint v1"
-     },
-     "event_kind": "paper-revision",
-     "timestamp_utc": null,
-     "source_url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "scFoundation",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2023-05-31",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "bioRxiv 预印本 v1",
+            "en": "bioRxiv preprint v1"
+          },
+          "event_kind": "paper-revision",
+          "timestamp_utc": null,
+          "source_url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "xTrimoSCPerturb",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-12",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "VCC 2025 官方总结中公布名次（无独立发布）",
+            "en": "Ranked in the official VCC 2025 wrap-up (no standalone release)"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+          "verification": "partial",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "scFoundation 为公开基础模型；xTrimoSCPerturb 是基于其改进架构的赛事方案，未公开",
+      "en": "scFoundation is the public foundation model; xTrimoSCPerturb is an unreleased challenge solution built on a modified version"
     }
-   },
-   {
-    "name": "xTrimoSCPerturb",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-12",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "VCC 2025 官方总结中公布名次（无独立发布）",
-      "en": "Ranked in the official VCC 2025 wrap-up (no standalone release)"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-     "verification": "partial",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "single-cell",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "百图生科的单细胞基础模型 scFoundation，及据其改进的 VCC 2025 冠军扰动方案",
+    "en": "BioMap's single-cell foundation model scFoundation and the VCC 2025-winning perturbation entry built on it"
+  },
+  "org": {
+    "names": [
+      "BioMap",
+      "Tsinghua University"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "初创公司百图生科主导，清华大学作者参与 scFoundation。",
+    "en": "Led by the startup BioMap, with Tsinghua University authors on scFoundation."
+  },
+  "country": [
+    "CN"
+  ],
+  "model_class": {
+    "zh": "单细胞基础模型 / 扰动预测",
+    "en": "Single-cell FM / perturbation"
+  },
+  "open_status": {
+    "code": "partial",
+    "weights": "research-only",
+    "weights_license": "scFoundation License (BioMap MODEL_LICENSE): non-commercial research use only; commercial, military and illegal use prohibited",
+    "code_license": "Apache-2.0 (repository source code only; model weights excluded)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0，权重按 BioMap 许可仅限非商业研究；xTrimoSCPerturb 无公开仓库与权重",
+      "en": "scFoundation code is Apache-2.0 but its weights are limited to non-commercial research under a BioMap licence; xTrimoSCPerturb has no public repository or weights"
     }
-   }
+  },
+  "first_release": {
+    "date": "2023-05-31",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "scFoundation bioRxiv 预印本 v1",
+      "en": "scFoundation bioRxiv preprint v1"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2023-05-31",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2023-05-31",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2024-06-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Methods 在线发表（登记机构记录；卷期为 2024-08）",
+        "en": "Nature Methods online (registry record; issue dated 2024-08)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.1038/s41592-024-02305-7",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2025-12",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+      "zh": "VCC 2025 官方总结公布 xTrimoSCPerturb 总排名第 1",
+      "en": "Official VCC 2025 wrap-up names xTrimoSCPerturb overall first"
+    },
+    "event_kind": "results-published",
+    "timestamp_utc": null,
+    "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+    "verification": "partial",
+    "description": {
+      "zh": "赛事方公布名次，未公布数值、论文或权重；scFoundation 仓库 2025-11 仅有 README 修改",
+      "en": "The organiser published the ranking but no scores, paper or weights; the scFoundation repository had only README edits in 2025-11"
+    },
+    "note": {
+      "zh": "总结页的具体日期本轮未取到，只有月级证据",
+      "en": "The wrap-up's exact day was not retrieved; month-level evidence only"
+    }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有赛事结果公布",
+    "en": "Challenge result published within 12 months"
+  },
+  "what_it_does": {
+    "zh": "scFoundation 是约 1 亿参数、用约 2 万个基因表达谱预训练的非对称 Transformer，论文报告表达增强、药物响应、扰动预测、细胞类型注释等下游任务。xTrimoSCPerturb 是团队为 Arc Virtual Cell Challenge 2025 构建的方案，官方描述为深度学习加经典统计特征、基于改进的 scFoundation 重新预训练；与 [[m:model-scgpt-geneformer|scGPT/Geneformer]] 这类通用基线不同，它是针对单一赛事的任务化方案。",
+    "en": "scFoundation is an asymmetric Transformer of about 100M parameters pretrained on expression profiles over about 20k genes; the paper reports downstream tasks such as expression enhancement, drug response, perturbation prediction and cell-type annotation. xTrimoSCPerturb is the team's entry for the Arc Virtual Cell Challenge 2025, described as deep learning plus classical statistical features on a re-pretrained modified scFoundation; unlike general baselines such as [[m:model-scgpt-geneformer|scGPT/Geneformer]] it is a task-specific solution for one challenge."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "scFoundation 预训练用超过 5,000 万个人类单细胞转录组",
+        "en": "scFoundation pretraining used over 50 million human single-cell transcriptomes"
+      },
+      "source_url": "https://doi.org/10.1038/s41592-024-02305-7"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "赛事发放的 H1 扰动数据由 Arc 自产，用于微调，不是开发方自产",
+        "en": "The H1 perturbation data were produced by Arc and issued to teams for fine-tuning, not generated by the developer"
+      },
+      "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-24-vcc",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "赛事方官方总结列为 VCC 2025 总排名第 1；各项指标数值未公开。另有独立研究把 scFoundation 与简单线性基线对比，结论不利",
+        "en": "Ranked overall first in the organiser's official VCC 2025 wrap-up, with no per-metric values published. A separate independent study compared scFoundation with simple linear baselines, with unfavourable results"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "scFoundation 为公开基础模型；xTrimoSCPerturb 是基于其改进架构的赛事方案，未公开",
-   "en": "scFoundation is the public foundation model; xTrimoSCPerturb is an unreleased challenge solution built on a modified version"
-  }
- },
- "family_null_reason": null,
- "domain": "single-cell",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "百图生科的单细胞基础模型 scFoundation，及据其改进的 VCC 2025 冠军扰动方案",
-  "en": "BioMap's single-cell foundation model scFoundation and the VCC 2025-winning perturbation entry built on it"
- },
- "org": {
-  "names": [
-   "BioMap",
-   "Tsinghua University"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "独立扰动预测评测",
+        "en": "Independent perturbation-prediction study"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "5 个基础模型加 2 个深度模型对比刻意简化的线性基线，单扰动与双扰动均无一胜过基线，scFoundation 在列",
+        "en": "Five foundation models plus two deep models against deliberately simple linear baselines on single and double perturbations; none beat the baseline, scFoundation included"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "scFoundation 论文下游任务",
+        "en": "scFoundation paper downstream tasks"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "表达增强、药物响应、细胞类型注释、基因模块推断等，作者自报",
+        "en": "Expression enhancement, drug response, cell-type annotation, gene-module inference and others; author-reported"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": [
-   "biomap"
-  ]
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "初创公司百图生科主导，清华大学作者参与 scFoundation。",
-  "en": "Led by the startup BioMap, with Tsinghua University authors on scFoundation."
- },
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "单细胞基础模型 / 扰动预测",
-  "en": "Single-cell FM / perturbation"
- },
- "open_status": {
-  "code": "partial",
-  "weights": "research-only",
-  "weights_license": "scFoundation License (BioMap MODEL_LICENSE): non-commercial research use only; commercial, military and illegal use prohibited",
-  "code_license": "Apache-2.0 (repository source code only; model weights excluded)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0，权重按 BioMap 许可仅限非商业研究；xTrimoSCPerturb 无公开仓库与权重",
-   "en": "scFoundation code is Apache-2.0 but its weights are limited to non-commercial research under a BioMap licence; xTrimoSCPerturb has no public repository or weights"
-  }
- },
- "first_release": {
-  "date": "2023-05-31",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "scFoundation bioRxiv 预印本 v1",
-   "en": "scFoundation bioRxiv preprint v1"
+  "claimed_advantage": {
+    "zh": "开发方称：scFoundation 在多种单细胞下游任务上表现领先；xTrimoSCPerturb 在 VCC 2025 获总排名第 1（后者为赛事方公布）。",
+    "en": "Developers report: scFoundation leads on many single-cell downstream tasks; xTrimoSCPerturb ranked first overall in VCC 2025 (the latter published by the organiser)."
   },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2023-05-31",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "赛事方确认了 VCC 2025 名次，但其总结也指出纯 AI 方法未稳定胜过统计基线；一项独立研究显示 scFoundation 未胜过简单线性基线。",
+    "en": "The organiser confirmed the VCC 2025 ranking but its wrap-up notes pure AI methods did not consistently beat statistical baselines; an independent study found scFoundation did not beat simple linear baselines."
   },
-  "paper_v1": {
-   "date": "2023-05-31",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
-   "verification": "verified",
-   "note": null
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "百图生科（BioMap）2020 年成立，总部北京，在苏州、香港与美国 Palo Alto 设办公点，创始团队来自百度及百度风投，做 xTrimo 系列生命科学基础模型；scFoundation 另有清华大学作者。",
+      "en": "BioMap was founded in 2020 and is headquartered in Beijing with offices in Suzhou, Hong Kong and Palo Alto; its founding team came from Baidu and Baidu Ventures, and it builds the xTrimo life-science foundation models. scFoundation also has Tsinghua University authors."
+    },
+    "funding": {
+      "zh": "风投支持：2021 年 A 轮逾 1 亿美元，GGV Capital 领投、百度等参与；据媒体转述公司口径，累计风险投资超 2 亿美元。2026-03 媒体称已秘密递交港交所上市申请（中金、摩根士丹利、瑞银承办），公司未公告。",
+      "en": "Venture-backed: a Series A of over USD 100 million in 2021 led by GGV Capital with Baidu among the participants; media quoting the company put total venture funding above USD 200 million. In 2026-03 media reported a confidential Hong Kong listing filing with CICC, Morgan Stanley and UBS, which the company has not announced."
+    },
+    "products_partnerships": {
+      "zh": "2023-10 与赛诺菲合作开发生物药 AI 模块（首付 1,000 万美元，含里程碑潜在总额逾 10 亿美元）；同门有蛋白语言模型 xTrimoPGLM。",
+      "en": "A 2023-10 collaboration with Sanofi on biologics AI modules (USD 10 million upfront, potentially over USD 1 billion with milestones); the protein language model xTrimoPGLM is a sibling."
+    },
+    "related_models": [
+      "model-xtrimopglm",
+      "model-scgpt-geneformer",
+      "model-state"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  "journal_online": {
-   "date": "2024-06-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Methods 在线发表（登记机构记录；卷期为 2024-08）",
-    "en": "Nature Methods online (registry record; issue dated 2024-08)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.1038/s41592-024-02305-7",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-12",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "VCC 2025 官方总结公布 xTrimoSCPerturb 总排名第 1",
-   "en": "Official VCC 2025 wrap-up names xTrimoSCPerturb overall first"
-  },
-  "event_kind": "results-published",
-  "timestamp_utc": null,
-  "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-  "verification": "partial",
-  "description": {
-   "zh": "赛事方公布名次，未公布数值、论文或权重；scFoundation 仓库 2025-11 仅有 README 修改",
-   "en": "The organiser published the ranking but no scores, paper or weights; the scFoundation repository had only README edits in 2025-11"
-  },
-  "note": {
-   "zh": "总结页的具体日期本轮未取到，只有月级证据",
-   "en": "The wrap-up's exact day was not retrieved; month-level evidence only"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有赛事结果公布",
-  "en": "Challenge result published within 12 months"
- },
- "what_it_does": {
-  "zh": "scFoundation 是约 1 亿参数、用约 2 万个基因表达谱预训练的非对称 Transformer，论文报告表达增强、药物响应、扰动预测、细胞类型注释等下游任务。xTrimoSCPerturb 是团队为 Arc Virtual Cell Challenge 2025 构建的方案，官方描述为深度学习加经典统计特征、基于改进的 scFoundation 重新预训练；与 [[m:model-scgpt-geneformer|scGPT/Geneformer]] 这类通用基线不同，它是针对单一赛事的任务化方案。",
-  "en": "scFoundation is an asymmetric Transformer of about 100M parameters pretrained on expression profiles over about 20k genes; the paper reports downstream tasks such as expression enhancement, drug response, perturbation prediction and cell-type annotation. xTrimoSCPerturb is the team's entry for the Arc Virtual Cell Challenge 2025, described as deep learning plus classical statistical features on a re-pretrained modified scFoundation; unlike general baselines such as [[m:model-scgpt-geneformer|scGPT/Geneformer]] it is a task-specific solution for one challenge."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "scFoundation 预训练用超过 5,000 万个人类单细胞转录组",
-    "en": "scFoundation pretraining used over 50 million human single-cell transcriptomes"
-   },
-   "source_url": "https://doi.org/10.1038/s41592-024-02305-7"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "赛事发放的 H1 扰动数据由 Arc 自产，用于微调，不是开发方自产",
-    "en": "The H1 perturbation data were produced by Arc and issued to teams for fine-tuning, not generated by the developer"
-   },
-   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-24-vcc",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "赛事方官方总结列为 VCC 2025 总排名第 1；各项指标数值未公开。另有独立研究把 scFoundation 与简单线性基线对比，结论不利",
-    "en": "Ranked overall first in the organiser's official VCC 2025 wrap-up, with no per-metric values published. A separate independent study compared scFoundation with simple linear baselines, with unfavourable results"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "独立扰动预测评测",
-    "en": "Independent perturbation-prediction study"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "5 个基础模型加 2 个深度模型对比刻意简化的线性基线，单扰动与双扰动均无一胜过基线，scFoundation 在列",
-    "en": "Five foundation models plus two deep models against deliberately simple linear baselines on single and double perturbations; none beat the baseline, scFoundation included"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "scFoundation 论文下游任务",
-    "en": "scFoundation paper downstream tasks"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "表达增强、药物响应、细胞类型注释、基因模块推断等，作者自报",
-    "en": "Expression enhancement, drug response, cell-type annotation, gene-module inference and others; author-reported"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：scFoundation 在多种单细胞下游任务上表现领先；xTrimoSCPerturb 在 VCC 2025 获总排名第 1（后者为赛事方公布）。",
-  "en": "Developers report: scFoundation leads on many single-cell downstream tasks; xTrimoSCPerturb ranked first overall in VCC 2025 (the latter published by the organiser)."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "赛事方确认了 VCC 2025 名次，但其总结也指出纯 AI 方法未稳定胜过统计基线；一项独立研究显示 scFoundation 未胜过简单线性基线。",
-  "en": "The organiser confirmed the VCC 2025 ranking but its wrap-up notes pure AI methods did not consistently beat statistical baselines; an independent study found scFoundation did not beat simple linear baselines."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "百图生科（BioMap）2020 年成立，总部北京，在苏州、香港与美国 Palo Alto 设办公点，创始团队来自百度及百度风投，做 xTrimo 系列生命科学基础模型；scFoundation 另有清华大学作者。",
-   "en": "BioMap was founded in 2020 and is headquartered in Beijing with offices in Suzhou, Hong Kong and Palo Alto; its founding team came from Baidu and Baidu Ventures, and it builds the xTrimo life-science foundation models. scFoundation also has Tsinghua University authors."
-  },
-  "funding": {
-   "zh": "风投支持：2021 年 A 轮逾 1 亿美元，GGV Capital 领投、百度等参与；据媒体转述公司口径，累计风险投资超 2 亿美元。2026-03 媒体称已秘密递交港交所上市申请（中金、摩根士丹利、瑞银承办），公司未公告。",
-   "en": "Venture-backed: a Series A of over USD 100 million in 2021 led by GGV Capital with Baidu among the participants; media quoting the company put total venture funding above USD 200 million. In 2026-03 media reported a confidential Hong Kong listing filing with CICC, Morgan Stanley and UBS, which the company has not announced."
-  },
-  "products_partnerships": {
-   "zh": "2023-10 与赛诺菲合作开发生物药 AI 模块（首付 1,000 万美元，含里程碑潜在总额逾 10 亿美元）；同门有蛋白语言模型 xTrimoPGLM。",
-   "en": "A 2023-10 collaboration with Sanofi on biologics AI modules (USD 10 million upfront, potentially over USD 1 billion with milestones); the protein language model xTrimoPGLM is a sibling."
-  },
-  "related_models": [
-   "model-xtrimopglm",
-   "model-scgpt-geneformer",
-   "model-state"
+  "reading_notes": [
+    {
+      "zh": "VCC 第 1 名是真实的官方结果，但赛事方自己也指出纯 AI 方法没有稳定胜过统计基线。",
+      "en": "The VCC first place is a genuine official result, but the organiser itself notes pure AI methods did not consistently beat statistical baselines."
+    },
+    {
+      "zh": "没有公开数值和权重，名次无法换算成可比较的精度，外部也无法复现。",
+      "en": "With no public scores or weights, the rank cannot be turned into comparable accuracy and cannot be reproduced."
+    },
+    {
+      "zh": "scFoundation 的独立评测普遍不利，这是单细胞基础模型方向的共同问题。",
+      "en": "Independent evaluations of scFoundation are generally unfavourable, a problem shared across single-cell foundation models."
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "VCC 第 1 名是真实的官方结果，但赛事方自己也指出纯 AI 方法没有稳定胜过统计基线。",
-   "en": "The VCC first place is a genuine official result, but the organiser itself notes pure AI methods did not consistently beat statistical baselines."
+  "caveats": [
+    {
+      "zh": "xTrimoSCPerturb 未开源、无论文，结构与数值均未公开。",
+      "en": "xTrimoSCPerturb is unreleased with no paper; architecture and scores are not public."
+    },
+    {
+      "zh": "站上原写 Nature Methods 2024-08 为卷期月份，在线发表日为 2024-06-06。",
+      "en": "The site's Nature Methods 2024-08 is the issue month; online publication was 2024-06-06."
+    },
+    {
+      "zh": "训练数据全为观测数据，没有自产扰动训练集。",
+      "en": "Training data are observational only, with no self-generated perturbation set."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+      "title": {
+        "zh": "VCC 2025 官方总结",
+        "en": "Official VCC 2025 wrap-up"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41592-024-02305-7",
+      "title": {
+        "zh": "scFoundation 期刊论文",
+        "en": "scFoundation journal paper"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
+      "title": {
+        "zh": "scFoundation 预印本",
+        "en": "scFoundation preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/biomap-research/scFoundation",
+      "title": {
+        "zh": "scFoundation 代码仓库",
+        "en": "scFoundation repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41592-025-02772-6",
+      "title": {
+        "zh": "独立扰动预测评测论文",
+        "en": "Independent perturbation-prediction evaluation paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "release_milestones.journal_online",
+      "was": "2024-08（卷期）",
+      "now": "2024-06-06（在线发表）",
+      "source_url": "https://api.crossref.org/works/10.1038/s41592-024-02305-7",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.weights_license",
+      "was": {
+        "zh": "记 scFoundation 代码与权重均为 Apache-2.0",
+        "en": "scFoundation code and weights were both recorded as Apache-2.0"
+      },
+      "now": {
+        "zh": "Apache-2.0 只覆盖代码；权重受 BioMap 的 scFoundation 许可约束，仅限非商业研究，禁止商用、军事与非法用途",
+        "en": "Apache-2.0 covers only the code; the weights are bound by BioMap's scFoundation licence, limited to non-commercial research and barring commercial, military and illegal use"
+      },
+      "source_url": "https://github.com/biomap-research/scFoundation/blob/main/MODEL_LICENSE",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update",
+    "training_data.b_private_licensed",
+    "background.funding"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/xtrimoscperturb-scfoundation/"
   },
-  {
-   "zh": "没有公开数值和权重，名次无法换算成可比较的精度，外部也无法复现。",
-   "en": "With no public scores or weights, the rank cannot be turned into comparable accuracy and cannot be reproduced."
+  "names_full_null_reason": {
+    "zh": "两个名称均无展开全名",
+    "en": "Neither name has an expanded form"
   },
-  {
-   "zh": "scFoundation 的独立评测普遍不利，这是单细胞基础模型方向的共同问题。",
-   "en": "Independent evaluations of scFoundation are generally unfavourable, a problem shared across single-cell foundation models."
-  }
- ],
- "caveats": [
-  {
-   "zh": "xTrimoSCPerturb 未开源、无论文，结构与数值均未公开。",
-   "en": "xTrimoSCPerturb is unreleased with no paper; architecture and scores are not public."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "站上原写 Nature Methods 2024-08 为卷期月份，在线发表日为 2024-06-06。",
-   "en": "The site's Nature Methods 2024-08 is the issue month; online publication was 2024-06-06."
-  },
-  {
-   "zh": "训练数据全为观测数据，没有自产扰动训练集。",
-   "en": "Training data are observational only, with no self-generated perturbation set."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-   "title": {
-    "zh": "VCC 2025 官方总结",
-    "en": "Official VCC 2025 wrap-up"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41592-024-02305-7",
-   "title": {
-    "zh": "scFoundation 期刊论文",
-    "en": "scFoundation journal paper"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542705",
-   "title": {
-    "zh": "scFoundation 预印本",
-    "en": "scFoundation preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/biomap-research/scFoundation",
-   "title": {
-    "zh": "scFoundation 代码仓库",
-    "en": "scFoundation repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41592-025-02772-6",
-   "title": {
-    "zh": "独立扰动预测评测论文",
-    "en": "Independent perturbation-prediction evaluation paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "release_milestones.journal_online",
-   "was": "2024-08（卷期）",
-   "now": "2024-06-06（在线发表）",
-   "source_url": "https://api.crossref.org/works/10.1038/s41592-024-02305-7",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "open_status.weights_license",
-   "was": {
-    "zh": "记 scFoundation 代码与权重均为 Apache-2.0",
-    "en": "scFoundation code and weights were both recorded as Apache-2.0"
-   },
-   "now": {
-    "zh": "Apache-2.0 只覆盖代码；权重受 BioMap 的 scFoundation 许可约束，仅限非商业研究，禁止商用、军事与非法用途",
-    "en": "Apache-2.0 covers only the code; the weights are bound by BioMap's scFoundation licence, limited to non-commercial research and barring commercial, military and illegal use"
-   },
-   "source_url": "https://github.com/biomap-research/scFoundation/blob/main/MODEL_LICENSE",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "latest_update",
-  "training_data.b_private_licensed",
-  "background.funding"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-xtrimoscperturb-scfoundation/",
-  "en": "/bio/benchmark/models/xtrimoscperturb-scfoundation/"
- },
- "names_full_null_reason": {
-  "zh": "两个名称均无展开全名",
-  "en": "Neither name has an expanded form"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库有开发公司页，但无该模型自身的实体页",
-  "en": "The site-wide entity library has a page for the developer but none for the model itself"
- },
- "status_head": null
+  "status_head": null
 }

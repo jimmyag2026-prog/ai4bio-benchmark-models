@@ -1,389 +1,385 @@
 {
- "id": "model-af2-multimer",
- "kind": "model",
- "short_slug": "af2-multimer",
- "names": {
-  "display": {
-   "zh": "AF2-Multimer",
-   "en": "AF2-Multimer"
+  "id": "model-af2-multimer",
+  "kind": "model",
+  "short_slug": "af2-multimer",
+  "names": {
+    "display": {
+      "zh": "AF2-Multimer",
+      "en": "AF2-Multimer"
+    },
+    "full": {
+      "zh": "AlphaFold2-Multimer",
+      "en": "AlphaFold2-Multimer"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "AlphaFold2-Multimer",
+      "AlphaFold-Multimer",
+      "AF2-Multimer",
+      "AF-Multimer"
+    ],
+    "ambiguous_aliases": [
+      "AlphaFold2",
+      "AlphaFold"
+    ]
   },
-  "full": {
-   "zh": "AlphaFold2-Multimer",
-   "en": "AlphaFold2-Multimer"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一模型记录，v2.3 的 multimer v3 权重按版本写入里程碑，不另列成员",
+    "en": "Single-model record; the multimer v3 weights of v2.3 are a milestone, not a family member"
   },
-  "full_null_reason": null,
-  "aliases": [
-   "AlphaFold2-Multimer",
-   "AlphaFold-Multimer",
-   "AF2-Multimer",
-   "AF-Multimer"
+  "domain": "structure",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": [
-   "AlphaFold2",
-   "AlphaFold"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一模型记录，v2.3 的 multimer v3 权重按版本写入里程碑，不另列成员",
-  "en": "Single-model record; the multimer v3 weights of v2.3 are a milestone, not a family member"
- },
- "domain": "structure",
- "domains_secondary": [
-  "protein"
- ],
- "one_liner": {
-  "zh": "AF2 的多链微调版，蛋白复合物预测的经典基线",
-  "en": "Multi-chain fine-tune of AF2; the classic protein-complex baseline"
- },
- "org": {
-  "names": [
-   "Google DeepMind"
+  "one_liner": {
+    "zh": "AF2 的多链微调版，蛋白复合物预测的经典基线",
+    "en": "Multi-chain fine-tune of AF2; the classic protein-complex baseline"
+  },
+  "org": {
+    "names": [
+      "Google DeepMind"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "GB"
   ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "GB"
- ],
- "model_class": {
-  "zh": "共折叠（仅蛋白复合物）",
-  "en": "Co-folding (protein complexes only)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "CC BY 4.0 (per site record; official source governs)",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与参数随 AlphaFold 仓库发布；许可条款以官方页面为准，本轮未复核文本",
-   "en": "Code and parameters ship with the AlphaFold repository; licence terms per the official page, text not re-verified this round"
-  }
- },
- "first_release": {
-  "date": "2021-10-04",
-  "precision": "day",
-  "event_kind": "paper-revision",
-  "basis": {
-   "zh": "bioRxiv 预印本《Protein complex prediction with AlphaFold-Multimer》v1",
-   "en": "bioRxiv preprint 'Protein complex prediction with AlphaFold-Multimer' v1"
+  "model_class": {
+    "zh": "共折叠（仅蛋白复合物）",
+    "en": "Co-folding (protein complexes only)"
   },
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2021.10.04.463034",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2021-10-04",
-   "precision": "day",
-   "event_kind": "paper-revision",
-   "basis": {
-    "zh": "bioRxiv 预印本 v1，最早可证公开证据",
-    "en": "bioRxiv preprint v1, earliest provable public evidence"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2021.10.04.463034",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "CC BY 4.0 (per site record; official source governs)",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与参数随 AlphaFold 仓库发布；许可条款以官方页面为准，本轮未复核文本",
+      "en": "Code and parameters ship with the AlphaFold repository; licence terms per the official page, text not re-verified this round"
+    }
   },
-  "paper_v1": {
-   "date": "2021-10-04",
-   "precision": "day",
-   "event_kind": "paper-revision",
-   "basis": {
-    "zh": "bioRxiv v1；未检出同题期刊论文",
-    "en": "bioRxiv v1; no journal version of the same paper found"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2021.10.04.463034",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": {
-   "date": "2022-12-13",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "AlphaFold v2.3.0 随版本发布 multimer v3 权重",
-    "en": "AlphaFold v2.3.0 shipped the multimer v3 weights"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/google-deepmind/alphafold/releases",
-   "verification": "verified",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2022-12-13",
-  "precision": "day",
-  "event_kind": "new-weights",
-  "basis": {
-   "zh": "AlphaFold v2.3.0 发布 multimer v3 权重",
-   "en": "AlphaFold v2.3.0 released the multimer v3 weights"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/google-deepmind/alphafold/releases",
-  "verification": "verified",
-  "note": null
- },
- "status": "superseded",
- "status_note": {
-  "zh": "蛋白复合物能力已由 [[m:model-alphafold3|AlphaFold 3]] 接替，本轮作基线保留",
-  "en": "Complex prediction superseded by [[m:model-alphafold3|AlphaFold 3]]; kept as a baseline"
- },
- "what_it_does": {
-  "zh": "在 AF2 上用多链数据微调，输出蛋白复合物结构与界面置信度（ipTM）。只处理蛋白，不处理小分子与核酸——这正是 [[m:model-alphafold3|AlphaFold 3]] 之后取代的部分；[[m:model-massivefold|MassiveFold]] 等大规模采样方法以它为引擎。",
-  "en": "Fine-tunes AF2 on multi-chain data to output protein-complex structures with an interface confidence (ipTM). Proteins only, no ligands or nucleic acids, which is what [[m:model-alphafold3|AlphaFold 3]] later superseded; large-scale sampling methods such as [[m:model-massivefold|MassiveFold]] use it as their engine."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PDB 多聚体、UniRef 等公开库；站上为知识性描述，未逐项核实",
-    "en": "PDB multimers, UniRef and similar public databases; described on the site as general knowledge, not checked item by item"
-   },
-   "source_url": "https://doi.org/10.1101/2021.10.04.463034"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "预印本只列公开库，未披露授权数据",
-    "en": "The preprint lists public databases only and discloses no licensed data"
-   },
-   "source_url": "https://doi.org/10.1101/2021.10.04.463034"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-22-capri",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "CASP15-CAPRI official assessment, assessor-run yardstick baseline",
-   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "官方评估中由评估方自行运行的标尺基线，原文无单独数值；本轮因此离开零配对名单",
-    "en": "An assessor-run yardstick baseline inside the official assessment, with no separate figure; this is why the model leaves the zero-pairing list this round"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "17 个异源二聚体无模板 benchmark",
-    "en": "Seventeen-heterodimer no-template benchmark"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "17 个异源二聚体、无模板设定下的界面准确度评测，不在本站 44 项之内（开发方自报）",
-    "en": "Interface accuracy on seventeen heterodimers in a no-template setting; not among the site's 44 benchmarks (developer-reported)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "近期 PDB 大复合物集",
-    "en": "Large recent-PDB complex set"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "4,446 个近期复合物、去冗余低模板界面的自建评测集，与加连接肽运行的 AF2 对照（自报）",
-    "en": "Developer-built set of 4,446 recent complexes with non-redundant low-template interfaces, compared against AF2 run with a linker (self-reported)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在异源与同源界面上，界面预测成功率都明显高于用连接肽拼接运行的 AlphaFold，包括无模板设定（自报）。",
-  "en": "Developers report: interface-prediction success is substantially higher than AlphaFold run with a linker, on both heteromeric and homomeric interfaces, including a no-template setting (self-reported)."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "它主要以第三方基线身份出现：CASP15-CAPRI 评估方以它为标尺，[[m:model-neuralplexer3|NeuralPLexer3]] 论文把它作标准对照复算。",
-  "en": "It appears mainly as a third-party baseline: the CASP15-CAPRI assessors used it as their yardstick and the [[m:model-neuralplexer3|NeuralPLexer3]] paper re-ran it as a standard comparison."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "Google DeepMind 是 Alphabet 旗下 AI 实验室，总部伦敦；DeepMind 2010 年创立、2014 年被 Google 收购，2023-04 与 Google Brain 合并为 Google DeepMind。",
-   "en": "Google DeepMind is Alphabet's AI lab in London; DeepMind was founded in 2010, acquired by Google in 2014 and merged with Google Brain into Google DeepMind in 2023-04."
-  },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "资金来自 Alphabet 内部预算，不单独融资",
-   "en": "Funded from Alphabet's internal budget, no separate rounds"
-  },
-  "products_partnerships": {
-   "zh": "前作为 AF2，后继为 [[m:model-alphafold3|AlphaFold 3]] 与 [[m:model-isodde|IsoDDE]]；[[m:model-massivefold|MassiveFold]] 在 AF2 系上做大规模采样。",
-   "en": "Successor to AF2 and predecessor of [[m:model-alphafold3|AlphaFold 3]] and [[m:model-isodde|IsoDDE]]; [[m:model-massivefold|MassiveFold]] runs large-scale sampling on the AF2 line."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-alphafold3",
-   "model-massivefold",
-   "model-isodde"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "它的价值是基线：新模型相对它的复合物界面提升，是衡量进步的最低要求。",
-   "en": "Its value is as a baseline: a new model's gain over it on complex interfaces is the minimum bar for progress."
-  },
-  {
-   "zh": "第三方论文给出的对照数字是对方复算的口径，不是开发方自报，不能混成一列。",
-   "en": "Comparison figures in third-party papers are those authors' own re-runs, not developer self-reports, and should not be pooled."
-  },
-  {
-   "zh": "缺少配体与核酸能力，不能用它做小分子或 RNA 方向的比较。",
-   "en": "It has no ligand or nucleic-acid capability, so it cannot anchor small-molecule or RNA comparisons."
-  },
-  {
-   "zh": "2022-12 之后只有修复与清理提交，按口径不算新一代模型。",
-   "en": "After 2022-12 only fixes and cleanup commits followed; none counts as a new model generation."
-  }
- ],
- "caveats": [
-  {
-   "zh": "本轮因 [[b:bench-22-capri|CAPRI]] 的官方评估基线身份离开零配对名单，该配对本身置信度只有中等。",
-   "en": "It leaves the zero-pairing list this round as an official [[b:bench-22-capri|CAPRI]] assessment baseline, though that pairing is only medium confidence."
-  },
-  {
-   "zh": "自建评测集与站外 benchmark 的成绩均为开发方自报，未检出独立复现。",
-   "en": "Figures on its own task set and on off-site benchmarks are developer-reported, with no independent replication found."
-  },
-  {
-   "zh": "训练数据只按知识性描述列出，未逐库核实规模。",
-   "en": "Training data is listed as general knowledge; per-database sizes are not verified."
-  },
-  {
-   "zh": "许可条款（代码 Apache-2.0、参数 CC BY 4.0）沿用旧记录，以官方页面为准。",
-   "en": "Licence terms (code Apache-2.0, parameters CC BY 4.0) follow the older record; the official page governs."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1101/2021.10.04.463034",
-   "title": {
-    "zh": "AlphaFold-Multimer bioRxiv 预印本",
-    "en": "AlphaFold-Multimer bioRxiv preprint"
-   },
-   "kind": "preprint",
-   "date": {
+  "first_release": {
     "date": "2021-10-04",
     "precision": "day",
     "event_kind": "paper-revision",
     "basis": {
-     "zh": "预印本 v1",
-     "en": "preprint v1"
+      "zh": "bioRxiv 预印本《Protein complex prediction with AlphaFold-Multimer》v1",
+      "en": "bioRxiv preprint 'Protein complex prediction with AlphaFold-Multimer' v1"
     },
     "timestamp_utc": null,
     "source_url": "https://doi.org/10.1101/2021.10.04.463034",
     "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://github.com/google-deepmind/alphafold/releases",
-   "title": {
-    "zh": "AlphaFold 仓库 release 列表",
-    "en": "AlphaFold repository releases"
-   },
-   "kind": "repository",
-   "date": {
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2021-10-04",
+      "precision": "day",
+      "event_kind": "paper-revision",
+      "basis": {
+        "zh": "bioRxiv 预印本 v1，最早可证公开证据",
+        "en": "bioRxiv preprint v1, earliest provable public evidence"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2021.10.04.463034",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2021-10-04",
+      "precision": "day",
+      "event_kind": "paper-revision",
+      "basis": {
+        "zh": "bioRxiv v1；未检出同题期刊论文",
+        "en": "bioRxiv v1; no journal version of the same paper found"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2021.10.04.463034",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": {
+      "date": "2022-12-13",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "AlphaFold v2.3.0 随版本发布 multimer v3 权重",
+        "en": "AlphaFold v2.3.0 shipped the multimer v3 weights"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/google-deepmind/alphafold/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
     "date": "2022-12-13",
     "precision": "day",
     "event_kind": "new-weights",
     "basis": {
-     "zh": "v2.3.0",
-     "en": "v2.3.0"
+      "zh": "AlphaFold v2.3.0 发布 multimer v3 权重",
+      "en": "AlphaFold v2.3.0 released the multimer v3 weights"
     },
     "timestamp_utc": null,
     "source_url": "https://github.com/google-deepmind/alphafold/releases",
     "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
-   "title": {
-    "zh": "CASP15-CAPRI 官方评估论文",
-    "en": "CASP15-CAPRI official assessment paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
+  "status": "superseded",
+  "status_note": {
+    "zh": "蛋白复合物能力已由 [[m:model-alphafold3|AlphaFold 3]] 接替，本轮作基线保留",
+    "en": "Complex prediction superseded by [[m:model-alphafold3|AlphaFold 3]]; kept as a baseline"
   },
-  {
-   "url": "https://arxiv.org/abs/2412.10743",
-   "title": {
-    "zh": "NeuralPLexer3 论文（第三方对照）",
-    "en": "NeuralPLexer3 paper (third-party comparison)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "benchmarks_reported",
-   "was": {
-    "zh": "零配对：无站内 benchmark 配对",
-    "en": "Zero pairings: no site benchmark pairing"
-   },
-   "now": {
-    "zh": "[[b:bench-22-capri|CAPRI]] 官方评估基线计入，本轮离开零配对名单",
-    "en": "Counted as an official [[b:bench-22-capri|CAPRI]] assessment baseline; leaves the zero-pairing list this round"
-   },
-   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
-   "date_found": "2026-11-16"
+  "what_it_does": {
+    "zh": "在 AF2 上用多链数据微调，输出蛋白复合物结构与界面置信度（ipTM）。只处理蛋白，不处理小分子与核酸——这正是 [[m:model-alphafold3|AlphaFold 3]] 之后取代的部分；[[m:model-massivefold|MassiveFold]] 等大规模采样方法以它为引擎。",
+    "en": "Fine-tunes AF2 on multi-chain data to output protein-complex structures with an interface confidence (ipTM). Proteins only, no ligands or nucleic acids, which is what [[m:model-alphafold3|AlphaFold 3]] later superseded; large-scale sampling methods such as [[m:model-massivefold|MassiveFold]] use it as their engine."
   },
-  {
-   "field": "first_release",
-   "was": {
-    "zh": "2021-10（仅到月）",
-    "en": "2021-10 (month only)"
-   },
-   "now": {
-    "zh": "2021-10-04（bioRxiv v1）",
-    "en": "2021-10-04 (bioRxiv v1)"
-   },
-   "source_url": "https://doi.org/10.1101/2021.10.04.463034",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "benchmarks_reported[0]",
-  "training_data.a_public",
-  "open_status.weights_license",
-  "open_status.code_license"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-af2-multimer/",
-  "en": "/bio/benchmark/models/af2-multimer/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PDB 多聚体、UniRef 等公开库；站上为知识性描述，未逐项核实",
+        "en": "PDB multimers, UniRef and similar public databases; described on the site as general knowledge, not checked item by item"
+      },
+      "source_url": "https://doi.org/10.1101/2021.10.04.463034"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "预印本只列公开库，未披露授权数据",
+        "en": "The preprint lists public databases only and discloses no licensed data"
+      },
+      "source_url": "https://doi.org/10.1101/2021.10.04.463034"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-22-capri",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "CASP15-CAPRI official assessment, assessor-run yardstick baseline",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "官方评估中由评估方自行运行的标尺基线，原文无单独数值；本轮因此离开零配对名单",
+        "en": "An assessor-run yardstick baseline inside the official assessment, with no separate figure; this is why the model leaves the zero-pairing list this round"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "17 个异源二聚体无模板 benchmark",
+        "en": "Seventeen-heterodimer no-template benchmark"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "17 个异源二聚体、无模板设定下的界面准确度评测，不在本站 44 项之内（开发方自报）",
+        "en": "Interface accuracy on seventeen heterodimers in a no-template setting; not among the site's 44 benchmarks (developer-reported)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "近期 PDB 大复合物集",
+        "en": "Large recent-PDB complex set"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "4,446 个近期复合物、去冗余低模板界面的自建评测集，与加连接肽运行的 AF2 对照（自报）",
+        "en": "Developer-built set of 4,446 recent complexes with non-redundant low-template interfaces, compared against AF2 run with a linker (self-reported)"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在异源与同源界面上，界面预测成功率都明显高于用连接肽拼接运行的 AlphaFold，包括无模板设定（自报）。",
+    "en": "Developers report: interface-prediction success is substantially higher than AlphaFold run with a linker, on both heteromeric and homomeric interfaces, including a no-template setting (self-reported)."
+  },
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "它主要以第三方基线身份出现：CASP15-CAPRI 评估方以它为标尺，[[m:model-neuralplexer3|NeuralPLexer3]] 论文把它作标准对照复算。",
+    "en": "It appears mainly as a third-party baseline: the CASP15-CAPRI assessors used it as their yardstick and the [[m:model-neuralplexer3|NeuralPLexer3]] paper re-ran it as a standard comparison."
+  },
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "Google DeepMind 是 Alphabet 旗下 AI 实验室，总部伦敦；DeepMind 2010 年创立、2014 年被 Google 收购，2023-04 与 Google Brain 合并为 Google DeepMind。",
+      "en": "Google DeepMind is Alphabet's AI lab in London; DeepMind was founded in 2010, acquired by Google in 2014 and merged with Google Brain into Google DeepMind in 2023-04."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "资金来自 Alphabet 内部预算，不单独融资",
+      "en": "Funded from Alphabet's internal budget, no separate rounds"
+    },
+    "products_partnerships": {
+      "zh": "前作为 AF2，后继为 [[m:model-alphafold3|AlphaFold 3]] 与 [[m:model-isodde|IsoDDE]]；[[m:model-massivefold|MassiveFold]] 在 AF2 系上做大规模采样。",
+      "en": "Successor to AF2 and predecessor of [[m:model-alphafold3|AlphaFold 3]] and [[m:model-isodde|IsoDDE]]; [[m:model-massivefold|MassiveFold]] runs large-scale sampling on the AF2 line."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-alphafold3",
+      "model-massivefold",
+      "model-isodde"
+    ]
+  },
+  "reading_notes": [
+    {
+      "zh": "它的价值是基线：新模型相对它的复合物界面提升，是衡量进步的最低要求。",
+      "en": "Its value is as a baseline: a new model's gain over it on complex interfaces is the minimum bar for progress."
+    },
+    {
+      "zh": "第三方论文给出的对照数字是对方复算的口径，不是开发方自报，不能混成一列。",
+      "en": "Comparison figures in third-party papers are those authors' own re-runs, not developer self-reports, and should not be pooled."
+    },
+    {
+      "zh": "缺少配体与核酸能力，不能用它做小分子或 RNA 方向的比较。",
+      "en": "It has no ligand or nucleic-acid capability, so it cannot anchor small-molecule or RNA comparisons."
+    },
+    {
+      "zh": "2022-12 之后只有修复与清理提交，按口径不算新一代模型。",
+      "en": "After 2022-12 only fixes and cleanup commits followed; none counts as a new model generation."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "本轮因 [[b:bench-22-capri|CAPRI]] 的官方评估基线身份离开零配对名单，该配对本身置信度只有中等。",
+      "en": "It leaves the zero-pairing list this round as an official [[b:bench-22-capri|CAPRI]] assessment baseline, though that pairing is only medium confidence."
+    },
+    {
+      "zh": "自建评测集与站外 benchmark 的成绩均为开发方自报，未检出独立复现。",
+      "en": "Figures on its own task set and on off-site benchmarks are developer-reported, with no independent replication found."
+    },
+    {
+      "zh": "训练数据只按知识性描述列出，未逐库核实规模。",
+      "en": "Training data is listed as general knowledge; per-database sizes are not verified."
+    },
+    {
+      "zh": "许可条款（代码 Apache-2.0、参数 CC BY 4.0）沿用旧记录，以官方页面为准。",
+      "en": "Licence terms (code Apache-2.0, parameters CC BY 4.0) follow the older record; the official page governs."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1101/2021.10.04.463034",
+      "title": {
+        "zh": "AlphaFold-Multimer bioRxiv 预印本",
+        "en": "AlphaFold-Multimer bioRxiv preprint"
+      },
+      "kind": "preprint",
+      "date": {
+        "date": "2021-10-04",
+        "precision": "day",
+        "event_kind": "paper-revision",
+        "basis": {
+          "zh": "预印本 v1",
+          "en": "preprint v1"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.1101/2021.10.04.463034",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphafold/releases",
+      "title": {
+        "zh": "AlphaFold 仓库 release 列表",
+        "en": "AlphaFold repository releases"
+      },
+      "kind": "repository",
+      "date": {
+        "date": "2022-12-13",
+        "precision": "day",
+        "event_kind": "new-weights",
+        "basis": {
+          "zh": "v2.3.0",
+          "en": "v2.3.0"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://github.com/google-deepmind/alphafold/releases",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
+      "title": {
+        "zh": "CASP15-CAPRI 官方评估论文",
+        "en": "CASP15-CAPRI official assessment paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.10743",
+      "title": {
+        "zh": "NeuralPLexer3 论文（第三方对照）",
+        "en": "NeuralPLexer3 paper (third-party comparison)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "benchmarks_reported",
+      "was": {
+        "zh": "零配对：无站内 benchmark 配对",
+        "en": "Zero pairings: no site benchmark pairing"
+      },
+      "now": {
+        "zh": "[[b:bench-22-capri|CAPRI]] 官方评估基线计入，本轮离开零配对名单",
+        "en": "Counted as an official [[b:bench-22-capri|CAPRI]] assessment baseline; leaves the zero-pairing list this round"
+      },
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": {
+        "zh": "2021-10（仅到月）",
+        "en": "2021-10 (month only)"
+      },
+      "now": {
+        "zh": "2021-10-04（bioRxiv v1）",
+        "en": "2021-10-04 (bioRxiv v1)"
+      },
+      "source_url": "https://doi.org/10.1101/2021.10.04.463034",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "benchmarks_reported[0]",
+    "training_data.a_public",
+    "open_status.weights_license",
+    "open_status.code_license"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/af2-multimer/"
+  },
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

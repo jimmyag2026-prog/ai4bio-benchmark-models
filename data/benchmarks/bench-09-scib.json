@@ -1,845 +1,839 @@
 {
- "id": "bench-09-scib",
- "kind": "benchmark",
- "nn": "09",
- "short_slug": "scib",
- "names": {
-  "display": {
-   "zh": "scIB (+Open Problems)",
-   "en": "scIB (+Open Problems)"
+  "id": "bench-09-scib",
+  "kind": "benchmark",
+  "nn": "09",
+  "short_slug": "scib",
+  "names": {
+    "display": {
+      "zh": "scIB (+Open Problems)",
+      "en": "scIB (+Open Problems)"
+    },
+    "full": {
+      "zh": "单细胞整合基准（scIB），含 Open Problems 批次整合任务",
+      "en": "Single-cell integration benchmark (scIB), with the Open Problems batch-integration task"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "scIB",
+      "scib",
+      "scib-metrics",
+      "Open Problems batch_integration",
+      "task_batch_integration"
+    ],
+    "ambiguous_aliases": [
+      "Open Problems"
+    ]
   },
-  "full": {
-   "zh": "单细胞整合基准（scIB），含 Open Problems 批次整合任务",
-   "en": "Single-cell integration benchmark (scIB), with the Open Problems batch-integration task"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "scIB",
-   "scib",
-   "scib-metrics",
-   "Open Problems batch_integration",
-   "task_batch_integration"
-  ],
-  "ambiguous_aliases": [
-   "Open Problems"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "scIB (paper and scib package)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2020-05-23",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "scIB 论文 bioRxiv v1",
-      "en": "scIB paper bioRxiv v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1101/2020.05.22.111161",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "scIB (paper and scib package)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2020-05-23",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "scIB 论文 bioRxiv v1",
+            "en": "scIB paper bioRxiv v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1101/2020.05.22.111161",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "scib-metrics (reimplementation)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2022-10-03",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "scib-metrics 首次 PyPI 上传",
+            "en": "First PyPI upload of scib-metrics"
+          },
+          "event_kind": "code-release",
+          "timestamp_utc": null,
+          "source_url": "https://pypi.org/project/scib-metrics/",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "NeurIPS 2021 multimodal single-cell competition",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2021",
+          "precision": "year",
+          "year_hint": null,
+          "basis": {
+            "zh": "Open Problems 承办的 NeurIPS 2021 竞赛（仅年份）",
+            "en": "NeurIPS 2021 competition hosted by Open Problems (year only)"
+          },
+          "event_kind": "challenge-open",
+          "timestamp_utc": null,
+          "source_url": "https://openproblems.bio/neurips_2021",
+          "verification": "partial",
+          "note": null
+        }
+      },
+      {
+        "name": "Open Problems batch_integration task",
+        "id_or_null": null,
+        "first_release": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "living benchmark 任务页；首次上线日期未取得",
+            "en": "Living-benchmark task page; first launch date not retrieved"
+          },
+          "event_kind": "first-public-evidence",
+          "timestamp_utc": null,
+          "source_url": "https://openproblems.bio/benchmarks/batch_integration",
+          "verification": "unverified",
+          "note": {
+            "zh": "未取得首发日期",
+            "en": "First launch date not retrieved"
+          }
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "家族条目：scIB 指标与包、scib-metrics 重实现、Open Problems 批次整合任务与 NeurIPS 2021 竞赛；scib 与 scib-metrics 数值不可互比",
+      "en": "Family: scIB metrics and package, the scib-metrics reimplementation, the Open Problems batch-integration task and the NeurIPS 2021 competition; scib and scib-metrics numbers differ."
     }
-   },
-   {
-    "name": "scib-metrics (reimplementation)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2022-10-03",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "scib-metrics 首次 PyPI 上传",
-      "en": "First PyPI upload of scib-metrics"
-     },
-     "event_kind": "code-release",
-     "timestamp_utc": null,
-     "source_url": "https://pypi.org/project/scib-metrics/",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "single-cell",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "B+C",
+  "type_note": {
+    "zh": "数据集套件加指标工具，另有 living 平台",
+    "en": "Dataset suite and metrics toolkit plus a living platform"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "回顾性，无盲测；真值为作者注释",
+      "en": "Retrospective, no blind test; author-annotation truth"
     }
-   },
-   {
-    "name": "NeurIPS 2021 multimodal single-cell competition",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2021",
-     "precision": "year",
-     "year_hint": null,
-     "basis": {
-      "zh": "Open Problems 承办的 NeurIPS 2021 竞赛（仅年份）",
-      "en": "NeurIPS 2021 competition hosted by Open Problems (year only)"
-     },
-     "event_kind": "challenge-open",
-     "timestamp_utc": null,
-     "source_url": "https://openproblems.bio/neurips_2021",
-     "verification": "partial",
-     "note": null
+  },
+  "publisher": {
+    "orgs": [
+      "Helmholtz Munich",
+      "Open Problems in Single-Cell Analysis (community consortium)"
+    ],
+    "org_type": "mixed"
+  },
+  "one_liner": {
+    "zh": "单细胞整合的默认度量：批次去除与生物保守两组指标，由 Open Problems 平台承接",
+    "en": "Default yardstick for single-cell integration, scoring batch removal against biological conservation; continued by Open Problems."
+  },
+  "first_release": {
+    "date": "2020-05-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "scIB 论文 bioRxiv v1（Nature Methods 在线 2021-12-23；PyPI scib 1.0.0 为 2021-10-24）",
+      "en": "bioRxiv v1 of the scIB paper (Nature Methods online 2021-12-23; PyPI scib 1.0.0 2021-10-24)"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1101/2020.05.22.111161",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2020-05-23",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "scIB 论文 bioRxiv v1",
+        "en": "scIB paper bioRxiv v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2020.05.22.111161",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2021-12-23",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Methods 在线（2022 年刊期）",
+        "en": "Nature Methods online (2022 issue)"
+      },
+      "event_kind": "journal-online",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41592-021-01336-8",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2021-10-24",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "PyPI scib 1.0.0",
+        "en": "PyPI scib 1.0.0"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://pypi.org/project/scib/",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-11-01",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "PyPI 上 scib-metrics 0.6.2 发布日",
+      "en": "Release date of scib-metrics 0.6.2 on PyPI"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": null,
+    "source_url": "https://pypi.org/project/scib-metrics/",
+    "verification": "verified",
+    "note": {
+      "zh": "站内另记任务仓库 2026-11-03 发布 v2.1.0-rc3，未复核",
+      "en": "Site page also notes a task-repo v2.1.0-rc3 on 2026-11-03; not re-verified"
+    },
+    "description": {
+      "zh": "scib-metrics 0.6.2 在 PyPI 发布；scib 仓库 2026-04-27 发布 1.2.1（rpy2 修复），此前 1.2.0 加入 Moran's I。",
+      "en": "scib-metrics 0.6.2 released on PyPI; scib GitHub release 1.2.1 on 2026-04-27 (rpy2 fix) after 1.2.0 added Moran's I."
     }
-   },
-   {
-    "name": "Open Problems batch_integration task",
-    "id_or_null": null,
-    "first_release": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "living benchmark 任务页；首次上线日期未取得",
-      "en": "Living-benchmark task page; first launch date not retrieved"
-     },
-     "event_kind": "first-public-evidence",
-     "timestamp_utc": null,
-     "source_url": "https://openproblems.bio/benchmarks/batch_integration",
-     "verification": "unverified",
-     "note": {
-      "zh": "未取得首发日期",
-      "en": "First launch date not retrieved"
-     }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "living benchmark 不预告版本；各组件未公布下一版日期。",
+    "en": "Living benchmark with no announced schedule; no component announces a next-version date."
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "经 Open Problems 持续运行；整合任务接近饱和",
+    "en": "Active via Open Problems living benchmark; integration task near saturation"
+  },
+  "scale": {
+    "summary": {
+      "zh": "原论文：16 种方法、13 个任务、85 个批次、14 项指标；Open Problems 2025 版 12 个任务",
+      "en": "Original paper: 16 methods, 13 tasks, 85 batches, 14 metrics; Open Problems: 12 tasks in the 2025 version."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "整合方法",
+          "en": "Integration methods"
+        },
+        "value": "16",
+        "unit": null,
+        "version": "Nature Methods 2022 (68 with preprocessing combinations)"
+      },
+      {
+        "label": {
+          "zh": "整合任务",
+          "en": "Integration tasks"
+        },
+        "value": "13",
+        "unit": null,
+        "version": "Nature Methods 2022"
+      },
+      {
+        "label": {
+          "zh": "批次",
+          "en": "Batches"
+        },
+        "value": "85",
+        "unit": null,
+        "version": "Nature Methods 2022"
+      },
+      {
+        "label": {
+          "zh": "指标",
+          "en": "Metrics"
+        },
+        "value": "14",
+        "unit": null,
+        "version": "Nature Methods 2022"
+      },
+      {
+        "label": {
+          "zh": "细胞数",
+          "en": "Cells"
+        },
+        "value": ">1.2M",
+        "unit": "cells",
+        "version": "Nature Methods 2022"
+      },
+      {
+        "label": {
+          "zh": "Open Problems 任务数",
+          "en": "Open Problems tasks"
+        },
+        "value": "12",
+        "unit": null,
+        "version": "Nat Biotechnol 2025 version"
+      },
+      {
+        "label": {
+          "zh": "批次整合任务数据集",
+          "en": "Batch-integration task datasets"
+        },
+        "value": "6",
+        "unit": null,
+        "version": "Open Problems task page, read 2026-11"
+      }
+    ]
+  },
+  "wetlab_refresh": "accumulating",
+  "wetlab_note": {
+    "zh": "不新增实验；Open Problems 不定期从公开图谱新增数据集与任务",
+    "en": "No new experiments; Open Problems adds datasets and tasks irregularly from public atlases."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "单细胞数据整合质量：去除技术批次效应，同时保留细胞类型、轨迹等生物变异",
+      "en": "Single-cell data integration quality: batch removal against preservation of biological variation."
+    },
+    "truth": {
+      "zh": "各数据集作者给定的细胞类型注释与实验批次元数据，非实测金标准",
+      "en": "Author-provided cell-type annotations and batch metadata, not an experimental gold standard."
+    },
+    "metric_primary": {
+      "zh": "总分 = 0.4×批次去除 + 0.6×生物保守",
+      "en": "Overall = 0.4 × batch removal + 0.6 × bio-conservation"
+    },
+    "metric_secondary": [
+      {
+        "zh": "批次：batch ASW、iLISI、kBET 等",
+        "en": "Batch: batch ASW, iLISI, kBET and others"
+      },
+      {
+        "zh": "生物：ARI/NMI、cLISI、isolated label 等",
+        "en": "Bio: ARI/NMI, cLISI, isolated label and others"
+      }
+    ],
+    "version_traps": {
+      "zh": "须声明用 scib 还是 scib-metrics（数值不可互比）；Open Problems 版本与数据集集合随时间变化",
+      "en": "State scib or scib-metrics (numbers not comparable); Open Problems versions and dataset sets change over time."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
+      "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
+    },
+    "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
+    "snapshot_date": {
+      "date": "2025-02-10",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://openproblems.bio/benchmarks/batch_integration",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://openproblems.bio/benchmarks/batch_integration",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "embed_cell_types_jittered (positive control)",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
+          "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
+        },
+        "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
+        "source_type": "board",
+        "date": {
+          "date": "2025-02-10",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://openproblems.bio/benchmarks/batch_integration",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://openproblems.bio/benchmarks/batch_integration",
+        "note": {
+          "zh": "阳性对照，非模型；名次由数据文件推得，页面无总分",
+          "en": "Positive control, not a model; rank derived from the data file, page shows no overall score"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 4,
+        "model_label": "scanvi",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
+          "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
+        },
+        "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
+        "source_type": "board",
+        "date": {
+          "date": "2025-02-10",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
+        "note": {
+          "zh": "非本站模型；排名最高的非对照方法；名次由数据文件推得",
+          "en": "Not a site model; top non-control method; rank derived from the data file"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 18,
+        "model_label": "scgpt_zeroshot",
+        "model_id": "model-scgpt-geneformer",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
+          "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
+        },
+        "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
+        "source_type": "board",
+        "date": {
+          "date": "2025-02-10",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
+        "note": {
+          "zh": "零样本 scGPT；6 个数据集中 2 个运行失败计 0；名次为推得值",
+          "en": "Zero-shot scGPT; failed on 2 of 6 datasets, counted as 0; derived rank"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 23,
+        "model_label": "geneformer",
+        "model_id": "model-scgpt-geneformer",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
+          "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
+        },
+        "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
+        "source_type": "board",
+        "date": {
+          "date": "2025-02-10",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
+        "note": {
+          "zh": "Geneformer；2 个数据集缺失计 0，均值低于不整合对照；名次为推得值",
+          "en": "Geneformer; 2 datasets missing (0), mean below the no-integration control; derived rank"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 25,
+        "model_label": "scprint",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
+          "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
+        },
+        "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
+        "source_type": "board",
+        "date": {
+          "date": "2025-02-10",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
+        "note": {
+          "zh": "scPRINT v1（非 scPRINT-2）；结果全部缺失，名次反映失败而非性能",
+          "en": "scPRINT v1 (not scPRINT-2); all results missing, so the rank reflects failure, not performance"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "榜单页只按缩放总均值排序、不显示数值总分；推得的均值不作头条。",
+      "en": "The board orders by scaled overall mean but shows no numeric overall score; derived means are not used as a headline."
+    },
+    "caveat": {
+      "zh": "名次由榜单自带数据文件推得，含对照方法；结果为 2025-01 运行；[[m:model-aido-cell|AIDO.Cell]] 与 [[m:model-scprint-2|scPRINT-2]] 未上榜，原论文不含基础模型",
+      "en": "Ranks derived from the board's data file and include controls; results run 2025-01; [[m:model-aido-cell|AIDO.Cell]] and [[m:model-scprint-2|scPRINT-2]] are not on the board; the 2022 paper has no foundation models."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-scgpt-geneformer",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2023.04.30.538439v2.full",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "仅 scGPT（PBMC10K）自报；Geneformer 不适用；族条目",
+        "en": "scGPT only (PBMC10K), self-reported; Geneformer not applicable; family entry"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-aido-cell",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://huggingface.co/genbio-ai/GB.Cell-100M",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "disputed",
+      "note": {
+        "zh": "模型卡称零样本聚类最优，未提 scIB、无数字",
+        "en": "Model card claims zero-shot clustering SOTA; scIB not named, no numbers"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-scprint-2",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "disputed",
+      "note": {
+        "zh": "摘要未提 scIB",
+        "en": "Abstract does not name scIB"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-scimilarity",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/foundation_models/v0.1.0/results.json",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "网页是图表，数值读自结果仓库 JSON；页面无发布日期",
+        "en": "The page is chart-only, values come from the results repository JSON, and the page has no release date"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-scanvi",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "网页是图表，数值读自结果仓库 JSON",
+        "en": "Chart-only page; values read from the results repository JSON"
+      },
+      "resolution": {
+        "zh": "基础模型榜 v0.1.0 中它只是“最佳标准方法”基线的组成；独立条目在批次整合榜",
+        "en": "On the foundation-model board v0.1.0 it is only part of the 'best standard method' baseline; its own entry is on the batch-integration board"
+      }
+    },
+    {
+      "model_id": "model-uce",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "网页是图表，数值读自结果仓库 JSON；与网页内嵌数据一致",
+        "en": "The page is chart-only; values come from the results JSON and match the data embedded in the page"
+      },
+      "resolution": {
+        "zh": "榜单条目取自 Open Problems 结果仓库；论文另用 scIB 指标在 Tabula Sapiens v2 上自报相对提升",
+        "en": "Board entries come from the Open Problems results repository; the paper separately reports relative gains with scIB metrics on Tabula Sapiens v2"
+      }
+    },
+    {
+      "model_id": "model-harmony",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "网页是图表，数值读自结果仓库 JSON；结果标注 build_main，未写包版本；v2.1.0-rc3（2026-11-03）也含 Harmony，未登记",
+        "en": "Chart-only page; values read from the results repository JSON; tagged build_main with no package version; v2.1.0-rc3 (2026-11-03) also holds Harmony and is not registered"
+      },
+      "resolution": {
+        "zh": "Open Problems 批次整合榜上的独立条目是 R 包 harmony；Python 移植 harmonypy 是榜上另一个方法",
+        "en": "The board entry is the R package harmony; the Python port harmonypy is a separate method on the board"
+      }
+    },
+    {
+      "model_id": "model-scvi",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "网页是图表，数值读自结果仓库 JSON；v2.1.0-rc3（2026-11-03）候选版里 scVI 在 6 个数据集上均运行失败，未登记",
+        "en": "Chart-only page; values read from the results repository JSON; in the v2.1.0-rc3 candidate (2026-11-03) scVI failed on all 6 datasets and is not registered"
+      },
+      "resolution": null
     }
-   }
   ],
-  "boundary": {
-   "zh": "家族条目：scIB 指标与包、scib-metrics 重实现、Open Problems 批次整合任务与 NeurIPS 2021 竞赛；scib 与 scib-metrics 数值不可互比",
-   "en": "Family: scIB metrics and package, the scib-metrics reimplementation, the Open Problems batch-integration task and the NeurIPS 2021 competition; scib and scib-metrics numbers differ."
-  }
- },
- "family_null_reason": null,
- "domain": "single-cell",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "B+C",
- "type_note": {
-  "zh": "数据集套件加指标工具，另有 living 平台",
-  "en": "Dataset suite and metrics toolkit plus a living platform"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "回顾性，无盲测；真值为作者注释",
-   "en": "Retrospective, no blind test; author-annotation truth"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Helmholtz Munich",
-   "Open Problems in Single-Cell Analysis (community consortium)"
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 6,
+    "by_relation": {
+      "official-participation": 5,
+      "self-reported-official-protocol": 1,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 2
+    }
+  },
+  "how_to_use": {
+    "zh": "安装 scib-metrics，以 batch 与细胞类型标签调用 Benchmarker；或经 Open Problems 流程提交新方法，无需湿实验。须声明 scib 或 scib-metrics，报权重敏感性与群内指标；基础模型须同报 HVG、Harmony、scVI 现场拟合基线，并区分零样本与微调。可搭配 [[b:bench-24-vcc|VCC 扰动预测]]。",
+    "en": "Install scib-metrics and call its Benchmarker with batch and cell-type keys, or submit a method through the Open Problems pipeline; no wet lab. State scib or scib-metrics, report weight sensitivity and within-type metrics; foundation models must add fitted HVG, Harmony and scVI baselines and separate zero-shot from fine-tuned. Pair with [[b:bench-24-vcc|VCC perturbation]]."
+  },
+  "pairs_with": [
+    "bench-24-vcc",
+    "bench-21-dream5"
   ],
-  "org_type": "mixed"
- },
- "one_liner": {
-  "zh": "单细胞整合的默认度量：批次去除与生物保守两组指标，由 Open Problems 平台承接",
-  "en": "Default yardstick for single-cell integration, scoring batch removal against biological conservation; continued by Open Problems."
- },
- "first_release": {
-  "date": "2020-05-23",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "scIB 论文 bioRxiv v1（Nature Methods 在线 2021-12-23；PyPI scib 1.0.0 为 2021-10-24）",
-   "en": "bioRxiv v1 of the scIB paper (Nature Methods online 2021-12-23; PyPI scib 1.0.0 2021-10-24)"
-  },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2020.05.22.111161",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2020-05-23",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "scIB 论文 bioRxiv v1",
-    "en": "scIB paper bioRxiv v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2020.05.22.111161",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2021-12-23",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Methods 在线（2022 年刊期）",
-    "en": "Nature Methods online (2022 issue)"
-   },
-   "event_kind": "journal-online",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41592-021-01336-8",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": {
-   "date": "2021-10-24",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "PyPI scib 1.0.0",
-    "en": "PyPI scib 1.0.0"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://pypi.org/project/scib/",
-   "verification": "verified",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-11-01",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "PyPI 上 scib-metrics 0.6.2 发布日",
-   "en": "Release date of scib-metrics 0.6.2 on PyPI"
-  },
-  "event_kind": "new-version",
-  "timestamp_utc": null,
-  "source_url": "https://pypi.org/project/scib-metrics/",
-  "verification": "verified",
-  "note": {
-   "zh": "站内另记任务仓库 2026-11-03 发布 v2.1.0-rc3，未复核",
-   "en": "Site page also notes a task-repo v2.1.0-rc3 on 2026-11-03; not re-verified"
-  },
-  "description": {
-   "zh": "scib-metrics 0.6.2 在 PyPI 发布；scib 仓库 2026-04-27 发布 1.2.1（rpy2 修复），此前 1.2.0 加入 Moran's I。",
-   "en": "scib-metrics 0.6.2 released on PyPI; scib GitHub release 1.2.1 on 2026-04-27 (rpy2 fix) after 1.2.0 added Moran's I."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "living benchmark 不预告版本；各组件未公布下一版日期。",
-  "en": "Living benchmark with no announced schedule; no component announces a next-version date."
- },
- "status": "active",
- "status_note": {
-  "zh": "经 Open Problems 持续运行；整合任务接近饱和",
-  "en": "Active via Open Problems living benchmark; integration task near saturation"
- },
- "scale": {
-  "summary": {
-   "zh": "原论文：16 种方法、13 个任务、85 个批次、14 项指标；Open Problems 2025 版 12 个任务",
-   "en": "Original paper: 16 methods, 13 tasks, 85 batches, 14 metrics; Open Problems: 12 tasks in the 2025 version."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "整合方法",
-     "en": "Integration methods"
+  "caveats": [
+    {
+      "zh": "真值是作者注释而非实验金标准；指标会饱和、排名对权重敏感，scib 与 scib-metrics 数值不可互比",
+      "en": "Ground truth is author annotation, not experimental gold standard; metrics saturate, rankings are weight-sensitive, and scib and scib-metrics numbers are not comparable."
     },
-    "value": "16",
-    "unit": null,
-    "version": "Nature Methods 2022 (68 with preprocessing combinations)"
-   },
-   {
-    "label": {
-     "zh": "整合任务",
-     "en": "Integration tasks"
+    {
+      "zh": "第三方研究称零样本 [[m:model-scgpt-geneformer|scGPT 与 Geneformer]] 在细胞类型分离上不如 HVG、Harmony、scVI；基线现场拟合、基础模型不微调，设定不对等",
+      "en": "A third-party study found zero-shot [[m:model-scgpt-geneformer|scGPT and Geneformer]] trail HVG, Harmony and scVI; baselines are fitted on target data and models are not fine-tuned."
     },
-    "value": "13",
-    "unit": null,
-    "version": "Nature Methods 2022"
-   },
-   {
-    "label": {
-     "zh": "批次",
-     "en": "Batches"
+    {
+      "zh": "batch ASW 近饱和；一项研究构造出 scIB 高分但结构迥异的嵌入；对细胞类型内变异不敏感",
+      "en": "Batch ASW is near saturation; one study built embeddings with high scIB scores but very different structure; within-type variation is missed."
     },
-    "value": "85",
-    "unit": null,
-    "version": "Nature Methods 2022"
-   },
-   {
-    "label": {
-     "zh": "指标",
-     "en": "Metrics"
+    {
+      "zh": "预训练语料可能与评测数据重叠；无训练/测试切分，在同一数据上整合与评分",
+      "en": "Pretraining corpora may overlap evaluation data; there is no train/test split, integration and scoring use the same data."
     },
-    "value": "14",
-    "unit": null,
-    "version": "Nature Methods 2022"
-   },
-   {
-    "label": {
-     "zh": "细胞数",
-     "en": "Cells"
-    },
-    "value": ">1.2M",
-    "unit": "cells",
-    "version": "Nature Methods 2022"
-   },
-   {
-    "label": {
-     "zh": "Open Problems 任务数",
-     "en": "Open Problems tasks"
-    },
-    "value": "12",
-    "unit": null,
-    "version": "Nat Biotechnol 2025 version"
-   },
-   {
-    "label": {
-     "zh": "批次整合任务数据集",
-     "en": "Batch-integration task datasets"
-    },
-    "value": "6",
-    "unit": null,
-    "version": "Open Problems task page, read 2026-11"
-   }
-  ]
- },
- "wetlab_refresh": "accumulating",
- "wetlab_note": {
-  "zh": "不新增实验；Open Problems 不定期从公开图谱新增数据集与任务",
-  "en": "No new experiments; Open Problems adds datasets and tasks irregularly from public atlases."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "单细胞数据整合质量：去除技术批次效应，同时保留细胞类型、轨迹等生物变异",
-   "en": "Single-cell data integration quality: batch removal against preservation of biological variation."
-  },
-  "truth": {
-   "zh": "各数据集作者给定的细胞类型注释与实验批次元数据，非实测金标准",
-   "en": "Author-provided cell-type annotations and batch metadata, not an experimental gold standard."
-  },
-  "metric_primary": {
-   "zh": "总分 = 0.4×批次去除 + 0.6×生物保守",
-   "en": "Overall = 0.4 × batch removal + 0.6 × bio-conservation"
-  },
-  "metric_secondary": [
-   {
-    "zh": "批次：batch ASW、iLISI、kBET 等",
-    "en": "Batch: batch ASW, iLISI, kBET and others"
-   },
-   {
-    "zh": "生物：ARI/NMI、cLISI、isolated label 等",
-    "en": "Bio: ARI/NMI, cLISI, isolated label and others"
-   }
+    {
+      "zh": "整合分数不对应任何实验命中率，最多是下游注释与图谱构建的代理",
+      "en": "Integration scores map to no experimental hit rate; at most a proxy for annotation and atlas building."
+    }
   ],
-  "version_traps": {
-   "zh": "须声明用 scib 还是 scib-metrics（数值不可互比）；Open Problems 版本与数据集集合随时间变化",
-   "en": "State scib or scib-metrics (numbers not comparable); Open Problems versions and dataset sets change over time."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
-   "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
-  },
-  "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
-  "snapshot_date": {
-   "date": "2025-02-10",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://openproblems.bio/benchmarks/batch_integration",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://openproblems.bio/benchmarks/batch_integration",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "embed_cell_types_jittered (positive control)",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
-     "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41592-021-01336-8",
+      "title": {
+        "zh": "scIB 论文（Nature Methods 2022）",
+        "en": "scIB paper (Nature Methods 2022)"
+      },
+      "kind": "journal",
+      "date": null
     },
-    "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
-    "source_type": "board",
-    "date": {
-     "date": "2025-02-10",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://openproblems.bio/benchmarks/batch_integration",
-     "verification": "verified",
-     "note": null
+    {
+      "url": "https://doi.org/10.1101/2020.05.22.111161",
+      "title": {
+        "zh": "scIB 预印本（bioRxiv 2020）",
+        "en": "scIB preprint (bioRxiv 2020)"
+      },
+      "kind": "preprint",
+      "date": null
     },
-    "url": "https://openproblems.bio/benchmarks/batch_integration",
-    "note": {
-     "zh": "阳性对照，非模型；名次由数据文件推得，页面无总分",
-     "en": "Positive control, not a model; rank derived from the data file, page shows no overall score"
+    {
+      "url": "https://openproblems.bio/benchmarks/batch_integration",
+      "title": {
+        "zh": "Open Problems 批次整合榜单",
+        "en": "Open Problems batch-integration board"
+      },
+      "kind": "leaderboard",
+      "date": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 4,
-    "model_label": "scanvi",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
-     "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
+    {
+      "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
+      "title": {
+        "zh": "Open Problems 榜单数据文件",
+        "en": "Open Problems board data file"
+      },
+      "kind": "repository",
+      "date": null
     },
-    "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
-    "source_type": "board",
-    "date": {
-     "date": "2025-02-10",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
-     "verification": "verified",
-     "note": null
+    {
+      "url": "https://pypi.org/project/scib-metrics/",
+      "title": {
+        "zh": "scib-metrics（PyPI）",
+        "en": "scib-metrics (PyPI)"
+      },
+      "kind": "package-registry",
+      "date": null
     },
-    "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
-    "note": {
-     "zh": "非本站模型；排名最高的非对照方法；名次由数据文件推得",
-     "en": "Not a site model; top non-control method; rank derived from the data file"
+    {
+      "url": "https://pypi.org/project/scib/",
+      "title": {
+        "zh": "scib（PyPI）",
+        "en": "scib (PyPI)"
+      },
+      "kind": "package-registry",
+      "date": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 18,
-    "model_label": "scgpt_zeroshot",
-    "model_id": "model-scgpt-geneformer",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
-     "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11030530/",
+      "title": {
+        "zh": "Open Problems 平台预印本",
+        "en": "Open Problems platform preprint"
+      },
+      "kind": "preprint",
+      "date": null
     },
-    "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
-    "source_type": "board",
-    "date": {
-     "date": "2025-02-10",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
-     "verification": "verified",
-     "note": null
+    {
+      "url": "https://link.springer.com/article/10.1186/s13059-025-03574-x",
+      "title": {
+        "zh": "基础模型零样本评测（Genome Biol 2025）",
+        "en": "Zero-shot foundation-model evaluation (Genome Biol 2025)"
+      },
+      "kind": "third-party-paper",
+      "date": null
     },
-    "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
-    "note": {
-     "zh": "零样本 scGPT；6 个数据集中 2 个运行失败计 0；名次为推得值",
-     "en": "Zero-shot scGPT; failed on 2 of 6 datasets, counted as 0; derived rank"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 23,
-    "model_label": "geneformer",
-    "model_id": "model-scgpt-geneformer",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
-     "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
-    },
-    "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
-    "source_type": "board",
-    "date": {
-     "date": "2025-02-10",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
-    "note": {
-     "zh": "Geneformer；2 个数据集缺失计 0，均值低于不整合对照；名次为推得值",
-     "en": "Geneformer; 2 datasets missing (0), mean below the no-integration control; derived rank"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 25,
-    "model_label": "scprint",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "Open Problems 批次整合：每数据集缩放后 13 项 scIB 指标均值，再对 6 个数据集取平均（失败或缺失计 0）",
-     "en": "Open Problems batch integration: mean of 13 scaled scIB metrics per dataset, averaged over 6 datasets (failed or missing runs count as 0)"
-    },
-    "eval_set": "Open Problems task_batch_integration, 6 CELLxGENE Census datasets; results run 2025-01 (website data commit 2025-02-10); page shows release 2.1.0-rc3 / stable v2.0.0",
-    "source_type": "board",
-    "date": {
-     "date": "2025-02-10",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
-    "note": {
-     "zh": "scPRINT v1（非 scPRINT-2）；结果全部缺失，名次反映失败而非性能",
-     "en": "scPRINT v1 (not scPRINT-2); all results missing, so the rank reflects failure, not performance"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "url": "https://link.springer.com/article/10.1186/s13059-025-03869-z",
+      "title": {
+        "zh": "scIB-E 补充指标（Genome Biol 2025）",
+        "en": "scIB-E extended metrics (Genome Biol 2025)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "榜单页只按缩放总均值排序、不显示数值总分；推得的均值不作头条。",
-   "en": "The board orders by scaled overall mean but shows no numeric overall score; derived means are not used as a headline."
-  },
-  "caveat": {
-   "zh": "名次由榜单自带数据文件推得，含对照方法；结果为 2025-01 运行；[[m:model-aido-cell|AIDO.Cell]] 与 [[m:model-scprint-2|scPRINT-2]] 未上榜，原论文不含基础模型",
-   "en": "Ranks derived from the board's data file and include controls; results run 2025-01; [[m:model-aido-cell|AIDO.Cell]] and [[m:model-scprint-2|scPRINT-2]] are not on the board; the 2022 paper has no foundation models."
-  },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-scgpt-geneformer",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2023.04.30.538439v2.full",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "仅 scGPT（PBMC10K）自报；Geneformer 不适用；族条目",
-    "en": "scGPT only (PBMC10K), self-reported; Geneformer not applicable; family entry"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-aido-cell",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://huggingface.co/genbio-ai/GB.Cell-100M",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "disputed",
-   "note": {
-    "zh": "模型卡称零样本聚类最优，未提 scIB、无数字",
-    "en": "Model card claims zero-shot clustering SOTA; scIB not named, no numbers"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-scprint-2",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "disputed",
-   "note": {
-    "zh": "摘要未提 scIB",
-    "en": "Abstract does not name scIB"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-scimilarity",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/foundation_models/v0.1.0/results.json",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "网页是图表，数值读自结果仓库 JSON；页面无发布日期",
-    "en": "The page is chart-only, values come from the results repository JSON, and the page has no release date"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-scanvi",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "网页是图表，数值读自结果仓库 JSON",
-    "en": "Chart-only page; values read from the results repository JSON"
-   },
-   "resolution": {
-    "zh": "基础模型榜 v0.1.0 中它只是“最佳标准方法”基线的组成；独立条目在批次整合榜",
-    "en": "On the foundation-model board v0.1.0 it is only part of the 'best standard method' baseline; its own entry is on the batch-integration board"
-   }
-  },
-  {
-   "model_id": "model-uce",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "网页是图表，数值读自结果仓库 JSON；与网页内嵌数据一致",
-    "en": "The page is chart-only; values come from the results JSON and match the data embedded in the page"
-   },
-   "resolution": {
-    "zh": "榜单条目取自 Open Problems 结果仓库；论文另用 scIB 指标在 Tabula Sapiens v2 上自报相对提升",
-    "en": "Board entries come from the Open Problems results repository; the paper separately reports relative gains with scIB metrics on Tabula Sapiens v2"
-   }
-  },
-  {
-   "model_id": "model-harmony",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "网页是图表，数值读自结果仓库 JSON；结果标注 build_main，未写包版本；v2.1.0-rc3（2026-11-03）也含 Harmony，未登记",
-    "en": "Chart-only page; values read from the results repository JSON; tagged build_main with no package version; v2.1.0-rc3 (2026-11-03) also holds Harmony and is not registered"
-   },
-   "resolution": {
-    "zh": "Open Problems 批次整合榜上的独立条目是 R 包 harmony；Python 移植 harmonypy 是榜上另一个方法",
-    "en": "The board entry is the R package harmony; the Python port harmonypy is a separate method on the board"
-   }
-  },
-  {
-   "model_id": "model-scvi",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "网页是图表，数值读自结果仓库 JSON；v2.1.0-rc3（2026-11-03）候选版里 scVI 在 6 个数据集上均运行失败，未登记",
-    "en": "Chart-only page; values read from the results repository JSON; in the v2.1.0-rc3 candidate (2026-11-03) scVI failed on all 6 datasets and is not registered"
-   },
-   "resolution": null
+  "corrections": [
+    {
+      "field": "latest_update / version",
+      "was": "scib-metrics v0.5.8 latest; scib repository has no formal release",
+      "now": "scib-metrics 0.6.2 (2026-11-01); scib GitHub releases 1.2.0 / 1.2.1 (2026-04)",
+      "reason": {
+        "zh": "站上版本信息过期：scib-metrics 最新为 0.6.2，scib 已有 GitHub release（PyPI 最后上传仍为 1.1.7，2025-01-13）。",
+        "en": "Site version info was stale: scib-metrics latest is 0.6.2 and scib now has GitHub releases (last PyPI upload still 1.1.7, 2025-01-13)."
+      },
+      "source_url": "https://pypi.org/project/scib-metrics/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "ranking.headline",
+      "was": "headline pointing to a derived overall mean",
+      "now": "null",
+      "reason": {
+        "zh": "榜单页不显示数值总分，推得均值不作为可显示分数。",
+        "en": "The board shows no numeric overall score, so derived means are not displayable scores."
+      },
+      "source_url": "https://openproblems.bio/benchmarks/batch_integration",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "family.members[2]",
+    "family.members[3]",
+    "ranking.entries",
+    "models_reported[1]",
+    "models_reported[2]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/scib/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 6,
-  "by_relation": {
-   "official-participation": 5,
-   "self-reported-official-protocol": 1,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 2
-  }
- },
- "how_to_use": {
-  "zh": "安装 scib-metrics，以 batch 与细胞类型标签调用 Benchmarker；或经 Open Problems 流程提交新方法，无需湿实验。须声明 scib 或 scib-metrics，报权重敏感性与群内指标；基础模型须同报 HVG、Harmony、scVI 现场拟合基线，并区分零样本与微调。可搭配 [[b:bench-24-vcc|VCC 扰动预测]]。",
-  "en": "Install scib-metrics and call its Benchmarker with batch and cell-type keys, or submit a method through the Open Problems pipeline; no wet lab. State scib or scib-metrics, report weight sensitivity and within-type metrics; foundation models must add fitted HVG, Harmony and scVI baselines and separate zero-shot from fine-tuned. Pair with [[b:bench-24-vcc|VCC perturbation]]."
- },
- "pairs_with": [
-  "bench-24-vcc",
-  "bench-21-dream5"
- ],
- "caveats": [
-  {
-   "zh": "真值是作者注释而非实验金标准；指标会饱和、排名对权重敏感，scib 与 scib-metrics 数值不可互比",
-   "en": "Ground truth is author annotation, not experimental gold standard; metrics saturate, rankings are weight-sensitive, and scib and scib-metrics numbers are not comparable."
-  },
-  {
-   "zh": "第三方研究称零样本 [[m:model-scgpt-geneformer|scGPT 与 Geneformer]] 在细胞类型分离上不如 HVG、Harmony、scVI；基线现场拟合、基础模型不微调，设定不对等",
-   "en": "A third-party study found zero-shot [[m:model-scgpt-geneformer|scGPT and Geneformer]] trail HVG, Harmony and scVI; baselines are fitted on target data and models are not fine-tuned."
-  },
-  {
-   "zh": "batch ASW 近饱和；一项研究构造出 scIB 高分但结构迥异的嵌入；对细胞类型内变异不敏感",
-   "en": "Batch ASW is near saturation; one study built embeddings with high scIB scores but very different structure; within-type variation is missed."
-  },
-  {
-   "zh": "预训练语料可能与评测数据重叠；无训练/测试切分，在同一数据上整合与评分",
-   "en": "Pretraining corpora may overlap evaluation data; there is no train/test split, integration and scoring use the same data."
-  },
-  {
-   "zh": "整合分数不对应任何实验命中率，最多是下游注释与图谱构建的代理",
-   "en": "Integration scores map to no experimental hit rate; at most a proxy for annotation and atlas building."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41592-021-01336-8",
-   "title": {
-    "zh": "scIB 论文（Nature Methods 2022）",
-    "en": "scIB paper (Nature Methods 2022)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2020.05.22.111161",
-   "title": {
-    "zh": "scIB 预印本（bioRxiv 2020）",
-    "en": "scIB preprint (bioRxiv 2020)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://openproblems.bio/benchmarks/batch_integration",
-   "title": {
-    "zh": "Open Problems 批次整合榜单",
-    "en": "Open Problems batch-integration board"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://raw.githubusercontent.com/openproblems-bio/website/main/results/batch_integration/data/results.json",
-   "title": {
-    "zh": "Open Problems 榜单数据文件",
-    "en": "Open Problems board data file"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/scib-metrics/",
-   "title": {
-    "zh": "scib-metrics（PyPI）",
-    "en": "scib-metrics (PyPI)"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/scib/",
-   "title": {
-    "zh": "scib（PyPI）",
-    "en": "scib (PyPI)"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11030530/",
-   "title": {
-    "zh": "Open Problems 平台预印本",
-    "en": "Open Problems platform preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://link.springer.com/article/10.1186/s13059-025-03574-x",
-   "title": {
-    "zh": "基础模型零样本评测（Genome Biol 2025）",
-    "en": "Zero-shot foundation-model evaluation (Genome Biol 2025)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://link.springer.com/article/10.1186/s13059-025-03869-z",
-   "title": {
-    "zh": "scIB-E 补充指标（Genome Biol 2025）",
-    "en": "scIB-E extended metrics (Genome Biol 2025)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update / version",
-   "was": "scib-metrics v0.5.8 latest; scib repository has no formal release",
-   "now": "scib-metrics 0.6.2 (2026-11-01); scib GitHub releases 1.2.0 / 1.2.1 (2026-04)",
-   "reason": {
-    "zh": "站上版本信息过期：scib-metrics 最新为 0.6.2，scib 已有 GitHub release（PyPI 最后上传仍为 1.1.7，2025-01-13）。",
-    "en": "Site version info was stale: scib-metrics latest is 0.6.2 and scib now has GitHub releases (last PyPI upload still 1.1.7, 2025-01-13)."
-   },
-   "source_url": "https://pypi.org/project/scib-metrics/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "ranking.headline",
-   "was": "headline pointing to a derived overall mean",
-   "now": "null",
-   "reason": {
-    "zh": "榜单页不显示数值总分，推得均值不作为可显示分数。",
-    "en": "The board shows no numeric overall score, so derived means are not displayable scores."
-   },
-   "source_url": "https://openproblems.bio/benchmarks/batch_integration",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "family.members[2]",
-  "family.members[3]",
-  "ranking.entries",
-  "models_reported[1]",
-  "models_reported[2]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-09-scib/",
-  "en": "/bio/benchmark/benchmarks/scib/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

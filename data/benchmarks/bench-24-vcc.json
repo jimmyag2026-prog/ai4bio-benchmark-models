@@ -1,918 +1,912 @@
 {
- "id": "bench-24-vcc",
- "kind": "benchmark",
- "nn": "24",
- "short_slug": "vcc",
- "names": {
-  "display": {
-   "zh": "虚拟细胞挑战赛与扰动预测评测",
-   "en": "Virtual Cell Challenge and perturbation benchmarks"
+  "id": "bench-24-vcc",
+  "kind": "benchmark",
+  "nn": "24",
+  "short_slug": "vcc",
+  "names": {
+    "display": {
+      "zh": "虚拟细胞挑战赛与扰动预测评测",
+      "en": "Virtual Cell Challenge and perturbation benchmarks"
+    },
+    "full": {
+      "zh": "Virtual Cell Challenge（VCC）与 PerturBench 等单细胞扰动预测评测",
+      "en": "The Virtual Cell Challenge plus PerturBench and related single-cell perturbation benchmarks"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "Virtual Cell Challenge",
+      "VCC",
+      "VCC 2025",
+      "VCC 2026",
+      "PerturBench",
+      "cell-eval"
+    ],
+    "ambiguous_aliases": [
+      "Norman",
+      "Replogle",
+      "Adamson"
+    ]
   },
-  "full": {
-   "zh": "Virtual Cell Challenge（VCC）与 PerturBench 等单细胞扰动预测评测",
-   "en": "The Virtual Cell Challenge plus PerturBench and related single-cell perturbation benchmarks"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "Virtual Cell Challenge",
-   "VCC",
-   "VCC 2025",
-   "VCC 2026",
-   "PerturBench",
-   "cell-eval"
-  ],
-  "ambiguous_aliases": [
-   "Norman",
-   "Replogle",
-   "Adamson"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "PerturBench",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2024-08-20",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv 2408.10609 v1",
-      "en": "arXiv 2408.10609 v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2408.10609",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "PerturBench",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2024-08-20",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 2408.10609 v1",
+            "en": "arXiv 2408.10609 v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2408.10609",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "Virtual Cell Challenge 2025",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-06-26",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "挑战赛启动，数据集与排行榜开放（组织方公告）",
+            "en": "Challenge launch with datasets and leaderboard opened, per the organizer announcement"
+          },
+          "event_kind": "challenge-open",
+          "timestamp_utc": null,
+          "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "Virtual Cell Challenge 2026",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-08-20",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "2026 届公告，报名开放",
+            "en": "Announcement of the 2026 edition with registration open"
+          },
+          "event_kind": "challenge-open",
+          "timestamp_utc": null,
+          "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "VCC 是年度盲测挑战，PerturBench 与 Norman/Replogle/Adamson 套件是静态评测，cell-eval 只是评测工具；首发日取最早成员 PerturBench，不等于 VCC 的启动日。",
+      "en": "VCC is a yearly blind challenge while PerturBench and the Norman, Replogle and Adamson suites are static benchmarks and cell-eval is only a tool; the first release is the earliest member, PerturBench, not the VCC launch."
     }
-   },
-   {
-    "name": "Virtual Cell Challenge 2025",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-06-26",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "挑战赛启动，数据集与排行榜开放（组织方公告）",
-      "en": "Challenge launch with datasets and leaderboard opened, per the organizer announcement"
-     },
-     "event_kind": "challenge-open",
-     "timestamp_utc": null,
-     "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "single-cell",
+  "domains_secondary": [
+    "genomics-rna"
+  ],
+  "inclusion": "original-30",
+  "type": "A+B+C",
+  "type_note": {
+    "zh": "盲测挑战加静态扰动套件与评测工具",
+    "en": "A blind challenge plus static perturbation suites and an evaluation tool"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L4",
+    "range": [
+      "L2",
+      "L4"
+    ],
+    "qualifier": {
+      "zh": "VCC 为隐藏测试集盲测；静态部分与基线批评为 L2–L3",
+      "en": "VCC uses a hidden test set; the static suites and baseline critiques are L2-L3"
     }
-   },
-   {
-    "name": "Virtual Cell Challenge 2026",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-08-20",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "2026 届公告，报名开放",
-      "en": "Announcement of the 2026 edition with registration open"
-     },
-     "event_kind": "challenge-open",
-     "timestamp_utc": null,
-     "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
-     "verification": "verified",
-     "note": null
-    }
-   }
-  ],
-  "boundary": {
-   "zh": "VCC 是年度盲测挑战，PerturBench 与 Norman/Replogle/Adamson 套件是静态评测，cell-eval 只是评测工具；首发日取最早成员 PerturBench，不等于 VCC 的启动日。",
-   "en": "VCC is a yearly blind challenge while PerturBench and the Norman, Replogle and Adamson suites are static benchmarks and cell-eval is only a tool; the first release is the earliest member, PerturBench, not the VCC launch."
-  }
- },
- "family_null_reason": null,
- "domain": "single-cell",
- "domains_secondary": [
-  "genomics-rna"
- ],
- "inclusion": "original-30",
- "type": "A+B+C",
- "type_note": {
-  "zh": "盲测挑战加静态扰动套件与评测工具",
-  "en": "A blind challenge plus static perturbation suites and an evaluation tool"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L4",
-  "range": [
-   "L2",
-   "L4"
-  ],
-  "qualifier": {
-   "zh": "VCC 为隐藏测试集盲测；静态部分与基线批评为 L2–L3",
-   "en": "VCC uses a hidden test set; the static suites and baseline critiques are L2-L3"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Arc Institute",
-   "Altos Labs"
-  ],
-  "org_type": "nonprofit-institute"
- },
- "one_liner": {
-  "zh": "唯一为评测专门生成 Perturb-seq 数据的挑战，但线性与均值基线仍难被打败",
-  "en": "The only challenge generating Perturb-seq data for evaluation, yet linear and mean baselines remain hard to beat"
- },
- "first_release": {
-  "date": "2024-08-20",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "家族中最早成员：PerturBench 的 arXiv v1（VCC 本身 2025-06-26 启动）",
-   "en": "Earliest family member: PerturBench's arXiv v1; VCC itself launched on 2025-06-26"
   },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2408.10609",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-08-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "PerturBench arXiv 2408.10609 v1",
-    "en": "PerturBench arXiv 2408.10609 v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2408.10609",
-   "verification": "verified",
-   "note": null
+  "publisher": {
+    "orgs": [
+      "Arc Institute",
+      "Altos Labs"
+    ],
+    "org_type": "nonprofit-institute"
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": {
-   "date": "2025-06-26",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "VCC 2025 启动，数据与排行榜开放",
-    "en": "VCC 2025 launch with data and leaderboard opened"
-   },
-   "event_kind": "challenge-open",
-   "timestamp_utc": null,
-   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025",
-   "verification": "verified",
-   "note": null
+  "one_liner": {
+    "zh": "唯一为评测专门生成 Perturb-seq 数据的挑战，但线性与均值基线仍难被打败",
+    "en": "The only challenge generating Perturb-seq data for evaluation, yet linear and mean baselines remain hard to beat"
   },
-  "official_announcement": {
-   "date": "2026-08-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "VCC 2026 公告，报名开放",
-    "en": "VCC 2026 announcement with registration open"
-   },
-   "event_kind": "challenge-open",
-   "timestamp_utc": null,
-   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-10-22",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "VCC 2026 终测集发放（组织方公告的赛程）",
-   "en": "Release of the VCC 2026 final test set, per the organizer's published schedule"
-  },
-  "event_kind": "new-round",
-  "timestamp_utc": null,
-  "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
-  "verification": "partial",
-  "note": {
-   "zh": "该日期未能对应到带日期的官方段落，按未核实显示。",
-   "en": "The date could not be matched to a dated official passage, so it is shown as unverified."
-  },
-  "description": {
-   "zh": "VCC 2026 终测集发放，终提交 2026-11-05 截止；截至 2026-11-16 结果未公布。",
-   "en": "The VCC 2026 final test set was released and final submissions closed on 2026-11-05; as of 2026-11-16 no results have been published."
-  }
- },
- "next_expected": {
-  "date": "2026-11",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "组织方赛程称 2026 届结果在 11 月中下旬公布（另有新闻稿写 12 月）",
-   "en": "The organizer schedule says the 2026 results come in mid-to-late November, while a press release says December"
-  },
-  "event_kind": "results-published",
-  "timestamp_utc": null,
-  "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
-  "verification": "unverified",
-  "note": null
- },
- "next_expected_null_reason": null,
- "status": "active",
- "status_note": {
-  "zh": "活跃：VCC 2026 已截止，结果尚未公布",
-  "en": "Active: VCC 2026 has closed and its results are not yet published"
- },
- "scale": {
-  "summary": {
-   "zh": "VCC 2025：约 30 万细胞、300 个扰动、300 多支终提交队；VCC 2026：六个细胞系，细胞数未公布。",
-   "en": "VCC 2025: about 300,000 cells, 300 perturbations and 300+ teams in the final round; VCC 2026: six cell lines with cell counts unpublished."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "细胞数（H1 hESC）",
-     "en": "Cells, H1 hESC"
-    },
-    "value": "~300000",
-    "unit": {
-     "zh": "个细胞",
-     "en": "cells"
-    },
-    "version": "VCC 2025"
-   },
-   {
-    "label": {
-     "zh": "CRISPRi 扰动数",
-     "en": "CRISPRi perturbations"
-    },
-    "value": "300",
-    "unit": null,
-    "version": "VCC 2025"
-   },
-   {
-    "label": {
-     "zh": "注册人数",
-     "en": "Registrations"
-    },
-    "value": "5000+",
-    "unit": {
-     "zh": "人",
-     "en": "people"
-    },
-    "version": "VCC 2025"
-   },
-   {
-    "label": {
-     "zh": "终提交队数",
-     "en": "Teams in the final round"
-    },
-    "value": "300+",
-    "unit": null,
-    "version": "VCC 2025"
-   },
-   {
-    "label": {
-     "zh": "细胞系（3 验证、3 终测，未复核）",
-     "en": "Cell lines, 3 validation and 3 final, not re-confirmed"
-    },
-    "value": "6",
-    "unit": null,
-    "version": "VCC 2026"
-   },
-   {
-    "label": {
-     "zh": "细胞数",
-     "en": "Cells"
-    },
-    "value": null,
-    "unit": null,
-    "version": "VCC 2026"
-   }
-  ]
- },
- "wetlab_refresh": "new",
- "wetlab_note": {
-  "zh": "是，年度：组织方自行做 Perturb-seq；2025 届约 30 万细胞，2026 届细胞数未公布。",
-  "en": "Yes, yearly: the organizers run their own Perturb-seq; the 2025 edition had about 300,000 cells and the 2026 cell count is unpublished."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "预测某基因被敲低后细胞转录组的变化，含未见扰动外推与未见细胞背景（2026 届为零样本）。",
-   "en": "Predict how a cell's transcriptome changes when a gene is knocked down, including unseen perturbations and unseen cell backgrounds, with the 2026 edition zero-shot."
-  },
-  "truth": {
-   "zh": "组织方新做的 CRISPRi Perturb-seq 测量；静态套件用已发表的 Norman、Replogle、Adamson 数据。",
-   "en": "Newly measured CRISPRi Perturb-seq data from the organizers; the static suites use published Norman, Replogle and Adamson data."
-  },
-  "metric_primary": {
-   "zh": "2025：PDS、DES、MAE 的聚合名次",
-   "en": "2025: aggregate rank over PDS, DES and MAE"
-  },
-  "metric_secondary": [
-   {
-    "zh": "Generalist Prize：7 项指标平均名次",
-    "en": "Generalist Prize: mean rank across 7 metrics"
-   },
-   {
-    "zh": "2026：cell-eval 新版六指标聚合",
-    "en": "2026: a six-metric aggregate in the new cell-eval"
-   },
-   {
-    "zh": "Pearson delta 与 AUPRC",
-    "en": "Pearson delta and AUPRC"
-   }
-  ],
-  "version_traps": {
-   "zh": "2025 届全集已公开，不再是盲测；两届指标体系不同，PDS 的 ℓ1/ℓ2 版本对预测尺度敏感，跨届名次不可比。",
-   "en": "The 2025 data are now public and no longer blind, the two editions use different metric sets, and the L1/L2 forms of PDS are sensitive to prediction scale, so ranks do not compare across editions."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
-   "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
-  },
-  "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
-  "snapshot_date": {
-   "date": "2025-12-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期；自报或第三方排名取最新条目日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "Team BM_xTVC, xTrimoSCPerturb (improved scFoundation architecture with protein-model embeddings)",
-    "model_id": "model-xtrimoscperturb-scfoundation",
-    "site_model": true,
-    "score": "rank 1 of 300+ final-round teams (board publishes ranks only, no numeric scores)",
-    "score_unit": null,
-    "metric": {
-     "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
-     "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
-    },
-    "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
-    "source_type": "board",
-    "date": {
-     "date": "2025-12-06",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "组织方总结页的发布日",
-      "en": "Publication date of the organizer wrap-up page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-    "note": {
-     "zh": "总冠军；组织方总结页只公布名次与奖项，任何队伍都没有数值分数。",
-     "en": "Overall winner; the organizer wrap-up publishes ranks and prizes only, with no numeric score for any team."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "Team XLearning Lab (fully connected network, ESM-2 embeddings, residual delta prediction)",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
-     "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
-    },
-    "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
-    "source_type": "board",
-    "date": {
-     "date": "2025-12-06",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "组织方总结页的发布日",
-      "en": "Publication date of the organizer wrap-up page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-    "note": {
-     "zh": "非本站模型；无公布数值。",
-     "en": "Not a site model; no numeric score published."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "Team Outlier, TransPert (summary-level statistical framework)",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
-     "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
-    },
-    "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
-    "source_type": "board",
-    "date": {
-     "date": "2025-12-06",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "组织方总结页的发布日",
-      "en": "Publication date of the organizer wrap-up page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-    "note": {
-     "zh": "非本站模型；无公布数值。",
-     "en": "Not a site model; no numeric score published."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "Team Altos Labs, go-with-the-flow (flow matching with a custom U-Net), Generalist Prize",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
-     "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
-    },
-    "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
-    "source_type": "board",
-    "date": {
-     "date": "2025-12-06",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "组织方总结页的发布日",
-      "en": "Publication date of the organizer wrap-up page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-    "note": {
-     "zh": "非本站模型；该奖按前 50 名终提交中 7 项指标的平均名次评选，无数值。",
-     "en": "Not a site model; the prize goes by mean rank over 7 metrics among the top 50 final entries, with no numbers."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "STATE",
-    "model_id": "model-state",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
-     "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
-    },
-    "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
-    "source_type": "self",
-    "date": {
-     "date": "2025-06",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本月份",
-      "en": "Month of the preprint"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.26.661135",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.26.661135",
-    "note": {
-     "zh": "不是参赛条目：组织方用其论文的四项指标定义 Generalist Prize；其自报的 Tahoe-100M 结果口径不同，不是榜单成绩。",
-     "en": "Not an entry: the organizers used four metrics from its paper to define the Generalist Prize, and its self-reported Tahoe-100M results use a different protocol and are not board results."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不同且非榜单，不作排名显示。",
-     "en": "A different protocol and not a board result, so nothing is shown in the ranking row."
-    }
-   }
-  ],
-  "headline": 0,
-  "best_site_model": null,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "2026 届（零样本、六细胞系）已于 2026-11-05 截止但截至 2026-11-16 未公布名次，当前名次仍是 2025 届；该榜只公布名次，从不公布数值。",
-   "en": "The 2026 edition closed on 2026-11-05 but had announced no standing as of 2026-11-16, so the current standing is still 2025; that board publishes ranks only, never scores."
-  },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-xtrimoscperturb-scfoundation",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "VCC 2025 总冠军（组织方总结页）；分数未公布。",
-    "en": "Overall winner of VCC 2025 per the organizer wrap-up; scores unpublished."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-c2s-scale",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v1.full",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "用自建数据集与指标，非 VCC 协议。",
-    "en": "Uses its own datasets and metrics, not the VCC protocol."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-cellfm",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.nature.com/articles/s41467-025-59926-5",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "Adamson 与 Norman 数据接 GEARS，非 VCC。",
-    "en": "Adamson and Norman data through GEARS, not VCC."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-stack",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.64898/2026.01.09.698608",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "自建扰动集；其 VCC 主张在模型页已被否。",
-    "en": "Own perturbation sets; its VCC claim is rejected on the model page."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-state",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arcinstitute.org/news/virtual-cell-model-state",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "在 Tahoe-100M 上用 cell-eval 自报；VCC 盲测分数未公布。",
-    "en": "Self-reported with cell-eval on Tahoe-100M; its VCC blind score is unpublished."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-tahoe-x1",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1101/2025.10.23.683759",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "自建评测，明确不是 VCC。",
-    "en": "An own benchmark, explicitly not VCC."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-x-cell",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://xaira-therapeutics.github.io/X-Cell",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "自建 iPSC 留出集；VCC 参赛未获证实。",
-    "en": "Own held-out iPSC set; VCC participation unconfirmed."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-lingshu-cell",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2603.25240",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "对 VCC 的 H1 排行榜做赛后评测，不是参赛。",
-    "en": "A post-hoc evaluation on the VCC H1 leaderboard rather than participation."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-scgpt-geneformer",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://doi.org/10.1038/s41592-025-02772-6",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "第三方在 Norman、Adamson 数据上的独立评测。",
-    "en": "Independent third-party evaluations on Norman and Adamson data."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-altos-flow-matching",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "页面写明该奖按 7 项指标平均名次评定；成员姓名不收录",
-    "en": "The page says the prize is judged on average rank over seven metrics; member names are not recorded"
-   },
-   "resolution": {
-    "zh": "获奖模型 go-with-the-flow 与论文 PRiMeFlow 的对应关系来自论文自述",
-    "en": "The link between the prize-winning go-with-the-flow and the paper's PRiMeFlow rests on the paper's own statement"
-   }
-  },
-  {
-   "model_id": "model-sclambda",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "预印本未经同行评审；指标是 PCC 与 2-Wasserstein，不是 GEARS 的 Pearson delta/MSE，数值不可与 GEARS 论文并排比较",
-    "en": "Preprint, not peer reviewed; metrics are PCC and 2-Wasserstein rather than the GEARS Pearson-delta/MSE, so values cannot be set beside GEARS-paper numbers"
-   },
-   "resolution": {
-    "zh": "使用公开扰动数据集，划分与指标和 GEARS 口径不完全相同",
-    "en": "Uses public perturbation datasets with splits and metrics that differ from the GEARS protocol"
-   }
-  }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 11,
-  "by_relation": {
-   "official-participation": 2,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 7,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 2,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "2025 届数据已公开可静态跑，真盲测只能参加下一届。必须同时报 mean、no-change 与线性基线，并用多指标（cosine 版 PDS、Pearson delta、AUPRC）加 PerturBench 的名次与 RMSD，不要只看单一 PDS。要知道对自家细胞系的泛化需自补 Perturb-seq，成本未公开。",
-  "en": "The 2025 data are public and can be run statically, but a real blind test means entering the next edition. Always report mean, no-change and linear baselines, use several metrics such as cosine PDS, Pearson delta and AUPRC plus PerturBench ranks and RMSD, and never rely on a single PDS. Generalization to one's own cell lines needs new Perturb-seq, whose cost is undisclosed."
- },
- "pairs_with": [
-  "bench-21-dream5",
-  "bench-09-scib",
-  "bench-08-enformer"
- ],
- "caveats": [
-  {
-   "zh": "2025 届指标可被尺度与变换投机：第三方分析显示 ℓ1/ℓ2 版 PDS 对预测尺度敏感，MAE 几乎所有提交都差于基线。",
-   "en": "The 2025 metrics can be gamed by scale and transformations: a third-party analysis shows L1/L2 PDS is sensitive to prediction scale and almost all submissions scored worse than baseline on MAE."
-  },
-  {
-   "zh": "多项独立评测显示深度与基础模型在扰动预测上并不稳定胜过 mean、no-change 或线性基线。",
-   "en": "Several independent evaluations find deep and foundation models do not reliably beat mean, no-change or linear baselines on perturbation prediction."
-  },
-  {
-   "zh": "榜单只给名次不给数值，300 个扰动下官方未说明名次差是否超出噪声。",
-   "en": "The board gives ranks without numbers, and with 300 perturbations the organizers never state whether rank gaps exceed noise."
-  },
-  {
-   "zh": "2025 届为单一细胞系，跨细胞泛化未被测到；全集现已公开，不再是盲测集。",
-   "en": "The 2025 edition used a single cell line so cross-cell generalization was untested, and the full data are now public and no longer blind."
-  },
-  {
-   "zh": "外部预训练与公开 Perturb-seq 可能与测试靶点重叠；无前瞻湿实验验证，也无分数到靶点发现命中率的证据。",
-   "en": "External pretraining and public Perturb-seq may overlap the test targets, and there is no prospective wet-lab validation nor evidence linking scores to target-discovery hit rates."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-   "title": {
-    "zh": "VCC 2025 组织方总结页",
-    "en": "Organizer wrap-up page for VCC 2025"
-   },
-   "kind": "official-site",
-   "date": {
-    "date": "2025-12-06",
-    "precision": "day",
-    "year_hint": null,
-    "basis": {
-     "zh": "总结页发布日",
-     "en": "Publication date of the wrap-up page"
-    },
-    "event_kind": "results-published",
-    "timestamp_utc": null,
-    "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-    "verification": "verified",
-    "note": null
-   }
-  },
-  {
-   "url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
-   "title": {
-    "zh": "VCC 2026 公告",
-    "en": "VCC 2026 announcement"
-   },
-   "kind": "official-site",
-   "date": {
-    "date": "2026-08-20",
-    "precision": "day",
-    "year_hint": null,
-    "basis": {
-     "zh": "公告发布日",
-     "en": "Publication date of the announcement"
-    },
-    "event_kind": "challenge-open",
-    "timestamp_utc": null,
-    "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
-    "verification": "verified",
-    "note": null
-   }
-  },
-  {
-   "url": "https://arxiv.org/abs/2408.10609",
-   "title": {
-    "zh": "PerturBench 论文",
-    "en": "PerturBench paper"
-   },
-   "kind": "preprint",
-   "date": {
+  "first_release": {
     "date": "2024-08-20",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "arXiv v1",
-     "en": "arXiv v1"
+      "zh": "家族中最早成员：PerturBench 的 arXiv v1（VCC 本身 2025-06-26 启动）",
+      "en": "Earliest family member: PerturBench's arXiv v1; VCC itself launched on 2025-06-26"
     },
     "event_kind": "paper-v1",
     "timestamp_utc": null,
     "source_url": "https://arxiv.org/abs/2408.10609",
     "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12328236/",
-   "title": {
-    "zh": "深度模型与线性基线对比（第三方）",
-    "en": "Third-party comparison of deep models against linear baselines"
-   },
-   "kind": "third-party-paper",
-   "date": null
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-08-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "PerturBench arXiv 2408.10609 v1",
+        "en": "PerturBench arXiv 2408.10609 v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2408.10609",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": {
+      "date": "2025-06-26",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "VCC 2025 启动，数据与排行榜开放",
+        "en": "VCC 2025 launch with data and leaderboard opened"
+      },
+      "event_kind": "challenge-open",
+      "timestamp_utc": null,
+      "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025",
+      "verification": "verified",
+      "note": null
+    },
+    "official_announcement": {
+      "date": "2026-08-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "VCC 2026 公告，报名开放",
+        "en": "VCC 2026 announcement with registration open"
+      },
+      "event_kind": "challenge-open",
+      "timestamp_utc": null,
+      "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+      "verification": "verified",
+      "note": null
+    }
   },
-  {
-   "url": "https://arxiv.org/html/2511.16954v1",
-   "title": {
-    "zh": "PDS 指标的第三方分析",
-    "en": "Third-party analysis of the PDS metric"
-   },
-   "kind": "third-party-paper",
-   "date": null
+  "latest_update": {
+    "date": "2026-10-22",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "VCC 2026 终测集发放（组织方公告的赛程）",
+      "en": "Release of the VCC 2026 final test set, per the organizer's published schedule"
+    },
+    "event_kind": "new-round",
+    "timestamp_utc": null,
+    "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+    "verification": "partial",
+    "note": {
+      "zh": "该日期未能对应到带日期的官方段落，按未核实显示。",
+      "en": "The date could not be matched to a dated official passage, so it is shown as unverified."
+    },
+    "description": {
+      "zh": "VCC 2026 终测集发放，终提交 2026-11-05 截止；截至 2026-11-16 结果未公布。",
+      "en": "The VCC 2026 final test set was released and final submissions closed on 2026-11-05; as of 2026-11-16 no results have been published."
+    }
   },
-  {
-   "url": "https://proceedings.mlr.press/v267/wenteler25a.html",
-   "title": {
-    "zh": "PertEval-scFM",
-    "en": "PertEval-scFM"
-   },
-   "kind": "paper",
-   "date": null
+  "next_expected": {
+    "date": "2026-11",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+      "zh": "组织方赛程称 2026 届结果在 11 月中下旬公布（另有新闻稿写 12 月）",
+      "en": "The organizer schedule says the 2026 results come in mid-to-late November, while a press release says December"
+    },
+    "event_kind": "results-published",
+    "timestamp_utc": null,
+    "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+    "verification": "unverified",
+    "note": null
+  },
+  "next_expected_null_reason": null,
+  "status": "active",
+  "status_note": {
+    "zh": "活跃：VCC 2026 已截止，结果尚未公布",
+    "en": "Active: VCC 2026 has closed and its results are not yet published"
+  },
+  "scale": {
+    "summary": {
+      "zh": "VCC 2025：约 30 万细胞、300 个扰动、300 多支终提交队；VCC 2026：六个细胞系，细胞数未公布。",
+      "en": "VCC 2025: about 300,000 cells, 300 perturbations and 300+ teams in the final round; VCC 2026: six cell lines with cell counts unpublished."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "细胞数（H1 hESC）",
+          "en": "Cells, H1 hESC"
+        },
+        "value": "~300000",
+        "unit": {
+          "zh": "个细胞",
+          "en": "cells"
+        },
+        "version": "VCC 2025"
+      },
+      {
+        "label": {
+          "zh": "CRISPRi 扰动数",
+          "en": "CRISPRi perturbations"
+        },
+        "value": "300",
+        "unit": null,
+        "version": "VCC 2025"
+      },
+      {
+        "label": {
+          "zh": "注册人数",
+          "en": "Registrations"
+        },
+        "value": "5000+",
+        "unit": {
+          "zh": "人",
+          "en": "people"
+        },
+        "version": "VCC 2025"
+      },
+      {
+        "label": {
+          "zh": "终提交队数",
+          "en": "Teams in the final round"
+        },
+        "value": "300+",
+        "unit": null,
+        "version": "VCC 2025"
+      },
+      {
+        "label": {
+          "zh": "细胞系（3 验证、3 终测，未复核）",
+          "en": "Cell lines, 3 validation and 3 final, not re-confirmed"
+        },
+        "value": "6",
+        "unit": null,
+        "version": "VCC 2026"
+      },
+      {
+        "label": {
+          "zh": "细胞数",
+          "en": "Cells"
+        },
+        "value": null,
+        "unit": null,
+        "version": "VCC 2026"
+      }
+    ]
+  },
+  "wetlab_refresh": "new",
+  "wetlab_note": {
+    "zh": "是，年度：组织方自行做 Perturb-seq；2025 届约 30 万细胞，2026 届细胞数未公布。",
+    "en": "Yes, yearly: the organizers run their own Perturb-seq; the 2025 edition had about 300,000 cells and the 2026 cell count is unpublished."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "预测某基因被敲低后细胞转录组的变化，含未见扰动外推与未见细胞背景（2026 届为零样本）。",
+      "en": "Predict how a cell's transcriptome changes when a gene is knocked down, including unseen perturbations and unseen cell backgrounds, with the 2026 edition zero-shot."
+    },
+    "truth": {
+      "zh": "组织方新做的 CRISPRi Perturb-seq 测量；静态套件用已发表的 Norman、Replogle、Adamson 数据。",
+      "en": "Newly measured CRISPRi Perturb-seq data from the organizers; the static suites use published Norman, Replogle and Adamson data."
+    },
+    "metric_primary": {
+      "zh": "2025：PDS、DES、MAE 的聚合名次",
+      "en": "2025: aggregate rank over PDS, DES and MAE"
+    },
+    "metric_secondary": [
+      {
+        "zh": "Generalist Prize：7 项指标平均名次",
+        "en": "Generalist Prize: mean rank across 7 metrics"
+      },
+      {
+        "zh": "2026：cell-eval 新版六指标聚合",
+        "en": "2026: a six-metric aggregate in the new cell-eval"
+      },
+      {
+        "zh": "Pearson delta 与 AUPRC",
+        "en": "Pearson delta and AUPRC"
+      }
+    ],
+    "version_traps": {
+      "zh": "2025 届全集已公开，不再是盲测；两届指标体系不同，PDS 的 ℓ1/ℓ2 版本对预测尺度敏感，跨届名次不可比。",
+      "en": "The 2025 data are now public and no longer blind, the two editions use different metric sets, and the L1/L2 forms of PDS are sensitive to prediction scale, so ranks do not compare across editions."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
+      "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
+    },
+    "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
+    "snapshot_date": {
+      "date": "2025-12-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期；自报或第三方排名取最新条目日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "Team BM_xTVC, xTrimoSCPerturb (improved scFoundation architecture with protein-model embeddings)",
+        "model_id": "model-xtrimoscperturb-scfoundation",
+        "site_model": true,
+        "score": "rank 1 of 300+ final-round teams (board publishes ranks only, no numeric scores)",
+        "score_unit": null,
+        "metric": {
+          "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
+          "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
+        },
+        "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
+        "source_type": "board",
+        "date": {
+          "date": "2025-12-06",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "组织方总结页的发布日",
+            "en": "Publication date of the organizer wrap-up page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+        "note": {
+          "zh": "总冠军；组织方总结页只公布名次与奖项，任何队伍都没有数值分数。",
+          "en": "Overall winner; the organizer wrap-up publishes ranks and prizes only, with no numeric score for any team."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "Team XLearning Lab (fully connected network, ESM-2 embeddings, residual delta prediction)",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
+          "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
+        },
+        "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
+        "source_type": "board",
+        "date": {
+          "date": "2025-12-06",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "组织方总结页的发布日",
+            "en": "Publication date of the organizer wrap-up page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+        "note": {
+          "zh": "非本站模型；无公布数值。",
+          "en": "Not a site model; no numeric score published."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "Team Outlier, TransPert (summary-level statistical framework)",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
+          "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
+        },
+        "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
+        "source_type": "board",
+        "date": {
+          "date": "2025-12-06",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "组织方总结页的发布日",
+            "en": "Publication date of the organizer wrap-up page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+        "note": {
+          "zh": "非本站模型；无公布数值。",
+          "en": "Not a site model; no numeric score published."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "Team Altos Labs, go-with-the-flow (flow matching with a custom U-Net), Generalist Prize",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
+          "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
+        },
+        "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
+        "source_type": "board",
+        "date": {
+          "date": "2025-12-06",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "组织方总结页的发布日",
+            "en": "Publication date of the organizer wrap-up page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+        "note": {
+          "zh": "非本站模型；该奖按前 50 名终提交中 7 项指标的平均名次评选，无数值。",
+          "en": "Not a site model; the prize goes by mean rank over 7 metrics among the top 50 final entries, with no numbers."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "STATE",
+        "model_id": "model-state",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "VCC 2025 终榜名次（PDS、DES、MAE 聚合）；Generalist Prize 为 7 项指标的平均名次",
+          "en": "VCC 2025 final rank aggregating PDS, DES and MAE, with the Generalist Prize as mean rank over 7 metrics"
+        },
+        "eval_set": "Virtual Cell Challenge 2025 final test set (H1 hESC, held-out CRISPRi perturbations)",
+        "source_type": "self",
+        "date": {
+          "date": "2025-06",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本月份",
+            "en": "Month of the preprint"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.26.661135",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.26.661135",
+        "note": {
+          "zh": "不是参赛条目：组织方用其论文的四项指标定义 Generalist Prize；其自报的 Tahoe-100M 结果口径不同，不是榜单成绩。",
+          "en": "Not an entry: the organizers used four metrics from its paper to define the Generalist Prize, and its self-reported Tahoe-100M results use a different protocol and are not board results."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不同且非榜单，不作排名显示。",
+          "en": "A different protocol and not a board result, so nothing is shown in the ranking row."
+        }
+      }
+    ],
+    "headline": 0,
+    "best_site_model": null,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "2026 届（零样本、六细胞系）已于 2026-11-05 截止但截至 2026-11-16 未公布名次，当前名次仍是 2025 届；该榜只公布名次，从不公布数值。",
+      "en": "The 2026 edition closed on 2026-11-05 but had announced no standing as of 2026-11-16, so the current standing is still 2025; that board publishes ranks only, never scores."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-xtrimoscperturb-scfoundation",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "VCC 2025 总冠军（组织方总结页）；分数未公布。",
+        "en": "Overall winner of VCC 2025 per the organizer wrap-up; scores unpublished."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-c2s-scale",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v1.full",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "用自建数据集与指标，非 VCC 协议。",
+        "en": "Uses its own datasets and metrics, not the VCC protocol."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-cellfm",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.nature.com/articles/s41467-025-59926-5",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "Adamson 与 Norman 数据接 GEARS，非 VCC。",
+        "en": "Adamson and Norman data through GEARS, not VCC."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-stack",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.64898/2026.01.09.698608",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "自建扰动集；其 VCC 主张在模型页已被否。",
+        "en": "Own perturbation sets; its VCC claim is rejected on the model page."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-state",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arcinstitute.org/news/virtual-cell-model-state",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "在 Tahoe-100M 上用 cell-eval 自报；VCC 盲测分数未公布。",
+        "en": "Self-reported with cell-eval on Tahoe-100M; its VCC blind score is unpublished."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-tahoe-x1",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1101/2025.10.23.683759",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "自建评测，明确不是 VCC。",
+        "en": "An own benchmark, explicitly not VCC."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-x-cell",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://xaira-therapeutics.github.io/X-Cell",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "自建 iPSC 留出集；VCC 参赛未获证实。",
+        "en": "Own held-out iPSC set; VCC participation unconfirmed."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-lingshu-cell",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2603.25240",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "对 VCC 的 H1 排行榜做赛后评测，不是参赛。",
+        "en": "A post-hoc evaluation on the VCC H1 leaderboard rather than participation."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-scgpt-geneformer",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://doi.org/10.1038/s41592-025-02772-6",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "第三方在 Norman、Adamson 数据上的独立评测。",
+        "en": "Independent third-party evaluations on Norman and Adamson data."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-altos-flow-matching",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "页面写明该奖按 7 项指标平均名次评定；成员姓名不收录",
+        "en": "The page says the prize is judged on average rank over seven metrics; member names are not recorded"
+      },
+      "resolution": {
+        "zh": "获奖模型 go-with-the-flow 与论文 PRiMeFlow 的对应关系来自论文自述",
+        "en": "The link between the prize-winning go-with-the-flow and the paper's PRiMeFlow rests on the paper's own statement"
+      }
+    },
+    {
+      "model_id": "model-sclambda",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "预印本未经同行评审；指标是 PCC 与 2-Wasserstein，不是 GEARS 的 Pearson delta/MSE，数值不可与 GEARS 论文并排比较",
+        "en": "Preprint, not peer reviewed; metrics are PCC and 2-Wasserstein rather than the GEARS Pearson-delta/MSE, so values cannot be set beside GEARS-paper numbers"
+      },
+      "resolution": {
+        "zh": "使用公开扰动数据集，划分与指标和 GEARS 口径不完全相同",
+        "en": "Uses public perturbation datasets with splits and metrics that differ from the GEARS protocol"
+      }
+    }
+  ],
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 11,
+    "by_relation": {
+      "official-participation": 2,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 7,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 2,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
+  },
+  "how_to_use": {
+    "zh": "2025 届数据已公开可静态跑，真盲测只能参加下一届。必须同时报 mean、no-change 与线性基线，并用多指标（cosine 版 PDS、Pearson delta、AUPRC）加 PerturBench 的名次与 RMSD，不要只看单一 PDS。要知道对自家细胞系的泛化需自补 Perturb-seq，成本未公开。",
+    "en": "The 2025 data are public and can be run statically, but a real blind test means entering the next edition. Always report mean, no-change and linear baselines, use several metrics such as cosine PDS, Pearson delta and AUPRC plus PerturBench ranks and RMSD, and never rely on a single PDS. Generalization to one's own cell lines needs new Perturb-seq, whose cost is undisclosed."
+  },
+  "pairs_with": [
+    "bench-21-dream5",
+    "bench-09-scib",
+    "bench-08-enformer"
+  ],
+  "caveats": [
+    {
+      "zh": "2025 届指标可被尺度与变换投机：第三方分析显示 ℓ1/ℓ2 版 PDS 对预测尺度敏感，MAE 几乎所有提交都差于基线。",
+      "en": "The 2025 metrics can be gamed by scale and transformations: a third-party analysis shows L1/L2 PDS is sensitive to prediction scale and almost all submissions scored worse than baseline on MAE."
+    },
+    {
+      "zh": "多项独立评测显示深度与基础模型在扰动预测上并不稳定胜过 mean、no-change 或线性基线。",
+      "en": "Several independent evaluations find deep and foundation models do not reliably beat mean, no-change or linear baselines on perturbation prediction."
+    },
+    {
+      "zh": "榜单只给名次不给数值，300 个扰动下官方未说明名次差是否超出噪声。",
+      "en": "The board gives ranks without numbers, and with 300 perturbations the organizers never state whether rank gaps exceed noise."
+    },
+    {
+      "zh": "2025 届为单一细胞系，跨细胞泛化未被测到；全集现已公开，不再是盲测集。",
+      "en": "The 2025 edition used a single cell line so cross-cell generalization was untested, and the full data are now public and no longer blind."
+    },
+    {
+      "zh": "外部预训练与公开 Perturb-seq 可能与测试靶点重叠；无前瞻湿实验验证，也无分数到靶点发现命中率的证据。",
+      "en": "External pretraining and public Perturb-seq may overlap the test targets, and there is no prospective wet-lab validation nor evidence linking scores to target-discovery hit rates."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+      "title": {
+        "zh": "VCC 2025 组织方总结页",
+        "en": "Organizer wrap-up page for VCC 2025"
+      },
+      "kind": "official-site",
+      "date": {
+        "date": "2025-12-06",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "总结页发布日",
+          "en": "Publication date of the wrap-up page"
+        },
+        "event_kind": "results-published",
+        "timestamp_utc": null,
+        "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+      "title": {
+        "zh": "VCC 2026 公告",
+        "en": "VCC 2026 announcement"
+      },
+      "kind": "official-site",
+      "date": {
+        "date": "2026-08-20",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "公告发布日",
+          "en": "Publication date of the announcement"
+        },
+        "event_kind": "challenge-open",
+        "timestamp_utc": null,
+        "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.10609",
+      "title": {
+        "zh": "PerturBench 论文",
+        "en": "PerturBench paper"
+      },
+      "kind": "preprint",
+      "date": {
+        "date": "2024-08-20",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "arXiv v1",
+          "en": "arXiv v1"
+        },
+        "event_kind": "paper-v1",
+        "timestamp_utc": null,
+        "source_url": "https://arxiv.org/abs/2408.10609",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12328236/",
+      "title": {
+        "zh": "深度模型与线性基线对比（第三方）",
+        "en": "Third-party comparison of deep models against linear baselines"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2511.16954v1",
+      "title": {
+        "zh": "PDS 指标的第三方分析",
+        "en": "Third-party analysis of the PDS metric"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://proceedings.mlr.press/v267/wenteler25a.html",
+      "title": {
+        "zh": "PertEval-scFM",
+        "en": "PertEval-scFM"
+      },
+      "kind": "paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": "2025 (VCC launch treated as the family's first release)",
+      "now": "2024-08-20, PerturBench arXiv v1, with the VCC 2025 launch (2025-06-26) kept as a member",
+      "reason": {
+        "zh": "家族条目的首发取最早成员，且必须写明边界，避免把 PerturBench 的日期读作 VCC 启动日。",
+        "en": "A family entry's first release is its earliest member and the boundary must be stated, so PerturBench's date is not read as the VCC launch."
+      },
+      "source_url": "https://arxiv.org/abs/2408.10609",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "scale",
+      "was": "2026 edition: six cell lines, zero-shot, cell counts implied",
+      "now": "2025 figures verified; the 2026 cell count is unpublished and 'six cell lines' was not re-confirmed",
+      "reason": {
+        "zh": "组织方公告未给 2026 届细胞数，六细胞系一说本轮未复核，不得给确定值。",
+        "en": "The organizer announcement gives no 2026 cell count and the six-cell-line figure was not re-confirmed, so no definite value may be shown."
+      },
+      "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update",
+      "was": "VCC 2026 in progress, without a dated event",
+      "now": "2026-10-22 final test set released; submissions closed 2026-11-05; winners unannounced as of 2026-11-16 (flagged unverified)",
+      "reason": {
+        "zh": "该事件无法对应到带日期的官方段落，因此标未核实；不得写成结果已公布。",
+        "en": "The event could not be matched to a dated official passage, so it is flagged unverified and must not be described as results published."
+      },
+      "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "models_reported",
+      "was": "STATE, Stack, X-Cell and others listed as VCC results",
+      "now": "self-reported-modified-protocol: own datasets and metrics, not the VCC board",
+      "reason": {
+        "zh": "自建口径不等于 VCC 榜单成绩；Tahoe-100M 的扰动数另统一为 1,100（新闻稿的约 1,200 不采用）。",
+        "en": "An own protocol is not a VCC board result, and the Tahoe-100M perturbation count is standardized at 1,100 rather than the press release's roughly 1,200."
+      },
+      "source_url": "https://arcinstitute.org/news/virtual-cell-model-state",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update",
+    "next_expected",
+    "scale.items[4]",
+    "scale.items[5]",
+    "ranking.entries[4]",
+    "family.members[0]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/vcc/"
   }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": "2025 (VCC launch treated as the family's first release)",
-   "now": "2024-08-20, PerturBench arXiv v1, with the VCC 2025 launch (2025-06-26) kept as a member",
-   "reason": {
-    "zh": "家族条目的首发取最早成员，且必须写明边界，避免把 PerturBench 的日期读作 VCC 启动日。",
-    "en": "A family entry's first release is its earliest member and the boundary must be stated, so PerturBench's date is not read as the VCC launch."
-   },
-   "source_url": "https://arxiv.org/abs/2408.10609",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "scale",
-   "was": "2026 edition: six cell lines, zero-shot, cell counts implied",
-   "now": "2025 figures verified; the 2026 cell count is unpublished and 'six cell lines' was not re-confirmed",
-   "reason": {
-    "zh": "组织方公告未给 2026 届细胞数，六细胞系一说本轮未复核，不得给确定值。",
-    "en": "The organizer announcement gives no 2026 cell count and the six-cell-line figure was not re-confirmed, so no definite value may be shown."
-   },
-   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update",
-   "was": "VCC 2026 in progress, without a dated event",
-   "now": "2026-10-22 final test set released; submissions closed 2026-11-05; winners unannounced as of 2026-11-16 (flagged unverified)",
-   "reason": {
-    "zh": "该事件无法对应到带日期的官方段落，因此标未核实；不得写成结果已公布。",
-    "en": "The event could not be matched to a dated official passage, so it is flagged unverified and must not be described as results published."
-   },
-   "source_url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "models_reported",
-   "was": "STATE, Stack, X-Cell and others listed as VCC results",
-   "now": "self-reported-modified-protocol: own datasets and metrics, not the VCC board",
-   "reason": {
-    "zh": "自建口径不等于 VCC 榜单成绩；Tahoe-100M 的扰动数另统一为 1,100（新闻稿的约 1,200 不采用）。",
-    "en": "An own protocol is not a VCC board result, and the Tahoe-100M perturbation count is standardized at 1,100 rather than the press release's roughly 1,200."
-   },
-   "source_url": "https://arcinstitute.org/news/virtual-cell-model-state",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "latest_update",
-  "next_expected",
-  "scale.items[4]",
-  "scale.items[5]",
-  "ranking.entries[4]",
-  "family.members[0]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-24-vcc/",
-  "en": "/bio/benchmark/benchmarks/vcc/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

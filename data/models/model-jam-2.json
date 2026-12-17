@@ -1,526 +1,517 @@
 {
- "id": "model-jam-2",
- "kind": "model",
- "short_slug": "jam-2",
- "names": {
-  "display": {
-   "zh": "JAM / JAM-2",
-   "en": "JAM / JAM-2"
+  "id": "model-jam-2",
+  "kind": "model",
+  "short_slug": "jam-2",
+  "names": {
+    "display": {
+      "zh": "JAM / JAM-2",
+      "en": "JAM / JAM-2"
+    },
+    "full": null,
+    "aliases": [
+      "JAM",
+      "JAM-2"
+    ],
+    "ambiguous_aliases": [
+      "JAM"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "JAM",
-   "JAM-2"
+  "family": "JAM",
+  "family_null_reason": null,
+  "domain": "antibody",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": [
-   "JAM"
-  ]
- },
- "family": "JAM",
- "family_null_reason": null,
- "domain": "antibody",
- "domains_secondary": [
-  "protein"
- ],
- "one_liner": {
-  "zh": "闭源抗体与 VHH de novo 设计模型，主打 GPCR 等多次跨膜难靶",
-  "en": "Closed de novo antibody and VHH design models aimed at hard multi-pass membrane targets such as GPCRs"
- },
- "org": {
-  "names": [
-   "Nabla Bio"
+  "one_liner": {
+    "zh": "闭源抗体与 VHH de novo 设计模型，主打 GPCR 等多次跨膜难靶",
+    "en": "Closed de novo antibody and VHH design models aimed at hard multi-pass membrane targets such as GPCRs"
+  },
+  "org": {
+    "names": [
+      "Nabla Bio"
+    ]
+  },
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": [
-   "nabla-bio"
-  ]
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "设计（抗体 / VHH）",
-  "en": "Design (antibody / VHH)"
- },
- "open_status": {
-  "code": "closed",
-  "weights": "closed",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "无公开权重或代码，材料为公司站技术报告，未经同行评议",
-   "en": "No public weights or code; the material is a company-hosted technical report, not peer reviewed"
-  }
- },
- "first_release": {
-  "date": "2025-11",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "不晚于该月：技术报告已被第三方报道；原始页面未给日期",
-   "en": "No later than that month: the technical report was covered by a third party; the primary page carries no date"
+  "model_class": {
+    "zh": "设计（抗体 / VHH）",
+    "en": "Design (antibody / VHH)"
   },
-  "event_kind": "product-update",
-  "timestamp_utc": null,
-  "source_url": "https://www.startuphub.ai/ai-news/ai-research/2025/generative-antibody-design-cracks-undruggable-targets/",
-  "verification": "partial",
-  "note": {
-   "zh": "上一代 JAM 的预印本为 2025-05；公司页条目日期写法有歧义，不作依据",
-   "en": "The previous generation's preprint is from 2025-05; the company page's entry date format is ambiguous and is not used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-11",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "第三方报道该技术报告",
-    "en": "Third-party coverage of the technical report"
-   },
-   "event_kind": "product-update",
-   "timestamp_utc": null,
-   "source_url": "https://www.startuphub.ai/ai-news/ai-research/2025/generative-antibody-design-cracks-undruggable-targets/",
-   "verification": "partial",
-   "note": null
+  "open_status": {
+    "code": "closed",
+    "weights": "closed",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "无公开权重或代码，材料为公司站技术报告，未经同行评议",
+      "en": "No public weights or code; the material is a company-hosted technical report, not peer reviewed"
+    }
   },
-  "paper_v1": {
-   "date": "2025-05",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "上一代 JAM 的预印本",
-    "en": "Preprint of the previous generation"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
-   "verification": "partial",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-06",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "后续报告：针对肽-MHC I 类靶点的 T 细胞衔接多特异抗体",
-   "en": "Follow-on report on T-cell-engaging multispecific antibodies against peptide-MHC class I targets"
-  },
-  "event_kind": "product-update",
-  "timestamp_utc": null,
-  "source_url": "https://www.truecoursebio.com/about/blog/cryo-em-validates-an-ai-designed-antibody-at-0-93-a-a-collaboration-with-nabla-bio",
-  "verification": "unverified",
-  "description": {
-   "zh": "后续报告扩到肽-MHC I 类靶点并含一条双变体抗体，由一家影像服务商做冷冻电镜确认；报告自身未给版本日期，月份来自第三方帖子，按未核实处理",
-   "en": "The follow-on report extends to peptide-MHC class I targets and includes a dual-variant antibody, with cryo-EM confirmation by an imaging service provider; the report itself carries no version date and the month comes from a third-party post, so it is treated as unverified"
-  },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有后续报告（日期仅月份级且未核实）",
-  "en": "A follow-on report within 12 months, dated only to the month and unverified"
- },
- "what_it_does": {
-  "zh": "面向 GPCR、离子通道、转运体等多次跨膜靶点做 de novo 抗体与 VHH 设计，新一代把输出扩到药物样的 VHH-Fc 与全长 mAb，并支持按用户指定表位设计与推理期的实验引导转向。与 [[m:model-chai-2|Chai-2]]、[[m:model-latent-x2|Latent-X/X2]] 同属闭源抗体设计路线，与 [[m:model-germinal|Germinal]] 的学术开源路线相对。",
-  "en": "Designs antibodies and VHHs de novo for multi-pass membrane targets such as GPCRs, ion channels and transporters; the newer generation extends output to drug-like VHH-Fc and full-length mAb formats, supports user-specified epitopes and steers at inference time from validated molecules. It sits with closed antibody design efforts such as [[m:model-chai-2|Chai-2]] and [[m:model-latent-x2|Latent-X/X2]], opposite the academic open route of [[m:model-germinal|Germinal]]."
- },
- "training_data": {
-  "a_public": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "技术报告未写训练数据来源",
-    "en": "The technical report does not state training data sources"
-   },
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "预训练未披露；推理期用已验证分子做提示的「实验引导转向」不属训练",
-    "en": "Pretraining is undisclosed; inference-time steering prompted by validated molecules is not training"
-   },
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf"
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "报告的全部结果来自新做的湿实验筛选",
-    "en": "All reported results come from newly run wet-lab screens"
-   },
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "靶点集一（16 个未见靶点）",
-    "en": "Target set 1 (16 unseen targets)"
-   },
-   "targets": 16,
-   "designs_tested": null,
-   "hits": 16,
-   "denominator_basis": {
-    "zh": "16 个靶点，每靶点每模态 45 条设计，结合实验二元判读；命中以靶点计",
-    "en": "16 targets, 45 designs per modality per target, a binary binding readout; hits counted per target"
-   },
-   "success_rate": "16/16 targets",
-   "affinity_best": null,
-   "version": "technical report",
-   "source_type": "self",
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
-   "date": {
+  "first_release": {
     "date": "2025-11",
     "precision": "month",
     "year_hint": null,
     "basis": {
-     "zh": "技术报告",
-     "en": "Technical report"
+      "zh": "不晚于该月：技术报告已被第三方报道；原始页面未给日期",
+      "en": "No later than that month: the technical report was covered by a third party; the primary page carries no date"
     },
     "event_kind": "product-update",
     "timestamp_utc": null,
-    "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+    "source_url": "https://www.startuphub.ai/ai-news/ai-research/2025/generative-antibody-design-cracks-undruggable-targets/",
     "verification": "partial",
-    "note": null
-   },
-   "verification": "verified",
-   "executor": {
-    "zh": "由开发方自行执行，报告中没有独立实验臂",
-    "en": "Run by the developer; the report contains no independent experimental arm"
-   },
-   "unverified_marker": null,
-   "note": {
-    "zh": "逐靶点平均成功率两种模态分别为 39% 与 18%；16 个靶点中 2 个达皮摩尔级、7 个达个位数纳摩尔级",
-    "en": "Mean per-target success is 39% and 18% for the two modalities; of the 16 targets, 2 reached picomolar and 7 single-digit nanomolar"
-   }
+    "note": {
+      "zh": "上一代 JAM 的预印本为 2025-05；公司页条目日期写法有歧义，不作依据",
+      "en": "The previous generation's preprint is from 2025-05; the company page's entry date format is ambiguous and is not used"
+    }
   },
-  {
-   "campaign": {
-    "zh": "表位指定设计（另 10 个靶点）",
-    "en": "Epitope-directed set (10 further targets)"
-   },
-   "targets": 10,
-   "designs_tested": null,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "每靶点 20 个用户指定表位，每表位约 600 条设计；报告未给逐表位分母",
-    "en": "20 user-specified epitopes per target and about 600 designs per epitope; the report gives no per-epitope denominator"
-   },
-   "success_rate": null,
-   "affinity_best": null,
-   "version": "technical report",
-   "source_type": "self",
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
-   "date": {
-    "date": "2025-11",
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-11",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "第三方报道该技术报告",
+        "en": "Third-party coverage of the technical report"
+      },
+      "event_kind": "product-update",
+      "timestamp_utc": null,
+      "source_url": "https://www.startuphub.ai/ai-news/ai-research/2025/generative-antibody-design-cracks-undruggable-targets/",
+      "verification": "partial",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-05",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "上一代 JAM 的预印本",
+        "en": "Preprint of the previous generation"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+      "verification": "partial",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-06",
     "precision": "month",
     "year_hint": null,
     "basis": {
-     "zh": "技术报告",
-     "en": "Technical report"
+      "zh": "后续报告：针对肽-MHC I 类靶点的 T 细胞衔接多特异抗体",
+      "en": "Follow-on report on T-cell-engaging multispecific antibodies against peptide-MHC class I targets"
     },
     "event_kind": "product-update",
     "timestamp_utc": null,
-    "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
-    "verification": "partial",
-    "note": null
-   },
-   "verification": "verified",
-   "executor": {
-    "zh": "由开发方自行执行",
-    "en": "Run by the developer"
-   },
-   "unverified_marker": null,
-   "note": {
-    "zh": "报告称半数靶点上 30–70% 的表位拿到 binder，为区间口径，无逐靶点分母",
-    "en": "The report states that on half the targets 30-70% of epitopes yielded binders; a range without per-target denominators"
-   }
-  },
-  {
-   "campaign": {
-    "zh": "GPCR 原生细胞结合",
-    "en": "GPCR binding in native cells"
-   },
-   "targets": 2,
-   "designs_tested": null,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "两个趋化因子受体在细胞环境中测试，报告未给设计数分母",
-    "en": "Two chemokine receptors tested in cells; the report gives no design-count denominator"
-   },
-   "success_rate": "11.7% and 3.8% (per-target rates, denominators not given)",
-   "affinity_best": null,
-   "version": "technical report",
-   "source_type": "self",
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
-   "date": {
-    "date": "2025-11",
-    "precision": "month",
-    "year_hint": null,
-    "basis": {
-     "zh": "技术报告",
-     "en": "Technical report"
-    },
-    "event_kind": "product-update",
-    "timestamp_utc": null,
-    "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
-    "verification": "partial",
-    "note": null
-   },
-   "verification": "verified",
-   "executor": {
-    "zh": "由开发方自行执行",
-    "en": "Run by the developer"
-   },
-   "unverified_marker": null,
-   "note": {
-    "zh": "报告另称测试期算力扩展可大幅提高成功率，属自报",
-    "en": "The report also claims that test-time compute scaling raises success substantially; self-reported"
-   }
-  },
-  {
-   "campaign": {
-    "zh": "实验引导转向（激动型抗体）",
-    "en": "Experiment-guided steering (agonist antibodies)"
-   },
-   "targets": null,
-   "designs_tested": null,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "仅二手来源，无分母",
-    "en": "Second-hand source only, no denominator"
-   },
-   "success_rate": null,
-   "affinity_best": null,
-   "version": "secondary coverage",
-   "source_type": "self",
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
-   "date": {
-    "date": "2025-11",
-    "precision": "month",
-    "year_hint": null,
-    "basis": {
-     "zh": "技术报告同期的二手报道",
-     "en": "Second-hand coverage contemporaneous with the report"
-    },
-    "event_kind": "product-update",
-    "timestamp_utc": null,
-    "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+    "source_url": "https://www.truecoursebio.com/about/blog/cryo-em-validates-an-ai-designed-antibody-at-0-93-a-a-collaboration-with-nabla-bio",
     "verification": "unverified",
+    "description": {
+      "zh": "后续报告扩到肽-MHC I 类靶点并含一条双变体抗体，由一家影像服务商做冷冻电镜确认；报告自身未给版本日期，月份来自第三方帖子，按未核实处理",
+      "en": "The follow-on report extends to peptide-MHC class I targets and includes a dual-variant antibody, with cryo-EM confirmation by an imaging service provider; the report itself carries no version date and the month comes from a third-party post, so it is treated as unverified"
+    },
     "note": null
-   },
-   "verification": "unverified",
-   "executor": {
-    "zh": "执行方未披露",
-    "en": "Executor undisclosed"
-   },
-   "unverified_marker": {
-    "zh": "站上曾引的激动型抗体数量为二手且未核实，不给数字",
-    "en": "The agonist count previously cited on the site is second-hand and unverified; no figure is given"
-   },
-   "note": {
-    "zh": "以一个已验证分子作提示生成同类分子，属案例，不是计量评测",
-    "en": "Generating like molecules prompted by one validated molecule is a case study, not a measured evaluation"
-   }
-  }
- ],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "与另一闭源模型的公开数字对比",
-    "en": "Comparison with another closed model's published numbers"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "在双方重叠的靶点上比较各自已发表的结合结果，不是重跑对方模型",
-    "en": "Compares published binding outcomes on overlapping targets rather than re-running the other model"
-   },
-   "source_type": "self"
   },
-  {
-   "label": {
-    "zh": "难靶湿实验自评",
-    "en": "Own wet-lab evaluation on hard targets"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "靶点集、表位指定与原生细胞三组实验均为自设任务，未进入任何站内 benchmark",
-    "en": "The target-set, epitope-directed and native-cell experiments are all developer-defined and map to no benchmark on this site"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：全计算设计药物样 VHH-Fc 与全长 mAb，在 16 个未见靶点上全部拿到 binder，并可按表位控制、在原生细胞环境的 GPCR 上奏效。",
-  "en": "Developers report fully computational design of drug-like VHH-Fc and full-length mAbs with binders on all 16 unseen targets, epitope-level control and activity against GPCRs in native cells."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "材料为公司站技术报告，未经同行评议，也未检出第三方重测",
-  "en": "The material is a company-hosted technical report, not peer reviewed, and no third-party re-test was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "开发方 Nabla Bio 总部在马萨诸塞州 Cambridge，定位为 AI 原生抗体设计公司，学术联合创始人来自 Harvard；据 TechCrunch 报道公司成立于 2020-05。员工数约 20 余人，口径来自公开数据聚合站。",
-   "en": "The developer, Nabla Bio, is headquartered in Cambridge, Massachusetts as an AI-native antibody design company whose academic co-founder is from Harvard; TechCrunch reported it was founded in May 2020. Headcount of about twenty-odd comes from public data aggregators."
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有后续报告（日期仅月份级且未核实）",
+    "en": "A follow-on report within 12 months, dated only to the month and unverified"
   },
-  "funding": {
-   "zh": "2021-12-06 种子轮 1100 万美元，由 Khosla Ventures 与 Zetta Venture Partners 联合领投；2024-05 A 轮 2600 万美元由 Radical Ventures 领投、老股东全部跟投，公司称累计融资 3700 万美元。数据聚合站列出的 2026 年 B 轮无公司公告，不采用。",
-   "en": "A $11M seed round on 2021-12-06 was co-led by Khosla Ventures and Zetta Venture Partners; a $26M Series A in May 2024 was led by Radical Ventures with all existing investors, bringing the company-stated total to $37M. A 2026 Series B listed by data aggregators has no company announcement and is not used."
+  "what_it_does": {
+    "zh": "面向 GPCR、离子通道、转运体等多次跨膜靶点做 de novo 抗体与 VHH 设计，新一代把输出扩到药物样的 VHH-Fc 与全长 mAb，并支持按用户指定表位设计与推理期的实验引导转向。与 [[m:model-chai-2|Chai-2]]、[[m:model-latent-x2|Latent-X/X2]] 同属闭源抗体设计路线，与 [[m:model-germinal|Germinal]] 的学术开源路线相对。",
+    "en": "Designs antibodies and VHHs de novo for multi-pass membrane targets such as GPCRs, ion channels and transporters; the newer generation extends output to drug-like VHH-Fc and full-length mAb formats, supports user-specified epitopes and steers at inference time from validated molecules. It sits with closed antibody design efforts such as [[m:model-chai-2|Chai-2]] and [[m:model-latent-x2|Latent-X/X2]], opposite the academic open route of [[m:model-germinal|Germinal]]."
   },
-  "products_partnerships": {
-   "zh": "与 AstraZeneca、Bristol Myers Squibb、Takeda 有合作；2025-10-14 与 Takeda 签第二项多年合作，Nabla 获数千万美元级首付与研究费用，成功里程碑可能超 10 亿美元。竞争对手包括 [[m:model-chai-2|Chai-2]] 与 [[m:model-latent-x2|Latent-X/X2]] 的开发方。",
-   "en": "Nabla collaborates with AstraZeneca, Bristol Myers Squibb and Takeda; on 2025-10-14 it signed a second multi-year deal with Takeda, receiving double-digit millions of dollars in upfront and research payments with success-based payments that may exceed $1B. Competitors include the developers of [[m:model-chai-2|Chai-2]] and [[m:model-latent-x2|Latent-X/X2]]."
+  "training_data": {
+    "a_public": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "技术报告未写训练数据来源",
+        "en": "The technical report does not state training data sources"
+      },
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "预训练未披露；推理期用已验证分子做提示的「实验引导转向」不属训练",
+        "en": "Pretraining is undisclosed; inference-time steering prompted by validated molecules is not training"
+      },
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf"
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "报告的全部结果来自新做的湿实验筛选",
+        "en": "All reported results come from newly run wet-lab screens"
+      },
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf"
+    }
   },
-  "related_models": [
-   "model-chai-2",
-   "model-latent-x2",
-   "model-germinal"
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "靶点集一（16 个未见靶点）",
+        "en": "Target set 1 (16 unseen targets)"
+      },
+      "targets": 16,
+      "designs_tested": null,
+      "hits": 16,
+      "denominator_basis": {
+        "zh": "16 个靶点，每靶点每模态 45 条设计，结合实验二元判读；命中以靶点计",
+        "en": "16 targets, 45 designs per modality per target, a binary binding readout; hits counted per target"
+      },
+      "success_rate": "16/16 targets",
+      "affinity_best": null,
+      "version": "technical report",
+      "source_type": "self",
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+      "date": {
+        "date": "2025-11",
+        "precision": "month",
+        "year_hint": null,
+        "basis": {
+          "zh": "技术报告",
+          "en": "Technical report"
+        },
+        "event_kind": "product-update",
+        "timestamp_utc": null,
+        "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+        "verification": "partial",
+        "note": null
+      },
+      "verification": "verified",
+      "executor": {
+        "zh": "由开发方自行执行，报告中没有独立实验臂",
+        "en": "Run by the developer; the report contains no independent experimental arm"
+      },
+      "unverified_marker": null,
+      "note": {
+        "zh": "逐靶点平均成功率两种模态分别为 39% 与 18%；16 个靶点中 2 个达皮摩尔级、7 个达个位数纳摩尔级",
+        "en": "Mean per-target success is 39% and 18% for the two modalities; of the 16 targets, 2 reached picomolar and 7 single-digit nanomolar"
+      }
+    },
+    {
+      "campaign": {
+        "zh": "表位指定设计（另 10 个靶点）",
+        "en": "Epitope-directed set (10 further targets)"
+      },
+      "targets": 10,
+      "designs_tested": null,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "每靶点 20 个用户指定表位，每表位约 600 条设计；报告未给逐表位分母",
+        "en": "20 user-specified epitopes per target and about 600 designs per epitope; the report gives no per-epitope denominator"
+      },
+      "success_rate": null,
+      "affinity_best": null,
+      "version": "technical report",
+      "source_type": "self",
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+      "date": {
+        "date": "2025-11",
+        "precision": "month",
+        "year_hint": null,
+        "basis": {
+          "zh": "技术报告",
+          "en": "Technical report"
+        },
+        "event_kind": "product-update",
+        "timestamp_utc": null,
+        "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+        "verification": "partial",
+        "note": null
+      },
+      "verification": "verified",
+      "executor": {
+        "zh": "由开发方自行执行",
+        "en": "Run by the developer"
+      },
+      "unverified_marker": null,
+      "note": {
+        "zh": "报告称半数靶点上 30–70% 的表位拿到 binder，为区间口径，无逐靶点分母",
+        "en": "The report states that on half the targets 30-70% of epitopes yielded binders; a range without per-target denominators"
+      }
+    },
+    {
+      "campaign": {
+        "zh": "GPCR 原生细胞结合",
+        "en": "GPCR binding in native cells"
+      },
+      "targets": 2,
+      "designs_tested": null,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "两个趋化因子受体在细胞环境中测试，报告未给设计数分母",
+        "en": "Two chemokine receptors tested in cells; the report gives no design-count denominator"
+      },
+      "success_rate": "11.7% and 3.8% (per-target rates, denominators not given)",
+      "affinity_best": null,
+      "version": "technical report",
+      "source_type": "self",
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+      "date": {
+        "date": "2025-11",
+        "precision": "month",
+        "year_hint": null,
+        "basis": {
+          "zh": "技术报告",
+          "en": "Technical report"
+        },
+        "event_kind": "product-update",
+        "timestamp_utc": null,
+        "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+        "verification": "partial",
+        "note": null
+      },
+      "verification": "verified",
+      "executor": {
+        "zh": "由开发方自行执行",
+        "en": "Run by the developer"
+      },
+      "unverified_marker": null,
+      "note": {
+        "zh": "报告另称测试期算力扩展可大幅提高成功率，属自报",
+        "en": "The report also claims that test-time compute scaling raises success substantially; self-reported"
+      }
+    },
+    {
+      "campaign": {
+        "zh": "实验引导转向（激动型抗体）",
+        "en": "Experiment-guided steering (agonist antibodies)"
+      },
+      "targets": null,
+      "designs_tested": null,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "仅二手来源，无分母",
+        "en": "Second-hand source only, no denominator"
+      },
+      "success_rate": null,
+      "affinity_best": null,
+      "version": "secondary coverage",
+      "source_type": "self",
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+      "date": {
+        "date": "2025-11",
+        "precision": "month",
+        "year_hint": null,
+        "basis": {
+          "zh": "技术报告同期的二手报道",
+          "en": "Second-hand coverage contemporaneous with the report"
+        },
+        "event_kind": "product-update",
+        "timestamp_utc": null,
+        "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+        "verification": "unverified",
+        "note": null
+      },
+      "verification": "unverified",
+      "executor": {
+        "zh": "执行方未披露",
+        "en": "Executor undisclosed"
+      },
+      "unverified_marker": {
+        "zh": "站上曾引的激动型抗体数量为二手且未核实，不给数字",
+        "en": "The agonist count previously cited on the site is second-hand and unverified; no figure is given"
+      },
+      "note": {
+        "zh": "以一个已验证分子作提示生成同类分子，属案例，不是计量评测",
+        "en": "Generating like molecules prompted by one validated molecule is a case study, not a measured evaluation"
+      }
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "全部结果为公司自报，无同行评议，也没有独立实验臂。",
-   "en": "All results are self-reported, not peer reviewed, and there is no independent experimental arm."
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "与另一闭源模型的公开数字对比",
+        "en": "Comparison with another closed model's published numbers"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "在双方重叠的靶点上比较各自已发表的结合结果，不是重跑对方模型",
+        "en": "Compares published binding outcomes on overlapping targets rather than re-running the other model"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "难靶湿实验自评",
+        "en": "Own wet-lab evaluation on hard targets"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "靶点集、表位指定与原生细胞三组实验均为自设任务，未进入任何站内 benchmark",
+        "en": "The target-set, epitope-directed and native-cell experiments are all developer-defined and map to no benchmark on this site"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：全计算设计药物样 VHH-Fc 与全长 mAb，在 16 个未见靶点上全部拿到 binder，并可按表位控制、在原生细胞环境的 GPCR 上奏效。",
+    "en": "Developers report fully computational design of drug-like VHH-Fc and full-length mAbs with binders on all 16 unseen targets, epitope-level control and activity against GPCRs in native cells."
   },
-  {
-   "zh": "「16 个靶点全部出 binder」是靶点级口径，单靶点命中率低得多，两者不能互换。",
-   "en": "\"Binders on all 16 targets\" is a per-target statement; per-design hit rates are much lower and the two must not be swapped."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "材料为公司站技术报告，未经同行评议，也未检出第三方重测",
+    "en": "The material is a company-hosted technical report, not peer reviewed, and no third-party re-test was found"
   },
-  {
-   "zh": "靶点集的选取与另一闭源模型的研究重叠以便对比，对比的是双方已发表结果。",
-   "en": "The target set overlaps another closed model's study to enable comparison, and the comparison is between published results."
+  "background": {
+    "org_profile": {
+      "zh": "开发方 Nabla Bio 总部在马萨诸塞州 Cambridge，定位为 AI 原生抗体设计公司，学术联合创始人来自 Harvard；据 TechCrunch 报道公司成立于 2020-05。员工数约 20 余人，口径来自公开数据聚合站。",
+      "en": "The developer, Nabla Bio, is headquartered in Cambridge, Massachusetts as an AI-native antibody design company whose academic co-founder is from Harvard; TechCrunch reported it was founded in May 2020. Headcount of about twenty-odd comes from public data aggregators."
+    },
+    "funding": {
+      "zh": "2021-12-06 种子轮 1100 万美元，由 Khosla Ventures 与 Zetta Venture Partners 联合领投；2024-05 A 轮 2600 万美元由 Radical Ventures 领投、老股东全部跟投，公司称累计融资 3700 万美元。数据聚合站列出的 2026 年 B 轮无公司公告，不采用。",
+      "en": "A $11M seed round on 2021-12-06 was co-led by Khosla Ventures and Zetta Venture Partners; a $26M Series A in May 2024 was led by Radical Ventures with all existing investors, bringing the company-stated total to $37M. A 2026 Series B listed by data aggregators has no company announcement and is not used."
+    },
+    "products_partnerships": {
+      "zh": "与 AstraZeneca、Bristol Myers Squibb、Takeda 有合作；2025-10-14 与 Takeda 签第二项多年合作，Nabla 获数千万美元级首付与研究费用，成功里程碑可能超 10 亿美元。竞争对手包括 [[m:model-chai-2|Chai-2]] 与 [[m:model-latent-x2|Latent-X/X2]] 的开发方。",
+      "en": "Nabla collaborates with AstraZeneca, Bristol Myers Squibb and Takeda; on 2025-10-14 it signed a second multi-year deal with Takeda, receiving double-digit millions of dollars in upfront and research payments with success-based payments that may exceed $1B. Competitors include the developers of [[m:model-chai-2|Chai-2]] and [[m:model-latent-x2|Latent-X/X2]]."
+    },
+    "related_models": [
+      "model-chai-2",
+      "model-latent-x2",
+      "model-germinal"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "预训练数据完全未披露，不能归入「只用公开库」一类。",
-   "en": "Pretraining data is entirely undisclosed, so it cannot be filed as public-data-only."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发与后续报告都没有原始页面给出的确切日期，日期只能到月份级。",
-   "en": "Neither the first nor the follow-on report has a primary-page date, so dates are month-level only."
+  "reading_notes": [
+    {
+      "zh": "全部结果为公司自报，无同行评议，也没有独立实验臂。",
+      "en": "All results are self-reported, not peer reviewed, and there is no independent experimental arm."
+    },
+    {
+      "zh": "「16 个靶点全部出 binder」是靶点级口径，单靶点命中率低得多，两者不能互换。",
+      "en": "\"Binders on all 16 targets\" is a per-target statement; per-design hit rates are much lower and the two must not be swapped."
+    },
+    {
+      "zh": "靶点集的选取与另一闭源模型的研究重叠以便对比，对比的是双方已发表结果。",
+      "en": "The target set overlaps another closed model's study to enable comparison, and the comparison is between published results."
+    },
+    {
+      "zh": "预训练数据完全未披露，不能归入「只用公开库」一类。",
+      "en": "Pretraining data is entirely undisclosed, so it cannot be filed as public-data-only."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发与后续报告都没有原始页面给出的确切日期，日期只能到月份级。",
+      "en": "Neither the first nor the follow-on report has a primary-page date, so dates are month-level only."
+    },
+    {
+      "zh": "激动型抗体数量为二手来源，站上不再给该数字。",
+      "en": "The agonist count is second-hand and that figure is no longer given on the site."
+    },
+    {
+      "zh": "上一代模型「两万条设计中仅一条命中」的说法为二手，报告中未核到。",
+      "en": "A second-hand claim that the previous generation got one hit in twenty thousand designs could not be found in the report."
+    },
+    {
+      "zh": "它未报过站内任何 benchmark，与其他模型只能通过各自湿实验口径间接比较。",
+      "en": "It reports no benchmark on this site, so comparison with other models is only indirect, through each party's own wet-lab protocol."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+      "title": {
+        "zh": "技术报告 PDF",
+        "en": "Technical report PDF"
+      },
+      "kind": "technical-report",
+      "date": null
+    },
+    {
+      "url": "https://www.startuphub.ai/ai-news/ai-research/2025/generative-antibody-design-cracks-undruggable-targets/",
+      "title": {
+        "zh": "第三方报道（2025-11-20）",
+        "en": "Third-party coverage (2025-11-20)"
+      },
+      "kind": "news",
+      "date": "2025-11-20"
+    },
+    {
+      "url": "https://www.truecoursebio.com/about/blog/cryo-em-validates-an-ai-designed-antibody-at-0-93-a-a-collaboration-with-nabla-bio",
+      "title": {
+        "zh": "影像服务商博客（后续报告相关）",
+        "en": "Imaging provider blog (relating to the follow-on report)"
+      },
+      "kind": "blog",
+      "date": null
+    },
+    {
+      "url": "https://www.biospace.com/nabla-bio-closes-11m-seed-financing-led-by-khosla-ventures-and-zetta-venture-partners",
+      "title": {
+        "zh": "种子轮报道",
+        "en": "Seed round coverage"
+      },
+      "kind": "news",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "wetlab_validation",
+      "was": "引用激动型抗体数量（300 余条）",
+      "now": "该数字为二手、未核实，删除不给",
+      "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update",
+      "was": "仅记到技术报告",
+      "now": "补记 2026-06 的肽-MHC I 类后续报告，并标为未核实（月份级）",
+      "source_url": "https://www.truecoursebio.com/about/blog/cryo-em-validates-an-ai-designed-antibody-at-0-93-a-a-collaboration-with-nabla-bio",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://www.biospace.com/press-releases/nabla-bio-signs-second-takeda-collaboration-to-advance-ai-driven-design-of-protein-therapeutics",
+      "date_found": "2026-12-09"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "latest_update",
+    "training_data.a_public",
+    "wetlab_validation[3]"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/jam-2/"
   },
-  {
-   "zh": "激动型抗体数量为二手来源，站上不再给该数字。",
-   "en": "The agonist count is second-hand and that figure is no longer given on the site."
+  "names_full_null_reason": {
+    "zh": "技术报告未给展开全名",
+    "en": "The technical report gives no expanded form"
   },
-  {
-   "zh": "上一代模型「两万条设计中仅一条命中」的说法为二手，报告中未核到。",
-   "en": "A second-hand claim that the previous generation got one hit in twenty thousand designs could not be found in the report."
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {}
   },
-  {
-   "zh": "它未报过站内任何 benchmark，与其他模型只能通过各自湿实验口径间接比较。",
-   "en": "It reports no benchmark on this site, so comparison with other models is only indirect, through each party's own wet-lab protocol."
-  }
- ],
- "sources": [
-  {
-   "url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
-   "title": {
-    "zh": "技术报告 PDF",
-    "en": "Technical report PDF"
-   },
-   "kind": "technical-report",
-   "date": null
-  },
-  {
-   "url": "https://www.startuphub.ai/ai-news/ai-research/2025/generative-antibody-design-cracks-undruggable-targets/",
-   "title": {
-    "zh": "第三方报道（2025-11-20）",
-    "en": "Third-party coverage (2025-11-20)"
-   },
-   "kind": "news",
-   "date": "2025-11-20"
-  },
-  {
-   "url": "https://www.truecoursebio.com/about/blog/cryo-em-validates-an-ai-designed-antibody-at-0-93-a-a-collaboration-with-nabla-bio",
-   "title": {
-    "zh": "影像服务商博客（后续报告相关）",
-    "en": "Imaging provider blog (relating to the follow-on report)"
-   },
-   "kind": "blog",
-   "date": null
-  },
-  {
-   "url": "https://www.biospace.com/nabla-bio-closes-11m-seed-financing-led-by-khosla-ventures-and-zetta-venture-partners",
-   "title": {
-    "zh": "种子轮报道",
-    "en": "Seed round coverage"
-   },
-   "kind": "news",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "wetlab_validation",
-   "was": "引用激动型抗体数量（300 余条）",
-   "now": "该数字为二手、未核实，删除不给",
-   "source_url": "https://nabla-public.s3.us-east-1.amazonaws.com/2025_Nabla_JAM2.pdf",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update",
-   "was": "仅记到技术报告",
-   "now": "补记 2026-06 的肽-MHC I 类后续报告，并标为未核实（月份级）",
-   "source_url": "https://www.truecoursebio.com/about/blog/cryo-em-validates-an-ai-designed-antibody-at-0-93-a-a-collaboration-with-nabla-bio",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://www.biospace.com/press-releases/nabla-bio-signs-second-takeda-collaboration-to-advance-ai-driven-design-of-protein-therapeutics",
-   "date_found": "2026-12-09"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "latest_update",
-  "training_data.a_public",
-  "wetlab_validation[3]"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-jam-2/",
-  "en": "/bio/benchmark/models/jam-2/"
- },
- "names_full_null_reason": {
-  "zh": "技术报告未给展开全名",
-  "en": "The technical report gives no expanded form"
- },
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {}
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应模型页面，只有开发方机构页",
-  "en": "No model page in the site-wide entity library; only the developer organisation has one"
- },
- "status_head": null
+  "status_head": null
 }

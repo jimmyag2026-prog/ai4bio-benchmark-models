@@ -1,620 +1,614 @@
 {
- "id": "bench-50-motif-scaffolding",
- "kind": "benchmark",
- "nn": "50",
- "short_slug": "motif-scaffolding",
- "names": {
-  "display": {
-   "zh": "蛋白 motif scaffolding 基准",
-   "en": "Motif-scaffolding benchmark set"
+  "id": "bench-50-motif-scaffolding",
+  "kind": "benchmark",
+  "nn": "50",
+  "short_slug": "motif-scaffolding",
+  "names": {
+    "display": {
+      "zh": "蛋白 motif scaffolding 基准",
+      "en": "Motif-scaffolding benchmark set"
+    },
+    "full": {
+      "zh": "RFdiffusion 的 25 题 motif-scaffolding 题集与 Scaffold-Lab 统一复跑框架",
+      "en": "The RFdiffusion 25-problem motif-scaffolding set and the Scaffold-Lab unified evaluation framework"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "Scaffold-Lab",
+      "RFdiffusion motif-scaffolding benchmark"
+    ],
+    "ambiguous_aliases": [
+      "motif scaffolding benchmark",
+      "24 motif problems",
+      "25 benchmark problems"
+    ]
   },
-  "full": {
-   "zh": "RFdiffusion 的 25 题 motif-scaffolding 题集与 Scaffold-Lab 统一复跑框架",
-   "en": "The RFdiffusion 25-problem motif-scaffolding set and the Scaffold-Lab unified evaluation framework"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "Scaffold-Lab",
-   "RFdiffusion motif-scaffolding benchmark"
-  ],
-  "ambiguous_aliases": [
-   "motif scaffolding benchmark",
-   "24 motif problems",
-   "25 benchmark problems"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "RFdiffusion motif-scaffolding set (25 problems)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2022-12-10",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "bioRxiv 预印本 v1，首次给出该题集",
-      "en": "bioRxiv preprint v1, where the problem set first appears"
-     },
-     "event_kind": "data-release",
-     "timestamp_utc": null,
-     "source_url": "https://www.biorxiv.org/content/10.1101/2022.12.09.519842v1",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "RFdiffusion motif-scaffolding set (25 problems)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2022-12-10",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "bioRxiv 预印本 v1，首次给出该题集",
+            "en": "bioRxiv preprint v1, where the problem set first appears"
+          },
+          "event_kind": "data-release",
+          "timestamp_utc": null,
+          "source_url": "https://www.biorxiv.org/content/10.1101/2022.12.09.519842v1",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "Scaffold-Lab (24 problems)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-05-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "PLOS Comput Biol 发表（仓库 2023-12 创建，不作首发证据）",
+            "en": "PLOS Comput Biol publication (the repository was created in 2023-12, which is not first-release evidence)"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "只含 RFdiffusion 原 25 题题集与 Scaffold-Lab 的 24 题版本；MotifBench 另有记录。",
+      "en": "Covers only the original RFdiffusion 25-problem set and the 24-problem Scaffold-Lab version; MotifBench is a separate record."
     }
-   },
-   {
-    "name": "Scaffold-Lab (24 problems)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-05-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "PLOS Comput Biol 发表（仓库 2023-12 创建，不作首发证据）",
-      "en": "PLOS Comput Biol publication (the repository was created in 2023-12, which is not first-release evidence)"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "protein",
+  "domains_secondary": [
+    "generation"
+  ],
+  "inclusion": "added-2026-11",
+  "type": "D+C",
+  "type_note": {
+    "zh": "计算 oracle 题集，加统一复跑框架",
+    "en": "Computational-oracle problem set plus a unified rerun framework"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "真值为回折自洽，非实验",
+      "en": "Truth is refolding self-consistency, not experiment"
     }
-   }
-  ],
-  "boundary": {
-   "zh": "只含 RFdiffusion 原 25 题题集与 Scaffold-Lab 的 24 题版本；MotifBench 另有记录。",
-   "en": "Covers only the original RFdiffusion 25-problem set and the 24-problem Scaffold-Lab version; MotifBench is a separate record."
-  }
- },
- "family_null_reason": null,
- "domain": "protein",
- "domains_secondary": [
-  "generation"
- ],
- "inclusion": "added-2026-11",
- "type": "D+C",
- "type_note": {
-  "zh": "计算 oracle 题集，加统一复跑框架",
-  "en": "Computational-oracle problem set plus a unified rerun framework"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "真值为回折自洽，非实验",
-   "en": "Truth is refolding self-consistency, not experiment"
-  }
- },
- "publisher": {
-  "orgs": [
-   "University of Washington, Institute for Protein Design",
-   "Shanghai Jiao Tong University"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "蛋白 motif 支架生成的历史题集，以回折自洽判成功",
-  "en": "Historic motif-scaffolding problem set judged by refolding self-consistency"
- },
- "first_release": {
-  "date": "2022-12-10",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1，首次给出该 motif-scaffolding 题集",
-   "en": "bioRxiv preprint v1, the first appearance of this motif-scaffolding set"
   },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://www.biorxiv.org/content/10.1101/2022.12.09.519842v1",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2022-12-10",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "data-release",
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.1101/2022.12.09.519842v1",
-   "verification": "verified",
-   "note": null
+  "publisher": {
+    "orgs": [
+      "University of Washington, Institute for Protein Design",
+      "Shanghai Jiao Tong University"
+    ],
+    "org_type": "academic-lab"
   },
-  "journal_online": {
-   "date": "2023-07-11",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature 在线发表（题集与判据的正式出处）",
-    "en": "Nature online publication, the formal source of the set and its criteria"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-   "verification": "verified",
-   "note": null
+  "one_liner": {
+    "zh": "蛋白 motif 支架生成的历史题集，以回折自洽判成功",
+    "en": "Historic motif-scaffolding problem set judged by refolding self-consistency"
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-08-04",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "统一复跑框架官方仓库的提交记录",
-   "en": "Commit history of the unified framework's official repository"
-  },
-  "event_kind": "code-maintenance-only",
-  "timestamp_utc": "2026-08-04T07:00:32Z",
-  "source_url": "https://github.com/Immortals-33/Scaffold-Lab",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "统一复跑框架仓库的文档提交；该框架论文 2026-05-22 发表于 PLOS Comput Biol，题集本身未变。",
-   "en": "A documentation commit in the framework's repository; its paper appeared in PLOS Comput Biol on 2026-05-22 and the problem set itself is unchanged."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "无组织方，也无人公告新一版题集。",
-  "en": "There is no organizer and no announced new version of the set."
- },
- "status": "frozen",
- "status_note": {
-  "zh": "题集冻结，区分度已由后继题集接手",
-  "en": "The set is frozen; newer problem sets took over discrimination"
- },
- "scale": {
-  "summary": {
-   "zh": "原题 25 道，Scaffold-Lab 版 24 道；每题 100 个设计，框架内评 7 种方法。",
-   "en": "Twenty-five original problems, twenty-four in the Scaffold-Lab version; 100 designs per problem, seven methods compared."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "题目数",
-     "en": "Problems"
+  "first_release": {
+    "date": "2022-12-10",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1，首次给出该 motif-scaffolding 题集",
+      "en": "bioRxiv preprint v1, the first appearance of this motif-scaffolding set"
     },
-    "value": "25",
-    "unit": null,
-    "version": "RFdiffusion (Nature 2023)"
-   },
-   {
-    "label": {
-     "zh": "题目数（去掉 6VW1）",
-     "en": "Problems, 6VW1 removed"
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://www.biorxiv.org/content/10.1101/2022.12.09.519842v1",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2022-12-10",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "data-release",
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.1101/2022.12.09.519842v1",
+      "verification": "verified",
+      "note": null
     },
-    "value": "24",
-    "unit": null,
-    "version": "Scaffold-Lab"
-   },
-   {
-    "label": {
-     "zh": "每题设计数",
-     "en": "Designs per problem"
+    "journal_online": {
+      "date": "2023-07-11",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature 在线发表（题集与判据的正式出处）",
+        "en": "Nature online publication, the formal source of the set and its criteria"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+      "verification": "verified",
+      "note": null
     },
-    "value": "100",
-    "unit": null,
-    "version": "RFdiffusion (Nature 2023)"
-   },
-   {
-    "label": {
-     "zh": "框架内对比的骨架生成方法数",
-     "en": "Backbone generators compared in the framework"
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-08-04",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "统一复跑框架官方仓库的提交记录",
+      "en": "Commit history of the unified framework's official repository"
     },
-    "value": "7",
-    "unit": null,
-    "version": "Scaffold-Lab"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "不做新实验；motif 取自已公开的 PDB 结构。",
-  "en": "No new experiments; the motifs come from already public PDB structures."
- },
- "needs_own_wetlab": "yes-for-real-generalization",
- "what_it_measures": {
-  "task": {
-   "zh": "给定天然 motif，生成承载它的支架骨架，经序列重设计与结构预测回折判定成功与否。",
-   "en": "Given a native motif, generate a scaffold backbone, then judge success by sequence redesign followed by refolding with a structure predictor."
+    "event_kind": "code-maintenance-only",
+    "timestamp_utc": "2026-08-04T07:00:32Z",
+    "source_url": "https://github.com/Immortals-33/Scaffold-Lab",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "统一复跑框架仓库的文档提交；该框架论文 2026-05-22 发表于 PLOS Comput Biol，题集本身未变。",
+      "en": "A documentation commit in the framework's repository; its paper appeared in PLOS Comput Biol on 2026-05-22 and the problem set itself is unchanged."
+    }
   },
-  "truth": {
-   "zh": "计算 oracle：回折结构与设计模型、与天然 motif 的几何一致性。",
-   "en": "A computational oracle: geometric agreement of the refolded structure with the design model and with the native motif."
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "无组织方，也无人公告新一版题集。",
+    "en": "There is no organizer and no announced new version of the set."
   },
-  "metric_primary": {
-   "zh": "通过回折判据的题目数或成功率",
-   "en": "Problems solved, or success rate, under the refolding criteria"
+  "status": "frozen",
+  "status_note": {
+    "zh": "题集冻结，区分度已由后继题集接手",
+    "en": "The set is frozen; newer problem sets took over discrimination"
   },
-  "metric_secondary": [
-   {
-    "zh": "多样性（Foldseek 聚类）",
-    "en": "Diversity by Foldseek clustering"
-   },
-   {
-    "zh": "新颖性（对 PDB 的 TM-score）",
-    "en": "Novelty as TM-score against the PDB"
-   },
-   {
-    "zh": "单个骨架的生成耗时",
-    "en": "Generation time per backbone"
-   }
-  ],
-  "version_traps": {
-   "zh": "原文是 25 题；Scaffold-Lab 去掉 6VW1 后为 24 题，且默认回折器是 ESMFold 而非 AF2。",
-   "en": "The original paper has 25 problems; Scaffold-Lab drops 6VW1 for 24 and refolds with ESMFold rather than AF2 by default."
+  "scale": {
+    "summary": {
+      "zh": "原题 25 道，Scaffold-Lab 版 24 道；每题 100 个设计，框架内评 7 种方法。",
+      "en": "Twenty-five original problems, twenty-four in the Scaffold-Lab version; 100 designs per problem, seven methods compared."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "题目数",
+          "en": "Problems"
+        },
+        "value": "25",
+        "unit": null,
+        "version": "RFdiffusion (Nature 2023)"
+      },
+      {
+        "label": {
+          "zh": "题目数（去掉 6VW1）",
+          "en": "Problems, 6VW1 removed"
+        },
+        "value": "24",
+        "unit": null,
+        "version": "Scaffold-Lab"
+      },
+      {
+        "label": {
+          "zh": "每题设计数",
+          "en": "Designs per problem"
+        },
+        "value": "100",
+        "unit": null,
+        "version": "RFdiffusion (Nature 2023)"
+      },
+      {
+        "label": {
+          "zh": "框架内对比的骨架生成方法数",
+          "en": "Backbone generators compared in the framework"
+        },
+        "value": "7",
+        "unit": null,
+        "version": "Scaffold-Lab"
+      }
+    ]
   },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "not-comparable",
-  "metric": {
-   "zh": "通过回折判据的题目数或成功率",
-   "en": "Problems solved, or success rate, under the refolding criteria"
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "不做新实验；motif 取自已公开的 PDB 结构。",
+    "en": "No new experiments; the motifs come from already public PDB structures."
   },
-  "eval_set": "RFdiffusion 25-problem set vs Scaffold-Lab 24-problem set; AF2 vs ESMFold refolding",
-  "snapshot_date": {
-   "date": "2026-05-22",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "最新一条可核数值的来源日期（统一复跑框架论文）",
-    "en": "Date of the newest verifiable source, the unified framework's paper"
-   },
-   "event_kind": "results-published",
-   "timestamp_utc": null,
-   "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
-   "verification": "verified",
-   "note": null
+  "needs_own_wetlab": "yes-for-real-generalization",
+  "what_it_measures": {
+    "task": {
+      "zh": "给定天然 motif，生成承载它的支架骨架，经序列重设计与结构预测回折判定成功与否。",
+      "en": "Given a native motif, generate a scaffold backbone, then judge success by sequence redesign followed by refolding with a structure predictor."
+    },
+    "truth": {
+      "zh": "计算 oracle：回折结构与设计模型、与天然 motif 的几何一致性。",
+      "en": "A computational oracle: geometric agreement of the refolded structure with the design model and with the native motif."
+    },
+    "metric_primary": {
+      "zh": "通过回折判据的题目数或成功率",
+      "en": "Problems solved, or success rate, under the refolding criteria"
+    },
+    "metric_secondary": [
+      {
+        "zh": "多样性（Foldseek 聚类）",
+        "en": "Diversity by Foldseek clustering"
+      },
+      {
+        "zh": "新颖性（对 PDB 的 TM-score）",
+        "en": "Novelty as TM-score against the PDB"
+      },
+      {
+        "zh": "单个骨架的生成耗时",
+        "en": "Generation time per backbone"
+      }
+    ],
+    "version_traps": {
+      "zh": "原文是 25 题；Scaffold-Lab 去掉 6VW1 后为 24 题，且默认回折器是 ESMFold 而非 AF2。",
+      "en": "The original paper has 25 problems; Scaffold-Lab drops 6VW1 for 24 and refolds with ESMFold rather than AF2 by default."
+    },
+    "version_traps_null_reason": null
   },
-  "board_url": null,
-  "entries": [
-   {
-    "rank": null,
-    "model_label": "RFdiffusion",
-    "model_id": null,
-    "site_model": false,
-    "score": "23 / 25",
-    "score_unit": null,
+  "ranking": {
+    "status": "not-comparable",
     "metric": {
-     "zh": "通过回折判据的题目数或成功率",
-     "en": "Problems solved, or success rate, under the refolding criteria"
+      "zh": "通过回折判据的题目数或成功率",
+      "en": "Problems solved, or success rate, under the refolding criteria"
     },
     "eval_set": "RFdiffusion 25-problem set vs Scaffold-Lab 24-problem set; AF2 vs ESMFold refolding",
-    "source_type": "self",
-    "date": {
-     "date": "2023-07-11",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "来源论文的在线发表日",
-      "en": "Online publication date of the source paper"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-     "verification": "verified",
-     "note": null
+    "snapshot_date": {
+      "date": "2026-05-22",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "最新一条可核数值的来源日期（统一复跑框架论文）",
+        "en": "Date of the newest verifiable source, the unified framework's paper"
+      },
+      "event_kind": "results-published",
+      "timestamp_utc": null,
+      "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-    "note": {
-     "zh": "作者自报，AF2 回折判据，原始 25 题",
-     "en": "Self-reported on the original 25 problems with AF2 refolding criteria"
+    "board_url": null,
+    "entries": [
+      {
+        "rank": null,
+        "model_label": "RFdiffusion",
+        "model_id": null,
+        "site_model": false,
+        "score": "23 / 25",
+        "score_unit": null,
+        "metric": {
+          "zh": "通过回折判据的题目数或成功率",
+          "en": "Problems solved, or success rate, under the refolding criteria"
+        },
+        "eval_set": "RFdiffusion 25-problem set vs Scaffold-Lab 24-problem set; AF2 vs ESMFold refolding",
+        "source_type": "self",
+        "date": {
+          "date": "2023-07-11",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "来源论文的在线发表日",
+            "en": "Online publication date of the source paper"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+        "note": {
+          "zh": "作者自报，AF2 回折判据，原始 25 题",
+          "en": "Self-reported on the original 25 problems with AF2 refolding criteria"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：题集差一题，回折器与采样规则不同，排名行不显示分数。",
+          "en": "Not comparable: the sets differ by one problem and the refolding oracles and sampling rules differ, so no score is shown."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "RFjoint Inpainting",
+        "model_id": null,
+        "site_model": false,
+        "score": "19 / 25",
+        "score_unit": null,
+        "metric": {
+          "zh": "通过回折判据的题目数或成功率",
+          "en": "Problems solved, or success rate, under the refolding criteria"
+        },
+        "eval_set": "RFdiffusion 25-problem set vs Scaffold-Lab 24-problem set; AF2 vs ESMFold refolding",
+        "source_type": "third",
+        "date": {
+          "date": "2023-07-11",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "来源论文的在线发表日",
+            "en": "Online publication date of the source paper"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+        "note": {
+          "zh": "由另一方法的论文跑出的对照臂",
+          "en": "A comparison arm run by the paper behind another method"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：题集差一题，回折器与采样规则不同，排名行不显示分数。",
+          "en": "Not comparable: the sets differ by one problem and the refolding oracles and sampling rules differ, so no score is shown."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "Hallucination",
+        "model_id": null,
+        "site_model": false,
+        "score": "15 / 25",
+        "score_unit": null,
+        "metric": {
+          "zh": "通过回折判据的题目数或成功率",
+          "en": "Problems solved, or success rate, under the refolding criteria"
+        },
+        "eval_set": "RFdiffusion 25-problem set vs Scaffold-Lab 24-problem set; AF2 vs ESMFold refolding",
+        "source_type": "third",
+        "date": {
+          "date": "2023-07-11",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "来源论文的在线发表日",
+            "en": "Online publication date of the source paper"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+        "note": {
+          "zh": "同一篇论文中的对照臂",
+          "en": "A comparison arm in the same paper"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：题集差一题，回折器与采样规则不同，排名行不显示分数。",
+          "en": "Not comparable: the sets differ by one problem and the refolding oracles and sampling rules differ, so no score is shown."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "RFdiffusion（统一复跑）",
+        "model_id": null,
+        "site_model": false,
+        "score": "约 40%",
+        "score_unit": null,
+        "metric": {
+          "zh": "通过回折判据的题目数或成功率",
+          "en": "Problems solved, or success rate, under the refolding criteria"
+        },
+        "eval_set": "RFdiffusion 25-problem set vs Scaffold-Lab 24-problem set; AF2 vs ESMFold refolding",
+        "source_type": "third",
+        "date": {
+          "date": "2026-05-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "统一复跑框架论文的发表日",
+            "en": "Publication date of the unified framework's paper"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
+        "note": {
+          "zh": "第三方统一复跑，24 题平均成功率，ESMFold 回折",
+          "en": "Third-party rerun: mean success over 24 problems with ESMFold refolding"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：题集差一题，回折器与采样规则不同，排名行不显示分数。",
+          "en": "Not comparable: the sets differ by one problem and the refolding oracles and sampling rules differ, so no score is shown."
+        }
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "无官方榜单，两套题集与回折器口径不同，不给头条数字。",
+      "en": "There is no official board and the two sets and refolding oracles differ, so no headline number is given."
     },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：题集差一题，回折器与采样规则不同，排名行不显示分数。",
-     "en": "Not comparable: the sets differ by one problem and the refolding oracles and sampling rules differ, so no score is shown."
+    "caveat": {
+      "zh": "无官方榜单；两套题集差一题，回折器与采样规则不同，数字不可横向比较。",
+      "en": "No official board; the two sets differ by one problem and use different refolding oracles and sampling rules, so numbers are not comparable."
+    },
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-dplm-2",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2410.13782",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "自报在 24 题版题集上每题 100 个支架；题集同一性未回原表核实",
+        "en": "Self-reports 100 scaffolds per problem on a 24-problem set; the set's identity was not re-checked against the paper's table"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-rfdiffusion-v1",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "25 题是原基准；论文页写明在该 25 题基准上解出 23 题，该基准仅为计算机内评测，成功判据细节未重读",
+        "en": "25 problems is the original benchmark; the paper page states 23 were solved, and the benchmark is in silico only; the exact success criteria were not re-read"
+      },
+      "resolution": {
+        "zh": "50a 为作者自报，50b 为第三方复跑，取较强关系",
+        "en": "50a is author-reported and 50b a third-party re-run; the stronger relation is shown"
+      }
+    },
+    {
+      "model_id": "model-dayhoff",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "论文自行跑 RFdiffusion 25 题并按自定判据计分，与原论文的回折设置不同",
+        "en": "The paper ran the 25 RFdiffusion problems itself with its own criteria, which differ from the original refolding setup"
+      },
+      "resolution": {
+        "zh": "论文自行跑 RFdiffusion 25 题并按自定判据计分，与原论文的回折设置不同",
+        "en": "The paper ran the 25 RFdiffusion problems itself with its own criteria, which differ from the original refolding setup"
+      }
     }
-   },
-   {
-    "rank": null,
-    "model_label": "RFjoint Inpainting",
-    "model_id": null,
-    "site_model": false,
-    "score": "19 / 25",
-    "score_unit": null,
-    "metric": {
-     "zh": "通过回折判据的题目数或成功率",
-     "en": "Problems solved, or success rate, under the refolding criteria"
-    },
-    "eval_set": "RFdiffusion 25-problem set vs Scaffold-Lab 24-problem set; AF2 vs ESMFold refolding",
-    "source_type": "third",
-    "date": {
-     "date": "2023-07-11",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "来源论文的在线发表日",
-      "en": "Online publication date of the source paper"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-    "note": {
-     "zh": "由另一方法的论文跑出的对照臂",
-     "en": "A comparison arm run by the paper behind another method"
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：题集差一题，回折器与采样规则不同，排名行不显示分数。",
-     "en": "Not comparable: the sets differ by one problem and the refolding oracles and sampling rules differ, so no score is shown."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "Hallucination",
-    "model_id": null,
-    "site_model": false,
-    "score": "15 / 25",
-    "score_unit": null,
-    "metric": {
-     "zh": "通过回折判据的题目数或成功率",
-     "en": "Problems solved, or success rate, under the refolding criteria"
-    },
-    "eval_set": "RFdiffusion 25-problem set vs Scaffold-Lab 24-problem set; AF2 vs ESMFold refolding",
-    "source_type": "third",
-    "date": {
-     "date": "2023-07-11",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "来源论文的在线发表日",
-      "en": "Online publication date of the source paper"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-    "note": {
-     "zh": "同一篇论文中的对照臂",
-     "en": "A comparison arm in the same paper"
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：题集差一题，回折器与采样规则不同，排名行不显示分数。",
-     "en": "Not comparable: the sets differ by one problem and the refolding oracles and sampling rules differ, so no score is shown."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "RFdiffusion（统一复跑）",
-    "model_id": null,
-    "site_model": false,
-    "score": "约 40%",
-    "score_unit": null,
-    "metric": {
-     "zh": "通过回折判据的题目数或成功率",
-     "en": "Problems solved, or success rate, under the refolding criteria"
-    },
-    "eval_set": "RFdiffusion 25-problem set vs Scaffold-Lab 24-problem set; AF2 vs ESMFold refolding",
-    "source_type": "third",
-    "date": {
-     "date": "2026-05-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "统一复跑框架论文的发表日",
-      "en": "Publication date of the unified framework's paper"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
-    "note": {
-     "zh": "第三方统一复跑，24 题平均成功率，ESMFold 回折",
-     "en": "Third-party rerun: mean success over 24 problems with ESMFold refolding"
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：题集差一题，回折器与采样规则不同，排名行不显示分数。",
-     "en": "Not comparable: the sets differ by one problem and the refolding oracles and sampling rules differ, so no score is shown."
-    }
-   }
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "无官方榜单，两套题集与回折器口径不同，不给头条数字。",
-   "en": "There is no official board and the two sets and refolding oracles differ, so no headline number is given."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 3,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 2,
+      "self-reported-modified-protocol": 1,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "caveat": {
-   "zh": "无官方榜单；两套题集差一题，回折器与采样规则不同，数字不可横向比较。",
-   "en": "No official board; the two sets differ by one problem and use different refolding oracles and sampling rules, so numbers are not comparable."
+  "how_to_use": {
+    "zh": "用统一复跑框架跑全流程：ProteinMPNN 重设计加 ESMFold 回折，报可设计性、多样性与新颖性。引用数值须写明 25 题还是 24 题、回折器用 AF2 还是 ESMFold、每骨架采样几条序列。更难的题目改用 [[b:bench-40-motifbench|MotifBench]]。",
+    "en": "Run the unified framework end to end: ProteinMPNN redesign plus ESMFold refolding, reporting designability, diversity, novelty and compute cost together. State whether a number uses 25 or 24 problems, AF2 or ESMFold, and how many sequences per backbone. For a submission board and harder problems use [[b:bench-40-motifbench|MotifBench]]."
   },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-dplm-2",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2410.13782",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "自报在 24 题版题集上每题 100 个支架；题集同一性未回原表核实",
-    "en": "Self-reports 100 scaffolds per problem on a 24-problem set; the set's identity was not re-checked against the paper's table"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-rfdiffusion-v1",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "25 题是原基准；论文页写明在该 25 题基准上解出 23 题，该基准仅为计算机内评测，成功判据细节未重读",
-    "en": "25 problems is the original benchmark; the paper page states 23 were solved, and the benchmark is in silico only; the exact success criteria were not re-read"
-   },
-   "resolution": {
-    "zh": "50a 为作者自报，50b 为第三方复跑，取较强关系",
-    "en": "50a is author-reported and 50b a third-party re-run; the stronger relation is shown"
-   }
-  },
-  {
-   "model_id": "model-dayhoff",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "论文自行跑 RFdiffusion 25 题并按自定判据计分，与原论文的回折设置不同",
-    "en": "The paper ran the 25 RFdiffusion problems itself with its own criteria, which differ from the original refolding setup"
-   },
-   "resolution": {
-    "zh": "论文自行跑 RFdiffusion 25 题并按自定判据计分，与原论文的回折设置不同",
-    "en": "The paper ran the 25 RFdiffusion problems itself with its own criteria, which differ from the original refolding setup"
-   }
+  "pairs_with": [
+    "bench-40-motifbench",
+    "bench-28-adaptyv"
+  ],
+  "caveats": [
+    {
+      "zh": "判据来自结构预测器，不是实验可行性；该预测器连天然长序列也大面积判为不可设计。",
+      "en": "The criteria come from a structure predictor, not from experiment, and that predictor calls most long native sequences undesignable."
+    },
+    {
+      "zh": "「25 题」与「24 题」是两套题集：后者是去掉 6VW1 的统一复跑版本。",
+      "en": "The 25-problem and 24-problem sets are different: the latter is the unified-framework version with 6VW1 removed."
+    },
+    {
+      "zh": "评分器与被评模型共享结构先验，易被全 α 骨架与对抗序列抬高成绩。",
+      "en": "The scorer and the models share structural priors, so all-alpha backbones and adversarial sequences can inflate scores."
+    },
+    {
+      "zh": "2023 年已有方法解出 23/25，区分度被 MotifBench 等后继题集接手。",
+      "en": "One method already solved 23 of 25 in 2023, and discrimination has moved to later sets such as MotifBench."
+    },
+    {
+      "zh": "逐方法的成功率多数只在图中给出，正文只给少量数字。",
+      "en": "Per-method success rates mostly appear only in figures, with few numbers in the text."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+      "title": {
+        "zh": "原论文（题集与判据出处）",
+        "en": "Original paper defining the set and criteria"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
+      "title": {
+        "zh": "统一复跑框架论文",
+        "en": "Paper describing the unified evaluation framework"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Immortals-33/Scaffold-Lab",
+      "title": {
+        "zh": "统一复跑框架官方仓库",
+        "en": "Official repository of the unified framework"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13147959/",
+      "title": {
+        "zh": "对回折判据局限的第三方研究",
+        "en": "Third-party study of the limits of refolding criteria"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2022.12.09.519842v1",
+      "title": {
+        "zh": "原论文预印本 v1",
+        "en": "Preprint v1 of the original paper"
+      },
+      "kind": "preprint",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "scale.items (problem count)",
+      "was": "24",
+      "now": "25 in the original paper; 24 only in the Scaffold-Lab version with 6VW1 removed",
+      "reason": {
+        "zh": "原论文写明解出 25 题中的 23 题；24 题是去掉 6VW1 后的版本。",
+        "en": "The original paper states 23 of 25 problems solved; 24 is the version with 6VW1 removed."
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+      "date_found": "2026-11-18"
+    }
+  ],
+  "unverified_fields": [
+    "models_reported[0]"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/motif-scaffolding/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 3,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 2,
-   "self-reported-modified-protocol": 1,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "用统一复跑框架跑全流程：ProteinMPNN 重设计加 ESMFold 回折，报可设计性、多样性与新颖性。引用数值须写明 25 题还是 24 题、回折器用 AF2 还是 ESMFold、每骨架采样几条序列。更难的题目改用 [[b:bench-40-motifbench|MotifBench]]。",
-  "en": "Run the unified framework end to end: ProteinMPNN redesign plus ESMFold refolding, reporting designability, diversity, novelty and compute cost together. State whether a number uses 25 or 24 problems, AF2 or ESMFold, and how many sequences per backbone. For a submission board and harder problems use [[b:bench-40-motifbench|MotifBench]]."
- },
- "pairs_with": [
-  "bench-40-motifbench",
-  "bench-28-adaptyv"
- ],
- "caveats": [
-  {
-   "zh": "判据来自结构预测器，不是实验可行性；该预测器连天然长序列也大面积判为不可设计。",
-   "en": "The criteria come from a structure predictor, not from experiment, and that predictor calls most long native sequences undesignable."
-  },
-  {
-   "zh": "「25 题」与「24 题」是两套题集：后者是去掉 6VW1 的统一复跑版本。",
-   "en": "The 25-problem and 24-problem sets are different: the latter is the unified-framework version with 6VW1 removed."
-  },
-  {
-   "zh": "评分器与被评模型共享结构先验，易被全 α 骨架与对抗序列抬高成绩。",
-   "en": "The scorer and the models share structural priors, so all-alpha backbones and adversarial sequences can inflate scores."
-  },
-  {
-   "zh": "2023 年已有方法解出 23/25，区分度被 MotifBench 等后继题集接手。",
-   "en": "One method already solved 23 of 25 in 2023, and discrimination has moved to later sets such as MotifBench."
-  },
-  {
-   "zh": "逐方法的成功率多数只在图中给出，正文只给少量数字。",
-   "en": "Per-method success rates mostly appear only in figures, with few numbers in the text."
-  }
- ],
- "sources": [
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-   "title": {
-    "zh": "原论文（题集与判据出处）",
-    "en": "Original paper defining the set and criteria"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014290",
-   "title": {
-    "zh": "统一复跑框架论文",
-    "en": "Paper describing the unified evaluation framework"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Immortals-33/Scaffold-Lab",
-   "title": {
-    "zh": "统一复跑框架官方仓库",
-    "en": "Official repository of the unified framework"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13147959/",
-   "title": {
-    "zh": "对回折判据局限的第三方研究",
-    "en": "Third-party study of the limits of refolding criteria"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2022.12.09.519842v1",
-   "title": {
-    "zh": "原论文预印本 v1",
-    "en": "Preprint v1 of the original paper"
-   },
-   "kind": "preprint",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "scale.items (problem count)",
-   "was": "24",
-   "now": "25 in the original paper; 24 only in the Scaffold-Lab version with 6VW1 removed",
-   "reason": {
-    "zh": "原论文写明解出 25 题中的 23 题；24 题是去掉 6VW1 后的版本。",
-    "en": "The original paper states 23 of 25 problems solved; 24 is the version with 6VW1 removed."
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-   "date_found": "2026-11-18"
-  }
- ],
- "unverified_fields": [
-  "models_reported[0]"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-50-motif-scaffolding/",
-  "en": "/bio/benchmark/benchmarks/motif-scaffolding/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

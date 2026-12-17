@@ -1,480 +1,473 @@
 {
- "id": "model-orbmol",
- "kind": "model",
- "short_slug": "orbmol",
- "names": {
-  "display": {
-   "zh": "OrbMol",
-   "en": "OrbMol"
+  "id": "model-orbmol",
+  "kind": "model",
+  "short_slug": "orbmol",
+  "names": {
+    "display": {
+      "zh": "OrbMol",
+      "en": "OrbMol"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 OrbMol 这一名称，未给展开",
+      "en": "Official materials use only the name OrbMol and give no expansion"
+    },
+    "aliases": [
+      "OrbMol",
+      "Orb-OMol",
+      "OrbMol-v1",
+      "OrbMol-v2",
+      "OrbMol-v4",
+      "orbmol-v1-conservative",
+      "orbmol-v1-direct",
+      "orb-v3-conservative-omol",
+      "orb-v3-direct-omol"
+    ],
+    "ambiguous_aliases": [
+      "Orb",
+      "Orb-v3"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 OrbMol 这一名称，未给展开",
-   "en": "Official materials use only the name OrbMol and give no expansion"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "OrbMol-v1",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-08-21",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "GitHub 发布 v0.5.5（加入 OMol 模型）",
+            "en": "GitHub release v0.5.5 (adds the OMol models)"
+          },
+          "event_kind": "code-release",
+          "timestamp_utc": "2025-08-21T16:08:12Z",
+          "source_url": "https://github.com/orbital-materials/orb-models/releases",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "OrbMol-v2",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-05-26",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "GitHub 发布 v0.7.0（加入 OrbMol-v2）",
+            "en": "GitHub release v0.7.0 (adds OrbMol-v2)"
+          },
+          "event_kind": "new-version",
+          "timestamp_utc": "2026-05-26T12:40:08Z",
+          "source_url": "https://github.com/orbital-materials/orb-models/releases",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "OrbMol-v4",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-12-03",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "官网宣布 Orb-v4 与 OrbMol-v4，并向 FAIR Chemistry 榜单提交",
+            "en": "Announced Orb-v4 and OrbMol-v4 on its site and submitted to the FAIR Chemistry leaderboard"
+          },
+          "event_kind": "official-announcement",
+          "timestamp_utc": null,
+          "source_url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
+          "verification": "verified",
+          "note": {
+            "zh": "仅经 CurieOS 候补名单提供，未见公开权重",
+            "en": "Offered only through a CurieOS waitlist; no public weights seen"
+          }
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "本条覆盖 Orb 系列里面向分子的 OrbMol 各版本；材料用的 Orb-v3、Orb-v4 不在内",
+      "en": "Covers the molecular OrbMol versions of the Orb series; the materials models Orb-v3 and Orb-v4 are excluded"
+    }
   },
-  "aliases": [
-   "OrbMol",
-   "Orb-OMol",
-   "OrbMol-v1",
-   "OrbMol-v2",
-   "OrbMol-v4",
-   "orbmol-v1-conservative",
-   "orbmol-v1-direct",
-   "orb-v3-conservative-omol",
-   "orb-v3-direct-omol"
+  "family_null_reason": null,
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "Orb",
-   "Orb-v3"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "OrbMol-v1",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-08-21",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "one_liner": {
+    "zh": "在 OMol25 上训练、可输入总电荷与自旋的分子机器学习原子间势",
+    "en": "Machine-learned interatomic potential for molecules trained on OMol25, taking total charge and spin as input"
+  },
+  "org": {
+    "names": [
+      "Orbital Industries (formerly Orbital Materials)"
+    ]
+  },
+  "org_type": "ai-native-biotech",
+  "org_type_note": {
+    "zh": "AI 原生的材料科学公司，枚举里最接近的一类",
+    "en": "An AI-native materials company; the closest category in the vocabulary"
+  },
+  "country": [
+    "GB",
+    "US"
+  ],
+  "model_class": {
+    "zh": "分子机器学习原子间势",
+    "en": "Molecular ML interatomic potential"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0 for OrbMol (v1) and OrbMol-v2 (OrbMol v1 Hugging Face card metadata; OrbMol-v2 card text, whose metadata has no licence field; and the repository README); OrbMol-v4 has no public weights",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "v1、v2 的代码与权重均为 Apache-2.0，无需申请；v4 仅经候补名单提供，未见权重",
+      "en": "Code and weights of v1 and v2 are Apache-2.0 with no application needed; v4 is offered only through a waitlist, with no weights seen"
+    }
+  },
+  "first_release": {
+    "date": "2025-08-21",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "GitHub 发布 v0.5.5（加入 OMol 模型）",
       "en": "GitHub release v0.5.5 (adds the OMol models)"
-     },
-     "event_kind": "code-release",
-     "timestamp_utc": "2025-08-21T16:08:12Z",
-     "source_url": "https://github.com/orbital-materials/orb-models/releases",
-     "verification": "verified",
-     "note": null
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": "2025-08-21T16:08:12Z",
+    "source_url": "https://github.com/orbital-materials/orb-models/releases",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-08-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 发布 v0.5.5（加入 OMol 模型）",
+        "en": "GitHub release v0.5.5 (adds the OMol models)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2025-08-21T16:08:12Z",
+      "source_url": "https://github.com/orbital-materials/orb-models/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2025-08-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "公共存储桶中 OrbMol 检查点的最后修改时间（文件名日期 20250820）",
+        "en": "Last-modified time of the OrbMol checkpoint in the public bucket (file name dated 20250820)"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": "2025-08-20T18:17:26Z",
+      "source_url": "https://orbitalmaterials-public-models.s3.us-west-1.amazonaws.com/forcefields/orb-v3-conservative-omol-20250820.ckpt",
+      "verification": "partial",
+      "note": {
+        "zh": "取自 HTTP 头；Hugging Face 副本 2025-08-27 创建",
+        "en": "From an HTTP header; the Hugging Face copy was created 2025-08-27"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2025-08-27",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "公司博客发布 OrbMol",
+        "en": "Company blog post announcing OrbMol"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://www.orbitalindustries.com/news/announcements/orbmol-extending-orb-to-molecular-systems",
+      "verification": "verified",
+      "note": null
     }
-   },
-   {
-    "name": "OrbMol-v2",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-05-26",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "GitHub 发布 v0.7.0（加入 OrbMol-v2）",
-      "en": "GitHub release v0.7.0 (adds OrbMol-v2)"
-     },
-     "event_kind": "new-version",
-     "timestamp_utc": "2026-05-26T12:40:08Z",
-     "source_url": "https://github.com/orbital-materials/orb-models/releases",
-     "verification": "verified",
-     "note": null
+  },
+  "latest_update": {
+    "date": "2026-12-03",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "宣布 OrbMol-v4（Orb-v4 的分子版）",
+      "en": "Announced OrbMol-v4, the molecular version of Orb-v4"
+    },
+    "event_kind": "successor-model",
+    "timestamp_utc": null,
+    "source_url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "v4 当日提交 FAIR Chemistry 榜单，仅经 CurieOS 候补名单提供；最近的开放权重是 2026-05 的 v2",
+      "en": "v4 was submitted to the FAIR Chemistry leaderboard the same day and is offered only via a CurieOS waitlist; the latest open weights are v2 of 2026-05"
     }
-   },
-   {
-    "name": "OrbMol-v4",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-12-03",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "官网宣布 Orb-v4 与 OrbMol-v4，并向 FAIR Chemistry 榜单提交",
-      "en": "Announced Orb-v4 and OrbMol-v4 on its site and submitted to the FAIR Chemistry leaderboard"
-     },
-     "event_kind": "official-announcement",
-     "timestamp_utc": null,
-     "source_url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
-     "verification": "verified",
-     "note": {
-      "zh": "仅经 CurieOS 候补名单提供，未见公开权重",
-      "en": "Offered only through a CurieOS waitlist; no public weights seen"
-     }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "开放版 v2 发布于 2026-05；v4 于 2026-12 宣布但未开放",
+    "en": "Open v2 released 2026-05; v4 announced 2026-12 but not open"
+  },
+  "what_it_does": {
+    "zh": "Orb-v3 架构的分子版，以 OMol25 的 DFT 数据训练，输出能量、力，并须输入总电荷与自旋多重度。v1 有保守型与直接型两个检查点；v2 加入可学习的原子电荷与长程库仑项，另用 OPoly26 数据并支持周期体系。",
+    "en": "The molecular version of the Orb-v3 architecture, trained on OMol25 DFT data to predict energies and forces and requiring total charge and spin multiplicity. v1 has conservative and direct checkpoints; v2 adds learnable atomic charges and a long-range Coulomb term, also uses OPoly26 data and supports periodic systems."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "OMol25（公开 DFT 数据集）；v2 另加 OPoly26",
+        "en": "OMol25 (public DFT dataset); v2 adds OPoly26"
+      },
+      "source_url": "https://huggingface.co/Orbital-Materials/orbmol-v2"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "模型卡只列 OMol25 与 OPoly26",
+        "en": "Model cards list only OMol25 and OPoly26"
+      },
+      "source_url": "https://huggingface.co/Orbital-Materials/orbmol-v2"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://huggingface.co/Orbital-Materials/orbmol-v2"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "标签为 DFT 计算，无湿实验",
+        "en": "Labels are DFT calculations with no wet-lab work"
+      },
+      "source_url": "https://huggingface.co/Orbital-Materials/OrbMol"
     }
-   }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-54-omol25",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "OMol25 / FAIR Chemistry leaderboard (protocol 54a), S2EF, board entry named OrbMol-v4 (Orbital Industries, submitted 2026-12-03): Test, all splits: energy MAE 28.69 meV, forces MAE 4.47 meV/Å; Validation, all splits: energy MAE 30.31 meV, forces MAE 5.25 meV/Å (rounded from the table data); the fairchem OMol benchmark README also plots OrbMol-v2 (figure only, no table)",
+      "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard;https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单上的条目是 v4，不是可下载的 v1 或 v2；v2 只出现在官方基准的力误差对速度图中，没有数值表",
+        "en": "The board entry is v4, not the downloadable v1 or v2; v2 appears only in the official benchmark's force-error-versus-speed figure, which has no table"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "本条覆盖 Orb 系列里面向分子的 OrbMol 各版本；材料用的 Orb-v3、Orb-v4 不在内",
-   "en": "Covers the molecular OrbMol versions of the Orb series; the materials models Orb-v3 and Orb-v4 are excluded"
-  }
- },
- "family_null_reason": null,
- "domain": "small-molecule",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "在 OMol25 上训练、可输入总电荷与自旋的分子机器学习原子间势",
-  "en": "Machine-learned interatomic potential for molecules trained on OMol25, taking total charge and spin as input"
- },
- "org": {
-  "names": [
-   "Orbital Industries (formerly Orbital Materials)"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "README：GSCDB138",
+        "en": "README: GSCDB138"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "OrbMol-v2 的归一化误差比由 6.05 降至 1.62（开发方 README）",
+        "en": "OrbMol-v2's normalized error ratio falls from 6.05 to 1.62 (developers' README)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "公司博客：GMTKN55、PLA15、Wiggle150",
+        "en": "Company blog: GMTKN55, PLA15, Wiggle150"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "称 Wiggle150 误差低于 1 kcal/mol；其余只有文字比较，未给数值",
+        "en": "States Wiggle150 errors below 1 kcal/mol; the rest is textual comparison with no numbers"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "ai-native-biotech",
- "org_type_note": {
-  "zh": "AI 原生的材料科学公司，枚举里最接近的一类",
-  "en": "An AI-native materials company; the closest category in the vocabulary"
- },
- "country": [
-  "GB",
-  "US"
- ],
- "model_class": {
-  "zh": "分子机器学习原子间势",
-  "en": "Molecular ML interatomic potential"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0 for OrbMol (v1) and OrbMol-v2 (OrbMol v1 Hugging Face card metadata; OrbMol-v2 card text, whose metadata has no licence field; and the repository README); OrbMol-v4 has no public weights",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "v1、v2 的代码与权重均为 Apache-2.0，无需申请；v4 仅经候补名单提供，未见权重",
-   "en": "Code and weights of v1 and v2 are Apache-2.0 with no application needed; v4 is offered only through a waitlist, with no weights seen"
-  }
- },
- "first_release": {
-  "date": "2025-08-21",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 v0.5.5（加入 OMol 模型）",
-   "en": "GitHub release v0.5.5 (adds the OMol models)"
+  "claimed_advantage": {
+    "zh": "开发方称：v2 加入电荷与库仑项后 GSCDB138 归一化误差比由 6.05 降到 1.62；OrbMol 在多个基准上至少快 2 倍。",
+    "en": "Developers report that v2's charge and Coulomb terms cut the GSCDB138 normalized error ratio from 6.05 to 1.62, and that OrbMol is at least 2x faster on many benchmarks."
   },
-  "event_kind": "code-release",
-  "timestamp_utc": "2025-08-21T16:08:12Z",
-  "source_url": "https://github.com/orbital-materials/orb-models/releases",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-08-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 发布 v0.5.5（加入 OMol 模型）",
-    "en": "GitHub release v0.5.5 (adds the OMol models)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2025-08-21T16:08:12Z",
-   "source_url": "https://github.com/orbital-materials/orb-models/releases",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "榜单条目由开发方自行提交；fairchem 官方基准另测了 OrbMol-v2，但数值只在图中。",
+    "en": "The board entry was submitted by the developers; the fairchem benchmark separately measured OrbMol-v2, but only in a figure."
   },
-  "weights_release": {
-   "date": "2025-08-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "公共存储桶中 OrbMol 检查点的最后修改时间（文件名日期 20250820）",
-    "en": "Last-modified time of the OrbMol checkpoint in the public bucket (file name dated 20250820)"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": "2025-08-20T18:17:26Z",
-   "source_url": "https://orbitalmaterials-public-models.s3.us-west-1.amazonaws.com/forcefields/orb-v3-conservative-omol-20250820.ckpt",
-   "verification": "partial",
-   "note": {
-    "zh": "取自 HTTP 头；Hugging Face 副本 2025-08-27 创建",
-    "en": "From an HTTP header; the Hugging Face copy was created 2025-08-27"
-   }
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "Orbital Industries（原 Orbital Materials，旧域名已重定向到新官网；据媒体报道在伦敦与旧金山），用 AI 设计材料并销售成品；GitHub 与 Hugging Face 组织名仍为 Orbital Materials。",
+      "en": "Orbital Industries (formerly Orbital Materials, whose old domain now redirects to the new site; press reports offices in London and San Francisco) designs materials with AI and sells products; its GitHub and Hugging Face organisations are still named Orbital Materials."
+    },
+    "funding": {
+      "zh": "官网列出投资方 Plural、NVentures、Radical Ventures、Compound、Fly Ventures；媒体报道 2026-05-28 完成 5000 万美元 B 轮（二手，未经公司页面核实）。",
+      "en": "Its site lists Plural, NVentures, Radical Ventures, Compound and Fly Ventures as backers; press reports a $50 million Series B on 2026-05-28 (second-hand, not confirmed on a company page)."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "主营 CurieOS 科研工程平台与 GPU 散热硬件；Orb 系列以 Apache-2.0 开放；官网称 BASF ECMS 部署了 CurieOS。",
+      "en": "Its products are the CurieOS science-and-engineering platform and GPU cooling hardware; the Orb series is open under Apache-2.0; its site says BASF ECMS deploys CurieOS."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-uma-esen",
+      "model-mace"
+    ]
   },
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2025-08-27",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "公司博客发布 OrbMol",
-    "en": "Company blog post announcing OrbMol"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://www.orbitalindustries.com/news/announcements/orbmol-extending-orb-to-molecular-systems",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-12-03",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "宣布 OrbMol-v4（Orb-v4 的分子版）",
-   "en": "Announced OrbMol-v4, the molecular version of Orb-v4"
+  "reading_notes": [
+    {
+      "zh": "榜单数值属于 OrbMol-v4（2026-12-03 提交），不是可下载的 v1 或 v2。",
+      "en": "The board numbers belong to OrbMol-v4 (submitted 2026-12-03), not the downloadable v1 or v2."
+    },
+    {
+      "zh": "OrbMol 用 OMol25 训练，榜单评测的也是 OMol25 的验证与测试划分。",
+      "en": "OrbMol is trained on OMol25, and the board evaluates OMol25's validation and test splits."
+    },
+    {
+      "zh": "OrbMol 须给出总电荷与自旋；v1 的训练数据不含周期体系，v2 起另训并支持。",
+      "en": "OrbMol needs total charge and spin; v1's training data has no periodic systems, which v2 adds."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发取 GitHub v0.5.5；官方博客在 2025-08-27，无专门论文，架构见 Orb-v3 论文。",
+      "en": "First release uses GitHub v0.5.5; the company blog followed on 2025-08-27 and there is no dedicated paper, only the Orb-v3 architecture paper."
+    },
+    {
+      "zh": "榜单只有 OrbMol-v4 条目，该版仅经 CurieOS 候补名单提供，未见公开权重。",
+      "en": "The board lists only OrbMol-v4, which is offered through a CurieOS waitlist, and no public weights were seen."
+    },
+    {
+      "zh": "fairchem 基准 README 只给 OrbMol-v2 的散点图，没有数值表，v2 数值未登记。",
+      "en": "The fairchem benchmark README gives OrbMol-v2 only in a scatter plot with no table, so no v2 number is recorded."
+    },
+    {
+      "zh": "更名有旧域名重定向为证，办公地与融资来自媒体（二手）；官网未写成立年份与金额。",
+      "en": "The renaming is evidenced by the old domain's redirect, while offices and funding come from press reports (second-hand); the site gives no founding year or amounts."
+    },
+    {
+      "zh": "v2 另用 OPoly26 训练，该数据集的许可条款未核。",
+      "en": "v2 also trains on OPoly26, whose licence terms were not checked."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/orbital-materials/orb-models",
+      "title": {
+        "zh": "官方仓库（README 与 MODELS.md）",
+        "en": "Official repository (README and MODELS.md)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/Orbital-Materials/OrbMol",
+      "title": {
+        "zh": "OrbMol v1 权重（Hugging Face）",
+        "en": "OrbMol v1 weights (Hugging Face)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/Orbital-Materials/orbmol-v2",
+      "title": {
+        "zh": "OrbMol-v2 权重（Hugging Face）",
+        "en": "OrbMol-v2 weights (Hugging Face)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://www.orbitalindustries.com/news/announcements/orbmol-extending-orb-to-molecular-systems",
+      "title": {
+        "zh": "公司博客：OrbMol 发布",
+        "en": "Company blog: OrbMol announcement"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
+      "title": {
+        "zh": "公司公告：Orb-v4",
+        "en": "Company announcement: Orb-v4"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+      "title": {
+        "zh": "FAIR Chemistry 榜单（Hugging Face Space）",
+        "en": "FAIR Chemistry leaderboard (Hugging Face Space)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md",
+      "title": {
+        "zh": "fairchem 官方 OMol 基准说明",
+        "en": "fairchem official OMol benchmark README"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.06231",
+      "title": {
+        "zh": "Orb-v3 架构论文",
+        "en": "Orb-v3 architecture paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://www.orbitalindustries.com/about",
+      "title": {
+        "zh": "公司官网 About 页",
+        "en": "Company site About page"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "background.org_profile (offices from press, second-hand)",
+    "background.funding (press report of the Series B, second-hand)",
+    "open_status (v4 availability: only the waitlist page seen)",
+    "parameter count",
+    "OPoly26 licence terms"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/orbmol/"
   },
-  "event_kind": "successor-model",
-  "timestamp_utc": null,
-  "source_url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "v4 当日提交 FAIR Chemistry 榜单，仅经 CurieOS 候补名单提供；最近的开放权重是 2026-05 的 v2",
-   "en": "v4 was submitted to the FAIR Chemistry leaderboard the same day and is offered only via a CurieOS waitlist; the latest open weights are v2 of 2026-05"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "开放版 v2 发布于 2026-05；v4 于 2026-12 宣布但未开放",
-  "en": "Open v2 released 2026-05; v4 announced 2026-12 but not open"
- },
- "what_it_does": {
-  "zh": "Orb-v3 架构的分子版，以 OMol25 的 DFT 数据训练，输出能量、力，并须输入总电荷与自旋多重度。v1 有保守型与直接型两个检查点；v2 加入可学习的原子电荷与长程库仑项，另用 OPoly26 数据并支持周期体系。",
-  "en": "The molecular version of the Orb-v3 architecture, trained on OMol25 DFT data to predict energies and forces and requiring total charge and spin multiplicity. v1 has conservative and direct checkpoints; v2 adds learnable atomic charges and a long-range Coulomb term, also uses OPoly26 data and supports periodic systems."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "OMol25（公开 DFT 数据集）；v2 另加 OPoly26",
-    "en": "OMol25 (public DFT dataset); v2 adds OPoly26"
-   },
-   "source_url": "https://huggingface.co/Orbital-Materials/orbmol-v2"
+  "names_full_null_reason": {
+    "zh": "官方只用 OrbMol 这一名称，未给展开",
+    "en": "Official materials use only the name OrbMol and give no expansion"
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "模型卡只列 OMol25 与 OPoly26",
-    "en": "Model cards list only OMol25 and OPoly26"
-   },
-   "source_url": "https://huggingface.co/Orbital-Materials/orbmol-v2"
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://huggingface.co/Orbital-Materials/orbmol-v2"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "标签为 DFT 计算，无湿实验",
-    "en": "Labels are DFT calculations with no wet-lab work"
-   },
-   "source_url": "https://huggingface.co/Orbital-Materials/OrbMol"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-54-omol25",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "OMol25 / FAIR Chemistry leaderboard (protocol 54a), S2EF, board entry named OrbMol-v4 (Orbital Industries, submitted 2026-12-03): Test, all splits: energy MAE 28.69 meV, forces MAE 4.47 meV/Å; Validation, all splits: energy MAE 30.31 meV, forces MAE 5.25 meV/Å (rounded from the table data); the fairchem OMol benchmark README also plots OrbMol-v2 (figure only, no table)",
-   "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard;https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单上的条目是 v4，不是可下载的 v1 或 v2；v2 只出现在官方基准的力误差对速度图中，没有数值表",
-    "en": "The board entry is v4, not the downloadable v1 or v2; v2 appears only in the official benchmark's force-error-versus-speed figure, which has no table"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "README：GSCDB138",
-    "en": "README: GSCDB138"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "OrbMol-v2 的归一化误差比由 6.05 降至 1.62（开发方 README）",
-    "en": "OrbMol-v2's normalized error ratio falls from 6.05 to 1.62 (developers' README)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "公司博客：GMTKN55、PLA15、Wiggle150",
-    "en": "Company blog: GMTKN55, PLA15, Wiggle150"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "称 Wiggle150 误差低于 1 kcal/mol；其余只有文字比较，未给数值",
-    "en": "States Wiggle150 errors below 1 kcal/mol; the rest is textual comparison with no numbers"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：v2 加入电荷与库仑项后 GSCDB138 归一化误差比由 6.05 降到 1.62；OrbMol 在多个基准上至少快 2 倍。",
-  "en": "Developers report that v2's charge and Coulomb terms cut the GSCDB138 normalized error ratio from 6.05 to 1.62, and that OrbMol is at least 2x faster on many benchmarks."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "榜单条目由开发方自行提交；fairchem 官方基准另测了 OrbMol-v2，但数值只在图中。",
-  "en": "The board entry was submitted by the developers; the fairchem benchmark separately measured OrbMol-v2, but only in a figure."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "Orbital Industries（原 Orbital Materials，旧域名已重定向到新官网；据媒体报道在伦敦与旧金山），用 AI 设计材料并销售成品；GitHub 与 Hugging Face 组织名仍为 Orbital Materials。",
-   "en": "Orbital Industries (formerly Orbital Materials, whose old domain now redirects to the new site; press reports offices in London and San Francisco) designs materials with AI and sells products; its GitHub and Hugging Face organisations are still named Orbital Materials."
-  },
-  "funding": {
-   "zh": "官网列出投资方 Plural、NVentures、Radical Ventures、Compound、Fly Ventures；媒体报道 2026-05-28 完成 5000 万美元 B 轮（二手，未经公司页面核实）。",
-   "en": "Its site lists Plural, NVentures, Radical Ventures, Compound and Fly Ventures as backers; press reports a $50 million Series B on 2026-05-28 (second-hand, not confirmed on a company page)."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "主营 CurieOS 科研工程平台与 GPU 散热硬件；Orb 系列以 Apache-2.0 开放；官网称 BASF ECMS 部署了 CurieOS。",
-   "en": "Its products are the CurieOS science-and-engineering platform and GPU cooling hardware; the Orb series is open under Apache-2.0; its site says BASF ECMS deploys CurieOS."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-uma-esen",
-   "model-mace"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "榜单数值属于 OrbMol-v4（2026-12-03 提交），不是可下载的 v1 或 v2。",
-   "en": "The board numbers belong to OrbMol-v4 (submitted 2026-12-03), not the downloadable v1 or v2."
-  },
-  {
-   "zh": "OrbMol 用 OMol25 训练，榜单评测的也是 OMol25 的验证与测试划分。",
-   "en": "OrbMol is trained on OMol25, and the board evaluates OMol25's validation and test splits."
-  },
-  {
-   "zh": "OrbMol 须给出总电荷与自旋；v1 的训练数据不含周期体系，v2 起另训并支持。",
-   "en": "OrbMol needs total charge and spin; v1's training data has no periodic systems, which v2 adds."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发取 GitHub v0.5.5；官方博客在 2025-08-27，无专门论文，架构见 Orb-v3 论文。",
-   "en": "First release uses GitHub v0.5.5; the company blog followed on 2025-08-27 and there is no dedicated paper, only the Orb-v3 architecture paper."
-  },
-  {
-   "zh": "榜单只有 OrbMol-v4 条目，该版仅经 CurieOS 候补名单提供，未见公开权重。",
-   "en": "The board lists only OrbMol-v4, which is offered through a CurieOS waitlist, and no public weights were seen."
-  },
-  {
-   "zh": "fairchem 基准 README 只给 OrbMol-v2 的散点图，没有数值表，v2 数值未登记。",
-   "en": "The fairchem benchmark README gives OrbMol-v2 only in a scatter plot with no table, so no v2 number is recorded."
-  },
-  {
-   "zh": "更名有旧域名重定向为证，办公地与融资来自媒体（二手）；官网未写成立年份与金额。",
-   "en": "The renaming is evidenced by the old domain's redirect, while offices and funding come from press reports (second-hand); the site gives no founding year or amounts."
-  },
-  {
-   "zh": "v2 另用 OPoly26 训练，该数据集的许可条款未核。",
-   "en": "v2 also trains on OPoly26, whose licence terms were not checked."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/orbital-materials/orb-models",
-   "title": {
-    "zh": "官方仓库（README 与 MODELS.md）",
-    "en": "Official repository (README and MODELS.md)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/Orbital-Materials/OrbMol",
-   "title": {
-    "zh": "OrbMol v1 权重（Hugging Face）",
-    "en": "OrbMol v1 weights (Hugging Face)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/Orbital-Materials/orbmol-v2",
-   "title": {
-    "zh": "OrbMol-v2 权重（Hugging Face）",
-    "en": "OrbMol-v2 weights (Hugging Face)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://www.orbitalindustries.com/news/announcements/orbmol-extending-orb-to-molecular-systems",
-   "title": {
-    "zh": "公司博客：OrbMol 发布",
-    "en": "Company blog: OrbMol announcement"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
-   "title": {
-    "zh": "公司公告：Orb-v4",
-    "en": "Company announcement: Orb-v4"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-   "title": {
-    "zh": "FAIR Chemistry 榜单（Hugging Face Space）",
-    "en": "FAIR Chemistry leaderboard (Hugging Face Space)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md",
-   "title": {
-    "zh": "fairchem 官方 OMol 基准说明",
-    "en": "fairchem official OMol benchmark README"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2504.06231",
-   "title": {
-    "zh": "Orb-v3 架构论文",
-    "en": "Orb-v3 architecture paper"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://www.orbitalindustries.com/about",
-   "title": {
-    "zh": "公司官网 About 页",
-    "en": "Company site About page"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "background.org_profile (offices from press, second-hand)",
-  "background.funding (press report of the Series B, second-hand)",
-  "open_status (v4 availability: only the waitlist page seen)",
-  "parameter count",
-  "OPoly26 licence terms"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-orbmol/",
-  "en": "/bio/benchmark/models/orbmol/"
- },
- "names_full_null_reason": {
-  "zh": "官方只用 OrbMol 这一名称，未给展开",
-  "en": "Official materials use only the name OrbMol and give no expansion"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

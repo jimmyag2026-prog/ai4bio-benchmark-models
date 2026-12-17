@@ -1,0 +1,24 @@
+name: Commercial license request
+description: Ask for a license to use the dataset commercially
+labels: [commercial-license]
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Do not include confidential details.
+  - type: input
+    id: org
+    attributes:
+      label: Organization
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Intended use
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: How to reach you
+      description: A public channel you are comfortable sharing

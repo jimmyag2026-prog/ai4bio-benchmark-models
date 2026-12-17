@@ -1,343 +1,336 @@
 {
- "id": "model-gemme",
- "kind": "model",
- "short_slug": "gemme",
- "names": {
-  "display": {
-   "zh": "GEMME",
-   "en": "GEMME"
+  "id": "model-gemme",
+  "kind": "model",
+  "short_slug": "gemme",
+  "names": {
+    "display": {
+      "zh": "GEMME",
+      "en": "GEMME"
+    },
+    "full": {
+      "zh": "Global Epistatic Model for predicting Mutational Effects",
+      "en": "Global Epistatic Model for predicting Mutational Effects"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "GEMME"
+    ],
+    "ambiguous_aliases": [
+      "iGEMME"
+    ]
   },
-  "full": {
-   "zh": "Global Epistatic Model for predicting Mutational Effects",
-   "en": "Global Epistatic Model for predicting Mutational Effects"
+  "family": null,
+  "family_null_reason": {
+    "zh": "iGEMME 是同一方法参数优化后的变体，不单列",
+    "en": "iGEMME is a parameter-optimised variant of the same method and is not listed separately"
   },
-  "full_null_reason": null,
-  "aliases": [
-   "GEMME"
+  "domain": "protein",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "仅以序列比对为输入、预测蛋白突变效应的全局上位性模型",
+    "en": "Global epistatic model predicting protein mutational effects from an alignment alone"
+  },
+  "org": {
+    "names": [
+      "Sorbonne Université (CNRS, IBPS, Laboratory of Computational and Quantitative Biology)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "FR"
   ],
-  "ambiguous_aliases": [
-   "iGEMME"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "iGEMME 是同一方法参数优化后的变体，不单列",
-  "en": "iGEMME is a parameter-optimised variant of the same method and is not listed separately"
- },
- "domain": "protein",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "仅以序列比对为输入、预测蛋白突变效应的全局上位性模型",
-  "en": "Global epistatic model predicting protein mutational effects from an alignment alone"
- },
- "org": {
-  "names": [
-   "Sorbonne Université (CNRS, IBPS, Laboratory of Computational and Quantitative Biology)"
+  "model_class": {
+    "zh": "进化/MSA 突变效应模型",
+    "en": "Evolutionary MSA-based variant-effect model"
+  },
+  "open_status": {
+    "code": "unclear",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "论文称软件包与网页服务器免费提供，Docker Hub 有公开镜像；未找到代码许可条款；无预训练权重",
+      "en": "The paper says package and web server are free and a public Docker Hub image exists; no code licence found; no pretrained weights"
+    }
+  },
+  "first_release": {
+    "date": "2019-02-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1",
+      "en": "bioRxiv preprint v1"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/543587",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2019-02-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/543587",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2019-08-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Molecular Biology and Evolution 在线发表",
+        "en": "Molecular Biology and Evolution online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1093/molbev/msz179",
+      "verification": "verified",
+      "note": {
+        "zh": "Crossref 在线日",
+        "en": "Crossref online date"
+      }
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026",
+    "precision": "year",
+    "year_hint": null,
+    "basis": {
+      "zh": "Methods in Molecular Biology 方法章节（GEMME/iGEMME 用法）",
+      "en": "Methods in Molecular Biology protocol chapter (GEMME/iGEMME usage)"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41174309/",
+    "verification": "partial",
+    "description": {
+      "zh": "章节讲解用法并介绍参数优化的 iGEMME（预印本 2024-08-17）；未见新版软件，Docker 镜像最后更新 2023-09",
+      "en": "The chapter covers usage and the tuned iGEMME (preprint 2024-08-17); no new software version found, Docker image last updated 2023-09"
+    },
+    "note": {
+      "zh": "PubMed 只给出年份（2026，卷 2979），首次收录 2025-11-01",
+      "en": "PubMed gives only the year (2026, vol. 2979), first indexed 2025-11-01"
+    }
+  },
+  "status": "maintained",
+  "status_note": {
+    "zh": "未检出新软件版本；2026 年有方法章节",
+    "en": "No new software version found; a 2026 protocol chapter exists"
+  },
+  "what_it_does": {
+    "zh": "只需目标蛋白的多序列比对：通过显式建模天然序列的进化历史，估计每个突变的影响，几分钟内给出全部单点突变的景观（默认 L×20 分数矩阵），也能处理组合突变。参数少且可解释。",
+    "en": "Needs only a multiple sequence alignment of the target. By explicitly modelling the evolutionary history of natural sequences it estimates each mutation's effect and returns the full single-site landscape in minutes (default L×20 score matrix); combinations of mutations are also handled. It has few interpretable parameters."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "no",
+      "detail": {
+        "zh": "无预训练权重；每个蛋白只用输入的同源序列比对",
+        "en": "No pretrained weights; each protein uses only its input homologous alignment"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "无新实验；评估用已发表的突变扫描数据",
+        "en": "No new experiments; evaluation uses published mutational-scan data"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-02-proteingym",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "ProteinGym zero-shot substitutions, 217 DMS assays; board entry GEMME (model type MSA), average Spearman 0.455, bootstrap SE 0.009 (02c)",
+      "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单 CSV 末次提交 2025-06-13；README 致谢称早期版本的分数由 GEMME 团队提供",
+        "en": "Board CSV last committed 2025-06-13; the README thanks the GEMME team for scores on an earlier benchmark version"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "FR"
- ],
- "model_class": {
-  "zh": "进化/MSA 突变效应模型",
-  "en": "Evolutionary MSA-based variant-effect model"
- },
- "open_status": {
-  "code": "unclear",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "论文称软件包与网页服务器免费提供，Docker Hub 有公开镜像；未找到代码许可条款；无预训练权重",
-   "en": "The paper says package and web server are free and a public Docker Hub image exists; no code licence found; no pretrained weights"
-  }
- },
- "first_release": {
-  "date": "2019-02-08",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1",
-   "en": "bioRxiv preprint v1"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "论文自建的 50 项突变实验评估",
+        "en": "The paper's own 50-experiment evaluation"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "9 项低通量与 41 项高通量突变扫描（最多 496,137 个数据点），对照 DeepSequence 与 EVmutation",
+        "en": "9 low-throughput and 41 high-throughput mutational scans (up to 496,137 data points), compared with DeepSequence and EVmutation"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在 50 项实验上总体与现有方法相当或更好，并比最先进方法快数个数量级。",
+    "en": "Developers report: overall similar or better than existing methods on 50 experiments, and faster than state-of-the-art methods by several orders of magnitude."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/543587",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2019-02-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/543587",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "ProteinGym 官方榜单收录并给出 217 个 assay 的平均 Spearman 0.455。",
+    "en": "The official ProteinGym board lists it with an average Spearman of 0.455 over 217 assays."
   },
-  "journal_online": {
-   "date": "2019-08-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Molecular Biology and Evolution 在线发表",
-    "en": "Molecular Biology and Evolution online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1093/molbev/msz179",
-   "verification": "verified",
-   "note": {
-    "zh": "Crossref 在线日",
-    "en": "Crossref online date"
-   }
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "索邦大学、法国国家科研中心（CNRS）与 IBPS 共建的计算与定量生物学实验室（LCQB，UMR 7238），学术团队。",
+      "en": "The Laboratory of Computational and Quantitative Biology (LCQB, UMR 7238) at Sorbonne Université, CNRS and IBPS; an academic team."
+    },
+    "funding": {
+      "zh": "2019 年论文致谢：LabEx CALSIMLAB（ANR-11-LABX-0037-01，投资未来计划）与法国大学研究院经费。",
+      "en": "The 2019 paper acknowledges LabEx CALSIMLAB (ANR-11-LABX-0037-01, Investissements d'Avenir) and Institut Universitaire de France funds."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "同团队的 ESCOTT/PRESCOTT 在其上位性项中借用了 GEMME 的思路。",
+      "en": "The same group's ESCOTT/PRESCOTT adapts a GEMME epistatic term."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-escott"
+    ]
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026",
-  "precision": "year",
-  "year_hint": null,
-  "basis": {
-   "zh": "Methods in Molecular Biology 方法章节（GEMME/iGEMME 用法）",
-   "en": "Methods in Molecular Biology protocol chapter (GEMME/iGEMME usage)"
+  "reading_notes": [
+    {
+      "zh": "GEMME 是 2019 年的 MSA 方法，ProteinGym 榜上作为强基线保留。",
+      "en": "GEMME is a 2019 MSA method kept on the ProteinGym board as a baseline."
+    },
+    {
+      "zh": "它不含学习到的权重，结果取决于输入比对的深度与质量。",
+      "en": "It has no learned weights, so results depend on the depth and quality of the input alignment."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "未找到代码许可条款；论文本身的 CC BY-NC 许可只适用于文章。",
+      "en": "No code licence was found; the paper's CC BY-NC licence applies to the article only."
+    },
+    {
+      "zh": "官方下载与网页服务器页面在本次核对时无法访问（503），可用性只据论文与 Docker Hub。",
+      "en": "The official download and web-server page returned 503 during checking, so availability rests on the paper and Docker Hub."
+    },
+    {
+      "zh": "2026 年方法章节只有年份，在线日期未核实，不当作软件新版本。",
+      "en": "The 2026 chapter has only a year; its online date is unverified and it is not a new software version."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/",
+      "title": {
+        "zh": "2019 年论文全文（公共存档）",
+        "en": "2019 paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1093/molbev/msz179",
+      "title": {
+        "zh": "MBE 论文（DOI）",
+        "en": "MBE paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/543587",
+      "title": {
+        "zh": "预印本版本记录（API）",
+        "en": "Preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.08.15.608048",
+      "title": {
+        "zh": "iGEMME 预印本版本记录（API）",
+        "en": "iGEMME preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41174309/",
+      "title": {
+        "zh": "Methods Mol Biol 章节（PubMed）",
+        "en": "Methods Mol Biol chapter (PubMed)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://hub.docker.com/r/elodielaine/gemme",
+      "title": {
+        "zh": "Docker Hub 镜像页",
+        "en": "Docker Hub image page"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "title": {
+        "zh": "ProteinGym 零样本替换榜单 CSV",
+        "en": "ProteinGym zero-shot substitutions board CSV"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "open_status.code_license",
+    "open_status.code",
+    "release_milestones.code_release",
+    "latest_update.date (year only)"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/gemme/"
   },
-  "event_kind": "journal-publication",
-  "timestamp_utc": null,
-  "source_url": "https://pubmed.ncbi.nlm.nih.gov/41174309/",
-  "verification": "partial",
-  "description": {
-   "zh": "章节讲解用法并介绍参数优化的 iGEMME（预印本 2024-08-17）；未见新版软件，Docker 镜像最后更新 2023-09",
-   "en": "The chapter covers usage and the tuned iGEMME (preprint 2024-08-17); no new software version found, Docker image last updated 2023-09"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "note": {
-   "zh": "PubMed 只给出年份（2026，卷 2979），首次收录 2025-11-01",
-   "en": "PubMed gives only the year (2026, vol. 2979), first indexed 2025-11-01"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "未检出新软件版本；2026 年有方法章节",
-  "en": "No new software version found; a 2026 protocol chapter exists"
- },
- "what_it_does": {
-  "zh": "只需目标蛋白的多序列比对：通过显式建模天然序列的进化历史，估计每个突变的影响，几分钟内给出全部单点突变的景观（默认 L×20 分数矩阵），也能处理组合突变。参数少且可解释。",
-  "en": "Needs only a multiple sequence alignment of the target. By explicitly modelling the evolutionary history of natural sequences it estimates each mutation's effect and returns the full single-site landscape in minutes (default L×20 score matrix); combinations of mutations are also handled. It has few interpretable parameters."
- },
- "training_data": {
-  "a_public": {
-   "value": "no",
-   "detail": {
-    "zh": "无预训练权重；每个蛋白只用输入的同源序列比对",
-    "en": "No pretrained weights; each protein uses only its input homologous alignment"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "无新实验；评估用已发表的突变扫描数据",
-    "en": "No new experiments; evaluation uses published mutational-scan data"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-02-proteingym",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "ProteinGym zero-shot substitutions, 217 DMS assays; board entry GEMME (model type MSA), average Spearman 0.455, bootstrap SE 0.009 (02c)",
-   "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单 CSV 末次提交 2025-06-13；README 致谢称早期版本的分数由 GEMME 团队提供",
-    "en": "Board CSV last committed 2025-06-13; the README thanks the GEMME team for scores on an earlier benchmark version"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "论文自建的 50 项突变实验评估",
-    "en": "The paper's own 50-experiment evaluation"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "9 项低通量与 41 项高通量突变扫描（最多 496,137 个数据点），对照 DeepSequence 与 EVmutation",
-    "en": "9 low-throughput and 41 high-throughput mutational scans (up to 496,137 data points), compared with DeepSequence and EVmutation"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在 50 项实验上总体与现有方法相当或更好，并比最先进方法快数个数量级。",
-  "en": "Developers report: overall similar or better than existing methods on 50 experiments, and faster than state-of-the-art methods by several orders of magnitude."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "ProteinGym 官方榜单收录并给出 217 个 assay 的平均 Spearman 0.455。",
-  "en": "The official ProteinGym board lists it with an average Spearman of 0.455 over 217 assays."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "索邦大学、法国国家科研中心（CNRS）与 IBPS 共建的计算与定量生物学实验室（LCQB，UMR 7238），学术团队。",
-   "en": "The Laboratory of Computational and Quantitative Biology (LCQB, UMR 7238) at Sorbonne Université, CNRS and IBPS; an academic team."
-  },
-  "funding": {
-   "zh": "2019 年论文致谢：LabEx CALSIMLAB（ANR-11-LABX-0037-01，投资未来计划）与法国大学研究院经费。",
-   "en": "The 2019 paper acknowledges LabEx CALSIMLAB (ANR-11-LABX-0037-01, Investissements d'Avenir) and Institut Universitaire de France funds."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "同团队的 ESCOTT/PRESCOTT 在其上位性项中借用了 GEMME 的思路。",
-   "en": "The same group's ESCOTT/PRESCOTT adapts a GEMME epistatic term."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-escott"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "GEMME 是 2019 年的 MSA 方法，ProteinGym 榜上作为强基线保留。",
-   "en": "GEMME is a 2019 MSA method kept on the ProteinGym board as a baseline."
-  },
-  {
-   "zh": "它不含学习到的权重，结果取决于输入比对的深度与质量。",
-   "en": "It has no learned weights, so results depend on the depth and quality of the input alignment."
-  }
- ],
- "caveats": [
-  {
-   "zh": "未找到代码许可条款；论文本身的 CC BY-NC 许可只适用于文章。",
-   "en": "No code licence was found; the paper's CC BY-NC licence applies to the article only."
-  },
-  {
-   "zh": "官方下载与网页服务器页面在本次核对时无法访问（503），可用性只据论文与 Docker Hub。",
-   "en": "The official download and web-server page returned 503 during checking, so availability rests on the paper and Docker Hub."
-  },
-  {
-   "zh": "2026 年方法章节只有年份，在线日期未核实，不当作软件新版本。",
-   "en": "The 2026 chapter has only a year; its online date is unverified and it is not a new software version."
-  }
- ],
- "sources": [
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805226/",
-   "title": {
-    "zh": "2019 年论文全文（公共存档）",
-    "en": "2019 paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1093/molbev/msz179",
-   "title": {
-    "zh": "MBE 论文（DOI）",
-    "en": "MBE paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/543587",
-   "title": {
-    "zh": "预印本版本记录（API）",
-    "en": "Preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.08.15.608048",
-   "title": {
-    "zh": "iGEMME 预印本版本记录（API）",
-    "en": "iGEMME preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41174309/",
-   "title": {
-    "zh": "Methods Mol Biol 章节（PubMed）",
-    "en": "Methods Mol Biol chapter (PubMed)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://hub.docker.com/r/elodielaine/gemme",
-   "title": {
-    "zh": "Docker Hub 镜像页",
-    "en": "Docker Hub image page"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "title": {
-    "zh": "ProteinGym 零样本替换榜单 CSV",
-    "en": "ProteinGym zero-shot substitutions board CSV"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "open_status.code_license",
-  "open_status.code",
-  "release_milestones.code_release",
-  "latest_update.date (year only)"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-gemme/",
-  "en": "/bio/benchmark/models/gemme/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

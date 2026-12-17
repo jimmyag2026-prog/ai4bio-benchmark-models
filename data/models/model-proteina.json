@@ -1,371 +1,364 @@
 {
- "id": "model-proteina",
- "kind": "model",
- "short_slug": "proteina",
- "names": {
-  "display": {
-   "zh": "Proteina",
-   "en": "Proteina"
+  "id": "model-proteina",
+  "kind": "model",
+  "short_slug": "proteina",
+  "names": {
+    "display": {
+      "zh": "Proteina",
+      "en": "Proteina"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文题名为 Proteína；无展开全名",
+      "en": "The paper title writes Proteína; there is no expanded name"
+    },
+    "aliases": [
+      "Proteina",
+      "Proteína"
+    ],
+    "ambiguous_aliases": [
+      "La-Proteina",
+      "Proteina-Complexa",
+      "RFD4-Proteina"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文题名为 Proteína；无展开全名",
-   "en": "The paper title writes Proteína; there is no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖 Proteina（骨架流匹配生成器）；La-Proteina、Proteina-Complexa、RFD4-Proteina 是不同模型",
+    "en": "Covers Proteina (the backbone flow-matching generator) only; La-Proteina, Proteina-Complexa and RFD4-Proteina are separate models"
   },
-  "aliases": [
-   "Proteina",
-   "Proteína"
+  "domain": "protein",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "La-Proteina",
-   "Proteina-Complexa",
-   "RFD4-Proteina"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖 Proteina（骨架流匹配生成器）；La-Proteina、Proteina-Complexa、RFD4-Proteina 是不同模型",
-  "en": "Covers Proteina (the backbone flow-matching generator) only; La-Proteina, Proteina-Complexa and RFD4-Proteina are separate models"
- },
- "domain": "protein",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "NVIDIA 的大规模流匹配蛋白骨架生成器，以折叠类别分层条件控制",
-  "en": "NVIDIA's large-scale flow-matching protein backbone generator with hierarchical fold-class conditioning"
- },
- "org": {
-  "names": [
-   "NVIDIA",
-   "Mila - Quebec AI Institute",
-   "Universite de Montreal",
-   "Massachusetts Institute of Technology"
+  "one_liner": {
+    "zh": "NVIDIA 的大规模流匹配蛋白骨架生成器，以折叠类别分层条件控制",
+    "en": "NVIDIA's large-scale flow-matching protein backbone generator with hierarchical fold-class conditioning"
+  },
+  "org": {
+    "names": [
+      "NVIDIA",
+      "Mila - Quebec AI Institute",
+      "Universite de Montreal",
+      "Massachusetts Institute of Technology"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "US",
+    "CA"
   ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "US",
-  "CA"
- ],
- "model_class": {
-  "zh": "蛋白骨架生成（流匹配）",
-  "en": "Protein backbone generation (flow matching)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "NVIDIA licence, non-commercial or research use only (model card)",
-  "code_license": "NVIDIA licence, non-commercial use only (repository LICENSE)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与权重用 NVIDIA 许可，仅限非商业；NVIDIA 自身可商用。权重由 NGC 目录提供",
-   "en": "Code and weights use an NVIDIA licence limited to non-commercial use, while NVIDIA may use it commercially; weights are served from the NGC catalog"
-  }
- },
- "first_release": {
-  "date": "2025-02-28",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 首次提交，模型卡标注发布日 2025-02-28",
-   "en": "First GitHub commit; the model card gives a release date of 2025-02-28"
+  "model_class": {
+    "zh": "蛋白骨架生成（流匹配）",
+    "en": "Protein backbone generation (flow matching)"
   },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md",
-  "verification": "verified",
-  "note": {
-   "zh": "仓库创建日为 2025-02-26，不作依据",
-   "en": "The repository was created on 2025-02-26, which is not used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-03-02",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1 提交",
-    "en": "arXiv preprint v1 submitted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2503.00710",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "NVIDIA licence, non-commercial or research use only (model card)",
+    "code_license": "NVIDIA licence, non-commercial use only (repository LICENSE)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与权重用 NVIDIA 许可，仅限非商业；NVIDIA 自身可商用。权重由 NGC 目录提供",
+      "en": "Code and weights use an NVIDIA licence limited to non-commercial use, while NVIDIA may use it commercially; weights are served from the NGC catalog"
+    }
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-02-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 首次提交，模型卡标注发布日 2025-02-28",
-    "en": "First GitHub commit; the model card gives a release date of 2025-02-28"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md",
-   "verification": "verified",
-   "note": {
-    "zh": "仓库创建日为 2025-02-26，不作依据",
-    "en": "The repository was created on 2025-02-26, which is not used"
-   }
+  "first_release": {
+    "date": "2025-02-28",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 首次提交，模型卡标注发布日 2025-02-28",
+      "en": "First GitHub commit; the model card gives a release date of 2025-02-28"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md",
+    "verification": "verified",
+    "note": {
+      "zh": "仓库创建日为 2025-02-26，不作依据",
+      "en": "The repository was created on 2025-02-26, which is not used"
+    }
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-07-24",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 提交：修正 README、基序单位与条件采样保存",
-   "en": "GitHub commit fixing the README, motif units and conditional-sampling output"
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-03-02",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1 提交",
+        "en": "arXiv preprint v1 submitted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2503.00710",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-02-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 首次提交，模型卡标注发布日 2025-02-28",
+        "en": "First GitHub commit; the model card gives a release date of 2025-02-28"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md",
+      "verification": "verified",
+      "note": {
+        "zh": "仓库创建日为 2025-02-26，不作依据",
+        "en": "The repository was created on 2025-02-26, which is not used"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "event_kind": "patch",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/commits",
-  "verification": "verified",
-  "description": {
-   "zh": "此后无新权重、版本或论文；同团队的 La-Proteina（arXiv v1 2025-07-13）等是另外的模型",
-   "en": "No new weights, version or paper since; the same group's La-Proteina (arXiv v1 2025-07-13) and others are separate models"
+  "latest_update": {
+    "date": "2025-07-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 提交：修正 README、基序单位与条件采样保存",
+      "en": "GitHub commit fixing the README, motif units and conditional-sampling output"
+    },
+    "event_kind": "patch",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/commits",
+    "verification": "verified",
+    "description": {
+      "zh": "此后无新权重、版本或论文；同团队的 La-Proteina（arXiv v1 2025-07-13）等是另外的模型",
+      "en": "No new weights, version or paper since; the same group's La-Proteina (arXiv v1 2025-07-13) and others are separate models"
+    },
+    "note": null
   },
-  "note": null
- },
- "status": "superseded",
- "status_note": {
-  "zh": "已有同团队后继模型线；本体 2025-07 后无更新",
-  "en": "A successor model line exists from the same group; no updates to this model after 2025-07"
- },
- "what_it_does": {
-  "zh": "基于流匹配的蛋白骨架生成器，用大型非等变 Transformer 在 Cα 骨架上学习，可按 CATH 折叠类别分层条件控制，支持无条件生成、折叠条件生成、基序支架设计与长链（至 800 残基）生成；另有 LoRA 微调与无分类器及自引导。",
-  "en": "A flow-matching protein backbone generator with a large non-equivariant transformer on C-alpha coordinates, hierarchically conditioned on CATH fold classes; it supports unconditional and fold-conditional generation, motif scaffolding and long chains up to 800 residues, with LoRA fine-tuning and classifier-free and auto-guidance."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "AFDB 的 588,318 与 20,874,485 个子集；LoRA 用 90,423 个 PDB 蛋白；CATH 标签来自 TED",
-    "en": "AFDB subsets of 588,318 and 20,874,485 structures; a 90,423-protein PDB subset for LoRA; CATH labels from TED"
-   },
-   "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md"
+  "status": "superseded",
+  "status_note": {
+    "zh": "已有同团队后继模型线；本体 2025-07 后无更新",
+    "en": "A successor model line exists from the same group; no updates to this model after 2025-07"
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "模型卡只列公开数据库",
-    "en": "The model card lists public databases only"
-   },
-   "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md"
+  "what_it_does": {
+    "zh": "基于流匹配的蛋白骨架生成器，用大型非等变 Transformer 在 Cα 骨架上学习，可按 CATH 折叠类别分层条件控制，支持无条件生成、折叠条件生成、基序支架设计与长链（至 800 残基）生成；另有 LoRA 微调与无分类器及自引导。",
+    "en": "A flow-matching protein backbone generator with a large non-equivariant transformer on C-alpha coordinates, hierarchically conditioned on CATH fold classes; it supports unconditional and fold-conditional generation, motif scaffolding and long chains up to 800 residues, with LoRA fine-tuning and classifier-free and auto-guidance."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "AFDB 的 588,318 与 20,874,485 个子集；LoRA 用 90,423 个 PDB 蛋白；CATH 标签来自 TED",
+        "en": "AFDB subsets of 588,318 and 20,874,485 structures; a 90,423-protein PDB subset for LoRA; CATH labels from TED"
+      },
+      "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "模型卡只列公开数据库",
+        "en": "The model card lists public databases only"
+      },
+      "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "评测均为计算，无湿实验",
+        "en": "Evaluation is computational with no wet-lab work"
+      },
+      "source_url": "https://arxiv.org/abs/2503.00710"
+    }
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "评测均为计算，无湿实验",
-    "en": "Evaluation is computational with no wet-lab work"
-   },
-   "source_url": "https://arxiv.org/abs/2503.00710"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-40-motifbench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "MotifBench 30 problems, leaderboard entry \"Proteina\" (40a)",
-   "source_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单分数 25.46；条目由 ODesign 团队提交评测，不是 Proteina 作者提交",
-    "en": "Board score 25.46; the entry was submitted by the ODesign team, not by Proteina's authors"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "RFdiffusion 基序支架基准",
-    "en": "RFdiffusion motif-scaffolding benchmark"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "论文自测：独特成功数 2,094，对照 Genie2 为 1,445（开发方自报）",
-    "en": "Paper self-test: 2,094 unique successes against 1,445 for Genie2 (self-reported)"
-   },
-   "source_type": "self"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-40-motifbench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "MotifBench 30 problems, leaderboard entry \"Proteina\" (40a)",
+      "source_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单分数 25.46；条目由 ODesign 团队提交评测，不是 Proteina 作者提交",
+        "en": "Board score 25.46; the entry was submitted by the ODesign team, not by Proteina's authors"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "RFdiffusion 基序支架基准",
+        "en": "RFdiffusion motif-scaffolding benchmark"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "论文自测：独特成功数 2,094，对照 Genie2 为 1,445（开发方自报）",
+        "en": "Paper self-test: 2,094 unique successes against 1,445 for Genie2 (self-reported)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "分布与折叠类别指标",
+        "en": "Distribution and fold-class metrics"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "论文新提出的 FID 类分布指标与折叠类别多样性指标",
+        "en": "Newly proposed FID-style distribution and fold-class diversity metrics"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在从头骨架设计上达到当前最优，并能生成长至 800 残基的可设计蛋白；层级折叠条件提供细粒度控制。",
+    "en": "Developers report: state-of-the-art de novo backbone design, designable proteins up to 800 residues, and fine control from hierarchical fold conditioning."
   },
-  {
-   "label": {
-    "zh": "分布与折叠类别指标",
-    "en": "Distribution and fold-class metrics"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "论文新提出的 FID 类分布指标与折叠类别多样性指标",
-    "en": "Newly proposed FID-style distribution and fold-class diversity metrics"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在从头骨架设计上达到当前最优，并能生成长至 800 残基的可设计蛋白；层级折叠条件提供细粒度控制。",
-  "en": "Developers report: state-of-the-art de novo backbone design, designable proteins up to 800 residues, and fine control from hierarchical fold conditioning."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "MotifBench 榜上的 Proteina 条目由第三方 ODesign 团队运行，得分 25.46；未检出对 Proteina 的独立基准论文。",
-  "en": "The Proteina entry on MotifBench was run by the third-party ODesign team and scores 25.46; no independent benchmark paper on Proteina was found."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "NVIDIA 的 GenAIR 研究组为主，论文另署蒙特利尔 Mila、蒙特利尔大学与麻省理工学院（含实习生）。",
-   "en": "Led by NVIDIA's GenAIR research group, with co-affiliations at Mila, Universite de Montreal and MIT, including an intern."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "MotifBench 榜上的 Proteina 条目由第三方 ODesign 团队运行，得分 25.46；未检出对 Proteina 的独立基准论文。",
+    "en": "The Proteina entry on MotifBench was run by the third-party ODesign team and scores 25.46; no independent benchmark paper on Proteina was found."
   },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "论文与模型卡均无致谢或资助声明",
-   "en": "Neither the paper nor the model card contains an acknowledgments or funding statement"
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "NVIDIA 的 GenAIR 研究组为主，论文另署蒙特利尔 Mila、蒙特利尔大学与麻省理工学院（含实习生）。",
+      "en": "Led by NVIDIA's GenAIR research group, with co-affiliations at Mila, Universite de Montreal and MIT, including an intern."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "论文与模型卡均无致谢或资助声明",
+      "en": "Neither the paper nor the model card contains an acknowledgments or funding statement"
+    },
+    "products_partnerships": {
+      "zh": "入选 ICLR 2025 口头报告；后续同团队有 La-Proteina（原子级）与基于它的结合体设计模型 Proteina-Complexa。",
+      "en": "An ICLR 2025 oral paper; the same group later released La-Proteina (atomistic) and Proteina-Complexa, a binder-design model built on it."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-la-proteina",
+      "model-proteina-complexa",
+      "model-rfd4-proteina"
+    ]
   },
-  "products_partnerships": {
-   "zh": "入选 ICLR 2025 口头报告；后续同团队有 La-Proteina（原子级）与基于它的结合体设计模型 Proteina-Complexa。",
-   "en": "An ICLR 2025 oral paper; the same group later released La-Proteina (atomistic) and Proteina-Complexa, a binder-design model built on it."
+  "reading_notes": [
+    {
+      "zh": "MotifBench 的 Proteina 分数来自第三方运行，不是开发方对自家模型的最优设置。",
+      "en": "The MotifBench score for Proteina comes from a third-party run, not necessarily the developers' best setting."
+    },
+    {
+      "zh": "基序支架只是其能力之一，论文主评是无条件骨架生成的设计性、多样性与新颖性。",
+      "en": "Motif scaffolding is only one capability; the paper mainly evaluates designability, diversity and novelty of unconditional backbones."
+    },
+    {
+      "zh": "同一 NVIDIA 团队的后续模型 La-Proteina 沿用本模型的 transformer 架构，把骨架生成扩展到全原子。见 [[m:model-la-proteina|La-Proteina]]。",
+      "en": "La-Proteina, a later model from the same NVIDIA team, reuses this model's transformer architecture and extends backbone generation to full atoms. See [[m:model-la-proteina|La-Proteina]]."
+    },
+    {
+      "zh": "结合体设计模型 Proteina-Complexa 以 La-Proteina 为基础，与本模型是经 La-Proteina 的间接继承。见 [[m:model-proteina-complexa|Proteina-Complexa]]。",
+      "en": "The binder-design model Proteina-Complexa builds on La-Proteina, so it descends from this model only indirectly. See [[m:model-proteina-complexa|Proteina-Complexa]]."
+    },
+    {
+      "zh": "RFD4-Proteina 是另一机构牵头的合作模型，名称部分取自本系列，但不是本模型的版本。见 [[m:model-rfd4-proteina|RFD4-Proteina]]。",
+      "en": "RFD4-Proteina is a separate collaborative model whose name partly borrows from this line; it is not a version of this model. See [[m:model-rfd4-proteina|RFD4-Proteina]]."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "MotifBench 榜上的 Proteina 条目由第三方提交，与 La-Proteina、RFD4-Proteina 是不同条目。",
+      "en": "The MotifBench Proteina entry was submitted by a third party and is distinct from the La-Proteina and RFD4-Proteina entries."
+    },
+    {
+      "zh": "权重以 NGC 目录发布，权重文件自身的许可文本未单独核对，沿用模型卡声明。",
+      "en": "Weights are released through the NGC catalog; the weight files' own licence text was not checked separately and the model-card statement is used."
+    },
+    {
+      "zh": "首发日取仓库首次提交与模型卡发布日（2025-02-28），早于预印本 v1 的 2025-03-02。",
+      "en": "First release uses the first repository commit and the model-card release date (2025-02-28), earlier than preprint v1 on 2025-03-02."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/NVIDIA-BioNeMo/proteina",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md",
+      "title": {
+        "zh": "模型卡",
+        "en": "Model card"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.00710",
+      "title": {
+        "zh": "Proteina 论文（arXiv）",
+        "en": "Proteina paper (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://research.nvidia.com/labs/genair/proteina/",
+      "title": {
+        "zh": "NVIDIA 项目页",
+        "en": "NVIDIA project page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://github.com/blt2114/MotifBench",
+      "title": {
+        "zh": "MotifBench 官方榜单",
+        "en": "MotifBench official leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.09466",
+      "title": {
+        "zh": "La-Proteina 论文（后继模型）",
+        "en": "La-Proteina paper (successor model)"
+      },
+      "kind": "preprint",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "release_milestones.weights_release",
+    "open_status.weights_license (model-card statement only)",
+    "background.funding"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/proteina/"
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-la-proteina",
-   "model-proteina-complexa",
-   "model-rfd4-proteina"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "MotifBench 的 Proteina 分数来自第三方运行，不是开发方对自家模型的最优设置。",
-   "en": "The MotifBench score for Proteina comes from a third-party run, not necessarily the developers' best setting."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "基序支架只是其能力之一，论文主评是无条件骨架生成的设计性、多样性与新颖性。",
-   "en": "Motif scaffolding is only one capability; the paper mainly evaluates designability, diversity and novelty of unconditional backbones."
-  },
-  {
-   "zh": "同一 NVIDIA 团队的后续模型 La-Proteina 沿用本模型的 transformer 架构，把骨架生成扩展到全原子。见 [[m:model-la-proteina|La-Proteina]]。",
-   "en": "La-Proteina, a later model from the same NVIDIA team, reuses this model's transformer architecture and extends backbone generation to full atoms. See [[m:model-la-proteina|La-Proteina]]."
-  },
-  {
-   "zh": "结合体设计模型 Proteina-Complexa 以 La-Proteina 为基础，与本模型是经 La-Proteina 的间接继承。见 [[m:model-proteina-complexa|Proteina-Complexa]]。",
-   "en": "The binder-design model Proteina-Complexa builds on La-Proteina, so it descends from this model only indirectly. See [[m:model-proteina-complexa|Proteina-Complexa]]."
-  },
-  {
-   "zh": "RFD4-Proteina 是另一机构牵头的合作模型，名称部分取自本系列，但不是本模型的版本。见 [[m:model-rfd4-proteina|RFD4-Proteina]]。",
-   "en": "RFD4-Proteina is a separate collaborative model whose name partly borrows from this line; it is not a version of this model. See [[m:model-rfd4-proteina|RFD4-Proteina]]."
-  }
- ],
- "caveats": [
-  {
-   "zh": "MotifBench 榜上的 Proteina 条目由第三方提交，与 La-Proteina、RFD4-Proteina 是不同条目。",
-   "en": "The MotifBench Proteina entry was submitted by a third party and is distinct from the La-Proteina and RFD4-Proteina entries."
-  },
-  {
-   "zh": "权重以 NGC 目录发布，权重文件自身的许可文本未单独核对，沿用模型卡声明。",
-   "en": "Weights are released through the NGC catalog; the weight files' own licence text was not checked separately and the model-card statement is used."
-  },
-  {
-   "zh": "首发日取仓库首次提交与模型卡发布日（2025-02-28），早于预印本 v1 的 2025-03-02。",
-   "en": "First release uses the first repository commit and the model-card release date (2025-02-28), earlier than preprint v1 on 2025-03-02."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/NVIDIA-BioNeMo/proteina",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/NVIDIA-BioNeMo/proteina/blob/main/MODELCARD.md",
-   "title": {
-    "zh": "模型卡",
-    "en": "Model card"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2503.00710",
-   "title": {
-    "zh": "Proteina 论文（arXiv）",
-    "en": "Proteina paper (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://research.nvidia.com/labs/genair/proteina/",
-   "title": {
-    "zh": "NVIDIA 项目页",
-    "en": "NVIDIA project page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://github.com/blt2114/MotifBench",
-   "title": {
-    "zh": "MotifBench 官方榜单",
-    "en": "MotifBench official leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2507.09466",
-   "title": {
-    "zh": "La-Proteina 论文（后继模型）",
-    "en": "La-Proteina paper (successor model)"
-   },
-   "kind": "preprint",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "release_milestones.weights_release",
-  "open_status.weights_license (model-card statement only)",
-  "background.funding"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-proteina/",
-  "en": "/bio/benchmark/models/proteina/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

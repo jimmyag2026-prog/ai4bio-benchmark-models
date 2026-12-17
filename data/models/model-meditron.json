@@ -1,408 +1,401 @@
 {
- "id": "model-meditron",
- "kind": "model",
- "short_slug": "meditron",
- "names": {
-  "display": {
-   "zh": "MEDITRON",
-   "en": "MEDITRON"
+  "id": "model-meditron",
+  "kind": "model",
+  "short_slug": "meditron",
+  "names": {
+    "display": {
+      "zh": "MEDITRON",
+      "en": "MEDITRON"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文题名为 MEDITRON-70B: Scaling Medical Pretraining for Large Language Models，名称未展开",
+      "en": "The paper is titled MEDITRON-70B: Scaling Medical Pretraining for Large Language Models; the name is not expanded"
+    },
+    "aliases": [
+      "MEDITRON",
+      "Meditron",
+      "MEDITRON-70B",
+      "MEDITRON-7B",
+      "Meditron-70B",
+      "Meditron-7B"
+    ],
+    "ambiguous_aliases": [
+      "MeditronFO"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文题名为 MEDITRON-70B: Scaling Medical Pretraining for Large Language Models，名称未展开",
-   "en": "The paper is titled MEDITRON-70B: Scaling Medical Pretraining for Large Language Models; the name is not expanded"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "MEDITRON-7B",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2023-11-27",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 预印本 v1",
+            "en": "arXiv preprint v1"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2311.16079",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "MEDITRON-70B",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2023-11-27",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 预印本 v1",
+            "en": "arXiv preprint v1"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2311.16079",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "本条覆盖 7B 与 70B 两个规模；2026 年的 MeditronFO 是另一条流程，不在内",
+      "en": "Covers the 7B and 70B sizes; the 2026 MeditronFO is a separate pipeline and is not included"
+    }
   },
-  "aliases": [
-   "MEDITRON",
-   "Meditron",
-   "MEDITRON-70B",
-   "MEDITRON-7B",
-   "Meditron-70B",
-   "Meditron-7B"
+  "family_null_reason": null,
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "在 Llama-2 上用医学语料继续预训练的开源医学大语言模型（7B、70B）",
+    "en": "Open medical LLMs (7B, 70B) continually pretrained from Llama-2 on a curated medical corpus"
+  },
+  "org": {
+    "names": [
+      "EPFL",
+      "Yale University",
+      "Idiap Research Institute",
+      "Open Assistant"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CH",
+    "US"
   ],
-  "ambiguous_aliases": [
-   "MeditronFO"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "MEDITRON-7B",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2023-11-27",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "model_class": {
+    "zh": "医学领域继续预训练的大语言模型",
+    "en": "Medical continually pretrained LLM"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Llama 2 Community License (both 7B and 70B repositories on Hugging Face are gated: log in and agree to share contact details)",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0；权重受 Llama 2 社区许可约束，7B 与 70B 均需登录并同意共享联系信息后下载",
+      "en": "Code is Apache-2.0; weights fall under the Llama 2 Community License, and both 7B and 70B require logging in and agreeing to share contact details"
+    }
+  },
+  "first_release": {
+    "date": "2023-11-27",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "arXiv 预印本 v1",
       "en": "arXiv preprint v1"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2311.16079",
-     "verification": "verified",
-     "note": null
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2311.16079",
+    "verification": "verified",
+    "note": {
+      "zh": "Hugging Face 仓库 2023-11-08、GitHub 仓库 2023-11-23 创建，均不作依据",
+      "en": "Hugging Face (2023-11-08) and GitHub (2023-11-23) repository creation are not used"
     }
-   },
-   {
-    "name": "MEDITRON-70B",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2023-11-27",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv 预印本 v1",
-      "en": "arXiv preprint v1"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2311.16079",
-     "verification": "verified",
-     "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2023-11-27",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1",
+        "en": "arXiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2311.16079",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-05-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "EPFL 的 MeditronFO 流程发布（arXiv v1）",
+      "en": "EPFL's MeditronFO pipeline (arXiv v1)"
+    },
+    "event_kind": "successor-model",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2605.16215",
+    "verification": "partial",
+    "description": {
+      "zh": "7B/70B 权重自 2023-12-07 起未变，仓库最后提交 2024-04-10；MeditronFO 把方法用于其他开源底座",
+      "en": "The 7B/70B weights are unchanged since 2023-12-07 and the repository's last commit is 2024-04-10; MeditronFO applies the approach to other open base models"
+    },
+    "note": {
+      "zh": "MeditronFO 是否算本模型后继取决于名称沿用与官方介绍，未见论文明说",
+      "en": "Whether MeditronFO is this model's successor rests on the shared name and EPFL's description; the abstract does not say so"
     }
-   }
+  },
+  "status": "superseded",
+  "status_note": {
+    "zh": "2026 年出现 MeditronFO 流程；原模型自 2023-12 未更新",
+    "en": "MeditronFO appeared in 2026; the original models are unchanged since 2023-12"
+  },
+  "what_it_does": {
+    "zh": "在 Llama-2 的 7B 与 70B 上，用 GAP-Replay 医学语料（临床指南、PubMed 摘要与全文、少量通用语料回放）继续预训练，得到基础医学语言模型；另提供在 PubMedQA、MedMCQA、MedQA 训练集上的微调与评估代码。",
+    "en": "Continues pre-training Llama-2 7B and 70B on the GAP-Replay medical corpus (clinical guidelines, PubMed abstracts and full texts, with a small replay of general data) to give base medical language models; fine-tuning and evaluation code for the PubMedQA, MedMCQA and MedQA training sets is also released."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "GAP-Replay：约 4.6 万份临床指南、1610 万 PubMed 摘要、约 500 万篇全文，加 RedPajama 回放",
+        "en": "GAP-Replay: about 46K clinical guidelines, 16.1M PubMed abstracts, about 5M full-text papers, plus RedPajama replay"
+      },
+      "source_url": "https://arxiv.org/html/2311.16079"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "语料含来自闭源访问网站的指南与摘要，授权条款论文未详述",
+        "en": "The corpus includes guidelines and abstracts from closed-access sites; licence terms are not detailed in the paper"
+      },
+      "source_url": "https://arxiv.org/html/2311.16079"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2311.16079"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "无临床或湿实验验证；作者建议先做随机对照试验",
+        "en": "No clinical or wet-lab validation; the authors call for randomised trials first"
+      },
+      "source_url": "https://arxiv.org/html/2311.16079"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-14-pubmedqa",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "PubMedQA leaderboard (reasoning-required setting), entry MEDITRON (EPFL) accuracy 81.6, macro-F1 NA, board last update 2024-04-28; paper Table 5, fine-tuned 70B: top-token 80.0, zero-shot CoT 81.0, self-consistency CoT 81.6; 7B top-token 74.4 (14a)",
+      "source_url": "https://pubmedqa.github.io",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单未写提示方式；81.6 与论文自一致思维链设定的数值相同",
+        "en": "The board does not state the prompting method; 81.6 equals the paper's self-consistency chain-of-thought value"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "本条覆盖 7B 与 70B 两个规模；2026 年的 MeditronFO 是另一条流程，不在内",
-   "en": "Covers the 7B and 70B sizes; the 2026 MeditronFO is a separate pipeline and is not included"
-  }
- },
- "family_null_reason": null,
- "domain": "text-agents",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "在 Llama-2 上用医学语料继续预训练的开源医学大语言模型（7B、70B）",
-  "en": "Open medical LLMs (7B, 70B) continually pretrained from Llama-2 on a curated medical corpus"
- },
- "org": {
-  "names": [
-   "EPFL",
-   "Yale University",
-   "Idiap Research Institute",
-   "Open Assistant"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "MedQA、MedMCQA 与 MMLU-Medical",
+        "en": "MedQA, MedMCQA and MMLU-Medical"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "论文与模型卡另报微调后 70B 在这三项上的成绩，并对照 Llama-2-70B",
+        "en": "The paper and model card also report fine-tuned 70B results on these three, against Llama-2-70B"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CH",
-  "US"
- ],
- "model_class": {
-  "zh": "医学领域继续预训练的大语言模型",
-  "en": "Medical continually pretrained LLM"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Llama 2 Community License (both 7B and 70B repositories on Hugging Face are gated: log in and agree to share contact details)",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0；权重受 Llama 2 社区许可约束，7B 与 70B 均需登录并同意共享联系信息后下载",
-   "en": "Code is Apache-2.0; weights fall under the Llama 2 Community License, and both 7B and 70B require logging in and agreeing to share contact details"
-  }
- },
- "first_release": {
-  "date": "2023-11-27",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1",
-   "en": "arXiv preprint v1"
+  "claimed_advantage": {
+    "zh": "开发方称：微调后的 MEDITRON-70B 在多项医学推理任务上优于 Llama-2-70B、GPT-3.5 与 Flan-PaLM。",
+    "en": "Developers report: fine-tuned MEDITRON-70B outperforms Llama-2-70B, GPT-3.5 and Flan-PaLM on several medical reasoning tasks."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2311.16079",
-  "verification": "verified",
-  "note": {
-   "zh": "Hugging Face 仓库 2023-11-08、GitHub 仓库 2023-11-23 创建，均不作依据",
-   "en": "Hugging Face (2023-11-08) and GitHub (2023-11-23) repository creation are not used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2023-11-27",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1",
-    "en": "arXiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2311.16079",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "2026 年一项第三方研究在消费级 CPU 上测试未指令微调的 7B，PubMedQA 上 99.0% 的回答无法解析为有效答案。",
+    "en": "A 2026 third-party study on consumer CPUs found 99.0% of the un-instruction-tuned 7B's PubMedQA answers unparseable."
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-05-15",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "EPFL 的 MeditronFO 流程发布（arXiv v1）",
-   "en": "EPFL's MeditronFO pipeline (arXiv v1)"
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "洛桑联邦理工学院（EPFL）的 EPFL LLM 团队；论文作者另来自耶鲁大学、Idiap 研究所与开源社区 Open Assistant；学术团队。",
+      "en": "The EPFL LLM team at EPFL; authors also come from Yale University, the Idiap Research Institute and the open-source community Open Assistant; an academic team."
+    },
+    "funding": {
+      "zh": "论文致谢：瑞士国家科学基金会（FNS-188758、200020_200342）、人道工程计划、Innosuisse、EPFL 种子基金、Sony 与 Allen AI 研究所等。",
+      "en": "The paper acknowledges Swiss National Science Foundation grants (FNS-188758, 200020_200342), the Engineering for Humanitarian Action initiative, Innosuisse, an EPFL seed fund, Sony and the Allen Institute for AI, among others."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "2026 年 EPFL 的 LiGHT 实验室发布 MeditronFO 流程，权重为 Apache-2.0；另有 Meditron Initiative 的 GitHub 组织。",
+      "en": "In 2026 EPFL's LiGHT lab released the MeditronFO pipeline with Apache-2.0 weights; a Meditron Initiative GitHub organisation also exists."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "event_kind": "successor-model",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2605.16215",
-  "verification": "partial",
-  "description": {
-   "zh": "7B/70B 权重自 2023-12-07 起未变，仓库最后提交 2024-04-10；MeditronFO 把方法用于其他开源底座",
-   "en": "The 7B/70B weights are unchanged since 2023-12-07 and the repository's last commit is 2024-04-10; MeditronFO applies the approach to other open base models"
+  "reading_notes": [
+    {
+      "zh": "榜单上的 81.6 对应微调后的 70B，不是直接可用的基础模型。",
+      "en": "The board's 81.6 belongs to the fine-tuned 70B, not the base model as released."
+    },
+    {
+      "zh": "PubMedQA 榜单快照日期为 2024-04-28，之后的变动未核。",
+      "en": "The PubMedQA board snapshot is dated 2024-04-28; later changes were not checked."
+    },
+    {
+      "zh": "开发方明确建议：未经对齐和临床试验验证，不要用于医疗应用。",
+      "en": "The developers advise against medical use without alignment and randomised-trial testing."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "语料规模在论文中前后不一：正文 48.1B token，表 1 合计约 46.7B。",
+      "en": "The corpus size is inconsistent in the paper: 48.1B tokens in the text, about 46.7B in Table 1."
+    },
+    {
+      "zh": "EPFL LLM 团队与发布 MeditronFO 的 LiGHT 实验室的关系未核实，后继判断为部分核实。",
+      "en": "The relation between the EPFL LLM team and the LiGHT lab behind MeditronFO was not verified, so the successor call is partly verified."
+    },
+    {
+      "zh": "论文 HTML 只读到约前 57%，附录“医生评审”部分未读。",
+      "en": "Only about the first 57% of the paper's HTML was read; the 'Doctor's Review' appendix was not."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2311.16079",
+      "title": {
+        "zh": "预印本 v1（arXiv）",
+        "en": "Preprint v1 (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2311.16079",
+      "title": {
+        "zh": "预印本全文（HTML）",
+        "en": "Preprint full text (HTML)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://github.com/epfLLM/meditron",
+      "title": {
+        "zh": "官方仓库（README 含许可说明）",
+        "en": "Official repository (README with licence notes)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/epfl-llm/meditron-7b",
+      "title": {
+        "zh": "7B 模型卡（Hugging Face）",
+        "en": "7B model card (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/epfl-llm/meditron-70b",
+      "title": {
+        "zh": "70B 模型页（Hugging Face，需同意条款）",
+        "en": "70B model page (Hugging Face, gated)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://pubmedqa.github.io",
+      "title": {
+        "zh": "PubMedQA 官方榜单",
+        "en": "PubMedQA official leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.16215",
+      "title": {
+        "zh": "MeditronFO 预印本（arXiv）",
+        "en": "MeditronFO preprint (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.00917",
+      "title": {
+        "zh": "第三方评测预印本（arXiv）",
+        "en": "Third-party evaluation preprint (arXiv)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "open_status.weights_license",
+      "was": {
+        "zh": "称只有 70B 仓库需同意共享联系信息后下载",
+        "en": "It said only the 70B repository requires agreeing to share contact details"
+      },
+      "now": {
+        "zh": "7B 与 70B 两个仓库都设了自动放行门槛，需登录并同意共享联系信息",
+        "en": "Both the 7B and 70B repositories have an auto-approved gate requiring login and agreement to share contact details"
+      },
+      "source_url": "https://huggingface.co/api/models/epfl-llm/meditron-7b",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "status (successor relation to MeditronFO)",
+    "release_milestones.weights_release",
+    "training_data.b_private_licensed",
+    "paper appendix"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/meditron/"
   },
-  "note": {
-   "zh": "MeditronFO 是否算本模型后继取决于名称沿用与官方介绍，未见论文明说",
-   "en": "Whether MeditronFO is this model's successor rests on the shared name and EPFL's description; the abstract does not say so"
-  }
- },
- "status": "superseded",
- "status_note": {
-  "zh": "2026 年出现 MeditronFO 流程；原模型自 2023-12 未更新",
-  "en": "MeditronFO appeared in 2026; the original models are unchanged since 2023-12"
- },
- "what_it_does": {
-  "zh": "在 Llama-2 的 7B 与 70B 上，用 GAP-Replay 医学语料（临床指南、PubMed 摘要与全文、少量通用语料回放）继续预训练，得到基础医学语言模型；另提供在 PubMedQA、MedMCQA、MedQA 训练集上的微调与评估代码。",
-  "en": "Continues pre-training Llama-2 7B and 70B on the GAP-Replay medical corpus (clinical guidelines, PubMed abstracts and full texts, with a small replay of general data) to give base medical language models; fine-tuning and evaluation code for the PubMedQA, MedMCQA and MedQA training sets is also released."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "GAP-Replay：约 4.6 万份临床指南、1610 万 PubMed 摘要、约 500 万篇全文，加 RedPajama 回放",
-    "en": "GAP-Replay: about 46K clinical guidelines, 16.1M PubMed abstracts, about 5M full-text papers, plus RedPajama replay"
-   },
-   "source_url": "https://arxiv.org/html/2311.16079"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "语料含来自闭源访问网站的指南与摘要，授权条款论文未详述",
-    "en": "The corpus includes guidelines and abstracts from closed-access sites; licence terms are not detailed in the paper"
-   },
-   "source_url": "https://arxiv.org/html/2311.16079"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2311.16079"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "无临床或湿实验验证；作者建议先做随机对照试验",
-    "en": "No clinical or wet-lab validation; the authors call for randomised trials first"
-   },
-   "source_url": "https://arxiv.org/html/2311.16079"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-14-pubmedqa",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "PubMedQA leaderboard (reasoning-required setting), entry MEDITRON (EPFL) accuracy 81.6, macro-F1 NA, board last update 2024-04-28; paper Table 5, fine-tuned 70B: top-token 80.0, zero-shot CoT 81.0, self-consistency CoT 81.6; 7B top-token 74.4 (14a)",
-   "source_url": "https://pubmedqa.github.io",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单未写提示方式；81.6 与论文自一致思维链设定的数值相同",
-    "en": "The board does not state the prompting method; 81.6 equals the paper's self-consistency chain-of-thought value"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "MedQA、MedMCQA 与 MMLU-Medical",
-    "en": "MedQA, MedMCQA and MMLU-Medical"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "论文与模型卡另报微调后 70B 在这三项上的成绩，并对照 Llama-2-70B",
-    "en": "The paper and model card also report fine-tuned 70B results on these three, against Llama-2-70B"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：微调后的 MEDITRON-70B 在多项医学推理任务上优于 Llama-2-70B、GPT-3.5 与 Flan-PaLM。",
-  "en": "Developers report: fine-tuned MEDITRON-70B outperforms Llama-2-70B, GPT-3.5 and Flan-PaLM on several medical reasoning tasks."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "2026 年一项第三方研究在消费级 CPU 上测试未指令微调的 7B，PubMedQA 上 99.0% 的回答无法解析为有效答案。",
-  "en": "A 2026 third-party study on consumer CPUs found 99.0% of the un-instruction-tuned 7B's PubMedQA answers unparseable."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "洛桑联邦理工学院（EPFL）的 EPFL LLM 团队；论文作者另来自耶鲁大学、Idiap 研究所与开源社区 Open Assistant；学术团队。",
-   "en": "The EPFL LLM team at EPFL; authors also come from Yale University, the Idiap Research Institute and the open-source community Open Assistant; an academic team."
-  },
-  "funding": {
-   "zh": "论文致谢：瑞士国家科学基金会（FNS-188758、200020_200342）、人道工程计划、Innosuisse、EPFL 种子基金、Sony 与 Allen AI 研究所等。",
-   "en": "The paper acknowledges Swiss National Science Foundation grants (FNS-188758, 200020_200342), the Engineering for Humanitarian Action initiative, Innosuisse, an EPFL seed fund, Sony and the Allen Institute for AI, among others."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "2026 年 EPFL 的 LiGHT 实验室发布 MeditronFO 流程，权重为 Apache-2.0；另有 Meditron Initiative 的 GitHub 组织。",
-   "en": "In 2026 EPFL's LiGHT lab released the MeditronFO pipeline with Apache-2.0 weights; a Meditron Initiative GitHub organisation also exists."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "榜单上的 81.6 对应微调后的 70B，不是直接可用的基础模型。",
-   "en": "The board's 81.6 belongs to the fine-tuned 70B, not the base model as released."
-  },
-  {
-   "zh": "PubMedQA 榜单快照日期为 2024-04-28，之后的变动未核。",
-   "en": "The PubMedQA board snapshot is dated 2024-04-28; later changes were not checked."
-  },
-  {
-   "zh": "开发方明确建议：未经对齐和临床试验验证，不要用于医疗应用。",
-   "en": "The developers advise against medical use without alignment and randomised-trial testing."
-  }
- ],
- "caveats": [
-  {
-   "zh": "语料规模在论文中前后不一：正文 48.1B token，表 1 合计约 46.7B。",
-   "en": "The corpus size is inconsistent in the paper: 48.1B tokens in the text, about 46.7B in Table 1."
-  },
-  {
-   "zh": "EPFL LLM 团队与发布 MeditronFO 的 LiGHT 实验室的关系未核实，后继判断为部分核实。",
-   "en": "The relation between the EPFL LLM team and the LiGHT lab behind MeditronFO was not verified, so the successor call is partly verified."
-  },
-  {
-   "zh": "论文 HTML 只读到约前 57%，附录“医生评审”部分未读。",
-   "en": "Only about the first 57% of the paper's HTML was read; the 'Doctor's Review' appendix was not."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2311.16079",
-   "title": {
-    "zh": "预印本 v1（arXiv）",
-    "en": "Preprint v1 (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2311.16079",
-   "title": {
-    "zh": "预印本全文（HTML）",
-    "en": "Preprint full text (HTML)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://github.com/epfLLM/meditron",
-   "title": {
-    "zh": "官方仓库（README 含许可说明）",
-    "en": "Official repository (README with licence notes)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/epfl-llm/meditron-7b",
-   "title": {
-    "zh": "7B 模型卡（Hugging Face）",
-    "en": "7B model card (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/epfl-llm/meditron-70b",
-   "title": {
-    "zh": "70B 模型页（Hugging Face，需同意条款）",
-    "en": "70B model page (Hugging Face, gated)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://pubmedqa.github.io",
-   "title": {
-    "zh": "PubMedQA 官方榜单",
-    "en": "PubMedQA official leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2605.16215",
-   "title": {
-    "zh": "MeditronFO 预印本（arXiv）",
-    "en": "MeditronFO preprint (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2603.00917",
-   "title": {
-    "zh": "第三方评测预印本（arXiv）",
-    "en": "Third-party evaluation preprint (arXiv)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "open_status.weights_license",
-   "was": {
-    "zh": "称只有 70B 仓库需同意共享联系信息后下载",
-    "en": "It said only the 70B repository requires agreeing to share contact details"
-   },
-   "now": {
-    "zh": "7B 与 70B 两个仓库都设了自动放行门槛，需登录并同意共享联系信息",
-    "en": "Both the 7B and 70B repositories have an auto-approved gate requiring login and agreement to share contact details"
-   },
-   "source_url": "https://huggingface.co/api/models/epfl-llm/meditron-7b",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "status (successor relation to MeditronFO)",
-  "release_milestones.weights_release",
-  "training_data.b_private_licensed",
-  "paper appendix"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-meditron/",
-  "en": "/bio/benchmark/models/meditron/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

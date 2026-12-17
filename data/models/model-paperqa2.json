@@ -1,442 +1,435 @@
 {
- "id": "model-paperqa2",
- "kind": "model",
- "short_slug": "paperqa2",
- "names": {
-  "display": {
-   "zh": "PaperQA2",
-   "en": "PaperQA2"
+  "id": "model-paperqa2",
+  "kind": "model",
+  "short_slug": "paperqa2",
+  "names": {
+    "display": {
+      "zh": "PaperQA2",
+      "en": "PaperQA2"
+    },
+    "full": null,
+    "aliases": [
+      "PaperQA2",
+      "PaperQA 2",
+      "PaperQA v5"
+    ],
+    "ambiguous_aliases": [
+      "PaperQA",
+      "paper-qa",
+      "PaperQA1",
+      "WikiCrow",
+      "ContraCrow"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "PaperQA2",
-   "PaperQA 2",
-   "PaperQA v5"
-  ],
-  "ambiguous_aliases": [
-   "PaperQA",
-   "paper-qa",
-   "PaperQA1",
-   "WikiCrow",
-   "ContraCrow"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "PaperQA1 (paper-qa v1 to v4, 2023)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2023-02-05",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "GitHub 首个发布 v0.0.1",
-      "en": "First GitHub release v0.0.1"
-     },
-     "event_kind": "code-release",
-     "timestamp_utc": "2023-02-05T15:48:56Z",
-     "source_url": "https://github.com/Future-House/paper-qa/releases",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "PaperQA1 (paper-qa v1 to v4, 2023)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2023-02-05",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "GitHub 首个发布 v0.0.1",
+            "en": "First GitHub release v0.0.1"
+          },
+          "event_kind": "code-release",
+          "timestamp_utc": "2023-02-05T15:48:56Z",
+          "source_url": "https://github.com/Future-House/paper-qa/releases",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "PaperQA2 (paper-qa v5 and later, including the calendar-versioned releases)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2024-08-29",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "GitHub 预发布 v5.0.0-alpha.1",
+            "en": "GitHub pre-release v5.0.0-alpha.1"
+          },
+          "event_kind": "code-release",
+          "timestamp_utc": "2024-08-29T20:19:41Z",
+          "source_url": "https://github.com/Future-House/paper-qa/releases",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "本记录指 PaperQA2（paper-qa 5 及以后）；2023 年的 PaperQA1 另有论文，成绩不计入",
+      "en": "This record is PaperQA2 (paper-qa 5 onward); PaperQA1 from 2023 has its own paper and its results are not counted here"
     }
-   },
-   {
-    "name": "PaperQA2 (paper-qa v5 and later, including the calendar-versioned releases)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2024-08-29",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "GitHub 预发布 v5.0.0-alpha.1",
-      "en": "GitHub pre-release v5.0.0-alpha.1"
-     },
-     "event_kind": "code-release",
-     "timestamp_utc": "2024-08-29T20:19:41Z",
-     "source_url": "https://github.com/Future-House/paper-qa/releases",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "面向科学文献的开源检索增强问答智能体，给出带引文的回答",
+    "en": "Open-source agentic retrieval-augmented question answering over scientific literature with citations"
+  },
+  "org": {
+    "names": [
+      "FutureHouse (San Francisco)",
+      "Edison Scientific"
+    ]
+  },
+  "org_type": "nonprofit-institute",
+  "org_type_note": null,
+  "country": [
+    "US"
+  ],
+  "model_class": {
+    "zh": "文献检索增强问答智能体（软件包）",
+    "en": "Literature-QA agentic RAG package"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0；无自有权重，调用外部或本地的大模型与嵌入",
+      "en": "Code is Apache-2.0; no weights of its own, it calls external or local LLMs and embeddings"
     }
-   }
+  },
+  "first_release": {
+    "date": "2024-08-29",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 预发布 v5.0.0-alpha.1（PaperQA2 首个标签）",
+      "en": "GitHub pre-release v5.0.0-alpha.1 (first PaperQA2 tag)"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": "2024-08-29T20:19:41Z",
+    "source_url": "https://github.com/Future-House/paper-qa/releases",
+    "verification": "verified",
+    "note": {
+      "zh": "论文 2024-09-10，正式版 v5.0.0 为 2024-09-11",
+      "en": "The paper followed on 2024-09-10 and release v5.0.0 on 2024-09-11"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-09-10",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1（PaperQA2 论文）",
+        "en": "arXiv v1 (PaperQA2 paper)"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2409.13740",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2024-08-29",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 预发布 v5.0.0-alpha.1",
+        "en": "GitHub pre-release v5.0.0-alpha.1"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2024-08-29T20:19:41Z",
+      "source_url": "https://github.com/Future-House/paper-qa/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-08-12",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 发布 v2026.08.12",
+      "en": "GitHub release v2026.08.12"
+    },
+    "event_kind": "patch",
+    "timestamp_utc": "2026-08-12T15:32:44Z",
+    "source_url": "https://github.com/Future-House/paper-qa/releases/tag/v2026.08.12",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "小修复：类型标注与提示词重复字；2026-10 另有未发版的持续集成与模型默认值提交",
+      "en": "Minor fixes to typing and a duplicated prompt word; unreleased CI and model-default commits followed in 2026-10"
+    }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "2026-08 仍有发布，2026-10 仍有提交",
+    "en": "Released in 2026-08; commits continued in 2026-10"
+  },
+  "what_it_does": {
+    "zh": "检索增强问答智能体：智能体反复调用论文检索、证据收集与作答工具，对文献做带元数据的嵌入、基于大模型的重排与上下文摘要，最后给出带引文的回答。支持 PDF、文本与办公文档，可换用不同大模型与嵌入。",
+    "en": "An agentic retrieval-augmented QA system: an agent repeatedly calls paper-search, evidence-gathering and answering tools, using metadata-aware embeddings, LLM re-ranking and contextual summarization to give cited answers. It handles PDFs, text and office documents and works with different LLMs and embeddings."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "no",
+      "detail": {
+        "zh": "未做自有训练；依赖现成大模型与嵌入",
+        "en": "No training of its own; it relies on off-the-shelf LLMs and embeddings"
+      },
+      "source_url": "https://arxiv.org/html/2409.13740v2"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2409.13740v2"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2409.13740v2"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "已读论文中的评估为文献任务与人工评审",
+        "en": "Evaluations in the paper read are literature tasks with human review"
+      },
+      "source_url": "https://arxiv.org/html/2409.13740v2"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "LitQA2（自建文献检索题）",
+        "en": "LitQA2 (own literature-retrieval set)"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "248 题（含 LAB-Bench 未公开部分）：准确率 66.0±1.2%，精确率 85.2±1.1%（三次均值）",
+        "en": "248 questions (including the part not public in LAB-Bench): accuracy 66.0±1.2%, precision 85.2±1.1% (mean of three runs)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "WikiCrow 对比 Wikipedia",
+        "en": "WikiCrow versus Wikipedia"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "375 条陈述：引用但无支持 13.5% 对 24.9%；精确率 86.1% 对 71.2%",
+        "en": "375 statements: cited but unsupported 13.5% vs 24.9%; precision 86.1% vs 71.2%"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "ContraCrow 文献矛盾检测",
+        "en": "ContraCrow contradiction detection"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "93 篇论文平均每篇 2.34±1.99 条矛盾，人工验证 70%",
+        "en": "Across 93 papers 2.34±1.99 contradictions per paper, 70% validated by experts"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "PaperQA1（2023）：PubMedQA 去上下文设定",
+        "en": "PaperQA1 (2023): PubMedQA without context"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "PaperQA1 论文：去掉上下文的修改版 86.3%，GPT-4 为 57.9%；属 PaperQA1，非 PaperQA2",
+        "en": "PaperQA1 paper: modified context-free setting 86.3% versus 57.9% for GPT-4; PaperQA1, not PaperQA2"
+      },
+      "source_type": "self"
+    }
   ],
-  "boundary": {
-   "zh": "本记录指 PaperQA2（paper-qa 5 及以后）；2023 年的 PaperQA1 另有论文，成绩不计入",
-   "en": "This record is PaperQA2 (paper-qa 5 onward); PaperQA1 from 2023 has its own paper and its results are not counted here"
-  }
- },
- "family_null_reason": null,
- "domain": "text-agents",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "面向科学文献的开源检索增强问答智能体，给出带引文的回答",
-  "en": "Open-source agentic retrieval-augmented question answering over scientific literature with citations"
- },
- "org": {
-  "names": [
-   "FutureHouse (San Francisco)",
-   "Edison Scientific"
+  "claimed_advantage": {
+    "zh": "开发方称：在 LitQA2 上精确率 85.2%，超过人类专家；其维基式条目的引文支持率高于人写的 Wikipedia。",
+    "en": "Developers report: 85.2% precision on LitQA2, above human experts, and wiki-style articles with better cited support than human-written Wikipedia."
+  },
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出站上基准的独立数值；LABBench2 榜单页未列该系统",
+    "en": "No independent figure on a site benchmark was found; the LABBench2 board does not list this system"
+  },
+  "background": {
+    "org_profile": {
+      "zh": "FutureHouse 是 2023 年成立、总部旧金山的非营利独立研究机构；2025-11-05 分出商业公司 Edison Scientific，PaperQA 文档现在 Edison 文档站。",
+      "en": "FutureHouse is a nonprofit independent research organization in San Francisco founded in 2023; it spun out the commercial company Edison Scientific on 2025-11-05, and the PaperQA documentation now sits on Edison's docs site."
+    },
+    "funding": {
+      "zh": "论文致谢捐赠人对 FutureHouse 的资助（个人姓名从略），并感谢艾伦人工智能研究所 Semantic Scholar 项目的资源。",
+      "en": "The paper acknowledges donor support for FutureHouse (individual names omitted) and resources from the Semantic Scholar project at the Allen Institute for AI."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "同机构的 WikiCrow（维基式综述）与 ContraCrow（矛盾检测）建在它之上；Edison 平台设 Literature 智能体，页面未说明与它的对应关系。",
+      "en": "WikiCrow (wiki-style synthesis) and ContraCrow (contradiction detection) from the same group are built on it; the Edison platform has a Literature agent, and the page does not say how it relates."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-kosmos",
+      "model-robin"
+    ]
+  },
+  "reading_notes": [
+    {
+      "zh": "LitQA2 的 248 题含 LAB-Bench 未公开部分，公开仓库只有 199 题，所以这里的数字不是 LAB-Bench 公开题成绩。",
+      "en": "LitQA2 has 248 questions including a part not public in LAB-Bench, whose public set has 199, so these are not LAB-Bench public-set scores."
+    },
+    {
+      "zh": "PaperQA2 指 paper-qa 5 及以后；2023 年 PaperQA1 的数字不能算它的。",
+      "en": "PaperQA2 means paper-qa 5 onward; 2023 PaperQA1 figures are not its own."
+    },
+    {
+      "zh": "结果取决于所配的大模型与论文来源，原论文设置与当前默认值不同。",
+      "en": "Results depend on the LLM and paper sources used, and the original paper's setup differs from today's defaults."
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "nonprofit-institute",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "文献检索增强问答智能体（软件包）",
-  "en": "Literature-QA agentic RAG package"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0；无自有权重，调用外部或本地的大模型与嵌入",
-   "en": "Code is Apache-2.0; no weights of its own, it calls external or local LLMs and embeddings"
-  }
- },
- "first_release": {
-  "date": "2024-08-29",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 预发布 v5.0.0-alpha.1（PaperQA2 首个标签）",
-   "en": "GitHub pre-release v5.0.0-alpha.1 (first PaperQA2 tag)"
+  "caveats": [
+    {
+      "zh": "此前核实为\"部分成立\"：LitQA2 题数口径与 LAB-Bench 公开题不同，故未登记配对。",
+      "en": "Earlier pairing check judged partial: the LitQA2 count differs from the LAB-Bench public set, so no pairing is registered."
+    },
+    {
+      "zh": "它是软件包而非带权重的模型；成绩取决于所配大模型，论文所用模型本次未逐项核。",
+      "en": "It is a software package, not a weights model; scores depend on the LLM used and the models in the paper were not checked item by item."
+    },
+    {
+      "zh": "首发取 GitHub 预发布 v5.0.0-alpha.1；论文 2024-09-10，正式版 v5.0.0 为 2024-09-11。",
+      "en": "First release is the GitHub pre-release v5.0.0-alpha.1; the paper is 2024-09-10 and release v5.0.0 is 2024-09-11."
+    },
+    {
+      "zh": "Edison 平台 Literature 智能体与 PaperQA2 的对应关系、平台价格均未在已读页面找到。",
+      "en": "How the Edison platform Literature agent relates to PaperQA2, and the platform prices, were not found on the pages read."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/Future-House/paper-qa",
+      "title": {
+        "zh": "官方仓库（README、Apache-2.0）",
+        "en": "Official repository (README, Apache-2.0)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Future-House/paper-qa/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.13740",
+      "title": {
+        "zh": "PaperQA2 论文（arXiv）",
+        "en": "PaperQA2 paper (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2409.13740v2",
+      "title": {
+        "zh": "PaperQA2 论文全文 v2",
+        "en": "PaperQA2 paper full text v2"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.07559",
+      "title": {
+        "zh": "PaperQA1 论文（arXiv）",
+        "en": "PaperQA1 paper (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://docs.edisonscientific.com/paperqa",
+      "title": {
+        "zh": "Edison 文档站上的 PaperQA 文档",
+        "en": "PaperQA documentation on the Edison docs site"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://www.futurehouse.org/about",
+      "title": {
+        "zh": "FutureHouse 机构介绍",
+        "en": "FutureHouse about page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://www.futurehouse.org/news/announcing-edison-scientific",
+      "title": {
+        "zh": "Edison Scientific 分拆公告",
+        "en": "Edison Scientific spin-out announcement"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/futurehouse/lab-bench",
+      "title": {
+        "zh": "LAB-Bench 数据集页（LitQA2 公开 199 题）",
+        "en": "LAB-Bench dataset page (199 public LitQA2 questions)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/paper-qa/",
+      "title": {
+        "zh": "PyPI 包页",
+        "en": "PyPI package page"
+      },
+      "kind": "package-registry",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "Edison platform Literature agent versus PaperQA2 (relationship not stated)",
+    "Edison platform prices",
+    "models and settings used in the paper (not checked item by item)",
+    "other_evaluations[3] (PaperQA1 figure read from the paper text; its table was not inspected)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/paperqa2/"
   },
-  "event_kind": "code-release",
-  "timestamp_utc": "2024-08-29T20:19:41Z",
-  "source_url": "https://github.com/Future-House/paper-qa/releases",
-  "verification": "verified",
-  "note": {
-   "zh": "论文 2024-09-10，正式版 v5.0.0 为 2024-09-11",
-   "en": "The paper followed on 2024-09-10 and release v5.0.0 on 2024-09-11"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-09-10",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1（PaperQA2 论文）",
-    "en": "arXiv v1 (PaperQA2 paper)"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2409.13740",
-   "verification": "verified",
-   "note": null
+  "names_full_null_reason": {
+    "zh": "官方只用 PaperQA2 这一名称，未给展开",
+    "en": "Documentation and papers use only the name PaperQA2 and give no expansion"
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2024-08-29",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 预发布 v5.0.0-alpha.1",
-    "en": "GitHub pre-release v5.0.0-alpha.1"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2024-08-29T20:19:41Z",
-   "source_url": "https://github.com/Future-House/paper-qa/releases",
-   "verification": "verified",
-   "note": null
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {}
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-08-12",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 v2026.08.12",
-   "en": "GitHub release v2026.08.12"
-  },
-  "event_kind": "patch",
-  "timestamp_utc": "2026-08-12T15:32:44Z",
-  "source_url": "https://github.com/Future-House/paper-qa/releases/tag/v2026.08.12",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "小修复：类型标注与提示词重复字；2026-10 另有未发版的持续集成与模型默认值提交",
-   "en": "Minor fixes to typing and a duplicated prompt word; unreleased CI and model-default commits followed in 2026-10"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-08 仍有发布，2026-10 仍有提交",
-  "en": "Released in 2026-08; commits continued in 2026-10"
- },
- "what_it_does": {
-  "zh": "检索增强问答智能体：智能体反复调用论文检索、证据收集与作答工具，对文献做带元数据的嵌入、基于大模型的重排与上下文摘要，最后给出带引文的回答。支持 PDF、文本与办公文档，可换用不同大模型与嵌入。",
-  "en": "An agentic retrieval-augmented QA system: an agent repeatedly calls paper-search, evidence-gathering and answering tools, using metadata-aware embeddings, LLM re-ranking and contextual summarization to give cited answers. It handles PDFs, text and office documents and works with different LLMs and embeddings."
- },
- "training_data": {
-  "a_public": {
-   "value": "no",
-   "detail": {
-    "zh": "未做自有训练；依赖现成大模型与嵌入",
-    "en": "No training of its own; it relies on off-the-shelf LLMs and embeddings"
-   },
-   "source_url": "https://arxiv.org/html/2409.13740v2"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2409.13740v2"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2409.13740v2"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "已读论文中的评估为文献任务与人工评审",
-    "en": "Evaluations in the paper read are literature tasks with human review"
-   },
-   "source_url": "https://arxiv.org/html/2409.13740v2"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "LitQA2（自建文献检索题）",
-    "en": "LitQA2 (own literature-retrieval set)"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "248 题（含 LAB-Bench 未公开部分）：准确率 66.0±1.2%，精确率 85.2±1.1%（三次均值）",
-    "en": "248 questions (including the part not public in LAB-Bench): accuracy 66.0±1.2%, precision 85.2±1.1% (mean of three runs)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "WikiCrow 对比 Wikipedia",
-    "en": "WikiCrow versus Wikipedia"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "375 条陈述：引用但无支持 13.5% 对 24.9%；精确率 86.1% 对 71.2%",
-    "en": "375 statements: cited but unsupported 13.5% vs 24.9%; precision 86.1% vs 71.2%"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "ContraCrow 文献矛盾检测",
-    "en": "ContraCrow contradiction detection"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "93 篇论文平均每篇 2.34±1.99 条矛盾，人工验证 70%",
-    "en": "Across 93 papers 2.34±1.99 contradictions per paper, 70% validated by experts"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "PaperQA1（2023）：PubMedQA 去上下文设定",
-    "en": "PaperQA1 (2023): PubMedQA without context"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "PaperQA1 论文：去掉上下文的修改版 86.3%，GPT-4 为 57.9%；属 PaperQA1，非 PaperQA2",
-    "en": "PaperQA1 paper: modified context-free setting 86.3% versus 57.9% for GPT-4; PaperQA1, not PaperQA2"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在 LitQA2 上精确率 85.2%，超过人类专家；其维基式条目的引文支持率高于人写的 Wikipedia。",
-  "en": "Developers report: 85.2% precision on LitQA2, above human experts, and wiki-style articles with better cited support than human-written Wikipedia."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出站上基准的独立数值；LABBench2 榜单页未列该系统",
-  "en": "No independent figure on a site benchmark was found; the LABBench2 board does not list this system"
- },
- "background": {
-  "org_profile": {
-   "zh": "FutureHouse 是 2023 年成立、总部旧金山的非营利独立研究机构；2025-11-05 分出商业公司 Edison Scientific，PaperQA 文档现在 Edison 文档站。",
-   "en": "FutureHouse is a nonprofit independent research organization in San Francisco founded in 2023; it spun out the commercial company Edison Scientific on 2025-11-05, and the PaperQA documentation now sits on Edison's docs site."
-  },
-  "funding": {
-   "zh": "论文致谢捐赠人对 FutureHouse 的资助（个人姓名从略），并感谢艾伦人工智能研究所 Semantic Scholar 项目的资源。",
-   "en": "The paper acknowledges donor support for FutureHouse (individual names omitted) and resources from the Semantic Scholar project at the Allen Institute for AI."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "同机构的 WikiCrow（维基式综述）与 ContraCrow（矛盾检测）建在它之上；Edison 平台设 Literature 智能体，页面未说明与它的对应关系。",
-   "en": "WikiCrow (wiki-style synthesis) and ContraCrow (contradiction detection) from the same group are built on it; the Edison platform has a Literature agent, and the page does not say how it relates."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-kosmos",
-   "model-robin"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "LitQA2 的 248 题含 LAB-Bench 未公开部分，公开仓库只有 199 题，所以这里的数字不是 LAB-Bench 公开题成绩。",
-   "en": "LitQA2 has 248 questions including a part not public in LAB-Bench, whose public set has 199, so these are not LAB-Bench public-set scores."
-  },
-  {
-   "zh": "PaperQA2 指 paper-qa 5 及以后；2023 年 PaperQA1 的数字不能算它的。",
-   "en": "PaperQA2 means paper-qa 5 onward; 2023 PaperQA1 figures are not its own."
-  },
-  {
-   "zh": "结果取决于所配的大模型与论文来源，原论文设置与当前默认值不同。",
-   "en": "Results depend on the LLM and paper sources used, and the original paper's setup differs from today's defaults."
-  }
- ],
- "caveats": [
-  {
-   "zh": "此前核实为\"部分成立\"：LitQA2 题数口径与 LAB-Bench 公开题不同，故未登记配对。",
-   "en": "Earlier pairing check judged partial: the LitQA2 count differs from the LAB-Bench public set, so no pairing is registered."
-  },
-  {
-   "zh": "它是软件包而非带权重的模型；成绩取决于所配大模型，论文所用模型本次未逐项核。",
-   "en": "It is a software package, not a weights model; scores depend on the LLM used and the models in the paper were not checked item by item."
-  },
-  {
-   "zh": "首发取 GitHub 预发布 v5.0.0-alpha.1；论文 2024-09-10，正式版 v5.0.0 为 2024-09-11。",
-   "en": "First release is the GitHub pre-release v5.0.0-alpha.1; the paper is 2024-09-10 and release v5.0.0 is 2024-09-11."
-  },
-  {
-   "zh": "Edison 平台 Literature 智能体与 PaperQA2 的对应关系、平台价格均未在已读页面找到。",
-   "en": "How the Edison platform Literature agent relates to PaperQA2, and the platform prices, were not found on the pages read."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/Future-House/paper-qa",
-   "title": {
-    "zh": "官方仓库（README、Apache-2.0）",
-    "en": "Official repository (README, Apache-2.0)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Future-House/paper-qa/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2409.13740",
-   "title": {
-    "zh": "PaperQA2 论文（arXiv）",
-    "en": "PaperQA2 paper (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2409.13740v2",
-   "title": {
-    "zh": "PaperQA2 论文全文 v2",
-    "en": "PaperQA2 paper full text v2"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2312.07559",
-   "title": {
-    "zh": "PaperQA1 论文（arXiv）",
-    "en": "PaperQA1 paper (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://docs.edisonscientific.com/paperqa",
-   "title": {
-    "zh": "Edison 文档站上的 PaperQA 文档",
-    "en": "PaperQA documentation on the Edison docs site"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://www.futurehouse.org/about",
-   "title": {
-    "zh": "FutureHouse 机构介绍",
-    "en": "FutureHouse about page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://www.futurehouse.org/news/announcing-edison-scientific",
-   "title": {
-    "zh": "Edison Scientific 分拆公告",
-    "en": "Edison Scientific spin-out announcement"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/futurehouse/lab-bench",
-   "title": {
-    "zh": "LAB-Bench 数据集页（LitQA2 公开 199 题）",
-    "en": "LAB-Bench dataset page (199 public LitQA2 questions)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/paper-qa/",
-   "title": {
-    "zh": "PyPI 包页",
-    "en": "PyPI package page"
-   },
-   "kind": "package-registry",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "Edison platform Literature agent versus PaperQA2 (relationship not stated)",
-  "Edison platform prices",
-  "models and settings used in the paper (not checked item by item)",
-  "other_evaluations[3] (PaperQA1 figure read from the paper text; its table was not inspected)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-paperqa2/",
-  "en": "/bio/benchmark/models/paperqa2/"
- },
- "names_full_null_reason": {
-  "zh": "官方只用 PaperQA2 这一名称，未给展开",
-  "en": "Documentation and papers use only the name PaperQA2 and give no expansion"
- },
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {}
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

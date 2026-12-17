@@ -1,465 +1,461 @@
 {
- "id": "model-venusrem",
- "kind": "model",
- "short_slug": "venusrem",
- "names": {
-  "display": {
-   "zh": "VenusREM",
-   "en": "VenusREM"
+  "id": "model-venusrem",
+  "kind": "model",
+  "short_slug": "venusrem",
+  "names": {
+    "display": {
+      "zh": "VenusREM",
+      "en": "VenusREM"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文只用缩写名，无展开全名",
+      "en": "The paper uses the short name only"
+    },
+    "aliases": [
+      "VenusREM"
+    ],
+    "ambiguous_aliases": [
+      "Venus",
+      "VenusREM2"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文只用缩写名，无展开全名",
-   "en": "The paper uses the short name only"
+  "family": null,
+  "family_null_reason": {
+    "zh": "后继 VenusREM2 与变体只见仓库记事，不并入本记录",
+    "en": "The successor VenusREM2 and its variants appear only in repository news and are not merged in"
   },
-  "aliases": [
-   "VenusREM"
+  "domain": "protein",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "Venus",
-   "VenusREM2"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "后继 VenusREM2 与变体只见仓库记事，不并入本记录",
-  "en": "The successor VenusREM2 and its variants appear only in repository news and are not merged in"
- },
- "domain": "protein",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "检索增强的零样本突变效应模型，融合序列、结构与同源序列检索",
-  "en": "Retrieval-augmented zero-shot mutation-effect model fusing sequence, structure and homologs"
- },
- "org": {
-  "names": [
-   "Shanghai Jiao Tong University",
-   "East China University of Science and Technology",
-   "Shanghai Artificial Intelligence Laboratory"
+  "one_liner": {
+    "zh": "检索增强的零样本突变效应模型，融合序列、结构与同源序列检索",
+    "en": "Retrieval-augmented zero-shot mutation-effect model fusing sequence, structure and homologs"
+  },
+  "org": {
+    "names": [
+      "Shanghai Jiao Tong University",
+      "East China University of Science and Technology",
+      "Shanghai Artificial Intelligence Laboratory"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CN"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "蛋白语言模型（检索增强零样本）",
-  "en": "Protein language model (retrieval-augmented zero-shot)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "CC-BY-NC-ND-4.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 CC BY-NC-ND 4.0（非商业、禁演绎）；无自有权重，依赖 ProSST-2048，其模型卡无许可标签",
-   "en": "Code under CC BY-NC-ND 4.0 (non-commercial, no derivatives); no own weights, relies on ProSST-2048, whose card has no licence tag"
-  }
- },
- "first_release": {
-  "date": "2024-10-28",
-  "precision": "day",
-  "event_kind": "preprint-posted",
-  "basis": {
-   "zh": "预印本 v1 公开",
-   "en": "Preprint v1 posted"
+  "model_class": {
+    "zh": "蛋白语言模型（检索增强零样本）",
+    "en": "Protein language model (retrieval-augmented zero-shot)"
   },
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2410.21127",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-10-28",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2410.21127",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "CC-BY-NC-ND-4.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 CC BY-NC-ND 4.0（非商业、禁演绎）；无自有权重，依赖 ProSST-2048，其模型卡无许可标签",
+      "en": "Code under CC BY-NC-ND 4.0 (non-commercial, no derivatives); no own weights, relies on ProSST-2048, whose card has no licence tag"
+    }
   },
-  "paper_v1": {
-   "date": "2024-10-28",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2410.21127",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2025-07-15",
-   "precision": "day",
-   "event_kind": "journal-publication",
-   "basis": {
-    "zh": "期刊在线发表",
-    "en": "Journal version online"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1093/bioinformatics/btaf189",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": {
-   "date": "2026-04-25",
-   "precision": "day",
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "官方仓库 v1.0.0 发布",
-    "en": "Official repository release v1.0.0"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/ai4protein/VenusREM",
-   "verification": "partial",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-09-29",
-  "precision": "day",
-  "event_kind": "successor-model",
-  "basis": {
-   "zh": "仓库最后一次提交公布后继模型 VenusREM2 的结果",
-   "en": "The final repository commit announces results for the successor VenusREM2"
-  },
-  "description": {
-   "zh": "仓库记事公布后继 VenusREM2 的榜单结果（仅 README，未核实）；此前 v1.0.0 2026-04-25、期刊在线 2025-07-15",
-   "en": "Repository news announces the successor VenusREM2's board result (README only, unverified); earlier v1.0.0 on 2026-04-25 and journal online 2025-07-15"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/ai4protein/VenusREM",
-  "verification": "partial",
-  "note": {
-   "zh": "后继模型的预印本编号与成绩只见 README，未独立核实（未核实）",
-   "en": "The successor's preprint identifier and score appear only in the README and are not independently verified (unverified)"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有仓库发布与后继模型动态",
-  "en": "Repository release and successor news within 12 months"
- },
- "what_it_does": {
-  "zh": "以 [[m:model-prosst|ProSST]] 的结构量化基座为底，加入检索到的同源序列与结构信息，在零样本下给点突变打分，训练不使用 DMS 标签。定位是「序列加结构加检索」的多模态零样本打分器，与 [[m:model-saprot|SaProt]] 同类但多了检索一路。",
-  "en": "Builds on the quantized-structure base of [[m:model-prosst|ProSST]] and adds retrieved homologous sequences plus structure information to score point mutations zero-shot, with no DMS labels in training. It is a multimodal sequence-plus-structure-plus-retrieval scorer, a peer of [[m:model-saprot|SaProt]] with an added retrieval path."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "无监督，不使用 DMS 训练；基座数据与 [[m:model-prosst|ProSST]] 同",
-    "en": "Unsupervised with no DMS training; base data as in [[m:model-prosst|ProSST]]"
-   },
-   "source_url": "https://github.com/ai4protein/VenusREM"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "未见私有或授权数据",
-    "en": "No private or licensed data reported"
-   },
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "10 个 DNA 聚合酶新突变体做高温活性测试；另一批抗体突变体是回顾分析",
-    "en": "Ten new DNA polymerase mutants assayed for high-temperature activity; a separate batch of antibody mutants is a retrospective analysis"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "DNA 聚合酶突变体高温活性",
-    "en": "DNA polymerase mutants, high-temperature activity"
-   },
-   "modality": "enzyme",
-   "targets": 1,
-   "designs_tested": 10,
-   "hits": 8,
-   "denominator_basis": {
-    "zh": "饱和扫描后取排名前 10 的单点突变体送测（小 n，单一酶靶点）",
-    "en": "The top ten single-point mutants from a saturation scan were assayed (small n, a single enzyme target)"
-   },
-   "success_rate": "8/10",
-   "affinity_best": "最佳突变体约 8 倍 / best mutant about 8-fold",
-   "version": "期刊全文 / journal full text",
-   "source_type": "self",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/",
-   "date": {
-    "date": "2025-07-15",
+  "first_release": {
+    "date": "2024-10-28",
     "precision": "day",
-    "event_kind": "journal-publication",
+    "event_kind": "preprint-posted",
     "basis": {
-     "zh": "期刊在线版全文",
-     "en": "Journal full text online"
+      "zh": "预印本 v1 公开",
+      "en": "Preprint v1 posted"
     },
     "timestamp_utc": null,
-    "source_url": "https://doi.org/10.1093/bioinformatics/btaf189",
+    "source_url": "https://arxiv.org/abs/2410.21127",
     "verification": "verified",
     "note": null
-   },
-   "verification": "verified",
-   "note": {
-    "zh": "开发方自报，非独立复现；8 个显著提升活性、其中 3 个同时改善热稳定性与活性。另一批约 31 个抗体突变体是对已发表数据的回顾分析，不是新实验。",
-    "en": "Developer-reported, not an independent replication: eight mutants significantly improved activity and three improved thermostability and activity together. A separate batch of about 31 antibody mutants is a retrospective analysis of already published data, not a new experiment."
-   }
-  }
- ],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-02-proteingym",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "替换突变零样本官方汇总表（Structure & MSA 类）/ zero-shot substitution official summary table (Structure & MSA category)",
-   "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方汇总表直接收录；与另一检索增强模型同处头部一档，论文的 SOTA 表述属自报",
-    "en": "Listed directly in the official summary table, in the same top tier as another retrieval-augmented model; the paper's state-of-the-art wording is a developer claim"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "外部元分析中的专用预测器对照",
-    "en": "Specialist-predictor control in an external meta-analysis"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "第三方元分析把它作为头部专用预测器与通用前沿模型对比，仅摘要级材料",
-    "en": "A third-party meta-analysis uses it as a leading specialist predictor against general frontier models, abstract-level material only"
-   },
-   "source_type": "third"
   },
-  {
-   "label": {
-    "zh": "维护方博文的多模态分组",
-    "en": "Maintainer blog grouping of multimodal models"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "榜单维护方把它与另一多模态模型列为同组头部，属方向性观察",
-    "en": "Board maintainers group it with another multimodal model at the top, a directional observation"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：检索增强加结构与同源信息融合，使零样本突变效应预测达到当时最好水平，并有酶突变体湿实验支持。",
-  "en": "Developers report that retrieval augmentation fused with structure and homolog information gives then-best zero-shot mutation-effect prediction, backed by enzyme-mutant wet-lab work."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "第三方元分析把它当作头部专用预测器与通用模型对比（摘要级材料）；未见对其湿实验的独立复现。",
-  "en": "A third-party meta-analysis treats it as a leading specialist predictor against general models (abstract-level material); no independent replication of its wet lab."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "学术团队，无独立公司：2024-10 预印本（当时名为 ProtREM）署名上海交通大学与华东理工大学，档案另列上海人工智能实验室；正式版 2025-07 随 ISMB/ECCB 2025 发布，作者群与 [[m:model-prosst|ProSST]] 基本相同，代码挂在上海交通大学课题组的 AI4Protein（Venus）组织账号下。",
-   "en": "An academic team with no separate company: the 2024-10 preprint (then called ProtREM) is credited to Shanghai Jiao Tong University and East China University of Science and Technology, and the record also lists the Shanghai AI Laboratory. The final version came in 2025-07 with ISMB/ECCB 2025, largely by the [[m:model-prosst|ProSST]] authors, and the code sits under the AI4Protein (Venus) account of a Shanghai Jiao Tong University group."
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-10-28",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2410.21127",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2024-10-28",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2410.21127",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-07-15",
+      "precision": "day",
+      "event_kind": "journal-publication",
+      "basis": {
+        "zh": "期刊在线发表",
+        "en": "Journal version online"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1093/bioinformatics/btaf189",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2026-04-25",
+      "precision": "day",
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "官方仓库 v1.0.0 发布",
+        "en": "Official repository release v1.0.0"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/ai4protein/VenusREM",
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "论文致谢未取得，不写资金来源",
-   "en": "Paper acknowledgements not retrieved; funding left blank"
+  "latest_update": {
+    "date": "2026-09-29",
+    "precision": "day",
+    "event_kind": "successor-model",
+    "basis": {
+      "zh": "仓库最后一次提交公布后继模型 VenusREM2 的结果",
+      "en": "The final repository commit announces results for the successor VenusREM2"
+    },
+    "description": {
+      "zh": "仓库记事公布后继 VenusREM2 的榜单结果（仅 README，未核实）；此前 v1.0.0 2026-04-25、期刊在线 2025-07-15",
+      "en": "Repository news announces the successor VenusREM2's board result (README only, unverified); earlier v1.0.0 on 2026-04-25 and journal online 2025-07-15"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/ai4protein/VenusREM",
+    "verification": "partial",
+    "note": {
+      "zh": "后继模型的预印本编号与成绩只见 README，未独立核实（未核实）",
+      "en": "The successor's preprint identifier and score appear only in the README and are not independently verified (unverified)"
+    }
   },
-  "products_partnerships": {
-   "zh": "基于 [[m:model-prosst|ProSST]] 加检索增强；同一 Venus 系列另有蛋白工程 agent 平台 VenusFactory2 与 VenusREM-Harness，后继 VenusREM2 只见仓库记事（未核实）。",
-   "en": "Built on [[m:model-prosst|ProSST]] with retrieval augmentation; the same Venus line includes the protein-engineering agent platform VenusFactory2 and VenusREM-Harness, and the successor VenusREM2 appears only in repository news (unverified)."
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有仓库发布与后继模型动态",
+    "en": "Repository release and successor news within 12 months"
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-prosst",
-   "model-saprot",
-   "model-poet-2"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "它与另一检索增强模型同处官方榜头部一档，头部之间的差异在误差量级，别按名次读差距。",
-   "en": "It shares the official board's top tier with another retrieval-augmented model; differences inside that tier sit at noise level, so do not read rank as a gap."
+  "what_it_does": {
+    "zh": "以 [[m:model-prosst|ProSST]] 的结构量化基座为底，加入检索到的同源序列与结构信息，在零样本下给点突变打分，训练不使用 DMS 标签。定位是「序列加结构加检索」的多模态零样本打分器，与 [[m:model-saprot|SaProt]] 同类但多了检索一路。",
+    "en": "Builds on the quantized-structure base of [[m:model-prosst|ProSST]] and adds retrieved homologous sequences plus structure information to score point mutations zero-shot, with no DMS labels in training. It is a multimodal sequence-plus-structure-plus-retrieval scorer, a peer of [[m:model-saprot|SaProt]] with an added retrieval path."
   },
-  {
-   "zh": "检索增强与结构输入会显著抬高分数，不能与单序列模型直接比。",
-   "en": "Retrieval augmentation and structure inputs raise scores markedly, so it is not directly comparable with sequence-only models."
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "无监督，不使用 DMS 训练；基座数据与 [[m:model-prosst|ProSST]] 同",
+        "en": "Unsupervised with no DMS training; base data as in [[m:model-prosst|ProSST]]"
+      },
+      "source_url": "https://github.com/ai4protein/VenusREM"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "未见私有或授权数据",
+        "en": "No private or licensed data reported"
+      },
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "10 个 DNA 聚合酶新突变体做高温活性测试；另一批抗体突变体是回顾分析",
+        "en": "Ten new DNA polymerase mutants assayed for high-temperature activity; a separate batch of antibody mutants is a retrospective analysis"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/"
+    }
   },
-  {
-   "zh": "唯一的新实验是 10 个酶突变体（8/10 提升活性），单靶点小 n，不说明设计命中率。",
-   "en": "The only new experiment is ten enzyme mutants (8/10 improved activity): a single target with small n, which says nothing about design hit rates."
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "DNA 聚合酶突变体高温活性",
+        "en": "DNA polymerase mutants, high-temperature activity"
+      },
+      "modality": "enzyme",
+      "targets": 1,
+      "designs_tested": 10,
+      "hits": 8,
+      "denominator_basis": {
+        "zh": "饱和扫描后取排名前 10 的单点突变体送测（小 n，单一酶靶点）",
+        "en": "The top ten single-point mutants from a saturation scan were assayed (small n, a single enzyme target)"
+      },
+      "success_rate": "8/10",
+      "affinity_best": "最佳突变体约 8 倍 / best mutant about 8-fold",
+      "version": "期刊全文 / journal full text",
+      "source_type": "self",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/",
+      "date": {
+        "date": "2025-07-15",
+        "precision": "day",
+        "event_kind": "journal-publication",
+        "basis": {
+          "zh": "期刊在线版全文",
+          "en": "Journal full text online"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.1093/bioinformatics/btaf189",
+        "verification": "verified",
+        "note": null
+      },
+      "verification": "verified",
+      "note": {
+        "zh": "开发方自报，非独立复现；8 个显著提升活性、其中 3 个同时改善热稳定性与活性。另一批约 31 个抗体突变体是对已发表数据的回顾分析，不是新实验。",
+        "en": "Developer-reported, not an independent replication: eight mutants significantly improved activity and three improved thermostability and activity together. A separate batch of about 31 antibody mutants is a retrospective analysis of already published data, not a new experiment."
+      }
+    }
+  ],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-02-proteingym",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "替换突变零样本官方汇总表（Structure & MSA 类）/ zero-shot substitution official summary table (Structure & MSA category)",
+      "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方汇总表直接收录；与另一检索增强模型同处头部一档，论文的 SOTA 表述属自报",
+        "en": "Listed directly in the official summary table, in the same top tier as another retrieval-augmented model; the paper's state-of-the-art wording is a developer claim"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "外部元分析中的专用预测器对照",
+        "en": "Specialist-predictor control in an external meta-analysis"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "第三方元分析把它作为头部专用预测器与通用前沿模型对比，仅摘要级材料",
+        "en": "A third-party meta-analysis uses it as a leading specialist predictor against general frontier models, abstract-level material only"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "维护方博文的多模态分组",
+        "en": "Maintainer blog grouping of multimodal models"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "榜单维护方把它与另一多模态模型列为同组头部，属方向性观察",
+        "en": "Board maintainers group it with another multimodal model at the top, a directional observation"
+      },
+      "source_type": "third"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：检索增强加结构与同源信息融合，使零样本突变效应预测达到当时最好水平，并有酶突变体湿实验支持。",
+    "en": "Developers report that retrieval augmentation fused with structure and homolog information gives then-best zero-shot mutation-effect prediction, backed by enzyme-mutant wet-lab work."
   },
-  {
-   "zh": "约 31 个抗体突变体是回顾分析，不得与新实验相加。",
-   "en": "The roughly 31 antibody mutants are a retrospective analysis and must never be added to the new experiment."
-  }
- ],
- "caveats": [
-  {
-   "zh": "后继 VenusREM2 的成绩与预印本编号只见仓库记事（未核实）。",
-   "en": "The successor VenusREM2's result and preprint identifier appear only in repository news (unverified)."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "第三方元分析把它当作头部专用预测器与通用模型对比（摘要级材料）；未见对其湿实验的独立复现。",
+    "en": "A third-party meta-analysis treats it as a leading specialist predictor against general models (abstract-level material); no independent replication of its wet lab."
   },
-  {
-   "zh": "湿实验由开发方自报，不是独立复现。",
-   "en": "The wet-lab work is developer-reported, not an independent replication."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "学术团队，无独立公司：2024-10 预印本（当时名为 ProtREM）署名上海交通大学与华东理工大学，档案另列上海人工智能实验室；正式版 2025-07 随 ISMB/ECCB 2025 发布，作者群与 [[m:model-prosst|ProSST]] 基本相同，代码挂在上海交通大学课题组的 AI4Protein（Venus）组织账号下。",
+      "en": "An academic team with no separate company: the 2024-10 preprint (then called ProtREM) is credited to Shanghai Jiao Tong University and East China University of Science and Technology, and the record also lists the Shanghai AI Laboratory. The final version came in 2025-07 with ISMB/ECCB 2025, largely by the [[m:model-prosst|ProSST]] authors, and the code sits under the AI4Protein (Venus) account of a Shanghai Jiao Tong University group."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "论文致谢未取得，不写资金来源",
+      "en": "Paper acknowledgements not retrieved; funding left blank"
+    },
+    "products_partnerships": {
+      "zh": "基于 [[m:model-prosst|ProSST]] 加检索增强；同一 Venus 系列另有蛋白工程 agent 平台 VenusFactory2 与 VenusREM-Harness，后继 VenusREM2 只见仓库记事（未核实）。",
+      "en": "Built on [[m:model-prosst|ProSST]] with retrieval augmentation; the same Venus line includes the protein-engineering agent platform VenusFactory2 and VenusREM-Harness, and the successor VenusREM2 appears only in repository news (unverified)."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-prosst",
+      "model-saprot",
+      "model-poet-2"
+    ]
   },
-  {
-   "zh": "论文自称的 SOTA 与官方榜的同分并列是两件事，须分开读。",
-   "en": "The paper's state-of-the-art claim and the board's tie at the top are two different statements."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1093/bioinformatics/btaf189",
-   "title": {
-    "zh": "VenusREM 期刊论文",
-    "en": "VenusREM journal paper"
-   },
-   "kind": "journal",
-   "date": null
+  "reading_notes": [
+    {
+      "zh": "它与另一检索增强模型同处官方榜头部一档，头部之间的差异在误差量级，别按名次读差距。",
+      "en": "It shares the official board's top tier with another retrieval-augmented model; differences inside that tier sit at noise level, so do not read rank as a gap."
+    },
+    {
+      "zh": "检索增强与结构输入会显著抬高分数，不能与单序列模型直接比。",
+      "en": "Retrieval augmentation and structure inputs raise scores markedly, so it is not directly comparable with sequence-only models."
+    },
+    {
+      "zh": "唯一的新实验是 10 个酶突变体（8/10 提升活性），单靶点小 n，不说明设计命中率。",
+      "en": "The only new experiment is ten enzyme mutants (8/10 improved activity): a single target with small n, which says nothing about design hit rates."
+    },
+    {
+      "zh": "约 31 个抗体突变体是回顾分析，不得与新实验相加。",
+      "en": "The roughly 31 antibody mutants are a retrospective analysis and must never be added to the new experiment."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "后继 VenusREM2 的成绩与预印本编号只见仓库记事（未核实）。",
+      "en": "The successor VenusREM2's result and preprint identifier appear only in repository news (unverified)."
+    },
+    {
+      "zh": "湿实验由开发方自报，不是独立复现。",
+      "en": "The wet-lab work is developer-reported, not an independent replication."
+    },
+    {
+      "zh": "论文自称的 SOTA 与官方榜的同分并列是两件事，须分开读。",
+      "en": "The paper's state-of-the-art claim and the board's tie at the top are two different statements."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1093/bioinformatics/btaf189",
+      "title": {
+        "zh": "VenusREM 期刊论文",
+        "en": "VenusREM journal paper"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/",
+      "title": {
+        "zh": "期刊全文（湿实验数字出处）",
+        "en": "Journal full text, source of the wet-lab figures"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.21127",
+      "title": {
+        "zh": "VenusREM 预印本 v1",
+        "en": "VenusREM preprint v1"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ai4protein/VenusREM",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "title": {
+        "zh": "ProteinGym 官方汇总表",
+        "en": "ProteinGym official summary table"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/OneScience-Group/VenusREM",
+      "title": {
+        "zh": "公开模型库条目",
+        "en": "Public model-hub entry"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "wetlab_validation",
+      "was": {
+        "zh": "站上写「未给逐突变数据、无法评估命中率」",
+        "en": "The site said per-mutant data were absent and no hit rate could be assessed"
+      },
+      "now": {
+        "zh": "期刊全文给出 10 个突变体中 8 个显著提升活性、最佳约 8 倍，3 个同时改善热稳定性与活性",
+        "en": "The journal full text reports 8 of 10 mutants significantly improved, the best about 8-fold, and 3 improving thermostability and activity together"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "wetlab_validation",
+      "was": {
+        "zh": "约 31 个抗体突变体被当作另一批实验",
+        "en": "About 31 antibody mutants were treated as another experiment"
+      },
+      "now": {
+        "zh": "改为对已发表数据的回顾分析，不是新实验，不并入湿实验规模",
+        "en": "Recorded as a retrospective analysis of published data, not a new experiment, and not added to wet-lab scale"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update.date",
+      "was": {
+        "zh": "2026-09-30",
+        "en": "2026-09-30"
+      },
+      "now": {
+        "zh": "2026-09-29（仓库最后一次提交的日期）",
+        "en": "2026-09-29, the date of the final repository commit"
+      },
+      "source_url": "https://github.com/ai4protein/VenusREM",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.code_license",
+      "was": {
+        "zh": "权重记为公开，代码与权重许可留空",
+        "en": "Weights were marked open and both licence fields were empty"
+      },
+      "now": {
+        "zh": "代码许可为 CC BY-NC-ND 4.0；无自有权重，依赖 ProSST-2048 底座，权重记为不明",
+        "en": "Code is under CC BY-NC-ND 4.0; there are no own weights, it relies on the ProSST-2048 base model, and weights are marked unclear"
+      },
+      "source_url": "https://github.com/ai4protein/VenusREM/blob/main/LICENSE",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update",
+    "release_milestones.code_release",
+    "background.products_partnerships",
+    "open_status.weights_license",
+    "open_status.code_license"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/venusrem/"
   },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/",
-   "title": {
-    "zh": "期刊全文（湿实验数字出处）",
-    "en": "Journal full text, source of the wet-lab figures"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2410.21127",
-   "title": {
-    "zh": "VenusREM 预印本 v1",
-    "en": "VenusREM preprint v1"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ai4protein/VenusREM",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "title": {
-    "zh": "ProteinGym 官方汇总表",
-    "en": "ProteinGym official summary table"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/OneScience-Group/VenusREM",
-   "title": {
-    "zh": "公开模型库条目",
-    "en": "Public model-hub entry"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "wetlab_validation",
-   "was": {
-    "zh": "站上写「未给逐突变数据、无法评估命中率」",
-    "en": "The site said per-mutant data were absent and no hit rate could be assessed"
-   },
-   "now": {
-    "zh": "期刊全文给出 10 个突变体中 8 个显著提升活性、最佳约 8 倍，3 个同时改善热稳定性与活性",
-    "en": "The journal full text reports 8 of 10 mutants significantly improved, the best about 8-fold, and 3 improving thermostability and activity together"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "wetlab_validation",
-   "was": {
-    "zh": "约 31 个抗体突变体被当作另一批实验",
-    "en": "About 31 antibody mutants were treated as another experiment"
-   },
-   "now": {
-    "zh": "改为对已发表数据的回顾分析，不是新实验，不并入湿实验规模",
-    "en": "Recorded as a retrospective analysis of published data, not a new experiment, and not added to wet-lab scale"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261477/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update.date",
-   "was": {
-    "zh": "2026-09-30",
-    "en": "2026-09-30"
-   },
-   "now": {
-    "zh": "2026-09-29（仓库最后一次提交的日期）",
-    "en": "2026-09-29, the date of the final repository commit"
-   },
-   "source_url": "https://github.com/ai4protein/VenusREM",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "open_status.code_license",
-   "was": {
-    "zh": "权重记为公开，代码与权重许可留空",
-    "en": "Weights were marked open and both licence fields were empty"
-   },
-   "now": {
-    "zh": "代码许可为 CC BY-NC-ND 4.0；无自有权重，依赖 ProSST-2048 底座，权重记为不明",
-    "en": "Code is under CC BY-NC-ND 4.0; there are no own weights, it relies on the ProSST-2048 base model, and weights are marked unclear"
-   },
-   "source_url": "https://github.com/ai4protein/VenusREM/blob/main/LICENSE",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "latest_update",
-  "release_milestones.code_release",
-  "background.products_partnerships",
-  "open_status.weights_license",
-  "open_status.code_license"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-venusrem/",
-  "en": "/bio/benchmark/models/venusrem/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

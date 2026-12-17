@@ -1,463 +1,456 @@
 {
- "id": "model-uma-esen",
- "kind": "model",
- "short_slug": "uma-esen",
- "names": {
-  "display": {
-   "zh": "UMA / eSEN (OMol25 models)",
-   "en": "UMA / eSEN (OMol25 models)"
+  "id": "model-uma-esen",
+  "kind": "model",
+  "short_slug": "uma-esen",
+  "names": {
+    "display": {
+      "zh": "UMA / eSEN (OMol25 models)",
+      "en": "UMA / eSEN (OMol25 models)"
+    },
+    "full": {
+      "zh": "UMA：通用原子模型（Universal Model for Atoms）",
+      "en": "UMA: a family of Universal Models for Atoms"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "UMA",
+      "UMA-S",
+      "UMA-M",
+      "UMA-S-1.1",
+      "UMA-M-1.1",
+      "UMA-S-1.2",
+      "UMA-S-1.2.1",
+      "Universal Model for Atoms",
+      "eSEN OMol25"
+    ],
+    "ambiguous_aliases": [
+      "OMol25",
+      "eSEN",
+      "FAIR Chemistry"
+    ]
   },
-  "full": {
-   "zh": "UMA：通用原子模型（Universal Model for Atoms）",
-   "en": "UMA: a family of Universal Models for Atoms"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "UMA",
-   "UMA-S",
-   "UMA-M",
-   "UMA-S-1.1",
-   "UMA-M-1.1",
-   "UMA-S-1.2",
-   "UMA-S-1.2.1",
-   "Universal Model for Atoms",
-   "eSEN OMol25"
-  ],
-  "ambiguous_aliases": [
-   "OMol25",
-   "eSEN",
-   "FAIR Chemistry"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "eSEN (architecture)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-02-17",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv 预印本 v1",
-      "en": "arXiv preprint v1"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2502.12147",
-     "verification": "partial",
-     "note": {
-      "zh": "日期取自 arXiv 版本 API，页面未重读",
-      "en": "Date from the arXiv version API; the page was not re-read"
-     }
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "eSEN (architecture)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-02-17",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 预印本 v1",
+            "en": "arXiv preprint v1"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2502.12147",
+          "verification": "partial",
+          "note": {
+            "zh": "日期取自 arXiv 版本 API，页面未重读",
+            "en": "Date from the arXiv version API; the page was not re-read"
+          }
+        }
+      },
+      {
+        "name": "OMol25-trained eSEN baselines",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-05-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "OMol25 论文 arXiv v1",
+            "en": "OMol25 paper arXiv v1"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2505.08762",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "UMA (universal models, UMA-S and UMA-M)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-05-14",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "Meta 官方发布稿",
+            "en": "Meta official announcement"
+          },
+          "event_kind": "official-announcement",
+          "timestamp_utc": null,
+          "source_url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "含 UMA 通用模型与仅用 OMol25 训练的 eSEN 基线；数据集 OMol25 本身不是模型",
+      "en": "Covers the UMA universal models and the eSEN baselines trained on OMol25 only; the OMol25 dataset itself is not a model"
     }
-   },
-   {
-    "name": "OMol25-trained eSEN baselines",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-05-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "OMol25 论文 arXiv v1",
-      "en": "OMol25 paper arXiv v1"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2505.08762",
-     "verification": "verified",
-     "note": null
-    }
-   },
-   {
-    "name": "UMA (universal models, UMA-S and UMA-M)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-05-14",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "Meta 官方发布稿",
-      "en": "Meta official announcement"
-     },
-     "event_kind": "official-announcement",
-     "timestamp_utc": null,
-     "source_url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/",
-     "verification": "verified",
-     "note": null
-    }
-   }
+  },
+  "family_null_reason": null,
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "structure"
   ],
-  "boundary": {
-   "zh": "含 UMA 通用模型与仅用 OMol25 训练的 eSEN 基线；数据集 OMol25 本身不是模型",
-   "en": "Covers the UMA universal models and the eSEN baselines trained on OMol25 only; the OMol25 dataset itself is not a model"
-  }
- },
- "family_null_reason": null,
- "domain": "small-molecule",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "在分子、材料与催化剂多套 DFT 数据上联合训练、一个模型覆盖多任务的通用原子间势",
-  "en": "Universal interatomic potential trained jointly on DFT datasets for molecules, materials and catalysts, covering many tasks in one model"
- },
- "org": {
-  "names": [
-   "Meta FAIR Chemistry",
-   "Carnegie Mellon University"
+  "one_liner": {
+    "zh": "在分子、材料与催化剂多套 DFT 数据上联合训练、一个模型覆盖多任务的通用原子间势",
+    "en": "Universal interatomic potential trained jointly on DFT datasets for molecules, materials and catalysts, covering many tasks in one model"
+  },
+  "org": {
+    "names": [
+      "Meta FAIR Chemistry",
+      "Carnegie Mellon University"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "UMA 论文由 Meta FAIR Chemistry 与卡内基梅隆大学发表；其训练数据之一 OMol25 由 Meta 牵头，与劳伦斯伯克利、洛斯阿拉莫斯两个国家实验室、多所高校及 Genentech（基因泰克）合作完成",
+    "en": "The UMA paper comes from Meta FAIR Chemistry with Carnegie Mellon University; one of its training datasets, OMol25, was led by Meta with Lawrence Berkeley and Los Alamos National Laboratories, several universities and Genentech"
+  },
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "UMA 论文由 Meta FAIR Chemistry 与卡内基梅隆大学发表；其训练数据之一 OMol25 由 Meta 牵头，与劳伦斯伯克利、洛斯阿拉莫斯两个国家实验室、多所高校及 Genentech（基因泰克）合作完成",
-  "en": "The UMA paper comes from Meta FAIR Chemistry with Carnegie Mellon University; one of its training datasets, OMol25, was led by Meta with Lawrence Berkeley and Los Alamos National Laboratories, several universities and Genentech"
- },
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "通用机器学习原子间势",
-  "en": "Universal ML interatomic potential"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "FAIR Chemistry License v1 (custom; acceptable-use policy and geographic exclusions; gated download)",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 MIT；权重在 Hugging Face 门控下载，自定义许可允许商用但含使用政策与地区限制",
-   "en": "Code is MIT; weights are gated on Hugging Face under a custom licence that allows commercial use but adds a use policy and geographic exclusions"
-  }
- },
- "first_release": {
-  "date": "2025-05-14",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "Meta 官方发布稿：UMA 与 OMol25",
-   "en": "Meta announcement of UMA and OMol25"
+  "model_class": {
+    "zh": "通用机器学习原子间势",
+    "en": "Universal ML interatomic potential"
   },
-  "event_kind": "official-announcement",
-  "timestamp_utc": null,
-  "source_url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/",
-  "verification": "verified",
-  "note": {
-   "zh": "OMol25 预印本 2025-05-13 更早，但其是数据集论文",
-   "en": "The OMol25 preprint of 2025-05-13 is earlier but is the dataset paper"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-05-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "OMol25 论文 arXiv v1（含 UMA 与 eSEN 基线）",
-    "en": "OMol25 paper arXiv v1 (with UMA and eSEN baselines)"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2505.08762",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "FAIR Chemistry License v1 (custom; acceptable-use policy and geographic exclusions; gated download)",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 MIT；权重在 Hugging Face 门控下载，自定义许可允许商用但含使用政策与地区限制",
+      "en": "Code is MIT; weights are gated on Hugging Face under a custom licence that allows commercial use but adds a use policy and geographic exclusions"
+    }
   },
-  "paper_v1": {
-   "date": "2025-06-30",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "UMA 论文 arXiv v1",
-    "en": "UMA paper arXiv v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2506.23971",
-   "verification": "verified",
-   "note": null
+  "first_release": {
+    "date": "2025-05-14",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "Meta 官方发布稿：UMA 与 OMol25",
+      "en": "Meta announcement of UMA and OMol25"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/",
+    "verification": "verified",
+    "note": {
+      "zh": "OMol25 预印本 2025-05-13 更早，但其是数据集论文",
+      "en": "The OMol25 preprint of 2025-05-13 is earlier but is the dataset paper"
+    }
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2025-05-14",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Meta 官方发布稿",
-    "en": "Meta official announcement"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-10",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "UMA-S-1.2.1 两个微调检查点",
-   "en": "Two fine-tuned UMA-S-1.2.1 checkpoints"
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-05-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "OMol25 论文 arXiv v1（含 UMA 与 eSEN 基线）",
+        "en": "OMol25 paper arXiv v1 (with UMA and eSEN baselines)"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2505.08762",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-06-30",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "UMA 论文 arXiv v1",
+        "en": "UMA paper arXiv v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2506.23971",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2025-05-14",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Meta 官方发布稿",
+        "en": "Meta official announcement"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/",
+      "verification": "verified",
+      "note": null
+    }
   },
-  "event_kind": "new-weights",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/facebookresearch/fairchem",
-  "verification": "verified",
-  "description": {
-   "zh": "仓库说明记于 2026-10：分子用与材料用两个微调模型，并推出 UMA Nitro 推理模式；UMA-1.2 在 2026-03；论文 v2 为 2026-03-04",
-   "en": "The repository news dates it 2026-10: two fine-tuned checkpoints for molecules and materials plus the UMA Nitro inference mode; UMA-1.2 came in 2026-03 and the paper's v2 is 2026-03-04"
+  "latest_update": {
+    "date": "2026-10",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+      "zh": "UMA-S-1.2.1 两个微调检查点",
+      "en": "Two fine-tuned UMA-S-1.2.1 checkpoints"
+    },
+    "event_kind": "new-weights",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/facebookresearch/fairchem",
+    "verification": "verified",
+    "description": {
+      "zh": "仓库说明记于 2026-10：分子用与材料用两个微调模型，并推出 UMA Nitro 推理模式；UMA-1.2 在 2026-03；论文 v2 为 2026-03-04",
+      "en": "The repository news dates it 2026-10: two fine-tuned checkpoints for molecules and materials plus the UMA Nitro inference mode; UMA-1.2 came in 2026-03 and the paper's v2 is 2026-03-04"
+    },
+    "note": {
+      "zh": "仓库说明只给月份",
+      "en": "The repository news gives only the month"
+    }
   },
-  "note": {
-   "zh": "仓库说明只给月份",
-   "en": "The repository news gives only the month"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有 UMA-1.2、新检查点与论文 v2",
-  "en": "UMA-1.2, new checkpoints and a paper v2 all fall within 12 months"
- },
- "what_it_does": {
-  "zh": "UMA 以 eSEN 为骨干，用线性专家混合，在 OMol25、OMat24、OC20、ODAC23、OMC25 等开放 DFT 数据上联合训练，一个模型按任务名切换用于分子、材料与催化剂；另发布仅用 OMol25 训练的 eSEN 基线。",
-  "en": "UMA is built on eSEN with a mixture of linear experts and trained jointly on open DFT datasets (OMol25, OMat24, OC20, ODAC23, OMC25), with one model switched by task name for molecules, materials and catalysts; eSEN baselines trained on OMol25 alone are also released."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "五套开放 DFT 数据：OMol25、OMat24、OC20、ODAC23、OMC25",
-    "en": "Five open DFT datasets: OMol25, OMat24, OC20, ODAC23 and OMC25"
-   },
-   "source_url": "https://huggingface.co/facebook/UMA"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有 UMA-1.2、新检查点与论文 v2",
+    "en": "UMA-1.2, new checkpoints and a paper v2 all fall within 12 months"
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "模型卡称全部为 FAIR Chemistry 发布的开放数据",
-    "en": "The model card says all are open datasets released by FAIR Chemistry"
-   },
-   "source_url": "https://huggingface.co/facebook/UMA"
+  "what_it_does": {
+    "zh": "UMA 以 eSEN 为骨干，用线性专家混合，在 OMol25、OMat24、OC20、ODAC23、OMC25 等开放 DFT 数据上联合训练，一个模型按任务名切换用于分子、材料与催化剂；另发布仅用 OMol25 训练的 eSEN 基线。",
+    "en": "UMA is built on eSEN with a mixture of linear experts and trained jointly on open DFT datasets (OMol25, OMat24, OC20, ODAC23, OMC25), with one model switched by task name for molecules, materials and catalysts; eSEN baselines trained on OMol25 alone are also released."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "标签全为 DFT 计算，不是实验",
-    "en": "Labels are all DFT calculations, not experiments"
-   },
-   "source_url": "https://arxiv.org/html/2505.08762v2"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "五套开放 DFT 数据：OMol25、OMat24、OC20、ODAC23、OMC25",
+        "en": "Five open DFT datasets: OMol25, OMat24, OC20, ODAC23 and OMC25"
+      },
+      "source_url": "https://huggingface.co/facebook/UMA"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "模型卡称全部为 FAIR Chemistry 发布的开放数据",
+        "en": "The model card says all are open datasets released by FAIR Chemistry"
+      },
+      "source_url": "https://huggingface.co/facebook/UMA"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "标签全为 DFT 计算，不是实验",
+        "en": "Labels are all DFT calculations, not experiments"
+      },
+      "source_url": "https://arxiv.org/html/2505.08762v2"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-54-omol25",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "OMol25 S2EF and evaluations; baselines in the OMol25 paper and the official fairchem OMol benchmark (54a)",
-   "source_url": "https://arxiv.org/html/2505.08762v2",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "UMA-S-1.1、UMA-M-1.1、UMA-S-1.2 与 eSEN 基线都在 OMol25 论文中；榜单与论文均由开发方团队运行",
-    "en": "UMA-S-1.1, UMA-M-1.1, UMA-S-1.2 and the eSEN baselines appear in the OMol25 paper; both the board and the paper come from the developers' team"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "UMA 论文的多任务评测",
-    "en": "The UMA paper's multi-task evaluation"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "论文称一个模型不微调即可持平或优于专用模型；任务清单与数值此处不转引",
-    "en": "The paper says one model without fine-tuning matches or beats specialist models; the task list and values are not quoted here"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：单一 UMA 模型无需微调，在一系列任务上与专用模型相当或更好；UMA-1.2 据称约快 50%，在 OMol25 测试集上约更准 40%。",
-  "en": "Developers report: a single UMA model without fine-tuning matches or beats specialist models across tasks; UMA-1.2 is said to be about 50% faster and about 40% more accurate on the OMol25 test set."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "官方基准由开发方团队运行；未在已读材料中检出第三方独立评测",
-  "en": "The official benchmark is run by the developers' team; no third-party evaluation was found in the materials read"
- },
- "background": {
-  "org_profile": {
-   "zh": "Meta 的 FAIR Chemistry 团队牵头；OMol25 合作者含劳伦斯伯克利国家实验室、普林斯顿大学、斯坦福大学、剑桥大学、卡内基梅隆大学、纽约大学、洛斯阿拉莫斯国家实验室及基因泰克等。",
-   "en": "Led by Meta's FAIR Chemistry team; OMol25 collaborators include Lawrence Berkeley National Laboratory, Princeton, Stanford, Cambridge, Carnegie Mellon, New York University, Los Alamos National Laboratory and Genentech."
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-54-omol25",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "OMol25 S2EF and evaluations; baselines in the OMol25 paper and the official fairchem OMol benchmark (54a)",
+      "source_url": "https://arxiv.org/html/2505.08762v2",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "UMA-S-1.1、UMA-M-1.1、UMA-S-1.2 与 eSEN 基线都在 OMol25 论文中；榜单与论文均由开发方团队运行",
+        "en": "UMA-S-1.1, UMA-M-1.1, UMA-S-1.2 and the eSEN baselines appear in the OMol25 paper; both the board and the paper come from the developers' team"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "UMA 论文的多任务评测",
+        "en": "The UMA paper's multi-task evaluation"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "论文称一个模型不微调即可持平或优于专用模型；任务清单与数值此处不转引",
+        "en": "The paper says one model without fine-tuning matches or beats specialist models; the task list and values are not quoted here"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：单一 UMA 模型无需微调，在一系列任务上与专用模型相当或更好；UMA-1.2 据称约快 50%，在 OMol25 测试集上约更准 40%。",
+    "en": "Developers report: a single UMA model without fine-tuning matches or beats specialist models across tasks; UMA-1.2 is said to be about 50% faster and about 40% more accurate on the OMol25 test set."
   },
-  "funding": {
-   "zh": "OMol25 论文致谢美国能源部、西蒙斯基金会、国立卫生研究院等，算力含 Meta 私有云、纽约大学高性能计算与法国 Jean Zay。",
-   "en": "The OMol25 paper acknowledges the US Department of Energy, the Simons Foundation and the NIH among others, with compute from Meta's private cloud, NYU HPC and France's Jean Zay."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "官方基准由开发方团队运行；未在已读材料中检出第三方独立评测",
+    "en": "The official benchmark is run by the developers' team; no third-party evaluation was found in the materials read"
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "数据集 OMol25（CC BY 4.0）与模型经 Hugging Face 门控下载；fairchem 库提供 ASE 计算器与 LAMMPS 接口，并有在线演示。",
-   "en": "The OMol25 dataset (CC BY 4.0) and models are gated downloads on Hugging Face; the fairchem library provides an ASE calculator and LAMMPS interfaces, and an online demo exists."
+  "background": {
+    "org_profile": {
+      "zh": "Meta 的 FAIR Chemistry 团队牵头；OMol25 合作者含劳伦斯伯克利国家实验室、普林斯顿大学、斯坦福大学、剑桥大学、卡内基梅隆大学、纽约大学、洛斯阿拉莫斯国家实验室及基因泰克等。",
+      "en": "Led by Meta's FAIR Chemistry team; OMol25 collaborators include Lawrence Berkeley National Laboratory, Princeton, Stanford, Cambridge, Carnegie Mellon, New York University, Los Alamos National Laboratory and Genentech."
+    },
+    "funding": {
+      "zh": "OMol25 论文致谢美国能源部、西蒙斯基金会、国立卫生研究院等，算力含 Meta 私有云、纽约大学高性能计算与法国 Jean Zay。",
+      "en": "The OMol25 paper acknowledges the US Department of Energy, the Simons Foundation and the NIH among others, with compute from Meta's private cloud, NYU HPC and France's Jean Zay."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "数据集 OMol25（CC BY 4.0）与模型经 Hugging Face 门控下载；fairchem 库提供 ASE 计算器与 LAMMPS 接口，并有在线演示。",
+      "en": "The OMol25 dataset (CC BY 4.0) and models are gated downloads on Hugging Face; the fairchem library provides an ASE calculator and LAMMPS interfaces, and an online demo exists."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-mace"
+    ]
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-mace"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "OMol25 榜单上的 UMA 是开发方自己的基线，榜单组织方与模型开发方是同一个团队。",
-   "en": "The UMA entries on the OMol25 board are the developers' own baselines, as the board organizer and the model developer are the same team."
+  "reading_notes": [
+    {
+      "zh": "OMol25 榜单上的 UMA 是开发方自己的基线，榜单组织方与模型开发方是同一个团队。",
+      "en": "The UMA entries on the OMol25 board are the developers' own baselines, as the board organizer and the model developer are the same team."
+    },
+    {
+      "zh": "fairchem 官方文件说明不同模型的能量基线不同，能量指标不可直接横比。",
+      "en": "fairchem's official notes say energy baselines differ across models, so energy metrics cannot be compared directly."
+    },
+    {
+      "zh": "UMA 与仅用 OMol25 训练的 eSEN 基线训练数据不同，记录里放在同一条目但应分开读。",
+      "en": "UMA and the OMol25-only eSEN baselines differ in training data, so they share an entry but should be read separately."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "本条属材料与分子原子间势，站内领域归类（小分子，次要结构）是近似的。",
+      "en": "This entry covers materials and molecular interatomic potentials, so the site's domain assignment (small molecule, secondary structure) is approximate."
+    },
+    {
+      "zh": "最近更新只核到月份（2026-10），检查点具体上线日未取到。",
+      "en": "The latest update is verified only to the month (2026-10) and the checkpoints' exact release day was not retrieved."
+    },
+    {
+      "zh": "权重需在 Hugging Face 同意许可并提供身份信息才能下载，且部分地区不可用。",
+      "en": "Downloading weights requires accepting the licence and sharing identity details on Hugging Face, and some regions are excluded."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/",
+      "title": {
+        "zh": "Meta 官方发布稿（UMA 与 OMol25）",
+        "en": "Meta announcement (UMA and OMol25)"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.23971",
+      "title": {
+        "zh": "UMA 论文（arXiv）",
+        "en": "UMA paper (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2505.08762v2",
+      "title": {
+        "zh": "OMol25 论文（arXiv HTML v2）",
+        "en": "OMol25 paper (arXiv HTML v2)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/facebook/UMA",
+      "title": {
+        "zh": "UMA 模型卡（Hugging Face）",
+        "en": "UMA model card (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/facebook/OMol25",
+      "title": {
+        "zh": "OMol25 数据集与 eSEN 检查点（Hugging Face）",
+        "en": "OMol25 dataset and eSEN checkpoints (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/fairchem",
+      "title": {
+        "zh": "fairchem 仓库（MIT）",
+        "en": "fairchem repository (MIT)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md",
+      "title": {
+        "zh": "fairchem 官方 OMol 基准说明",
+        "en": "fairchem official OMol benchmark README"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2506.23971",
+      "title": {
+        "zh": "UMA 论文全文（作者单位）",
+        "en": "UMA paper full text (author affiliations)"
+      },
+      "kind": "preprint",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "org.names",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "开发方单位改正：UMA 论文作者只来自 Meta 与卡内基梅隆大学；两个国家实验室（劳伦斯伯克利、洛斯阿拉莫斯）只参与 OMol25 数据集",
+        "en": "Developer affiliations corrected: the UMA paper's authors are from Meta and Carnegie Mellon University only; the two national laboratories, Lawrence Berkeley and Los Alamos, took part only in the OMol25 dataset"
+      },
+      "source_url": "https://arxiv.org/html/2506.23971",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update.date (month only)",
+    "release_milestones.code_release",
+    "family.members[0].first_release"
+  ],
+  "as_of": "2026-12-08",
+  "site_urls": {
+    "en": "/bio/benchmark/models/uma-esen/"
   },
-  {
-   "zh": "fairchem 官方文件说明不同模型的能量基线不同，能量指标不可直接横比。",
-   "en": "fairchem's official notes say energy baselines differ across models, so energy metrics cannot be compared directly."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "UMA 与仅用 OMol25 训练的 eSEN 基线训练数据不同，记录里放在同一条目但应分开读。",
-   "en": "UMA and the OMol25-only eSEN baselines differ in training data, so they share an entry but should be read separately."
-  }
- ],
- "caveats": [
-  {
-   "zh": "本条属材料与分子原子间势，站内领域归类（小分子，次要结构）是近似的。",
-   "en": "This entry covers materials and molecular interatomic potentials, so the site's domain assignment (small molecule, secondary structure) is approximate."
-  },
-  {
-   "zh": "最近更新只核到月份（2026-10），检查点具体上线日未取到。",
-   "en": "The latest update is verified only to the month (2026-10) and the checkpoints' exact release day was not retrieved."
-  },
-  {
-   "zh": "权重需在 Hugging Face 同意许可并提供身份信息才能下载，且部分地区不可用。",
-   "en": "Downloading weights requires accepting the licence and sharing identity details on Hugging Face, and some regions are excluded."
-  }
- ],
- "sources": [
-  {
-   "url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/",
-   "title": {
-    "zh": "Meta 官方发布稿（UMA 与 OMol25）",
-    "en": "Meta announcement (UMA and OMol25)"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2506.23971",
-   "title": {
-    "zh": "UMA 论文（arXiv）",
-    "en": "UMA paper (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2505.08762v2",
-   "title": {
-    "zh": "OMol25 论文（arXiv HTML v2）",
-    "en": "OMol25 paper (arXiv HTML v2)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/facebook/UMA",
-   "title": {
-    "zh": "UMA 模型卡（Hugging Face）",
-    "en": "UMA model card (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/facebook/OMol25",
-   "title": {
-    "zh": "OMol25 数据集与 eSEN 检查点（Hugging Face）",
-    "en": "OMol25 dataset and eSEN checkpoints (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://github.com/facebookresearch/fairchem",
-   "title": {
-    "zh": "fairchem 仓库（MIT）",
-    "en": "fairchem repository (MIT)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md",
-   "title": {
-    "zh": "fairchem 官方 OMol 基准说明",
-    "en": "fairchem official OMol benchmark README"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2506.23971",
-   "title": {
-    "zh": "UMA 论文全文（作者单位）",
-    "en": "UMA paper full text (author affiliations)"
-   },
-   "kind": "preprint",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "org.names",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "开发方单位改正：UMA 论文作者只来自 Meta 与卡内基梅隆大学；两个国家实验室（劳伦斯伯克利、洛斯阿拉莫斯）只参与 OMol25 数据集",
-    "en": "Developer affiliations corrected: the UMA paper's authors are from Meta and Carnegie Mellon University only; the two national laboratories, Lawrence Berkeley and Los Alamos, took part only in the OMol25 dataset"
-   },
-   "source_url": "https://arxiv.org/html/2506.23971",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "latest_update.date (month only)",
-  "release_milestones.code_release",
-  "family.members[0].first_release"
- ],
- "as_of": "2026-12-08",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-uma-esen/",
-  "en": "/bio/benchmark/models/uma-esen/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

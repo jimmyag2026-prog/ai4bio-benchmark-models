@@ -1,446 +1,439 @@
 {
- "id": "model-colabfold",
- "kind": "model",
- "short_slug": "colabfold",
- "names": {
-  "display": {
-   "zh": "ColabFold",
-   "en": "ColabFold"
+  "id": "model-colabfold",
+  "kind": "model",
+  "short_slug": "colabfold",
+  "names": {
+    "display": {
+      "zh": "ColabFold",
+      "en": "ColabFold"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文标题与仓库只用 ColabFold 一名，未给展开",
+      "en": "The paper title and repository use only the name ColabFold, with no expansion"
+    },
+    "aliases": [
+      "ColabFold",
+      "colabfold_batch",
+      "colabfold_baseline"
+    ],
+    "ambiguous_aliases": [
+      "LocalColabFold",
+      "AlphaFold-Colab"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文标题与仓库只用 ColabFold 一名，未给展开",
-   "en": "The paper title and repository use only the name ColabFold, with no expansion"
+  "family": null,
+  "family_null_reason": {
+    "zh": "1.x 各版本是同一软件的版本线；LocalColabFold 是另一仓库的安装封装",
+    "en": "The 1.x versions are one software line; LocalColabFold is a separate repository that packages local installation"
   },
-  "aliases": [
-   "ColabFold",
-   "colabfold_batch",
-   "colabfold_baseline"
+  "domain": "structure",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": [
-   "LocalColabFold",
-   "AlphaFold-Colab"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "1.x 各版本是同一软件的版本线；LocalColabFold 是另一仓库的安装封装",
-  "en": "The 1.x versions are one software line; LocalColabFold is a separate repository that packages local installation"
- },
- "domain": "structure",
- "domains_secondary": [
-  "protein"
- ],
- "one_liner": {
-  "zh": "把 MMseqs2 快速比对接到 AlphaFold2 的蛋白结构预测流程",
-  "en": "Protein structure prediction pipeline that joins fast MMseqs2 search to AlphaFold2"
- },
- "org": {
-  "names": [
-   "Max Planck Institute for Multidisciplinary Sciences (Quantitative and Computational Biology)",
-   "Seoul National University (School of Biological Sciences; Artificial Intelligence Institute; Institute of Molecular Biology and Genetics)",
-   "The University of Tokyo (Department of Biotechnology; Collaborative Research Institute for Innovative Microbiology)",
-   "Michigan State University (Department of Biochemistry and Molecular Biology)",
-   "Harvard University (FAS Division of Science; JHDSF Program)"
+  "one_liner": {
+    "zh": "把 MMseqs2 快速比对接到 AlphaFold2 的蛋白结构预测流程",
+    "en": "Protein structure prediction pipeline that joins fast MMseqs2 search to AlphaFold2"
+  },
+  "org": {
+    "names": [
+      "Max Planck Institute for Multidisciplinary Sciences (Quantitative and Computational Biology)",
+      "Seoul National University (School of Biological Sciences; Artificial Intelligence Institute; Institute of Molecular Biology and Genetics)",
+      "The University of Tokyo (Department of Biotechnology; Collaborative Research Institute for Innovative Microbiology)",
+      "Michigan State University (Department of Biochemistry and Molecular Biology)",
+      "Harvard University (FAS Division of Science; JHDSF Program)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "DE",
+    "KR",
+    "JP",
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "DE",
-  "KR",
-  "JP",
-  "US"
- ],
- "model_class": {
-  "zh": "MMseqs2 搜索加 AlphaFold2 的预测流程",
-  "en": "MMseqs2 search plus AlphaFold2 pipeline"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": "No own weights: AlphaFold parameters are fetched at run time (CC BY 4.0 per the AlphaFold README); ColabFold databases are CC-BY-SA 4.0 (paper)",
-  "code_license": "MIT (GitHub LICENSE and paper); server components GPLv3 (paper, mmseqs2-app); PyPI notes separate licences for trained weights",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 MIT；自身无权重，运行时取 AlphaFold2 参数；数据库 CC-BY-SA 4.0",
-   "en": "Code is MIT; it has no weights of its own and fetches AlphaFold2 parameters at run time; databases are CC-BY-SA 4.0"
-  }
- },
- "first_release": {
-  "date": "2021-07-22",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 首个发布 v1.0-alpha",
-   "en": "First GitHub release v1.0-alpha"
+  "model_class": {
+    "zh": "MMseqs2 搜索加 AlphaFold2 的预测流程",
+    "en": "MMseqs2 search plus AlphaFold2 pipeline"
   },
-  "event_kind": "code-release",
-  "timestamp_utc": "2021-07-22T19:34:43Z",
-  "source_url": "https://github.com/sokrypton/ColabFold/releases/tag/v1.0-alpha",
-  "verification": "verified",
-  "note": {
-   "zh": "仓库 2021-07-19 创建，不作依据",
-   "en": "The repository was created on 2021-07-19, which is not used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2021-08-15",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2021.08.15.456425",
-   "verification": "verified",
-   "note": {
-    "zh": "bioRxiv 接口给出 v1 2021-08-15、v2 2021-10-29、v3 2022-02-08",
-    "en": "The bioRxiv API gives v1 2021-08-15, v2 2021-10-29, v3 2022-02-08"
-   }
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": "No own weights: AlphaFold parameters are fetched at run time (CC BY 4.0 per the AlphaFold README); ColabFold databases are CC-BY-SA 4.0 (paper)",
+    "code_license": "MIT (GitHub LICENSE and paper); server components GPLv3 (paper, mmseqs2-app); PyPI notes separate licences for trained weights",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 MIT；自身无权重，运行时取 AlphaFold2 参数；数据库 CC-BY-SA 4.0",
+      "en": "Code is MIT; it has no weights of its own and fetches AlphaFold2 parameters at run time; databases are CC-BY-SA 4.0"
+    }
   },
-  "journal_online": {
-   "date": "2022-05-30",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Methods 在线发表",
-    "en": "Nature Methods online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41592-022-01488-1",
-   "verification": "verified",
-   "note": {
-    "zh": "Crossref 与 Europe PMC 一致",
-    "en": "Crossref and Europe PMC agree"
-   }
+  "first_release": {
+    "date": "2021-07-22",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 首个发布 v1.0-alpha",
+      "en": "First GitHub release v1.0-alpha"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": "2021-07-22T19:34:43Z",
+    "source_url": "https://github.com/sokrypton/ColabFold/releases/tag/v1.0-alpha",
+    "verification": "verified",
+    "note": {
+      "zh": "仓库 2021-07-19 创建，不作依据",
+      "en": "The repository was created on 2021-07-19, which is not used"
+    }
   },
-  "code_release": {
-   "date": "2021-07-22",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 首个发布 v1.0-alpha",
-    "en": "First GitHub release v1.0-alpha"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2021-07-22T19:34:43Z",
-   "source_url": "https://github.com/sokrypton/ColabFold/releases/tag/v1.0-alpha",
-   "verification": "verified",
-   "note": {
-    "zh": "仓库 2021-07-19 创建，不作依据",
-    "en": "The repository was created on 2021-07-19, which is not used"
-   }
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2021-08-15",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2021.08.15.456425",
+      "verification": "verified",
+      "note": {
+        "zh": "bioRxiv 接口给出 v1 2021-08-15、v2 2021-10-29、v3 2022-02-08",
+        "en": "The bioRxiv API gives v1 2021-08-15, v2 2021-10-29, v3 2022-02-08"
+      }
+    },
+    "journal_online": {
+      "date": "2022-05-30",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Methods 在线发表",
+        "en": "Nature Methods online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41592-022-01488-1",
+      "verification": "verified",
+      "note": {
+        "zh": "Crossref 与 Europe PMC 一致",
+        "en": "Crossref and Europe PMC agree"
+      }
+    },
+    "code_release": {
+      "date": "2021-07-22",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 首个发布 v1.0-alpha",
+        "en": "First GitHub release v1.0-alpha"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2021-07-22T19:34:43Z",
+      "source_url": "https://github.com/sokrypton/ColabFold/releases/tag/v1.0-alpha",
+      "verification": "verified",
+      "note": {
+        "zh": "仓库 2021-07-19 创建，不作依据",
+        "en": "The repository was created on 2021-07-19, which is not used"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-09-14",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 v1.6.3",
-   "en": "GitHub release v1.6.3"
+  "latest_update": {
+    "date": "2026-09-14",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 发布 v1.6.3",
+      "en": "GitHub release v1.6.3"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": "2026-09-14T07:02:37Z",
+    "source_url": "https://github.com/sokrypton/ColabFold/releases/tag/v1.6.3",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "v1.6.3 发布（PyPI 同月）；此后 2026-10 至 12 的提交为笔记本与输入解析修补，不计新版本",
+      "en": "v1.6.3 released (PyPI the same month); commits from 2026-10 to 12 are notebook and input-parsing patches and do not count as a version"
+    }
   },
-  "event_kind": "new-version",
-  "timestamp_utc": "2026-09-14T07:02:37Z",
-  "source_url": "https://github.com/sokrypton/ColabFold/releases/tag/v1.6.3",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "v1.6.3 发布（PyPI 同月）；此后 2026-10 至 12 的提交为笔记本与输入解析修补，不计新版本",
-   "en": "v1.6.3 released (PyPI the same month); commits from 2026-10 to 12 are notebook and input-parsing patches and do not count as a version"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "v1.6.3 于 2026-09-14 发布；仓库 2026-12-09 仍有提交",
-  "en": "v1.6.3 released 2026-09-14; commits continued on 2026-12-09"
- },
- "what_it_does": {
-  "zh": "把 MMseqs2 的快速同源搜索（公共服务器或本地数据库）与 AlphaFold2、AlphaFold-Multimer 等模型组合：生成多序列比对与模板，调用模型，输出结构与置信度。提供 Colab 笔记本和 colabfold_batch 命令行；近期笔记本也接入其他结构模型。",
-  "en": "It joins MMseqs2's fast homology search (public server or local databases) to models such as AlphaFold2 and AlphaFold-Multimer: it builds alignments and templates, runs the model and outputs structures with confidence measures. It ships Colab notebooks and a colabfold_batch command line, and recent notebooks also wrap other structure models."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "自身不训练结构模型；比对库用 UniRef30、BFD、MGnify 等公开库；所调模型参数由 DeepMind 训练",
-    "en": "It trains no structure model; its alignment databases come from public sources such as UniRef30, BFD and MGnify; the models it calls were trained by DeepMind"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/"
+  "status": "active",
+  "status_note": {
+    "zh": "v1.6.3 于 2026-09-14 发布；仓库 2026-12-09 仍有提交",
+    "en": "v1.6.3 released 2026-09-14; commits continued on 2026-12-09"
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/"
+  "what_it_does": {
+    "zh": "把 MMseqs2 的快速同源搜索（公共服务器或本地数据库）与 AlphaFold2、AlphaFold-Multimer 等模型组合：生成多序列比对与模板，调用模型，输出结构与置信度。提供 Colab 笔记本和 colabfold_batch 命令行；近期笔记本也接入其他结构模型。",
+    "en": "It joins MMseqs2's fast homology search (public server or local databases) to models such as AlphaFold2 and AlphaFold-Multimer: it builds alignments and templates, runs the model and outputs structures with confidence measures. It ships Colab notebooks and a colabfold_batch command line, and recent notebooks also wrap other structure models."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "自身不训练结构模型；比对库用 UniRef30、BFD、MGnify 等公开库；所调模型参数由 DeepMind 训练",
+        "en": "It trains no structure model; its alignment databases come from public sources such as UniRef30, BFD and MGnify; the models it calls were trained by DeepMind"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "论文基准全为计算评估",
+        "en": "The paper's benchmarks are all computational"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/"
+    }
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "论文基准全为计算评估",
-    "en": "The paper's benchmarks are all computational"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-01-casp",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "CASP16 official GDT_TS z-score table (first models, all groups, all domain classes, 110 groups): colabfold_baseline rank 42 with sum z-score (>0.0) 20.4677 over 59 domains, and the group colabfold rank 52 with 16.1454; CASP16 complex (oligomer) assessment: ColabFold as the colabfold_baseline on 37 of 40 Phase 1 targets, average DockQ of first models 0.47 (CASP15 participation: 0.43) on non-antibody-antigen targets, and 0.05 (CASP15: 0.21) on antibody-antigen targets; plus the ColabFold paper's own retrospective CASP14 run (91 domains of 65 targets), mean TM-score 0.887 over all domains and 0.826 over free-modeling domains",
-   "source_url": "https://predictioncenter.org/casp16/zscores_final.cgi",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "CASP16 的 colabfold_baseline 由评估方运行，作跨届难度基线；CASP15 与 CASP16 均有其提交；CASP14 数字是论文自报的回溯，不计为盲测",
-    "en": "In CASP16 colabfold_baseline was run by the assessors as a cross-round difficulty baseline, with entries in both CASP15 and CASP16; the CASP14 figures are a self-reported retrospective run and not blind"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "ClusPro 复合物数据集",
-    "en": "ClusPro complex dataset"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "17 个靶，AlphaFold-multimer 模式的 DockQ 与 AlphaFold-multimer 参考持平（数值在图中，自报）",
-    "en": "17 targets: DockQ in AlphaFold-multimer mode matches the AlphaFold-multimer reference (values in a figure, self-reported)"
-   },
-   "source_type": "self"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-01-casp",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "CASP16 official GDT_TS z-score table (first models, all groups, all domain classes, 110 groups): colabfold_baseline rank 42 with sum z-score (>0.0) 20.4677 over 59 domains, and the group colabfold rank 52 with 16.1454; CASP16 complex (oligomer) assessment: ColabFold as the colabfold_baseline on 37 of 40 Phase 1 targets, average DockQ of first models 0.47 (CASP15 participation: 0.43) on non-antibody-antigen targets, and 0.05 (CASP15: 0.21) on antibody-antigen targets; plus the ColabFold paper's own retrospective CASP14 run (91 domains of 65 targets), mean TM-score 0.887 over all domains and 0.826 over free-modeling domains",
+      "source_url": "https://predictioncenter.org/casp16/zscores_final.cgi",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "CASP16 的 colabfold_baseline 由评估方运行，作跨届难度基线；CASP15 与 CASP16 均有其提交；CASP14 数字是论文自报的回溯，不计为盲测",
+        "en": "In CASP16 colabfold_baseline was run by the assessors as a cross-round difficulty baseline, with entries in both CASP15 and CASP16; the CASP14 figures are a self-reported retrospective run and not blind"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "ClusPro 复合物数据集",
+        "en": "ClusPro complex dataset"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "17 个靶，AlphaFold-multimer 模式的 DockQ 与 AlphaFold-multimer 参考持平（数值在图中，自报）",
+        "en": "17 targets: DockQ in AlphaFold-multimer mode matches the AlphaFold-multimer reference (values in a figure, self-reported)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "CASP16 的 AF3 服务器论文对照",
+        "en": "CASP16 AF3-server paper comparison"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "以 colabfold_baseline 为对照，复合物 DockQ 首选模型 0.46、最佳模型 0.49；AF3 服务器为 0.53 与 0.57",
+        "en": "With colabfold_baseline as comparator, complex DockQ is 0.46 for first and 0.49 for best models, against 0.53 and 0.57 for the AF3 server"
+      },
+      "source_type": "third"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：MMseqs2 搜索比原流程快 40–60 倍，单 GPU 服务器每日约可预测 1,000 个结构，CASP14 上与 AlphaFold2 持平。",
+    "en": "Developers report a 40-60-fold faster search than the original pipeline, about 1,000 structures a day on one GPU server, and parity with AlphaFold2 on CASP14."
   },
-  {
-   "label": {
-    "zh": "CASP16 的 AF3 服务器论文对照",
-    "en": "CASP16 AF3-server paper comparison"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "以 colabfold_baseline 为对照，复合物 DockQ 首选模型 0.46、最佳模型 0.49；AF3 服务器为 0.53 与 0.57",
-    "en": "With colabfold_baseline as comparator, complex DockQ is 0.46 for first and 0.49 for best models, against 0.53 and 0.57 for the AF3 server"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：MMseqs2 搜索比原流程快 40–60 倍，单 GPU 服务器每日约可预测 1,000 个结构，CASP14 上与 AlphaFold2 持平。",
-  "en": "Developers report a 40-60-fold faster search than the original pipeline, about 1,000 structures a day on one GPU server, and parity with AlphaFold2 on CASP14."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "CASP16 评估者以其为跨届基线：复合物平均 DockQ 由 CASP15 的 0.43 到 CASP16 的 0.47。",
-  "en": "CASP16 assessors used it as a cross-round baseline: average complex DockQ 0.43 in CASP15 and 0.47 in CASP16."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "德国 Max Planck 多学科科学研究所定量与计算生物学部牵头，合作单位含首尔大学、东京大学、密歇根州立大学与哈佛大学。",
-   "en": "Led by the Quantitative and Computational Biology group of the Max Planck Institute for Multidisciplinary Sciences, with Seoul National University, the University of Tokyo, Michigan State University and Harvard University."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "CASP16 评估者以其为跨届基线：复合物平均 DockQ 由 CASP15 的 0.43 到 CASP16 的 0.47。",
+    "en": "CASP16 assessors used it as a cross-round baseline: average complex DockQ 0.43 in CASP15 and 0.47 in CASP16."
   },
-  "funding": {
-   "zh": "论文列 NIH（DP5 OD026389、R21 AI156595）、NSF（MCB2032259）、Moore–Simons 项目、韩国国家研究基金会、日本 AMED 及首尔大学等资助；开放获取经费由 Max Planck Society 提供。",
-   "en": "The paper lists NIH (DP5 OD026389, R21 AI156595), NSF (MCB2032259), the Moore-Simons Project, the National Research Foundation of Korea, Japan's AMED and Seoul National University among its funders; open-access funding came from the Max Planck Society."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "德国 Max Planck 多学科科学研究所定量与计算生物学部牵头，合作单位含首尔大学、东京大学、密歇根州立大学与哈佛大学。",
+      "en": "Led by the Quantitative and Computational Biology group of the Max Planck Institute for Multidisciplinary Sciences, with Seoul National University, the University of Tokyo, Michigan State University and Harvard University."
+    },
+    "funding": {
+      "zh": "论文列 NIH（DP5 OD026389、R21 AI156595）、NSF（MCB2032259）、Moore–Simons 项目、韩国国家研究基金会、日本 AMED 及首尔大学等资助；开放获取经费由 Max Planck Society 提供。",
+      "en": "The paper lists NIH (DP5 OD026389, R21 AI156595), NSF (MCB2032259), the Moore-Simons Project, the National Research Foundation of Korea, Japan's AMED and Seoul National University among its funders; open-access funding came from the Max Planck Society."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "MMseqs2 比对服务器与 ColabFold 数据库（CC-BY-SA 4.0）、本地安装版 LocalColabFold；CASP16 的 Model 6 统一用其 MSA。",
+      "en": "The MMseqs2 alignment server and ColabFold databases (CC-BY-SA 4.0), the LocalColabFold installer, and its MSAs as the common input of CASP16 Model 6."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-massivefold",
+      "model-af2-multimer"
+    ]
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "MMseqs2 比对服务器与 ColabFold 数据库（CC-BY-SA 4.0）、本地安装版 LocalColabFold；CASP16 的 Model 6 统一用其 MSA。",
-   "en": "The MMseqs2 alignment server and ColabFold databases (CC-BY-SA 4.0), the LocalColabFold installer, and its MSAs as the common input of CASP16 Model 6."
+  "reading_notes": [
+    {
+      "zh": "CASP 把 ColabFold 当难度尺：CASP16 复合物 DockQ 0.47 对 CASP15 的 0.43，评估者据此判断靶点难度相近。",
+      "en": "CASP uses ColabFold as a difficulty yardstick: complex DockQ of 0.47 in CASP16 against 0.43 in CASP15 led assessors to judge target difficulty similar."
+    },
+    {
+      "zh": "抗体-抗原靶上其 DockQ 由 0.21 降到 0.05，评估者据此判断 CASP16 这类靶更难。",
+      "en": "On antibody-antigen targets its DockQ fell from 0.21 to 0.05, from which assessors judged these CASP16 targets harder."
+    },
+    {
+      "zh": "CASP16 用的是更新数据库与 multimer-v3 权重的流程，与 2022 论文版本不同。",
+      "en": "CASP16 used a pipeline with updated databases and multimer-v3 weights, which differs from the 2022 paper's version."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发取 GitHub 首个发布 v1.0-alpha（2021-07-22）；预印本 v1 为 2021-08-15。",
+      "en": "First release is the first GitHub release v1.0-alpha (2021-07-22); the preprint v1 is 2021-08-15."
+    },
+    {
+      "zh": "它不含自有权重：模型参数来自 AlphaFold2 等，另受各自许可约束。",
+      "en": "It has no weights of its own: model parameters come from AlphaFold2 and others and carry their own licences."
+    },
+    {
+      "zh": "CASP14 的 TM-score（0.887）与 CASP15/16 的 DockQ（0.47）指标与协议不同，不可并列。",
+      "en": "The CASP14 TM-score (0.887) and the CASP15/16 DockQ (0.47) differ in metric and protocol and should not be set side by side."
+    },
+    {
+      "zh": "复合物评估只覆盖 40 个 Phase 1 靶中的 37 个；官方 z 分页是单体 GDT_TS 口径，两者指标不同。",
+      "en": "The complex assessment covers 37 of 40 Phase 1 targets; the official z-score page uses monomer GDT_TS, a different metric."
+    },
+    {
+      "zh": "公共 MSA 服务器只许同一 IP 串行查询；本地建库需约 940 GB 磁盘（README）。",
+      "en": "The public MSA server accepts serial queries from one IP only; building databases locally needs about 940 GB of disk (README)."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/",
+      "title": {
+        "zh": "ColabFold 论文全文（公共存档）",
+        "en": "ColabFold paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41592-022-01488-1",
+      "title": {
+        "zh": "ColabFold 论文（Nature Methods，DOI）",
+        "en": "ColabFold paper (Nature Methods, DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2021.08.15.456425",
+      "title": {
+        "zh": "ColabFold 预印本（bioRxiv）",
+        "en": "ColabFold preprint (bioRxiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/sokrypton/ColabFold",
+      "title": {
+        "zh": "官方仓库（README、LICENSE）",
+        "en": "Official repository (README, LICENSE)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/sokrypton/ColabFold/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/colabfold/",
+      "title": {
+        "zh": "PyPI 软件包页",
+        "en": "PyPI package page"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://colabfold.mmseqs.com",
+      "title": {
+        "zh": "ColabFold 数据库下载页",
+        "en": "ColabFold database download page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://predictioncenter.org/casp16/zscores_final.cgi",
+      "title": {
+        "zh": "CASP16 官方 GDT_TS z 分榜（Prediction Center）",
+        "en": "CASP16 official GDT_TS z-score table (Prediction Center)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750043/",
+      "title": {
+        "zh": "CASP16 复合物预测评估论文",
+        "en": "CASP16 protein complex assessment paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+      "title": {
+        "zh": "CASP16 的 AlphaFold3 服务器论文",
+        "en": "AlphaFold3 at CASP16 paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750028/",
+      "title": {
+        "zh": "CASP16 用户实用结论论文",
+        "en": "CASP16 practical outcomes for users"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "background.funding",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "资助方由仅列 NIH 两项补全为论文所列各资助方。",
+        "en": "Funders were completed from the two NIH grants to all funders listed in the paper."
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "benchmarks_reported[0] (CASP16 monomer assessment paper not opened; CASP15 group name unchecked)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/colabfold/"
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-massivefold",
-   "model-af2-multimer"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "CASP 把 ColabFold 当难度尺：CASP16 复合物 DockQ 0.47 对 CASP15 的 0.43，评估者据此判断靶点难度相近。",
-   "en": "CASP uses ColabFold as a difficulty yardstick: complex DockQ of 0.47 in CASP16 against 0.43 in CASP15 led assessors to judge target difficulty similar."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "抗体-抗原靶上其 DockQ 由 0.21 降到 0.05，评估者据此判断 CASP16 这类靶更难。",
-   "en": "On antibody-antigen targets its DockQ fell from 0.21 to 0.05, from which assessors judged these CASP16 targets harder."
-  },
-  {
-   "zh": "CASP16 用的是更新数据库与 multimer-v3 权重的流程，与 2022 论文版本不同。",
-   "en": "CASP16 used a pipeline with updated databases and multimer-v3 weights, which differs from the 2022 paper's version."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发取 GitHub 首个发布 v1.0-alpha（2021-07-22）；预印本 v1 为 2021-08-15。",
-   "en": "First release is the first GitHub release v1.0-alpha (2021-07-22); the preprint v1 is 2021-08-15."
-  },
-  {
-   "zh": "它不含自有权重：模型参数来自 AlphaFold2 等，另受各自许可约束。",
-   "en": "It has no weights of its own: model parameters come from AlphaFold2 and others and carry their own licences."
-  },
-  {
-   "zh": "CASP14 的 TM-score（0.887）与 CASP15/16 的 DockQ（0.47）指标与协议不同，不可并列。",
-   "en": "The CASP14 TM-score (0.887) and the CASP15/16 DockQ (0.47) differ in metric and protocol and should not be set side by side."
-  },
-  {
-   "zh": "复合物评估只覆盖 40 个 Phase 1 靶中的 37 个；官方 z 分页是单体 GDT_TS 口径，两者指标不同。",
-   "en": "The complex assessment covers 37 of 40 Phase 1 targets; the official z-score page uses monomer GDT_TS, a different metric."
-  },
-  {
-   "zh": "公共 MSA 服务器只许同一 IP 串行查询；本地建库需约 940 GB 磁盘（README）。",
-   "en": "The public MSA server accepts serial queries from one IP only; building databases locally needs about 940 GB of disk (README)."
-  }
- ],
- "sources": [
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/",
-   "title": {
-    "zh": "ColabFold 论文全文（公共存档）",
-    "en": "ColabFold paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41592-022-01488-1",
-   "title": {
-    "zh": "ColabFold 论文（Nature Methods，DOI）",
-    "en": "ColabFold paper (Nature Methods, DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2021.08.15.456425",
-   "title": {
-    "zh": "ColabFold 预印本（bioRxiv）",
-    "en": "ColabFold preprint (bioRxiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/sokrypton/ColabFold",
-   "title": {
-    "zh": "官方仓库（README、LICENSE）",
-    "en": "Official repository (README, LICENSE)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/sokrypton/ColabFold/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/colabfold/",
-   "title": {
-    "zh": "PyPI 软件包页",
-    "en": "PyPI package page"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://colabfold.mmseqs.com",
-   "title": {
-    "zh": "ColabFold 数据库下载页",
-    "en": "ColabFold database download page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://predictioncenter.org/casp16/zscores_final.cgi",
-   "title": {
-    "zh": "CASP16 官方 GDT_TS z 分榜（Prediction Center）",
-    "en": "CASP16 official GDT_TS z-score table (Prediction Center)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750043/",
-   "title": {
-    "zh": "CASP16 复合物预测评估论文",
-    "en": "CASP16 protein complex assessment paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-   "title": {
-    "zh": "CASP16 的 AlphaFold3 服务器论文",
-    "en": "AlphaFold3 at CASP16 paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750028/",
-   "title": {
-    "zh": "CASP16 用户实用结论论文",
-    "en": "CASP16 practical outcomes for users"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "background.funding",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "资助方由仅列 NIH 两项补全为论文所列各资助方。",
-    "en": "Funders were completed from the two NIH grants to all funders listed in the paper."
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "benchmarks_reported[0] (CASP16 monomer assessment paper not opened; CASP15 group name unchecked)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-colabfold/",
-  "en": "/bio/benchmark/models/colabfold/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

@@ -1,373 +1,366 @@
 {
- "id": "model-af2dock",
- "kind": "model",
- "short_slug": "af2dock",
- "names": {
-  "display": {
-   "zh": "AF2Dock",
-   "en": "AF2Dock"
+  "id": "model-af2dock",
+  "kind": "model",
+  "short_slug": "af2dock",
+  "names": {
+    "display": {
+      "zh": "AF2Dock",
+      "en": "AF2Dock"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 AF2Dock，无展开全名",
+      "en": "Official materials use AF2Dock only; no expanded name"
+    },
+    "aliases": [
+      "AF2Dock",
+      "AF2Dock_base"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 AF2Dock，无展开全名",
-   "en": "Official materials use AF2Dock only; no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖 AF2Dock；权重含 base、无 ESM、无微调三个变体，同属一个模型",
+    "en": "Covers AF2Dock only; the base, no-ESM and no-fine-tune checkpoints are variants of one model"
   },
-  "aliases": [
-   "AF2Dock",
-   "AF2Dock_base"
+  "domain": "structure",
+  "domains_secondary": [
+    "antibody"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖 AF2Dock；权重含 base、无 ESM、无微调三个变体，同属一个模型",
-  "en": "Covers AF2Dock only; the base, no-ESM and no-fine-tune checkpoints are variants of one model"
- },
- "domain": "structure",
- "domains_secondary": [
-  "antibody"
- ],
- "one_liner": {
-  "zh": "把 AlphaFold-Multimer 改成流匹配生成式、从未结合单体做蛋白-蛋白对接的模型",
-  "en": "Model turning AlphaFold-Multimer into a flow-matching generator for protein-protein docking from unbound monomers"
- },
- "org": {
-  "names": [
-   "Johns Hopkins University (chemical and biomolecular engineering)"
+  "one_liner": {
+    "zh": "把 AlphaFold-Multimer 改成流匹配生成式、从未结合单体做蛋白-蛋白对接的模型",
+    "en": "Model turning AlphaFold-Multimer into a flow-matching generator for protein-protein docking from unbound monomers"
+  },
+  "org": {
+    "names": [
+      "Johns Hopkins University (chemical and biomolecular engineering)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "蛋白-蛋白对接（流匹配）",
-  "en": "Protein-protein docking (flow matching)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "CC BY 4.0 (Zenodo record)",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 MIT；权重在 Zenodo，记录页许可为 CC BY 4.0；托管版网页服务由第三方平台提供",
-   "en": "Code is MIT; weights are on Zenodo, whose record page lists CC BY 4.0; a hosted web version is run by a third-party platform"
-  }
- },
- "first_release": {
-  "date": "2025-12-01",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1 posted",
-   "en": "bioRxiv preprint v1 posted"
+  "model_class": {
+    "zh": "蛋白-蛋白对接（流匹配）",
+    "en": "Protein-protein docking (flow matching)"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.28.691195",
-  "verification": "verified",
-  "note": {
-   "zh": "预印本 DOI 中的 11-28 不是发布日",
-   "en": "The 11-28 in the preprint DOI is not the posting date"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-12-01",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1 posted",
-    "en": "bioRxiv preprint v1 posted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.28.691195",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "CC BY 4.0 (Zenodo record)",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 MIT；权重在 Zenodo，记录页许可为 CC BY 4.0；托管版网页服务由第三方平台提供",
+      "en": "Code is MIT; weights are on Zenodo, whose record page lists CC BY 4.0; a hosted web version is run by a third-party platform"
+    }
   },
-  "journal_online": {
-   "date": "2026-08-24",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "PRX Life 在线发表",
-    "en": "PRX Life online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1103/zfn9-18y7",
-   "verification": "verified",
-   "note": {
-    "zh": "日期来自 Crossref 记录；出版社页 403",
-    "en": "Date from the Crossref record; the publisher page returned 403"
-   }
+  "first_release": {
+    "date": "2025-12-01",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1 posted",
+      "en": "bioRxiv preprint v1 posted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.28.691195",
+    "verification": "verified",
+    "note": {
+      "zh": "预印本 DOI 中的 11-28 不是发布日",
+      "en": "The 11-28 in the preprint DOI is not the posting date"
+    }
   },
-  "code_release": {
-   "date": "2026-01-07",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 发布 v1.0.0",
-    "en": "GitHub release v1.0.0"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/Graylab/AF2Dock/releases",
-   "verification": "verified",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-12-01",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1 posted",
+        "en": "bioRxiv preprint v1 posted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.28.691195",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2026-08-24",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "PRX Life 在线发表",
+        "en": "PRX Life online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1103/zfn9-18y7",
+      "verification": "verified",
+      "note": {
+        "zh": "日期来自 Crossref 记录；出版社页 403",
+        "en": "Date from the Crossref record; the publisher page returned 403"
+      }
+    },
+    "code_release": {
+      "date": "2026-01-07",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 发布 v1.0.0",
+        "en": "GitHub release v1.0.0"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/Graylab/AF2Dock/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2025-12-01",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Zenodo 权重记录 v1 发布",
+        "en": "Zenodo weights record v1 published"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://zenodo.org/records/17782958",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "weights_release": {
-   "date": "2025-12-01",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Zenodo 权重记录 v1 发布",
-    "en": "Zenodo weights record v1 published"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://zenodo.org/records/17782958",
-   "verification": "verified",
-   "note": null
+  "latest_update": {
+    "date": "2026-08-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "PRX Life 期刊版在线",
+      "en": "Journal version online in PRX Life"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1103/zfn9-18y7",
+    "verification": "verified",
+    "description": {
+      "zh": "期刊版发表；此前预印本 v3 为 2026-04-24，仓库最后合并为 2026-03-05；权重自 2025-12 未换",
+      "en": "Journal version published; earlier preprint v3 on 2026-04-24 and last repository merge on 2026-03-05; weights unchanged since 2025-12"
+    },
+    "note": null
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-08-24",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "PRX Life 期刊版在线",
-   "en": "Journal version online in PRX Life"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有 v1.0.0 发布与期刊版发表",
+    "en": "A v1.0.0 release and the journal version both fall within 12 months"
   },
-  "event_kind": "journal-publication",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1103/zfn9-18y7",
-  "verification": "verified",
-  "description": {
-   "zh": "期刊版发表；此前预印本 v3 为 2026-04-24，仓库最后合并为 2026-03-05；权重自 2025-12 未换",
-   "en": "Journal version published; earlier preprint v3 on 2026-04-24 and last repository merge on 2026-03-05; weights unchanged since 2025-12"
+  "what_it_does": {
+    "zh": "把 AlphaFold-Multimer 的模板模块换成对接模块，用流匹配目标端到端训练，从两个未结合的单体结构生成结合构象；不用多序列比对，可输入预测结构。",
+    "en": "Replaces AlphaFold-Multimer's template module with a docking module and trains end to end with a flow-matching objective, generating the bound complex from two unbound monomer structures without multiple sequence alignments; predicted structures can be used as input."
   },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有 v1.0.0 发布与期刊版发表",
-  "en": "A v1.0.0 release and the journal version both fall within 12 months"
- },
- "what_it_does": {
-  "zh": "把 AlphaFold-Multimer 的模板模块换成对接模块，用流匹配目标端到端训练，从两个未结合的单体结构生成结合构象；不用多序列比对，可输入预测结构。",
-  "en": "Replaces AlphaFold-Multimer's template module with a docking module and trains end to end with a flow-matching objective, generating the bound complex from two unbound monomer structures without multiple sequence alignments; predicted structures can be used as input."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PINDER 训练集（约 230 万个双蛋白复合体），另构建了三蛋白复合体",
-    "en": "The PINDER training set (about 2.3 million bi-protein complexes), plus constructed tri-protein complexes"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PINDER 训练集（约 230 万个双蛋白复合体），另构建了三蛋白复合体",
+        "en": "The PINDER training set (about 2.3 million bi-protein complexes), plus constructed tri-protein complexes"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "评测用公开结构集，无自做湿实验",
+        "en": "Evaluation uses public structure sets with no new wet-lab work"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/"
+    }
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-30-plinder",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "PINDER-AF2 benchmark: holo 180 / apo 30 / predicted 127 complexes (30d)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "作者在 PINDER 指定集上自报，成功率以图呈现，本记录不转引数值",
+        "en": "Self-reported by the authors on the PINDER-designated set; rates appear in figures and are not quoted here"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "抗体与纳米抗体测试集",
+        "en": "Antibody and nanobody test set"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "论文另在作者整理的抗体/纳米抗体复合体集上评测，该集不在站内协议内",
+        "en": "The paper also tests an antibody/nanobody complex set assembled by the authors, outside the site's protocols"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：非天然（未结合或预测）输入下与其他基于结构的对接方法相当，在纳米抗体复合体上更好；成功率低于共折叠方法，但预测与之互补。",
+    "en": "Developers report: with non-holo inputs it is competitive with other structure-based docking methods and better on nanobody complexes; its success rate trails co-folding methods, but predictions are complementary."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方在站内协议上的独立评测",
+    "en": "No third-party evaluation under a site protocol was found"
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "评测用公开结构集，无自做湿实验",
-    "en": "Evaluation uses public structure sets with no new wet-lab work"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-30-plinder",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "PINDER-AF2 benchmark: holo 180 / apo 30 / predicted 127 complexes (30d)",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "作者在 PINDER 指定集上自报，成功率以图呈现，本记录不转引数值",
-    "en": "Self-reported by the authors on the PINDER-designated set; rates appear in figures and are not quoted here"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "抗体与纳米抗体测试集",
-    "en": "Antibody and nanobody test set"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "论文另在作者整理的抗体/纳米抗体复合体集上评测，该集不在站内协议内",
-    "en": "The paper also tests an antibody/nanobody complex set assembled by the authors, outside the site's protocols"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：非天然（未结合或预测）输入下与其他基于结构的对接方法相当，在纳米抗体复合体上更好；成功率低于共折叠方法，但预测与之互补。",
-  "en": "Developers report: with non-holo inputs it is competitive with other structure-based docking methods and better on nanobody complexes; its success rate trails co-folding methods, but predictions are complementary."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方在站内协议上的独立评测",
-  "en": "No third-party evaluation under a site protocol was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "约翰斯·霍普金斯大学化学与生物分子工程系的学术研究组；三位作者同属该系。",
-   "en": "An academic group in the Department of Chemical and Biomolecular Engineering at Johns Hopkins University; all three authors are in that department."
+  "background": {
+    "org_profile": {
+      "zh": "约翰斯·霍普金斯大学化学与生物分子工程系的学术研究组；三位作者同属该系。",
+      "en": "An academic group in the Department of Chemical and Biomolecular Engineering at Johns Hopkins University; all three authors are in that department."
+    },
+    "funding": {
+      "zh": "论文致谢列有美国国立卫生研究院的一项资助，以及该校高级研究计算中心的算力。",
+      "en": "The paper acknowledges one US National Institutes of Health grant and computing from the university's Advanced Research Computing centre."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "第三方商用平台 Tamarind Bio 提供免代码的托管版网页服务（仅见检索摘要，未打开）。",
+      "en": "The third-party commercial platform Tamarind Bio offers a hosted no-code web version (seen only in search results, not opened)."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-af2-multimer",
+      "model-alphafold3"
+    ]
   },
-  "funding": {
-   "zh": "论文致谢列有美国国立卫生研究院的一项资助，以及该校高级研究计算中心的算力。",
-   "en": "The paper acknowledges one US National Institutes of Health grant and computing from the university's Advanced Research Computing centre."
+  "reading_notes": [
+    {
+      "zh": "测试集由 PINDER 作者按界面结构簇过滤，论文称与 AF-M、AF3 训练集无界面簇重叠。",
+      "en": "The test set was filtered by the PINDER authors by interface structure cluster, and the paper states no interface-cluster overlap with AF-M or AF3 training."
+    },
+    {
+      "zh": "成功率只在图中，正文无数值；本记录不转引。",
+      "en": "Success rates appear only in figures with no values in the text, so none are quoted."
+    },
+    {
+      "zh": "它是对接模型，输入为已有单体结构，与共折叠模型的任务设定不同。",
+      "en": "It is a docking model taking existing monomer structures, a different task setting from co-folding models."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "与站内唯一配对依据作者自报，未检出第三方复评。",
+      "en": "The only site pairing rests on the authors' own report, with no third-party re-run found."
+    },
+    {
+      "zh": "预印本标题中的日期 11-28 来自 DOI，v1 实际发布日为 2025-12-01。",
+      "en": "The 11-28 in the preprint DOI is not the posting date; v1 was posted on 2025-12-01."
+    },
+    {
+      "zh": "仓库说明记载环境安装需手动绕过部分依赖冲突。",
+      "en": "The repository notes that installation needed manual workarounds for some dependency conflicts."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1101/2025.11.28.691195",
+      "title": {
+        "zh": "预印本（DOI）",
+        "en": "Preprint (DOI)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.28.691195",
+      "title": {
+        "zh": "预印本版本记录（API）",
+        "en": "Preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/",
+      "title": {
+        "zh": "预印本全文（公共存档）",
+        "en": "Preprint full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1103/zfn9-18y7",
+      "title": {
+        "zh": "PRX Life 期刊版（DOI）",
+        "en": "PRX Life journal version (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Graylab/AF2Dock",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Graylab/AF2Dock/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://zenodo.org/records/17782958",
+      "title": {
+        "zh": "权重记录（Zenodo）",
+        "en": "Weights record (Zenodo)"
+      },
+      "kind": "archive",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "claimed_advantage",
+    "background.products_partnerships"
+  ],
+  "as_of": "2026-12-08",
+  "site_urls": {
+    "en": "/bio/benchmark/models/af2dock/"
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "第三方商用平台 Tamarind Bio 提供免代码的托管版网页服务（仅见检索摘要，未打开）。",
-   "en": "The third-party commercial platform Tamarind Bio offers a hosted no-code web version (seen only in search results, not opened)."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-official-protocol": 1
+    }
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-af2-multimer",
-   "model-alphafold3"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "测试集由 PINDER 作者按界面结构簇过滤，论文称与 AF-M、AF3 训练集无界面簇重叠。",
-   "en": "The test set was filtered by the PINDER authors by interface structure cluster, and the paper states no interface-cluster overlap with AF-M or AF3 training."
-  },
-  {
-   "zh": "成功率只在图中，正文无数值；本记录不转引。",
-   "en": "Success rates appear only in figures with no values in the text, so none are quoted."
-  },
-  {
-   "zh": "它是对接模型，输入为已有单体结构，与共折叠模型的任务设定不同。",
-   "en": "It is a docking model taking existing monomer structures, a different task setting from co-folding models."
-  }
- ],
- "caveats": [
-  {
-   "zh": "与站内唯一配对依据作者自报，未检出第三方复评。",
-   "en": "The only site pairing rests on the authors' own report, with no third-party re-run found."
-  },
-  {
-   "zh": "预印本标题中的日期 11-28 来自 DOI，v1 实际发布日为 2025-12-01。",
-   "en": "The 11-28 in the preprint DOI is not the posting date; v1 was posted on 2025-12-01."
-  },
-  {
-   "zh": "仓库说明记载环境安装需手动绕过部分依赖冲突。",
-   "en": "The repository notes that installation needed manual workarounds for some dependency conflicts."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1101/2025.11.28.691195",
-   "title": {
-    "zh": "预印本（DOI）",
-    "en": "Preprint (DOI)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.28.691195",
-   "title": {
-    "zh": "预印本版本记录（API）",
-    "en": "Preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/",
-   "title": {
-    "zh": "预印本全文（公共存档）",
-    "en": "Preprint full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1103/zfn9-18y7",
-   "title": {
-    "zh": "PRX Life 期刊版（DOI）",
-    "en": "PRX Life journal version (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Graylab/AF2Dock",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Graylab/AF2Dock/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://zenodo.org/records/17782958",
-   "title": {
-    "zh": "权重记录（Zenodo）",
-    "en": "Weights record (Zenodo)"
-   },
-   "kind": "archive",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "claimed_advantage",
-  "background.products_partnerships"
- ],
- "as_of": "2026-12-08",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-af2dock/",
-  "en": "/bio/benchmark/models/af2dock/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-official-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

@@ -1,481 +1,474 @@
 {
- "id": "model-alphagenome",
- "kind": "model",
- "short_slug": "alphagenome",
- "names": {
-  "display": {
-   "zh": "AlphaGenome",
-   "en": "AlphaGenome"
+  "id": "model-alphagenome",
+  "kind": "model",
+  "short_slug": "alphagenome",
+  "names": {
+    "display": {
+      "zh": "AlphaGenome",
+      "en": "AlphaGenome"
+    },
+    "full": null,
+    "aliases": [
+      "AlphaGenome"
+    ],
+    "ambiguous_aliases": [
+      "AlphaGenome 2"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "AlphaGenome"
+  "family": null,
+  "family_null_reason": {
+    "zh": "后继 AlphaGenome 2（2026-11-11）在本记录中作为最近事件记账，未建家族条目",
+    "en": "The successor AlphaGenome 2 (2026-11-11) is recorded as the latest event here; no family entry"
+  },
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "DNA 序列到功能模型：读 1 Mb 序列，碱基分辨率预测多模态调控轨迹与变异效应",
+    "en": "Sequence-to-function model reading 1 Mb of DNA for base-resolution regulatory tracks and variant effects"
+  },
+  "org": {
+    "names": [
+      "Google DeepMind"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "GB"
   ],
-  "ambiguous_aliases": [
-   "AlphaGenome 2"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "后继 AlphaGenome 2（2026-11-11）在本记录中作为最近事件记账，未建家族条目",
-  "en": "The successor AlphaGenome 2 (2026-11-11) is recorded as the latest event here; no family entry"
- },
- "domain": "genomics-rna",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "DNA 序列到功能模型：读 1 Mb 序列，碱基分辨率预测多模态调控轨迹与变异效应",
-  "en": "Sequence-to-function model reading 1 Mb of DNA for base-resolution regulatory tracks and variant effects"
- },
- "org": {
-  "names": [
-   "Google DeepMind"
+  "model_class": {
+    "zh": "基因组序列到功能模型 / 变异效应预测",
+    "en": "Genome sequence-to-function model / variant effect prediction"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "non-commercial terms, acceptance required",
+    "code_license": "documentation and example code CC-BY-4.0",
+    "license_changed": null,
+    "note": {
+      "zh": "权重与推理代码 2026-01-28 公开；API 向非商业用途开放；后继模型未提权重",
+      "en": "Weights and inference code public from 2026-01-28; API open for non-commercial use; the successor's weights are not mentioned"
+    }
+  },
+  "first_release": {
+    "date": "2025-06-25",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "开发方博客公告与 API 预览（预印本 2025-06-27）",
+      "en": "Developer blog announcement with API preview (preprint 2025-06-27)"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+    "verification": "partial",
+    "note": {
+      "zh": "公告日未直接复核，来自聚合来源",
+      "en": "The announcement date was not directly re-verified and comes from aggregators"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-06-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "博客公告与 API 预览",
+        "en": "Blog announcement and API preview"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+      "verification": "partial",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-06-27",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv v1（登记日）",
+        "en": "bioRxiv v1 (registered date)"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.1101/2025.06.25.661532",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2026-01-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "期刊在线发表",
+        "en": "Journal online publication"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2026-01-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "推理代码随期刊发表公开",
+        "en": "Inference code released with the journal paper"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/google-deepmind/alphagenome_research",
+      "verification": "verified",
+      "note": {
+        "zh": "研究仓库另有 v0.1.0（2026-02-20）与 v0.3.0（2026-07-14）",
+        "en": "The research repository also has v0.1.0 (2026-02-20) and v0.3.0 (2026-07-14)"
+      }
+    },
+    "weights_release": {
+      "date": "2026-01-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "权重公开，须接受非商业条款",
+        "en": "Weights released under non-commercial terms"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2025-06-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "开发方博客",
+        "en": "Developer blog"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+      "verification": "partial",
+      "note": null
+    }
+  },
+  "latest_update": {
+    "date": "2026-11-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "后继模型 AlphaGenome 2 发布与 API v2.0.0",
+      "en": "Successor model AlphaGenome 2 launch and API v2.0.0"
+    },
+    "event_kind": "successor-model",
+    "timestamp_utc": null,
+    "source_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+    "verification": "verified",
+    "description": {
+      "zh": "AlphaGenome 2 发布：条件模型，每次预测对应一个组织或细胞类型，开发方称用逾一亿份单细胞图谱训练；经 API 向非商业用途开放，商业用途为私有预览，未提权重",
+      "en": "AlphaGenome 2 launched: a conditional model predicting one tissue or cell type at a time, reported by the developers as trained on over a hundred million single-cell profiles; available by API for non-commercial use with a commercial private preview, weights not mentioned"
+    },
+    "note": {
+      "zh": "站上原记录未含该事件",
+      "en": "The published record did not include this event"
+    }
+  },
+  "status": "superseded",
+  "status_note": {
+    "zh": "后继模型 AlphaGenome 2 已发布",
+    "en": "The successor AlphaGenome 2 has been released"
+  },
+  "what_it_does": {
+    "zh": "读入 1 Mb DNA，输出单碱基分辨率的表达、转录起始、染色质可及性、组蛋白修饰、转录因子结合、染色质接触与剪接位点使用预测，并以参考序列与变异序列的预测差评估非编码变异的调控后果。相对 [[m:model-borzoi|Borzoi]] 把输入拉长并把模态合进一个模型；与 [[m:model-evo-2|Evo 2]]、[[m:model-ntv3|NTv3]] 这类自监督 DNA 语言模型不同，它在功能基因组学轨迹上有监督训练。",
+    "en": "Reads 1 Mb of DNA and predicts expression, transcription initiation, chromatin accessibility, histone marks, transcription-factor binding, contact maps and splice-site usage at base resolution, scoring non-coding variants by the difference between reference and alternate predictions. Compared with [[m:model-borzoi|Borzoi]] it lengthens the input and merges modalities into one model; unlike self-supervised DNA language models such as [[m:model-evo-2|Evo 2]] and [[m:model-ntv3|NTv3]] it is supervised on functional-genomics tracks."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "公开功能基因组学与变异资源；论文明确未产生新的原始实验数据",
+        "en": "Public functional-genomics and variant resources; the paper states no new raw experimental data was generated"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851941/"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851941/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "论文中的多重报告基因与变异验证全部用公开数据",
+        "en": "The reporter-assay and variant validations in the paper use public data only"
+      },
+      "source_url": "https://doi.org/10.1038/s41586-025-10014-0"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-08-enformer",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "前代轨迹测试集；对比对象是每项任务各自最强的外部模型，不是统一榜单",
+        "en": "The predecessor's track test set; comparisons are against the strongest external model per task, not a common leaderboard"
+      }
+    },
+    {
+      "benchmark_id": "bench-11-clinvar",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "开发方自建的变异效应套件，只覆盖剪接相关类别",
+        "en": "A developer-built variant-effect suite covering splice-related classes only"
+      }
+    },
+    {
+      "benchmark_id": "bench-37-traitgym",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "用了该 benchmark 的变异集，但报富集比例而非榜单指标，无可对照分数",
+        "en": "Uses the benchmark's variant sets but reports enrichment fractions rather than the leaderboard metric, so no comparable score exists"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "GB"
- ],
- "model_class": {
-  "zh": "基因组序列到功能模型 / 变异效应预测",
-  "en": "Genome sequence-to-function model / variant effect prediction"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "non-commercial terms, acceptance required",
-  "code_license": "documentation and example code CC-BY-4.0",
-  "license_changed": null,
-  "note": {
-   "zh": "权重与推理代码 2026-01-28 公开；API 向非商业用途开放；后继模型未提权重",
-   "en": "Weights and inference code public from 2026-01-28; API open for non-commercial use; the successor's weights are not mentioned"
-  }
- },
- "first_release": {
-  "date": "2025-06-25",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "开发方博客公告与 API 预览（预印本 2025-06-27）",
-   "en": "Developer blog announcement with API preview (preprint 2025-06-27)"
-  },
-  "event_kind": "official-announcement",
-  "timestamp_utc": null,
-  "source_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
-  "verification": "partial",
-  "note": {
-   "zh": "公告日未直接复核，来自聚合来源",
-   "en": "The announcement date was not directly re-verified and comes from aggregators"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-06-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "博客公告与 API 预览",
-    "en": "Blog announcement and API preview"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
-   "verification": "partial",
-   "note": null
-  },
-  "paper_v1": {
-   "date": "2025-06-27",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv v1（登记日）",
-    "en": "bioRxiv v1 (registered date)"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.1101/2025.06.25.661532",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2026-01-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "期刊在线发表",
-    "en": "Journal online publication"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": {
-   "date": "2026-01-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "推理代码随期刊发表公开",
-    "en": "Inference code released with the journal paper"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/google-deepmind/alphagenome_research",
-   "verification": "verified",
-   "note": {
-    "zh": "研究仓库另有 v0.1.0（2026-02-20）与 v0.3.0（2026-07-14）",
-    "en": "The research repository also has v0.1.0 (2026-02-20) and v0.3.0 (2026-07-14)"
-   }
-  },
-  "weights_release": {
-   "date": "2026-01-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "权重公开，须接受非商业条款",
-    "en": "Weights released under non-commercial terms"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "verification": "verified",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2025-06-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "开发方博客",
-    "en": "Developer blog"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
-   "verification": "partial",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-11-11",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "后继模型 AlphaGenome 2 发布与 API v2.0.0",
-   "en": "Successor model AlphaGenome 2 launch and API v2.0.0"
-  },
-  "event_kind": "successor-model",
-  "timestamp_utc": null,
-  "source_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-  "verification": "verified",
-  "description": {
-   "zh": "AlphaGenome 2 发布：条件模型，每次预测对应一个组织或细胞类型，开发方称用逾一亿份单细胞图谱训练；经 API 向非商业用途开放，商业用途为私有预览，未提权重",
-   "en": "AlphaGenome 2 launched: a conditional model predicting one tissue or cell type at a time, reported by the developers as trained on over a hundred million single-cell profiles; available by API for non-commercial use with a commercial private preview, weights not mentioned"
-  },
-  "note": {
-   "zh": "站上原记录未含该事件",
-   "en": "The published record did not include this event"
-  }
- },
- "status": "superseded",
- "status_note": {
-  "zh": "后继模型 AlphaGenome 2 已发布",
-  "en": "The successor AlphaGenome 2 has been released"
- },
- "what_it_does": {
-  "zh": "读入 1 Mb DNA，输出单碱基分辨率的表达、转录起始、染色质可及性、组蛋白修饰、转录因子结合、染色质接触与剪接位点使用预测，并以参考序列与变异序列的预测差评估非编码变异的调控后果。相对 [[m:model-borzoi|Borzoi]] 把输入拉长并把模态合进一个模型；与 [[m:model-evo-2|Evo 2]]、[[m:model-ntv3|NTv3]] 这类自监督 DNA 语言模型不同，它在功能基因组学轨迹上有监督训练。",
-  "en": "Reads 1 Mb of DNA and predicts expression, transcription initiation, chromatin accessibility, histone marks, transcription-factor binding, contact maps and splice-site usage at base resolution, scoring non-coding variants by the difference between reference and alternate predictions. Compared with [[m:model-borzoi|Borzoi]] it lengthens the input and merges modalities into one model; unlike self-supervised DNA language models such as [[m:model-evo-2|Evo 2]] and [[m:model-ntv3|NTv3]] it is supervised on functional-genomics tracks."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "公开功能基因组学与变异资源；论文明确未产生新的原始实验数据",
-    "en": "Public functional-genomics and variant resources; the paper states no new raw experimental data was generated"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851941/"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851941/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "论文中的多重报告基因与变异验证全部用公开数据",
-    "en": "The reporter-assay and variant validations in the paper use public data only"
-   },
-   "source_url": "https://doi.org/10.1038/s41586-025-10014-0"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-08-enformer",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "前代轨迹测试集；对比对象是每项任务各自最强的外部模型，不是统一榜单",
-    "en": "The predecessor's track test set; comparisons are against the strongest external model per task, not a common leaderboard"
-   }
-  },
-  {
-   "benchmark_id": "bench-11-clinvar",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "开发方自建的变异效应套件，只覆盖剪接相关类别",
-    "en": "A developer-built variant-effect suite covering splice-related classes only"
-   }
-  },
-  {
-   "benchmark_id": "bench-37-traitgym",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "用了该 benchmark 的变异集，但报富集比例而非榜单指标，无可对照分数",
-    "en": "Uses the benchmark's variant sets but reports enrichment fractions rather than the leaderboard metric, so no comparable score exists"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "QTL 与因果性任务自评",
-    "en": "QTL and causality tasks"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "表达与可及性 QTL 的方向与系数相关性，以及在多模态分数上训练的监督分类器，均为开发方自建口径",
-    "en": "Direction and coefficient correlation for expression and accessibility QTLs, plus a supervised classifier trained on multimodal scores, all developer-defined"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "公开多重报告基因数据集",
-    "en": "Public reporter-assay datasets"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "两套公开 MPRA 数据上的剪接与调控评测，不在 44 项内",
-    "en": "Splicing and regulatory evaluations on two public MPRA datasets, outside the 44"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "第三方探针对比（2026-04）",
-    "en": "Third-party probing comparison (2026-04)"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "一项第三方工作称在另一基因组模型嵌入上训练的探针优于本模型；对象是探针而非零样本，不可直接对比",
-    "en": "A third-party study claims probes trained on another genome model's embeddings beat this model; those are probes rather than zero-shot runs and are not directly comparable"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "[[b:bench-38-bend|BEND]]",
-    "en": "[[b:bench-38-bend|BEND]]"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "原始论文未报告该 benchmark",
-    "en": "The original paper does not report this benchmark"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：单一模型在多数轨迹与变异效应评测上持平或优于各任务最强的外部模型，并把多模态预测合并在 1 Mb 上下文里。",
-  "en": "Developers report: one model matches or beats the strongest external model per task on most track and variant-effect evaluations, with multimodal prediction in a single 1 Mb context."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "权重公开后仍未检出按站内 benchmark 协议的第三方评测；现有第三方工作用的是探针口径",
-  "en": "No third-party evaluation under a site benchmark protocol was found even after the weights were released; existing third-party work uses a probing setup"
- },
- "background": {
-  "org_profile": {
-   "zh": "开发方 Google DeepMind 是 Alphabet 旗下的 AI 研究机构，总部伦敦；DeepMind 2010 年创立、2014 年被 Google 收购，2023-04-20 与 Google Research 的 Brain 团队合并为现名。员工数口径不一：媒体 2025-09 称约 5,600 人（含更广范围），另有数据公司统计英国法人 3,678 人（2025）。",
-   "en": "Google DeepMind, the developer, is Alphabet's AI research unit, headquartered in London. DeepMind was founded in 2010, acquired by Google in 2014 and merged with the Brain team of Google Research on 2023-04-20. Headcount figures differ: a 2025-09 media report cites about 5,600 (a wider remit), while a data provider counts 3,678 for the UK entity (2025)."
-  },
-  "funding": {
-   "zh": "由 Alphabet 集团内部研发预算支持，无独立融资。同集团的 AI 药物设计公司 Isomorphic Labs（2021 年从 Alphabet 内部分拆）独立对外融资：2025-03-31 首轮 6 亿美元，2026-05-12 宣布 21 亿美元 B 轮，2026-11-17 另宣布 50 亿美元 C 轮。",
-   "en": "Funded from Alphabet's internal R&D budget, with no separate financing. Isomorphic Labs, a sister AI drug-design company spun out within Alphabet in 2021, raises outside capital on its own: a USD 600 million first round on 2025-03-31, a USD 2.1 billion Series B announced 2026-05-12 and a USD 5 billion Series C announced 2026-11-17."
-  },
-  "products_partnerships": {
-   "zh": "同门有共折叠模型 [[m:model-alphafold3|AlphaFold 3]]；前作为两代序列到功能模型（其中 [[m:model-borzoi|Borzoi]] 既是前作也是对照）；API 发布时开发方称已有数千名科学家试用；Google DeepMind 另与耶鲁大学、Google Research 合作开发单细胞模型 [[m:model-c2s-scale|C2S-Scale]]。",
-   "en": "A sibling co-folding model [[m:model-alphafold3|AlphaFold 3]]; two earlier sequence-to-function models, one of which ([[m:model-borzoi|Borzoi]]) is both predecessor and comparator; at API launch the developers said thousands of scientists were testing it; Google DeepMind also built the single-cell model [[m:model-c2s-scale|C2S-Scale]] with Yale University and Google Research."
-  },
-  "related_models": [
-   "model-borzoi",
-   "model-alphafold3",
-   "model-c2s-scale",
-   "model-evo-2",
-   "model-ntv3"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "QTL 与因果性任务自评",
+        "en": "QTL and causality tasks"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "表达与可及性 QTL 的方向与系数相关性，以及在多模态分数上训练的监督分类器，均为开发方自建口径",
+        "en": "Direction and coefficient correlation for expression and accessibility QTLs, plus a supervised classifier trained on multimodal scores, all developer-defined"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "公开多重报告基因数据集",
+        "en": "Public reporter-assay datasets"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "两套公开 MPRA 数据上的剪接与调控评测，不在 44 项内",
+        "en": "Splicing and regulatory evaluations on two public MPRA datasets, outside the 44"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "第三方探针对比（2026-04）",
+        "en": "Third-party probing comparison (2026-04)"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "一项第三方工作称在另一基因组模型嵌入上训练的探针优于本模型；对象是探针而非零样本，不可直接对比",
+        "en": "A third-party study claims probes trained on another genome model's embeddings beat this model; those are probes rather than zero-shot runs and are not directly comparable"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "[[b:bench-38-bend|BEND]]",
+        "en": "[[b:bench-38-bend|BEND]]"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "原始论文未报告该 benchmark",
+        "en": "The original paper does not report this benchmark"
+      },
+      "source_type": "self"
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "所有胜负计数都是开发方自报，且对手是「每项任务各自最强的外部模型」，不是统一第三方榜单上的名次。",
-   "en": "All win counts are self-reported and measured against the strongest external model per task, not a rank on a common third-party board."
+  "claimed_advantage": {
+    "zh": "开发方称：单一模型在多数轨迹与变异效应评测上持平或优于各任务最强的外部模型，并把多模态预测合并在 1 Mb 上下文里。",
+    "en": "Developers report: one model matches or beats the strongest external model per task on most track and variant-effect evaluations, with multimodal prediction in a single 1 Mb context."
   },
-  {
-   "zh": "2025-06 预览版与期刊版的统计口径不同，引用必须注明版本。",
-   "en": "The 2025-06 preview and the journal version count differently; always state which version is cited."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "权重公开后仍未检出按站内 benchmark 协议的第三方评测；现有第三方工作用的是探针口径",
+    "en": "No third-party evaluation under a site benchmark protocol was found even after the weights were released; existing third-party work uses a probing setup"
   },
-  {
-   "zh": "[[b:bench-11-clinvar|ClinVar]] 侧只覆盖剪接相关类别，不能读成整体致病性分类可用。",
-   "en": "The [[b:bench-11-clinvar|ClinVar]] side covers splice-related classes only and does not show general pathogenicity classification is usable."
+  "background": {
+    "org_profile": {
+      "zh": "开发方 Google DeepMind 是 Alphabet 旗下的 AI 研究机构，总部伦敦；DeepMind 2010 年创立、2014 年被 Google 收购，2023-04-20 与 Google Research 的 Brain 团队合并为现名。员工数口径不一：媒体 2025-09 称约 5,600 人（含更广范围），另有数据公司统计英国法人 3,678 人（2025）。",
+      "en": "Google DeepMind, the developer, is Alphabet's AI research unit, headquartered in London. DeepMind was founded in 2010, acquired by Google in 2014 and merged with the Brain team of Google Research on 2023-04-20. Headcount figures differ: a 2025-09 media report cites about 5,600 (a wider remit), while a data provider counts 3,678 for the UK entity (2025)."
+    },
+    "funding": {
+      "zh": "由 Alphabet 集团内部研发预算支持，无独立融资。同集团的 AI 药物设计公司 Isomorphic Labs（2021 年从 Alphabet 内部分拆）独立对外融资：2025-03-31 首轮 6 亿美元，2026-05-12 宣布 21 亿美元 B 轮，2026-11-17 另宣布 50 亿美元 C 轮。",
+      "en": "Funded from Alphabet's internal R&D budget, with no separate financing. Isomorphic Labs, a sister AI drug-design company spun out within Alphabet in 2021, raises outside capital on its own: a USD 600 million first round on 2025-03-31, a USD 2.1 billion Series B announced 2026-05-12 and a USD 5 billion Series C announced 2026-11-17."
+    },
+    "products_partnerships": {
+      "zh": "同门有共折叠模型 [[m:model-alphafold3|AlphaFold 3]]；前作为两代序列到功能模型（其中 [[m:model-borzoi|Borzoi]] 既是前作也是对照）；API 发布时开发方称已有数千名科学家试用；Google DeepMind 另与耶鲁大学、Google Research 合作开发单细胞模型 [[m:model-c2s-scale|C2S-Scale]]。",
+      "en": "A sibling co-folding model [[m:model-alphafold3|AlphaFold 3]]; two earlier sequence-to-function models, one of which ([[m:model-borzoi|Borzoi]]) is both predecessor and comparator; at API launch the developers said thousands of scientists were testing it; Google DeepMind also built the single-cell model [[m:model-c2s-scale|C2S-Scale]] with Yale University and Google Research."
+    },
+    "related_models": [
+      "model-borzoi",
+      "model-alphafold3",
+      "model-c2s-scale",
+      "model-evo-2",
+      "model-ntv3"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "长程调控（逾 100 kb 的增强子—基因关系）是论文自承的弱项；[[b:bench-37-traitgym|TraitGym]] 只用了变异集。",
-   "en": "Long-range regulation (enhancer-gene links beyond 100 kb) is an acknowledged weakness, and only [[b:bench-37-traitgym|TraitGym]]'s variant sets were used."
-  }
- ],
- "caveats": [
-  {
-   "zh": "两版（预览与期刊）统计口径不同，不可混用。",
-   "en": "The preview and journal versions count differently and must not be mixed."
+  "reading_notes": [
+    {
+      "zh": "所有胜负计数都是开发方自报，且对手是「每项任务各自最强的外部模型」，不是统一第三方榜单上的名次。",
+      "en": "All win counts are self-reported and measured against the strongest external model per task, not a rank on a common third-party board."
+    },
+    {
+      "zh": "2025-06 预览版与期刊版的统计口径不同，引用必须注明版本。",
+      "en": "The 2025-06 preview and the journal version count differently; always state which version is cited."
+    },
+    {
+      "zh": "[[b:bench-11-clinvar|ClinVar]] 侧只覆盖剪接相关类别，不能读成整体致病性分类可用。",
+      "en": "The [[b:bench-11-clinvar|ClinVar]] side covers splice-related classes only and does not show general pathogenicity classification is usable."
+    },
+    {
+      "zh": "长程调控（逾 100 kb 的增强子—基因关系）是论文自承的弱项；[[b:bench-37-traitgym|TraitGym]] 只用了变异集。",
+      "en": "Long-range regulation (enhancer-gene links beyond 100 kb) is an acknowledged weakness, and only [[b:bench-37-traitgym|TraitGym]]'s variant sets were used."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "两版（预览与期刊）统计口径不同，不可混用。",
+      "en": "The preview and journal versions count differently and must not be mixed."
+    },
+    {
+      "zh": "权重受非商业条款约束；发布版是否含某一组织数据，模型卡与论文表述冲突。",
+      "en": "Weights carry non-commercial terms, and the model card and paper conflict on whether one tissue dataset is in the released version."
+    },
+    {
+      "zh": "站内 benchmark 全为自报，无第三方可引数值。",
+      "en": "All site benchmark entries are self-reported; no third-party figures are citable."
+    },
+    {
+      "zh": "后继模型只经 API 提供，权重与评测细节未公开。",
+      "en": "The successor is API-only, with weights and evaluation detail undisclosed."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "title": {
+        "zh": "期刊论文",
+        "en": "Journal paper"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851941/",
+      "title": {
+        "zh": "期刊全文（公开库）",
+        "en": "Journal full text (public archive)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+      "title": {
+        "zh": "开发方博客（预览版）",
+        "en": "Developer blog (preview)"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "title": {
+        "zh": "开发方博客（后继模型）",
+        "en": "Developer blog (successor model)"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphagenome_research",
+      "title": {
+        "zh": "代码与权重仓库",
+        "en": "Code and weights repository"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": "无 2026 年事件",
+      "now": "2026-11-11 后继模型 AlphaGenome 2 发布（API v2.0.0）",
+      "source_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "status",
+      "was": "活跃",
+      "now": "已被后继取代",
+      "source_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://www.isomorphiclabs.com/press/isomorphic-labs-funding",
+      "date_found": "2026-12-09"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.official_announcement",
+    "training_data.a_public"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/alphagenome/"
   },
-  {
-   "zh": "权重受非商业条款约束；发布版是否含某一组织数据，模型卡与论文表述冲突。",
-   "en": "Weights carry non-commercial terms, and the model card and paper conflict on whether one tissue dataset is in the released version."
+  "names_full_null_reason": {
+    "zh": "官方只用模型名",
+    "en": "The developer uses the model name only"
   },
-  {
-   "zh": "站内 benchmark 全为自报，无第三方可引数值。",
-   "en": "All site benchmark entries are self-reported; no third-party figures are citable."
+  "n_benchmarks_reported": {
+    "counted": 3,
+    "by_relation": {
+      "self-reported-official-protocol": 1,
+      "self-reported-modified-protocol": 2
+    }
   },
-  {
-   "zh": "后继模型只经 API 提供，权重与评测细节未公开。",
-   "en": "The successor is API-only, with weights and evaluation detail undisclosed."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "title": {
-    "zh": "期刊论文",
-    "en": "Journal paper"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851941/",
-   "title": {
-    "zh": "期刊全文（公开库）",
-    "en": "Journal full text (public archive)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
-   "title": {
-    "zh": "开发方博客（预览版）",
-    "en": "Developer blog (preview)"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "title": {
-    "zh": "开发方博客（后继模型）",
-    "en": "Developer blog (successor model)"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://github.com/google-deepmind/alphagenome_research",
-   "title": {
-    "zh": "代码与权重仓库",
-    "en": "Code and weights repository"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": "无 2026 年事件",
-   "now": "2026-11-11 后继模型 AlphaGenome 2 发布（API v2.0.0）",
-   "source_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "status",
-   "was": "活跃",
-   "now": "已被后继取代",
-   "source_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://www.isomorphiclabs.com/press/isomorphic-labs-funding",
-   "date_found": "2026-12-09"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.official_announcement",
-  "training_data.a_public"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-alphagenome/",
-  "en": "/bio/benchmark/models/alphagenome/"
- },
- "names_full_null_reason": {
-  "zh": "官方只用模型名",
-  "en": "The developer uses the model name only"
- },
- "n_benchmarks_reported": {
-  "counted": 3,
-  "by_relation": {
-   "self-reported-official-protocol": 1,
-   "self-reported-modified-protocol": 2
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

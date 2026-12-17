@@ -1,448 +1,441 @@
 {
- "id": "model-openadmet-models",
- "kind": "model",
- "short_slug": "openadmet-models",
- "names": {
-  "display": {
-   "zh": "OpenADMET models / Anvil",
-   "en": "OpenADMET models / Anvil"
+  "id": "model-openadmet-models",
+  "kind": "model",
+  "short_slug": "openadmet-models",
+  "names": {
+    "display": {
+      "zh": "OpenADMET models / Anvil",
+      "en": "OpenADMET models / Anvil"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "仓库与文档只用 openadmet-models 与 Anvil 两个名称，未给展开",
+      "en": "The repository and documentation use only the names openadmet-models and Anvil, with no expansion"
+    },
+    "aliases": [
+      "OpenADMET models",
+      "openadmet-models",
+      "OpenADMET Anvil",
+      "openadmet anvil"
+    ],
+    "ambiguous_aliases": [
+      "Anvil",
+      "OpenADMET",
+      "CheMeleon-baseline"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "仓库与文档只用 openadmet-models 与 Anvil 两个名称，未给展开",
-   "en": "The repository and documentation use only the names openadmet-models and Anvil, with no expansion"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "openadmet-models (library and Anvil workflows)",
+        "id_or_null": "model-openadmet-models",
+        "first_release": {
+          "date": "2025-10-23",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "GitHub 首个发布 v0.1.0-alpha",
+            "en": "First GitHub release v0.1.0-alpha"
+          },
+          "event_kind": "code-release",
+          "timestamp_utc": "2025-10-23T22:42:01Z",
+          "source_url": "https://github.com/OpenADMET/openadmet-models/releases/tag/v0.1.0-alpha",
+          "verification": "verified",
+          "note": {
+            "zh": "仓库 2025-01-20 创建，不作依据",
+            "en": "The repository was created on 2025-01-20, which is not used"
+          }
+        }
+      },
+      {
+        "name": "18 open models on Hugging Face (organisation openadmet)",
+        "id_or_null": null,
+        "first_release": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "Hugging Face 上各模型无单独发布声明，只有仓库创建时间戳（最早 2025-11-13）",
+            "en": "The Hugging Face models carry no separate release statement, only repository creation timestamps (earliest 2025-11-13)"
+          },
+          "event_kind": "new-weights",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/openadmet",
+          "verification": "unverified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "foundation-models 仓库（CheMeleon 预训练与微调实验）与盲测挑战的数据集不在本条内；CheMeleon 本身另有条目",
+      "en": "The foundation-models repository (CheMeleon pretraining and fine-tuning experiments) and the blind-challenge datasets are out of scope; CheMeleon itself has its own entry"
+    }
   },
-  "aliases": [
-   "OpenADMET models",
-   "openadmet-models",
-   "OpenADMET Anvil",
-   "openadmet anvil"
+  "family_null_reason": null,
+  "domain": "small-molecule",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "OpenADMET 的 ADMET 机器学习工作流（Anvil）与 Hugging Face 上已发布的基线模型",
+    "en": "OpenADMET's ADMET machine-learning workflow (Anvil) and the baseline models it released on Hugging Face"
+  },
+  "org": {
+    "names": [
+      "Open Molecular Software Foundation (OMSF), administering OpenADMET",
+      "University of California, San Francisco",
+      "Octant",
+      "Memorial Sloan Kettering Cancer Center"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "OpenADMET 由非营利基金会管理，项目人员来自基金会、两所学术机构与生物技术公司 Octant",
+    "en": "OpenADMET is administered by a nonprofit foundation, with project personnel from the foundation, two academic institutions and the biotech company Octant"
+  },
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": [
-   "Anvil",
-   "OpenADMET",
-   "CheMeleon-baseline"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "openadmet-models (library and Anvil workflows)",
-    "id_or_null": "model-openadmet-models",
-    "first_release": {
-     "date": "2025-10-23",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "model_class": {
+    "zh": "ADMET 建模工作流与基线模型集合",
+    "en": "ADMET modelling workflow and baseline models"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0 (Hugging Face licence tags of the 18 openadmet models; none gated)",
+    "code_license": "Apache-2.0 (openadmet-models LICENSE since 2025-12-09; its README still says MIT); the foundation-models repository is MIT",
+    "license_changed": {
+      "date": "2025-12-09",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 提交：openadmet-models 许可由 MIT 改为 Apache-2.0",
+        "en": "GitHub commit: the openadmet-models licence changed from MIT to Apache-2.0"
+      },
+      "event_kind": "documentation-update",
+      "timestamp_utc": "2025-12-09T21:12:31Z",
+      "source_url": "https://github.com/OpenADMET/openadmet-models/commits/main/LICENSE",
+      "verification": "verified",
+      "note": null
+    },
+    "note": {
+      "zh": "代码 Apache-2.0；Hugging Face 上的模型同为 Apache-2.0、无申请门槛；README 仍写 MIT",
+      "en": "Code is Apache-2.0 and the Hugging Face models are Apache-2.0 with no gate; the README still says MIT"
+    }
+  },
+  "first_release": {
+    "date": "2025-10-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "GitHub 首个发布 v0.1.0-alpha",
       "en": "First GitHub release v0.1.0-alpha"
-     },
-     "event_kind": "code-release",
-     "timestamp_utc": "2025-10-23T22:42:01Z",
-     "source_url": "https://github.com/OpenADMET/openadmet-models/releases/tag/v0.1.0-alpha",
-     "verification": "verified",
-     "note": {
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": "2025-10-23T22:42:01Z",
+    "source_url": "https://github.com/OpenADMET/openadmet-models/releases/tag/v0.1.0-alpha",
+    "verification": "verified",
+    "note": {
       "zh": "仓库 2025-01-20 创建，不作依据",
       "en": "The repository was created on 2025-01-20, which is not used"
-     }
     }
-   },
-   {
-    "name": "18 open models on Hugging Face (organisation openadmet)",
-    "id_or_null": null,
-    "first_release": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "Hugging Face 上各模型无单独发布声明，只有仓库创建时间戳（最早 2025-11-13）",
-      "en": "The Hugging Face models carry no separate release statement, only repository creation timestamps (earliest 2025-11-13)"
-     },
-     "event_kind": "new-weights",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/openadmet",
-     "verification": "unverified",
-     "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-10-23",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 首个发布 v0.1.0-alpha",
+        "en": "First GitHub release v0.1.0-alpha"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2025-10-23T22:42:01Z",
+      "source_url": "https://github.com/OpenADMET/openadmet-models/releases/tag/v0.1.0-alpha",
+      "verification": "verified",
+      "note": {
+        "zh": "仓库 2025-01-20 创建，不作依据",
+        "en": "The repository was created on 2025-01-20, which is not used"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-11-19",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 发布 v0.3.0",
+      "en": "GitHub release v0.3.0"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": "2026-11-19T03:35:42Z",
+    "source_url": "https://github.com/OpenADMET/openadmet-models/releases/tag/v0.3.0",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "v0.3.0 加入 TabICL v2、CheMeleon 嵌入与 Monroe 特征化等；主分支 2026-12-08 仍有提交",
+      "en": "v0.3.0 adds TabICL v2, a CheMeleon embedding featurizer, Monroe featurization and more; the main branch still had commits on 2026-12-08"
     }
-   }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "v0.3.0 于 2026-11-19 发布；Hugging Face 最新模型 2026-11-13",
+    "en": "v0.3.0 released 2026-11-19; the newest Hugging Face model dates from 2026-11-13"
+  },
+  "what_it_does": {
+    "zh": "OpenADMET 的开源建模库：含传统机器学习、深度学习（Chemprop、TabPFN、TabICL 等）与主动学习流程，用 Anvil 工作流（命令 openadmet anvil）完成训练。Hugging Face 上另有 18 个已训练的 ADMET 基线模型（CYP、PXR、清除率、LogD 等），多以 CheMeleon 或 Chemprop 基础模型初始化。",
+    "en": "OpenADMET's open-source modelling library: traditional machine learning, deep learning (Chemprop, TabPFN, TabICL and others) and active-learning workflows, trained through Anvil workflows (the openadmet anvil command). Hugging Face also hosts 18 trained ADMET baseline models (CYP, PXR, clearance, LogD and others), mostly initialised from CheMeleon or Chemprop foundation models."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "ChEMBL 汇总数据，加 ASAP-Polaris、ExpansionRx 等盲测公开数据集（CC-BY 4.0）",
+        "en": "Aggregated ChEMBL data plus public blind-challenge datasets such as ASAP-Polaris and ExpansionRx (CC BY 4.0)"
+      },
+      "source_url": "https://huggingface.co/openadmet/microsomal-clearance-chemeleon-v1"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "各模型卡所列数据均为公开发布的数据集",
+        "en": "The data listed on the model cards are all publicly released datasets"
+      },
+      "source_url": "https://huggingface.co/openadmet/microsomal-clearance-chemeleon-v1"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "yes",
+      "detail": {
+        "zh": "PXR 等模型用 Octant 为 OpenADMET 生成的实验数据（已公开）",
+        "en": "Models such as the PXR one use experimental data Octant generated for OpenADMET (released publicly)"
+      },
+      "source_url": "https://huggingface.co/openadmet/pxr-chemeleon-v1"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://huggingface.co/openadmet/pxr-chemeleon-v1"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "盲测榜上的未归属条目",
+        "en": "Unattributed entries on a blind-challenge board"
+      },
+      "category": "none-disclosed",
+      "detail": {
+        "zh": "ExpansionRx 榜有 baseline_v7、baseline_v2、openadmet-dummy 等条目，页面未说明方法，未归入本套件",
+        "en": "The ExpansionRx board has entries named baseline_v7, baseline_v2 and openadmet-dummy; the page gives no method, so they are not attributed to this suite"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "CheMeleon 预训练改进实验",
+        "en": "CheMeleon pretraining experiments"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "MiniMol 嵌入作预训练目标使 MAE 平均降约 6%；无统计显著的全面提升，未发布 CheMeleon2（官方博客，自报）",
+        "en": "MiniMol embeddings as a pretraining target cut MAE by about 6%; no significant across-the-board gain, and no CheMeleon2 was released (official blog, self-reported)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "基线模型卡的自述",
+        "en": "Self-description on a baseline model card"
+      },
+      "category": "self-report",
+      "detail": {
+        "zh": "CYP 基线卡称其为公开数据训练的基线，“性能相当差”，且全量训练、无留出评估",
+        "en": "The CYP baseline card calls it a baseline trained on public data whose performance is 'quite poor', trained on all data with no held-out evaluation"
+      },
+      "source_type": "self"
+    }
   ],
-  "boundary": {
-   "zh": "foundation-models 仓库（CheMeleon 预训练与微调实验）与盲测挑战的数据集不在本条内；CheMeleon 本身另有条目",
-   "en": "The foundation-models repository (CheMeleon pretraining and fine-tuning experiments) and the blind-challenge datasets are out of scope; CheMeleon itself has its own entry"
-  }
- },
- "family_null_reason": null,
- "domain": "small-molecule",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "OpenADMET 的 ADMET 机器学习工作流（Anvil）与 Hugging Face 上已发布的基线模型",
-  "en": "OpenADMET's ADMET machine-learning workflow (Anvil) and the baseline models it released on Hugging Face"
- },
- "org": {
-  "names": [
-   "Open Molecular Software Foundation (OMSF), administering OpenADMET",
-   "University of California, San Francisco",
-   "Octant",
-   "Memorial Sloan Kettering Cancer Center"
+  "claimed_advantage": {
+    "zh": "开发方称：目标是提供一致、灵活的 ADMET 建模框架，不求覆盖所有最新架构。",
+    "en": "Developers state the aim is a consistent, flexible ADMET modelling framework, not coverage of every state-of-the-art architecture."
+  },
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "盲测榜上未检出能确认由本套件产生的条目",
+    "en": "No entry on the blind-challenge boards could be confirmed as produced by this suite"
+  },
+  "background": {
+    "org_profile": {
+      "zh": "OpenADMET 是由 Open Molecular Software Foundation 管理的开放科学联盟，项目人员来自该基金会、UCSF、Octant 与 MSKCC，目标是建立小分子安全与毒性的开放预测模型。",
+      "en": "OpenADMET is an open-science coalition administered by the Open Molecular Software Foundation, with personnel from the foundation, UCSF, Octant and MSKCC, aiming at open predictive models of small-molecule safety and toxicity."
+    },
+    "funding": {
+      "zh": "Hugging Face 组织说明：初始资助来自 ARPA-H 项目 AVOID-OME，其后有 Gates Foundation 与 Schrodinger 资助，Astera Institute 资助代谢数据集扩充。",
+      "en": "The Hugging Face organisation page says initial funding came from the ARPA-H grant AVOID-OME, followed by the Gates Foundation and Schrodinger, with the Astera Institute funding metabolism dataset expansion."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "官网称有 18 个开放模型与 12 个 CC-BY 数据集，并举办 ExpansionRx、PXR、CYP 等盲测挑战；另有 foundation-models 与 Anvil 示例配方仓库。",
+      "en": "The website lists 18 open models and 12 CC-BY datasets and blind challenges such as ExpansionRx, PXR and CYP; there are also a foundation-models repository and a repository of example Anvil recipes."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-chemeleon",
+      "model-chemprop-v2",
+      "model-minimol"
+    ]
+  },
+  "reading_notes": [
+    {
+      "zh": "这是工作流加基线模型的集合，没有单一的“OpenADMET 模型”可引用成绩。",
+      "en": "This is a collection of workflows and baseline models; there is no single 'OpenADMET model' to cite a score for."
+    },
+    {
+      "zh": "CYP 盲测榜上的 CheMeleon-baseline 条目在本站记在 CheMeleon 名下，本条不重复登记。",
+      "en": "The CheMeleon-baseline entry on the CYP blind-challenge board is recorded under CheMeleon on this site and is not registered again here."
+    },
+    {
+      "zh": "基线模型卡自述性能较差，且为全量训练、无留出集。",
+      "en": "The baseline model cards describe their own performance as poor and were trained on all data with no held-out set."
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "OpenADMET 由非营利基金会管理，项目人员来自基金会、两所学术机构与生物技术公司 Octant",
-  "en": "OpenADMET is administered by a nonprofit foundation, with project personnel from the foundation, two academic institutions and the biotech company Octant"
- },
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "ADMET 建模工作流与基线模型集合",
-  "en": "ADMET modelling workflow and baseline models"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0 (Hugging Face licence tags of the 18 openadmet models; none gated)",
-  "code_license": "Apache-2.0 (openadmet-models LICENSE since 2025-12-09; its README still says MIT); the foundation-models repository is MIT",
-  "license_changed": {
-   "date": "2025-12-09",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 提交：openadmet-models 许可由 MIT 改为 Apache-2.0",
-    "en": "GitHub commit: the openadmet-models licence changed from MIT to Apache-2.0"
-   },
-   "event_kind": "documentation-update",
-   "timestamp_utc": "2025-12-09T21:12:31Z",
-   "source_url": "https://github.com/OpenADMET/openadmet-models/commits/main/LICENSE",
-   "verification": "verified",
-   "note": null
+  "caveats": [
+    {
+      "zh": "README 写 MIT，但 LICENSE 自 2025-12-09 起为 Apache-2.0；foundation-models 仓库为 MIT。",
+      "en": "The README says MIT, but the LICENSE has been Apache-2.0 since 2025-12-09; the foundation-models repository is MIT."
+    },
+    {
+      "zh": "条目是软件库加 18 个基线模型，各模型的数据、版本与许可以各自模型卡为准。",
+      "en": "The entry is a software library plus 18 baseline models; data, versions and licences follow each model card."
+    },
+    {
+      "zh": "ExpansionRx、PXR、CYP 盲测榜上未检出能确认由本套件产生的条目，故无配对。",
+      "en": "No entry on the ExpansionRx, PXR or CYP boards could be confirmed as produced by this suite, so there is no pairing."
+    },
+    {
+      "zh": "首发取 GitHub 首个发布 v0.1.0-alpha（2025-10-23）；仓库 2025-01 创建不作依据。",
+      "en": "First release is the first GitHub release v0.1.0-alpha (2025-10-23); the repository's creation in 2025-01 is not used."
+    },
+    {
+      "zh": "无 PyPI 包；官方安装方式是克隆仓库后用 pixi、uv、pip 或 conda 安装。",
+      "en": "There is no PyPI package; the official installation clones the repository and installs with pixi, uv, pip or conda."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/OpenADMET/openadmet-models",
+      "title": {
+        "zh": "openadmet-models 官方仓库（README、LICENSE）",
+        "en": "openadmet-models official repository (README, LICENSE)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OpenADMET/openadmet-models/releases",
+      "title": {
+        "zh": "openadmet-models 发布页（v0.1.0-alpha 至 v0.3.0）",
+        "en": "openadmet-models releases (v0.1.0-alpha to v0.3.0)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://docs.openadmet.org",
+      "title": {
+        "zh": "OpenADMET 文档站",
+        "en": "OpenADMET documentation site"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OpenADMET/foundation-models",
+      "title": {
+        "zh": "foundation-models 官方仓库",
+        "en": "foundation-models official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/openadmet",
+      "title": {
+        "zh": "Hugging Face 组织页（18 个模型）",
+        "en": "Hugging Face organisation page (18 models)"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/openadmet/pxr-chemeleon-v1",
+      "title": {
+        "zh": "PXR 模型卡示例",
+        "en": "PXR model card example"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://openadmet-readme.static.hf.space/README.md",
+      "title": {
+        "zh": "OpenADMET 组织说明（资助与合作机构）",
+        "en": "OpenADMET organisation README (funding and partners)"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://openadmet.org/",
+      "title": {
+        "zh": "OpenADMET 官网",
+        "en": "OpenADMET website"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://openadmet.ghost.io/throwing-everything-and-the-kitchen-sink-at-chemeleon/",
+      "title": {
+        "zh": "CheMeleon 预训练实验博客（2026-08-04）",
+        "en": "CheMeleon pretraining experiments blog (2026-08-04)"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
+      "title": {
+        "zh": "ExpansionRx 盲测榜",
+        "en": "ExpansionRx blind-challenge board"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "background.funding (the UCSF and news pages returned 403; only the Hugging Face organisation README used)",
+    "other_evaluations[0] (provenance of the baseline_v7 and baseline_v2 rows not stated)",
+    "release_milestones (earlier history of the Anvil workflow not checked)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/openadmet-models/"
   },
-  "note": {
-   "zh": "代码 Apache-2.0；Hugging Face 上的模型同为 Apache-2.0、无申请门槛；README 仍写 MIT",
-   "en": "Code is Apache-2.0 and the Hugging Face models are Apache-2.0 with no gate; the README still says MIT"
-  }
- },
- "first_release": {
-  "date": "2025-10-23",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 首个发布 v0.1.0-alpha",
-   "en": "First GitHub release v0.1.0-alpha"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {}
   },
-  "event_kind": "code-release",
-  "timestamp_utc": "2025-10-23T22:42:01Z",
-  "source_url": "https://github.com/OpenADMET/openadmet-models/releases/tag/v0.1.0-alpha",
-  "verification": "verified",
-  "note": {
-   "zh": "仓库 2025-01-20 创建，不作依据",
-   "en": "The repository was created on 2025-01-20, which is not used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-10-23",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 首个发布 v0.1.0-alpha",
-    "en": "First GitHub release v0.1.0-alpha"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2025-10-23T22:42:01Z",
-   "source_url": "https://github.com/OpenADMET/openadmet-models/releases/tag/v0.1.0-alpha",
-   "verification": "verified",
-   "note": {
-    "zh": "仓库 2025-01-20 创建，不作依据",
-    "en": "The repository was created on 2025-01-20, which is not used"
-   }
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-11-19",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 v0.3.0",
-   "en": "GitHub release v0.3.0"
-  },
-  "event_kind": "new-version",
-  "timestamp_utc": "2026-11-19T03:35:42Z",
-  "source_url": "https://github.com/OpenADMET/openadmet-models/releases/tag/v0.3.0",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "v0.3.0 加入 TabICL v2、CheMeleon 嵌入与 Monroe 特征化等；主分支 2026-12-08 仍有提交",
-   "en": "v0.3.0 adds TabICL v2, a CheMeleon embedding featurizer, Monroe featurization and more; the main branch still had commits on 2026-12-08"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "v0.3.0 于 2026-11-19 发布；Hugging Face 最新模型 2026-11-13",
-  "en": "v0.3.0 released 2026-11-19; the newest Hugging Face model dates from 2026-11-13"
- },
- "what_it_does": {
-  "zh": "OpenADMET 的开源建模库：含传统机器学习、深度学习（Chemprop、TabPFN、TabICL 等）与主动学习流程，用 Anvil 工作流（命令 openadmet anvil）完成训练。Hugging Face 上另有 18 个已训练的 ADMET 基线模型（CYP、PXR、清除率、LogD 等），多以 CheMeleon 或 Chemprop 基础模型初始化。",
-  "en": "OpenADMET's open-source modelling library: traditional machine learning, deep learning (Chemprop, TabPFN, TabICL and others) and active-learning workflows, trained through Anvil workflows (the openadmet anvil command). Hugging Face also hosts 18 trained ADMET baseline models (CYP, PXR, clearance, LogD and others), mostly initialised from CheMeleon or Chemprop foundation models."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "ChEMBL 汇总数据，加 ASAP-Polaris、ExpansionRx 等盲测公开数据集（CC-BY 4.0）",
-    "en": "Aggregated ChEMBL data plus public blind-challenge datasets such as ASAP-Polaris and ExpansionRx (CC BY 4.0)"
-   },
-   "source_url": "https://huggingface.co/openadmet/microsomal-clearance-chemeleon-v1"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "各模型卡所列数据均为公开发布的数据集",
-    "en": "The data listed on the model cards are all publicly released datasets"
-   },
-   "source_url": "https://huggingface.co/openadmet/microsomal-clearance-chemeleon-v1"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "yes",
-   "detail": {
-    "zh": "PXR 等模型用 Octant 为 OpenADMET 生成的实验数据（已公开）",
-    "en": "Models such as the PXR one use experimental data Octant generated for OpenADMET (released publicly)"
-   },
-   "source_url": "https://huggingface.co/openadmet/pxr-chemeleon-v1"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://huggingface.co/openadmet/pxr-chemeleon-v1"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "盲测榜上的未归属条目",
-    "en": "Unattributed entries on a blind-challenge board"
-   },
-   "category": "none-disclosed",
-   "detail": {
-    "zh": "ExpansionRx 榜有 baseline_v7、baseline_v2、openadmet-dummy 等条目，页面未说明方法，未归入本套件",
-    "en": "The ExpansionRx board has entries named baseline_v7, baseline_v2 and openadmet-dummy; the page gives no method, so they are not attributed to this suite"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "CheMeleon 预训练改进实验",
-    "en": "CheMeleon pretraining experiments"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "MiniMol 嵌入作预训练目标使 MAE 平均降约 6%；无统计显著的全面提升，未发布 CheMeleon2（官方博客，自报）",
-    "en": "MiniMol embeddings as a pretraining target cut MAE by about 6%; no significant across-the-board gain, and no CheMeleon2 was released (official blog, self-reported)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "基线模型卡的自述",
-    "en": "Self-description on a baseline model card"
-   },
-   "category": "self-report",
-   "detail": {
-    "zh": "CYP 基线卡称其为公开数据训练的基线，“性能相当差”，且全量训练、无留出评估",
-    "en": "The CYP baseline card calls it a baseline trained on public data whose performance is 'quite poor', trained on all data with no held-out evaluation"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：目标是提供一致、灵活的 ADMET 建模框架，不求覆盖所有最新架构。",
-  "en": "Developers state the aim is a consistent, flexible ADMET modelling framework, not coverage of every state-of-the-art architecture."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "盲测榜上未检出能确认由本套件产生的条目",
-  "en": "No entry on the blind-challenge boards could be confirmed as produced by this suite"
- },
- "background": {
-  "org_profile": {
-   "zh": "OpenADMET 是由 Open Molecular Software Foundation 管理的开放科学联盟，项目人员来自该基金会、UCSF、Octant 与 MSKCC，目标是建立小分子安全与毒性的开放预测模型。",
-   "en": "OpenADMET is an open-science coalition administered by the Open Molecular Software Foundation, with personnel from the foundation, UCSF, Octant and MSKCC, aiming at open predictive models of small-molecule safety and toxicity."
-  },
-  "funding": {
-   "zh": "Hugging Face 组织说明：初始资助来自 ARPA-H 项目 AVOID-OME，其后有 Gates Foundation 与 Schrodinger 资助，Astera Institute 资助代谢数据集扩充。",
-   "en": "The Hugging Face organisation page says initial funding came from the ARPA-H grant AVOID-OME, followed by the Gates Foundation and Schrodinger, with the Astera Institute funding metabolism dataset expansion."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "官网称有 18 个开放模型与 12 个 CC-BY 数据集，并举办 ExpansionRx、PXR、CYP 等盲测挑战；另有 foundation-models 与 Anvil 示例配方仓库。",
-   "en": "The website lists 18 open models and 12 CC-BY datasets and blind challenges such as ExpansionRx, PXR and CYP; there are also a foundation-models repository and a repository of example Anvil recipes."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-chemeleon",
-   "model-chemprop-v2",
-   "model-minimol"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "这是工作流加基线模型的集合，没有单一的“OpenADMET 模型”可引用成绩。",
-   "en": "This is a collection of workflows and baseline models; there is no single 'OpenADMET model' to cite a score for."
-  },
-  {
-   "zh": "CYP 盲测榜上的 CheMeleon-baseline 条目在本站记在 CheMeleon 名下，本条不重复登记。",
-   "en": "The CheMeleon-baseline entry on the CYP blind-challenge board is recorded under CheMeleon on this site and is not registered again here."
-  },
-  {
-   "zh": "基线模型卡自述性能较差，且为全量训练、无留出集。",
-   "en": "The baseline model cards describe their own performance as poor and were trained on all data with no held-out set."
-  }
- ],
- "caveats": [
-  {
-   "zh": "README 写 MIT，但 LICENSE 自 2025-12-09 起为 Apache-2.0；foundation-models 仓库为 MIT。",
-   "en": "The README says MIT, but the LICENSE has been Apache-2.0 since 2025-12-09; the foundation-models repository is MIT."
-  },
-  {
-   "zh": "条目是软件库加 18 个基线模型，各模型的数据、版本与许可以各自模型卡为准。",
-   "en": "The entry is a software library plus 18 baseline models; data, versions and licences follow each model card."
-  },
-  {
-   "zh": "ExpansionRx、PXR、CYP 盲测榜上未检出能确认由本套件产生的条目，故无配对。",
-   "en": "No entry on the ExpansionRx, PXR or CYP boards could be confirmed as produced by this suite, so there is no pairing."
-  },
-  {
-   "zh": "首发取 GitHub 首个发布 v0.1.0-alpha（2025-10-23）；仓库 2025-01 创建不作依据。",
-   "en": "First release is the first GitHub release v0.1.0-alpha (2025-10-23); the repository's creation in 2025-01 is not used."
-  },
-  {
-   "zh": "无 PyPI 包；官方安装方式是克隆仓库后用 pixi、uv、pip 或 conda 安装。",
-   "en": "There is no PyPI package; the official installation clones the repository and installs with pixi, uv, pip or conda."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/OpenADMET/openadmet-models",
-   "title": {
-    "zh": "openadmet-models 官方仓库（README、LICENSE）",
-    "en": "openadmet-models official repository (README, LICENSE)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OpenADMET/openadmet-models/releases",
-   "title": {
-    "zh": "openadmet-models 发布页（v0.1.0-alpha 至 v0.3.0）",
-    "en": "openadmet-models releases (v0.1.0-alpha to v0.3.0)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://docs.openadmet.org",
-   "title": {
-    "zh": "OpenADMET 文档站",
-    "en": "OpenADMET documentation site"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OpenADMET/foundation-models",
-   "title": {
-    "zh": "foundation-models 官方仓库",
-    "en": "foundation-models official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/openadmet",
-   "title": {
-    "zh": "Hugging Face 组织页（18 个模型）",
-    "en": "Hugging Face organisation page (18 models)"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/openadmet/pxr-chemeleon-v1",
-   "title": {
-    "zh": "PXR 模型卡示例",
-    "en": "PXR model card example"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://openadmet-readme.static.hf.space/README.md",
-   "title": {
-    "zh": "OpenADMET 组织说明（资助与合作机构）",
-    "en": "OpenADMET organisation README (funding and partners)"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://openadmet.org/",
-   "title": {
-    "zh": "OpenADMET 官网",
-    "en": "OpenADMET website"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://openadmet.ghost.io/throwing-everything-and-the-kitchen-sink-at-chemeleon/",
-   "title": {
-    "zh": "CheMeleon 预训练实验博客（2026-08-04）",
-    "en": "CheMeleon pretraining experiments blog (2026-08-04)"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/spaces/openadmet/OpenADMET-ExpansionRx-Challenge",
-   "title": {
-    "zh": "ExpansionRx 盲测榜",
-    "en": "ExpansionRx blind-challenge board"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "background.funding (the UCSF and news pages returned 403; only the Hugging Face organisation README used)",
-  "other_evaluations[0] (provenance of the baseline_v7 and baseline_v2 rows not stated)",
-  "release_milestones (earlier history of the Anvil workflow not checked)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-openadmet-models/",
-  "en": "/bio/benchmark/models/openadmet-models/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {}
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

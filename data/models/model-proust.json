@@ -1,338 +1,331 @@
 {
- "id": "model-proust",
- "kind": "model",
- "short_slug": "proust",
- "names": {
-  "display": {
-   "zh": "Proust",
-   "en": "Proust"
+  "id": "model-proust",
+  "kind": "model",
+  "short_slug": "proust",
+  "names": {
+    "display": {
+      "zh": "Proust",
+      "en": "Proust"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文与模型卡只用 Proust 一词，无展开",
+      "en": "The paper and model card use only the name Proust, with no expansion"
+    },
+    "aliases": [
+      "Proust",
+      "Proust v0",
+      "proust_v0"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文与模型卡只用 Proust 一词，无展开",
-   "en": "The paper and model card use only the name Proust, with no expansion"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖已发布的 Proust v0 检查点",
+    "en": "Covers only the released Proust v0 checkpoint"
   },
-  "aliases": [
-   "Proust",
-   "Proust v0",
-   "proust_v0"
+  "domain": "protein",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "3.09 亿参数、保留生成能力的因果蛋白语言模型，用于零样本适应度估计",
+    "en": "309M-parameter causal protein language model for zero-shot fitness estimation that keeps generation ability"
+  },
+  "org": {
+    "names": [
+      "Independent researcher (no institution stated)"
+    ]
+  },
+  "org_type": "open-source-community",
+  "org_type_note": {
+    "zh": "单人独立研究者，论文与仓库均未署机构",
+    "en": "A single independent researcher; neither paper nor repository names an institution"
+  },
+  "country": [],
+  "model_class": {
+    "zh": "因果蛋白语言模型",
+    "en": "Causal protein language model"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "PolyForm Noncommercial 1.0.0 (model card)",
+    "code_license": "PolyForm Noncommercial 1.0.0",
+    "license_changed": {
+      "date": "2026-05-03",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "提交“改用 PolyForm Noncommercial”：此前仓库无 LICENSE 文件，pyproject 与 README 写 CC-BY-NC-SA-2.0",
+        "en": "Commit 'switch to PolyForm Noncommercial': before it the repository had no LICENSE file and pyproject/README said CC-BY-NC-SA-2.0"
+      },
+      "event_kind": "patch",
+      "timestamp_utc": "2026-05-03T21:19:06Z",
+      "source_url": "https://github.com/Furkan9015/proust-inference/commits/main",
+      "verification": "verified",
+      "note": null
+    },
+    "note": {
+      "zh": "代码与权重均为 PolyForm Noncommercial 1.0.0（仅限非商业）；2026-05 才补全许可文件",
+      "en": "Code and weights are PolyForm Noncommercial 1.0.0 (non-commercial only); the licence file was added only in 2026-05"
+    }
+  },
+  "first_release": {
+    "date": "2026-02-02",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1",
+      "en": "arXiv preprint v1"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2602.01845",
+    "verification": "verified",
+    "note": {
+      "zh": "Hugging Face 仓库 2026-01-31 创建、GitHub 同日建库，均不作依据",
+      "en": "Hugging Face (2026-01-31) and GitHub repository creation are not used as the basis"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2026-02-02",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1",
+        "en": "arXiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2602.01845",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-02-02",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1（唯一版本）",
+      "en": "arXiv preprint v1 (only version)"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2602.01845",
+    "verification": "verified",
+    "description": {
+      "zh": "此后仅有注意力门控代码改动（2026-02-06，检查点未变）与许可改动（2026-05-03），均不计新版本",
+      "en": "Later commits (attention-gating code on 2026-02-06 with the checkpoint unchanged, licence switch on 2026-05-03) are not counted as a new version"
+    },
+    "note": null
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "2026-02 首发；2026-05 仍有提交",
+    "en": "First released 2026-02; commits continued in 2026-05"
+  },
+  "what_it_does": {
+    "zh": "309M 参数的因果（自回归）蛋白语言模型：24 层、分组查询注意力与跨层值残差、深度因果卷积。用序列对数似然做零样本突变打分，也可取嵌入或生成，并能接检索（PSSM）提升相关性。",
+    "en": "A 309M-parameter causal (autoregressive) protein language model: 24 layers, grouped-query attention with cross-layer value residuals and depthwise causal convolutions. It scores mutations zero-shot by sequence log-likelihood, can also give embeddings or generate, and can add retrieval (a PSSM) for higher correlation."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "UniRef50（2025_04）加若干公开专题序列库，约 1.67 亿条序列、330 亿 token",
+        "en": "UniRef50 (2025_04) plus several public special-purpose sequence sets: about 167M sequences, 33B tokens"
+      },
+      "source_url": "https://arxiv.org/html/2602.01845"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文所列来源均为公开库",
+        "en": "All sources listed in the paper are public"
+      },
+      "source_url": "https://arxiv.org/html/2602.01845"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2602.01845"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "无湿实验，评估全部为计算",
+        "en": "No wet lab; all evaluation is computational"
+      },
+      "source_url": "https://arxiv.org/html/2602.01845"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-02-proteingym",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "ProteinGym substitutions, 217 DMS assays; paper reports Spearman 0.390 (single sequence, no retrieval); not on the official board CSV (02c)",
+      "source_url": "https://arxiv.org/html/2602.01845",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "论文引用的 ESM2-650M 0.414 与官方 CSV 一致；论文未说明提交榜单，官方 CSV 无 Proust",
+        "en": "The paper's ESM2-650M figure of 0.414 matches the official CSV; no board submission is stated and the CSV has no Proust"
+      }
+    }
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖已发布的 Proust v0 检查点",
-  "en": "Covers only the released Proust v0 checkpoint"
- },
- "domain": "protein",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "3.09 亿参数、保留生成能力的因果蛋白语言模型，用于零样本适应度估计",
-  "en": "309M-parameter causal protein language model for zero-shot fitness estimation that keeps generation ability"
- },
- "org": {
-  "names": [
-   "Independent researcher (no institution stated)"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "ProteinGym 插入缺失（论文称 69 个 assay）",
+        "en": "ProteinGym indels (paper says 69 assays)"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "论文报 ρ=0.521，对照 ProGen2-6.4B 与 RITA-1.2B；官方 indel 基准为 66 个 assay，口径不符，不登记配对",
+        "en": "Paper reports ρ=0.521 against ProGen2-6.4B and RITA-1.2B; the official indel set has 66 assays, so no pairing is registered"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "open-source-community",
- "org_type_note": {
-  "zh": "单人独立研究者，论文与仓库均未署机构",
-  "en": "A single independent researcher; neither paper nor repository names an institution"
- },
- "country": [],
- "model_class": {
-  "zh": "因果蛋白语言模型",
-  "en": "Causal protein language model"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "PolyForm Noncommercial 1.0.0 (model card)",
-  "code_license": "PolyForm Noncommercial 1.0.0",
-  "license_changed": {
-   "date": "2026-05-03",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "提交“改用 PolyForm Noncommercial”：此前仓库无 LICENSE 文件，pyproject 与 README 写 CC-BY-NC-SA-2.0",
-    "en": "Commit 'switch to PolyForm Noncommercial': before it the repository had no LICENSE file and pyproject/README said CC-BY-NC-SA-2.0"
-   },
-   "event_kind": "patch",
-   "timestamp_utc": "2026-05-03T21:19:06Z",
-   "source_url": "https://github.com/Furkan9015/proust-inference/commits/main",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage": {
+    "zh": "开发方称：约 40 个 B200 GPU 小时训练，ProteinGym 替换 ρ=0.390，与 ProGen2-6.4B（0.391）相当，所用训练算力约为 ESM2-650M 的 1/62。",
+    "en": "Developers report: about 40 B200 GPU-hours of training, ProteinGym substitution ρ=0.390 matching ProGen2-6.4B (0.391), with roughly 1/62 of ESM2-650M's training compute."
   },
-  "note": {
-   "zh": "代码与权重均为 PolyForm Noncommercial 1.0.0（仅限非商业）；2026-05 才补全许可文件",
-   "en": "Code and weights are PolyForm Noncommercial 1.0.0 (non-commercial only); the licence file was added only in 2026-05"
-  }
- },
- "first_release": {
-  "date": "2026-02-02",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1",
-   "en": "arXiv preprint v1"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "官方榜单 CSV 未收录 Proust；未检出第三方复现",
+    "en": "The official board CSV does not list Proust; no third-party reproduction was found"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2602.01845",
-  "verification": "verified",
-  "note": {
-   "zh": "Hugging Face 仓库 2026-01-31 创建、GitHub 同日建库，均不作依据",
-   "en": "Hugging Face (2026-01-31) and GitHub repository creation are not used as the basis"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2026-02-02",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1",
-    "en": "arXiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2602.01845",
-   "verification": "verified",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "单人独立研究者，论文与仓库均未署机构；代码在个人 GitHub 账号，权重在个人 Hugging Face 账号下。",
+      "en": "A single independent researcher with no institution named in the paper or repository; code sits under a personal GitHub account and weights under a personal Hugging Face account."
+    },
+    "funding": {
+      "zh": "论文未列资助或机构算力致谢，只写训练约用 40 个 B200 GPU 小时。",
+      "en": "The paper lists no funding or institutional compute acknowledgement, only about 40 B200 GPU-hours."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": null,
+    "products_partnerships_null_reason": {
+      "zh": "已读页面未提商业产品或合作；README 称商业使用须另行联系授权",
+      "en": "No product or partnership on the pages read; the README says commercial use requires separate contact"
+    },
+    "related_models": []
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-02-02",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1（唯一版本）",
-   "en": "arXiv preprint v1 (only version)"
+  "reading_notes": [
+    {
+      "zh": "ρ=0.390 取自论文自述，用的是未检索的单序列模式；官方榜单上没有 Proust。",
+      "en": "ρ=0.390 is the paper's own figure in single-sequence mode; Proust is not on the official board."
+    },
+    {
+      "zh": "训练算力远小于同类，论文强调的是算力效率与保留生成能力，而非绝对相关性。",
+      "en": "Training compute is far smaller than comparable models; the paper stresses efficiency and retained generation rather than absolute correlation."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "论文摘要称权重“可用”，影响声明又写“将发布”；检查点现已在 Hugging Face。",
+      "en": "The abstract says weights are available while the impact statement says they will be released; the checkpoint is now on Hugging Face."
+    },
+    {
+      "zh": "许可文件 2026-05 才补入，此前 pyproject 与 README 写 CC-BY-NC-SA-2.0。",
+      "en": "The licence file was added only in 2026-05; before that pyproject and README said CC-BY-NC-SA-2.0."
+    },
+    {
+      "zh": "推理仓库要求 Blackwell 级 GPU 与 FlashAttention 4，复现门槛高。",
+      "en": "The inference repository targets Blackwell-class GPUs with FlashAttention 4, a high bar for reproduction."
+    },
+    {
+      "zh": "机构与国家均未署明，国家字段留空；仓库地址含个人账号名。",
+      "en": "No institution or country is stated, so the country field is empty; the repository URL contains a personal account name."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2602.01845",
+      "title": {
+        "zh": "预印本 v1（arXiv）",
+        "en": "Preprint v1 (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2602.01845",
+      "title": {
+        "zh": "预印本全文（HTML）",
+        "en": "Preprint full text (HTML)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Furkan9015/proust-inference",
+      "title": {
+        "zh": "推理代码仓库",
+        "en": "Inference code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Furkan9015/proust-inference/commits/main",
+      "title": {
+        "zh": "仓库提交记录",
+        "en": "Repository commit history"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/nappenstance/proust_v0",
+      "title": {
+        "zh": "检查点与模型卡（Hugging Face）",
+        "en": "Checkpoint and model card (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "title": {
+        "zh": "ProteinGym 零样本替换榜单 CSV（核对未收录）",
+        "en": "ProteinGym zero-shot substitutions board CSV (checked for absence)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "country",
+    "org.names (identity beyond 'independent')",
+    "release_milestones.code_release",
+    "release_milestones.weights_release",
+    "paper tail (last 6,082 characters unread)"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/proust/"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2602.01845",
-  "verification": "verified",
-  "description": {
-   "zh": "此后仅有注意力门控代码改动（2026-02-06，检查点未变）与许可改动（2026-05-03），均不计新版本",
-   "en": "Later commits (attention-gating code on 2026-02-06 with the checkpoint unchanged, licence switch on 2026-05-03) are not counted as a new version"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-official-protocol": 1
+    }
   },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-02 首发；2026-05 仍有提交",
-  "en": "First released 2026-02; commits continued in 2026-05"
- },
- "what_it_does": {
-  "zh": "309M 参数的因果（自回归）蛋白语言模型：24 层、分组查询注意力与跨层值残差、深度因果卷积。用序列对数似然做零样本突变打分，也可取嵌入或生成，并能接检索（PSSM）提升相关性。",
-  "en": "A 309M-parameter causal (autoregressive) protein language model: 24 layers, grouped-query attention with cross-layer value residuals and depthwise causal convolutions. It scores mutations zero-shot by sequence log-likelihood, can also give embeddings or generate, and can add retrieval (a PSSM) for higher correlation."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "UniRef50（2025_04）加若干公开专题序列库，约 1.67 亿条序列、330 亿 token",
-    "en": "UniRef50 (2025_04) plus several public special-purpose sequence sets: about 167M sequences, 33B tokens"
-   },
-   "source_url": "https://arxiv.org/html/2602.01845"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文所列来源均为公开库",
-    "en": "All sources listed in the paper are public"
-   },
-   "source_url": "https://arxiv.org/html/2602.01845"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2602.01845"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "无湿实验，评估全部为计算",
-    "en": "No wet lab; all evaluation is computational"
-   },
-   "source_url": "https://arxiv.org/html/2602.01845"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-02-proteingym",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "ProteinGym substitutions, 217 DMS assays; paper reports Spearman 0.390 (single sequence, no retrieval); not on the official board CSV (02c)",
-   "source_url": "https://arxiv.org/html/2602.01845",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "论文引用的 ESM2-650M 0.414 与官方 CSV 一致；论文未说明提交榜单，官方 CSV 无 Proust",
-    "en": "The paper's ESM2-650M figure of 0.414 matches the official CSV; no board submission is stated and the CSV has no Proust"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "ProteinGym 插入缺失（论文称 69 个 assay）",
-    "en": "ProteinGym indels (paper says 69 assays)"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "论文报 ρ=0.521，对照 ProGen2-6.4B 与 RITA-1.2B；官方 indel 基准为 66 个 assay，口径不符，不登记配对",
-    "en": "Paper reports ρ=0.521 against ProGen2-6.4B and RITA-1.2B; the official indel set has 66 assays, so no pairing is registered"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：约 40 个 B200 GPU 小时训练，ProteinGym 替换 ρ=0.390，与 ProGen2-6.4B（0.391）相当，所用训练算力约为 ESM2-650M 的 1/62。",
-  "en": "Developers report: about 40 B200 GPU-hours of training, ProteinGym substitution ρ=0.390 matching ProGen2-6.4B (0.391), with roughly 1/62 of ESM2-650M's training compute."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "官方榜单 CSV 未收录 Proust；未检出第三方复现",
-  "en": "The official board CSV does not list Proust; no third-party reproduction was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "单人独立研究者，论文与仓库均未署机构；代码在个人 GitHub 账号，权重在个人 Hugging Face 账号下。",
-   "en": "A single independent researcher with no institution named in the paper or repository; code sits under a personal GitHub account and weights under a personal Hugging Face account."
-  },
-  "funding": {
-   "zh": "论文未列资助或机构算力致谢，只写训练约用 40 个 B200 GPU 小时。",
-   "en": "The paper lists no funding or institutional compute acknowledgement, only about 40 B200 GPU-hours."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": null,
-  "products_partnerships_null_reason": {
-   "zh": "已读页面未提商业产品或合作；README 称商业使用须另行联系授权",
-   "en": "No product or partnership on the pages read; the README says commercial use requires separate contact"
-  },
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "ρ=0.390 取自论文自述，用的是未检索的单序列模式；官方榜单上没有 Proust。",
-   "en": "ρ=0.390 is the paper's own figure in single-sequence mode; Proust is not on the official board."
-  },
-  {
-   "zh": "训练算力远小于同类，论文强调的是算力效率与保留生成能力，而非绝对相关性。",
-   "en": "Training compute is far smaller than comparable models; the paper stresses efficiency and retained generation rather than absolute correlation."
-  }
- ],
- "caveats": [
-  {
-   "zh": "论文摘要称权重“可用”，影响声明又写“将发布”；检查点现已在 Hugging Face。",
-   "en": "The abstract says weights are available while the impact statement says they will be released; the checkpoint is now on Hugging Face."
-  },
-  {
-   "zh": "许可文件 2026-05 才补入，此前 pyproject 与 README 写 CC-BY-NC-SA-2.0。",
-   "en": "The licence file was added only in 2026-05; before that pyproject and README said CC-BY-NC-SA-2.0."
-  },
-  {
-   "zh": "推理仓库要求 Blackwell 级 GPU 与 FlashAttention 4，复现门槛高。",
-   "en": "The inference repository targets Blackwell-class GPUs with FlashAttention 4, a high bar for reproduction."
-  },
-  {
-   "zh": "机构与国家均未署明，国家字段留空；仓库地址含个人账号名。",
-   "en": "No institution or country is stated, so the country field is empty; the repository URL contains a personal account name."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2602.01845",
-   "title": {
-    "zh": "预印本 v1（arXiv）",
-    "en": "Preprint v1 (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2602.01845",
-   "title": {
-    "zh": "预印本全文（HTML）",
-    "en": "Preprint full text (HTML)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Furkan9015/proust-inference",
-   "title": {
-    "zh": "推理代码仓库",
-    "en": "Inference code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Furkan9015/proust-inference/commits/main",
-   "title": {
-    "zh": "仓库提交记录",
-    "en": "Repository commit history"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/nappenstance/proust_v0",
-   "title": {
-    "zh": "检查点与模型卡（Hugging Face）",
-    "en": "Checkpoint and model card (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "title": {
-    "zh": "ProteinGym 零样本替换榜单 CSV（核对未收录）",
-    "en": "ProteinGym zero-shot substitutions board CSV (checked for absence)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "country",
-  "org.names (identity beyond 'independent')",
-  "release_milestones.code_release",
-  "release_milestones.weights_release",
-  "paper tail (last 6,082 characters unread)"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-proust/",
-  "en": "/bio/benchmark/models/proust/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-official-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

@@ -1,576 +1,570 @@
 {
- "id": "bench-13-cagi",
- "kind": "benchmark",
- "nn": "13",
- "short_slug": "cagi",
- "names": {
-  "display": {
-   "zh": "CAGI",
-   "en": "CAGI"
-  },
-  "full": {
-   "zh": "基因组解读关键评估",
-   "en": "Critical Assessment of Genome Interpretation"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "CAGI",
-   "CAGI5",
-   "CAGI6",
-   "CAGI7",
-   "Critical Assessment of Genome Interpretation"
-  ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一周期性挑战；CAGI1–7 是同一挑战的各届，不是家族成员。",
-  "en": "Single recurring challenge; CAGI1–7 are editions of one challenge, not family members."
- },
- "domain": "genomics-rna",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "A",
- "type_note": {
-  "zh": "周期盲测挑战，每届题型各异",
-  "en": "Recurring blind challenge with heterogeneous tasks per edition"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L4",
-  "range": [
-   "L4",
-   "L5"
-  ],
-  "qualifier": {
-   "zh": "Annotate-All-Missense 用截止后新增 ClinVar 标注，近 L5",
-   "en": "Annotate-All-Missense near L5 (post-deadline ClinVar)"
-  }
- },
- "publisher": {
-  "orgs": [
-   "CAGI consortium (NIH-funded)"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "变异解读领域持续十余年的 CASP 式盲测，真值为提交时未公开的实验或临床数据",
-  "en": "Long-running CASP-style blind test of variant interpretation, scored on data unpublished at submission."
- },
- "first_release": {
-  "date": "2010",
-  "precision": "year",
-  "year_hint": null,
-  "basis": {
-   "zh": "2010 年组织首届 CAGI（仅年份有据）。2010-12-10 伯克利研讨会是闭幕活动而非开赛；组织方页面未给出开放月份。",
-   "en": "first CAGI season organised in 2010 (year-only evidence). The 2010-12-10 Berkeley workshop is the closing event, not the opening; no organiser page states the opening month."
-  },
-  "event_kind": "challenge-open",
-  "timestamp_utc": null,
-  "source_url": "https://genomeinterpretation.org/",
-  "verification": "partial",
-  "note": {
-   "zh": "仅年份有据，开放月份无一手出处",
-   "en": "Year sourced; opening month has no primary source"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2010",
-   "precision": "year",
-   "year_hint": null,
-   "basis": {
-    "zh": "首届赛季的博客报道（2010-12）",
-    "en": "Blog report on the first season (2010-12)"
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://bioinfo-pioneers.blogspot.com/2010/12/mutation-prediction-software-rewarded.html",
-   "verification": "partial",
-   "note": {
-    "zh": "2010-12-10 研讨会为闭幕日，不作首发",
-    "en": "2010-12-10 workshop is the closing event, not first release"
-   }
-  },
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": {
-   "date": "2010",
-   "precision": "year",
-   "year_hint": null,
-   "basis": {
-    "zh": "2010 年组织首届 CAGI（仅年份有据）。2010-12-10 伯克利研讨会是闭幕活动而非开赛；组织方页面未给出开放月份。",
-    "en": "first CAGI season organised in 2010 (year-only evidence). The 2010-12-10 Berkeley workshop is the closing event, not the opening; no organiser page states the opening month."
-   },
-   "event_kind": "challenge-open",
-   "timestamp_utc": null,
-   "source_url": "https://genomeinterpretation.org/",
-   "verification": "partial",
-   "note": {
-    "zh": "仅年份有据，开放月份无一手出处",
-    "en": "Year sourced; opening month has no primary source"
-   }
-  },
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-06-22",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "组织方官网公告",
-   "en": "Organiser website announcement"
-  },
-  "event_kind": "new-round",
-  "timestamp_utc": null,
-  "source_url": "https://genomeinterpretation.org/",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "组织方宣布 CAGI7 预测季结束（14 个挑战；RGP-CRAM 于 2025-12-27 开放，截止期延至 2026-02）",
-   "en": "Organisers announced the CAGI7 prediction season complete (14 challenges; RGP-CRAM opened 2025-12-27, deadlines extended to February 2026)."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "组织方官网未公布 CAGI8 的时间。",
-  "en": "The organiser site does not announce CAGI8."
- },
- "status": "active",
- "status_note": {
-  "zh": "活跃；CAGI7 于 2025 年举行，大会 2025-12",
-  "en": "Active; CAGI7 ran in 2025, conference December 2025"
- },
- "scale": {
-  "summary": {
-   "zh": "CAGI7 共 14 个挑战（12 个加 2 个 off-cycle）；CAGI1–5 共 50 个挑战、738 份提交",
-   "en": "CAGI7: 14 challenges (12 plus 2 off-cycle); CAGI1–5: 50 challenges, 738 submissions."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "挑战数",
-     "en": "Challenges"
+  "id": "bench-13-cagi",
+  "kind": "benchmark",
+  "nn": "13",
+  "short_slug": "cagi",
+  "names": {
+    "display": {
+      "zh": "CAGI",
+      "en": "CAGI"
     },
-    "value": "14",
-    "unit": null,
-    "version": "CAGI7 (12 + 2 off-cycle)"
-   },
-   {
-    "label": {
-     "zh": "挑战数",
-     "en": "Challenges"
+    "full": {
+      "zh": "基因组解读关键评估",
+      "en": "Critical Assessment of Genome Interpretation"
     },
-    "value": "13 + 1",
-    "unit": null,
-    "version": "CAGI6"
-   },
-   {
-    "label": {
-     "zh": "挑战数",
-     "en": "Challenges"
+    "full_null_reason": null,
+    "aliases": [
+      "CAGI",
+      "CAGI5",
+      "CAGI6",
+      "CAGI7",
+      "Critical Assessment of Genome Interpretation"
+    ],
+    "ambiguous_aliases": []
+  },
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一周期性挑战；CAGI1–7 是同一挑战的各届，不是家族成员。",
+    "en": "Single recurring challenge; CAGI1–7 are editions of one challenge, not family members."
+  },
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "A",
+  "type_note": {
+    "zh": "周期盲测挑战，每届题型各异",
+    "en": "Recurring blind challenge with heterogeneous tasks per edition"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L4",
+    "range": [
+      "L4",
+      "L5"
+    ],
+    "qualifier": {
+      "zh": "Annotate-All-Missense 用截止后新增 ClinVar 标注，近 L5",
+      "en": "Annotate-All-Missense near L5 (post-deadline ClinVar)"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "CAGI consortium (NIH-funded)"
+    ],
+    "org_type": "academic-lab"
+  },
+  "one_liner": {
+    "zh": "变异解读领域持续十余年的 CASP 式盲测，真值为提交时未公开的实验或临床数据",
+    "en": "Long-running CASP-style blind test of variant interpretation, scored on data unpublished at submission."
+  },
+  "first_release": {
+    "date": "2010",
+    "precision": "year",
+    "year_hint": null,
+    "basis": {
+      "zh": "2010 年组织首届 CAGI（仅年份有据）。2010-12-10 伯克利研讨会是闭幕活动而非开赛；组织方页面未给出开放月份。",
+      "en": "first CAGI season organised in 2010 (year-only evidence). The 2010-12-10 Berkeley workshop is the closing event, not the opening; no organiser page states the opening month."
     },
-    "value": "50",
-    "unit": null,
-    "version": "CAGI1–5"
-   },
-   {
-    "label": {
-     "zh": "提交数",
-     "en": "Submissions"
+    "event_kind": "challenge-open",
+    "timestamp_utc": null,
+    "source_url": "https://genomeinterpretation.org/",
+    "verification": "partial",
+    "note": {
+      "zh": "仅年份有据，开放月份无一手出处",
+      "en": "Year sourced; opening month has no primary source"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2010",
+      "precision": "year",
+      "year_hint": null,
+      "basis": {
+        "zh": "首届赛季的博客报道（2010-12）",
+        "en": "Blog report on the first season (2010-12)"
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://bioinfo-pioneers.blogspot.com/2010/12/mutation-prediction-software-rewarded.html",
+      "verification": "partial",
+      "note": {
+        "zh": "2010-12-10 研讨会为闭幕日，不作首发",
+        "en": "2010-12-10 workshop is the closing event, not first release"
+      }
     },
-    "value": "738",
-    "unit": null,
-    "version": "CAGI1–5"
-   },
-   {
-    "label": {
-     "zh": "被评预测器（Annotate-All-Missense）",
-     "en": "Predictors assessed (Annotate-All-Missense)"
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": {
+      "date": "2010",
+      "precision": "year",
+      "year_hint": null,
+      "basis": {
+        "zh": "2010 年组织首届 CAGI（仅年份有据）。2010-12-10 伯克利研讨会是闭幕活动而非开赛；组织方页面未给出开放月份。",
+        "en": "first CAGI season organised in 2010 (year-only evidence). The 2010-12-10 Berkeley workshop is the closing event, not the opening; no organiser page states the opening month."
+      },
+      "event_kind": "challenge-open",
+      "timestamp_utc": null,
+      "source_url": "https://genomeinterpretation.org/",
+      "verification": "partial",
+      "note": {
+        "zh": "仅年份有据，开放月份无一手出处",
+        "en": "Year sourced; opening month has no primary source"
+      }
     },
-    "value": "60",
-    "unit": null,
-    "version": "CAGI6"
-   }
-  ]
- },
- "wetlab_refresh": "new",
- "wetlab_note": {
-  "zh": "约每 2–3 年一届，每届 12–14 个挑战；真值由数据提供者给出，不专设湿实验；新真值只能通过参加下一届获得",
-  "en": "Every 2–3 years, 12–14 challenges per edition; truth from data providers, no dedicated wet lab. New truth only by entering the next edition."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "变异解读盲测：功能实验效应、剪接与调控、罕见病诊断、复杂性状与 PRS 预测",
-   "en": "Blind assessment of variant interpretation across functional assays, splicing, rare-disease diagnosis and complex-trait prediction."
+    "official_announcement": null
   },
-  "truth": {
-   "zh": "提交时未公开的实验数据（MAVE、酶活等）或临床数据；Annotate-All 系列用截止后新入 ClinVar 的标注",
-   "en": "Experimental (MAVE, enzyme activity) or clinical data unpublished at submission; Annotate-All uses ClinVar labels added after the deadline."
+  "latest_update": {
+    "date": "2026-06-22",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "组织方官网公告",
+      "en": "Organiser website announcement"
+    },
+    "event_kind": "new-round",
+    "timestamp_utc": null,
+    "source_url": "https://genomeinterpretation.org/",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "组织方宣布 CAGI7 预测季结束（14 个挑战；RGP-CRAM 于 2025-12-27 开放，截止期延至 2026-02）",
+      "en": "Organisers announced the CAGI7 prediction season complete (14 challenges; RGP-CRAM opened 2025-12-27, deadlines extended to February 2026)."
+    }
   },
-  "metric_primary": {
-   "zh": "依挑战而异：Pearson/Kendall τ、AUC",
-   "en": "Varies by challenge: Pearson/Kendall τ, AUC"
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "组织方官网未公布 CAGI8 的时间。",
+    "en": "The organiser site does not announce CAGI8."
   },
-  "metric_secondary": [
-   {
-    "zh": "lr+、accuracy",
-    "en": "lr+, accuracy"
-   },
-   {
-    "zh": "top-N 排名（罕见病诊断）",
-    "en": "Top-N ranking (rare-disease diagnosis)"
-   }
-  ],
-  "version_traps": {
-   "zh": "无跨挑战统一分数；须写明届次、挑战名与评估论文版本（期刊版与预印本数字可能不同）",
-   "en": "No unified score across challenges; state edition, challenge and assessment-paper version (journal and preprint numbers may differ)."
+  "status": "active",
+  "status_note": {
+    "zh": "活跃；CAGI7 于 2025 年举行，大会 2025-12",
+    "en": "Active; CAGI7 ran in 2025, conference December 2025"
   },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "third-party",
-  "metric": {
-   "zh": "AUROC（致病 vs 良性错义）",
-   "en": "AUROC (pathogenic vs benign missense)"
+  "scale": {
+    "summary": {
+      "zh": "CAGI7 共 14 个挑战（12 个加 2 个 off-cycle）；CAGI1–5 共 50 个挑战、738 份提交",
+      "en": "CAGI7: 14 challenges (12 plus 2 off-cycle); CAGI1–5: 50 challenges, 738 submissions."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "挑战数",
+          "en": "Challenges"
+        },
+        "value": "14",
+        "unit": null,
+        "version": "CAGI7 (12 + 2 off-cycle)"
+      },
+      {
+        "label": {
+          "zh": "挑战数",
+          "en": "Challenges"
+        },
+        "value": "13 + 1",
+        "unit": null,
+        "version": "CAGI6"
+      },
+      {
+        "label": {
+          "zh": "挑战数",
+          "en": "Challenges"
+        },
+        "value": "50",
+        "unit": null,
+        "version": "CAGI1–5"
+      },
+      {
+        "label": {
+          "zh": "提交数",
+          "en": "Submissions"
+        },
+        "value": "738",
+        "unit": null,
+        "version": "CAGI1–5"
+      },
+      {
+        "label": {
+          "zh": "被评预测器（Annotate-All-Missense）",
+          "en": "Predictors assessed (Annotate-All-Missense)"
+        },
+        "value": "60",
+        "unit": null,
+        "version": "CAGI6"
+      }
+    ]
   },
-  "eval_set": "CAGI6 Annotate-All-Missense full evaluation set (60 predictors)",
-  "snapshot_date": {
-   "date": "2025-03-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://genomeinterpretation.ccs.neu.edu/challenges.html",
-   "verification": "verified",
-   "note": null
+  "wetlab_refresh": "new",
+  "wetlab_note": {
+    "zh": "约每 2–3 年一届，每届 12–14 个挑战；真值由数据提供者给出，不专设湿实验；新真值只能通过参加下一届获得",
+    "en": "Every 2–3 years, 12–14 challenges per edition; truth from data providers, no dedicated wet lab. New truth only by entering the next edition."
   },
-  "board_url": "https://genomeinterpretation.ccs.neu.edu/challenges.html",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "ClinPred / MetaRNN",
-    "model_id": null,
-    "site_model": false,
-    "score": "AUROC 0.92",
-    "score_unit": null,
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "变异解读盲测：功能实验效应、剪接与调控、罕见病诊断、复杂性状与 PRS 预测",
+      "en": "Blind assessment of variant interpretation across functional assays, splicing, rare-disease diagnosis and complex-trait prediction."
+    },
+    "truth": {
+      "zh": "提交时未公开的实验数据（MAVE、酶活等）或临床数据；Annotate-All 系列用截止后新入 ClinVar 的标注",
+      "en": "Experimental (MAVE, enzyme activity) or clinical data unpublished at submission; Annotate-All uses ClinVar labels added after the deadline."
+    },
+    "metric_primary": {
+      "zh": "依挑战而异：Pearson/Kendall τ、AUC",
+      "en": "Varies by challenge: Pearson/Kendall τ, AUC"
+    },
+    "metric_secondary": [
+      {
+        "zh": "lr+、accuracy",
+        "en": "lr+, accuracy"
+      },
+      {
+        "zh": "top-N 排名（罕见病诊断）",
+        "en": "Top-N ranking (rare-disease diagnosis)"
+      }
+    ],
+    "version_traps": {
+      "zh": "无跨挑战统一分数；须写明届次、挑战名与评估论文版本（期刊版与预印本数字可能不同）",
+      "en": "No unified score across challenges; state edition, challenge and assessment-paper version (journal and preprint numbers may differ)."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "third-party",
     "metric": {
-     "zh": "AUROC（致病 vs 良性错义）",
-     "en": "AUROC (pathogenic vs benign missense)"
+      "zh": "AUROC（致病 vs 良性错义）",
+      "en": "AUROC (pathogenic vs benign missense)"
     },
     "eval_set": "CAGI6 Annotate-All-Missense full evaluation set (60 predictors)",
-    "source_type": "third",
-    "date": {
-     "date": "2025-03-21",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
-     "verification": "verified",
-     "note": null
+    "snapshot_date": {
+      "date": "2025-03-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://genomeinterpretation.ccs.neu.edu/challenges.html",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
-    "note": {
-     "zh": "非本站模型；使用等位基因频率的 meta 预测器",
-     "en": "Not a site model; meta-predictors using allele frequency"
+    "board_url": "https://genomeinterpretation.ccs.neu.edu/challenges.html",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "ClinPred / MetaRNN",
+        "model_id": null,
+        "site_model": false,
+        "score": "AUROC 0.92",
+        "score_unit": null,
+        "metric": {
+          "zh": "AUROC（致病 vs 良性错义）",
+          "en": "AUROC (pathogenic vs benign missense)"
+        },
+        "eval_set": "CAGI6 Annotate-All-Missense full evaluation set (60 predictors)",
+        "source_type": "third",
+        "date": {
+          "date": "2025-03-21",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+        "note": {
+          "zh": "非本站模型；使用等位基因频率的 meta 预测器",
+          "en": "Not a site model; meta-predictors using allele frequency"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "VARITY_R",
+        "model_id": null,
+        "site_model": false,
+        "score": "AUROC 0.88",
+        "score_unit": null,
+        "metric": {
+          "zh": "AUROC（致病 vs 良性错义）",
+          "en": "AUROC (pathogenic vs benign missense)"
+        },
+        "eval_set": "CAGI6 Annotate-All-Missense full evaluation set (60 predictors)",
+        "source_type": "third",
+        "date": {
+          "date": "2025-03-21",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+        "note": {
+          "zh": "非本站模型；不使用等位基因频率的 meta 预测器",
+          "en": "Not a site model; meta-predictor without allele frequency"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "AlphaMissense",
+        "model_id": "model-alphamissense",
+        "site_model": true,
+        "score": "AUROC 0.88",
+        "score_unit": null,
+        "metric": {
+          "zh": "AUROC（致病 vs 良性错义）",
+          "en": "AUROC (pathogenic vs benign missense)"
+        },
+        "eval_set": "CAGI6 Annotate-All-Missense full evaluation set (60 predictors)",
+        "source_type": "third",
+        "date": {
+          "date": "2025-03-21",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+        "note": {
+          "zh": "最佳单一（非 meta）预测器，与另一非 meta 预测器并列；事后被评，非 CAGI 参赛者；原文未给总体名次",
+          "en": "Best individual (non-meta) predictor, tied with another; evaluated post hoc, not a CAGI submitter; no overall rank stated."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": 2,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "出自第三方评估论文（Hum Genet 144:281-293）；AlphaMissense 的总体名次原文未给（0.88 并列）；CAGI7 评估尚未发表；无统一 CAGI 榜单",
+      "en": "From a third-party assessment paper (Hum Genet 144:281-293); AlphaMissense's overall rank is not stated (tie at 0.88); CAGI7 assessments unpublished; no unified CAGI board."
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "VARITY_R",
-    "model_id": null,
-    "site_model": false,
-    "score": "AUROC 0.88",
-    "score_unit": null,
-    "metric": {
-     "zh": "AUROC（致病 vs 良性错义）",
-     "en": "AUROC (pathogenic vs benign missense)"
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-alphamissense",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00439-025-02732-2",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "第三方在 CAGI6 上事后评估（摘要级核对）",
+        "en": "Post-hoc third-party evaluation on CAGI6 (checked at abstract level)"
+      },
+      "resolution": null
     },
-    "eval_set": "CAGI6 Annotate-All-Missense full evaluation set (60 predictors)",
-    "source_type": "third",
-    "date": {
-     "date": "2025-03-21",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
-    "note": {
-     "zh": "非本站模型；不使用等位基因频率的 meta 预测器",
-     "en": "Not a site model; meta-predictor without allele frequency"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "AlphaMissense",
-    "model_id": "model-alphamissense",
-    "site_model": true,
-    "score": "AUROC 0.88",
-    "score_unit": null,
-    "metric": {
-     "zh": "AUROC（致病 vs 良性错义）",
-     "en": "AUROC (pathogenic vs benign missense)"
-    },
-    "eval_set": "CAGI6 Annotate-All-Missense full evaluation set (60 predictors)",
-    "source_type": "third",
-    "date": {
-     "date": "2025-03-21",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
-    "note": {
-     "zh": "最佳单一（非 meta）预测器，与另一非 meta 预测器并列；事后被评，非 CAGI 参赛者；原文未给总体名次",
-     "en": "Best individual (non-meta) predictor, tied with another; evaluated post hoc, not a CAGI submitter; no overall rank stated."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "model_id": "model-spliceai",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976748/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "95% 置信区间 0.841–0.964；二值判定 AUC 0.826、准确率 0.804、敏感度 0.757、特异度 0.895",
+        "en": "95% CI 0.841-0.964; binary-call AUC 0.826, accuracy 0.804, sensitivity 0.757, specificity 0.895"
+      },
+      "resolution": {
+        "zh": "CAGI6 剪接 VUS 挑战的评估者事后运行 SpliceAI 作对照，不是参赛提交",
+        "en": "The CAGI6 Splicing VUS assessors ran SpliceAI afterwards as a comparator; it was not a submission"
+      }
+    }
   ],
-  "headline": 0,
-  "best_site_model": 2,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "出自第三方评估论文（Hum Genet 144:281-293）；AlphaMissense 的总体名次原文未给（0.88 并列）；CAGI7 评估尚未发表；无统一 CAGI 榜单",
-   "en": "From a third-party assessment paper (Hum Genet 144:281-293); AlphaMissense's overall rank is not stated (tie at 0.88); CAGI7 assessments unpublished; no unified CAGI board."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 2,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 2,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-alphamissense",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://link.springer.com/article/10.1007/s00439-025-02732-2",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "第三方在 CAGI6 上事后评估（摘要级核对）",
-    "en": "Post-hoc third-party evaluation on CAGI6 (checked at abstract level)"
-   },
-   "resolution": null
+  "how_to_use": {
+    "zh": "只能参加下一届，或签数据使用协议后用已发布评估数据做事后检验（对训练截止较晚的模型已非盲测）。无需自出湿实验，但须写明届次、挑战与指标，并自查训练数据与评估集的重叠。可搭配 [[b:bench-02-proteingym|ProteinGym]]（离线功能）与 [[b:bench-11-clinvar|ClinVar 时间留出]]（临床）。",
+    "en": "Enter the next edition, or test post hoc on released assessment data under a data-use agreement (no longer blind for later-cutoff models). No own wet lab needed; state edition, challenge and metric, and check training/evaluation overlap. Pair with [[b:bench-02-proteingym|ProteinGym]] (offline function) and [[b:bench-11-clinvar|ClinVar time hold-out]] (clinical)."
   },
-  {
-   "model_id": "model-spliceai",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976748/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "95% 置信区间 0.841–0.964；二值判定 AUC 0.826、准确率 0.804、敏感度 0.757、特异度 0.895",
-    "en": "95% CI 0.841-0.964; binary-call AUC 0.826, accuracy 0.804, sensitivity 0.757, specificity 0.895"
-   },
-   "resolution": {
-    "zh": "CAGI6 剪接 VUS 挑战的评估者事后运行 SpliceAI 作对照，不是参赛提交",
-    "en": "The CAGI6 Splicing VUS assessors ran SpliceAI afterwards as a comparator; it was not a submission"
-   }
+  "pairs_with": [
+    "bench-02-proteingym",
+    "bench-11-clinvar",
+    "bench-17-cafa",
+    "bench-01-casp"
+  ],
+  "caveats": [
+    {
+      "zh": "挑战小而异质、无统一分数：部分挑战仅几十个变异，评估者可事后清洗数据，且多数预测器训练时见过 ClinVar 或 HGMD",
+      "en": "Challenges are small and heterogeneous with no unified score; some have only tens of variants, assessors can clean data afterwards, and most predictors saw ClinVar or HGMD in training."
+    },
+    {
+      "zh": "[[m:model-alphamissense|AlphaMissense]] 在 CAGI6 是事后被评的最佳单一预测器（AUROC 0.88，第三方评估，2025），落后两个 meta 预测器，并非 60 个预测器中第一",
+      "en": "[[m:model-alphamissense|AlphaMissense]] was the best individual predictor on CAGI6 (AUROC 0.88, third-party assessment, 2025), evaluated post hoc and behind two meta-predictors; not first of all 60."
+    },
+    {
+      "zh": "绝对功能值校准差，调控变异与复杂性状预测弱；错义二分类已接近经验上限",
+      "en": "Absolute functional values are poorly calibrated and regulatory and complex-trait tasks remain weak; missense binary classification is near its empirical ceiling."
+    },
+    {
+      "zh": "没有按预测挑选变异再做实验的闭环，不能直接证明湿实验转化",
+      "en": "No loop of selecting variants by prediction and then testing them, so no direct evidence of wet-lab translation."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://genomeinterpretation.org/",
+      "title": {
+        "zh": "CAGI 官网",
+        "en": "CAGI official site"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://genomeinterpretation.ccs.neu.edu/cagi7-challenge.html",
+      "title": {
+        "zh": "CAGI7 页面",
+        "en": "CAGI7 page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://genomeinterpretation.ccs.neu.edu/challenges.html",
+      "title": {
+        "zh": "CAGI 挑战列表",
+        "en": "CAGI challenge list"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882881/",
+      "title": {
+        "zh": "CAGI 总结论文，Genome Biology 25:53（2024）",
+        "en": "CAGI summary paper, Genome Biology 25:53 (2024)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+      "title": {
+        "zh": "CAGI6 Annotate-All-Missense 评估论文（Hum Genet 2025）",
+        "en": "CAGI6 Annotate-All-Missense assessment (Hum Genet 2025)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00439-025-02732-2",
+      "title": {
+        "zh": "同一评估论文期刊页",
+        "en": "Same assessment, journal page"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://bioinfo-pioneers.blogspot.com/2010/12/mutation-prediction-software-rewarded.html",
+      "title": {
+        "zh": "首届赛季博客报道（二手）",
+        "en": "Blog report on the first season (second-hand)"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": "2010 (fall); 2010-12-10 is the culminating Berkeley workshop, not the start",
+      "now": "2010",
+      "reason": {
+        "zh": "2010-12-10 伯克利闭幕研讨会不是首届开赛日，且无月份出处；只有年份就保留年份。",
+        "en": "The culminating Berkeley workshop (2010-12-10) is not the opening of the first season and no month is sourced; year-only stays year-only."
+      },
+      "source_url": "https://genomeinterpretation.org/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release_basis",
+      "was": "Pre-CAGI/CAGI1 workshop in Berkeley 2010-12-10 (first round organized fall 2010)",
+      "now": "first CAGI season organised in 2010 (year-only evidence). The 2010-12-10 Berkeley workshop is the closing event, not the opening; no organiser page states the opening month.",
+      "reason": {
+        "zh": "日期字段不再混入赛季或会议文字（DATE_AUDIT）。",
+        "en": "Date field no longer carries season or conference prose (DATE_AUDIT)."
+      },
+      "source_url": "https://genomeinterpretation.org/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2010-12-10",
+      "now": "2010 (fall); 2010-12-10 is the culminating Berkeley workshop, not the start",
+      "reason": {
+        "zh": "旧记录把 2010-12-10 闭幕研讨会当成首发；闭幕日不是开赛日。",
+        "en": "The old value used the 2010-12-10 closing workshop as first release; a closing date is not an opening date."
+      },
+      "source_url": "https://bioinfo-pioneers.blogspot.com/2010/12/mutation-prediction-software-rewarded.html",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "ranking / models_reported (AlphaMissense)",
+      "was": "AlphaMissense ranked first of 60 predictors in CAGI6",
+      "now": "Best individual (non-meta) predictor, AUROC 0.88, tied with another non-meta predictor, behind two meta-predictors (0.92); evaluated post hoc, not a CAGI submitter; no overall rank stated in the paper",
+      "reason": {
+        "zh": "变更集 §1.1：已发布的'60 个预测器中第一'有误；第三方评估论文只支持'最佳单一预测器、事后评估'。",
+        "en": "CHANGESET §1.1: the published 'first of 60 predictors' is wrong; the third-party assessment supports only 'best individual predictor, evaluated post hoc'."
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.challenge_open",
+    "release_milestones.first_public_evidence",
+    "models_reported[0]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/cagi/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 2,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 2,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "只能参加下一届，或签数据使用协议后用已发布评估数据做事后检验（对训练截止较晚的模型已非盲测）。无需自出湿实验，但须写明届次、挑战与指标，并自查训练数据与评估集的重叠。可搭配 [[b:bench-02-proteingym|ProteinGym]]（离线功能）与 [[b:bench-11-clinvar|ClinVar 时间留出]]（临床）。",
-  "en": "Enter the next edition, or test post hoc on released assessment data under a data-use agreement (no longer blind for later-cutoff models). No own wet lab needed; state edition, challenge and metric, and check training/evaluation overlap. Pair with [[b:bench-02-proteingym|ProteinGym]] (offline function) and [[b:bench-11-clinvar|ClinVar time hold-out]] (clinical)."
- },
- "pairs_with": [
-  "bench-02-proteingym",
-  "bench-11-clinvar",
-  "bench-17-cafa",
-  "bench-01-casp"
- ],
- "caveats": [
-  {
-   "zh": "挑战小而异质、无统一分数：部分挑战仅几十个变异，评估者可事后清洗数据，且多数预测器训练时见过 ClinVar 或 HGMD",
-   "en": "Challenges are small and heterogeneous with no unified score; some have only tens of variants, assessors can clean data afterwards, and most predictors saw ClinVar or HGMD in training."
-  },
-  {
-   "zh": "[[m:model-alphamissense|AlphaMissense]] 在 CAGI6 是事后被评的最佳单一预测器（AUROC 0.88，第三方评估，2025），落后两个 meta 预测器，并非 60 个预测器中第一",
-   "en": "[[m:model-alphamissense|AlphaMissense]] was the best individual predictor on CAGI6 (AUROC 0.88, third-party assessment, 2025), evaluated post hoc and behind two meta-predictors; not first of all 60."
-  },
-  {
-   "zh": "绝对功能值校准差，调控变异与复杂性状预测弱；错义二分类已接近经验上限",
-   "en": "Absolute functional values are poorly calibrated and regulatory and complex-trait tasks remain weak; missense binary classification is near its empirical ceiling."
-  },
-  {
-   "zh": "没有按预测挑选变异再做实验的闭环，不能直接证明湿实验转化",
-   "en": "No loop of selecting variants by prediction and then testing them, so no direct evidence of wet-lab translation."
-  }
- ],
- "sources": [
-  {
-   "url": "https://genomeinterpretation.org/",
-   "title": {
-    "zh": "CAGI 官网",
-    "en": "CAGI official site"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://genomeinterpretation.ccs.neu.edu/cagi7-challenge.html",
-   "title": {
-    "zh": "CAGI7 页面",
-    "en": "CAGI7 page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://genomeinterpretation.ccs.neu.edu/challenges.html",
-   "title": {
-    "zh": "CAGI 挑战列表",
-    "en": "CAGI challenge list"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882881/",
-   "title": {
-    "zh": "CAGI 总结论文，Genome Biology 25:53（2024）",
-    "en": "CAGI summary paper, Genome Biology 25:53 (2024)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
-   "title": {
-    "zh": "CAGI6 Annotate-All-Missense 评估论文（Hum Genet 2025）",
-    "en": "CAGI6 Annotate-All-Missense assessment (Hum Genet 2025)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://link.springer.com/article/10.1007/s00439-025-02732-2",
-   "title": {
-    "zh": "同一评估论文期刊页",
-    "en": "Same assessment, journal page"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://bioinfo-pioneers.blogspot.com/2010/12/mutation-prediction-software-rewarded.html",
-   "title": {
-    "zh": "首届赛季博客报道（二手）",
-    "en": "Blog report on the first season (second-hand)"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": "2010 (fall); 2010-12-10 is the culminating Berkeley workshop, not the start",
-   "now": "2010",
-   "reason": {
-    "zh": "2010-12-10 伯克利闭幕研讨会不是首届开赛日，且无月份出处；只有年份就保留年份。",
-    "en": "The culminating Berkeley workshop (2010-12-10) is not the opening of the first season and no month is sourced; year-only stays year-only."
-   },
-   "source_url": "https://genomeinterpretation.org/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release_basis",
-   "was": "Pre-CAGI/CAGI1 workshop in Berkeley 2010-12-10 (first round organized fall 2010)",
-   "now": "first CAGI season organised in 2010 (year-only evidence). The 2010-12-10 Berkeley workshop is the closing event, not the opening; no organiser page states the opening month.",
-   "reason": {
-    "zh": "日期字段不再混入赛季或会议文字（DATE_AUDIT）。",
-    "en": "Date field no longer carries season or conference prose (DATE_AUDIT)."
-   },
-   "source_url": "https://genomeinterpretation.org/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2010-12-10",
-   "now": "2010 (fall); 2010-12-10 is the culminating Berkeley workshop, not the start",
-   "reason": {
-    "zh": "旧记录把 2010-12-10 闭幕研讨会当成首发；闭幕日不是开赛日。",
-    "en": "The old value used the 2010-12-10 closing workshop as first release; a closing date is not an opening date."
-   },
-   "source_url": "https://bioinfo-pioneers.blogspot.com/2010/12/mutation-prediction-software-rewarded.html",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "ranking / models_reported (AlphaMissense)",
-   "was": "AlphaMissense ranked first of 60 predictors in CAGI6",
-   "now": "Best individual (non-meta) predictor, AUROC 0.88, tied with another non-meta predictor, behind two meta-predictors (0.92); evaluated post hoc, not a CAGI submitter; no overall rank stated in the paper",
-   "reason": {
-    "zh": "变更集 §1.1：已发布的'60 个预测器中第一'有误；第三方评估论文只支持'最佳单一预测器、事后评估'。",
-    "en": "CHANGESET §1.1: the published 'first of 60 predictors' is wrong; the third-party assessment supports only 'best individual predictor, evaluated post hoc'."
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976771/",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.challenge_open",
-  "release_milestones.first_public_evidence",
-  "models_reported[0]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-13-cagi/",
-  "en": "/bio/benchmark/benchmarks/cagi/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

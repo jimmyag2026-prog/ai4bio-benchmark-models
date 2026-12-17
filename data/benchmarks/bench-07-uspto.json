@@ -1,828 +1,822 @@
 {
- "id": "bench-07-uspto",
- "kind": "benchmark",
- "nn": "07",
- "short_slug": "uspto",
- "names": {
-  "display": {
-   "zh": "USPTO family (+PaRoutes)",
-   "en": "USPTO family (+PaRoutes)"
-  },
-  "full": {
-   "zh": "美国专利商标局（USPTO）专利反应数据集家族",
-   "en": "USPTO patent reaction dataset family"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "USPTO-50K",
-   "USPTO-MIT",
-   "USPTO-480K",
-   "MIT-480K",
-   "USPTO-FULL",
-   "USPTO-STEREO",
-   "PaRoutes"
-  ],
-  "ambiguous_aliases": [
-   "USPTO"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "Patent reaction extraction data 1976-2013",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2014-02",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "专利文本反应抽取数据首次公开（NextMove 博客，2014-02）",
-      "en": "First public release of the patent-text reaction extraction (NextMove blog, 2014-02)"
-     },
-     "event_kind": "data-release",
-     "timestamp_utc": null,
-     "source_url": "https://depth-first.com/articles/2019/01/28/the-nextmove-patent-reaction-dataset/",
-     "verification": "partial",
-     "note": {
-      "zh": "仅月份有据；相关学位论文的 2012 年日期未核实",
-      "en": "Month-level only; a 2012 thesis date is unverified"
-     }
-    }
-   },
-   {
-    "name": "USPTO-50K",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2016-12-08",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "JCIM 论文在线（Novartis 整理）",
-      "en": "JCIM paper online (curated at Novartis)"
-     },
-     "event_kind": "journal-online",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1021/acs.jcim.6b00564",
-     "verification": "verified",
-     "note": null
-    }
-   },
-   {
-    "name": "Patent reactions 1976-Sep2016 (figshare)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2017-06-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "figshare 发布 1976 至 2016-09 数据（CC0）",
-      "en": "figshare release of 1976 to 2016-09 data (CC0)"
-     },
-     "event_kind": "data-release",
-     "timestamp_utc": null,
-     "source_url": "https://figshare.com/articles/dataset/Chemical_reactions_from_US_patents_1976-Sep2016_/5104873",
-     "verification": "verified",
-     "note": null
-    }
-   },
-   {
-    "name": "USPTO-MIT 480K",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2017-09-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv 1709.04555 v1",
-      "en": "arXiv 1709.04555 v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/1709.04555",
-     "verification": "verified",
-     "note": null
-    }
-   },
-   {
-    "name": "PaRoutes",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2022",
-     "precision": "year",
-     "year_hint": null,
-     "basis": {
-      "zh": "Digital Discovery 论文（仅年份可证）",
-      "en": "Digital Discovery paper (year only)"
-     },
-     "event_kind": "journal-online",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1039/d2dd00015f",
-     "verification": "partial",
-     "note": null
-    }
-   }
-  ],
-  "boundary": {
-   "zh": "同源于专利文本抽取的多个切分与路线集；各子集规模、切分与预处理不同，数字不可跨子集比较。",
-   "en": "Several splits and a route set derived from one patent-text extraction; subsets differ in size, split and preprocessing, so numbers do not transfer across them."
-  }
- },
- "family_null_reason": null,
- "domain": "small-molecule",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "B",
- "type_note": {
-  "zh": "静态数据集家族；PaRoutes 为路线集加脚本",
-  "en": "Static dataset family; PaRoutes adds route sets and scripts"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": [
-   "L2",
-   "L3"
-  ],
-  "qualifier": {
-   "zh": "随机切分回顾性；OOD 研究触及 L3",
-   "en": "Random-split retrospective; OOD studies reach L3"
-  }
- },
- "publisher": {
-  "orgs": [
-   "NextMove Software",
-   "Novartis",
-   "Massachusetts Institute of Technology",
-   "AstraZeneca"
-  ],
-  "org_type": "mixed"
- },
- "one_liner": {
-  "zh": "逆合成与反应预测的默认数据口径；测的是能否复现专利记录，不是路线能否做成。",
-  "en": "Default data for retrosynthesis and reaction prediction; measures reproducing patent records, not lab feasibility."
- },
- "first_release": {
-  "date": "2014-02",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "专利文本反应抽取数据首次公开（NextMove 博客，2014-02）；日未取到",
-   "en": "First public release of the patent reaction extraction data (NextMove blog, 2014-02); day not retrieved"
-  },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://depth-first.com/articles/2019/01/28/the-nextmove-patent-reaction-dataset/",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2014-02",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "专利反应抽取数据首次公开",
-    "en": "First public release of the patent reaction data"
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://depth-first.com/articles/2019/01/28/the-nextmove-patent-reaction-dataset/",
-   "verification": "partial",
-   "note": {
-    "zh": "2012 年学位论文日期未核实，不作首发",
-    "en": "A 2012 thesis date is unverified and not used"
-   }
-  },
-  "paper_v1": {
-   "date": "2017-09-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "USPTO-MIT 480K 论文 arXiv v1",
-    "en": "USPTO-MIT 480K paper arXiv v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/1709.04555",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2016-12-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "USPTO-50K 的 JCIM 论文在线",
-    "en": "USPTO-50K JCIM paper online"
-   },
-   "event_kind": "journal-online",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1021/acs.jcim.6b00564",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2022",
-  "precision": "year",
-  "year_hint": null,
-  "basis": {
-   "zh": "PaRoutes 论文发表于 Digital Discovery（仅年份）",
-   "en": "PaRoutes paper published in Digital Discovery (year only)"
-  },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1039/d2dd00015f",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "最新成员 PaRoutes 路线基准论文发表于 Digital Discovery（预印本评审 2022-03-18）；源数据冻结于 2016-09。",
-   "en": "Newest member: PaRoutes route-benchmark paper in Digital Discovery (preprint reviews 2022-03-18); source data frozen at 2016-09."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "源数据已冻结，无维护方公告新版本。",
-  "en": "Source data are frozen and no maintainer has announced a new version."
- },
- "status": "frozen",
- "status_note": {
-  "zh": "2026 年内无实质更新：USPTO 数据冻结于 2016，PaRoutes 末次更新 2024-08",
-  "en": "No substantive update in 2026: USPTO-50K is frozen 2016 data; PaRoutes last updated 2024-08"
- },
- "scale": {
-  "summary": {
-   "zh": "源库约 330 万条反应；USPTO-50K 约 5 万；MIT-480K 479,035 条；PaRoutes 两套各 1 万条路线。",
-   "en": "Source 3.3M reactions; USPTO-50K about 50k; MIT-480K 479,035; PaRoutes two sets of 10,000 routes."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "源库反应数",
-     "en": "Source reactions"
+  "id": "bench-07-uspto",
+  "kind": "benchmark",
+  "nn": "07",
+  "short_slug": "uspto",
+  "names": {
+    "display": {
+      "zh": "USPTO family (+PaRoutes)",
+      "en": "USPTO family (+PaRoutes)"
     },
-    "value": "3,305,795",
-    "unit": "reactions",
-    "version": "1976-Sep2016"
-   },
-   {
-    "label": {
-     "zh": "USPTO-50K 反应数（10 个大类）",
-     "en": "USPTO-50K reactions (10 classes)"
+    "full": {
+      "zh": "美国专利商标局（USPTO）专利反应数据集家族",
+      "en": "USPTO patent reaction dataset family"
     },
-    "value": "~50,000",
-    "unit": "reactions",
-    "version": "USPTO-50K"
-   },
-   {
-    "label": {
-     "zh": "MIT 切分（训练/验证/测试）",
-     "en": "MIT split (train/valid/test)"
+    "full_null_reason": null,
+    "aliases": [
+      "USPTO-50K",
+      "USPTO-MIT",
+      "USPTO-480K",
+      "MIT-480K",
+      "USPTO-FULL",
+      "USPTO-STEREO",
+      "PaRoutes"
+    ],
+    "ambiguous_aliases": [
+      "USPTO"
+    ]
+  },
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "Patent reaction extraction data 1976-2013",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2014-02",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "专利文本反应抽取数据首次公开（NextMove 博客，2014-02）",
+            "en": "First public release of the patent-text reaction extraction (NextMove blog, 2014-02)"
+          },
+          "event_kind": "data-release",
+          "timestamp_utc": null,
+          "source_url": "https://depth-first.com/articles/2019/01/28/the-nextmove-patent-reaction-dataset/",
+          "verification": "partial",
+          "note": {
+            "zh": "仅月份有据；相关学位论文的 2012 年日期未核实",
+            "en": "Month-level only; a 2012 thesis date is unverified"
+          }
+        }
+      },
+      {
+        "name": "USPTO-50K",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2016-12-08",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "JCIM 论文在线（Novartis 整理）",
+            "en": "JCIM paper online (curated at Novartis)"
+          },
+          "event_kind": "journal-online",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1021/acs.jcim.6b00564",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "Patent reactions 1976-Sep2016 (figshare)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2017-06-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "figshare 发布 1976 至 2016-09 数据（CC0）",
+            "en": "figshare release of 1976 to 2016-09 data (CC0)"
+          },
+          "event_kind": "data-release",
+          "timestamp_utc": null,
+          "source_url": "https://figshare.com/articles/dataset/Chemical_reactions_from_US_patents_1976-Sep2016_/5104873",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "USPTO-MIT 480K",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2017-09-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 1709.04555 v1",
+            "en": "arXiv 1709.04555 v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/1709.04555",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "PaRoutes",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2022",
+          "precision": "year",
+          "year_hint": null,
+          "basis": {
+            "zh": "Digital Discovery 论文（仅年份可证）",
+            "en": "Digital Discovery paper (year only)"
+          },
+          "event_kind": "journal-online",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1039/d2dd00015f",
+          "verification": "partial",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "同源于专利文本抽取的多个切分与路线集；各子集规模、切分与预处理不同，数字不可跨子集比较。",
+      "en": "Several splits and a route set derived from one patent-text extraction; subsets differ in size, split and preprocessing, so numbers do not transfer across them."
+    }
+  },
+  "family_null_reason": null,
+  "domain": "small-molecule",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "B",
+  "type_note": {
+    "zh": "静态数据集家族；PaRoutes 为路线集加脚本",
+    "en": "Static dataset family; PaRoutes adds route sets and scripts"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": [
+      "L2",
+      "L3"
+    ],
+    "qualifier": {
+      "zh": "随机切分回顾性；OOD 研究触及 L3",
+      "en": "Random-split retrospective; OOD studies reach L3"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "NextMove Software",
+      "Novartis",
+      "Massachusetts Institute of Technology",
+      "AstraZeneca"
+    ],
+    "org_type": "mixed"
+  },
+  "one_liner": {
+    "zh": "逆合成与反应预测的默认数据口径；测的是能否复现专利记录，不是路线能否做成。",
+    "en": "Default data for retrosynthesis and reaction prediction; measures reproducing patent records, not lab feasibility."
+  },
+  "first_release": {
+    "date": "2014-02",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+      "zh": "专利文本反应抽取数据首次公开（NextMove 博客，2014-02）；日未取到",
+      "en": "First public release of the patent reaction extraction data (NextMove blog, 2014-02); day not retrieved"
     },
-    "value": "409,035 / 30,000 / 40,000",
-    "unit": "reactions",
-    "version": "USPTO-MIT"
-   },
-   {
-    "label": {
-     "zh": "FULL 原始反应数（预处理口径不一）",
-     "en": "FULL raw reactions (preprocessing varies)"
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://depth-first.com/articles/2019/01/28/the-nextmove-patent-reaction-dataset/",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2014-02",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "专利反应抽取数据首次公开",
+        "en": "First public release of the patent reaction data"
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://depth-first.com/articles/2019/01/28/the-nextmove-patent-reaction-dataset/",
+      "verification": "partial",
+      "note": {
+        "zh": "2012 年学位论文日期未核实，不作首发",
+        "en": "A 2012 thesis date is unverified and not used"
+      }
     },
-    "value": "1,808,937",
-    "unit": "reactions",
-    "version": "USPTO-FULL"
-   },
-   {
-    "label": {
-     "zh": "PaRoutes 路线集",
-     "en": "PaRoutes route sets"
+    "paper_v1": {
+      "date": "2017-09-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "USPTO-MIT 480K 论文 arXiv v1",
+        "en": "USPTO-MIT 480K paper arXiv v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/1709.04555",
+      "verification": "verified",
+      "note": null
     },
-    "value": "2 × 10,000",
-    "unit": "routes",
-    "version": "PaRoutes v1.0.0"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "无；为专利文本挖掘，非实验验证。",
-  "en": "None; patent text mining, not experimental validation."
- },
- "needs_own_wetlab": "yes-for-real-generalization",
- "what_it_measures": {
-  "task": {
-   "zh": "基于美国专利抽取反应的正向产物预测、单步逆合成与多步路线搜索。",
-   "en": "Reaction outcome prediction, single-step retrosynthesis and multi-step route search on reactions mined from US patents."
+    "journal_online": {
+      "date": "2016-12-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "USPTO-50K 的 JCIM 论文在线",
+        "en": "USPTO-50K JCIM paper online"
+      },
+      "event_kind": "journal-online",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1021/acs.jcim.6b00564",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "truth": {
-   "zh": "专利文本的抽取记录；无失败反应、无产率保证，条件常缺失。",
-   "en": "Records extracted from patent text; no failed reactions, no yield guarantee, conditions often missing."
+  "latest_update": {
+    "date": "2022",
+    "precision": "year",
+    "year_hint": null,
+    "basis": {
+      "zh": "PaRoutes 论文发表于 Digital Discovery（仅年份）",
+      "en": "PaRoutes paper published in Digital Discovery (year only)"
+    },
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1039/d2dd00015f",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "最新成员 PaRoutes 路线基准论文发表于 Digital Discovery（预印本评审 2022-03-18）；源数据冻结于 2016-09。",
+      "en": "Newest member: PaRoutes route-benchmark paper in Digital Discovery (preprint reviews 2022-03-18); source data frozen at 2016-09."
+    }
   },
-  "metric_primary": {
-   "zh": "top-k exact match（canonical SMILES）",
-   "en": "Top-k exact match (canonical SMILES)"
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "源数据已冻结，无维护方公告新版本。",
+    "en": "Source data are frozen and no maintainer has announced a new version."
   },
-  "metric_secondary": [
-   {
-    "zh": "round-trip accuracy",
-    "en": "Round-trip accuracy"
-   },
-   {
-    "zh": "路线求解率（PaRoutes）",
-    "en": "Route solve rate (PaRoutes)"
-   }
-  ],
-  "version_traps": {
-   "zh": "是否给定反应类别、测试时增强、FULL 预训练与各论文自行预处理都会改变数字；MIT 有 mixed 与 separated 两种设定。",
-   "en": "Reaction-class disclosure, test-time augmentation, FULL pretraining and per-paper preprocessing all shift numbers; MIT has mixed and separated settings."
+  "status": "frozen",
+  "status_note": {
+    "zh": "2026 年内无实质更新：USPTO 数据冻结于 2016，PaRoutes 末次更新 2024-08",
+    "en": "No substantive update in 2026: USPTO-50K is frozen 2016 data; PaRoutes last updated 2024-08"
   },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "not-comparable",
-  "metric": {
-   "zh": "top-k exact match（%），canonical SMILES",
-   "en": "top-k exact match (%), canonical SMILES"
+  "scale": {
+    "summary": {
+      "zh": "源库约 330 万条反应；USPTO-50K 约 5 万；MIT-480K 479,035 条；PaRoutes 两套各 1 万条路线。",
+      "en": "Source 3.3M reactions; USPTO-50K about 50k; MIT-480K 479,035; PaRoutes two sets of 10,000 routes."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "源库反应数",
+          "en": "Source reactions"
+        },
+        "value": "3,305,795",
+        "unit": "reactions",
+        "version": "1976-Sep2016"
+      },
+      {
+        "label": {
+          "zh": "USPTO-50K 反应数（10 个大类）",
+          "en": "USPTO-50K reactions (10 classes)"
+        },
+        "value": "~50,000",
+        "unit": "reactions",
+        "version": "USPTO-50K"
+      },
+      {
+        "label": {
+          "zh": "MIT 切分（训练/验证/测试）",
+          "en": "MIT split (train/valid/test)"
+        },
+        "value": "409,035 / 30,000 / 40,000",
+        "unit": "reactions",
+        "version": "USPTO-MIT"
+      },
+      {
+        "label": {
+          "zh": "FULL 原始反应数（预处理口径不一）",
+          "en": "FULL raw reactions (preprocessing varies)"
+        },
+        "value": "1,808,937",
+        "unit": "reactions",
+        "version": "USPTO-FULL"
+      },
+      {
+        "label": {
+          "zh": "PaRoutes 路线集",
+          "en": "PaRoutes route sets"
+        },
+        "value": "2 × 10,000",
+        "unit": "routes",
+        "version": "PaRoutes v1.0.0"
+      }
+    ]
   },
-  "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
-  "snapshot_date": {
-   "date": "2026-11-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "整理日（各条目为论文自报，无统一榜单快照）",
-    "en": "Compilation date (entries are paper self-reports with no common board snapshot)"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": null,
-   "verification": "verified",
-   "note": null
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "无；为专利文本挖掘，非实验验证。",
+    "en": "None; patent text mining, not experimental validation."
   },
-  "board_url": null,
-  "entries": [
-   {
-    "rank": null,
-    "model_label": "RetroDFM-R",
-    "model_id": "model-retrodfm-r",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
+  "needs_own_wetlab": "yes-for-real-generalization",
+  "what_it_measures": {
+    "task": {
+      "zh": "基于美国专利抽取反应的正向产物预测、单步逆合成与多步路线搜索。",
+      "en": "Reaction outcome prediction, single-step retrosynthesis and multi-step route search on reactions mined from US patents."
+    },
+    "truth": {
+      "zh": "专利文本的抽取记录；无失败反应、无产率保证，条件常缺失。",
+      "en": "Records extracted from patent text; no failed reactions, no yield guarantee, conditions often missing."
+    },
+    "metric_primary": {
+      "zh": "top-k exact match（canonical SMILES）",
+      "en": "Top-k exact match (canonical SMILES)"
+    },
+    "metric_secondary": [
+      {
+        "zh": "round-trip accuracy",
+        "en": "Round-trip accuracy"
+      },
+      {
+        "zh": "路线求解率（PaRoutes）",
+        "en": "Route solve rate (PaRoutes)"
+      }
+    ],
+    "version_traps": {
+      "zh": "是否给定反应类别、测试时增强、FULL 预训练与各论文自行预处理都会改变数字；MIT 有 mixed 与 separated 两种设定。",
+      "en": "Reaction-class disclosure, test-time augmentation, FULL pretraining and per-paper preprocessing all shift numbers; MIT has mixed and separated settings."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "not-comparable",
     "metric": {
-     "zh": "top-k exact match（%），canonical SMILES",
-     "en": "top-k exact match (%), canonical SMILES"
+      "zh": "top-k exact match（%），canonical SMILES",
+      "en": "top-k exact match (%), canonical SMILES"
     },
     "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
-    "source_type": "self",
-    "date": {
-     "date": "2025-07-23",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源（论文）给出的日期",
-      "en": "Date given by the ranking source (paper)"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/html/2507.17448v1",
-     "verification": "verified",
-     "note": {
-      "zh": "arXiv 2507.17448 v1",
-      "en": "arXiv 2507.17448 v1"
-     }
+    "snapshot_date": {
+      "date": "2026-11-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "整理日（各条目为论文自报，无统一榜单快照）",
+        "en": "Compilation date (entries are paper self-reports with no common board snapshot)"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": null,
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://arxiv.org/html/2507.17448v1",
-    "note": {
-     "zh": "订正：站上误引 arXiv 2510.16588（实为 C-SMILES），本模型论文为 arXiv 2507.17448；数值经检索摘要获取，非全文通读。",
-     "en": "Correction: the site cited arXiv 2510.16588 (that is C-SMILES); this model is arXiv 2507.17448; values came via a search summary, not a full read."
+    "board_url": null,
+    "entries": [
+      {
+        "rank": null,
+        "model_label": "RetroDFM-R",
+        "model_id": "model-retrodfm-r",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "top-k exact match（%），canonical SMILES",
+          "en": "top-k exact match (%), canonical SMILES"
+        },
+        "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
+        "source_type": "self",
+        "date": {
+          "date": "2025-07-23",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源（论文）给出的日期",
+            "en": "Date given by the ranking source (paper)"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/html/2507.17448v1",
+          "verification": "verified",
+          "note": {
+            "zh": "arXiv 2507.17448 v1",
+            "en": "arXiv 2507.17448 v1"
+          }
+        },
+        "url": "https://arxiv.org/html/2507.17448v1",
+        "note": {
+          "zh": "订正：站上误引 arXiv 2510.16588（实为 C-SMILES），本模型论文为 arXiv 2507.17448；数值经检索摘要获取，非全文通读。",
+          "en": "Correction: the site cited arXiv 2510.16588 (that is C-SMILES); this model is arXiv 2507.17448; values came via a search summary, not a full read."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "不可比：协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+          "en": "Not comparable: protocols and subsets differ, so no score is shown in the ranking row; per-protocol values stay on the entity page."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "Uni-Mol3",
+        "model_id": "model-uni-mol3",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "top-k exact match（%），canonical SMILES",
+          "en": "top-k exact match (%), canonical SMILES"
+        },
+        "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
+        "source_type": "self",
+        "date": {
+          "date": "2025-08-01",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源（论文）给出的日期",
+            "en": "Date given by the ranking source (paper)"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/html/2508.00920v2",
+          "verification": "verified",
+          "note": {
+            "zh": "arXiv 2508.00920，读取 v2",
+            "en": "arXiv 2508.00920, v2 read"
+          }
+        },
+        "url": "https://arxiv.org/html/2508.00920v2",
+        "note": {
+          "zh": "已回读原文；同表显示其 50K 逆合成低于 [[m:model-chemformer|Chemformer]] 基线。",
+          "en": "Re-verified from the paper; the same tables show it below the [[m:model-chemformer|Chemformer]] baseline on 50K retrosynthesis."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "不可比：协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+          "en": "Not comparable: protocols and subsets differ, so no score is shown in the ranking row; per-protocol values stay on the entity page."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "Chemformer",
+        "model_id": "model-chemformer",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "top-k exact match（%），canonical SMILES",
+          "en": "top-k exact match (%), canonical SMILES"
+        },
+        "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
+        "source_type": "third",
+        "date": {
+          "date": "2025-08-01",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源（论文）给出的日期",
+            "en": "Date given by the ranking source (paper)"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/html/2508.00920v2",
+          "verification": "verified",
+          "note": {
+            "zh": "取自 Uni-Mol3 论文表格",
+            "en": "As tabulated in the Uni-Mol3 paper"
+          }
+        },
+        "url": "https://arxiv.org/html/2508.00920v2",
+        "note": {
+          "zh": "第三方汇总（[[m:model-uni-mol3|Uni-Mol3]] 论文中的基线行），已复核。",
+          "en": "Third-party tabulation (baseline row in the [[m:model-uni-mol3|Uni-Mol3]] paper), re-verified."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "不可比：协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+          "en": "Not comparable: protocols and subsets differ, so no score is shown in the ranking row; per-protocol values stay on the entity page."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "C-SMILES (not a site model)",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "top-k exact match（%），canonical SMILES",
+          "en": "top-k exact match (%), canonical SMILES"
+        },
+        "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
+        "source_type": "self",
+        "date": {
+          "date": "2025-10-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源（论文）给出的日期",
+            "en": "Date given by the ranking source (paper)"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2510.16588",
+          "verification": "verified",
+          "note": {
+            "zh": "arXiv 2510.16588",
+            "en": "arXiv 2510.16588"
+          }
+        },
+        "url": "https://arxiv.org/abs/2510.16588",
+        "note": {
+          "zh": "非本站模型；本轮所见 50K top-1 最高；站上\"已知类/未知类\"拆分在摘要页未获证实。",
+          "en": "Not a site model; highest 50K top-1 seen this round; the site's known/unknown-class split was not confirmed on the abstract."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "不可比：协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
+          "en": "Not comparable: protocols and subsets differ, so no score is shown in the ranking row; per-protocol values stay on the entity page."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "ether0",
+        "model_id": "model-ether0",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "top-k exact match（%），canonical SMILES",
+          "en": "top-k exact match (%), canonical SMILES"
+        },
+        "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
+        "source_type": "self",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源（论文）给出的日期",
+            "en": "Date given by the ranking source (paper)"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": null,
+          "verification": "unverified",
+          "note": null
+        },
+        "url": null,
+        "note": {
+          "zh": "在自建反应集上评测，非官方 USPTO 测试切分，不可比。",
+          "en": "Evaluated on its own reaction set, not an official USPTO test split; not comparable."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "出处不全（缺 url）且协议不同，按诚实规则不显示。",
+          "en": "Incomplete provenance (no url) and a different protocol, so the honesty rule forbids showing a number."
+        }
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "无官方榜单，各论文设定不同，不可比，不给头条。",
+      "en": "No official board and settings differ across papers, so entries are not comparable and no headline is given."
     },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "不可比：协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
-     "en": "Not comparable: protocols and subsets differ, so no score is shown in the ranking row; per-protocol values stay on the entity page."
+    "caveat": {
+      "zh": "无官方榜单，Papers with Code 已关闭；数字取决于反应类别披露、测试增强与预训练语料；测试集约 5k 条，1 个点约 50 条，多数无种子或置信区间。",
+      "en": "No official board; Papers with Code closed. Numbers depend on class disclosure, augmentation and pretraining; ~5k test reactions, 1 point ~50 reactions; few seeds or CIs."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-chemformer",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1088/2632-2153/ac3ffb",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "USPTO-50K；[[m:model-uni-mol3|Uni-Mol3]] 的转引仅作比较",
+        "en": "USPTO-50K; the [[m:model-uni-mol3|Uni-Mol3]] re-quote is comparison only"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-retrodfm-r",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2507.17448v1",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "USPTO-50K/FULL；注明使用测试时增强",
+        "en": "USPTO-50K/FULL; with test-time augmentation noted"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-scireasoner",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2607.07708",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "USPTO-50K 单步逆合成精确匹配，两代都有自报：2026 版称从此前最好的无模板方法的 0.63 提到 0.72；2025 版技术报告的任务表也列出该项",
+        "en": "USPTO-50K single-step retrosynthesis exact match, self-reported by both generations: the 2026 version reports 0.72 against 0.63 for the previous best template-free method, and the 2025 technical report also lists the task"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-uni-mol3",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2508.00920v2",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "USPTO-MIT、50K 与 Condition 子集",
+        "en": "USPTO-MIT/50K/Condition"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-ether0",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2506.17238",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "自建反应预测集，非官方测试集",
+        "en": "Self-built reaction prediction, not official test set"
+      },
+      "resolution": null
     }
-   },
-   {
-    "rank": null,
-    "model_label": "Uni-Mol3",
-    "model_id": "model-uni-mol3",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "top-k exact match（%），canonical SMILES",
-     "en": "top-k exact match (%), canonical SMILES"
-    },
-    "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
-    "source_type": "self",
-    "date": {
-     "date": "2025-08-01",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源（论文）给出的日期",
-      "en": "Date given by the ranking source (paper)"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/html/2508.00920v2",
-     "verification": "verified",
-     "note": {
-      "zh": "arXiv 2508.00920，读取 v2",
-      "en": "arXiv 2508.00920, v2 read"
-     }
-    },
-    "url": "https://arxiv.org/html/2508.00920v2",
-    "note": {
-     "zh": "已回读原文；同表显示其 50K 逆合成低于 [[m:model-chemformer|Chemformer]] 基线。",
-     "en": "Re-verified from the paper; the same tables show it below the [[m:model-chemformer|Chemformer]] baseline on 50K retrosynthesis."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "不可比：协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
-     "en": "Not comparable: protocols and subsets differ, so no score is shown in the ranking row; per-protocol values stay on the entity page."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "Chemformer",
-    "model_id": "model-chemformer",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "top-k exact match（%），canonical SMILES",
-     "en": "top-k exact match (%), canonical SMILES"
-    },
-    "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
-    "source_type": "third",
-    "date": {
-     "date": "2025-08-01",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源（论文）给出的日期",
-      "en": "Date given by the ranking source (paper)"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/html/2508.00920v2",
-     "verification": "verified",
-     "note": {
-      "zh": "取自 Uni-Mol3 论文表格",
-      "en": "As tabulated in the Uni-Mol3 paper"
-     }
-    },
-    "url": "https://arxiv.org/html/2508.00920v2",
-    "note": {
-     "zh": "第三方汇总（[[m:model-uni-mol3|Uni-Mol3]] 论文中的基线行），已复核。",
-     "en": "Third-party tabulation (baseline row in the [[m:model-uni-mol3|Uni-Mol3]] paper), re-verified."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "不可比：协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
-     "en": "Not comparable: protocols and subsets differ, so no score is shown in the ranking row; per-protocol values stay on the entity page."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "C-SMILES (not a site model)",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "top-k exact match（%），canonical SMILES",
-     "en": "top-k exact match (%), canonical SMILES"
-    },
-    "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
-    "source_type": "self",
-    "date": {
-     "date": "2025-10-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源（论文）给出的日期",
-      "en": "Date given by the ranking source (paper)"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2510.16588",
-     "verification": "verified",
-     "note": {
-      "zh": "arXiv 2510.16588",
-      "en": "arXiv 2510.16588"
-     }
-    },
-    "url": "https://arxiv.org/abs/2510.16588",
-    "note": {
-     "zh": "非本站模型；本轮所见 50K top-1 最高；站上\"已知类/未知类\"拆分在摘要页未获证实。",
-     "en": "Not a site model; highest 50K top-1 seen this round; the site's known/unknown-class split was not confirmed on the abstract."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "不可比：协议与子集不同，排名行不显示分数；逐协议数值留在实体页。",
-     "en": "Not comparable: protocols and subsets differ, so no score is shown in the ranking row; per-protocol values stay on the entity page."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "ether0",
-    "model_id": "model-ether0",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "top-k exact match（%），canonical SMILES",
-     "en": "top-k exact match (%), canonical SMILES"
-    },
-    "eval_set": "USPTO-50K, USPTO-MIT/480K, USPTO-FULL; settings differ (reaction class, augmentation, pretraining)",
-    "source_type": "self",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源（论文）给出的日期",
-      "en": "Date given by the ranking source (paper)"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": null,
-     "verification": "unverified",
-     "note": null
-    },
-    "url": null,
-    "note": {
-     "zh": "在自建反应集上评测，非官方 USPTO 测试切分，不可比。",
-     "en": "Evaluated on its own reaction set, not an official USPTO test split; not comparable."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "出处不全（缺 url）且协议不同，按诚实规则不显示。",
-     "en": "Incomplete provenance (no url) and a different protocol, so the honesty rule forbids showing a number."
-    }
-   }
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "无官方榜单，各论文设定不同，不可比，不给头条。",
-   "en": "No official board and settings differ across papers, so entries are not comparable and no headline is given."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 5,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 4,
+      "self-reported-modified-protocol": 1,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "caveat": {
-   "zh": "无官方榜单，Papers with Code 已关闭；数字取决于反应类别披露、测试增强与预训练语料；测试集约 5k 条，1 个点约 50 条，多数无种子或置信区间。",
-   "en": "No official board; Papers with Code closed. Numbers depend on class disclosure, augmentation and pretraining; ~5k test reactions, 1 point ~50 reactions; few seeds or CIs."
+  "how_to_use": {
+    "zh": "用 figshare 的 CC0 源数据或各方法仓库的预处理版，PaRoutes 用其仓库脚本。报告须写明子集、是否给定反应类别、是否增强、是否用 FULL 预训练、切分方式（建议新切分或时间切分）、多种子与置信区间，并与模板检索基线同报；round-trip 须披露正向模型。",
+    "en": "Use the CC0 figshare source data or a method repo's preprocessed split; PaRoutes ships scripts. Report subset, reaction-class disclosure, augmentation, FULL pretraining, split (prefer new or time splits), seeds with CIs and a template-retrieval baseline; round-trip must name its forward model."
   },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-chemformer",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1088/2632-2153/ac3ffb",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "USPTO-50K；[[m:model-uni-mol3|Uni-Mol3]] 的转引仅作比较",
-    "en": "USPTO-50K; the [[m:model-uni-mol3|Uni-Mol3]] re-quote is comparison only"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-retrodfm-r",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2507.17448v1",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "USPTO-50K/FULL；注明使用测试时增强",
-    "en": "USPTO-50K/FULL; with test-time augmentation noted"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-scireasoner",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2607.07708",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "USPTO-50K 单步逆合成精确匹配，两代都有自报：2026 版称从此前最好的无模板方法的 0.63 提到 0.72；2025 版技术报告的任务表也列出该项",
-    "en": "USPTO-50K single-step retrosynthesis exact match, self-reported by both generations: the 2026 version reports 0.72 against 0.63 for the previous best template-free method, and the 2025 technical report also lists the task"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-uni-mol3",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2508.00920v2",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "USPTO-MIT、50K 与 Condition 子集",
-    "en": "USPTO-MIT/50K/Condition"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-ether0",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2506.17238",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "自建反应预测集，非官方测试集",
-    "en": "Self-built reaction prediction, not official test set"
-   },
-   "resolution": null
+  "pairs_with": [
+    "bench-10-guacamol",
+    "bench-19-pmo"
+  ],
+  "caveats": [
+    {
+      "zh": "随机切分泄漏模板（一份报告称约 94% 的 USPTO-50K 测试反应可由训练模板匹配）；exact match 惩罚可行替代路线；无失败反应记录。",
+      "en": "Random splits leak templates (about 94% of USPTO-50K test reactions match training templates, per one report); exact match penalizes valid alternative routes; no failed reactions are recorded."
+    },
+    {
+      "zh": "给定反应类别、测试增强与预训练语料可明显抬高数字，跨论文比较须对齐设定。",
+      "en": "Reaction-class disclosure, test-time augmentation and pretraining corpus can inflate numbers markedly; cross-paper comparison needs aligned settings."
+    },
+    {
+      "zh": "测试集约 5k 条，近年 1–3 点的提升可能在噪声量级（推断）；多数论文无置信区间。",
+      "en": "With about 5k test reactions, recent 1-3 point gains may be within noise (inference); most papers report no CIs."
+    },
+    {
+      "zh": "OOD 评测中 template-free 模型表现大幅下降；单步成绩与路线查找成功率有脱节报告。",
+      "en": "Template-free models drop sharply in OOD evaluations; single-step scores are reported to decouple from route-finding success."
+    },
+    {
+      "zh": "无路线实验可行性证据，可行性只能靠合成验证。",
+      "en": "No evidence on lab feasibility of routes; only synthesis can establish it."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://figshare.com/articles/dataset/Chemical_reactions_from_US_patents_1976-Sep2016_/5104873",
+      "title": {
+        "zh": "专利反应数据 1976–2016-09（figshare，CC0）",
+        "en": "Chemical reactions from US patents 1976-Sep2016 (figshare, CC0)"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1021/acs.jcim.6b00564",
+      "title": {
+        "zh": "USPTO-50K 来源论文（JCIM 2016）",
+        "en": "USPTO-50K source paper (JCIM 2016)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.04555",
+      "title": {
+        "zh": "USPTO-MIT 480K 论文（arXiv 1709.04555）",
+        "en": "USPTO-MIT 480K paper (arXiv 1709.04555)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1039/d2dd00015f",
+      "title": {
+        "zh": "PaRoutes（Digital Discovery 2022）",
+        "en": "PaRoutes (Digital Discovery 2022)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/MolecularAI/PaRoutes",
+      "title": {
+        "zh": "PaRoutes 仓库",
+        "en": "PaRoutes repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://neurips.cc/virtual/2022/58040",
+      "title": {
+        "zh": "Retrosynthesis Prediction Revisited（NeurIPS 2022 workshop）",
+        "en": "Retrosynthesis Prediction Revisited (NeurIPS 2022 workshop)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.03960",
+      "title": {
+        "zh": "逆合成 OOD 评测（arXiv 2403.03960）",
+        "en": "Retrosynthesis OOD evaluation (arXiv 2403.03960)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2507.17448v1",
+      "title": {
+        "zh": "RetroDFM-R 论文（arXiv 2507.17448）",
+        "en": "RetroDFM-R paper (arXiv 2507.17448)"
+      },
+      "kind": "preprint",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "ranking.entries[model-retrodfm-r].url",
+      "was": "arXiv 2510.16588 cited for RetroDFM-R",
+      "now": "arXiv 2507.17448 (2510.16588 is a different paper, C-SMILES)",
+      "reason": {
+        "zh": "站上引用的论文编号属另一篇论文。",
+        "en": "The cited identifier belongs to a different paper."
+      },
+      "source_url": "https://arxiv.org/html/2507.17448v1",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "ranking.entries[C-SMILES].note",
+      "was": "known-class / unknown-class split as stated on the site",
+      "now": "abstract gives a USPTO-50K figure and a USPTO-FULL figure; the known/unknown-class split is not confirmed",
+      "reason": {
+        "zh": "摘要给出的是 50K 与 FULL 两个数，不是已知类/未知类拆分。",
+        "en": "The abstract reports a 50K and a FULL figure, not a known/unknown-class split."
+      },
+      "source_url": "https://arxiv.org/abs/2510.16588",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release.basis",
+      "was": "Source data dated 2012 (thesis)",
+      "now": "2014-02, first public data release; 2012 date unverified",
+      "reason": {
+        "zh": "2012 年学位论文日期无法核实，最早可证公开发布为 2014-02。",
+        "en": "The 2012 thesis date cannot be verified; the earliest verifiable public release is 2014-02."
+      },
+      "source_url": "https://depth-first.com/articles/2019/01/28/the-nextmove-patent-reaction-dataset/",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "family.members[0]",
+    "family.members[4]",
+    "ranking.entries[4]"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/uspto/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 5,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 4,
-   "self-reported-modified-protocol": 1,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "用 figshare 的 CC0 源数据或各方法仓库的预处理版，PaRoutes 用其仓库脚本。报告须写明子集、是否给定反应类别、是否增强、是否用 FULL 预训练、切分方式（建议新切分或时间切分）、多种子与置信区间，并与模板检索基线同报；round-trip 须披露正向模型。",
-  "en": "Use the CC0 figshare source data or a method repo's preprocessed split; PaRoutes ships scripts. Report subset, reaction-class disclosure, augmentation, FULL pretraining, split (prefer new or time splits), seeds with CIs and a template-retrieval baseline; round-trip must name its forward model."
- },
- "pairs_with": [
-  "bench-10-guacamol",
-  "bench-19-pmo"
- ],
- "caveats": [
-  {
-   "zh": "随机切分泄漏模板（一份报告称约 94% 的 USPTO-50K 测试反应可由训练模板匹配）；exact match 惩罚可行替代路线；无失败反应记录。",
-   "en": "Random splits leak templates (about 94% of USPTO-50K test reactions match training templates, per one report); exact match penalizes valid alternative routes; no failed reactions are recorded."
-  },
-  {
-   "zh": "给定反应类别、测试增强与预训练语料可明显抬高数字，跨论文比较须对齐设定。",
-   "en": "Reaction-class disclosure, test-time augmentation and pretraining corpus can inflate numbers markedly; cross-paper comparison needs aligned settings."
-  },
-  {
-   "zh": "测试集约 5k 条，近年 1–3 点的提升可能在噪声量级（推断）；多数论文无置信区间。",
-   "en": "With about 5k test reactions, recent 1-3 point gains may be within noise (inference); most papers report no CIs."
-  },
-  {
-   "zh": "OOD 评测中 template-free 模型表现大幅下降；单步成绩与路线查找成功率有脱节报告。",
-   "en": "Template-free models drop sharply in OOD evaluations; single-step scores are reported to decouple from route-finding success."
-  },
-  {
-   "zh": "无路线实验可行性证据，可行性只能靠合成验证。",
-   "en": "No evidence on lab feasibility of routes; only synthesis can establish it."
-  }
- ],
- "sources": [
-  {
-   "url": "https://figshare.com/articles/dataset/Chemical_reactions_from_US_patents_1976-Sep2016_/5104873",
-   "title": {
-    "zh": "专利反应数据 1976–2016-09（figshare，CC0）",
-    "en": "Chemical reactions from US patents 1976-Sep2016 (figshare, CC0)"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1021/acs.jcim.6b00564",
-   "title": {
-    "zh": "USPTO-50K 来源论文（JCIM 2016）",
-    "en": "USPTO-50K source paper (JCIM 2016)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/1709.04555",
-   "title": {
-    "zh": "USPTO-MIT 480K 论文（arXiv 1709.04555）",
-    "en": "USPTO-MIT 480K paper (arXiv 1709.04555)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1039/d2dd00015f",
-   "title": {
-    "zh": "PaRoutes（Digital Discovery 2022）",
-    "en": "PaRoutes (Digital Discovery 2022)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/MolecularAI/PaRoutes",
-   "title": {
-    "zh": "PaRoutes 仓库",
-    "en": "PaRoutes repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://neurips.cc/virtual/2022/58040",
-   "title": {
-    "zh": "Retrosynthesis Prediction Revisited（NeurIPS 2022 workshop）",
-    "en": "Retrosynthesis Prediction Revisited (NeurIPS 2022 workshop)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2403.03960",
-   "title": {
-    "zh": "逆合成 OOD 评测（arXiv 2403.03960）",
-    "en": "Retrosynthesis OOD evaluation (arXiv 2403.03960)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2507.17448v1",
-   "title": {
-    "zh": "RetroDFM-R 论文（arXiv 2507.17448）",
-    "en": "RetroDFM-R paper (arXiv 2507.17448)"
-   },
-   "kind": "preprint",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "ranking.entries[model-retrodfm-r].url",
-   "was": "arXiv 2510.16588 cited for RetroDFM-R",
-   "now": "arXiv 2507.17448 (2510.16588 is a different paper, C-SMILES)",
-   "reason": {
-    "zh": "站上引用的论文编号属另一篇论文。",
-    "en": "The cited identifier belongs to a different paper."
-   },
-   "source_url": "https://arxiv.org/html/2507.17448v1",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "ranking.entries[C-SMILES].note",
-   "was": "known-class / unknown-class split as stated on the site",
-   "now": "abstract gives a USPTO-50K figure and a USPTO-FULL figure; the known/unknown-class split is not confirmed",
-   "reason": {
-    "zh": "摘要给出的是 50K 与 FULL 两个数，不是已知类/未知类拆分。",
-    "en": "The abstract reports a 50K and a FULL figure, not a known/unknown-class split."
-   },
-   "source_url": "https://arxiv.org/abs/2510.16588",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release.basis",
-   "was": "Source data dated 2012 (thesis)",
-   "now": "2014-02, first public data release; 2012 date unverified",
-   "reason": {
-    "zh": "2012 年学位论文日期无法核实，最早可证公开发布为 2014-02。",
-    "en": "The 2012 thesis date cannot be verified; the earliest verifiable public release is 2014-02."
-   },
-   "source_url": "https://depth-first.com/articles/2019/01/28/the-nextmove-patent-reaction-dataset/",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "family.members[0]",
-  "family.members[4]",
-  "ranking.entries[4]"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-07-uspto/",
-  "en": "/bio/benchmark/benchmarks/uspto/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

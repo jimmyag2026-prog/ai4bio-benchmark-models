@@ -1,363 +1,356 @@
 {
- "id": "model-med-palm-2",
- "kind": "model",
- "short_slug": "med-palm-2",
- "names": {
-  "display": {
-   "zh": "Med-PaLM 2",
-   "en": "Med-PaLM 2"
+  "id": "model-med-palm-2",
+  "kind": "model",
+  "short_slug": "med-palm-2",
+  "names": {
+    "display": {
+      "zh": "Med-PaLM 2",
+      "en": "Med-PaLM 2"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文与官方页面只用简称 Med-PaLM 2，未给展开全名",
+      "en": "The paper and official pages use only the short name Med-PaLM 2, with no expanded form"
+    },
+    "aliases": [
+      "Med-PaLM 2",
+      "Med-PaLM2"
+    ],
+    "ambiguous_aliases": [
+      "Med-PaLM",
+      "Med-PaLM M",
+      "MedLM"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文与官方页面只用简称 Med-PaLM 2，未给展开全名",
-   "en": "The paper and official pages use only the short name Med-PaLM 2, with no expanded form"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖 Med-PaLM 2；初代 Med-PaLM、多模态 Med-PaLM M 与云产品 MedLM 是相关但不同的对象",
+    "en": "Covers Med-PaLM 2 only; the first Med-PaLM, the multimodal Med-PaLM M and the MedLM cloud product are related but separate"
   },
-  "aliases": [
-   "Med-PaLM 2",
-   "Med-PaLM2"
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "谷歌的医学问答大语言模型，由 PaLM 2 指令微调而来，不开放权重",
+    "en": "Google's medical question-answering LLM, instruction-tuned from PaLM 2; weights are not released"
+  },
+  "org": {
+    "names": [
+      "Google Research",
+      "Google DeepMind"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": [
-   "Med-PaLM",
-   "Med-PaLM M",
-   "MedLM"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖 Med-PaLM 2；初代 Med-PaLM、多模态 Med-PaLM M 与云产品 MedLM 是相关但不同的对象",
-  "en": "Covers Med-PaLM 2 only; the first Med-PaLM, the multimodal Med-PaLM M and the MedLM cloud product are related but separate"
- },
- "domain": "text-agents",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "谷歌的医学问答大语言模型，由 PaLM 2 指令微调而来，不开放权重",
-  "en": "Google's medical question-answering LLM, instruction-tuned from PaLM 2; weights are not released"
- },
- "org": {
-  "names": [
-   "Google Research",
-   "Google DeepMind"
+  "model_class": {
+    "zh": "医学问答大语言模型",
+    "en": "Medical QA large language model"
+  },
+  "open_status": {
+    "code": "closed",
+    "weights": "closed",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "论文明确不开放代码与权重（理由是无监控使用的安全影响）；经云产品 MedLM 向受限客户提供",
+      "en": "The paper states code and weights are not open-sourced (safety implications of unmonitored use); offered to limited customers via the MedLM cloud product"
+    }
+  },
+  "first_release": {
+    "date": "2023-03",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+      "zh": "在谷歌健康年度活动 The Check Up 上首次介绍",
+      "en": "Introduced at Google Health's annual event The Check Up"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://sites.research.google/med-palm/",
+    "verification": "partial",
+    "note": {
+      "zh": "开发方页面只写到月份；预印本 v1 为 2023-05-16",
+      "en": "The developer page gives the month only; preprint v1 is 2023-05-16"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2023-05-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1 提交",
+        "en": "arXiv preprint v1 submitted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2305.09617v1",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-01-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Medicine 在线发表",
+        "en": "Nature Medicine online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41591-024-03423-7",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2023-03",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "在谷歌健康年度活动 The Check Up 上首次介绍",
+        "en": "Introduced at Google Health's annual event The Check Up"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://sites.research.google/med-palm/",
+      "verification": "partial",
+      "note": {
+        "zh": "开发方页面只写到月份",
+        "en": "The developer page gives the month only"
+      }
+    }
+  },
+  "latest_update": {
+    "date": "2025-01-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "Nature Medicine 期刊版发表",
+      "en": "Journal version published in Nature Medicine"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41591-024-03423-7",
+    "verification": "verified",
+    "description": {
+      "zh": "此后未见新版本；承载它的云产品 MedLM 文档称 2025-09-29 起不再提供访问",
+      "en": "No later version found; the MedLM cloud product page states access ends on 2025-09-29"
+    },
+    "note": null
+  },
+  "status": "archived",
+  "status_note": {
+    "zh": "无公开制品；云产品 MedLM 自 2025-09-29 起停止提供",
+    "en": "No public artifact; the MedLM cloud product ended on 2025-09-29"
+  },
+  "what_it_does": {
+    "zh": "在 PaLM 2 基座上以医学问答数据做指令微调，面向医学考试题与消费者健康问题的问答。论文另提出集成精炼与检索链两种提示策略，并用医师盲评长答案。代码与权重不公开，只能经云产品 MedLM 间接获得。",
+    "en": "Instruction-tunes the PaLM 2 base on medical question-answering data for exam-style and consumer health questions. The paper also proposes ensemble refinement and chain-of-retrieval prompting, and uses physician panels to rate long-form answers. Code and weights are not public; access was only via the MedLM cloud product."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "指令微调含 MedQA、MedMCQA、HealthSearchQA、LiveQA、MedicationQA；未用 PubMedQA",
+        "en": "Instruction tuning includes MedQA, MedMCQA, HealthSearchQA, LiveQA, MedicationQA; no PubMedQA data"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "基座 PaLM 2 的预训练数据未在该论文披露",
+        "en": "Pre-training data of the PaLM 2 base is not described in this paper"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-14-pubmedqa",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "PubMedQA PQA-L reasoning-required setting (14a)",
+      "source_url": "https://pubmedqa.github.io",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单数值 81.8；论文说明该值来自提示调优并用 11 次自洽采样的设置",
+        "en": "Board value 81.8; the paper says it comes from prompt tuning with 11-sample self-consistency"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "医学问答大语言模型",
-  "en": "Medical QA large language model"
- },
- "open_status": {
-  "code": "closed",
-  "weights": "closed",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "论文明确不开放代码与权重（理由是无监控使用的安全影响）；经云产品 MedLM 向受限客户提供",
-   "en": "The paper states code and weights are not open-sourced (safety implications of unmonitored use); offered to limited customers via the MedLM cloud product"
-  }
- },
- "first_release": {
-  "date": "2023-03",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "在谷歌健康年度活动 The Check Up 上首次介绍",
-   "en": "Introduced at Google Health's annual event The Check Up"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "MedQA、MedMCQA、MMLU 临床主题",
+        "en": "MedQA, MedMCQA, MMLU clinical topics"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "论文报告 MedQA 最高 86.5%（用另一版未针对消费者问答对齐的模型）",
+        "en": "The paper reports up to 86.5% on MedQA, using a version not aligned for consumer questions"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "消费者医学问题的医师盲评",
+        "en": "Physician panel ratings on consumer medical questions"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "1,066 个问题；医师在九个临床维度的八个上更偏好其回答",
+        "en": "1,066 questions; physicians preferred its answers on eight of nine clinical axes"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：MedQA 最高 86.5%，比初代 Med-PaLM 高 19 个百分点以上；医师在九个临床维度的八个上更偏好其长答案。",
+    "en": "Developers report: up to 86.5% on MedQA, over 19 points above the first Med-PaLM; physicians preferred its long answers on eight of nine clinical axes."
   },
-  "event_kind": "official-announcement",
-  "timestamp_utc": null,
-  "source_url": "https://sites.research.google/med-palm/",
-  "verification": "partial",
-  "note": {
-   "zh": "开发方页面只写到月份；预印本 v1 为 2023-05-16",
-   "en": "The developer page gives the month only; preprint v1 is 2023-05-16"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2023-05-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1 提交",
-    "en": "arXiv preprint v1 submitted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2305.09617v1",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方对该模型的独立复测；模型不开放，无法复现",
+    "en": "No third-party re-evaluation found; the model is not open, so results cannot be reproduced"
   },
-  "journal_online": {
-   "date": "2025-01-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Medicine 在线发表",
-    "en": "Nature Medicine online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41591-024-03423-7",
-   "verification": "verified",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "Google Research 与 Google DeepMind，均为 Alphabet 旗下研究团队；论文署名地点为加州山景城。",
+      "en": "Google Research and Google DeepMind, research groups of Alphabet; the paper lists Mountain View, California."
+    },
+    "funding": {
+      "zh": "论文声明研究由 Alphabet Inc. 或其子公司资助，多名作者为 Alphabet 雇员。",
+      "en": "The paper states the study was funded by Alphabet Inc. or a subsidiary; several authors are Alphabet employees."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "云产品 MedLM（MedLM-medium 与 MedLM-large）基于本模型，面向 Google Cloud 受限客户；文档称 2025-09-29 起停止访问。",
+      "en": "The MedLM cloud product (MedLM-medium and MedLM-large) is based on this model, for limited Google Cloud customers; its page says access ends on 2025-09-29."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2023-03",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "在谷歌健康年度活动 The Check Up 上首次介绍",
-    "en": "Introduced at Google Health's annual event The Check Up"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://sites.research.google/med-palm/",
-   "verification": "partial",
-   "note": {
-    "zh": "开发方页面只写到月份",
-    "en": "The developer page gives the month only"
-   }
-  }
- },
- "latest_update": {
-  "date": "2025-01-08",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "Nature Medicine 期刊版发表",
-   "en": "Journal version published in Nature Medicine"
+  "reading_notes": [
+    {
+      "zh": "PubMedQA 榜单的 81.8 对应提示调优加 11 次自洽采样，不是单次直接作答的成绩。",
+      "en": "The 81.8 on the PubMedQA board is a prompt-tuned, 11-sample self-consistency setting, not a single direct answer."
+    },
+    {
+      "zh": "PubMedQA 题目与答案公开，榜单成绩与公开数据的重叠无法排除。",
+      "en": "PubMedQA questions and answers are public, so overlap with public data cannot be ruled out."
+    },
+    {
+      "zh": "模型不开放，榜单与论文数值都无法由第三方独立复现。",
+      "en": "The model is closed, so neither board nor paper numbers can be reproduced independently."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "榜单页标注最近更新为 2024-04-28；本记录用榜单值，论文另报 75.0（集成精炼）与 79.8（单次）。",
+      "en": "The board page shows last update 2024-04-28; this record uses the board value, while the paper also reports 75.0 (ensemble refinement) and 79.8 (single run)."
+    },
+    {
+      "zh": "Med-PaLM 2 与 MedLM、MedGemma、Med-Gemini 是不同对象，不要合并；本记录只覆盖 Med-PaLM 2。",
+      "en": "Med-PaLM 2 is distinct from MedLM, MedGemma and Med-Gemini and should not be merged; this record covers Med-PaLM 2 only."
+    },
+    {
+      "zh": "首发日期取开发方页面的月份（2023-03），预印本 v1 为 2023-05-16。",
+      "en": "First release uses the month on the developer page (2023-03); preprint v1 is 2023-05-16."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/",
+      "title": {
+        "zh": "Nature Medicine 论文全文（公共存档）",
+        "en": "Nature Medicine paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41591-024-03423-7",
+      "title": {
+        "zh": "Nature Medicine 论文（DOI）",
+        "en": "Nature Medicine paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.09617v1",
+      "title": {
+        "zh": "arXiv 预印本 v1",
+        "en": "arXiv preprint v1"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://pubmedqa.github.io",
+      "title": {
+        "zh": "PubMedQA 官方榜单",
+        "en": "PubMedQA official leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://sites.research.google/med-palm/",
+      "title": {
+        "zh": "开发方项目页",
+        "en": "Developer project page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/generative-ai/medlm/overview",
+      "title": {
+        "zh": "MedLM 产品文档",
+        "en": "MedLM product documentation"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "first_release (day-level date)",
+    "release_milestones.first_public_evidence"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/med-palm-2/"
   },
-  "event_kind": "journal-publication",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1038/s41591-024-03423-7",
-  "verification": "verified",
-  "description": {
-   "zh": "此后未见新版本；承载它的云产品 MedLM 文档称 2025-09-29 起不再提供访问",
-   "en": "No later version found; the MedLM cloud product page states access ends on 2025-09-29"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "note": null
- },
- "status": "archived",
- "status_note": {
-  "zh": "无公开制品；云产品 MedLM 自 2025-09-29 起停止提供",
-  "en": "No public artifact; the MedLM cloud product ended on 2025-09-29"
- },
- "what_it_does": {
-  "zh": "在 PaLM 2 基座上以医学问答数据做指令微调，面向医学考试题与消费者健康问题的问答。论文另提出集成精炼与检索链两种提示策略，并用医师盲评长答案。代码与权重不公开，只能经云产品 MedLM 间接获得。",
-  "en": "Instruction-tunes the PaLM 2 base on medical question-answering data for exam-style and consumer health questions. The paper also proposes ensemble refinement and chain-of-retrieval prompting, and uses physician panels to rate long-form answers. Code and weights are not public; access was only via the MedLM cloud product."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "指令微调含 MedQA、MedMCQA、HealthSearchQA、LiveQA、MedicationQA；未用 PubMedQA",
-    "en": "Instruction tuning includes MedQA, MedMCQA, HealthSearchQA, LiveQA, MedicationQA; no PubMedQA data"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "基座 PaLM 2 的预训练数据未在该论文披露",
-    "en": "Pre-training data of the PaLM 2 base is not described in this paper"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-14-pubmedqa",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "PubMedQA PQA-L reasoning-required setting (14a)",
-   "source_url": "https://pubmedqa.github.io",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单数值 81.8；论文说明该值来自提示调优并用 11 次自洽采样的设置",
-    "en": "Board value 81.8; the paper says it comes from prompt tuning with 11-sample self-consistency"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "MedQA、MedMCQA、MMLU 临床主题",
-    "en": "MedQA, MedMCQA, MMLU clinical topics"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "论文报告 MedQA 最高 86.5%（用另一版未针对消费者问答对齐的模型）",
-    "en": "The paper reports up to 86.5% on MedQA, using a version not aligned for consumer questions"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "消费者医学问题的医师盲评",
-    "en": "Physician panel ratings on consumer medical questions"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "1,066 个问题；医师在九个临床维度的八个上更偏好其回答",
-    "en": "1,066 questions; physicians preferred its answers on eight of nine clinical axes"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：MedQA 最高 86.5%，比初代 Med-PaLM 高 19 个百分点以上；医师在九个临床维度的八个上更偏好其长答案。",
-  "en": "Developers report: up to 86.5% on MedQA, over 19 points above the first Med-PaLM; physicians preferred its long answers on eight of nine clinical axes."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方对该模型的独立复测；模型不开放，无法复现",
-  "en": "No third-party re-evaluation found; the model is not open, so results cannot be reproduced"
- },
- "background": {
-  "org_profile": {
-   "zh": "Google Research 与 Google DeepMind，均为 Alphabet 旗下研究团队；论文署名地点为加州山景城。",
-   "en": "Google Research and Google DeepMind, research groups of Alphabet; the paper lists Mountain View, California."
-  },
-  "funding": {
-   "zh": "论文声明研究由 Alphabet Inc. 或其子公司资助，多名作者为 Alphabet 雇员。",
-   "en": "The paper states the study was funded by Alphabet Inc. or a subsidiary; several authors are Alphabet employees."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "云产品 MedLM（MedLM-medium 与 MedLM-large）基于本模型，面向 Google Cloud 受限客户；文档称 2025-09-29 起停止访问。",
-   "en": "The MedLM cloud product (MedLM-medium and MedLM-large) is based on this model, for limited Google Cloud customers; its page says access ends on 2025-09-29."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "PubMedQA 榜单的 81.8 对应提示调优加 11 次自洽采样，不是单次直接作答的成绩。",
-   "en": "The 81.8 on the PubMedQA board is a prompt-tuned, 11-sample self-consistency setting, not a single direct answer."
-  },
-  {
-   "zh": "PubMedQA 题目与答案公开，榜单成绩与公开数据的重叠无法排除。",
-   "en": "PubMedQA questions and answers are public, so overlap with public data cannot be ruled out."
-  },
-  {
-   "zh": "模型不开放，榜单与论文数值都无法由第三方独立复现。",
-   "en": "The model is closed, so neither board nor paper numbers can be reproduced independently."
-  }
- ],
- "caveats": [
-  {
-   "zh": "榜单页标注最近更新为 2024-04-28；本记录用榜单值，论文另报 75.0（集成精炼）与 79.8（单次）。",
-   "en": "The board page shows last update 2024-04-28; this record uses the board value, while the paper also reports 75.0 (ensemble refinement) and 79.8 (single run)."
-  },
-  {
-   "zh": "Med-PaLM 2 与 MedLM、MedGemma、Med-Gemini 是不同对象，不要合并；本记录只覆盖 Med-PaLM 2。",
-   "en": "Med-PaLM 2 is distinct from MedLM, MedGemma and Med-Gemini and should not be merged; this record covers Med-PaLM 2 only."
-  },
-  {
-   "zh": "首发日期取开发方页面的月份（2023-03），预印本 v1 为 2023-05-16。",
-   "en": "First release uses the month on the developer page (2023-03); preprint v1 is 2023-05-16."
-  }
- ],
- "sources": [
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922739/",
-   "title": {
-    "zh": "Nature Medicine 论文全文（公共存档）",
-    "en": "Nature Medicine paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41591-024-03423-7",
-   "title": {
-    "zh": "Nature Medicine 论文（DOI）",
-    "en": "Nature Medicine paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2305.09617v1",
-   "title": {
-    "zh": "arXiv 预印本 v1",
-    "en": "arXiv preprint v1"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://pubmedqa.github.io",
-   "title": {
-    "zh": "PubMedQA 官方榜单",
-    "en": "PubMedQA official leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://sites.research.google/med-palm/",
-   "title": {
-    "zh": "开发方项目页",
-    "en": "Developer project page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://docs.cloud.google.com/vertex-ai/docs/generative-ai/medlm/overview",
-   "title": {
-    "zh": "MedLM 产品文档",
-    "en": "MedLM product documentation"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "first_release (day-level date)",
-  "release_milestones.first_public_evidence"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-med-palm-2/",
-  "en": "/bio/benchmark/models/med-palm-2/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

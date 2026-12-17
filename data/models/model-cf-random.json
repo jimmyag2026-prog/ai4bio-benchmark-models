@@ -1,438 +1,431 @@
 {
- "id": "model-cf-random",
- "kind": "model",
- "short_slug": "cf-random",
- "names": {
-  "display": {
-   "zh": "CF-random",
-   "en": "CF-random"
+  "id": "model-cf-random",
+  "kind": "model",
+  "short_slug": "cf-random",
+  "names": {
+    "display": {
+      "zh": "CF-random",
+      "en": "CF-random"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文与仓库只用 CF-random 这一名称（取自 ColabFold 加随机采样），未给展开",
+      "en": "The paper and repository use only the name CF-random (from ColabFold plus random sampling) and give no expansion"
+    },
+    "aliases": [
+      "CF-random",
+      "CFrandom",
+      "cfrandom",
+      "CF-random_software"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文与仓库只用 CF-random 这一名称（取自 ColabFold 加随机采样），未给展开",
-   "en": "The paper and repository use only the name CF-random (from ColabFold plus random sampling) and give no expansion"
+  "family": null,
+  "family_null_reason": {
+    "zh": "预印本时期的 ncbi/CF-random 仓库与现行 CF-random_software 是同一方法的两个仓库，不拆成独立模型",
+    "en": "The earlier ncbi/CF-random repository and the current CF-random_software are two repositories of one method and are not split into separate models"
   },
-  "aliases": [
-   "CF-random",
-   "CFrandom",
-   "cfrandom",
-   "CF-random_software"
+  "domain": "structure",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "预印本时期的 ncbi/CF-random 仓库与现行 CF-random_software 是同一方法的两个仓库，不拆成独立模型",
-  "en": "The earlier ncbi/CF-random repository and the current CF-random_software are two repositories of one method and are not split into separate models"
- },
- "domain": "structure",
- "domains_secondary": [
-  "protein"
- ],
- "one_liner": {
-  "zh": "基于 ColabFold，用深度与极浅随机 MSA 预测蛋白替代构象和折叠转换",
-  "en": "ColabFold-based pipeline that predicts alternative protein conformations and fold switching from deep and very shallow random MSAs"
- },
- "org": {
-  "names": [
-   "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health",
-   "Biochemistry and Biophysics Center, National Heart, Lung, and Blood Institute, National Institutes of Health"
+  "one_liner": {
+    "zh": "基于 ColabFold，用深度与极浅随机 MSA 预测蛋白替代构象和折叠转换",
+    "en": "ColabFold-based pipeline that predicts alternative protein conformations and fold switching from deep and very shallow random MSAs"
+  },
+  "org": {
+    "names": [
+      "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health",
+      "Biochemistry and Biophysics Center, National Heart, Lung, and Blood Institute, National Institutes of Health"
+    ]
+  },
+  "org_type": "nonprofit-institute",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "nonprofit-institute",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "ColabFold 随机 MSA 采样管线",
-  "en": "ColabFold random-MSA sampling pipeline"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": "No weights of its own: it runs ColabFold, which downloads the AlphaFold2 parameters (CC BY 4.0 per the AlphaFold repository README)",
-  "code_license": "No standard licence: LICENSE.md is a 'United States Government Work' notice (not copyrighted, no restriction on use); the GitHub licence API reports NOASSERTION",
-  "license_changed": null,
-  "note": {
-   "zh": "代码属美国政府作品、无使用限制声明；方法本身不发布权重，沿用 AlphaFold2 参数（CC BY 4.0）",
-   "en": "Code is a US Government Work with no stated use restriction; the method itself publishes no weights and relies on AlphaFold2 parameters (CC BY 4.0)"
-  }
- },
- "first_release": {
-  "date": "2024-01-06",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1（Sequence clustering confounds AlphaFold2，首次以 CF-random 命名该方法）",
-   "en": "bioRxiv preprint v1 (Sequence clustering confounds AlphaFold2, which first names the method CF-random)"
+  "model_class": {
+    "zh": "ColabFold 随机 MSA 采样管线",
+    "en": "ColabFold random-MSA sampling pipeline"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2024.01.05.574434",
-  "verification": "partial",
-  "note": {
-   "zh": "该预印本是对 AF-Cluster 的反驳；方法论文为 2025-07 的 Nat Commun",
-   "en": "The preprint rebuts AF-Cluster; the method paper is the 2025-07 Nat Commun article"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-01-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1（Sequence clustering confounds AlphaFold2，首次以 CF-random 命名该方法）",
-    "en": "bioRxiv preprint v1 (Sequence clustering confounds AlphaFold2, which first names the method CF-random)"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2024.01.05.574434",
-   "verification": "partial",
-   "note": {
-    "zh": "该预印本是对 AF-Cluster 的反驳；方法论文为 2025-07 的 Nat Commun",
-    "en": "The preprint rebuts AF-Cluster; the method paper is the 2025-07 Nat Commun article"
-   }
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": "No weights of its own: it runs ColabFold, which downloads the AlphaFold2 parameters (CC BY 4.0 per the AlphaFold repository README)",
+    "code_license": "No standard licence: LICENSE.md is a 'United States Government Work' notice (not copyrighted, no restriction on use); the GitHub licence API reports NOASSERTION",
+    "license_changed": null,
+    "note": {
+      "zh": "代码属美国政府作品、无使用限制声明；方法本身不发布权重，沿用 AlphaFold2 参数（CC BY 4.0）",
+      "en": "Code is a US Government Work with no stated use restriction; the method itself publishes no weights and relies on AlphaFold2 parameters (CC BY 4.0)"
+    }
   },
-  "journal_online": {
-   "date": "2025-07-01",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Communications 在线发表（CF-random 方法论文）",
-    "en": "Nature Communications online (the CF-random method paper)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41467-025-60759-5",
-   "verification": "verified",
-   "note": {
-    "zh": "Crossref 在线日；2024-11-18 收稿、2025-06-03 接收",
-    "en": "Crossref online date; received 2024-11-18, accepted 2025-06-03"
-   }
+  "first_release": {
+    "date": "2024-01-06",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1（Sequence clustering confounds AlphaFold2，首次以 CF-random 命名该方法）",
+      "en": "bioRxiv preprint v1 (Sequence clustering confounds AlphaFold2, which first names the method CF-random)"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1101/2024.01.05.574434",
+    "verification": "partial",
+    "note": {
+      "zh": "该预印本是对 AF-Cluster 的反驳；方法论文为 2025-07 的 Nat Commun",
+      "en": "The preprint rebuts AF-Cluster; the method paper is the 2025-07 Nat Commun article"
+    }
   },
-  "code_release": {
-   "date": "2025-06-04",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Zenodo 存档（论文配套代码、数据与示例）",
-    "en": "Zenodo archive (code, data and examples accompanying the paper)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.5281/zenodo.15596182",
-   "verification": "verified",
-   "note": {
-    "zh": "GitHub 首个标签 v1.0.0 迟至 2026-05-07",
-    "en": "The first GitHub tag, v1.0.0, only appeared on 2026-05-07"
-   }
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-01-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1（Sequence clustering confounds AlphaFold2，首次以 CF-random 命名该方法）",
+        "en": "bioRxiv preprint v1 (Sequence clustering confounds AlphaFold2, which first names the method CF-random)"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2024.01.05.574434",
+      "verification": "partial",
+      "note": {
+        "zh": "该预印本是对 AF-Cluster 的反驳；方法论文为 2025-07 的 Nat Commun",
+        "en": "The preprint rebuts AF-Cluster; the method paper is the 2025-07 Nat Commun article"
+      }
+    },
+    "journal_online": {
+      "date": "2025-07-01",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Communications 在线发表（CF-random 方法论文）",
+        "en": "Nature Communications online (the CF-random method paper)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41467-025-60759-5",
+      "verification": "verified",
+      "note": {
+        "zh": "Crossref 在线日；2024-11-18 收稿、2025-06-03 接收",
+        "en": "Crossref online date; received 2024-11-18, accepted 2025-06-03"
+      }
+    },
+    "code_release": {
+      "date": "2025-06-04",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Zenodo 存档（论文配套代码、数据与示例）",
+        "en": "Zenodo archive (code, data and examples accompanying the paper)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.5281/zenodo.15596182",
+      "verification": "verified",
+      "note": {
+        "zh": "GitHub 首个标签 v1.0.0 迟至 2026-05-07",
+        "en": "The first GitHub tag, v1.0.0, only appeared on 2026-05-07"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-05-07",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 v2.0.0",
-   "en": "GitHub release v2.0.0"
+  "latest_update": {
+    "date": "2026-05-07",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 发布 v2.0.0",
+      "en": "GitHub release v2.0.0"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": "2026-05-07T15:14:14Z",
+    "source_url": "https://github.com/ncbi/CF-random_software/releases",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "移除 localcolabfold，改为用 conda 安装 ColabFold；此后至 2026-07 有未发版的代码重构",
+      "en": "Removes localcolabfold in favour of installing ColabFold with conda; untagged code refactors continued to 2026-07"
+    }
   },
-  "event_kind": "new-version",
-  "timestamp_utc": "2026-05-07T15:14:14Z",
-  "source_url": "https://github.com/ncbi/CF-random_software/releases",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "移除 localcolabfold，改为用 conda 安装 ColabFold；此后至 2026-07 有未发版的代码重构",
-   "en": "Removes localcolabfold in favour of installing ColabFold with conda; untagged code refactors continued to 2026-07"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-05 发布 v2.0.0，2026-07 仍有提交",
-  "en": "v2.0.0 released 2026-05; commits continued in 2026-07"
- },
- "what_it_does": {
-  "zh": "不训练新模型：先用深度 MSA 跑 ColabFold 得到主导构象，再用极浅、随机子采样的 MSA 反复预测，按与已知参考构象的 TM-score 筛选。提供折叠转换、替代构象与无参考的盲搜三种模式。",
-  "en": "Trains no new model: it runs ColabFold on a deep MSA for the dominant conformation, then repeatedly on very shallow, randomly subsampled MSAs, and screens by TM-score against known reference conformations. It has fold-switching, alternative-conformation and reference-free blind modes."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "无新训练，沿用 AlphaFold2 官方参数；输入为 MSA",
-    "en": "No new training; reuses the official AlphaFold2 parameters, with an MSA as input"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/"
+  "status": "active",
+  "status_note": {
+    "zh": "2026-05 发布 v2.0.0，2026-07 仍有提交",
+    "en": "v2.0.0 released 2026-05; commits continued in 2026-07"
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/"
+  "what_it_does": {
+    "zh": "不训练新模型：先用深度 MSA 跑 ColabFold 得到主导构象，再用极浅、随机子采样的 MSA 反复预测，按与已知参考构象的 TM-score 筛选。提供折叠转换、替代构象与无参考的盲搜三种模式。",
+    "en": "Trains no new model: it runs ColabFold on a deep MSA for the dominant conformation, then repeatedly on very shallow, randomly subsampled MSAs, and screens by TM-score against known reference conformations. It has fold-switching, alternative-conformation and reference-free blind modes."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "无新训练，沿用 AlphaFold2 官方参数；输入为 MSA",
+        "en": "No new training; reuses the official AlphaFold2 parameters, with an MSA as input"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "论文为计算预测，对照已有实验结构",
+        "en": "The paper is computational prediction checked against existing experimental structures"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/"
+    }
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "论文为计算预测，对照已有实验结构",
-    "en": "The paper is computational prediction checked against existing experimental structures"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-53-unicorne",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "Recall@0.9 30.9 +/- 28.8 %; FRR 5.9 % (48 of 818); TM-bar 0.808 +/- 0.104; EMD 0.441 +/- 0.165; N = 818 — UNICORNE-BENCH-1, 829 evaluated ensembles (839 kept by the filters minus 10 fold-quality exclusions), 1,000 samples per ensemble; organizer-run; ColabFold with random MSA subsampling (results folder cfrandom); 818 of 829 evaluated ensembles scored",
-   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/cfrandom/results.csv",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。该工具在官方结果文件中只有 818 个评测系综，其余 11 个缺失，按官方做法不计入均值，故 N 小于 829。",
-    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. This tool has 818 of the 829 evaluated ensembles in the official results file; the other 11 are missing and, as in the official method, are left out of the means, so N is below 829."
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "Nat Commun 论文：92 个折叠转换蛋白",
-    "en": "Nat Commun paper: 92 fold-switching proteins"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "92 个中 32 个同时预测出两种构象；采样结构数比其他 AF2 方法少 89%（正文）",
-    "en": "Both conformations predicted for 32 of 92; 89% fewer structures sampled than other AF2-based methods (main text)"
-   },
-   "source_type": "self"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-53-unicorne",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "Recall@0.9 30.9 +/- 28.8 %; FRR 5.9 % (48 of 818); TM-bar 0.808 +/- 0.104; EMD 0.441 +/- 0.165; N = 818 — UNICORNE-BENCH-1, 829 evaluated ensembles (839 kept by the filters minus 10 fold-quality exclusions), 1,000 samples per ensemble; organizer-run; ColabFold with random MSA subsampling (results folder cfrandom); 818 of 829 evaluated ensembles scored",
+      "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/cfrandom/results.csv",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。该工具在官方结果文件中只有 818 个评测系综，其余 11 个缺失，按官方做法不计入均值，故 N 小于 829。",
+        "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. This tool has 818 of the 829 evaluated ensembles in the official results file; the other 11 are missing and, as in the official method, are left out of the means, so N is below 829."
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "Nat Commun 论文：92 个折叠转换蛋白",
+        "en": "Nat Commun paper: 92 fold-switching proteins"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "92 个中 32 个同时预测出两种构象；采样结构数比其他 AF2 方法少 89%（正文）",
+        "en": "Both conformations predicted for 32 of 92; 89% fewer structures sampled than other AF2-based methods (main text)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "Nat Commun 论文：另 37 个蛋白",
+        "en": "Nat Commun paper: 37 other proteins"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "14 个 SPEACH-AF 靶点加 23 个 OC23 靶点，成功率 95%（摘要）",
+        "en": "14 SPEACH-AF targets plus 23 OC23 targets, 95% success rate (abstract)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "Nat Commun 论文：大肠杆菌盲搜",
+        "en": "Nat Commun paper: E. coli blind search"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "对 2000 多个大肠杆菌蛋白盲搜，推测至多约 5% 可能折叠转换（摘要）",
+        "en": "Blind search on over 2,000 E. coli proteins suggests up to about 5% may switch folds (abstract)"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：折叠转换蛋白成功率 35%，生成结构数明显少于其他 AF2 方法；另 37 个蛋白成功率 95%。",
+    "en": "Developers report a 35% success rate on fold switchers while generating clearly fewer structures than other AF2-based methods, and 95% on 37 other proteins."
   },
-  {
-   "label": {
-    "zh": "Nat Commun 论文：另 37 个蛋白",
-    "en": "Nat Commun paper: 37 other proteins"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "14 个 SPEACH-AF 靶点加 23 个 OC23 靶点，成功率 95%（摘要）",
-    "en": "14 SPEACH-AF targets plus 23 OC23 targets, 95% success rate (abstract)"
-   },
-   "source_type": "self"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "UNICORNE-BENCH 榜单收有 cfrandom 条目，逐蛋白得分公开，由基准方运行。",
+    "en": "The UNICORNE-BENCH board lists a cfrandom entry with per-protein scores, run by the benchmark team."
   },
-  {
-   "label": {
-    "zh": "Nat Commun 论文：大肠杆菌盲搜",
-    "en": "Nat Commun paper: E. coli blind search"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "对 2000 多个大肠杆菌蛋白盲搜，推测至多约 5% 可能折叠转换（摘要）",
-    "en": "Blind search on over 2,000 E. coli proteins suggests up to about 5% may switch folds (abstract)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：折叠转换蛋白成功率 35%，生成结构数明显少于其他 AF2 方法；另 37 个蛋白成功率 95%。",
-  "en": "Developers report a 35% success rate on fold switchers while generating clearly fewer structures than other AF2-based methods, and 95% on 37 other proteins."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "UNICORNE-BENCH 榜单收有 cfrandom 条目，逐蛋白得分公开，由基准方运行。",
-  "en": "The UNICORNE-BENCH board lists a cfrandom entry with per-protein scores, run by the benchmark team."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "美国国立卫生研究院（NIH）旗下国家医学图书馆的国家生物技术信息中心（NCBI）研究组，与国家心肺血液研究所生物化学与生物物理中心合作；代码在 NCBI 的 GitHub 组织下。",
-   "en": "A research group at the National Center for Biotechnology Information of the National Library of Medicine (NIH), working with the Biochemistry and Biophysics Center of the National Heart, Lung, and Blood Institute; the code sits under NCBI's GitHub organisation."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "美国国立卫生研究院（NIH）旗下国家医学图书馆的国家生物技术信息中心（NCBI）研究组，与国家心肺血液研究所生物化学与生物物理中心合作；代码在 NCBI 的 GitHub 组织下。",
+      "en": "A research group at the National Center for Biotechnology Information of the National Library of Medicine (NIH), working with the Biochemistry and Biophysics Center of the National Heart, Lung, and Blood Institute; the code sits under NCBI's GitHub organisation."
+    },
+    "funding": {
+      "zh": "论文致谢：NIH 内部研究计划，国家医学图书馆资助号 LM202011；开放获取费用由 NIH 承担。",
+      "en": "The paper acknowledges the NIH Intramural Research Program, National Library of Medicine grant LM202011; open-access costs were covered by NIH."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "无商业产品；提供 Colab 笔记本、GitHub 软件仓库与 Zenodo 存档（含基准数据）。",
+      "en": "No commercial product; offers a Colab notebook, a GitHub software repository and a Zenodo archive that includes benchmark data."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-alphaflow",
+      "model-massivefold"
+    ]
   },
-  "funding": {
-   "zh": "论文致谢：NIH 内部研究计划，国家医学图书馆资助号 LM202011；开放获取费用由 NIH 承担。",
-   "en": "The paper acknowledges the NIH Intramural Research Program, National Library of Medicine grant LM202011; open-access costs were covered by NIH."
+  "reading_notes": [
+    {
+      "zh": "CF-random 没有自有权重，结果取决于 ColabFold、AlphaFold2 参数和所给的 MSA。",
+      "en": "CF-random has no weights of its own; results depend on ColabFold, the AlphaFold2 parameters and the MSA supplied."
+    },
+    {
+      "zh": "默认模式以已知的两个实验构象判定成功；无参考的盲搜模式单独报告。",
+      "en": "The default modes judge success against two known experimental conformations; the reference-free blind mode is reported separately."
+    },
+    {
+      "zh": "UNICORNE 数值是对官方结果文件按官方汇总口径计算的逐系综均值（N=818），README 与榜站页面未直接印出。",
+      "en": "The UNICORNE numbers are per-ensemble means computed from the official results file with the official summary method (N = 818); the README and the leaderboard page do not print them."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发取 bioRxiv v1（对 AF-Cluster 的反驳，描述基于 ColabFold 的随机采样；其摘要未用 CF-random 一名，同期以此命名的代码仓库首次提交于 2024-01-05）；方法论文是 2025-07 的 Nat Commun，未检出专门的方法预印本。",
+      "en": "First release uses bioRxiv v1 (a rebuttal of AF-Cluster describing ColabFold-based random sampling; its abstract does not use the name CF-random, and a code repository under that name received its first commit on 2024-01-05); the method paper is the 2025-07 Nat Commun article, and no dedicated method preprint was found."
+    },
+    {
+      "zh": "代码无标准开源许可证：LICENSE.md 为美国政府作品声明，GitHub 接口判为 NOASSERTION。",
+      "en": "The code has no standard open-source licence: LICENSE.md is a US Government Work notice and the GitHub API reports NOASSERTION."
+    },
+    {
+      "zh": "论文的 92 个折叠转换蛋白被称很可能在 AF2 训练集内，成功率不能等同于新蛋白上的表现。",
+      "en": "The paper says its 92 fold-switching proteins are likely in AF2's training set, so the success rate does not carry over to new proteins."
+    },
+    {
+      "zh": "UNICORNE 数值按官方汇总口径计算，不是 README 或榜站页面逐字印出的数。",
+      "en": "The UNICORNE values are computed with the official summary method and are not printed verbatim in the README or on the leaderboard page."
+    },
+    {
+      "zh": "榜单条目名 cfrandom 对应本方法；与 AF-Cluster、SPEACH_AF、AFsample2 是不同方法。",
+      "en": "The board entry cfrandom is this method; AF-Cluster, SPEACH_AF and AFsample2 are different methods."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41467-025-60759-5",
+      "title": {
+        "zh": "Nat Commun 论文：Large-scale predictions of alternative protein conformations by AlphaFold2-based sequence association",
+        "en": "Nat Commun paper: Large-scale predictions of alternative protein conformations by AlphaFold2-based sequence association"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/",
+      "title": {
+        "zh": "论文全文（公共存档）",
+        "en": "Paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2024.01.05.574434",
+      "title": {
+        "zh": "bioRxiv 预印本：Sequence clustering confounds AlphaFold2",
+        "en": "bioRxiv preprint: Sequence clustering confounds AlphaFold2"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ncbi/CF-random_software",
+      "title": {
+        "zh": "官方软件仓库（含 LICENSE.md 与发布页）",
+        "en": "Official software repository (with LICENSE.md and releases)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ncbi/CF-random",
+      "title": {
+        "zh": "预印本时期的数据与代码仓库",
+        "en": "Data and code repository from the preprint period"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.15596182",
+      "title": {
+        "zh": "Zenodo 存档（代码、数据、示例）",
+        "en": "Zenodo archive (code, data, examples)"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://unicornedb.org/leaderboard",
+      "title": {
+        "zh": "UNICORNE 榜单页",
+        "en": "UNICORNE leaderboard page"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://zenodo.org/records/24026394",
+      "title": {
+        "zh": "UNICORNE-BENCH-1 数据记录（Zenodo）",
+        "en": "UNICORNE-BENCH-1 data record (Zenodo)"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/cfrandom/results.csv",
+      "title": {
+        "zh": "UNICORNE-BENCH-1 中 CF-random（cfrandom）的逐系综结果",
+        "en": "Per-ensemble results for CF-random (cfrandom) in UNICORNE-BENCH-1"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "benchmarks_reported.0.note.zh",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "UNICORNE 成绩改为官方汇总口径说明并删去 854 行旧说法；首发预印本不再称“首次用此名”；权重开放程度改为 unclear（方法本身不发布权重）。",
+        "en": "The UNICORNE result is described with the official summary method and the 854-row wording is removed; the first-release preprint is no longer said to first use the name; weights openness is now unclear because the method publishes no weights."
+      },
+      "source_url": "https://api.crossref.org/works/10.1101/2024.01.05.574434",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "benchmarks_reported[0] (computed from the official results file with the official summary method; not printed in the README or on the leaderboard page)",
+    "release_milestones.paper_v1 (the preprint abstract describes the method without the name CF-random; full text not checked; no method preprint found)",
+    "other_evaluations (abstract and main text only; supplementary tables not opened)",
+    "third-party hosting"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/cf-random/"
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "无商业产品；提供 Colab 笔记本、GitHub 软件仓库与 Zenodo 存档（含基准数据）。",
-   "en": "No commercial product; offers a Colab notebook, a GitHub software repository and a Zenodo archive that includes benchmark data."
+  "names_full_null_reason": {
+    "zh": "论文与仓库只用 CF-random 这一名称（取自 ColabFold 加随机采样），未给展开",
+    "en": "The paper and repository use only the name CF-random (from ColabFold plus random sampling) and give no expansion"
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-alphaflow",
-   "model-massivefold"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "CF-random 没有自有权重，结果取决于 ColabFold、AlphaFold2 参数和所给的 MSA。",
-   "en": "CF-random has no weights of its own; results depend on ColabFold, the AlphaFold2 parameters and the MSA supplied."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "默认模式以已知的两个实验构象判定成功；无参考的盲搜模式单独报告。",
-   "en": "The default modes judge success against two known experimental conformations; the reference-free blind mode is reported separately."
-  },
-  {
-   "zh": "UNICORNE 数值是对官方结果文件按官方汇总口径计算的逐系综均值（N=818），README 与榜站页面未直接印出。",
-   "en": "The UNICORNE numbers are per-ensemble means computed from the official results file with the official summary method (N = 818); the README and the leaderboard page do not print them."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发取 bioRxiv v1（对 AF-Cluster 的反驳，描述基于 ColabFold 的随机采样；其摘要未用 CF-random 一名，同期以此命名的代码仓库首次提交于 2024-01-05）；方法论文是 2025-07 的 Nat Commun，未检出专门的方法预印本。",
-   "en": "First release uses bioRxiv v1 (a rebuttal of AF-Cluster describing ColabFold-based random sampling; its abstract does not use the name CF-random, and a code repository under that name received its first commit on 2024-01-05); the method paper is the 2025-07 Nat Commun article, and no dedicated method preprint was found."
-  },
-  {
-   "zh": "代码无标准开源许可证：LICENSE.md 为美国政府作品声明，GitHub 接口判为 NOASSERTION。",
-   "en": "The code has no standard open-source licence: LICENSE.md is a US Government Work notice and the GitHub API reports NOASSERTION."
-  },
-  {
-   "zh": "论文的 92 个折叠转换蛋白被称很可能在 AF2 训练集内，成功率不能等同于新蛋白上的表现。",
-   "en": "The paper says its 92 fold-switching proteins are likely in AF2's training set, so the success rate does not carry over to new proteins."
-  },
-  {
-   "zh": "UNICORNE 数值按官方汇总口径计算，不是 README 或榜站页面逐字印出的数。",
-   "en": "The UNICORNE values are computed with the official summary method and are not printed verbatim in the README or on the leaderboard page."
-  },
-  {
-   "zh": "榜单条目名 cfrandom 对应本方法；与 AF-Cluster、SPEACH_AF、AFsample2 是不同方法。",
-   "en": "The board entry cfrandom is this method; AF-Cluster, SPEACH_AF and AFsample2 are different methods."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41467-025-60759-5",
-   "title": {
-    "zh": "Nat Commun 论文：Large-scale predictions of alternative protein conformations by AlphaFold2-based sequence association",
-    "en": "Nat Commun paper: Large-scale predictions of alternative protein conformations by AlphaFold2-based sequence association"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12219334/",
-   "title": {
-    "zh": "论文全文（公共存档）",
-    "en": "Paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2024.01.05.574434",
-   "title": {
-    "zh": "bioRxiv 预印本：Sequence clustering confounds AlphaFold2",
-    "en": "bioRxiv preprint: Sequence clustering confounds AlphaFold2"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ncbi/CF-random_software",
-   "title": {
-    "zh": "官方软件仓库（含 LICENSE.md 与发布页）",
-    "en": "Official software repository (with LICENSE.md and releases)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ncbi/CF-random",
-   "title": {
-    "zh": "预印本时期的数据与代码仓库",
-    "en": "Data and code repository from the preprint period"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.5281/zenodo.15596182",
-   "title": {
-    "zh": "Zenodo 存档（代码、数据、示例）",
-    "en": "Zenodo archive (code, data, examples)"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://unicornedb.org/leaderboard",
-   "title": {
-    "zh": "UNICORNE 榜单页",
-    "en": "UNICORNE leaderboard page"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://zenodo.org/records/24026394",
-   "title": {
-    "zh": "UNICORNE-BENCH-1 数据记录（Zenodo）",
-    "en": "UNICORNE-BENCH-1 data record (Zenodo)"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/cfrandom/results.csv",
-   "title": {
-    "zh": "UNICORNE-BENCH-1 中 CF-random（cfrandom）的逐系综结果",
-    "en": "Per-ensemble results for CF-random (cfrandom) in UNICORNE-BENCH-1"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "benchmarks_reported.0.note.zh",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "UNICORNE 成绩改为官方汇总口径说明并删去 854 行旧说法；首发预印本不再称“首次用此名”；权重开放程度改为 unclear（方法本身不发布权重）。",
-    "en": "The UNICORNE result is described with the official summary method and the 854-row wording is removed; the first-release preprint is no longer said to first use the name; weights openness is now unclear because the method publishes no weights."
-   },
-   "source_url": "https://api.crossref.org/works/10.1101/2024.01.05.574434",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "benchmarks_reported[0] (computed from the official results file with the official summary method; not printed in the README or on the leaderboard page)",
-  "release_milestones.paper_v1 (the preprint abstract describes the method without the name CF-random; full text not checked; no method preprint found)",
-  "other_evaluations (abstract and main text only; supplementary tables not opened)",
-  "third-party hosting"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-cf-random/",
-  "en": "/bio/benchmark/models/cf-random/"
- },
- "names_full_null_reason": {
-  "zh": "论文与仓库只用 CF-random 这一名称（取自 ColabFold 加随机采样），未给展开",
-  "en": "The paper and repository use only the name CF-random (from ColabFold plus random sampling) and give no expansion"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

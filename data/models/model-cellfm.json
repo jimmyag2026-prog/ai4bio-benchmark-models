@@ -1,373 +1,366 @@
 {
- "id": "model-cellfm",
- "kind": "model",
- "short_slug": "cellfm",
- "names": {
-  "display": {
-   "zh": "CellFM",
-   "en": "CellFM"
+  "id": "model-cellfm",
+  "kind": "model",
+  "short_slug": "cellfm",
+  "names": {
+    "display": {
+      "zh": "CellFM",
+      "en": "CellFM"
+    },
+    "full": null,
+    "aliases": [
+      "CellFM"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "aliases": [
-   "CellFM"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一模型，无版本族",
+    "en": "A single model with no family of versions"
+  },
+  "domain": "single-cell",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "只用人类数据的单细胞基础模型，8 亿参数",
+    "en": "Human-only single-cell foundation model with 800 million parameters"
+  },
+  "org": {
+    "names": [
+      "Sun Yat-sen University (School of Computer Science and Engineering)",
+      "Chongqing University",
+      "Huawei Technologies",
+      "Singleron Biotechnologies"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "中山大学团队主导，华为与新格元两家企业的研究人员参与署名。",
+    "en": "Led by a Sun Yat-sen University team, with researchers from Huawei and Singleron among the authors."
+  },
+  "country": [
+    "CN"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一模型，无版本族",
-  "en": "A single model with no family of versions"
- },
- "domain": "single-cell",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "只用人类数据的单细胞基础模型，8 亿参数",
-  "en": "Human-only single-cell foundation model with 800 million parameters"
- },
- "org": {
-  "names": [
-   "Sun Yat-sen University (School of Computer Science and Engineering)",
-   "Chongqing University",
-   "Huawei Technologies",
-   "Singleron Biotechnologies"
+  "model_class": {
+    "zh": "单细胞基础模型（线性复杂度骨干）",
+    "en": "Single-cell foundation model (linear-complexity backbone)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "CC-BY-NC-ND-4.0 (Hugging Face model card)",
+    "code_license": "CC-BY-NC-ND-4.0 (repository file LICENSE-cc-by-nc-nd-4.0)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与权重均为 CC BY-NC-ND 4.0：仅限非商业、禁止演绎；权重在公开模型库，无需申请",
+      "en": "Code and weights are both CC BY-NC-ND 4.0, non-commercial and no derivatives; weights sit on a public model hub with no access request"
+    }
+  },
+  "first_release": {
+    "date": "2024-06-06",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "预印本 posted（登记机构记录）",
+      "en": "Preprint posted (registry record)"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://api.crossref.org/works/10.1038/s41467-025-59926-5",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-06-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本 posted",
+        "en": "Preprint posted"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-025-59926-5",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2024-06-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.1101/2024.06.04.597369.full.pdf",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-05-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "期刊发表",
+        "en": "Journal publication"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41467-025-59926-5",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-09-07",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "仓库说明中的作者更正声明",
+      "en": "Author correction statement in the repository README"
+    },
+    "event_kind": "author-correction",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/biomed-AI/CellFM",
+    "verification": "unverified",
+    "description": {
+      "zh": "仓库说明中的作者更正：多个图面板的平均值计算有误，另有影响两个基线在两个数据集上结果的评测缺陷；作者称结论不变。更早的事件是 2025-05-20 的期刊发表。",
+      "en": "An author correction in the repository README: miscalculated averages in several figure panels plus evaluation bugs affecting two baselines on two datasets, with the authors stating the conclusions are unchanged. The earlier event is the journal publication on 20 May 2025."
+    },
+    "note": {
+      "zh": "提交日未取到独立永久链接，日期标未核实；未检出正式期刊勘误",
+      "en": "No independent permalink for the commit day was obtained, so the date is unverified, and no formal journal erratum was found"
+    }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有作者更正声明",
+    "en": "An author correction statement within 12 months"
+  },
+  "what_it_does": {
+    "zh": "只用人类单细胞数据预训练，以避免多物种混训拉低人类细胞上的表现，骨干为线性复杂度的序列模型，下游任务含细胞类型注释、扰动预测、基因功能预测与基因关系捕获；训练在国产 AI 框架与加速卡上完成。路线与 [[m:model-scgpt-geneformer|scGPT/Geneformer]] 相同，特点是纯人类数据与国产算力。",
+    "en": "Pretrained on human single-cell data only, so that mixing species does not drag down performance on human cells, with a linear-complexity sequence backbone and downstream tasks spanning cell-type annotation, perturbation prediction, gene function prediction and gene relationship capture; training ran on a domestic AI framework and accelerators. It follows the same route as [[m:model-scgpt-geneformer|scGPT/Geneformer]], distinguished by human-only data and domestic compute."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "公开数据库中的 19,914 个样本、约 1.023 亿个人类细胞",
+        "en": "19,914 samples and about 102.3 million human cells from public databases"
+      },
+      "source_url": "https://doi.org/10.1038/s41467-025-59926-5"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-24-vcc",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.nature.com/articles/s41467-025-59926-5",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "用两套早期公开扰动数据并统一接同一个下游预测器，不是该挑战赛的盲测；领先以相对提升百分比表述",
+        "en": "Uses two early public perturbation datasets with one shared downstream predictor rather than the challenge's blind test, and reports gains as relative percentages"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "中山大学团队主导，华为与新格元两家企业的研究人员参与署名。",
-  "en": "Led by a Sun Yat-sen University team, with researchers from Huawei and Singleron among the authors."
- },
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "单细胞基础模型（线性复杂度骨干）",
-  "en": "Single-cell foundation model (linear-complexity backbone)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "CC-BY-NC-ND-4.0 (Hugging Face model card)",
-  "code_license": "CC-BY-NC-ND-4.0 (repository file LICENSE-cc-by-nc-nd-4.0)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与权重均为 CC BY-NC-ND 4.0：仅限非商业、禁止演绎；权重在公开模型库，无需申请",
-   "en": "Code and weights are both CC BY-NC-ND 4.0, non-commercial and no derivatives; weights sit on a public model hub with no access request"
-  }
- },
- "first_release": {
-  "date": "2024-06-06",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "预印本 posted（登记机构记录）",
-   "en": "Preprint posted (registry record)"
-  },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://api.crossref.org/works/10.1038/s41467-025-59926-5",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-06-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本 posted",
-    "en": "Preprint posted"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.1038/s41467-025-59926-5",
-   "verification": "verified",
-   "note": null
-  },
-  "paper_v1": {
-   "date": "2024-06-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.1101/2024.06.04.597369.full.pdf",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2025-05-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "期刊发表",
-    "en": "Journal publication"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41467-025-59926-5",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-09-07",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "仓库说明中的作者更正声明",
-   "en": "Author correction statement in the repository README"
-  },
-  "event_kind": "author-correction",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/biomed-AI/CellFM",
-  "verification": "unverified",
-  "description": {
-   "zh": "仓库说明中的作者更正：多个图面板的平均值计算有误，另有影响两个基线在两个数据集上结果的评测缺陷；作者称结论不变。更早的事件是 2025-05-20 的期刊发表。",
-   "en": "An author correction in the repository README: miscalculated averages in several figure panels plus evaluation bugs affecting two baselines on two datasets, with the authors stating the conclusions are unchanged. The earlier event is the journal publication on 20 May 2025."
-  },
-  "note": {
-   "zh": "提交日未取到独立永久链接，日期标未核实；未检出正式期刊勘误",
-   "en": "No independent permalink for the commit day was obtained, so the date is unverified, and no formal journal erratum was found"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有作者更正声明",
-  "en": "An author correction statement within 12 months"
- },
- "what_it_does": {
-  "zh": "只用人类单细胞数据预训练，以避免多物种混训拉低人类细胞上的表现，骨干为线性复杂度的序列模型，下游任务含细胞类型注释、扰动预测、基因功能预测与基因关系捕获；训练在国产 AI 框架与加速卡上完成。路线与 [[m:model-scgpt-geneformer|scGPT/Geneformer]] 相同，特点是纯人类数据与国产算力。",
-  "en": "Pretrained on human single-cell data only, so that mixing species does not drag down performance on human cells, with a linear-complexity sequence backbone and downstream tasks spanning cell-type annotation, perturbation prediction, gene function prediction and gene relationship capture; training ran on a domestic AI framework and accelerators. It follows the same route as [[m:model-scgpt-geneformer|scGPT/Geneformer]], distinguished by human-only data and domestic compute."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "公开数据库中的 19,914 个样本、约 1.023 亿个人类细胞",
-    "en": "19,914 samples and about 102.3 million human cells from public databases"
-   },
-   "source_url": "https://doi.org/10.1038/s41467-025-59926-5"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-24-vcc",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.nature.com/articles/s41467-025-59926-5",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "用两套早期公开扰动数据并统一接同一个下游预测器，不是该挑战赛的盲测；领先以相对提升百分比表述",
-    "en": "Uses two early public perturbation datasets with one shared downstream predictor rather than the challenge's blind test, and reports gains as relative percentages"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "细胞注释与基因功能预测",
-    "en": "Cell annotation and gene function prediction"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "在公开数据集上与两个单细胞基础模型比较，自报平均准确率的相对提升",
-    "en": "Compared with two single-cell foundation models on public datasets, reporting relative gains in mean accuracy"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "第三方扰动预测评测",
-    "en": "Third-party perturbation evaluations"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "两项独立评测显示简单基线不输同类基础模型，其模型名单不含本模型",
-    "en": "Two independent evaluations find simple baselines competitive with such foundation models; neither includes this model"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：只用人类数据、以线性复杂度骨干在约一亿人类细胞上预训练，在细胞注释、扰动预测与基因功能预测上优于同类模型；领先多以个位数相对提升表述。",
-  "en": "Developers report: human-only pretraining on about a hundred million cells with a linear-complexity backbone, beating comparable models on annotation, perturbation prediction and gene function prediction, mostly as single-digit relative gains."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "两项第三方评测的模型名单不含本模型，未检出针对它的独立评测",
-  "en": "Two third-party evaluations do not include this model, and no independent evaluation of it was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "主体为中山大学计算机学院团队，合作方为中山大学孙逸仙纪念医院医学研究中心、重庆大学大数据与软件学院、重庆金凤实验室、华为技术有限公司（深圳）与新格元生物（南京）；论文 2025-05 发表于 Nature Communications。",
-   "en": "The core team is at Sun Yat-sen University's School of Computer Science and Engineering; collaborators are the Medical Research Center of Sun Yat-Sen Memorial Hospital, Chongqing University's School of Big Data and Software Engineering, Jinfeng Laboratory (Chongqing), Huawei Technologies (Shenzhen) and Singleron Biotechnologies (Nanjing). The paper appeared in Nature Communications in 2025-05."
-  },
-  "funding": {
-   "zh": "致谢列出国家重点研发计划、国家自然科学基金、中央高校基本科研业务费、博士后基金与省级自然科学基金等多项资助。",
-   "en": "The acknowledgements list the National Key R&D Program, the National Natural Science Foundation of China, central university research funds, postdoctoral funds and a provincial natural science foundation."
-  },
-  "products_partnerships": {
-   "zh": "代码在 GitHub 组织 biomed-AI 下，权重卡在公开模型库；同类模型有 [[m:model-xtrimoscperturb-scfoundation|scFoundation]] 与 [[m:model-scgpt-geneformer|scGPT/Geneformer]]。",
-   "en": "Code sits under the biomed-AI GitHub organisation with a weights card in a public model hub; comparable models include [[m:model-xtrimoscperturb-scfoundation|scFoundation]] and [[m:model-scgpt-geneformer|scGPT/Geneformer]]."
-  },
-  "related_models": [
-   "model-scgpt-geneformer",
-   "model-xtrimoscperturb-scfoundation",
-   "model-state"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "细胞注释与基因功能预测",
+        "en": "Cell annotation and gene function prediction"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "在公开数据集上与两个单细胞基础模型比较，自报平均准确率的相对提升",
+        "en": "Compared with two single-cell foundation models on public datasets, reporting relative gains in mean accuracy"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "第三方扰动预测评测",
+        "en": "Third-party perturbation evaluations"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "两项独立评测显示简单基线不输同类基础模型，其模型名单不含本模型",
+        "en": "Two independent evaluations find simple baselines competitive with such foundation models; neither includes this model"
+      },
+      "source_type": "third"
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "性能结论全部自报，且以对第二名的相对提升表述，绝对差距小。",
-   "en": "All performance claims are self-reported as relative gains over the runner-up, so the absolute gaps are small."
+  "claimed_advantage": {
+    "zh": "开发方称：只用人类数据、以线性复杂度骨干在约一亿人类细胞上预训练，在细胞注释、扰动预测与基因功能预测上优于同类模型；领先多以个位数相对提升表述。",
+    "en": "Developers report: human-only pretraining on about a hundred million cells with a linear-complexity backbone, beating comparable models on annotation, perturbation prediction and gene function prediction, mostly as single-digit relative gains."
   },
-  {
-   "zh": "独立研究发现简单基线在扰动预测上不输同类基础模型，这一质疑同样适用。",
-   "en": "Independent work finds simple baselines competitive with such foundation models on perturbation prediction, and that doubt applies here too."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "两项第三方评测的模型名单不含本模型，未检出针对它的独立评测",
+    "en": "Two third-party evaluations do not include this model, and no independent evaluation of it was found"
   },
-  {
-   "zh": "作者在仓库自行公布了图表与评测缺陷的更正，透明度可取，但未见正式期刊勘误。",
-   "en": "The authors posted their own correction of figure and evaluation bugs in the repository, which is commendable, though no formal journal erratum was found."
+  "background": {
+    "org_profile": {
+      "zh": "主体为中山大学计算机学院团队，合作方为中山大学孙逸仙纪念医院医学研究中心、重庆大学大数据与软件学院、重庆金凤实验室、华为技术有限公司（深圳）与新格元生物（南京）；论文 2025-05 发表于 Nature Communications。",
+      "en": "The core team is at Sun Yat-sen University's School of Computer Science and Engineering; collaborators are the Medical Research Center of Sun Yat-Sen Memorial Hospital, Chongqing University's School of Big Data and Software Engineering, Jinfeng Laboratory (Chongqing), Huawei Technologies (Shenzhen) and Singleron Biotechnologies (Nanjing). The paper appeared in Nature Communications in 2025-05."
+    },
+    "funding": {
+      "zh": "致谢列出国家重点研发计划、国家自然科学基金、中央高校基本科研业务费、博士后基金与省级自然科学基金等多项资助。",
+      "en": "The acknowledgements list the National Key R&D Program, the National Natural Science Foundation of China, central university research funds, postdoctoral funds and a provincial natural science foundation."
+    },
+    "products_partnerships": {
+      "zh": "代码在 GitHub 组织 biomed-AI 下，权重卡在公开模型库；同类模型有 [[m:model-xtrimoscperturb-scfoundation|scFoundation]] 与 [[m:model-scgpt-geneformer|scGPT/Geneformer]]。",
+      "en": "Code sits under the biomed-AI GitHub organisation with a weights card in a public model hub; comparable models include [[m:model-xtrimoscperturb-scfoundation|scFoundation]] and [[m:model-scgpt-geneformer|scGPT/Geneformer]]."
+    },
+    "related_models": [
+      "model-scgpt-geneformer",
+      "model-xtrimoscperturb-scfoundation",
+      "model-state"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "价值更多在人类专用数据与国产算力的可行性，而非已被验证的预测优势。",
-   "en": "Its value lies more in human-only data and the feasibility of domestic compute than in a verified predictive edge."
-  }
- ],
- "caveats": [
-  {
-   "zh": "更正声明的提交日未取到独立永久链接。",
-   "en": "No independent permalink was obtained for the correction commit's day."
+  "reading_notes": [
+    {
+      "zh": "性能结论全部自报，且以对第二名的相对提升表述，绝对差距小。",
+      "en": "All performance claims are self-reported as relative gains over the runner-up, so the absolute gaps are small."
+    },
+    {
+      "zh": "独立研究发现简单基线在扰动预测上不输同类基础模型，这一质疑同样适用。",
+      "en": "Independent work finds simple baselines competitive with such foundation models on perturbation prediction, and that doubt applies here too."
+    },
+    {
+      "zh": "作者在仓库自行公布了图表与评测缺陷的更正，透明度可取，但未见正式期刊勘误。",
+      "en": "The authors posted their own correction of figure and evaluation bugs in the repository, which is commendable, though no formal journal erratum was found."
+    },
+    {
+      "zh": "价值更多在人类专用数据与国产算力的可行性，而非已被验证的预测优势。",
+      "en": "Its value lies more in human-only data and the feasibility of domestic compute than in a verified predictive edge."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "更正声明的提交日未取到独立永久链接。",
+      "en": "No independent permalink was obtained for the correction commit's day."
+    },
+    {
+      "zh": "未检出正式期刊勘误，更正仅见于仓库说明。",
+      "en": "No formal journal erratum was found; the correction appears only in the repository README."
+    },
+    {
+      "zh": "公开盲测挑战上无成绩。",
+      "en": "It has no result on the public blind-test challenge."
+    },
+    {
+      "zh": "许可证文本本轮未取到。",
+      "en": "Licence text was not retrieved this round."
+    },
+    {
+      "zh": "扰动评测用的是早期公开数据集，与当前盲测口径不同。",
+      "en": "The perturbation evaluation uses early public datasets, which differ from current blind-test protocols."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41467-025-59926-5",
+      "title": {
+        "zh": "期刊论文 2025",
+        "en": "Journal paper 2025"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.06.04.597369.full.pdf",
+      "title": {
+        "zh": "预印本 2024",
+        "en": "Preprint 2024"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/biomed-AI/CellFM",
+      "title": {
+        "zh": "代码仓库与更正声明",
+        "en": "Code repository and correction statement"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12328236/",
+      "title": {
+        "zh": "第三方扰动预测评测",
+        "en": "Third-party perturbation evaluation"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": "2025-05-20（期刊发表）",
+      "now": "2026-09-07（仓库作者更正声明），事件类型改为作者更正",
+      "source_url": "https://github.com/biomed-AI/CellFM",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.weights",
+      "was": {
+        "zh": "权重写为开放，许可证文本本轮未取到",
+        "en": "Weights were listed as open and the licence text had not been retrieved"
+      },
+      "now": {
+        "zh": "权重与代码均为 CC BY-NC-ND 4.0，仅限非商业且禁止演绎",
+        "en": "Weights and code are both CC BY-NC-ND 4.0, non-commercial and no derivatives"
+      },
+      "source_url": "https://huggingface.co/ShangguanNingyuan/CellFM",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update",
+    "open_status.code_license"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/cellfm/"
   },
-  {
-   "zh": "未检出正式期刊勘误，更正仅见于仓库说明。",
-   "en": "No formal journal erratum was found; the correction appears only in the repository README."
+  "names_full_null_reason": {
+    "zh": "名称为缩写组合，论文未给展开全名",
+    "en": "The name is an acronym compound with no expanded form in the paper"
   },
-  {
-   "zh": "公开盲测挑战上无成绩。",
-   "en": "It has no result on the public blind-test challenge."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-modified-protocol": 1
+    }
   },
-  {
-   "zh": "许可证文本本轮未取到。",
-   "en": "Licence text was not retrieved this round."
-  },
-  {
-   "zh": "扰动评测用的是早期公开数据集，与当前盲测口径不同。",
-   "en": "The perturbation evaluation uses early public datasets, which differ from current blind-test protocols."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41467-025-59926-5",
-   "title": {
-    "zh": "期刊论文 2025",
-    "en": "Journal paper 2025"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2024.06.04.597369.full.pdf",
-   "title": {
-    "zh": "预印本 2024",
-    "en": "Preprint 2024"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/biomed-AI/CellFM",
-   "title": {
-    "zh": "代码仓库与更正声明",
-    "en": "Code repository and correction statement"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12328236/",
-   "title": {
-    "zh": "第三方扰动预测评测",
-    "en": "Third-party perturbation evaluation"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": "2025-05-20（期刊发表）",
-   "now": "2026-09-07（仓库作者更正声明），事件类型改为作者更正",
-   "source_url": "https://github.com/biomed-AI/CellFM",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "open_status.weights",
-   "was": {
-    "zh": "权重写为开放，许可证文本本轮未取到",
-    "en": "Weights were listed as open and the licence text had not been retrieved"
-   },
-   "now": {
-    "zh": "权重与代码均为 CC BY-NC-ND 4.0，仅限非商业且禁止演绎",
-    "en": "Weights and code are both CC BY-NC-ND 4.0, non-commercial and no derivatives"
-   },
-   "source_url": "https://huggingface.co/ShangguanNingyuan/CellFM",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "latest_update",
-  "open_status.code_license"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-cellfm/",
-  "en": "/bio/benchmark/models/cellfm/"
- },
- "names_full_null_reason": {
-  "zh": "名称为缩写组合，论文未给展开全名",
-  "en": "The name is an acronym compound with no expanded form in the paper"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-modified-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

@@ -1,408 +1,404 @@
 {
- "id": "model-prosst",
- "kind": "model",
- "short_slug": "prosst",
- "names": {
-  "display": {
-   "zh": "ProSST",
-   "en": "ProSST"
+  "id": "model-prosst",
+  "kind": "model",
+  "short_slug": "prosst",
+  "names": {
+    "display": {
+      "zh": "ProSST",
+      "en": "ProSST"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文与仓库只用缩写，无展开全名",
+      "en": "Paper and repository use the short name only"
+    },
+    "aliases": [
+      "ProSST",
+      "ProSST-2048"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文与仓库只用缩写，无展开全名",
-   "en": "Paper and repository use the short name only"
+  "family": null,
+  "family_null_reason": {
+    "zh": "不同结构词表大小（K）是同一模型的配置，不单列成员",
+    "en": "Different structure-vocabulary sizes (K) are configurations of one model, not members"
   },
-  "aliases": [
-   "ProSST",
-   "ProSST-2048"
+  "domain": "protein",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "不同结构词表大小（K）是同一模型的配置，不单列成员",
-  "en": "Different structure-vocabulary sizes (K) are configurations of one model, not members"
- },
- "domain": "protein",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "把残基局部结构量化成 token，并用解耦注意力融合序列与结构的蛋白语言模型",
-  "en": "Protein language model quantizing local structure into tokens with disentangled attention"
- },
- "org": {
-  "names": [
-   "Shanghai Jiao Tong University",
-   "Shanghai Artificial Intelligence Laboratory"
+  "one_liner": {
+    "zh": "把残基局部结构量化成 token，并用解耦注意力融合序列与结构的蛋白语言模型",
+    "en": "Protein language model quantizing local structure into tokens with disentangled attention"
+  },
+  "org": {
+    "names": [
+      "Shanghai Jiao Tong University",
+      "Shanghai Artificial Intelligence Laboratory"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CN"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "蛋白语言模型（结构量化 token）",
-  "en": "Protein language model (quantized structure tokens)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "Not stated on the Hugging Face model pages (no licence tag, card reads 'More Information Needed'); the project licence CC-BY-NC-ND-4.0 is the only stated term",
-  "code_license": "CC-BY-NC-ND-4.0 (repository LICENSE.txt and README; GitHub shows NOASSERTION)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与权重公开、无门槛；项目许可 CC BY-NC-ND 4.0（非商业、禁演绎），HF 权重页未另标许可",
-   "en": "Code and weights are public with no gate; the project licence is CC BY-NC-ND 4.0 (non-commercial, no derivatives) and the weight pages state no licence of their own"
-  }
- },
- "first_release": {
-  "date": "2024-04-17",
-  "precision": "day",
-  "event_kind": "preprint-posted",
-  "basis": {
-   "zh": "bioRxiv 预印本 v1（会议版在后）",
-   "en": "bioRxiv preprint v1 (the conference version came later)"
+  "model_class": {
+    "zh": "蛋白语言模型（结构量化 token）",
+    "en": "Protein language model (quantized structure tokens)"
   },
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2024.04.15.589672",
-  "verification": "partial",
-  "note": {
-   "zh": "预印本 DOI 按标题匹配推定（未核实）；站上原以会议发表作首发",
-   "en": "The preprint DOI is inferred from a title match (unverified); the site previously used the conference publication as first release"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-04-17",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "预印本 v1 公开",
-    "en": "Preprint v1 posted"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2024.04.15.589672",
-   "verification": "partial",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "Not stated on the Hugging Face model pages (no licence tag, card reads 'More Information Needed'); the project licence CC-BY-NC-ND-4.0 is the only stated term",
+    "code_license": "CC-BY-NC-ND-4.0 (repository LICENSE.txt and README; GitHub shows NOASSERTION)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与权重公开、无门槛；项目许可 CC BY-NC-ND 4.0（非商业、禁演绎），HF 权重页未另标许可",
+      "en": "Code and weights are public with no gate; the project licence is CC BY-NC-ND 4.0 (non-commercial, no derivatives) and the weight pages state no licence of their own"
+    }
   },
-  "paper_v1": {
-   "date": "2024-04-17",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2024.04.15.589672",
-   "verification": "partial",
-   "note": null
+  "first_release": {
+    "date": "2024-04-17",
+    "precision": "day",
+    "event_kind": "preprint-posted",
+    "basis": {
+      "zh": "bioRxiv 预印本 v1（会议版在后）",
+      "en": "bioRxiv preprint v1 (the conference version came later)"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1101/2024.04.15.589672",
+    "verification": "partial",
+    "note": {
+      "zh": "预印本 DOI 按标题匹配推定（未核实）；站上原以会议发表作首发",
+      "en": "The preprint DOI is inferred from a title match (unverified); the site previously used the conference publication as first release"
+    }
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2024-12",
-   "precision": "month",
-   "event_kind": "conference-publication",
-   "basis": {
-    "zh": "2024 年机器学习会议正式发表（具体日期未定）",
-    "en": "Formal publication at a 2024 machine-learning conference (exact day not pinned)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/ai4protein/ProSST",
-   "verification": "partial",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2024-12",
-  "precision": "month",
-  "event_kind": "conference-publication",
-  "basis": {
-   "zh": "2024 年机器学习会议发表",
-   "en": "Publication at a 2024 machine-learning conference"
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-04-17",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "预印本 v1 公开",
+        "en": "Preprint v1 posted"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2024.04.15.589672",
+      "verification": "partial",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2024-04-17",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2024.04.15.589672",
+      "verification": "partial",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2024-12",
+      "precision": "month",
+      "event_kind": "conference-publication",
+      "basis": {
+        "zh": "2024 年机器学习会议正式发表（具体日期未定）",
+        "en": "Formal publication at a 2024 machine-learning conference (exact day not pinned)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/ai4protein/ProSST",
+      "verification": "partial",
+      "note": null
+    }
   },
-  "description": {
-   "zh": "会议正式发表；仓库 2026-07 与 2026-09 的 README 记事是项目动态，不是模型更新",
-   "en": "Formal conference publication; the 2026-07 and 2026-09 README items are project news, not model updates"
+  "latest_update": {
+    "date": "2024-12",
+    "precision": "month",
+    "event_kind": "conference-publication",
+    "basis": {
+      "zh": "2024 年机器学习会议发表",
+      "en": "Publication at a 2024 machine-learning conference"
+    },
+    "description": {
+      "zh": "会议正式发表；仓库 2026-07 与 2026-09 的 README 记事是项目动态，不是模型更新",
+      "en": "Formal conference publication; the 2026-07 and 2026-09 README items are project news, not model updates"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/ai4protein/ProSST",
+    "verification": "partial",
+    "note": {
+      "zh": "会议发表的具体日期未定，按月保留（未核实）",
+      "en": "The exact publication day is not pinned, so it is kept to the month (unverified)"
+    }
   },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/ai4protein/ProSST",
-  "verification": "partial",
-  "note": {
-   "zh": "会议发表的具体日期未定，按月保留（未核实）",
-   "en": "The exact publication day is not pinned, so it is kept to the month (unverified)"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "仓库在维护并发布项目动态，未见新一代 ProSST 版本",
-  "en": "Repository maintained with project news, no new ProSST version"
- },
- "what_it_does": {
-  "zh": "用量化模块把每个残基的局部三维环境映射成离散结构 token，再用序列-结构解耦注意力预训练，用于零样本突变效应预测。它是 [[m:model-venusrem|VenusREM]] 的基座；与 [[m:model-saprot|SaProt]] 的区别是结构词表由学习得到，而不是用现成的结构比对工具。",
-  "en": "A quantization module maps each residue's local 3D environment to a discrete structure token, then sequence-structure disentangled attention is pretrained for zero-shot mutation-effect prediction. It is the base model of [[m:model-venusrem|VenusREM]]; unlike [[m:model-saprot|SaProt]] the structure vocabulary is learned rather than taken from an off-the-shelf alignment tool."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "约 1880 万条公开结构",
-    "en": "About 18.8M public structures"
-   },
-   "source_url": "https://github.com/ai4protein/ProSST"
+  "status": "maintained",
+  "status_note": {
+    "zh": "仓库在维护并发布项目动态，未见新一代 ProSST 版本",
+    "en": "Repository maintained with project news, no new ProSST version"
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "未见私有或授权数据",
-    "en": "No private or licensed data reported"
-   },
-   "source_url": null
+  "what_it_does": {
+    "zh": "用量化模块把每个残基的局部三维环境映射成离散结构 token，再用序列-结构解耦注意力预训练，用于零样本突变效应预测。它是 [[m:model-venusrem|VenusREM]] 的基座；与 [[m:model-saprot|SaProt]] 的区别是结构词表由学习得到，而不是用现成的结构比对工具。",
+    "en": "A quantization module maps each residue's local 3D environment to a discrete structure token, then sequence-structure disentangled attention is pretrained for zero-shot mutation-effect prediction. It is the base model of [[m:model-venusrem|VenusREM]]; unlike [[m:model-saprot|SaProt]] the structure vocabulary is learned rather than taken from an off-the-shelf alignment tool."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "约 1880 万条公开结构",
+        "en": "About 18.8M public structures"
+      },
+      "source_url": "https://github.com/ai4protein/ProSST"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "未见私有或授权数据",
+        "en": "No private or licensed data reported"
+      },
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-02-proteingym",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "零样本替换 DMS 官方汇总表，多个结构词表规模 / zero-shot substitution DMS summary table, several structure-vocabulary sizes",
-   "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方汇总表直接收录多个配置；它在「单序列加结构」一类里居前，但不是总榜第一",
-    "en": "The official summary table lists several configurations directly; it leads the sequence-plus-structure category but is not top of the overall board"
-   }
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-02-proteingym",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "零样本替换 DMS 官方汇总表，多个结构词表规模 / zero-shot substitution DMS summary table, several structure-vocabulary sizes",
+      "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方汇总表直接收录多个配置；它在「单序列加结构」一类里居前，但不是总榜第一",
+        "en": "The official summary table lists several configurations directly; it leads the sequence-plus-structure category but is not top of the overall board"
+      }
+    },
+    {
+      "benchmark_id": "bench-34-abbibench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "抗体结合亲和力相关性，结构感知语言模型一类 / antibody binding-affinity correlation, structure-aware LM category",
+      "source_url": null,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "该条配对的依据只是本站自己的页面，未打开一手材料（未核实）",
+        "en": "This pairing rests only on the site's own page; no primary document was opened (unverified)"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "病毒蛋白上的继承性弱点",
+        "en": "Inherited weakness on viral proteins"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "榜单维护方博文指出继承既有嵌入的模型在病毒蛋白子集上掉点，本模型属同一类",
+        "en": "A board maintainer post notes that models inheriting existing embeddings drop on viral-protein subsets, this one included"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "后继模型的检索增强对照",
+        "en": "Retrieval-augmented successor as a control"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "作为 [[m:model-venusrem|VenusREM]] 的基座被反复当作对照，属同组作者自比",
+        "en": "Used repeatedly as the control for [[m:model-venusrem|VenusREM]], a comparison by the same group"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：学习得到的结构量化 token 加解耦注意力，使约 1.1 亿参数的模型在零样本突变效应预测上进入头部一档。",
+    "en": "Developers report that learned quantized structure tokens plus disentangled attention put a roughly 110M-parameter model in the top tier for zero-shot mutation-effect prediction."
   },
-  {
-   "benchmark_id": "bench-34-abbibench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "抗体结合亲和力相关性，结构感知语言模型一类 / antibody binding-affinity correlation, structure-aware LM category",
-   "source_url": null,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "该条配对的依据只是本站自己的页面，未打开一手材料（未核实）",
-    "en": "This pairing rests only on the site's own page; no primary document was opened (unverified)"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "病毒蛋白上的继承性弱点",
-    "en": "Inherited weakness on viral proteins"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "榜单维护方博文指出继承既有嵌入的模型在病毒蛋白子集上掉点，本模型属同一类",
-    "en": "A board maintainer post notes that models inheriting existing embeddings drop on viral-protein subsets, this one included"
-   },
-   "source_type": "third"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出独立复评或第三方重跑",
+    "en": "No independent re-evaluation or third-party re-run found"
   },
-  {
-   "label": {
-    "zh": "后继模型的检索增强对照",
-    "en": "Retrieval-augmented successor as a control"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "作为 [[m:model-venusrem|VenusREM]] 的基座被反复当作对照，属同组作者自比",
-    "en": "Used repeatedly as the control for [[m:model-venusrem|VenusREM]], a comparison by the same group"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：学习得到的结构量化 token 加解耦注意力，使约 1.1 亿参数的模型在零样本突变效应预测上进入头部一档。",
-  "en": "Developers report that learned quantized structure tokens plus disentangled attention put a roughly 110M-parameter model in the top tier for zero-shot mutation-effect prediction."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出独立复评或第三方重跑",
-  "en": "No independent re-evaluation or third-party re-run found"
- },
- "background": {
-  "org_profile": {
-   "zh": "学术团队，无独立公司：上海交通大学（含其重庆人工智能研究院）与上海人工智能实验室合作，论文作者另来自华东理工大学与香港中文大学；成果发表于 NeurIPS 2024 主会，并延伸出 Venus 系列蛋白工程工具（GitHub 组织 ai4protein）。",
-   "en": "An academic team with no separate company: Shanghai Jiao Tong University (including its Chongqing AI research institute) with the Shanghai Artificial Intelligence Laboratory, plus co-authors from East China University of Science and Technology and the Chinese University of Hong Kong. Published in the NeurIPS 2024 main track, it grew into the Venus protein-engineering tools (GitHub: ai4protein)."
+  "background": {
+    "org_profile": {
+      "zh": "学术团队，无独立公司：上海交通大学（含其重庆人工智能研究院）与上海人工智能实验室合作，论文作者另来自华东理工大学与香港中文大学；成果发表于 NeurIPS 2024 主会，并延伸出 Venus 系列蛋白工程工具（GitHub 组织 ai4protein）。",
+      "en": "An academic team with no separate company: Shanghai Jiao Tong University (including its Chongqing AI research institute) with the Shanghai Artificial Intelligence Laboratory, plus co-authors from East China University of Science and Technology and the Chinese University of Hong Kong. Published in the NeurIPS 2024 main track, it grew into the Venus protein-engineering tools (GitHub: ai4protein)."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "论文致谢未取得，不写资金来源",
+      "en": "Paper acknowledgements not retrieved; funding left blank"
+    },
+    "products_partnerships": {
+      "zh": "同组的 Venus 系列在其上加检索增强，形成 [[m:model-venusrem|VenusREM]]，另有蛋白工程 agent 平台 VenusFactory2；与 [[m:model-saprot|SaProt]] 属同类结构感知路线。",
+      "en": "The same group's Venus line adds retrieval augmentation on top of it to form [[m:model-venusrem|VenusREM]], alongside the protein-engineering agent platform VenusFactory2; it shares the structure-aware route with [[m:model-saprot|SaProt]]."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-venusrem",
+      "model-saprot",
+      "model-poet-2"
+    ]
   },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "论文致谢未取得，不写资金来源",
-   "en": "Paper acknowledgements not retrieved; funding left blank"
+  "reading_notes": [
+    {
+      "zh": "官方榜上它在「单序列加结构」一类里居前，但「首个零样本过某阈值的开源模型」这类时点说法本页不引用。",
+      "en": "It leads the sequence-plus-structure category on the official board, but time-stamped \"first open model past a threshold\" claims are not carried here."
+    },
+    {
+      "zh": "依赖预测结构；继承既有嵌入的模型在病毒蛋白上普遍掉点。",
+      "en": "It depends on predicted structures, and models inheriting existing embeddings generally drop on viral proteins."
+    },
+    {
+      "zh": "无湿实验，只能说明 DMS 打分排序，不能说明可设计。",
+      "en": "No wet lab: it speaks to DMS ranking, not to designability."
+    },
+    {
+      "zh": "最近更新是会议发表，仓库后来的记事属项目动态，别当新版本读。",
+      "en": "The latest update is the conference publication; later repository notes are project news, not a new version."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "[[b:bench-34-abbibench|AbBiBench]] 这条配对的依据只是本站页面（未核实）。",
+      "en": "The [[b:bench-34-abbibench|AbBiBench]] pairing rests only on this site's page (unverified)."
+    },
+    {
+      "zh": "会议发表日期只到月，预印本 DOI 按标题匹配推定（未核实）。",
+      "en": "The conference date is month-precision and the preprint DOI is inferred from a title match (unverified)."
+    },
+    {
+      "zh": "检索与结构输入会抬高分数，不能与单序列模型直接比。",
+      "en": "Retrieval and structure inputs raise scores, so it is not directly comparable with sequence-only models."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/ai4protein/ProSST",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2024.04.15.589672",
+      "title": {
+        "zh": "ProSST 预印本（DOI 按标题匹配推定）",
+        "en": "ProSST preprint (DOI inferred from title match)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "title": {
+        "zh": "ProteinGym 官方汇总表",
+        "en": "ProteinGym official summary table"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://pascalnotin.substack.com/p/have-we-hit-the-scaling-wall-for",
+      "title": {
+        "zh": "榜单维护方博文（二手）",
+        "en": "Board maintainer blog post (second-hand)"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update.event_kind",
+      "was": {
+        "zh": "标为「发布后无更新」",
+        "en": "Recorded as none-since-release"
+      },
+      "now": {
+        "zh": "改为会议正式发表（2024-12）",
+        "en": "Changed to conference publication (2024-12)"
+      },
+      "source_url": "https://github.com/ai4protein/ProSST",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update.description",
+      "was": {
+        "zh": "称仓库只有 README 记事、无新版本，与日期对应的事件说法矛盾",
+        "en": "Said the repository only had README news and no new version, contradicting the recorded date's event"
+      },
+      "now": {
+        "zh": "明确 2024-12 是会议发表，2026 年的 README 记事是项目动态而非模型更新",
+        "en": "States that 2024-12 is the conference publication and that the 2026 README items are project news, not model updates"
+      },
+      "source_url": "https://github.com/ai4protein/ProSST",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": {
+        "zh": "以会议发表作首发",
+        "en": "Used the conference publication as first release"
+      },
+      "now": {
+        "zh": "改为 2024-04-17 预印本 v1（更早的可证公开证据）",
+        "en": "Changed to the 2024-04-17 preprint v1, the earlier provable public evidence"
+      },
+      "source_url": "https://doi.org/10.1101/2024.04.15.589672",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.code_license",
+      "was": {
+        "zh": "许可证文本未取到，代码与权重许可均留空，权重记为开放",
+        "en": "The licence text was not retrieved, both licence fields were blank and weights were marked open"
+      },
+      "now": {
+        "zh": "仓库许可为 CC BY-NC-ND 4.0（非商业、禁演绎），权重按同一项目许可记为非商业",
+        "en": "The repository licence is CC BY-NC-ND 4.0 (non-commercial, no derivatives), and weights are recorded as non-commercial under that project licence"
+      },
+      "source_url": "https://github.com/ai4protein/ProSST/blob/main/LICENSE.txt",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "latest_update",
+    "benchmarks_reported[1]",
+    "release_milestones.official_announcement",
+    "open_status.code_license"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/prosst/"
   },
-  "products_partnerships": {
-   "zh": "同组的 Venus 系列在其上加检索增强，形成 [[m:model-venusrem|VenusREM]]，另有蛋白工程 agent 平台 VenusFactory2；与 [[m:model-saprot|SaProt]] 属同类结构感知路线。",
-   "en": "The same group's Venus line adds retrieval augmentation on top of it to form [[m:model-venusrem|VenusREM]], alongside the protein-engineering agent platform VenusFactory2; it shares the structure-aware route with [[m:model-saprot|SaProt]]."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-venusrem",
-   "model-saprot",
-   "model-poet-2"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "官方榜上它在「单序列加结构」一类里居前，但「首个零样本过某阈值的开源模型」这类时点说法本页不引用。",
-   "en": "It leads the sequence-plus-structure category on the official board, but time-stamped \"first open model past a threshold\" claims are not carried here."
-  },
-  {
-   "zh": "依赖预测结构；继承既有嵌入的模型在病毒蛋白上普遍掉点。",
-   "en": "It depends on predicted structures, and models inheriting existing embeddings generally drop on viral proteins."
-  },
-  {
-   "zh": "无湿实验，只能说明 DMS 打分排序，不能说明可设计。",
-   "en": "No wet lab: it speaks to DMS ranking, not to designability."
-  },
-  {
-   "zh": "最近更新是会议发表，仓库后来的记事属项目动态，别当新版本读。",
-   "en": "The latest update is the conference publication; later repository notes are project news, not a new version."
-  }
- ],
- "caveats": [
-  {
-   "zh": "[[b:bench-34-abbibench|AbBiBench]] 这条配对的依据只是本站页面（未核实）。",
-   "en": "The [[b:bench-34-abbibench|AbBiBench]] pairing rests only on this site's page (unverified)."
-  },
-  {
-   "zh": "会议发表日期只到月，预印本 DOI 按标题匹配推定（未核实）。",
-   "en": "The conference date is month-precision and the preprint DOI is inferred from a title match (unverified)."
-  },
-  {
-   "zh": "检索与结构输入会抬高分数，不能与单序列模型直接比。",
-   "en": "Retrieval and structure inputs raise scores, so it is not directly comparable with sequence-only models."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/ai4protein/ProSST",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2024.04.15.589672",
-   "title": {
-    "zh": "ProSST 预印本（DOI 按标题匹配推定）",
-    "en": "ProSST preprint (DOI inferred from title match)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "title": {
-    "zh": "ProteinGym 官方汇总表",
-    "en": "ProteinGym official summary table"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://pascalnotin.substack.com/p/have-we-hit-the-scaling-wall-for",
-   "title": {
-    "zh": "榜单维护方博文（二手）",
-    "en": "Board maintainer blog post (second-hand)"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update.event_kind",
-   "was": {
-    "zh": "标为「发布后无更新」",
-    "en": "Recorded as none-since-release"
-   },
-   "now": {
-    "zh": "改为会议正式发表（2024-12）",
-    "en": "Changed to conference publication (2024-12)"
-   },
-   "source_url": "https://github.com/ai4protein/ProSST",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update.description",
-   "was": {
-    "zh": "称仓库只有 README 记事、无新版本，与日期对应的事件说法矛盾",
-    "en": "Said the repository only had README news and no new version, contradicting the recorded date's event"
-   },
-   "now": {
-    "zh": "明确 2024-12 是会议发表，2026 年的 README 记事是项目动态而非模型更新",
-    "en": "States that 2024-12 is the conference publication and that the 2026 README items are project news, not model updates"
-   },
-   "source_url": "https://github.com/ai4protein/ProSST",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": {
-    "zh": "以会议发表作首发",
-    "en": "Used the conference publication as first release"
-   },
-   "now": {
-    "zh": "改为 2024-04-17 预印本 v1（更早的可证公开证据）",
-    "en": "Changed to the 2024-04-17 preprint v1, the earlier provable public evidence"
-   },
-   "source_url": "https://doi.org/10.1101/2024.04.15.589672",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "open_status.code_license",
-   "was": {
-    "zh": "许可证文本未取到，代码与权重许可均留空，权重记为开放",
-    "en": "The licence text was not retrieved, both licence fields were blank and weights were marked open"
-   },
-   "now": {
-    "zh": "仓库许可为 CC BY-NC-ND 4.0（非商业、禁演绎），权重按同一项目许可记为非商业",
-    "en": "The repository licence is CC BY-NC-ND 4.0 (non-commercial, no derivatives), and weights are recorded as non-commercial under that project licence"
-   },
-   "source_url": "https://github.com/ai4protein/ProSST/blob/main/LICENSE.txt",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "latest_update",
-  "benchmarks_reported[1]",
-  "release_milestones.official_announcement",
-  "open_status.code_license"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-prosst/",
-  "en": "/bio/benchmark/models/prosst/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

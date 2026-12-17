@@ -1,904 +1,898 @@
 {
- "id": "bench-04-tdc",
- "kind": "benchmark",
- "nn": "04",
- "short_slug": "tdc",
- "names": {
-  "display": {
-   "zh": "TDC (ADMET + DTI)",
-   "en": "TDC (ADMET + DTI)"
+  "id": "bench-04-tdc",
+  "kind": "benchmark",
+  "nn": "04",
+  "short_slug": "tdc",
+  "names": {
+    "display": {
+      "zh": "TDC (ADMET + DTI)",
+      "en": "TDC (ADMET + DTI)"
+    },
+    "full": {
+      "zh": "治疗学数据共享库（Therapeutics Data Commons）",
+      "en": "Therapeutics Data Commons"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "TDC",
+      "TDC-2",
+      "PyTDC",
+      "TDC ADMET Benchmark Group",
+      "Therapeutics Data Commons"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": {
-   "zh": "治疗学数据共享库（Therapeutics Data Commons）",
-   "en": "Therapeutics Data Commons"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "TDC",
-   "TDC-2",
-   "PyTDC",
-   "TDC ADMET Benchmark Group",
-   "Therapeutics Data Commons"
-  ],
-  "ambiguous_aliases": []
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "PyTDC 0.0.1 (PyPI)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2020-11-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "PyPI 首个上传版本 0.0.1",
-      "en": "First PyPI upload, version 0.0.1"
-     },
-     "event_kind": "code-release",
-     "timestamp_utc": null,
-     "source_url": "https://pypi.org/pypi/PyTDC/json",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "PyTDC 0.0.1 (PyPI)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2020-11-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "PyPI 首个上传版本 0.0.1",
+            "en": "First PyPI upload, version 0.0.1"
+          },
+          "event_kind": "code-release",
+          "timestamp_utc": null,
+          "source_url": "https://pypi.org/pypi/PyTDC/json",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "TDC paper",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2021-02-18",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "TDC 论文 arXiv 2102.09548 v1",
+            "en": "TDC paper, arXiv 2102.09548 v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2102.09548",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "TDC-2",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2024-06-14",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "TDC-2 bioRxiv v1",
+            "en": "TDC-2 bioRxiv v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.06.12.598655",
+          "verification": "partial",
+          "note": null
+        }
+      },
+      {
+        "name": "PyTDC paper",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-05-08",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "PyTDC 论文 arXiv 2505.05577 v1",
+            "en": "PyTDC paper, arXiv 2505.05577 v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2505.05577",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "TDC、TDC-2 与 PyTDC 是同一平台的软件与论文迭代；本条评测口径只指 ADMET 组与 DTI-DG 组，TDC-2 新增的多模态数据不属此口径。",
+      "en": "TDC, TDC-2 and PyTDC are software and paper iterations of one platform; this entry evaluates only the ADMET and DTI-DG groups, not TDC-2 multimodal data."
     }
-   },
-   {
-    "name": "TDC paper",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2021-02-18",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "TDC 论文 arXiv 2102.09548 v1",
-      "en": "TDC paper, arXiv 2102.09548 v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2102.09548",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "small-molecule",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "B",
+  "type_note": {
+    "zh": "静态数据集套件加提交式榜单",
+    "en": "Static dataset suite with submission leaderboards"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": [
+      "L2",
+      "L3"
+    ],
+    "qualifier": {
+      "zh": "scaffold 切分；DTI-DG 触及 L3",
+      "en": "Scaffold split; DTI-DG reaches L3"
     }
-   },
-   {
-    "name": "TDC-2",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2024-06-14",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "TDC-2 bioRxiv v1",
-      "en": "TDC-2 bioRxiv v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.06.12.598655",
-     "verification": "partial",
-     "note": null
+  },
+  "publisher": {
+    "orgs": [
+      "Harvard Medical School (Department of Biomedical Informatics)"
+    ],
+    "org_type": "academic-lab"
+  },
+  "one_liner": {
+    "zh": "ADMET 预测事实上的提交式榜单；适合方法横向筛选，不宜作研发决策依据。",
+    "en": "De facto ADMET leaderboard; useful for method screening, not a basis for development decisions."
+  },
+  "first_release": {
+    "date": "2020-11-13",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "最早公开证据：PyPI 首个上传 PyTDC 0.0.1（2020-11-13）；TDC 论文 arXiv v1 为 2021-02-18；TDC-2 bioRxiv v1 2024-06-14；PyTDC 论文 arXiv v1 2025-05-08。",
+      "en": "Earliest public evidence: first PyPI upload PyTDC 0.0.1 (2020-11-13); TDC paper arXiv v1 2021-02-18; TDC-2 bioRxiv v1 2024-06-14; PyTDC paper arXiv v1 2025-05-08."
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": null,
+    "source_url": "https://pypi.org/pypi/PyTDC/json",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2021-02-18",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "TDC 论文 arXiv 2102.09548 v1",
+        "en": "TDC paper arXiv 2102.09548 v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2102.09548",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2020-11-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "PyTDC 0.0.1 上传 PyPI",
+        "en": "PyTDC 0.0.1 uploaded to PyPI"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://pypi.org/pypi/PyTDC/json",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-01-21",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "PyTDC 论文（arXiv 2505.05577）修订版",
+      "en": "Revision of the PyTDC paper (arXiv 2505.05577)"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2505.05577",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "PyTDC 论文（arXiv 2505.05577，v1 2025-05-08）修订；PyPI 最新版 1.1.15 为 2025-03-31，仓库最后提交 2025-04-18。",
+      "en": "PyTDC paper (arXiv 2505.05577, v1 2025-05-08) revised; latest PyPI release 1.1.15 on 2025-03-31, last repo commit 2025-04-18."
     }
-   },
-   {
-    "name": "PyTDC paper",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-05-08",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "PyTDC 论文 arXiv 2505.05577 v1",
-      "en": "PyTDC paper, arXiv 2505.05577 v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2505.05577",
-     "verification": "verified",
-     "note": null
-    }
-   }
-  ],
-  "boundary": {
-   "zh": "TDC、TDC-2 与 PyTDC 是同一平台的软件与论文迭代；本条评测口径只指 ADMET 组与 DTI-DG 组，TDC-2 新增的多模态数据不属此口径。",
-   "en": "TDC, TDC-2 and PyTDC are software and paper iterations of one platform; this entry evaluates only the ADMET and DTI-DG groups, not TDC-2 multimodal data."
-  }
- },
- "family_null_reason": null,
- "domain": "small-molecule",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "B",
- "type_note": {
-  "zh": "静态数据集套件加提交式榜单",
-  "en": "Static dataset suite with submission leaderboards"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": [
-   "L2",
-   "L3"
-  ],
-  "qualifier": {
-   "zh": "scaffold 切分；DTI-DG 触及 L3",
-   "en": "Scaffold split; DTI-DG reaches L3"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Harvard Medical School (Department of Biomedical Informatics)"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "ADMET 预测事实上的提交式榜单；适合方法横向筛选，不宜作研发决策依据。",
-  "en": "De facto ADMET leaderboard; useful for method screening, not a basis for development decisions."
- },
- "first_release": {
-  "date": "2020-11-13",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "最早公开证据：PyPI 首个上传 PyTDC 0.0.1（2020-11-13）；TDC 论文 arXiv v1 为 2021-02-18；TDC-2 bioRxiv v1 2024-06-14；PyTDC 论文 arXiv v1 2025-05-08。",
-   "en": "Earliest public evidence: first PyPI upload PyTDC 0.0.1 (2020-11-13); TDC paper arXiv v1 2021-02-18; TDC-2 bioRxiv v1 2024-06-14; PyTDC paper arXiv v1 2025-05-08."
   },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://pypi.org/pypi/PyTDC/json",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2021-02-18",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "TDC 论文 arXiv 2102.09548 v1",
-    "en": "TDC paper arXiv 2102.09548 v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2102.09548",
-   "verification": "verified",
-   "note": null
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "维护方未公告后续版本或 ADMET 组修订。",
+    "en": "The maintainers have announced no further release or ADMET group revision."
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2020-11-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "PyTDC 0.0.1 上传 PyPI",
-    "en": "PyTDC 0.0.1 uploaded to PyPI"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://pypi.org/pypi/PyTDC/json",
-   "verification": "verified",
-   "note": null
+  "status": "active",
+  "status_note": {
+    "zh": "活跃；ADMET 组数据与规则自 2021 年未修订",
+    "en": "Active; ADMET group data and rules not revised since 2021"
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-01-21",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "PyTDC 论文（arXiv 2505.05577）修订版",
-   "en": "Revision of the PyTDC paper (arXiv 2505.05577)"
-  },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2505.05577",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "PyTDC 论文（arXiv 2505.05577，v1 2025-05-08）修订；PyPI 最新版 1.1.15 为 2025-03-31，仓库最后提交 2025-04-18。",
-   "en": "PyTDC paper (arXiv 2505.05577, v1 2025-05-08) revised; latest PyPI release 1.1.15 on 2025-03-31, last repo commit 2025-04-18."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "维护方未公告后续版本或 ADMET 组修订。",
-  "en": "The maintainers have announced no further release or ADMET group revision."
- },
- "status": "active",
- "status_note": {
-  "zh": "活跃；ADMET 组数据与规则自 2021 年未修订",
-  "en": "Active; ADMET group data and rules not revised since 2021"
- },
- "scale": {
-  "summary": {
-   "zh": "ADMET 组 22 个数据集（475–13,130 条）；原论文全库 66 个数据集、22 类任务。",
-   "en": "ADMET group: 22 datasets (475–13,130 records); full library 66 datasets across 22 tasks in the original paper."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "ADMET 组数据集",
-     "en": "ADMET group datasets"
+  "scale": {
+    "summary": {
+      "zh": "ADMET 组 22 个数据集（475–13,130 条）；原论文全库 66 个数据集、22 类任务。",
+      "en": "ADMET group: 22 datasets (475–13,130 records); full library 66 datasets across 22 tasks in the original paper."
     },
-    "value": "22",
-    "unit": "datasets",
-    "version": "ADMET Benchmark Group"
-   },
-   {
-    "label": {
-     "zh": "单数据集记录数",
-     "en": "Records per dataset"
+    "items": [
+      {
+        "label": {
+          "zh": "ADMET 组数据集",
+          "en": "ADMET group datasets"
+        },
+        "value": "22",
+        "unit": "datasets",
+        "version": "ADMET Benchmark Group"
+      },
+      {
+        "label": {
+          "zh": "单数据集记录数",
+          "en": "Records per dataset"
+        },
+        "value": "475–13,130",
+        "unit": "records",
+        "version": "ADMET Benchmark Group"
+      },
+      {
+        "label": {
+          "zh": "DTI-DG 组数据集",
+          "en": "DTI-DG group datasets"
+        },
+        "value": "1",
+        "unit": "datasets",
+        "version": "BindingDB_Patent"
+      },
+      {
+        "label": {
+          "zh": "原论文全库数据集",
+          "en": "Datasets in original library"
+        },
+        "value": "66",
+        "unit": "datasets",
+        "version": "TDC paper (2021)"
+      },
+      {
+        "label": {
+          "zh": "官方 benchmark 组",
+          "en": "Official benchmark groups"
+        },
+        "value": "8",
+        "unit": "groups",
+        "version": null
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "ADMET 组无新增湿实验；数据复用 ChEMBL 与公开沉积数据。",
+    "en": "None for the ADMET group; data are reused from ChEMBL and public deposits."
+  },
+  "needs_own_wetlab": "yes-for-real-generalization",
+  "what_it_measures": {
+    "task": {
+      "zh": "在 scaffold 切分下预测 ADMET 终点，另含一个药靶相互作用领域泛化任务。",
+      "en": "ADMET endpoint prediction under a scaffold split, plus one drug-target interaction domain-generalization task."
     },
-    "value": "475–13,130",
-    "unit": "records",
-    "version": "ADMET Benchmark Group"
-   },
-   {
-    "label": {
-     "zh": "DTI-DG 组数据集",
-     "en": "DTI-DG group datasets"
+    "truth": {
+      "zh": "既有文献与数据库数据的拼接，非同条件统一测量。",
+      "en": "Labels compiled from literature and databases, not measured under uniform conditions."
     },
-    "value": "1",
-    "unit": "datasets",
-    "version": "BindingDB_Patent"
-   },
-   {
-    "label": {
-     "zh": "原论文全库数据集",
-     "en": "Datasets in original library"
+    "metric_primary": {
+      "zh": "按任务：MAE、AUROC、AUPRC 或 Spearman",
+      "en": "Per task: MAE, AUROC, AUPRC or Spearman"
     },
-    "value": "66",
-    "unit": "datasets",
-    "version": "TDC paper (2021)"
-   },
-   {
-    "label": {
-     "zh": "官方 benchmark 组",
-     "en": "Official benchmark groups"
+    "metric_secondary": [
+      {
+        "zh": "5 个种子的均值与标准差",
+        "en": "Mean and SD over 5 seeds"
+      },
+      {
+        "zh": "DTI-DG 用 Pearson 相关",
+        "en": "DTI-DG: Pearson correlation"
+      }
+    ],
+    "version_traps": {
+      "zh": "TDC 数据集与官方 benchmark 组不同：Davis、KIBA 不是官方组；榜单无版本与日期，不同加载器可能得到不同分子数。",
+      "en": "TDC datasets differ from official groups: Davis and KIBA are not official groups; boards lack versions and dates, and loaders may yield different molecule counts."
     },
-    "value": "8",
-    "unit": "groups",
-    "version": null
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "ADMET 组无新增湿实验；数据复用 ChEMBL 与公开沉积数据。",
-  "en": "None for the ADMET group; data are reused from ChEMBL and public deposits."
- },
- "needs_own_wetlab": "yes-for-real-generalization",
- "what_it_measures": {
-  "task": {
-   "zh": "在 scaffold 切分下预测 ADMET 终点，另含一个药靶相互作用领域泛化任务。",
-   "en": "ADMET endpoint prediction under a scaffold split, plus one drug-target interaction domain-generalization task."
+    "version_traps_null_reason": null
   },
-  "truth": {
-   "zh": "既有文献与数据库数据的拼接，非同条件统一测量。",
-   "en": "Labels compiled from literature and databases, not measured under uniform conditions."
-  },
-  "metric_primary": {
-   "zh": "按任务：MAE、AUROC、AUPRC 或 Spearman",
-   "en": "Per task: MAE, AUROC, AUPRC or Spearman"
-  },
-  "metric_secondary": [
-   {
-    "zh": "5 个种子的均值与标准差",
-    "en": "Mean and SD over 5 seeds"
-   },
-   {
-    "zh": "DTI-DG 用 Pearson 相关",
-    "en": "DTI-DG: Pearson correlation"
-   }
-  ],
-  "version_traps": {
-   "zh": "TDC 数据集与官方 benchmark 组不同：Davis、KIBA 不是官方组；榜单无版本与日期，不同加载器可能得到不同分子数。",
-   "en": "TDC datasets differ from official groups: Davis and KIBA are not official groups; boards lack versions and dates, and loaders may yield different molecule counts."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
-   "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
-  },
-  "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
-  "snapshot_date": {
-   "date": "2026-11-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单读取日（榜单页本身无日期）",
-    "en": "Board retrieval date (board pages themselves carry no dates)"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-  "entries": [
-   {
-    "rank": null,
-    "model_label": "MiniMol",
-    "model_id": "model-minimol",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
+  "ranking": {
+    "status": "board",
     "metric": {
-     "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
-     "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
+      "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
+      "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
     },
     "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
-    "source_type": "board",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "Entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-     "verification": "unverified",
-     "note": {
-      "zh": "榜单页无日期，读取日不能作条目日期",
-      "en": "Board pages carry no dates; a retrieval day is not an entry date"
-     }
+    "snapshot_date": {
+      "date": "2026-11-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单读取日（榜单页本身无日期）",
+        "en": "Board retrieval date (board pages themselves carry no dates)"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-    "note": {
-     "zh": "22 个分任务榜中与 MapLight + GNN 并列第一次数最多。",
-     "en": "Ties with MapLight + GNN for the most first places across the 22 task boards."
+    "board_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+    "entries": [
+      {
+        "rank": null,
+        "model_label": "MiniMol",
+        "model_id": "model-minimol",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
+          "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
+        },
+        "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
+        "source_type": "board",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "Entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+          "verification": "unverified",
+          "note": {
+            "zh": "榜单页无日期，读取日不能作条目日期",
+            "en": "Board pages carry no dates; a retrieval day is not an entry date"
+          }
+        },
+        "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+        "note": {
+          "zh": "22 个分任务榜中与 MapLight + GNN 并列第一次数最多。",
+          "en": "Ties with MapLight + GNN for the most first places across the 22 task boards."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "榜单条目无日期，按诚实规则不显示分数与名次。",
+          "en": "Board entries carry no date, so under the honesty rule no score or rank is shown."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "MapLight + GNN",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
+          "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
+        },
+        "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
+        "source_type": "board",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "Entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://tdcommons.ai/benchmark/admet_group/03pgp/",
+          "verification": "unverified",
+          "note": {
+            "zh": "榜单页无日期，读取日不能作条目日期",
+            "en": "Board pages carry no dates; a retrieval day is not an entry date"
+          }
+        },
+        "url": "https://tdcommons.ai/benchmark/admet_group/03pgp/",
+        "note": {
+          "zh": "非本站模型；与 [[m:model-minimol|MiniMol]] 并列第一次数最多；其余第一分属多个梯度提升与集成方法。",
+          "en": "Not a site model; ties with [[m:model-minimol|MiniMol]] for most first places; remaining firsts go to several boosting and ensemble methods."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "榜单条目无日期，按诚实规则不显示分数与名次。",
+          "en": "Board entries carry no date, so under the honesty rule no score or rank is shown."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "admet_ai_v2",
+        "model_id": "model-admet-ai",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
+          "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
+        },
+        "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
+        "source_type": "board",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "Entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+          "verification": "unverified",
+          "note": {
+            "zh": "榜单页无日期，读取日不能作条目日期",
+            "en": "Board pages carry no dates; a retrieval day is not an entry date"
+          }
+        },
+        "url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+        "note": {
+          "zh": "22 个榜中唯一标注 ADMET-AI 的提交，仅 Caco2 一项且居末位，数值疑为单位或后处理错误；论文\"平均排名最佳\"在现榜无对应。",
+          "en": "The only ADMET-AI-labelled submission on the 22 boards, Caco2 only and last; value looks like a unit error; the paper's best-average-rank claim has no live counterpart."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "榜单条目无日期，按诚实规则不显示分数与名次。",
+          "en": "Board entries carry no date, so under the honesty rule no score or rank is shown."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "Chemprop-RDKit / Chemprop",
+        "model_id": "model-chemprop-v2",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
+          "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
+        },
+        "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
+        "source_type": "board",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "Entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://tdcommons.ai/benchmark/admet_group/05lipo/",
+          "verification": "unverified",
+          "note": {
+            "zh": "榜单页无日期，读取日不能作条目日期",
+            "en": "Board pages carry no dates; a retrieval day is not an entry date"
+          }
+        },
+        "url": "https://tdcommons.ai/benchmark/admet_group/05lipo/",
+        "note": {
+          "zh": "榜上为原始 Chemprop / Chemprop-RDKit 提交，不是 Chemprop v2；无任何任务第一，与本站 v2 页面的配对属代理。",
+          "en": "Board rows are original Chemprop / Chemprop-RDKit submissions, not v2; no first place on any task; pairing to the v2 page is a proxy."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "榜单条目无日期，按诚实规则不显示分数与名次。",
+          "en": "Board entries carry no date, so under the honesty rule no score or rank is shown."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "MolE",
+        "model_id": "model-mole",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
+          "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
+        },
+        "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
+        "source_type": "board",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "Entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+          "verification": "unverified",
+          "note": {
+            "zh": "榜单页无日期，读取日不能作条目日期",
+            "en": "Board pages carry no dates; a retrieval day is not an entry date"
+          }
+        },
+        "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+        "note": {
+          "zh": "2026-11-16 全量扫描 22 个官方榜未见 MolE 行；\"22 项中 10 项第一\"只能归于其 2024 年论文。",
+          "en": "No MolE row on any of the 22 official boards in a 2026-11-16 scan; the \"10 of 22 first places\" claim belongs to its 2024 paper only."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "现榜无该模型条目，且无条目日期，不显示分数。",
+          "en": "No row for this model on the live boards and no entry date, so no score is shown."
+        }
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "22 个官方榜均无条目日期，所有分数按诚实规则扣下，无可作头条的条目。",
+      "en": "None of the 22 official boards dates its entries, so every score is withheld and no entry can serve as headline."
     },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "榜单条目无日期，按诚实规则不显示分数与名次。",
-     "en": "Board entries carry no date, so under the honesty rule no score or rank is shown."
+    "caveat": {
+      "zh": "提交为自报，无独立复跑与合理性检查，榜单无版本与日期；头部名次常在 1–2 个标准差内，梯度提升加指纹基线胜过多数预训练模型。",
+      "en": "Self-reported, no independent re-run or sanity check, no versions or dates; top ranks often within 1-2 SD; boosting-plus-fingerprint baselines beat most pretrained models."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-admet-ai",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "向 TDC ADMET 组榜单提交（现榜仅见 Caco2 一项）",
+        "en": "Submitted to the TDC ADMET group board (only one Caco2 row on the live board)"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-minimol",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arxiv.org/abs/2404.14986",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "自报论文加官方榜单条目",
+        "en": "Self paper plus official board entries"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-mole",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://doi.org/10.1038/s41467-024-53751-y",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "论文对照 2023-09 榜单快照；现榜未见其条目",
+        "en": "Paper compares with a 2023-09 board snapshot; no row on the live boards"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-txgemma",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2504.06196",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "66 个 TDC 任务，推荐切分",
+        "en": "66 TDC tasks, recommended splits"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-chemprop-v2",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+      "evidence_site_page_only": false,
+      "confidence": "low",
+      "verification": "disputed",
+      "note": {
+        "zh": "榜单条目无版本，经 [[m:model-admet-ai|ADMET-AI]] 间接关联",
+        "en": "Unversioned board entries, linked indirectly via [[m:model-admet-ai|ADMET-AI]]"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-enchant-v1-v2",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.iambic.ai/post/enchant",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "Obach 人体 PK 结果未证明使用 TDC 切分；三处站内口径已统一为未证实",
+        "en": "Obach human PK result not shown to use the TDC split; three site surfaces unified to unconfirmed"
+      },
+      "resolution": {
+        "zh": "开发方博客从未写明该 benchmark、官方切分或协议，比较只是指向基线页的超链接；站内三处口径（中文矩阵\"自报\"、中文模型页\"未证实\"、英文 pairs.json\"自报\"）统一为未证实，不算已确立配对。",
+        "en": "The developer post never names the benchmark, the official split or the protocol; the comparison is a hyperlink to a baseline page. The published surfaces disagree three ways (zh matrix 'self', zh model page 'unconfirmed', en pairs.json 'self'); all three are unified to unconfirmed. Not an established pairing."
+      }
+    },
+    {
+      "model_id": "model-maplight-gnn",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "页面不显示快照日期",
+        "en": "The page shows no snapshot date"
+      },
+      "resolution": {
+        "zh": "两个数据集页为本次实际打开，其余 20 个未核",
+        "en": "Two dataset pages were opened here; the other 20 were not"
+      }
+    },
+    {
+      "model_id": "model-admet-evo",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2609.10121v2",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "摘要与 PDF 正文均写 96.77；PDF 文本已本地抽取核对",
+        "en": "Abstract and PDF body both give 96.77; the PDF text was extracted and checked"
+      },
+      "resolution": {
+        "zh": "论文自定义 22 项综合分，部分终点用外部训练数据；未见于 TDC 官方榜单页",
+        "en": "The paper uses its own 22-endpoint aggregate and external training data on some endpoints; no entry on the official TDC pages"
+      }
+    },
+    {
+      "model_id": "model-tabpfn",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2606.31126",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "± 为终点间标准差；使用 TabPFN3，而非 2.6",
+        "en": "± is the between-endpoint standard deviation; uses TabPFN3, not 2.6"
+      },
+      "resolution": {
+        "zh": "CSIRO 团队只评了 13 个 TDC ADMET 分类终点并统一用 ROC-AUC，口径与榜单 22 项不同；榜单页无 TabPFN 条目",
+        "en": "A CSIRO team scored only 13 TDC ADMET classification endpoints, all with ROC-AUC, unlike the board's 22 endpoints; none of the 22 board pages lists TabPFN"
+      }
     }
-   },
-   {
-    "rank": null,
-    "model_label": "MapLight + GNN",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
-     "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
-    },
-    "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
-    "source_type": "board",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "Entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://tdcommons.ai/benchmark/admet_group/03pgp/",
-     "verification": "unverified",
-     "note": {
-      "zh": "榜单页无日期，读取日不能作条目日期",
-      "en": "Board pages carry no dates; a retrieval day is not an entry date"
-     }
-    },
-    "url": "https://tdcommons.ai/benchmark/admet_group/03pgp/",
-    "note": {
-     "zh": "非本站模型；与 [[m:model-minimol|MiniMol]] 并列第一次数最多；其余第一分属多个梯度提升与集成方法。",
-     "en": "Not a site model; ties with [[m:model-minimol|MiniMol]] for most first places; remaining firsts go to several boosting and ensemble methods."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "榜单条目无日期，按诚实规则不显示分数与名次。",
-     "en": "Board entries carry no date, so under the honesty rule no score or rank is shown."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "admet_ai_v2",
-    "model_id": "model-admet-ai",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
-     "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
-    },
-    "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
-    "source_type": "board",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "Entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
-     "verification": "unverified",
-     "note": {
-      "zh": "榜单页无日期，读取日不能作条目日期",
-      "en": "Board pages carry no dates; a retrieval day is not an entry date"
-     }
-    },
-    "url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
-    "note": {
-     "zh": "22 个榜中唯一标注 ADMET-AI 的提交，仅 Caco2 一项且居末位，数值疑为单位或后处理错误；论文\"平均排名最佳\"在现榜无对应。",
-     "en": "The only ADMET-AI-labelled submission on the 22 boards, Caco2 only and last; value looks like a unit error; the paper's best-average-rank claim has no live counterpart."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "榜单条目无日期，按诚实规则不显示分数与名次。",
-     "en": "Board entries carry no date, so under the honesty rule no score or rank is shown."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "Chemprop-RDKit / Chemprop",
-    "model_id": "model-chemprop-v2",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
-     "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
-    },
-    "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
-    "source_type": "board",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "Entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://tdcommons.ai/benchmark/admet_group/05lipo/",
-     "verification": "unverified",
-     "note": {
-      "zh": "榜单页无日期，读取日不能作条目日期",
-      "en": "Board pages carry no dates; a retrieval day is not an entry date"
-     }
-    },
-    "url": "https://tdcommons.ai/benchmark/admet_group/05lipo/",
-    "note": {
-     "zh": "榜上为原始 Chemprop / Chemprop-RDKit 提交，不是 Chemprop v2；无任何任务第一，与本站 v2 页面的配对属代理。",
-     "en": "Board rows are original Chemprop / Chemprop-RDKit submissions, not v2; no first place on any task; pairing to the v2 page is a proxy."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "榜单条目无日期，按诚实规则不显示分数与名次。",
-     "en": "Board entries carry no date, so under the honesty rule no score or rank is shown."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "MolE",
-    "model_id": "model-mole",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "按任务：MAE、AUROC、AUPRC、Spearman（5 种子均值 ± 标准差），scaffold 切分",
-     "en": "per-task: MAE / AUROC / AUPRC / Spearman (5-seed mean ± sd), scaffold split"
-    },
-    "eval_set": "TDC ADMET Benchmark Group, 22 datasets",
-    "source_type": "board",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "Entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-     "verification": "unverified",
-     "note": {
-      "zh": "榜单页无日期，读取日不能作条目日期",
-      "en": "Board pages carry no dates; a retrieval day is not an entry date"
-     }
-    },
-    "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-    "note": {
-     "zh": "2026-11-16 全量扫描 22 个官方榜未见 MolE 行；\"22 项中 10 项第一\"只能归于其 2024 年论文。",
-     "en": "No MolE row on any of the 22 official boards in a 2026-11-16 scan; the \"10 of 22 first places\" claim belongs to its 2024 paper only."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "现榜无该模型条目，且无条目日期，不显示分数。",
-     "en": "No row for this model on the live boards and no entry date, so no score is shown."
-    }
-   }
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "22 个官方榜均无条目日期，所有分数按诚实规则扣下，无可作头条的条目。",
-   "en": "None of the 22 official boards dates its entries, so every score is withheld and no entry can serve as headline."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 7,
+    "by_relation": {
+      "official-participation": 4,
+      "self-reported-official-protocol": 1,
+      "self-reported-modified-protocol": 1,
+      "third-party-evaluation": 1,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 2
+    }
   },
-  "caveat": {
-   "zh": "提交为自报，无独立复跑与合理性检查，榜单无版本与日期；头部名次常在 1–2 个标准差内，梯度提升加指纹基线胜过多数预训练模型。",
-   "en": "Self-reported, no independent re-run or sanity check, no versions or dates; top ranks often within 1-2 SD; boosting-plus-fingerprint baselines beat most pretrained models."
+  "how_to_use": {
+    "zh": "pip 安装 PyTDC，用 admet_group 的 get 取数据、evaluate_many 计分，跑 5 个种子。报告须写明种子标准差、SMILES 标准化与去重、是否用外部预训练或预计算特征，并与梯度提升基线同报；泛化结论需时间切分的自有数据或前瞻盲测。",
+    "en": "Install PyTDC, load data with admet_group get and score with evaluate_many over 5 seeds. Report seed SD, SMILES standardisation and deduplication, any external pretraining or precomputed features, and a gradient-boosting baseline; generalisation claims need time-split own data or prospective blind tests."
   },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-admet-ai",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "向 TDC ADMET 组榜单提交（现榜仅见 Caco2 一项）",
-    "en": "Submitted to the TDC ADMET group board (only one Caco2 row on the live board)"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-minimol",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arxiv.org/abs/2404.14986",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "自报论文加官方榜单条目",
-    "en": "Self paper plus official board entries"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-mole",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://doi.org/10.1038/s41467-024-53751-y",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "论文对照 2023-09 榜单快照；现榜未见其条目",
-    "en": "Paper compares with a 2023-09 board snapshot; no row on the live boards"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-txgemma",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2504.06196",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "66 个 TDC 任务，推荐切分",
-    "en": "66 TDC tasks, recommended splits"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-chemprop-v2",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
-   "evidence_site_page_only": false,
-   "confidence": "low",
-   "verification": "disputed",
-   "note": {
-    "zh": "榜单条目无版本，经 [[m:model-admet-ai|ADMET-AI]] 间接关联",
-    "en": "Unversioned board entries, linked indirectly via [[m:model-admet-ai|ADMET-AI]]"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-enchant-v1-v2",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.iambic.ai/post/enchant",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "Obach 人体 PK 结果未证明使用 TDC 切分；三处站内口径已统一为未证实",
-    "en": "Obach human PK result not shown to use the TDC split; three site surfaces unified to unconfirmed"
-   },
-   "resolution": {
-    "zh": "开发方博客从未写明该 benchmark、官方切分或协议，比较只是指向基线页的超链接；站内三处口径（中文矩阵\"自报\"、中文模型页\"未证实\"、英文 pairs.json\"自报\"）统一为未证实，不算已确立配对。",
-    "en": "The developer post never names the benchmark, the official split or the protocol; the comparison is a hyperlink to a baseline page. The published surfaces disagree three ways (zh matrix 'self', zh model page 'unconfirmed', en pairs.json 'self'); all three are unified to unconfirmed. Not an established pairing."
-   }
-  },
-  {
-   "model_id": "model-maplight-gnn",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "页面不显示快照日期",
-    "en": "The page shows no snapshot date"
-   },
-   "resolution": {
-    "zh": "两个数据集页为本次实际打开，其余 20 个未核",
-    "en": "Two dataset pages were opened here; the other 20 were not"
-   }
-  },
-  {
-   "model_id": "model-admet-evo",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2609.10121v2",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "摘要与 PDF 正文均写 96.77；PDF 文本已本地抽取核对",
-    "en": "Abstract and PDF body both give 96.77; the PDF text was extracted and checked"
-   },
-   "resolution": {
-    "zh": "论文自定义 22 项综合分，部分终点用外部训练数据；未见于 TDC 官方榜单页",
-    "en": "The paper uses its own 22-endpoint aggregate and external training data on some endpoints; no entry on the official TDC pages"
-   }
-  },
-  {
-   "model_id": "model-tabpfn",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2606.31126",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "± 为终点间标准差；使用 TabPFN3，而非 2.6",
-    "en": "± is the between-endpoint standard deviation; uses TabPFN3, not 2.6"
-   },
-   "resolution": {
-    "zh": "CSIRO 团队只评了 13 个 TDC ADMET 分类终点并统一用 ROC-AUC，口径与榜单 22 项不同；榜单页无 TabPFN 条目",
-    "en": "A CSIRO team scored only 13 TDC ADMET classification endpoints, all with ROC-AUC, unlike the board's 22 endpoints; none of the 22 board pages lists TabPFN"
-   }
+  "pairs_with": [
+    "bench-27-polaris",
+    "bench-03-moleculenet",
+    "bench-44-fsmol"
+  ],
+  "caveats": [
+    {
+      "zh": "提交为自报，无独立复跑或合理性检查；scaffold 切分不防近邻类似物泄漏，梯度提升基线很强。",
+      "en": "Submissions are self-reported with no independent re-run or sanity check; scaffold splits do not stop near-analog leakage, and gradient-boosting baselines are strong."
+    },
+    {
+      "zh": "标签来自不同来源拼接；hERG、DILI 等小数据集统计功效低，二分类阈值来自文献。",
+      "en": "Labels are compiled across sources; small sets such as hERG and DILI have low power, and binary thresholds come from literature."
+    },
+    {
+      "zh": "用户报告 PPBR_AZ 不同加载器分子数不同、测试集有标签冲突的重复分子（非独立审计）。",
+      "en": "A user report notes PPBR_AZ molecule counts differ by loader and test duplicates carry conflicting labels (not an independent audit)."
+    },
+    {
+      "zh": "ChEMBL、ZINC 预训练模型可能见过测试分子，无官方去重；协议对外部数据与集成限制弱。",
+      "en": "Models pretrained on ChEMBL or ZINC may have seen test molecules with no official deduplication; rules on external data and ensembles are weak."
+    },
+    {
+      "zh": "无\"榜单提升到实验命中率\"的可核证据。",
+      "en": "No verifiable evidence links board gains to experimental hit rates."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2102.09548",
+      "title": {
+        "zh": "TDC 原论文（arXiv 2102.09548）",
+        "en": "TDC paper (arXiv 2102.09548)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "title": {
+        "zh": "ADMET 组官方说明与榜单",
+        "en": "ADMET group overview and leaderboards"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://tdcommons.ai/benchmark/overview/",
+      "title": {
+        "zh": "官方 benchmark 组总览",
+        "en": "Official benchmark group overview"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://tdcommons.ai/benchmark/dti_dg_group/overview/",
+      "title": {
+        "zh": "DTI-DG 组说明",
+        "en": "DTI-DG group overview"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.05577",
+      "title": {
+        "zh": "PyTDC 论文（arXiv 2505.05577）",
+        "en": "PyTDC paper (arXiv 2505.05577)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/PyTDC/",
+      "title": {
+        "zh": "PyTDC（PyPI）",
+        "en": "PyTDC on PyPI"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://github.com/mims-harvard/TDC/issues/377",
+      "title": {
+        "zh": "TDC 仓库 issue #377（PPBR_AZ 数据问题）",
+        "en": "TDC repository issue #377 (PPBR_AZ data issue)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.00174",
+      "title": {
+        "zh": "MapLight 预印本（arXiv 2310.00174）",
+        "en": "MapLight preprint (arXiv 2310.00174)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/",
+      "title": {
+        "zh": "ADMET-AI 论文（Bioinformatics 2024）",
+        "en": "ADMET-AI paper (Bioinformatics 2024)"
+      },
+      "kind": "journal",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": "2021-02-18",
+      "now": "2020-11-13",
+      "reason": {
+        "zh": "最早公开证据是 PyTDC 0.0.1 的 PyPI 首次上传，而非 arXiv v1；原条目依据已提及此事。",
+        "en": "Earliest public evidence is the first PyTDC PyPI upload (0.0.1), not arXiv v1; the entry's own basis already disclosed it."
+      },
+      "source_url": "https://pypi.org/pypi/PyTDC/json",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release_basis",
+      "was": "arXiv v1 of TDC paper (PyPI PyTDC 0.0.1 appeared earlier, 2020-11-13)",
+      "now": "first public code release: PyTDC 0.0.1 on PyPI (2020-11-13); TDC paper arXiv v1 2021-02-18; TDC-2 bioRxiv v1 2024-06-14; PyTDC paper arXiv v1 2025-05-08.",
+      "reason": {
+        "zh": "按最早公开证据规则重写依据。",
+        "en": "Basis rewritten for the earliest-public-evidence rule."
+      },
+      "source_url": "https://pypi.org/pypi/PyTDC/json",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "members",
+      "was": "[{\"member\": \"PyTDC first PyPI\", \"date\": \"2020-11-13\"}, {\"member\": \"TDC paper (arXiv)\", \"date\": \"2021-02-18\"}, {\"member\": \"PyTDC (arXiv v1)\", \"date\": \"2025-05-08\"}]",
+      "now": "[{\"member\": \"PyTDC first PyPI release 0.0.1\", \"date\": \"2020-11-13\"}, {\"member\": \"TDC paper (arXiv v1)\", \"date\": \"2021-02-18\"}, {\"member\": \"TDC-2 (bioRxiv v1)\", \"date\": \"2024-06-14\"}, {\"member\": \"PyTDC paper (arXiv v1)\", \"date\": \"2025-05-08\"}]",
+      "reason": {
+        "zh": "漏列 TDC-2 族成员，第三个成员被误标为软件发布。",
+        "en": "The TDC-2 family member was missing and the third member was mislabelled as a software release."
+      },
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.06.12.598655",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "ranking.entries[model-mole]",
+      "was": "MolE '10 of 22 first places' presented as a board standing",
+      "now": "No MolE row on any of the 22 official boards (2026-11-16 scan); claim attributed to its 2024 paper only",
+      "reason": {
+        "zh": "全量扫描 22 个官方分任务榜未检出 MolE 行，该说法只能归于论文。",
+        "en": "A full scan of the 22 official task boards found no MolE row, so the claim belongs to the paper only."
+      },
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "ranking.entries[model-admet-ai]",
+      "was": "ADMET-AI 'best average rank over the 22 datasets' presented as a board standing",
+      "now": "Only one ADMET-AI-labelled board submission (Caco2, last place, value likely a unit error); the average-rank claim has no live counterpart",
+      "reason": {
+        "zh": "榜上唯一标注 ADMET-AI 的提交仅 1 个任务且居末位。",
+        "en": "The only ADMET-AI-labelled board submission covers one task and sits last."
+      },
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "models_reported.model-enchant-v1-v2",
+      "was": "self-reported (zh matrix, en pairs.json)",
+      "now": "disputed-or-unconfirmed",
+      "reason": {
+        "zh": "开发方博客未写明 benchmark、官方切分或协议。",
+        "en": "The developer post names no benchmark, official split or protocol."
+      },
+      "source_url": "https://www.iambic.ai/post/enchant",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "family.members[2]",
+    "ranking.entries[0]",
+    "ranking.entries[1]",
+    "ranking.entries[2]",
+    "ranking.entries[3]",
+    "ranking.entries[4]",
+    "models_reported[2]",
+    "models_reported[4]",
+    "models_reported[5]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/tdc/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 7,
-  "by_relation": {
-   "official-participation": 4,
-   "self-reported-official-protocol": 1,
-   "self-reported-modified-protocol": 1,
-   "third-party-evaluation": 1,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 2
-  }
- },
- "how_to_use": {
-  "zh": "pip 安装 PyTDC，用 admet_group 的 get 取数据、evaluate_many 计分，跑 5 个种子。报告须写明种子标准差、SMILES 标准化与去重、是否用外部预训练或预计算特征，并与梯度提升基线同报；泛化结论需时间切分的自有数据或前瞻盲测。",
-  "en": "Install PyTDC, load data with admet_group get and score with evaluate_many over 5 seeds. Report seed SD, SMILES standardisation and deduplication, any external pretraining or precomputed features, and a gradient-boosting baseline; generalisation claims need time-split own data or prospective blind tests."
- },
- "pairs_with": [
-  "bench-27-polaris",
-  "bench-03-moleculenet",
-  "bench-44-fsmol"
- ],
- "caveats": [
-  {
-   "zh": "提交为自报，无独立复跑或合理性检查；scaffold 切分不防近邻类似物泄漏，梯度提升基线很强。",
-   "en": "Submissions are self-reported with no independent re-run or sanity check; scaffold splits do not stop near-analog leakage, and gradient-boosting baselines are strong."
-  },
-  {
-   "zh": "标签来自不同来源拼接；hERG、DILI 等小数据集统计功效低，二分类阈值来自文献。",
-   "en": "Labels are compiled across sources; small sets such as hERG and DILI have low power, and binary thresholds come from literature."
-  },
-  {
-   "zh": "用户报告 PPBR_AZ 不同加载器分子数不同、测试集有标签冲突的重复分子（非独立审计）。",
-   "en": "A user report notes PPBR_AZ molecule counts differ by loader and test duplicates carry conflicting labels (not an independent audit)."
-  },
-  {
-   "zh": "ChEMBL、ZINC 预训练模型可能见过测试分子，无官方去重；协议对外部数据与集成限制弱。",
-   "en": "Models pretrained on ChEMBL or ZINC may have seen test molecules with no official deduplication; rules on external data and ensembles are weak."
-  },
-  {
-   "zh": "无\"榜单提升到实验命中率\"的可核证据。",
-   "en": "No verifiable evidence links board gains to experimental hit rates."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2102.09548",
-   "title": {
-    "zh": "TDC 原论文（arXiv 2102.09548）",
-    "en": "TDC paper (arXiv 2102.09548)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-   "title": {
-    "zh": "ADMET 组官方说明与榜单",
-    "en": "ADMET group overview and leaderboards"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://tdcommons.ai/benchmark/overview/",
-   "title": {
-    "zh": "官方 benchmark 组总览",
-    "en": "Official benchmark group overview"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://tdcommons.ai/benchmark/dti_dg_group/overview/",
-   "title": {
-    "zh": "DTI-DG 组说明",
-    "en": "DTI-DG group overview"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2505.05577",
-   "title": {
-    "zh": "PyTDC 论文（arXiv 2505.05577）",
-    "en": "PyTDC paper (arXiv 2505.05577)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/PyTDC/",
-   "title": {
-    "zh": "PyTDC（PyPI）",
-    "en": "PyTDC on PyPI"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://github.com/mims-harvard/TDC/issues/377",
-   "title": {
-    "zh": "TDC 仓库 issue #377（PPBR_AZ 数据问题）",
-    "en": "TDC repository issue #377 (PPBR_AZ data issue)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2310.00174",
-   "title": {
-    "zh": "MapLight 预印本（arXiv 2310.00174）",
-    "en": "MapLight preprint (arXiv 2310.00174)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/",
-   "title": {
-    "zh": "ADMET-AI 论文（Bioinformatics 2024）",
-    "en": "ADMET-AI paper (Bioinformatics 2024)"
-   },
-   "kind": "journal",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": "2021-02-18",
-   "now": "2020-11-13",
-   "reason": {
-    "zh": "最早公开证据是 PyTDC 0.0.1 的 PyPI 首次上传，而非 arXiv v1；原条目依据已提及此事。",
-    "en": "Earliest public evidence is the first PyTDC PyPI upload (0.0.1), not arXiv v1; the entry's own basis already disclosed it."
-   },
-   "source_url": "https://pypi.org/pypi/PyTDC/json",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release_basis",
-   "was": "arXiv v1 of TDC paper (PyPI PyTDC 0.0.1 appeared earlier, 2020-11-13)",
-   "now": "first public code release: PyTDC 0.0.1 on PyPI (2020-11-13); TDC paper arXiv v1 2021-02-18; TDC-2 bioRxiv v1 2024-06-14; PyTDC paper arXiv v1 2025-05-08.",
-   "reason": {
-    "zh": "按最早公开证据规则重写依据。",
-    "en": "Basis rewritten for the earliest-public-evidence rule."
-   },
-   "source_url": "https://pypi.org/pypi/PyTDC/json",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "members",
-   "was": "[{\"member\": \"PyTDC first PyPI\", \"date\": \"2020-11-13\"}, {\"member\": \"TDC paper (arXiv)\", \"date\": \"2021-02-18\"}, {\"member\": \"PyTDC (arXiv v1)\", \"date\": \"2025-05-08\"}]",
-   "now": "[{\"member\": \"PyTDC first PyPI release 0.0.1\", \"date\": \"2020-11-13\"}, {\"member\": \"TDC paper (arXiv v1)\", \"date\": \"2021-02-18\"}, {\"member\": \"TDC-2 (bioRxiv v1)\", \"date\": \"2024-06-14\"}, {\"member\": \"PyTDC paper (arXiv v1)\", \"date\": \"2025-05-08\"}]",
-   "reason": {
-    "zh": "漏列 TDC-2 族成员，第三个成员被误标为软件发布。",
-    "en": "The TDC-2 family member was missing and the third member was mislabelled as a software release."
-   },
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.06.12.598655",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "ranking.entries[model-mole]",
-   "was": "MolE '10 of 22 first places' presented as a board standing",
-   "now": "No MolE row on any of the 22 official boards (2026-11-16 scan); claim attributed to its 2024 paper only",
-   "reason": {
-    "zh": "全量扫描 22 个官方分任务榜未检出 MolE 行，该说法只能归于论文。",
-    "en": "A full scan of the 22 official task boards found no MolE row, so the claim belongs to the paper only."
-   },
-   "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "ranking.entries[model-admet-ai]",
-   "was": "ADMET-AI 'best average rank over the 22 datasets' presented as a board standing",
-   "now": "Only one ADMET-AI-labelled board submission (Caco2, last place, value likely a unit error); the average-rank claim has no live counterpart",
-   "reason": {
-    "zh": "榜上唯一标注 ADMET-AI 的提交仅 1 个任务且居末位。",
-    "en": "The only ADMET-AI-labelled board submission covers one task and sits last."
-   },
-   "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "models_reported.model-enchant-v1-v2",
-   "was": "self-reported (zh matrix, en pairs.json)",
-   "now": "disputed-or-unconfirmed",
-   "reason": {
-    "zh": "开发方博客未写明 benchmark、官方切分或协议。",
-    "en": "The developer post names no benchmark, official split or protocol."
-   },
-   "source_url": "https://www.iambic.ai/post/enchant",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "family.members[2]",
-  "ranking.entries[0]",
-  "ranking.entries[1]",
-  "ranking.entries[2]",
-  "ranking.entries[3]",
-  "ranking.entries[4]",
-  "models_reported[2]",
-  "models_reported[4]",
-  "models_reported[5]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-04-tdc/",
-  "en": "/bio/benchmark/benchmarks/tdc/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

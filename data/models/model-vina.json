@@ -1,438 +1,434 @@
 {
- "id": "model-vina",
- "kind": "model",
- "short_slug": "vina",
- "names": {
-  "display": {
-   "zh": "Vina",
-   "en": "Vina"
+  "id": "model-vina",
+  "kind": "model",
+  "short_slug": "vina",
+  "names": {
+    "display": {
+      "zh": "Vina",
+      "en": "Vina"
+    },
+    "full": {
+      "zh": "AutoDock Vina",
+      "en": "AutoDock Vina"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "AutoDock Vina",
+      "Vina 1.2.x"
+    ],
+    "ambiguous_aliases": [
+      "Vina",
+      "AutoDock"
+    ]
   },
-  "full": {
-   "zh": "AutoDock Vina",
-   "en": "AutoDock Vina"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一程序；AutoDock Suite 的其他组件不在本记录内",
+    "en": "A single program; the other components of the AutoDock Suite are outside this record"
   },
-  "full_null_reason": null,
-  "aliases": [
-   "AutoDock Vina",
-   "Vina 1.2.x"
+  "domain": "structure",
+  "domains_secondary": [
+    "small-molecule"
   ],
-  "ambiguous_aliases": [
-   "Vina",
-   "AutoDock"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一程序；AutoDock Suite 的其他组件不在本记录内",
-  "en": "A single program; the other components of the AutoDock Suite are outside this record"
- },
- "domain": "structure",
- "domains_secondary": [
-  "small-molecule"
- ],
- "one_liner": {
-  "zh": "经典分子对接程序，非深度学习，是对接领域的事实基线",
-  "en": "Classical docking program, not deep learning, and the field's de facto baseline"
- },
- "org": {
-  "names": [
-   "Scripps Research"
+  "one_liner": {
+    "zh": "经典分子对接程序，非深度学习，是对接领域的事实基线",
+    "en": "Classical docking program, not deep learning, and the field's de facto baseline"
+  },
+  "org": {
+    "names": [
+      "Scripps Research"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "经典对接 / 打分函数",
-  "en": "Classical docking and scoring function"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": null,
-  "code_license": "Apache-2.0 (per the repository)",
-  "license_changed": null,
-  "note": {
-   "zh": "源码开放；本身没有深度学习权重，打分函数参数随源码一起发布",
-   "en": "Source is open; there are no deep-learning weights, and the scoring-function parameters ship with the source"
-  }
- },
- "first_release": {
-  "date": "2009-06-04",
-  "precision": "day",
-  "event_kind": "journal-publication",
-  "basis": {
-   "zh": "原始论文在线日（期刊期号为 2010-01-30）",
-   "en": "Online date of the original paper (the issue is dated 2010-01-30)"
+  "model_class": {
+    "zh": "经典对接 / 打分函数",
+    "en": "Classical docking and scoring function"
   },
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1002/jcc.21334",
-  "verification": "verified",
-  "note": {
-   "zh": "站上原写 2010，那是期号年份",
-   "en": "The site said 2010, which is the issue year"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2009-06-04",
-   "precision": "day",
-   "event_kind": "journal-publication",
-   "basis": {
-    "zh": "原始论文在线",
-    "en": "Original paper online"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1002/jcc.21334",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": null,
+    "code_license": "Apache-2.0 (per the repository)",
+    "license_changed": null,
+    "note": {
+      "zh": "源码开放；本身没有深度学习权重，打分函数参数随源码一起发布",
+      "en": "Source is open; there are no deep-learning weights, and the scoring-function parameters ship with the source"
+    }
   },
-  "paper_v1": null,
-  "journal_online": {
-   "date": "2009-06-04",
-   "precision": "day",
-   "event_kind": "journal-publication",
-   "basis": {
-    "zh": "原始论文在线",
-    "en": "Original paper online"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1002/jcc.21334",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": {
-   "date": "2021",
-   "precision": "year",
-   "event_kind": "new-version",
-   "basis": {
-    "zh": "1.2.0 版的论文年份；仓库发布日未核实 / unverified",
-    "en": "The year of the 1.2.0 paper; the repository release date is unverified"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1021/acs.jcim.1c00203",
-   "verification": "partial",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-02-26",
-  "precision": "day",
-  "event_kind": "code-release",
-  "basis": {
-   "zh": "GitHub release v1.2.7",
-   "en": "GitHub release v1.2.7"
-  },
-  "description": {
-   "zh": "v1.2.7 于 2025-02-26 发布，前一版 v1.2.6 为 2025-01-13；至 2026-10-15 的提交均为维护",
-   "en": "v1.2.7 was published 2025-02-26 after v1.2.6 on 2025-01-13; commits through 2026-10-15 are maintenance"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases",
-  "verification": "partial",
-  "note": {
-   "zh": "版本说明未读，描述部分核实",
-   "en": "The release notes were not read, so the description is partly verified"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "有标签版本，近期提交为维护",
-  "en": "Tagged releases, with recent commits as maintenance"
- },
- "what_it_does": {
-  "zh": "在给定口袋盒子内，用经验打分函数与迭代局部搜索找配体姿态，速度快、门槛低。在 AI 对比中它代表「物理打分加已知口袋」的下限基线，对照 [[m:model-diffdock|DiffDock]] 的生成式对接与共折叠模型。",
-  "en": "Finds ligand poses inside a given pocket box with an empirical scoring function and iterative local search; it is fast and easy to run. In AI comparisons it is the floor baseline for physics scoring with a known pocket, set against the generative docking of [[m:model-diffdock|DiffDock]] and against co-folding models."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "打分函数在 PDBbind refined set 上拟合，无深度学习式的大规模训练集",
-    "en": "The scoring function was fitted on the PDBbind refined set; there is no large deep-learning training set"
-   },
-   "source_url": "https://doi.org/10.1002/jcc.21334"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-05-posebusters",
-   "relation_type": "cited-as-comparison-only",
-   "source_type": "third",
-   "counted": false,
-   "eval_set": "PoseBusters V2 with known pocket, from a third-party comparison table",
-   "source_url": "https://arxiv.org/abs/2412.10743",
-   "confidence": "medium",
-   "verification": "verified",
-   "note": {
-    "zh": "开发方未自报，数字全部来自他人论文；口袋已知与盲预测不可直接比较",
-    "en": "The developers self-report nothing; the figures all come from other papers, and a known pocket is not comparable with blind prediction"
-   }
-  },
-  {
-   "benchmark_id": "bench-12-dude",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "LIT-PCBA, rerun by a third-party study",
-   "source_url": "https://arxiv.org/pdf/2605.01681",
-   "confidence": "medium",
-   "verification": "verified",
-   "note": {
-    "zh": "第三方研究在筛选任务上运行了本程序与其衍生打分工具",
-    "en": "A third-party study ran this program and a derived scoring tool on a screening task"
-   }
-  },
-  {
-   "benchmark_id": "bench-33-posex",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "PoseX subset, evaluated by the benchmark authors",
-   "source_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium",
-   "verification": "verified",
-   "note": {
-    "zh": "本轮新增的配对，由 [[b:bench-33-posex|PoseX]] 论文在其子集上评测",
-    "en": "A pairing added this round, evaluated on a subset by the [[b:bench-33-posex|PoseX]] paper"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "传统方法基线角色",
-    "en": "Role as the traditional-method baseline"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "在深度学习对接与共折叠论文中作为下限基线反复出现，设置多为口袋已知",
-    "en": "It recurs as the floor baseline in deep-learning docking and co-folding papers, usually with the pocket known"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "打分函数拟合口径",
-    "en": "How the scoring function was fitted"
-   },
-   "category": "self-report",
-   "detail": {
-    "zh": "原论文明确打分函数在公开的精化复合物集上拟合，并说明用了超出线性回归的方式（作者口径）",
-    "en": "The original paper states the scoring function was fitted on a public refined complex set using more than linear regression (authors' account)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "套件维护",
-    "en": "Suite maintenance"
-   },
-   "category": "resource-use",
-   "detail": {
-    "zh": "AutoDock Suite 由四个实验室联合开发，由本记录所属研究所的团队统筹维护",
-    "en": "The AutoDock Suite is developed jointly by four laboratories and coordinated by the team at this record's institute"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称以经验打分函数加迭代局部搜索在给定口袋内快速给出姿态，门槛低、易上手（原论文与 1.2.x 版论文口径）。",
-  "en": "Developers report fast pose generation inside a given pocket from an empirical scoring function plus iterative local search, with a low barrier to use (per the original and 1.2.x papers)."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "第三方论文与 benchmark 作者在多个数据集上重跑过它，结论随任务与口袋设置变化（不给数值）。",
-  "en": "Third-party papers and benchmark authors have rerun it on several datasets, with conclusions that shift by task and pocket setting (no figures)."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "学术项目，开发方 Scripps Research 是加州 La Jolla 的非营利生物医学研究所。Vina 最初在其 Molecular Graphics Laboratory 开发（2010 年论文），现由该所的一个课题组维护并以 Apache 2.0 开源，1.2.0 版方法论文 2021 年发表。",
-   "en": "An academic project from Scripps Research, a nonprofit biomedical research institute in La Jolla, California. Vina was first developed in its Molecular Graphics Laboratory (2010 paper) and is now maintained by a group at the institute as open source under Apache 2.0, with the version 1.2.0 methods paper published in 2021."
-  },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "学术项目，未披露资助金额",
-   "en": "Academic project; funding amounts undisclosed"
-  },
-  "products_partnerships": {
-   "zh": "1.2.0 版在 2021 年以方法论文形式发表，此后仍在发小版本；它是对接与共折叠论文里最常见的传统方法对照。",
-   "en": "Version 1.2.0 was published as a methods paper in 2021 and minor releases continue; it is the most common traditional comparator in docking and co-folding papers."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-diffdock",
-   "model-neuralplexer3",
-   "model-alphafold3"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "它的数字是口袋已知设置，共折叠模型多为盲预测，条件不同。",
-   "en": "Its figures assume a known pocket while co-folding models mostly predict blind; the conditions differ."
-  },
-  {
-   "zh": "传统打分在物理有效性上不吃亏，在虚拟筛选上则看任务。",
-   "en": "Classical scoring is not penalised on physical validity; in virtual screening it depends on the task."
-  },
-  {
-   "zh": "适合当下限基线，不适合当主要竞品。",
-   "en": "It works as a floor baseline, not as a primary competitor."
-  },
-  {
-   "zh": "非深度学习，没有权重与训练规模可比。",
-   "en": "It is not deep learning, so there are no weights or training scales to compare."
-  }
- ],
- "caveats": [
-  {
-   "zh": "开发方从不在站内 benchmark 上自报，全部关系来自第三方。",
-   "en": "The developers never self-report on the site's benchmarks; every relation comes from third parties."
-  },
-  {
-   "zh": "最近更新的版本说明未读，描述只做部分核实。",
-   "en": "The latest release's notes were not read, so the description is only partly verified."
-  },
-  {
-   "zh": "名称是常用词，自动链接须走同名守卫。",
-   "en": "The name is a common word and must pass the same-name guard before auto-linking."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1002/jcc.21334",
-   "title": {
-    "zh": "原始对接论文",
-    "en": "Original docking paper"
-   },
-   "kind": "journal",
-   "date": {
+  "first_release": {
     "date": "2009-06-04",
     "precision": "day",
     "event_kind": "journal-publication",
     "basis": {
-     "zh": "在线日",
-     "en": "Online date"
+      "zh": "原始论文在线日（期刊期号为 2010-01-30）",
+      "en": "Online date of the original paper (the issue is dated 2010-01-30)"
     },
     "timestamp_utc": null,
     "source_url": "https://doi.org/10.1002/jcc.21334",
     "verification": "verified",
-    "note": null
-   }
+    "note": {
+      "zh": "站上原写 2010，那是期号年份",
+      "en": "The site said 2010, which is the issue year"
+    }
   },
-  {
-   "url": "https://doi.org/10.1021/acs.jcim.1c00203",
-   "title": {
-    "zh": "1.2.0 版方法论文",
-    "en": "Methods paper for version 1.2.0"
-   },
-   "kind": "journal",
-   "date": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2009-06-04",
+      "precision": "day",
+      "event_kind": "journal-publication",
+      "basis": {
+        "zh": "原始论文在线",
+        "en": "Original paper online"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1002/jcc.21334",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": null,
+    "journal_online": {
+      "date": "2009-06-04",
+      "precision": "day",
+      "event_kind": "journal-publication",
+      "basis": {
+        "zh": "原始论文在线",
+        "en": "Original paper online"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1002/jcc.21334",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2021",
+      "precision": "year",
+      "event_kind": "new-version",
+      "basis": {
+        "zh": "1.2.0 版的论文年份；仓库发布日未核实 / unverified",
+        "en": "The year of the 1.2.0 paper; the repository release date is unverified"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1021/acs.jcim.1c00203",
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  {
-   "url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases",
-   "title": {
-    "zh": "AutoDock Vina GitHub 版本页",
-    "en": "AutoDock Vina GitHub releases"
-   },
-   "kind": "repository",
-   "date": null
+  "latest_update": {
+    "date": "2025-02-26",
+    "precision": "day",
+    "event_kind": "code-release",
+    "basis": {
+      "zh": "GitHub release v1.2.7",
+      "en": "GitHub release v1.2.7"
+    },
+    "description": {
+      "zh": "v1.2.7 于 2025-02-26 发布，前一版 v1.2.6 为 2025-01-13；至 2026-10-15 的提交均为维护",
+      "en": "v1.2.7 was published 2025-02-26 after v1.2.6 on 2025-01-13; commits through 2026-10-15 are maintenance"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases",
+    "verification": "partial",
+    "note": {
+      "zh": "版本说明未读，描述部分核实",
+      "en": "The release notes were not read, so the description is partly verified"
+    }
   },
-  {
-   "url": "https://ccsb.scripps.edu/autodocksuite",
-   "title": {
-    "zh": "AutoDock Suite 官方页",
-    "en": "Official AutoDock Suite page"
-   },
-   "kind": "official-site",
-   "date": null
+  "status": "maintained",
+  "status_note": {
+    "zh": "有标签版本，近期提交为维护",
+    "en": "Tagged releases, with recent commits as maintenance"
   },
-  {
-   "url": "https://arxiv.org/abs/2412.10743",
-   "title": {
-    "zh": "第三方对照表（共折叠论文）",
-    "en": "Third-party comparison table in a co-folding paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": {
-    "zh": "2010（期刊期号年份）",
-    "en": "2010 (the journal issue year)"
-   },
-   "now": {
-    "zh": "2009-06-04：原始论文在线日",
-    "en": "2009-06-04, the original paper's online date"
-   },
-   "source_url": "https://doi.org/10.1002/jcc.21334",
-   "date_found": "2026-11-16"
+  "what_it_does": {
+    "zh": "在给定口袋盒子内，用经验打分函数与迭代局部搜索找配体姿态，速度快、门槛低。在 AI 对比中它代表「物理打分加已知口袋」的下限基线，对照 [[m:model-diffdock|DiffDock]] 的生成式对接与共折叠模型。",
+    "en": "Finds ligand poses inside a given pocket box with an empirical scoring function and iterative local search; it is fast and easy to run. In AI comparisons it is the floor baseline for physics scoring with a known pocket, set against the generative docking of [[m:model-diffdock|DiffDock]] and against co-folding models."
   },
-  {
-   "field": "latest_update",
-   "was": {
-    "zh": "2025-03-09",
-    "en": "2025-03-09"
-   },
-   "now": {
-    "zh": "2025-02-26（v1.2.7 的发布日）",
-    "en": "2025-02-26, the publication date of v1.2.7"
-   },
-   "source_url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases",
-   "date_found": "2026-11-16"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "打分函数在 PDBbind refined set 上拟合，无深度学习式的大规模训练集",
+        "en": "The scoring function was fitted on the PDBbind refined set; there is no large deep-learning training set"
+      },
+      "source_url": "https://doi.org/10.1002/jcc.21334"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
   },
-  {
-   "field": "latest_update.description",
-   "was": {
-    "zh": "前一版 v1.2.6 为 2025-02-15",
-    "en": "the previous release v1.2.6 was 2025-02-15"
-   },
-   "now": {
-    "zh": "前一版 v1.2.6 为 2025-01-13",
-    "en": "the previous release v1.2.6 was 2025-01-13"
-   },
-   "source_url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "release_milestones.code_release.date",
-  "latest_update.description"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-vina/",
-  "en": "/bio/benchmark/models/vina/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-05-posebusters",
+      "relation_type": "cited-as-comparison-only",
+      "source_type": "third",
+      "counted": false,
+      "eval_set": "PoseBusters V2 with known pocket, from a third-party comparison table",
+      "source_url": "https://arxiv.org/abs/2412.10743",
+      "confidence": "medium",
+      "verification": "verified",
+      "note": {
+        "zh": "开发方未自报，数字全部来自他人论文；口袋已知与盲预测不可直接比较",
+        "en": "The developers self-report nothing; the figures all come from other papers, and a known pocket is not comparable with blind prediction"
+      }
+    },
+    {
+      "benchmark_id": "bench-12-dude",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "LIT-PCBA, rerun by a third-party study",
+      "source_url": "https://arxiv.org/pdf/2605.01681",
+      "confidence": "medium",
+      "verification": "verified",
+      "note": {
+        "zh": "第三方研究在筛选任务上运行了本程序与其衍生打分工具",
+        "en": "A third-party study ran this program and a derived scoring tool on a screening task"
+      }
+    },
+    {
+      "benchmark_id": "bench-33-posex",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "PoseX subset, evaluated by the benchmark authors",
+      "source_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium",
+      "verification": "verified",
+      "note": {
+        "zh": "本轮新增的配对，由 [[b:bench-33-posex|PoseX]] 论文在其子集上评测",
+        "en": "A pairing added this round, evaluated on a subset by the [[b:bench-33-posex|PoseX]] paper"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "传统方法基线角色",
+        "en": "Role as the traditional-method baseline"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "在深度学习对接与共折叠论文中作为下限基线反复出现，设置多为口袋已知",
+        "en": "It recurs as the floor baseline in deep-learning docking and co-folding papers, usually with the pocket known"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "打分函数拟合口径",
+        "en": "How the scoring function was fitted"
+      },
+      "category": "self-report",
+      "detail": {
+        "zh": "原论文明确打分函数在公开的精化复合物集上拟合，并说明用了超出线性回归的方式（作者口径）",
+        "en": "The original paper states the scoring function was fitted on a public refined complex set using more than linear regression (authors' account)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "套件维护",
+        "en": "Suite maintenance"
+      },
+      "category": "resource-use",
+      "detail": {
+        "zh": "AutoDock Suite 由四个实验室联合开发，由本记录所属研究所的团队统筹维护",
+        "en": "The AutoDock Suite is developed jointly by four laboratories and coordinated by the team at this record's institute"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称以经验打分函数加迭代局部搜索在给定口袋内快速给出姿态，门槛低、易上手（原论文与 1.2.x 版论文口径）。",
+    "en": "Developers report fast pose generation inside a given pocket from an empirical scoring function plus iterative local search, with a low barrier to use (per the original and 1.2.x papers)."
+  },
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "第三方论文与 benchmark 作者在多个数据集上重跑过它，结论随任务与口袋设置变化（不给数值）。",
+    "en": "Third-party papers and benchmark authors have rerun it on several datasets, with conclusions that shift by task and pocket setting (no figures)."
+  },
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "学术项目，开发方 Scripps Research 是加州 La Jolla 的非营利生物医学研究所。Vina 最初在其 Molecular Graphics Laboratory 开发（2010 年论文），现由该所的一个课题组维护并以 Apache 2.0 开源，1.2.0 版方法论文 2021 年发表。",
+      "en": "An academic project from Scripps Research, a nonprofit biomedical research institute in La Jolla, California. Vina was first developed in its Molecular Graphics Laboratory (2010 paper) and is now maintained by a group at the institute as open source under Apache 2.0, with the version 1.2.0 methods paper published in 2021."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "学术项目，未披露资助金额",
+      "en": "Academic project; funding amounts undisclosed"
+    },
+    "products_partnerships": {
+      "zh": "1.2.0 版在 2021 年以方法论文形式发表，此后仍在发小版本；它是对接与共折叠论文里最常见的传统方法对照。",
+      "en": "Version 1.2.0 was published as a methods paper in 2021 and minor releases continue; it is the most common traditional comparator in docking and co-folding papers."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-diffdock",
+      "model-neuralplexer3",
+      "model-alphafold3"
+    ]
+  },
+  "reading_notes": [
+    {
+      "zh": "它的数字是口袋已知设置，共折叠模型多为盲预测，条件不同。",
+      "en": "Its figures assume a known pocket while co-folding models mostly predict blind; the conditions differ."
+    },
+    {
+      "zh": "传统打分在物理有效性上不吃亏，在虚拟筛选上则看任务。",
+      "en": "Classical scoring is not penalised on physical validity; in virtual screening it depends on the task."
+    },
+    {
+      "zh": "适合当下限基线，不适合当主要竞品。",
+      "en": "It works as a floor baseline, not as a primary competitor."
+    },
+    {
+      "zh": "非深度学习，没有权重与训练规模可比。",
+      "en": "It is not deep learning, so there are no weights or training scales to compare."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "开发方从不在站内 benchmark 上自报，全部关系来自第三方。",
+      "en": "The developers never self-report on the site's benchmarks; every relation comes from third parties."
+    },
+    {
+      "zh": "最近更新的版本说明未读，描述只做部分核实。",
+      "en": "The latest release's notes were not read, so the description is only partly verified."
+    },
+    {
+      "zh": "名称是常用词，自动链接须走同名守卫。",
+      "en": "The name is a common word and must pass the same-name guard before auto-linking."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1002/jcc.21334",
+      "title": {
+        "zh": "原始对接论文",
+        "en": "Original docking paper"
+      },
+      "kind": "journal",
+      "date": {
+        "date": "2009-06-04",
+        "precision": "day",
+        "event_kind": "journal-publication",
+        "basis": {
+          "zh": "在线日",
+          "en": "Online date"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.1002/jcc.21334",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://doi.org/10.1021/acs.jcim.1c00203",
+      "title": {
+        "zh": "1.2.0 版方法论文",
+        "en": "Methods paper for version 1.2.0"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases",
+      "title": {
+        "zh": "AutoDock Vina GitHub 版本页",
+        "en": "AutoDock Vina GitHub releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://ccsb.scripps.edu/autodocksuite",
+      "title": {
+        "zh": "AutoDock Suite 官方页",
+        "en": "Official AutoDock Suite page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.10743",
+      "title": {
+        "zh": "第三方对照表（共折叠论文）",
+        "en": "Third-party comparison table in a co-folding paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": {
+        "zh": "2010（期刊期号年份）",
+        "en": "2010 (the journal issue year)"
+      },
+      "now": {
+        "zh": "2009-06-04：原始论文在线日",
+        "en": "2009-06-04, the original paper's online date"
+      },
+      "source_url": "https://doi.org/10.1002/jcc.21334",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update",
+      "was": {
+        "zh": "2025-03-09",
+        "en": "2025-03-09"
+      },
+      "now": {
+        "zh": "2025-02-26（v1.2.7 的发布日）",
+        "en": "2025-02-26, the publication date of v1.2.7"
+      },
+      "source_url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update.description",
+      "was": {
+        "zh": "前一版 v1.2.6 为 2025-02-15",
+        "en": "the previous release v1.2.6 was 2025-02-15"
+      },
+      "now": {
+        "zh": "前一版 v1.2.6 为 2025-01-13",
+        "en": "the previous release v1.2.6 was 2025-01-13"
+      },
+      "source_url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "release_milestones.code_release.date",
+    "latest_update.description"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/vina/"
+  },
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

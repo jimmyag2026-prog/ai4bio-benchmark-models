@@ -1,559 +1,553 @@
 {
- "id": "bench-58-chembench",
- "kind": "benchmark",
- "nn": "58",
- "short_slug": "chembench",
- "names": {
-  "display": {
-   "zh": "ChemBench",
-   "en": "ChemBench"
+  "id": "bench-58-chembench",
+  "kind": "benchmark",
+  "nn": "58",
+  "short_slug": "chembench",
+  "names": {
+    "display": {
+      "zh": "ChemBench",
+      "en": "ChemBench"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "名称不是缩写，没有需要展开的全称。",
+      "en": "The name is not an abbreviation, so there is no expanded form."
+    },
+    "aliases": [
+      "ChemBench-Mini",
+      "lamalab-org/chembench"
+    ],
+    "ambiguous_aliases": [
+      "ChemBench"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "名称不是缩写，没有需要展开的全称。",
-   "en": "The name is not an abbreviation, so there is no expanded form."
+  "family": null,
+  "family_null_reason": {
+    "zh": "ChemBench-Mini 是同一题库的子集，属同一基准而非家族成员。",
+    "en": "ChemBench-Mini is a subset of the same corpus, not a separate family member."
   },
-  "aliases": [
-   "ChemBench-Mini",
-   "lamalab-org/chembench"
+  "domain": "text-agents",
+  "domains_secondary": [
+    "small-molecule"
   ],
-  "ambiguous_aliases": [
-   "ChemBench"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "ChemBench-Mini 是同一题库的子集，属同一基准而非家族成员。",
-  "en": "ChemBench-Mini is a subset of the same corpus, not a separate family member."
- },
- "domain": "text-agents",
- "domains_secondary": [
-  "small-molecule"
- ],
- "inclusion": "added-2026-11",
- "type": "B+E",
- "type_note": {
-  "zh": "静态化学问答题库，附公开提交榜单",
-  "en": "Static chemistry QA corpus with an open-submission board"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L1",
-  "range": null,
-  "qualifier": {
-   "zh": "教科书与考试式题目，真值为标准答案",
-   "en": "Textbook- and exam-style items with reference answers"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Friedrich Schiller University Jena",
-   "Helmholtz Institute for Polymers in Energy Applications Jena (HIPOLE Jena)"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "化学知识与推理问答评测：2,788 道选择与开放题，附人类化学家对照与公开榜单",
-  "en": "Chemistry knowledge and reasoning QA benchmark: 2,788 questions, a chemist baseline and a public leaderboard."
- },
- "first_release": {
-  "date": "2024-04-01",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 2404.01475 v1",
-   "en": "arXiv 2404.01475 v1"
+  "inclusion": "added-2026-11",
+  "type": "B+E",
+  "type_note": {
+    "zh": "静态化学问答题库，附公开提交榜单",
+    "en": "Static chemistry QA corpus with an open-submission board"
   },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2404.01475",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-04-01",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 2404.01475 v1",
-    "en": "arXiv 2404.01475 v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2404.01475",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2025-05-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Chemistry 在线发表",
-    "en": "Nature Chemistry online publication"
-   },
-   "event_kind": "journal-online",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41557-025-01815-x",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": {
-   "date": "2024-10-29",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 首个 release 对象 v0.2.0",
-    "en": "First GitHub release object, v0.2.0"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2024-10-29T21:09:59Z",
-   "source_url": "https://github.com/lamalab-org/chembench/releases",
-   "verification": "verified",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-09-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "榜单结果数据集最近修改时间（Hugging Face API）",
-   "en": "Last-modified time of the board's results dataset (Hugging Face API)"
-  },
-  "event_kind": "leaderboard-entry",
-  "timestamp_utc": "2026-09-17T16:52:51Z",
-  "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "榜单结果数据集更新，当前 2.0.2 版有 68 条记录；题库数据集最近修改于 2026-04-22。",
-   "en": "The board's results dataset was updated; version 2.0.2 holds 68 rows. The question dataset was last modified on 2026-04-22."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "维护方未公告新版本或新一轮评测的日期。",
-  "en": "The maintainers have not announced a date for a new version or round."
- },
- "status": "active",
- "status_note": {
-  "zh": "榜单仍接受提交；题库 2026-04 有修改",
-  "en": "The board still takes submissions; the corpus changed in 2026-04"
- },
- "scale": {
-  "summary": {
-   "zh": "论文版 2,788 题（选择 2,544、开放 244），Mini 子集 236 题；人类对照 19 人。",
-   "en": "Paper version: 2,788 questions (2,544 multiple choice, 244 open-ended); Mini subset 236; 19 human experts."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "题目数",
-     "en": "Questions"
-    },
-    "value": "2,788",
-    "unit": null,
-    "version": "Nature Chemistry 2025"
-   },
-   {
-    "label": {
-     "zh": "其中选择题",
-     "en": "Of which multiple choice"
-    },
-    "value": "2,544",
-    "unit": null,
-    "version": "Nature Chemistry 2025"
-   },
-   {
-    "label": {
-     "zh": "其中开放题",
-     "en": "Of which open-ended"
-    },
-    "value": "244",
-    "unit": null,
-    "version": "Nature Chemistry 2025"
-   },
-   {
-    "label": {
-     "zh": "Mini 子集题目数",
-     "en": "Questions in the Mini subset"
-    },
-    "value": "236",
-    "unit": null,
-    "version": "ChemBench-Mini"
-   },
-   {
-    "label": {
-     "zh": "人类化学家对照人数",
-     "en": "Human chemists in the baseline"
-    },
-    "value": "19",
-    "unit": null,
-    "version": "Nature Chemistry 2025"
-   },
-   {
-    "label": {
-     "zh": "Hugging Face 数据集行数",
-     "en": "Rows in the Hugging Face dataset"
-    },
-    "value": "2,785",
-    "unit": null,
-    "version": "HF dataset, 2026-04-22"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "不做实验；题目为人工编写或半自动生成，经人工审核。",
-  "en": "No experiments; questions are hand-written or semi-automatically generated and reviewed."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "以文本问答考查化学知识、推理、计算与化学直觉，覆盖本科到研究生课程的主题。",
-   "en": "Text questions testing chemical knowledge, reasoning, calculation and intuition across undergraduate and graduate topics."
-  },
-  "truth": {
-   "zh": "人工编写或半自动生成的标准答案，经审核。",
-   "en": "Reference answers written by hand or generated semi-automatically, then reviewed."
-  },
-  "metric_primary": {
-   "zh": "答对题目的比例",
-   "en": "Share of questions answered correctly"
-  },
-  "metric_secondary": [
-   {
-    "zh": "各主题答对比例",
-    "en": "Per-topic accuracy"
-   },
-   {
-    "zh": "模型自报置信度的校准程度",
-    "en": "Calibration of model-stated confidence"
-   }
-  ],
-  "version_traps": {
-   "zh": "榜单按结果版本（2.0.0 至 2.0.2）分开；全量与 Mini 子集分数不可混用，须看是否经维护方核验。",
-   "en": "The board is split by results version (2.0.0 to 2.0.2); full-corpus and Mini scores must not be mixed, and check the verified flag."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "总分：答对题目的比例（榜单以百分比显示）",
-   "en": "Overall score: share of questions answered correctly, shown as a percentage"
-  },
-  "eval_set": "ChemBench leaderboard, results version 2.0.2",
-  "snapshot_date": {
-   "date": "2026-09-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "Claude Opus 4.7",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "70.9%",
-    "score_unit": null,
-    "metric": {
-     "zh": "总分：答对题目的比例（榜单以百分比显示）",
-     "en": "Overall score: share of questions answered correctly, shown as a percentage"
-    },
-    "eval_set": "ChemBench leaderboard, results version 2.0.2",
-    "source_type": "board",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单行没有条目提交日期",
-      "en": "The board rows carry no submission date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
-     "verification": "unverified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
-    "note": {
-     "zh": "榜单“最高分”卡片在已核验条目中取第一；原始值 0.7088",
-     "en": "The board's top-score card ranks verified entries only; raw value 0.7088"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "Claude Opus 4.8",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "67.3%",
-    "score_unit": null,
-    "metric": {
-     "zh": "总分：答对题目的比例（榜单以百分比显示）",
-     "en": "Overall score: share of questions answered correctly, shown as a percentage"
-    },
-    "eval_set": "ChemBench leaderboard, results version 2.0.2",
-    "source_type": "board",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单行没有条目提交日期",
-      "en": "The board rows carry no submission date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
-     "verification": "unverified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
-    "note": {
-     "zh": "已核验条目",
-     "en": "Verified entry"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "Kimi K2.5",
-    "model_id": null,
-    "site_model": false,
-    "score": "67.2%",
-    "score_unit": null,
-    "metric": {
-     "zh": "总分：答对题目的比例（榜单以百分比显示）",
-     "en": "Overall score: share of questions answered correctly, shown as a percentage"
-    },
-    "eval_set": "ChemBench leaderboard, results version 2.0.2",
-    "source_type": "board",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单行没有条目提交日期",
-      "en": "The board rows carry no submission date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
-     "verification": "unverified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
-    "note": {
-     "zh": "已核验条目；非本站模型",
-     "en": "Verified entry; not a site model"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "NexusSciAgent",
-    "model_id": null,
-    "site_model": false,
-    "score": "86.0%",
-    "score_unit": null,
-    "metric": {
-     "zh": "总分：答对题目的比例（榜单以百分比显示）",
-     "en": "Overall score: share of questions answered correctly, shown as a percentage"
-    },
-    "eval_set": "ChemBench leaderboard, results version 2.0.2",
-    "source_type": "board",
-    "date": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单行没有条目提交日期",
-      "en": "The board rows carry no submission date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
-     "verification": "unverified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
-    "note": {
-     "zh": "自行提交，未经维护方核验",
-     "en": "Self-submitted and not verified by the maintainers"
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "未核验条目不作头条，改取已核验第一。",
-     "en": "Unverified entries are not used as the headline; the top verified entry is shown instead."
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L1",
+    "range": null,
+    "qualifier": {
+      "zh": "教科书与考试式题目，真值为标准答案",
+      "en": "Textbook- and exam-style items with reference answers"
     }
-   }
+  },
+  "publisher": {
+    "orgs": [
+      "Friedrich Schiller University Jena",
+      "Helmholtz Institute for Polymers in Energy Applications Jena (HIPOLE Jena)"
+    ],
+    "org_type": "academic-lab"
+  },
+  "one_liner": {
+    "zh": "化学知识与推理问答评测：2,788 道选择与开放题，附人类化学家对照与公开榜单",
+    "en": "Chemistry knowledge and reasoning QA benchmark: 2,788 questions, a chemist baseline and a public leaderboard."
+  },
+  "first_release": {
+    "date": "2024-04-01",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 2404.01475 v1",
+      "en": "arXiv 2404.01475 v1"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2404.01475",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-04-01",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 2404.01475 v1",
+        "en": "arXiv 2404.01475 v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2404.01475",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-05-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Chemistry 在线发表",
+        "en": "Nature Chemistry online publication"
+      },
+      "event_kind": "journal-online",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41557-025-01815-x",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2024-10-29",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 首个 release 对象 v0.2.0",
+        "en": "First GitHub release object, v0.2.0"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2024-10-29T21:09:59Z",
+      "source_url": "https://github.com/lamalab-org/chembench/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-09-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "榜单结果数据集最近修改时间（Hugging Face API）",
+      "en": "Last-modified time of the board's results dataset (Hugging Face API)"
+    },
+    "event_kind": "leaderboard-entry",
+    "timestamp_utc": "2026-09-17T16:52:51Z",
+    "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "榜单结果数据集更新，当前 2.0.2 版有 68 条记录；题库数据集最近修改于 2026-04-22。",
+      "en": "The board's results dataset was updated; version 2.0.2 holds 68 rows. The question dataset was last modified on 2026-04-22."
+    }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "维护方未公告新版本或新一轮评测的日期。",
+    "en": "The maintainers have not announced a date for a new version or round."
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "榜单仍接受提交；题库 2026-04 有修改",
+    "en": "The board still takes submissions; the corpus changed in 2026-04"
+  },
+  "scale": {
+    "summary": {
+      "zh": "论文版 2,788 题（选择 2,544、开放 244），Mini 子集 236 题；人类对照 19 人。",
+      "en": "Paper version: 2,788 questions (2,544 multiple choice, 244 open-ended); Mini subset 236; 19 human experts."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "题目数",
+          "en": "Questions"
+        },
+        "value": "2,788",
+        "unit": null,
+        "version": "Nature Chemistry 2025"
+      },
+      {
+        "label": {
+          "zh": "其中选择题",
+          "en": "Of which multiple choice"
+        },
+        "value": "2,544",
+        "unit": null,
+        "version": "Nature Chemistry 2025"
+      },
+      {
+        "label": {
+          "zh": "其中开放题",
+          "en": "Of which open-ended"
+        },
+        "value": "244",
+        "unit": null,
+        "version": "Nature Chemistry 2025"
+      },
+      {
+        "label": {
+          "zh": "Mini 子集题目数",
+          "en": "Questions in the Mini subset"
+        },
+        "value": "236",
+        "unit": null,
+        "version": "ChemBench-Mini"
+      },
+      {
+        "label": {
+          "zh": "人类化学家对照人数",
+          "en": "Human chemists in the baseline"
+        },
+        "value": "19",
+        "unit": null,
+        "version": "Nature Chemistry 2025"
+      },
+      {
+        "label": {
+          "zh": "Hugging Face 数据集行数",
+          "en": "Rows in the Hugging Face dataset"
+        },
+        "value": "2,785",
+        "unit": null,
+        "version": "HF dataset, 2026-04-22"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "不做实验；题目为人工编写或半自动生成，经人工审核。",
+    "en": "No experiments; questions are hand-written or semi-automatically generated and reviewed."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "以文本问答考查化学知识、推理、计算与化学直觉，覆盖本科到研究生课程的主题。",
+      "en": "Text questions testing chemical knowledge, reasoning, calculation and intuition across undergraduate and graduate topics."
+    },
+    "truth": {
+      "zh": "人工编写或半自动生成的标准答案，经审核。",
+      "en": "Reference answers written by hand or generated semi-automatically, then reviewed."
+    },
+    "metric_primary": {
+      "zh": "答对题目的比例",
+      "en": "Share of questions answered correctly"
+    },
+    "metric_secondary": [
+      {
+        "zh": "各主题答对比例",
+        "en": "Per-topic accuracy"
+      },
+      {
+        "zh": "模型自报置信度的校准程度",
+        "en": "Calibration of model-stated confidence"
+      }
+    ],
+    "version_traps": {
+      "zh": "榜单按结果版本（2.0.0 至 2.0.2）分开；全量与 Mini 子集分数不可混用，须看是否经维护方核验。",
+      "en": "The board is split by results version (2.0.0 to 2.0.2); full-corpus and Mini scores must not be mixed, and check the verified flag."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "总分：答对题目的比例（榜单以百分比显示）",
+      "en": "Overall score: share of questions answered correctly, shown as a percentage"
+    },
+    "eval_set": "ChemBench leaderboard, results version 2.0.2",
+    "snapshot_date": {
+      "date": "2026-09-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "Claude Opus 4.7",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "70.9%",
+        "score_unit": null,
+        "metric": {
+          "zh": "总分：答对题目的比例（榜单以百分比显示）",
+          "en": "Overall score: share of questions answered correctly, shown as a percentage"
+        },
+        "eval_set": "ChemBench leaderboard, results version 2.0.2",
+        "source_type": "board",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单行没有条目提交日期",
+            "en": "The board rows carry no submission date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
+          "verification": "unverified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
+        "note": {
+          "zh": "榜单“最高分”卡片在已核验条目中取第一；原始值 0.7088",
+          "en": "The board's top-score card ranks verified entries only; raw value 0.7088"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "Claude Opus 4.8",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "67.3%",
+        "score_unit": null,
+        "metric": {
+          "zh": "总分：答对题目的比例（榜单以百分比显示）",
+          "en": "Overall score: share of questions answered correctly, shown as a percentage"
+        },
+        "eval_set": "ChemBench leaderboard, results version 2.0.2",
+        "source_type": "board",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单行没有条目提交日期",
+            "en": "The board rows carry no submission date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
+          "verification": "unverified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
+        "note": {
+          "zh": "已核验条目",
+          "en": "Verified entry"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "Kimi K2.5",
+        "model_id": null,
+        "site_model": false,
+        "score": "67.2%",
+        "score_unit": null,
+        "metric": {
+          "zh": "总分：答对题目的比例（榜单以百分比显示）",
+          "en": "Overall score: share of questions answered correctly, shown as a percentage"
+        },
+        "eval_set": "ChemBench leaderboard, results version 2.0.2",
+        "source_type": "board",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单行没有条目提交日期",
+            "en": "The board rows carry no submission date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
+          "verification": "unverified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
+        "note": {
+          "zh": "已核验条目；非本站模型",
+          "en": "Verified entry; not a site model"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "NexusSciAgent",
+        "model_id": null,
+        "site_model": false,
+        "score": "86.0%",
+        "score_unit": null,
+        "metric": {
+          "zh": "总分：答对题目的比例（榜单以百分比显示）",
+          "en": "Overall score: share of questions answered correctly, shown as a percentage"
+        },
+        "eval_set": "ChemBench leaderboard, results version 2.0.2",
+        "source_type": "board",
+        "date": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单行没有条目提交日期",
+            "en": "The board rows carry no submission date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
+          "verification": "unverified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
+        "note": {
+          "zh": "自行提交，未经维护方核验",
+          "en": "Self-submitted and not verified by the maintainers"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "未核验条目不作头条，改取已核验第一。",
+          "en": "Unverified entries are not used as the headline; the top verified entry is shown instead."
+        }
+      }
+    ],
+    "headline": 0,
+    "best_site_model": null,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "榜单接受自行提交，表内最高分是未核验条目，按规则改取已核验第一；各行没有提交日期。",
+      "en": "The board takes self-submissions and its top row is unverified, so the top verified entry is used; rows carry no submission date."
+    },
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-frontier-llms",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方榜单上有多条 Claude 系列已核验条目",
+        "en": "Several verified Claude entries on the official board"
+      },
+      "resolution": null
+    }
   ],
-  "headline": 0,
-  "best_site_model": null,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "榜单接受自行提交，表内最高分是未核验条目，按规则改取已核验第一；各行没有提交日期。",
-   "en": "The board takes self-submissions and its top row is unverified, so the top verified entry is used; rows carry no submission date."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-frontier-llms",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方榜单上有多条 Claude 系列已核验条目",
-    "en": "Several verified Claude entries on the official board"
-   },
-   "resolution": null
+  "how_to_use": {
+    "zh": "用官方 Python 包（或 Inspect AI 日志）跑全量或 Mini 子集，生成报告后可提交到 Hugging Face 榜单。报告须写明结果版本、全量还是 Mini、是否用工具、温度设定以及是否经维护方核验。可搭配 [[b:bench-18-labbench|LAB-Bench]] 看生物侧能力。",
+    "en": "Run the official Python package (or an Inspect AI log) on the full corpus or the Mini subset and submit the report to the Hugging Face board. State the results version, full or Mini, tool use, temperature and whether the entry is maintainer-verified. Pair with [[b:bench-18-labbench|LAB-Bench]] for the biology side."
+  },
+  "pairs_with": [
+    "bench-18-labbench",
+    "bench-14-pubmedqa",
+    "bench-23-bioasq"
+  ],
+  "caveats": [
+    {
+      "zh": "题目以教科书与考试式问答为主，高分不等于能完成真实化学研究或实验。",
+      "en": "Items are mostly textbook- and exam-style, so a high score does not mean a model can do real chemistry research or experiments."
+    },
+    {
+      "zh": "题库与答案公开，只靠 canary 字符串提示训练排除，新模型可能见过题目。",
+      "en": "Questions and answers are public and protected only by a canary string, so newer models may have seen them."
+    },
+    {
+      "zh": "榜单接受自行提交，最高分条目未经核验，且混有测试性条目，引用须看核验标记。",
+      "en": "The board accepts self-submissions; its top row is unverified and test-like rows appear, so check the verified flag before citing."
+    },
+    {
+      "zh": "人类对照只有 19 名化学家，且只答了子集，“超过最好的人类”的结论样本很小。",
+      "en": "The human baseline is 19 chemists answering a subset, so the claim of beating the best humans rests on a small sample."
+    },
+    {
+      "zh": "另有同名的 ChemBench4K 等化学基准，引用时须写明出处与版本。",
+      "en": "Other chemistry benchmarks share the name (e.g. ChemBench4K), so cite the source and version."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41557-025-01815-x",
+      "title": {
+        "zh": "期刊论文（Nature Chemistry）",
+        "en": "Journal paper (Nature Chemistry)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.01475",
+      "title": {
+        "zh": "原论文预印本",
+        "en": "Original preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/lamalab-org/chembench",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/jablonkagroup/ChemBench",
+      "title": {
+        "zh": "官方题库数据集",
+        "en": "Official question dataset"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
+      "title": {
+        "zh": "官方榜单",
+        "en": "Official leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
+      "title": {
+        "zh": "榜单结果数据集",
+        "en": "Leaderboard results dataset"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "ranking.entries[0].date",
+    "ranking.entries[1].date",
+    "ranking.entries[2].date",
+    "ranking.entries[3].date"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/chembench/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "用官方 Python 包（或 Inspect AI 日志）跑全量或 Mini 子集，生成报告后可提交到 Hugging Face 榜单。报告须写明结果版本、全量还是 Mini、是否用工具、温度设定以及是否经维护方核验。可搭配 [[b:bench-18-labbench|LAB-Bench]] 看生物侧能力。",
-  "en": "Run the official Python package (or an Inspect AI log) on the full corpus or the Mini subset and submit the report to the Hugging Face board. State the results version, full or Mini, tool use, temperature and whether the entry is maintainer-verified. Pair with [[b:bench-18-labbench|LAB-Bench]] for the biology side."
- },
- "pairs_with": [
-  "bench-18-labbench",
-  "bench-14-pubmedqa",
-  "bench-23-bioasq"
- ],
- "caveats": [
-  {
-   "zh": "题目以教科书与考试式问答为主，高分不等于能完成真实化学研究或实验。",
-   "en": "Items are mostly textbook- and exam-style, so a high score does not mean a model can do real chemistry research or experiments."
-  },
-  {
-   "zh": "题库与答案公开，只靠 canary 字符串提示训练排除，新模型可能见过题目。",
-   "en": "Questions and answers are public and protected only by a canary string, so newer models may have seen them."
-  },
-  {
-   "zh": "榜单接受自行提交，最高分条目未经核验，且混有测试性条目，引用须看核验标记。",
-   "en": "The board accepts self-submissions; its top row is unverified and test-like rows appear, so check the verified flag before citing."
-  },
-  {
-   "zh": "人类对照只有 19 名化学家，且只答了子集，“超过最好的人类”的结论样本很小。",
-   "en": "The human baseline is 19 chemists answering a subset, so the claim of beating the best humans rests on a small sample."
-  },
-  {
-   "zh": "另有同名的 ChemBench4K 等化学基准，引用时须写明出处与版本。",
-   "en": "Other chemistry benchmarks share the name (e.g. ChemBench4K), so cite the source and version."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41557-025-01815-x",
-   "title": {
-    "zh": "期刊论文（Nature Chemistry）",
-    "en": "Journal paper (Nature Chemistry)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2404.01475",
-   "title": {
-    "zh": "原论文预印本",
-    "en": "Original preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/lamalab-org/chembench",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/jablonkagroup/ChemBench",
-   "title": {
-    "zh": "官方题库数据集",
-    "en": "Official question dataset"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
-   "title": {
-    "zh": "官方榜单",
-    "en": "Official leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
-   "title": {
-    "zh": "榜单结果数据集",
-    "en": "Leaderboard results dataset"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "ranking.entries[0].date",
-  "ranking.entries[1].date",
-  "ranking.entries[2].date",
-  "ranking.entries[3].date"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-58-chembench/",
-  "en": "/bio/benchmark/benchmarks/chembench/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

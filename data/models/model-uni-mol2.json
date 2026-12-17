@@ -1,423 +1,414 @@
 {
- "id": "model-uni-mol2",
- "kind": "model",
- "short_slug": "uni-mol2",
- "names": {
-  "display": {
-   "zh": "Uni-Mol2",
-   "en": "Uni-Mol2"
+  "id": "model-uni-mol2",
+  "kind": "model",
+  "short_slug": "uni-mol2",
+  "names": {
+    "display": {
+      "zh": "Uni-Mol2",
+      "en": "Uni-Mol2"
+    },
+    "full": null,
+    "aliases": [
+      "Uni-Mol2"
+    ],
+    "ambiguous_aliases": [
+      "Uni-Mol"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "Uni-Mol2"
+  "family": null,
+  "family_null_reason": {
+    "zh": "系列各代各有记录；无数字的「Uni-Mol」是歧义名，不自动链接",
+    "en": "Each generation has its own record; the bare name without a digit is ambiguous and is never auto-linked"
+  },
+  "domain": "small-molecule",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "3D 构象分子预训练模型，推到十亿级参数以研究分子预训练的 scaling",
+    "en": "3D-conformation molecular pretraining model scaled to the billion-parameter range to study scaling"
+  },
+  "org": {
+    "names": [
+      "DP Technology",
+      "Peking University",
+      "AI for Science Institute, Beijing"
+    ]
+  },
+  "org_type": "platform-company",
+  "org_type_note": null,
+  "country": [
+    "CN"
   ],
-  "ambiguous_aliases": [
-   "Uni-Mol"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "系列各代各有记录；无数字的「Uni-Mol」是歧义名，不自动链接",
-  "en": "Each generation has its own record; the bare name without a digit is ambiguous and is never auto-linked"
- },
- "domain": "small-molecule",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "3D 构象分子预训练模型，推到十亿级参数以研究分子预训练的 scaling",
-  "en": "3D-conformation molecular pretraining model scaled to the billion-parameter range to study scaling"
- },
- "org": {
-  "names": [
-   "DP Technology",
-   "Peking University",
-   "AI for Science Institute, Beijing"
+  "model_class": {
+    "zh": "性质预测（3D 构象分子预训练）",
+    "en": "Property prediction (3D-conformation molecular pretraining)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT (Hugging Face model-card tag; the repository README says the project is MIT)",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "仓库与 Hugging Face 权重（84M 至 1.1B 五档，约 9.0 GB）均为 MIT",
+      "en": "The repository and the Hugging Face weights (five sizes from 84M to 1.1B, about 9.0 GB) are all MIT"
+    }
+  },
+  "first_release": {
+    "date": "2024-06-21",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 2406.14969 v1 提交（v2 为 2024-07-01）",
+      "en": "arXiv 2406.14969 v1 submitted (v2 on 2024-07-01)"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2406.14969",
+    "verification": "verified",
+    "note": {
+      "zh": "站上原只写 2024-06",
+      "en": "The site previously gave only 2024-06"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-06-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2406.14969",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2024-06-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2406.14969",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2024-10-18",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "主仓库合入「uni-mol2 codebase」的 PR",
+        "en": "Pull request adding the model codebase merged into the main repository"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/deepmodeling/Uni-Mol",
+      "verification": "partial",
+      "note": {
+        "zh": "站上原写 2024-10-10「release tag」，该日无提交；仓库 releases 列表止于 v0.2.1（2024-07-06）",
+        "en": "The site said a 2024-10-10 release tag; no commit exists that day and the releases list ends at v0.2.1 (2024-07-06)"
+      }
+    },
+    "weights_release": {
+      "date": "2024-10-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "权重仓库创建并上传多档模型（84M 至十亿级）",
+        "en": "Weights repository created with several model sizes uploaded (84M up to the billion range)"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/dptech/Uni-Mol2",
+      "verification": "partial",
+      "note": {
+        "zh": "依赖托管站的仓库创建日，标未核实",
+        "en": "Relies on the hosting site's repository creation date; marked unverified"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2024-10-18",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "主仓库合入模型代码的 PR",
+      "en": "Pull request adding the model code to the main repository"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/deepmodeling/Uni-Mol",
+    "verification": "partial",
+    "description": {
+      "zh": "代码与多档预训练权重进入主仓库与权重托管站（权重仓库 2024-10-17 创建）；论文另被 2024 年一场机器学习会议收录；此后至 2025-05 的提交为维护性改动。这是最近一次有出处的实质事件",
+      "en": "Code and several pretrained weight sizes landed in the main repository and the weights host (weights repo created 2024-10-17); the paper was also accepted at a 2024 machine-learning conference; commits through 2025-05 are maintenance. This is the latest sourced substantive event"
+    },
+    "note": {
+      "zh": "原记 2024-10-10 的「release tag」口径已订正",
+      "en": "The earlier 2024-10-10 release-tag framing is corrected"
+    }
+  },
+  "status": "maintained",
+  "status_note": {
+    "zh": "最近一次实质事件在 2024-10，其后仅维护性提交",
+    "en": "Latest substantive event in 2024-10, with maintenance commits only afterwards"
+  },
+  "what_it_does": {
+    "zh": "以 3D 构象为输入做分子预训练，把参数与构象规模推高，系统给出参数量、数据量与下游表现的关系，论文定位是分子预训练的 scaling 研究。与 [[m:model-minimol|MiniMol]]、[[m:model-mole|MolE]] 相比，它依赖预生成构象、规模大两个数量级，且自报任务是量子化学性质而非药物 ADMET；同门后续是反应方向的 [[m:model-uni-mol3|Uni-Mol3]]。",
+    "en": "Pretrains on molecules represented as 3D conformations and pushes both parameter and conformation scale, reporting how size and data relate to downstream performance; the paper positions itself as a scaling study of molecular pretraining. Compared with [[m:model-minimol|MiniMol]] and [[m:model-mole|MolE]] it needs pregenerated conformations, is two orders of magnitude larger, and reports quantum-chemistry property tasks rather than drug ADMET; the sibling successor [[m:model-uni-mol3|Uni-Mol3]] targets reactions."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "前代约 1,900 万分子，加一个公开化合物库的子集（约 8.84 亿化合物），合计约 8 亿构象",
+        "en": "About 19 million molecules from the predecessor plus a subset of a public compound library (about 884 million compounds), about 800 million conformations in total"
+      },
+      "source_url": "https://arxiv.org/abs/2406.14969"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "论文无湿实验验证",
+        "en": "The paper reports no wet-lab validation"
+      },
+      "source_url": "https://arxiv.org/abs/2406.14969"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-03-moleculenet",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2406.14969v2",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "只报该 benchmark 中的一个量子化学性质集（scaffold 切分），其余数据集未报",
+        "en": "Only one quantum-chemistry property set within the benchmark is reported (scaffold split); the other datasets are not"
+      }
+    }
   ],
-  "global_entity_ids": [
-   "dp-technology"
-  ]
- },
- "org_type": "platform-company",
- "org_type_note": null,
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "性质预测（3D 构象分子预训练）",
-  "en": "Property prediction (3D-conformation molecular pretraining)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT (Hugging Face model-card tag; the repository README says the project is MIT)",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "仓库与 Hugging Face 权重（84M 至 1.1B 五档，约 9.0 GB）均为 MIT",
-   "en": "The repository and the Hugging Face weights (five sizes from 84M to 1.1B, about 9.0 GB) are all MIT"
-  }
- },
- "first_release": {
-  "date": "2024-06-21",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 2406.14969 v1 提交（v2 为 2024-07-01）",
-   "en": "arXiv 2406.14969 v1 submitted (v2 on 2024-07-01)"
-  },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2406.14969",
-  "verification": "verified",
-  "note": {
-   "zh": "站上原只写 2024-06",
-   "en": "The site previously gave only 2024-06"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-06-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2406.14969",
-   "verification": "verified",
-   "note": null
-  },
-  "paper_v1": {
-   "date": "2024-06-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2406.14969",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": {
-   "date": "2024-10-18",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "主仓库合入「uni-mol2 codebase」的 PR",
-    "en": "Pull request adding the model codebase merged into the main repository"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/deepmodeling/Uni-Mol",
-   "verification": "partial",
-   "note": {
-    "zh": "站上原写 2024-10-10「release tag」，该日无提交；仓库 releases 列表止于 v0.2.1（2024-07-06）",
-    "en": "The site said a 2024-10-10 release tag; no commit exists that day and the releases list ends at v0.2.1 (2024-07-06)"
-   }
-  },
-  "weights_release": {
-   "date": "2024-10-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "权重仓库创建并上传多档模型（84M 至十亿级）",
-    "en": "Weights repository created with several model sizes uploaded (84M up to the billion range)"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/dptech/Uni-Mol2",
-   "verification": "partial",
-   "note": {
-    "zh": "依赖托管站的仓库创建日，标未核实",
-    "en": "Relies on the hosting site's repository creation date; marked unverified"
-   }
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2024-10-18",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "主仓库合入模型代码的 PR",
-   "en": "Pull request adding the model code to the main repository"
-  },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/deepmodeling/Uni-Mol",
-  "verification": "partial",
-  "description": {
-   "zh": "代码与多档预训练权重进入主仓库与权重托管站（权重仓库 2024-10-17 创建）；论文另被 2024 年一场机器学习会议收录；此后至 2025-05 的提交为维护性改动。这是最近一次有出处的实质事件",
-   "en": "Code and several pretrained weight sizes landed in the main repository and the weights host (weights repo created 2024-10-17); the paper was also accepted at a 2024 machine-learning conference; commits through 2025-05 are maintenance. This is the latest sourced substantive event"
-  },
-  "note": {
-   "zh": "原记 2024-10-10 的「release tag」口径已订正",
-   "en": "The earlier 2024-10-10 release-tag framing is corrected"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "最近一次实质事件在 2024-10，其后仅维护性提交",
-  "en": "Latest substantive event in 2024-10, with maintenance commits only afterwards"
- },
- "what_it_does": {
-  "zh": "以 3D 构象为输入做分子预训练，把参数与构象规模推高，系统给出参数量、数据量与下游表现的关系，论文定位是分子预训练的 scaling 研究。与 [[m:model-minimol|MiniMol]]、[[m:model-mole|MolE]] 相比，它依赖预生成构象、规模大两个数量级，且自报任务是量子化学性质而非药物 ADMET；同门后续是反应方向的 [[m:model-uni-mol3|Uni-Mol3]]。",
-  "en": "Pretrains on molecules represented as 3D conformations and pushes both parameter and conformation scale, reporting how size and data relate to downstream performance; the paper positions itself as a scaling study of molecular pretraining. Compared with [[m:model-minimol|MiniMol]] and [[m:model-mole|MolE]] it needs pregenerated conformations, is two orders of magnitude larger, and reports quantum-chemistry property tasks rather than drug ADMET; the sibling successor [[m:model-uni-mol3|Uni-Mol3]] targets reactions."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "前代约 1,900 万分子，加一个公开化合物库的子集（约 8.84 亿化合物），合计约 8 亿构象",
-    "en": "About 19 million molecules from the predecessor plus a subset of a public compound library (about 884 million compounds), about 800 million conformations in total"
-   },
-   "source_url": "https://arxiv.org/abs/2406.14969"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "论文无湿实验验证",
-    "en": "The paper reports no wet-lab validation"
-   },
-   "source_url": "https://arxiv.org/abs/2406.14969"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-03-moleculenet",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2406.14969v2",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "只报该 benchmark 中的一个量子化学性质集（scaffold 切分），其余数据集未报",
-    "en": "Only one quantum-chemistry property set within the benchmark is reported (scaffold split); the other datasets are not"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "站外量子化学性质数据集",
-    "en": "Off-site quantum-chemistry property dataset"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "一个数千分子的性质数据集上与前代对比，含与不含原子/键特征两种设定，均为开发方自报",
-    "en": "A property dataset of several thousand molecules compared with the predecessor, in settings with and without atom and bond features; developer-reported"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "scaling 关系自建研究",
-    "en": "Own scaling study"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "按模型规模与数据量做的自建对比，用于支持 scaling 结论，任务由作者挑选",
-    "en": "A self-built comparison across model sizes and data volumes supporting the scaling claim, with tasks chosen by the authors"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：把参数与构象规模同时放大后，量子化学性质任务的表现稳定优于前代，并给出分子预训练的 scaling 关系。",
-  "en": "Developers report: scaling parameters and conformations together improves quantum-chemistry property tasks over the predecessor and yields a scaling relationship for molecular pretraining."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方在站内 benchmark 上对该模型的评测",
-  "en": "No third-party evaluation of this model on a site benchmark was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "开发方深势科技（DP Technology）2018 年成立于北京，是 AI for Science 平台公司，产品含 Bohrium 科研云平台、实验室与药物设计平台。论文合作单位为北京大学（数学科学学院、机器学习研究中心）与北京科学智能研究院；后者 2021-09 成立，理事长由深势科技创始人之一兼任。",
-   "en": "The developer, DP Technology, is an AI-for-Science platform company founded in Beijing in 2018, with the Bohrium research cloud plus laboratory and drug-design platforms. Collaborators on the paper are Peking University (School of Mathematical Sciences; Center for Machine Learning Research) and the AI for Science Institute, Beijing, founded in 2021-09 and chaired by one of DP Technology's founders."
-  },
-  "funding": {
-   "zh": "风投与产业资本支持。2025-12-24 公布超 8 亿元人民币 C 轮（约 1.14 亿美元），投资方含达晨财智、京国瑞基金与北京市人工智能产业投资基金等；此前自天使轮至 2024-10 另有多轮融资，各轮均只有媒体口径。",
-   "en": "Backed by venture and industrial capital. A Series C of over RMB 800 million (about US$114 million) was announced on 2025-12-24, with investors including Fortune Venture Capital, Jingguorui Fund and the Beijing AI industry investment fund; several earlier rounds ran from angel to 2024-10. All rounds are media-reported only."
-  },
-  "products_partnerships": {
-   "zh": "Uni-Mol 系列主仓库为 GitHub deepmodeling/Uni-Mol（DeepModeling 开源社区，MIT 许可，自称 Uni-Mol 系列官方仓库），Uni-Mol2 收录其中；另有对接平台与工具链。本模型的目标是验证分子预训练的 scaling 关系。",
-   "en": "The Uni-Mol series' main repository is GitHub deepmodeling/Uni-Mol (DeepModeling open-source community, MIT licence, self-described as the official Uni-Mol series repository), which includes Uni-Mol2, alongside docking and tooling products. This model's goal is to test the scaling relationship of molecular pretraining."
-  },
-  "related_models": [
-   "model-uni-mol3",
-   "model-minimol",
-   "model-mole",
-   "model-kermt"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "站外量子化学性质数据集",
+        "en": "Off-site quantum-chemistry property dataset"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "一个数千分子的性质数据集上与前代对比，含与不含原子/键特征两种设定，均为开发方自报",
+        "en": "A property dataset of several thousand molecules compared with the predecessor, in settings with and without atom and bond features; developer-reported"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "scaling 关系自建研究",
+        "en": "Own scaling study"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "按模型规模与数据量做的自建对比，用于支持 scaling 结论，任务由作者挑选",
+        "en": "A self-built comparison across model sizes and data volumes supporting the scaling claim, with tasks chosen by the authors"
+      },
+      "source_type": "self"
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "自报任务是量子化学性质，与 [[b:bench-04-tdc|TDC]] 一线的 ADMET 竞品不在同一赛道，不宜直接对比。",
-   "en": "The reported tasks are quantum-chemistry properties, a different track from the ADMET competitors on [[b:bench-04-tdc|TDC]], so the two should not be compared directly."
+  "claimed_advantage": {
+    "zh": "开发方称：把参数与构象规模同时放大后，量子化学性质任务的表现稳定优于前代，并给出分子预训练的 scaling 关系。",
+    "en": "Developers report: scaling parameters and conformations together improves quantum-chemistry property tasks over the predecessor and yields a scaling relationship for molecular pretraining."
   },
-  {
-   "zh": "scaling 结论依赖作者挑选的任务；大规模对小数据 ADMET 任务的收益未见独立验证。",
-   "en": "The scaling conclusion rests on author-chosen tasks; the benefit of scale on small ADMET datasets has no independent verification."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方在站内 benchmark 上对该模型的评测",
+    "en": "No third-party evaluation of this model on a site benchmark was found"
   },
-  {
-   "zh": "构象需预先生成，推理成本高于图或字符串模型。",
-   "en": "Conformations must be generated in advance, making inference costlier than graph or string models."
+  "background": {
+    "org_profile": {
+      "zh": "开发方深势科技（DP Technology）2018 年成立于北京，是 AI for Science 平台公司，产品含 Bohrium 科研云平台、实验室与药物设计平台。论文合作单位为北京大学（数学科学学院、机器学习研究中心）与北京科学智能研究院；后者 2021-09 成立，理事长由深势科技创始人之一兼任。",
+      "en": "The developer, DP Technology, is an AI-for-Science platform company founded in Beijing in 2018, with the Bohrium research cloud plus laboratory and drug-design platforms. Collaborators on the paper are Peking University (School of Mathematical Sciences; Center for Machine Learning Research) and the AI for Science Institute, Beijing, founded in 2021-09 and chaired by one of DP Technology's founders."
+    },
+    "funding": {
+      "zh": "风投与产业资本支持。2025-12-24 公布超 8 亿元人民币 C 轮（约 1.14 亿美元），投资方含达晨财智、京国瑞基金与北京市人工智能产业投资基金等；此前自天使轮至 2024-10 另有多轮融资，各轮均只有媒体口径。",
+      "en": "Backed by venture and industrial capital. A Series C of over RMB 800 million (about US$114 million) was announced on 2025-12-24, with investors including Fortune Venture Capital, Jingguorui Fund and the Beijing AI industry investment fund; several earlier rounds ran from angel to 2024-10. All rounds are media-reported only."
+    },
+    "products_partnerships": {
+      "zh": "Uni-Mol 系列主仓库为 GitHub deepmodeling/Uni-Mol（DeepModeling 开源社区，MIT 许可，自称 Uni-Mol 系列官方仓库），Uni-Mol2 收录其中；另有对接平台与工具链。本模型的目标是验证分子预训练的 scaling 关系。",
+      "en": "The Uni-Mol series' main repository is GitHub deepmodeling/Uni-Mol (DeepModeling open-source community, MIT licence, self-described as the official Uni-Mol series repository), which includes Uni-Mol2, alongside docking and tooling products. This model's goal is to test the scaling relationship of molecular pretraining."
+    },
+    "related_models": [
+      "model-uni-mol3",
+      "model-minimol",
+      "model-mole",
+      "model-kermt"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "权重已公开，是少数可由外部自行评测的大型分子预训练模型；[[b:bench-03-moleculenet|MoleculeNet]] 上只报了单一子集。",
-   "en": "The weights are public, making it one of the few large molecular pretraining models outsiders can evaluate themselves; only a single subset of [[b:bench-03-moleculenet|MoleculeNet]] is reported."
-  }
- ],
- "caveats": [
-  {
-   "zh": "该 benchmark 只报一个子集，其余数据集未报，覆盖面有限。",
-   "en": "Only one subset of the benchmark is reported; the other datasets are not, so coverage is limited."
+  "reading_notes": [
+    {
+      "zh": "自报任务是量子化学性质，与 [[b:bench-04-tdc|TDC]] 一线的 ADMET 竞品不在同一赛道，不宜直接对比。",
+      "en": "The reported tasks are quantum-chemistry properties, a different track from the ADMET competitors on [[b:bench-04-tdc|TDC]], so the two should not be compared directly."
+    },
+    {
+      "zh": "scaling 结论依赖作者挑选的任务；大规模对小数据 ADMET 任务的收益未见独立验证。",
+      "en": "The scaling conclusion rests on author-chosen tasks; the benefit of scale on small ADMET datasets has no independent verification."
+    },
+    {
+      "zh": "构象需预先生成，推理成本高于图或字符串模型。",
+      "en": "Conformations must be generated in advance, making inference costlier than graph or string models."
+    },
+    {
+      "zh": "权重已公开，是少数可由外部自行评测的大型分子预训练模型；[[b:bench-03-moleculenet|MoleculeNet]] 上只报了单一子集。",
+      "en": "The weights are public, making it one of the few large molecular pretraining models outsiders can evaluate themselves; only a single subset of [[b:bench-03-moleculenet|MoleculeNet]] is reported."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "该 benchmark 只报一个子集，其余数据集未报，覆盖面有限。",
+      "en": "Only one subset of the benchmark is reported; the other datasets are not, so coverage is limited."
+    },
+    {
+      "zh": "最近一次实质事件在 2024-10，权重日期依赖托管站创建日。",
+      "en": "The latest substantive event is 2024-10 and the weights date relies on a host-side creation date."
+    },
+    {
+      "zh": "仓库未单列权重许可。",
+      "en": "No separate weights licence is listed in the repository."
+    },
+    {
+      "zh": "无湿实验验证，无第三方评测。",
+      "en": "No wet-lab validation and no third-party evaluation."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2406.14969",
+      "title": {
+        "zh": "模型论文 arXiv 2406.14969",
+        "en": "Model paper, arXiv 2406.14969"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2406.14969v2",
+      "title": {
+        "zh": "论文 v2 全文",
+        "en": "Paper v2 full text"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/deepmodeling/Uni-Mol",
+      "title": {
+        "zh": "系列代码仓库",
+        "en": "Series code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/dptech/Uni-Mol2",
+      "title": {
+        "zh": "权重托管仓库",
+        "en": "Weights hosting repository"
+      },
+      "kind": "package-registry",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": "2024-10-10（代码与权重 release tag）",
+      "now": "2024-10-18（主仓库合入模型代码的 PR）；权重仓库 2024-10-17 创建；releases 列表止于 v0.2.1（2024-07-06）",
+      "source_url": "https://github.com/deepmodeling/Uni-Mol",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "release_milestones.journal_online",
+      "was": "未见会议或期刊版本",
+      "now": "论文被 2024 年一场机器学习会议收录（无期刊版本）",
+      "source_url": "https://arxiv.org/abs/2406.14969",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2024-06",
+      "now": "2024-06-21（arXiv v1）",
+      "source_url": "https://arxiv.org/abs/2406.14969",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://github.com/deepmodeling/Uni-Mol",
+      "date_found": "2026-12-09"
+    },
+    {
+      "field": "open_status.weights_license",
+      "was": {
+        "zh": "仓库未单列权重许可，权重许可空缺",
+        "en": "No separate weights licence listed; weights licence blank"
+      },
+      "now": {
+        "zh": "权重仓库的许可标签为 MIT，仓库 README 称项目整体为 MIT",
+        "en": "The weights repository carries an MIT licence tag and the repository README states the project is MIT"
+      },
+      "source_url": "https://huggingface.co/dptech/Uni-Mol2",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update",
+    "release_milestones.code_release",
+    "release_milestones.weights_release"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/uni-mol2/"
   },
-  {
-   "zh": "最近一次实质事件在 2024-10，权重日期依赖托管站创建日。",
-   "en": "The latest substantive event is 2024-10 and the weights date relies on a host-side creation date."
+  "names_full_null_reason": {
+    "zh": "论文只用模型名，无展开全名",
+    "en": "The paper uses the model name only; no expanded name"
   },
-  {
-   "zh": "仓库未单列权重许可。",
-   "en": "No separate weights licence is listed in the repository."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-modified-protocol": 1
+    }
   },
-  {
-   "zh": "无湿实验验证，无第三方评测。",
-   "en": "No wet-lab validation and no third-party evaluation."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2406.14969",
-   "title": {
-    "zh": "模型论文 arXiv 2406.14969",
-    "en": "Model paper, arXiv 2406.14969"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2406.14969v2",
-   "title": {
-    "zh": "论文 v2 全文",
-    "en": "Paper v2 full text"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/deepmodeling/Uni-Mol",
-   "title": {
-    "zh": "系列代码仓库",
-    "en": "Series code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/dptech/Uni-Mol2",
-   "title": {
-    "zh": "权重托管仓库",
-    "en": "Weights hosting repository"
-   },
-   "kind": "package-registry",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": "2024-10-10（代码与权重 release tag）",
-   "now": "2024-10-18（主仓库合入模型代码的 PR）；权重仓库 2024-10-17 创建；releases 列表止于 v0.2.1（2024-07-06）",
-   "source_url": "https://github.com/deepmodeling/Uni-Mol",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "release_milestones.journal_online",
-   "was": "未见会议或期刊版本",
-   "now": "论文被 2024 年一场机器学习会议收录（无期刊版本）",
-   "source_url": "https://arxiv.org/abs/2406.14969",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2024-06",
-   "now": "2024-06-21（arXiv v1）",
-   "source_url": "https://arxiv.org/abs/2406.14969",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://github.com/deepmodeling/Uni-Mol",
-   "date_found": "2026-12-09"
-  },
-  {
-   "field": "open_status.weights_license",
-   "was": {
-    "zh": "仓库未单列权重许可，权重许可空缺",
-    "en": "No separate weights licence listed; weights licence blank"
-   },
-   "now": {
-    "zh": "权重仓库的许可标签为 MIT，仓库 README 称项目整体为 MIT",
-    "en": "The weights repository carries an MIT licence tag and the repository README states the project is MIT"
-   },
-   "source_url": "https://huggingface.co/dptech/Uni-Mol2",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "latest_update",
-  "release_milestones.code_release",
-  "release_milestones.weights_release"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-uni-mol2/",
-  "en": "/bio/benchmark/models/uni-mol2/"
- },
- "names_full_null_reason": {
-  "zh": "论文只用模型名，无展开全名",
-  "en": "The paper uses the model name only; no expanded name"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-modified-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库有开发方公司页，但无该模型的实体页",
-  "en": "The site-wide entity library has a page for the developer company but none for this model"
- },
- "status_head": null
+  "status_head": null
 }

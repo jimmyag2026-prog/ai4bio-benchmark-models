@@ -1,506 +1,499 @@
 {
- "id": "model-dpa4",
- "kind": "model",
- "short_slug": "dpa4",
- "names": {
-  "display": {
-   "zh": "DPA4",
-   "en": "DPA4"
+  "id": "model-dpa4",
+  "kind": "model",
+  "short_slug": "dpa4",
+  "names": {
+    "display": {
+      "zh": "DPA4",
+      "en": "DPA4"
+    },
+    "full": null,
+    "aliases": [
+      "DPA4",
+      "DPA4/SeZM",
+      "DPA4-Nano",
+      "DPA4-Mini",
+      "DPA4-Neo",
+      "DPA4-Air",
+      "DPA4-Plus",
+      "DPA4-Pro"
+    ],
+    "ambiguous_aliases": [
+      "DPA",
+      "DPA-3",
+      "DPA4C",
+      "DPA4.5"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "DPA4",
-   "DPA4/SeZM",
-   "DPA4-Nano",
-   "DPA4-Mini",
-   "DPA4-Neo",
-   "DPA4-Air",
-   "DPA4-Plus",
-   "DPA4-Pro"
-  ],
-  "ambiguous_aliases": [
-   "DPA",
-   "DPA-3",
-   "DPA4C",
-   "DPA4.5"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "DPA4 / SeZM (Nano, Mini, Neo, Air, Plus, Pro)",
-    "id_or_null": "model-dpa4",
-    "first_release": {
-     "date": "2026-06-01",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv v1 提交",
-      "en": "arXiv v1 submitted"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2606.02419",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "DPA4 / SeZM (Nano, Mini, Neo, Air, Plus, Pro)",
+        "id_or_null": "model-dpa4",
+        "first_release": {
+          "date": "2026-06-01",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv v1 提交",
+            "en": "arXiv v1 submitted"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2606.02419",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "DPA4C (compact, compressible variant)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-08-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv v1 提交（另一篇论文）",
+            "en": "arXiv v1 submitted (a separate paper)"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2608.19041",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "DPA4.5 (presets)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-12-09",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "DeePMD-kit v3.2.1 发布说明引入 DPA4.5 预设",
+            "en": "DeePMD-kit v3.2.1 release notes introduce the DPA4.5 presets"
+          },
+          "event_kind": "new-version",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.1",
+          "verification": "partial",
+          "note": {
+            "zh": "文档另列预设版本标签 v20261111，发布日期未核",
+            "en": "The docs also list a preset tag v20261111; its release date is unchecked"
+          }
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "本页写 DPA4（SeZM）；DPA4C 与 DPA4.5 同属家族但论文或预设各自独立，成绩不互相代表",
+      "en": "This page covers DPA4 (SeZM); DPA4C and DPA4.5 are in the family but have their own paper or presets, and results do not carry across"
     }
-   },
-   {
-    "name": "DPA4C (compact, compressible variant)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-08-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv v1 提交（另一篇论文）",
-      "en": "arXiv v1 submitted (a separate paper)"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2608.19041",
-     "verification": "verified",
-     "note": null
-    }
-   },
-   {
-    "name": "DPA4.5 (presets)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-12-09",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "DeePMD-kit v3.2.1 发布说明引入 DPA4.5 预设",
-      "en": "DeePMD-kit v3.2.1 release notes introduce the DPA4.5 presets"
-     },
-     "event_kind": "new-version",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.1",
-     "verification": "partial",
-     "note": {
-      "zh": "文档另列预设版本标签 v20261111，发布日期未核",
-      "en": "The docs also list a preset tag v20261111; its release date is unchecked"
-     }
-    }
-   }
+  },
+  "family_null_reason": null,
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "structure"
   ],
-  "boundary": {
-   "zh": "本页写 DPA4（SeZM）；DPA4C 与 DPA4.5 同属家族但论文或预设各自独立，成绩不互相代表",
-   "en": "This page covers DPA4 (SeZM); DPA4C and DPA4.5 are in the family but have their own paper or presets, and results do not carry across"
-  }
- },
- "family_null_reason": null,
- "domain": "small-molecule",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "DeePMD-kit 中的 SO(3) 等变原子间势家族，论文报 Nano 到 Pro 六个规模，后续预设另增更大规模",
-  "en": "SO(3)-equivariant interatomic-potential family in DeePMD-kit; the paper reports six sizes from Nano to Pro, and later presets add larger ones"
- },
- "org": {
-  "names": [
-   "DeepModeling community",
-   "AI for Science Institute, Beijing",
-   "DP Technology",
-   "Peking University",
-   "Tsinghua University",
-   "Institute of Applied Physics and Computational Mathematics (Beijing)"
+  "one_liner": {
+    "zh": "DeePMD-kit 中的 SO(3) 等变原子间势家族，论文报 Nano 到 Pro 六个规模，后续预设另增更大规模",
+    "en": "SO(3)-equivariant interatomic-potential family in DeePMD-kit; the paper reports six sizes from Nano to Pro, and later presets add larger ones"
+  },
+  "org": {
+    "names": [
+      "DeepModeling community",
+      "AI for Science Institute, Beijing",
+      "DP Technology",
+      "Peking University",
+      "Tsinghua University",
+      "Institute of Applied Physics and Computational Mathematics (Beijing)"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "开源社区项目，论文作者来自研究院、公司与高校",
+    "en": "An open-source community project whose paper authors come from a research institute, a company and universities"
+  },
+  "country": [
+    "CN"
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "开源社区项目，论文作者来自研究院、公司与高校",
-  "en": "An open-source community project whose paper authors come from a research institute, a company and universities"
- },
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "通用机器学习原子间势（等变）",
-  "en": "Equivariant ML interatomic potential"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "CC BY-NC 4.0 (Hugging Face model card metadata; checkpoints are not gated)",
-  "code_license": "LGPL-3.0-or-later (DeePMD-kit README; GitHub licence API spdx LGPL-3.0)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 LGPL-3.0；权重在 Hugging Face 不设门控，卡片许可 CC BY-NC 4.0，禁止商用",
-   "en": "Code is LGPL-3.0; checkpoints are ungated on Hugging Face under CC BY-NC 4.0, which bars commercial use"
-  }
- },
- "first_release": {
-  "date": "2026-06-01",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1 提交",
-   "en": "arXiv preprint v1 submitted"
+  "model_class": {
+    "zh": "通用机器学习原子间势（等变）",
+    "en": "Equivariant ML interatomic potential"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": "2026-06-01T15:59:10Z",
-  "source_url": "https://arxiv.org/abs/2606.02419",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2026-06-01",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1 提交",
-    "en": "arXiv preprint v1 submitted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": "2026-06-01T15:59:10Z",
-   "source_url": "https://arxiv.org/abs/2606.02419",
-   "verification": "verified",
-   "note": {
-    "zh": "共四版，v4 为 2026-08-20",
-    "en": "Four versions; v4 is dated 2026-08-20"
-   }
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "CC BY-NC 4.0 (Hugging Face model card metadata; checkpoints are not gated)",
+    "code_license": "LGPL-3.0-or-later (DeePMD-kit README; GitHub licence API spdx LGPL-3.0)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 LGPL-3.0；权重在 Hugging Face 不设门控，卡片许可 CC BY-NC 4.0，禁止商用",
+      "en": "Code is LGPL-3.0; checkpoints are ungated on Hugging Face under CC BY-NC 4.0, which bars commercial use"
+    }
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-06-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "DeePMD-kit v3.2.0b0 预发布首次引入 DPA4/SeZM",
-    "en": "DeePMD-kit v3.2.0b0 pre-release first introduces DPA4/SeZM"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2026-06-06T21:38:24Z",
-   "source_url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.0b0",
-   "verification": "verified",
-   "note": null
+  "first_release": {
+    "date": "2026-06-01",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1 提交",
+      "en": "arXiv preprint v1 submitted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": "2026-06-01T15:59:10Z",
+    "source_url": "https://arxiv.org/abs/2606.02419",
+    "verification": "verified",
+    "note": null
   },
-  "weights_release": {
-   "date": "2026-07-14",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Hugging Face 权重库 DPA4-Beta 首次上传文件",
-    "en": "First file upload to the Hugging Face weights repository DPA4-Beta"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": "2026-07-14T09:49:18Z",
-   "source_url": "https://huggingface.co/api/models/deepmodelingcommunity/DPA4-Beta/commits/main",
-   "verification": "verified",
-   "note": {
-    "zh": "OMol25 五个检查点发布于 2026-08-20",
-    "en": "The five OMol25 checkpoints were published on 2026-08-20"
-   }
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2026-06-01",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1 提交",
+        "en": "arXiv preprint v1 submitted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": "2026-06-01T15:59:10Z",
+      "source_url": "https://arxiv.org/abs/2606.02419",
+      "verification": "verified",
+      "note": {
+        "zh": "共四版，v4 为 2026-08-20",
+        "en": "Four versions; v4 is dated 2026-08-20"
+      }
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-06-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "DeePMD-kit v3.2.0b0 预发布首次引入 DPA4/SeZM",
+        "en": "DeePMD-kit v3.2.0b0 pre-release first introduces DPA4/SeZM"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2026-06-06T21:38:24Z",
+      "source_url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.0b0",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2026-07-14",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Hugging Face 权重库 DPA4-Beta 首次上传文件",
+        "en": "First file upload to the Hugging Face weights repository DPA4-Beta"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": "2026-07-14T09:49:18Z",
+      "source_url": "https://huggingface.co/api/models/deepmodelingcommunity/DPA4-Beta/commits/main",
+      "verification": "verified",
+      "note": {
+        "zh": "OMol25 五个检查点发布于 2026-08-20",
+        "en": "The five OMol25 checkpoints were published on 2026-08-20"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2026-08-19",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "DeePMD-kit v3.2.0 正式发布 DPA4 家族",
+        "en": "DeePMD-kit v3.2.0 formally releases the DPA4 family"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": "2026-08-19T14:57:11Z",
+      "source_url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.0",
+      "verification": "verified",
+      "note": null
+    }
   },
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2026-08-19",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "DeePMD-kit v3.2.0 正式发布 DPA4 家族",
-    "en": "DeePMD-kit v3.2.0 formally releases the DPA4 family"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": "2026-08-19T14:57:11Z",
-   "source_url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.0",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-12-09",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "DeePMD-kit v3.2.1 发布",
-   "en": "DeePMD-kit v3.2.1 released"
+  "latest_update": {
+    "date": "2026-12-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "DeePMD-kit v3.2.1 发布",
+      "en": "DeePMD-kit v3.2.1 released"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": "2026-12-09T16:23:04Z",
+    "source_url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.1",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "增加 DPA4.5 预设，并更新 DPA4 与 DPA4C 的原生自旋、短程斥力与推理性能",
+      "en": "Adds the DPA4.5 presets and updates native spin, short-range repulsion and inference speed for DPA4 and DPA4C"
+    }
   },
-  "event_kind": "new-version",
-  "timestamp_utc": "2026-12-09T16:23:04Z",
-  "source_url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.1",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "增加 DPA4.5 预设，并更新 DPA4 与 DPA4C 的原生自旋、短程斥力与推理性能",
-   "en": "Adds the DPA4.5 presets and updates native spin, short-range repulsion and inference speed for DPA4 and DPA4C"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "v3.2.1（2026-12-09）仍在更新 DPA4 家族",
-  "en": "v3.2.1 (2026-12-09) still updates the DPA4 family"
- },
- "what_it_does": {
-  "zh": "DeePMD-kit 中的等变原子间势：由原子位置与类型预测能量，力与维里取能量梯度。核心是边局部坐标系中的 SO(2) 卷积与 Wigner 双线性非线性，分 Nano 到 Pro 六个规模（0.48M 至 25.2M 参数），在 MPtrj、OMat24、OMol25 等公开 DFT 数据上训练。",
-  "en": "An equivariant interatomic potential in DeePMD-kit: it predicts energy from atomic positions and types, and takes forces and virials as energy gradients. Its core is an SO(2) convolution in an edge-local frame with a Wigner bilinear nonlinearity, in six sizes from Nano to Pro (0.48M to 25.2M parameters), trained on public DFT data such as MPtrj, OMat24 and OMol25."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "论文用 MPtrj、OMat24、OMol25（OMol-0 划分）与 SPICE-MACE-OFF 等公开 DFT 数据",
-    "en": "The paper trains on public DFT data: MPtrj, OMat24, OMol25 (OMol-0 split) and SPICE-MACE-OFF"
-   },
-   "source_url": "https://arxiv.org/html/2606.02419v4"
+  "status": "active",
+  "status_note": {
+    "zh": "v3.2.1（2026-12-09）仍在更新 DPA4 家族",
+    "en": "v3.2.1 (2026-12-09) still updates the DPA4 family"
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文所列训练集均为公开数据集，未提及私有数据",
-    "en": "All training sets listed in the paper are public; no private data is mentioned"
-   },
-   "source_url": "https://arxiv.org/html/2606.02419v4"
+  "what_it_does": {
+    "zh": "DeePMD-kit 中的等变原子间势：由原子位置与类型预测能量，力与维里取能量梯度。核心是边局部坐标系中的 SO(2) 卷积与 Wigner 双线性非线性，分 Nano 到 Pro 六个规模（0.48M 至 25.2M 参数），在 MPtrj、OMat24、OMol25 等公开 DFT 数据上训练。",
+    "en": "An equivariant interatomic potential in DeePMD-kit: it predicts energy from atomic positions and types, and takes forces and virials as energy gradients. Its core is an SO(2) convolution in an edge-local frame with a Wigner bilinear nonlinearity, in six sizes from Nano to Pro (0.48M to 25.2M parameters), trained on public DFT data such as MPtrj, OMat24 and OMol25."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "标签是 DFT 计算，不是实验测量",
-    "en": "Labels are DFT calculations, not measurements"
-   },
-   "source_url": "https://arxiv.org/html/2606.02419v4"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "论文用 MPtrj、OMat24、OMol25（OMol-0 划分）与 SPICE-MACE-OFF 等公开 DFT 数据",
+        "en": "The paper trains on public DFT data: MPtrj, OMat24, OMol25 (OMol-0 split) and SPICE-MACE-OFF"
+      },
+      "source_url": "https://arxiv.org/html/2606.02419v4"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文所列训练集均为公开数据集，未提及私有数据",
+        "en": "All training sets listed in the paper are public; no private data is mentioned"
+      },
+      "source_url": "https://arxiv.org/html/2606.02419v4"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "标签是 DFT 计算，不是实验测量",
+        "en": "Labels are DFT calculations, not measurements"
+      },
+      "source_url": "https://arxiv.org/html/2606.02419v4"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2606.02419v4"
+    }
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2606.02419v4"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-54-omol25",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "OMol25 validation. (1) fairchem official OMol benchmark (54a): force MAE on 2,720,091 unique wB97M-V validation structures plus MD speed, DPA4-Nano/Mini/Neo/Air/Plus checkpoints v20260820, values only in a plot. (2) Developer paper Table 3, OMol-0 out-of-distribution composition validation split, MAE energy kcal/mol / force kcal/mol/A: DPA4-Nano 8.02 / 0.776; Mini 4.97 / 0.502; Neo 2.91 / 0.332; Air 1.45 / 0.189; Plus 1.20 / 0.146; Pro 0.92 / 0.117",
-   "source_url": "https://github.com/facebookresearch/fairchem/tree/main/packages/fairchem-core/scripts/benchmarks/omol;https://arxiv.org/html/2606.02419v4",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "两处口径不同：官方基准用 2,720,091 条验证结构，论文表 3 用 OMol-0 外推组成验证集（模型卡写 2,762,021 帧），数值不可直接并列；Pro 不在官方基准与 OMol25 权重库中",
-    "en": "The two use different sets: the official benchmark uses 2,720,091 validation structures and paper Table 3 the OMol-0 out-of-distribution composition split (model card: 2,762,021 frames), so values are not directly comparable; Pro is in neither the official benchmark nor the OMol25 weights repository"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "Matbench Discovery（MPtrj 合规设置）",
-    "en": "Matbench Discovery (compliant MPtrj setting)"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "DPA4-Pro 综合性能分 0.842、F1 0.865、κSRME 0.227、RMSD 0.068 Å（论文表 1）",
-    "en": "DPA4-Pro combined score 0.842, F1 0.865, kappa-SRME 0.227, RMSD 0.068 A (paper Table 1)"
-   },
-   "source_type": "self"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-54-omol25",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "OMol25 validation. (1) fairchem official OMol benchmark (54a): force MAE on 2,720,091 unique wB97M-V validation structures plus MD speed, DPA4-Nano/Mini/Neo/Air/Plus checkpoints v20260820, values only in a plot. (2) Developer paper Table 3, OMol-0 out-of-distribution composition validation split, MAE energy kcal/mol / force kcal/mol/A: DPA4-Nano 8.02 / 0.776; Mini 4.97 / 0.502; Neo 2.91 / 0.332; Air 1.45 / 0.189; Plus 1.20 / 0.146; Pro 0.92 / 0.117",
+      "source_url": "https://github.com/facebookresearch/fairchem/tree/main/packages/fairchem-core/scripts/benchmarks/omol;https://arxiv.org/html/2606.02419v4",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "两处口径不同：官方基准用 2,720,091 条验证结构，论文表 3 用 OMol-0 外推组成验证集（模型卡写 2,762,021 帧），数值不可直接并列；Pro 不在官方基准与 OMol25 权重库中",
+        "en": "The two use different sets: the official benchmark uses 2,720,091 validation structures and paper Table 3 the OMol-0 out-of-distribution composition split (model card: 2,762,021 frames), so values are not directly comparable; Pro is in neither the official benchmark nor the OMol25 weights repository"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "Matbench Discovery（MPtrj 合规设置）",
+        "en": "Matbench Discovery (compliant MPtrj setting)"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "DPA4-Pro 综合性能分 0.842、F1 0.865、κSRME 0.227、RMSD 0.068 Å（论文表 1）",
+        "en": "DPA4-Pro combined score 0.842, F1 0.865, kappa-SRME 0.227, RMSD 0.068 A (paper Table 1)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "OMat24 与 SPICE-MACE-OFF 评测",
+        "en": "OMat24 and SPICE-MACE-OFF evaluations"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "论文另在 OMat24 验证集与 SPICE-MACE-OFF 上与已发表基线比较；本记录未转引数值",
+        "en": "The paper also compares with published baselines on the OMat24 validation set and SPICE-MACE-OFF; no values are quoted here"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：DPA4-Pro 在 Matbench Discovery 合规（仅用 MPtrj 训练）模型中各排名指标领先，各规模均落在精度-吞吐的帕累托前沿。",
+    "en": "Developers report: DPA4-Pro leads every ranked Matbench Discovery metric among compliant (MPtrj-only) models, and every variant lies on the accuracy-throughput Pareto frontier."
   },
-  {
-   "label": {
-    "zh": "OMat24 与 SPICE-MACE-OFF 评测",
-    "en": "OMat24 and SPICE-MACE-OFF evaluations"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "论文另在 OMat24 验证集与 SPICE-MACE-OFF 上与已发表基线比较；本记录未转引数值",
-    "en": "The paper also compares with published baselines on the OMat24 validation set and SPICE-MACE-OFF; no values are quoted here"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：DPA4-Pro 在 Matbench Discovery 合规（仅用 MPtrj 训练）模型中各排名指标领先，各规模均落在精度-吞吐的帕累托前沿。",
-  "en": "Developers report: DPA4-Pro leads every ranked Matbench Discovery metric among compliant (MPtrj-only) models, and every variant lies on the accuracy-throughput Pareto frontier."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "Meta FAIR Chemistry 的 fairchem 官方 OMol 基准把五个 DPA4 规模与其他模型放进同一张力误差-速度图；数值只在图中",
-  "en": "Meta FAIR Chemistry's official fairchem OMol benchmark plots five DPA4 sizes against other models on force error versus speed; values appear only in the plot"
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "DeePMD-kit 是 DeepModeling 开源社区的项目；论文作者来自北京科学智能研究院、深势科技、北京大学、清华大学与北京应用物理与计算数学研究所。",
-   "en": "DeePMD-kit is a project of the DeepModeling open-source community; the paper authors are at the AI for Science Institute Beijing, DP Technology, Peking University, Tsinghua University and the Institute of Applied Physics and Computational Mathematics."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "Meta FAIR Chemistry 的 fairchem 官方 OMol 基准把五个 DPA4 规模与其他模型放进同一张力误差-速度图；数值只在图中",
+    "en": "Meta FAIR Chemistry's official fairchem OMol benchmark plots five DPA4 sizes against other models on force error versus speed; values appear only in the plot"
   },
-  "funding": {
-   "zh": "论文致谢国家重大科技专项（先进材料）、国家自然科学基金与国家重点研发计划；作者单位深势科技 2018 年成立于北京，2025-12-24 媒体报道其 C 轮约 8 亿元。",
-   "en": "The paper thanks a national major science-and-technology programme (advanced materials), the National Natural Science Foundation of China and a national key R&D programme; author affiliate DP Technology, founded in Beijing in 2018, was reported on 2025-12-24 to raise about 800 million yuan in a Series C."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "DeePMD-kit 是 DeepModeling 开源社区的项目；论文作者来自北京科学智能研究院、深势科技、北京大学、清华大学与北京应用物理与计算数学研究所。",
+      "en": "DeePMD-kit is a project of the DeepModeling open-source community; the paper authors are at the AI for Science Institute Beijing, DP Technology, Peking University, Tsinghua University and the Institute of Applied Physics and Computational Mathematics."
+    },
+    "funding": {
+      "zh": "论文致谢国家重大科技专项（先进材料）、国家自然科学基金与国家重点研发计划；作者单位深势科技 2018 年成立于北京，2025-12-24 媒体报道其 C 轮约 8 亿元。",
+      "en": "The paper thanks a national major science-and-technology programme (advanced materials), the National Natural Science Foundation of China and a national key R&D programme; author affiliate DP Technology, founded in Beijing in 2018, was reported on 2025-12-24 to raise about 800 million yuan in a Series C."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "同仓库还有 DPA4C（紧凑可压缩型，另有论文）与 DPA-ADAPT；预训练检查点在 Hugging Face 的 DeepModeling 组织下发布。",
+      "en": "The repository also holds DPA4C (a compact, compressible variant with its own paper) and DPA-ADAPT; pretrained checkpoints are published under the DeepModeling organisation on Hugging Face."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-uma-esen",
+      "model-mace"
+    ]
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "同仓库还有 DPA4C（紧凑可压缩型，另有论文）与 DPA-ADAPT；预训练检查点在 Hugging Face 的 DeepModeling 组织下发布。",
-   "en": "The repository also holds DPA4C (a compact, compressible variant with its own paper) and DPA-ADAPT; pretrained checkpoints are published under the DeepModeling organisation on Hugging Face."
+  "reading_notes": [
+    {
+      "zh": "论文表 3 报的是 OMol25 的 OMol-0 外推组成验证集，不是榜单 Test 集，也与官方基准的 2,720,091 条验证结构口径不同。",
+      "en": "Paper Table 3 uses the OMol-0 out-of-distribution composition validation split, not the board Test set, and differs from the official benchmark's 2,720,091 validation structures."
+    },
+    {
+      "zh": "DPA4-Pro 的成绩见论文与模型卡表格，但 OMol25 权重库只提供 Nano 到 Plus 五个检查点，没有 Pro。",
+      "en": "DPA4-Pro results appear in the paper and the model-card table, but the OMol25 weights repository offers only the five checkpoints from Nano to Plus, not Pro."
+    },
+    {
+      "zh": "DPA4C 与 DPA4.5 属同一家族但另有论文或预设，成绩不能互相代替。",
+      "en": "DPA4C and DPA4.5 share the family but have their own paper or presets; their results do not substitute for DPA4."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "权重许可 CC BY-NC 4.0，禁止商用；代码 LGPL-3.0 另行适用。",
+      "en": "Weights are CC BY-NC 4.0, which bars commercial use; the LGPL-3.0 code licence applies separately."
+    },
+    {
+      "zh": "DPA4-Air 的论文数值（1.45 / 0.189）与模型卡（1.47 / 0.190）略有出入，原因未核。",
+      "en": "DPA4-Air differs slightly between the paper (1.45 / 0.189) and the model card (1.47 / 0.190); reason unchecked."
+    },
+    {
+      "zh": "官方基准的力误差只在图中，未取单一数值；其目录已迁到 packages/fairchem-core/scripts/benchmarks/omol，旧链接 404。",
+      "en": "The official benchmark shows force error only in a plot, so no single value is taken; its directory moved to packages/fairchem-core/scripts/benchmarks/omol and the old link returns 404."
+    },
+    {
+      "zh": "Hugging Face 的 DeepModeling 组织未经平台认证，但 DeePMD-kit 主页链接到它。",
+      "en": "The DeepModeling organisation on Hugging Face is not platform-verified, but the DeePMD-kit README links to it."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2606.02419",
+      "title": {
+        "zh": "DPA4 论文（arXiv）",
+        "en": "DPA4 paper (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2606.02419v4",
+      "title": {
+        "zh": "DPA4 论文 v4 全文（HTML）",
+        "en": "DPA4 paper v4 full text (HTML)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/deepmodeling/deepmd-kit",
+      "title": {
+        "zh": "DeePMD-kit 官方仓库",
+        "en": "DeePMD-kit official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/deepmodeling/deepmd-kit/releases",
+      "title": {
+        "zh": "DeePMD-kit 发布页（v3.2.0b0、v3.2.0、v3.2.1）",
+        "en": "DeePMD-kit releases (v3.2.0b0, v3.2.0, v3.2.1)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://docs.deepmodeling.com/projects/deepmd/en/latest/model/dpa4.html",
+      "title": {
+        "zh": "DeePMD-kit DPA4 文档",
+        "en": "DeePMD-kit DPA4 documentation"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/deepmodelingcommunity/DPA4-OMol",
+      "title": {
+        "zh": "OMol25 检查点（Hugging Face）",
+        "en": "OMol25 checkpoints (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/deepmodelingcommunity/DPA4-OMat24",
+      "title": {
+        "zh": "OMat24 检查点（Hugging Face）",
+        "en": "OMat24 checkpoints (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/fairchem/tree/main/packages/fairchem-core/scripts/benchmarks/omol",
+      "title": {
+        "zh": "fairchem 官方 OMol 基准目录",
+        "en": "fairchem official OMol benchmark directory"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://siliconangle.com/2025/12/24/dp-technology-raises-114m-accelerate-chinas-ai-science-industry/",
+      "title": {
+        "zh": "深势科技 C 轮融资报道（二手）",
+        "en": "DP Technology Series C report (second-hand)"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "reading_notes.1",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "开发方的领先说法限于合规（仅 MPtrj 训练）模型；Pro 的成绩在模型卡表格里也有，只是没有权重",
+        "en": "The developers' lead claim is limited to compliant (MPtrj-only) models; Pro results also appear in the model-card table, only the weights are absent"
+      },
+      "source_url": "https://arxiv.org/abs/2606.02419",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "org.names (taken from the arXiv v4 author header; the DeepModeling community's own organisational status not stated by any page read)",
+    "family.members[DPA4.5].first_release (release-note date only)",
+    "benchmarks_reported[0] fairchem values (plot only, none quoted)",
+    "background.funding (company round from press, second-hand)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/dpa4/"
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-uma-esen",
-   "model-mace"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "论文表 3 报的是 OMol25 的 OMol-0 外推组成验证集，不是榜单 Test 集，也与官方基准的 2,720,091 条验证结构口径不同。",
-   "en": "Paper Table 3 uses the OMol-0 out-of-distribution composition validation split, not the board Test set, and differs from the official benchmark's 2,720,091 validation structures."
+  "names_full_null_reason": {
+    "zh": "DPA4 是 DeePMD-kit 的模型家族名，架构名为 SeZM；论文题名见来源",
+    "en": "DPA4 is the model-family name in DeePMD-kit and its architecture is called SeZM; the paper title is under sources"
   },
-  {
-   "zh": "DPA4-Pro 的成绩见论文与模型卡表格，但 OMol25 权重库只提供 Nano 到 Plus 五个检查点，没有 Pro。",
-   "en": "DPA4-Pro results appear in the paper and the model-card table, but the OMol25 weights repository offers only the five checkpoints from Nano to Plus, not Pro."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "DPA4C 与 DPA4.5 属同一家族但另有论文或预设，成绩不能互相代替。",
-   "en": "DPA4C and DPA4.5 share the family but have their own paper or presets; their results do not substitute for DPA4."
-  }
- ],
- "caveats": [
-  {
-   "zh": "权重许可 CC BY-NC 4.0，禁止商用；代码 LGPL-3.0 另行适用。",
-   "en": "Weights are CC BY-NC 4.0, which bars commercial use; the LGPL-3.0 code licence applies separately."
-  },
-  {
-   "zh": "DPA4-Air 的论文数值（1.45 / 0.189）与模型卡（1.47 / 0.190）略有出入，原因未核。",
-   "en": "DPA4-Air differs slightly between the paper (1.45 / 0.189) and the model card (1.47 / 0.190); reason unchecked."
-  },
-  {
-   "zh": "官方基准的力误差只在图中，未取单一数值；其目录已迁到 packages/fairchem-core/scripts/benchmarks/omol，旧链接 404。",
-   "en": "The official benchmark shows force error only in a plot, so no single value is taken; its directory moved to packages/fairchem-core/scripts/benchmarks/omol and the old link returns 404."
-  },
-  {
-   "zh": "Hugging Face 的 DeepModeling 组织未经平台认证，但 DeePMD-kit 主页链接到它。",
-   "en": "The DeepModeling organisation on Hugging Face is not platform-verified, but the DeePMD-kit README links to it."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2606.02419",
-   "title": {
-    "zh": "DPA4 论文（arXiv）",
-    "en": "DPA4 paper (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2606.02419v4",
-   "title": {
-    "zh": "DPA4 论文 v4 全文（HTML）",
-    "en": "DPA4 paper v4 full text (HTML)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/deepmodeling/deepmd-kit",
-   "title": {
-    "zh": "DeePMD-kit 官方仓库",
-    "en": "DeePMD-kit official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/deepmodeling/deepmd-kit/releases",
-   "title": {
-    "zh": "DeePMD-kit 发布页（v3.2.0b0、v3.2.0、v3.2.1）",
-    "en": "DeePMD-kit releases (v3.2.0b0, v3.2.0, v3.2.1)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://docs.deepmodeling.com/projects/deepmd/en/latest/model/dpa4.html",
-   "title": {
-    "zh": "DeePMD-kit DPA4 文档",
-    "en": "DeePMD-kit DPA4 documentation"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/deepmodelingcommunity/DPA4-OMol",
-   "title": {
-    "zh": "OMol25 检查点（Hugging Face）",
-    "en": "OMol25 checkpoints (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/deepmodelingcommunity/DPA4-OMat24",
-   "title": {
-    "zh": "OMat24 检查点（Hugging Face）",
-    "en": "OMat24 checkpoints (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://github.com/facebookresearch/fairchem/tree/main/packages/fairchem-core/scripts/benchmarks/omol",
-   "title": {
-    "zh": "fairchem 官方 OMol 基准目录",
-    "en": "fairchem official OMol benchmark directory"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://siliconangle.com/2025/12/24/dp-technology-raises-114m-accelerate-chinas-ai-science-industry/",
-   "title": {
-    "zh": "深势科技 C 轮融资报道（二手）",
-    "en": "DP Technology Series C report (second-hand)"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "reading_notes.1",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "开发方的领先说法限于合规（仅 MPtrj 训练）模型；Pro 的成绩在模型卡表格里也有，只是没有权重",
-    "en": "The developers' lead claim is limited to compliant (MPtrj-only) models; Pro results also appear in the model-card table, only the weights are absent"
-   },
-   "source_url": "https://arxiv.org/abs/2606.02419",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "org.names (taken from the arXiv v4 author header; the DeepModeling community's own organisational status not stated by any page read)",
-  "family.members[DPA4.5].first_release (release-note date only)",
-  "benchmarks_reported[0] fairchem values (plot only, none quoted)",
-  "background.funding (company round from press, second-hand)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-dpa4/",
-  "en": "/bio/benchmark/models/dpa4/"
- },
- "names_full_null_reason": {
-  "zh": "DPA4 是 DeePMD-kit 的模型家族名，架构名为 SeZM；论文题名见来源",
-  "en": "DPA4 is the model-family name in DeePMD-kit and its architecture is called SeZM; the paper title is under sources"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

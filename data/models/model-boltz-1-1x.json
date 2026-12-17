@@ -1,515 +1,511 @@
 {
- "id": "model-boltz-1-1x",
- "kind": "model",
- "short_slug": "boltz-1-1x",
- "names": {
-  "display": {
-   "zh": "Boltz-1 / Boltz-1x",
-   "en": "Boltz-1 / Boltz-1x"
+  "id": "model-boltz-1-1x",
+  "kind": "model",
+  "short_slug": "boltz-1-1x",
+  "names": {
+    "display": {
+      "zh": "Boltz-1 / Boltz-1x",
+      "en": "Boltz-1 / Boltz-1x"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "两个成员都只用短名，无展开全名",
+      "en": "Both members use short names only; no expanded name"
+    },
+    "aliases": [
+      "Boltz-1",
+      "Boltz-1x",
+      "Boltz-1/1x"
+    ],
+    "ambiguous_aliases": [
+      "Boltz"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "两个成员都只用短名，无展开全名",
-   "en": "Both members use short names only; no expanded name"
-  },
-  "aliases": [
-   "Boltz-1",
-   "Boltz-1x",
-   "Boltz-1/1x"
-  ],
-  "ambiguous_aliases": [
-   "Boltz"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "Boltz-1",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2024-11-17",
-     "precision": "day",
-     "event_kind": "code-release",
-     "basis": {
-      "zh": "GitHub release v0.1.0",
-      "en": "GitHub release v0.1.0"
-     },
-     "timestamp_utc": null,
-     "source_url": "https://github.com/jwohlwend/boltz/releases",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "Boltz-1",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2024-11-17",
+          "precision": "day",
+          "event_kind": "code-release",
+          "basis": {
+            "zh": "GitHub release v0.1.0",
+            "en": "GitHub release v0.1.0"
+          },
+          "timestamp_utc": null,
+          "source_url": "https://github.com/jwohlwend/boltz/releases",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "Boltz-1x",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-04-26",
+          "precision": "day",
+          "event_kind": "new-version",
+          "basis": {
+            "zh": "GitHub release v1.0.0，加入推理期物理引导",
+            "en": "GitHub release v1.0.0, adding inference-time physical steering"
+          },
+          "timestamp_utc": null,
+          "source_url": "https://github.com/jwohlwend/boltz/releases",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "本记录只含 Boltz-1 与 Boltz-1x；[[m:model-boltz-2|Boltz-2]] 与 [[m:model-boltzgen|BoltzGen]] 各有独立记录，不并入。",
+      "en": "This record covers Boltz-1 and Boltz-1x only; [[m:model-boltz-2|Boltz-2]] and [[m:model-boltzgen|BoltzGen]] have their own records and are not merged in."
     }
-   },
-   {
-    "name": "Boltz-1x",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-04-26",
-     "precision": "day",
-     "event_kind": "new-version",
-     "basis": {
-      "zh": "GitHub release v1.0.0，加入推理期物理引导",
-      "en": "GitHub release v1.0.0, adding inference-time physical steering"
-     },
-     "timestamp_utc": null,
-     "source_url": "https://github.com/jwohlwend/boltz/releases",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "structure",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "首个接近 AF3 水平的全开源共折叠模型，1x 加物理有效性引导",
+    "en": "First fully open co-folding model approaching AF3, with 1x adding physical-validity steering"
+  },
+  "org": {
+    "names": [
+      "MIT (CSAIL / Jameel Clinic)",
+      "Boltz PBC"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "起于 MIT 课题组，现由 Boltz PBC 维护",
+    "en": "Started in an MIT group, now maintained by Boltz PBC"
+  },
+  "country": [
+    "US"
+  ],
+  "model_class": {
+    "zh": "共折叠（蛋白 / 核酸 / 小分子）",
+    "en": "Co-folding (protein / nucleic acid / small molecule)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与权重同为 MIT 许可，明确可商用；技术报告称数据集与评测集一并按 MIT 发布",
+      "en": "Code and weights are both MIT-licensed with commercial use allowed; the technical report says the dataset and evaluation sets are released under MIT too"
     }
-   }
+  },
+  "first_release": {
+    "date": "2024-11-17",
+    "precision": "day",
+    "event_kind": "code-release",
+    "basis": {
+      "zh": "Boltz-1 首个 GitHub release v0.1.0；预印本 2024-11-20",
+      "en": "Boltz-1's first GitHub release v0.1.0; preprint 2024-11-20"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/jwohlwend/boltz/releases",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-11-20",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2024.11.19.624167",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2024-11-17",
+      "precision": "day",
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "GitHub release v0.1.0",
+        "en": "GitHub release v0.1.0"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/jwohlwend/boltz/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2024-11-17",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "权重随首个 release 以 MIT 许可公开",
+        "en": "Weights published with the first release under MIT"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/jwohlwend/boltz",
+      "verification": "partial",
+      "note": {
+        "zh": "以仓库说明为据，未另有发布页",
+        "en": "Based on the repository README; no separate release page"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2025-06-06",
+    "precision": "day",
+    "event_kind": "successor-model",
+    "basis": {
+      "zh": "同一条产品线的后继模型发布",
+      "en": "Successor in the same product line released"
+    },
+    "description": {
+      "zh": "[[m:model-boltz-2|Boltz-2]] 作为同线后继发布（加亲和力预测）；Boltz-1x 的物理引导为 2025-04-26 的 v1.0.0",
+      "en": "[[m:model-boltz-2|Boltz-2]] shipped as the same-line successor (adding affinity prediction); Boltz-1x's steering was v1.0.0 on 2025-04-26"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/jwohlwend/boltz/releases",
+    "verification": "verified",
+    "note": null
+  },
+  "status": "superseded",
+  "status_note": {
+    "zh": "后继模型接棒，仍常作开源对照",
+    "en": "Superseded by its successor but still a common open control"
+  },
+  "what_it_does": {
+    "zh": "在公开评测上第一个逼近 [[m:model-alphafold3|AlphaFold 3]] 的全开源共折叠模型，覆盖蛋白、核酸与小分子复合物；1x 在推理时加 steering 势能，减少立体化学与空间冲突。它常作为 [[m:model-chai-1|Chai-1]]、[[m:model-protenix|Protenix]] 等论文里的开源对照。",
+    "en": "The first fully open co-folding model to approach [[m:model-alphafold3|AlphaFold 3]] on public evaluations, covering protein, nucleic-acid and small-molecule complexes; 1x adds steering potentials at inference to cut stereochemical and steric clashes. It is a standard open control in papers such as [[m:model-chai-1|Chai-1]] and [[m:model-protenix|Protenix]]."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PDB 加蒸馏；未列逐库规模，数据集按 MIT 发布",
+        "en": "PDB plus distillation; no per-database sizes, dataset released under MIT"
+      },
+      "source_url": "https://github.com/jwohlwend/boltz"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "两个成员都未报告湿实验",
+        "en": "Neither member reports wet-lab work"
+      },
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-05-posebusters",
+      "relation_type": "cited-as-comparison-only",
+      "source_type": "third",
+      "counted": false,
+      "eval_set": "PoseBusters V2, best@5",
+      "source_url": "https://arxiv.org/abs/2510.24670",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "数字出自第三方论文复跑，开发方未在此自报",
+        "en": "The figures come from a third-party re-run; the developers do not self-report here"
+      }
+    },
+    {
+      "benchmark_id": "bench-30-plinder",
+      "relation_type": "cited-as-comparison-only",
+      "source_type": "third",
+      "counted": false,
+      "eval_set": "Runs N' Poses, best@5",
+      "source_url": null,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "依据只是本站自己的页面（未核实）：转引第三方论文的数字",
+        "en": "The basis is the site's own page (unverified): figures quoted from a third-party paper"
+      }
+    },
+    {
+      "benchmark_id": "bench-31-foldbench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "maintainer leaderboard",
+      "source_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "维护方榜单收录 Boltz-1",
+        "en": "The maintainer leaderboard lists Boltz-1"
+      }
+    },
+    {
+      "benchmark_id": "bench-33-posex",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "benchmark authors' own sets",
+      "source_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由 benchmark 作者在自己的集合上评测",
+        "en": "Evaluated by the benchmark's authors on their own sets"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "本记录只含 Boltz-1 与 Boltz-1x；[[m:model-boltz-2|Boltz-2]] 与 [[m:model-boltzgen|BoltzGen]] 各有独立记录，不并入。",
-   "en": "This record covers Boltz-1 and Boltz-1x only; [[m:model-boltz-2|Boltz-2]] and [[m:model-boltzgen|BoltzGen]] have their own records and are not merged in."
-  }
- },
- "family_null_reason": null,
- "domain": "structure",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "首个接近 AF3 水平的全开源共折叠模型，1x 加物理有效性引导",
-  "en": "First fully open co-folding model approaching AF3, with 1x adding physical-validity steering"
- },
- "org": {
-  "names": [
-   "MIT (CSAIL / Jameel Clinic)",
-   "Boltz PBC"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "第三方评测合集收录",
+        "en": "Inclusion in third-party evaluation suites"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "两套第三方评测工作（2026 年期刊与会议论文）都把它纳入多方法对比，转述为二手",
+        "en": "Two third-party evaluation efforts (a 2026 journal paper and a conference paper) include it in multi-method comparisons, relayed second-hand"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "技术报告的定性表述",
+        "en": "Qualitative statements in the technical report"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "摘要与仓库说明只给「达到同代闭源水平」一类定性表述，没有评测数值",
+        "en": "The abstract and README give only qualitative statements of parity with contemporary closed models, with no evaluation values"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "第三方复现的定性结论",
+        "en": "Qualitative finding from a third-party reproduction"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "一项复现报告称它对多数正构配体可用，未给汇总指标",
+        "en": "A reproduction report says it works for most orthosteric ligands, without summary metrics"
+      },
+      "source_type": "third"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "起于 MIT 课题组，现由 Boltz PBC 维护",
-  "en": "Started in an MIT group, now maintained by Boltz PBC"
- },
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "共折叠（蛋白 / 核酸 / 小分子）",
-  "en": "Co-folding (protein / nucleic acid / small molecule)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与权重同为 MIT 许可，明确可商用；技术报告称数据集与评测集一并按 MIT 发布",
-   "en": "Code and weights are both MIT-licensed with commercial use allowed; the technical report says the dataset and evaluation sets are released under MIT too"
-  }
- },
- "first_release": {
-  "date": "2024-11-17",
-  "precision": "day",
-  "event_kind": "code-release",
-  "basis": {
-   "zh": "Boltz-1 首个 GitHub release v0.1.0；预印本 2024-11-20",
-   "en": "Boltz-1's first GitHub release v0.1.0; preprint 2024-11-20"
+  "claimed_advantage": {
+    "zh": "开发方称：首个在公开评测上达到同代闭源共折叠水平的全开源模型，代码、权重与数据集都按可商用许可发布。",
+    "en": "Developers report: the first fully open model to match contemporary closed co-folding quality on public evaluations, with code, weights and dataset under a commercially usable licence."
   },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/jwohlwend/boltz/releases",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-11-20",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2024.11.19.624167",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "它页面上的全部数值都来自第三方论文复跑，另有维护方榜单收录；开发方自己未报分，可复现性是最硬的证据。",
+    "en": "Every figure on its page comes from third-party re-runs, plus inclusion in a maintainer leaderboard; the developers report no scores themselves, so reproducibility is the firmest evidence."
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2024-11-17",
-   "precision": "day",
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "GitHub release v0.1.0",
-    "en": "GitHub release v0.1.0"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/jwohlwend/boltz/releases",
-   "verification": "verified",
-   "note": null
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "Boltz-1 出自 MIT CSAIL 与 Abdul Latif Jameel Clinic 的课题组（与 [[m:model-diffdock|DiffDock]] 同组），现由该组成员创办的公益公司 Boltz PBC 维护。Boltz PBC 2026-01-08 公开亮相；总部说法不一，Bessemer 称伦敦，与 Pfizer 联合稿落款马萨诸塞州剑桥。",
+      "en": "Boltz-1 came from an MIT CSAIL and Abdul Latif Jameel Clinic group (the [[m:model-diffdock|DiffDock]] group) and is now maintained by Boltz PBC, a public benefit corporation founded by members of that group. Boltz PBC launched publicly on 2026-01-08; its headquarters is reported inconsistently, as London by Bessemer and with a Cambridge, Massachusetts dateline on the joint Pfizer release."
+    },
+    "funding": {
+      "zh": "Boltz PBC 由风投支持：2026-01-08 宣布 2,800 万美元种子轮（Zetta Venture Partners、Amplify Partners、Andreessen Horowitz 等）；2026-11-18 宣布 1.1 亿美元 A 轮，Bessemer Venture Partners 领投，老股东跟投；估值未披露。",
+      "en": "Boltz PBC is venture-backed: a $28M seed round announced on 2026-01-08 (Zetta Venture Partners, Amplify Partners, Andreessen Horowitz and others) and a $110M Series A on 2026-11-18 led by Bessemer Venture Partners with existing investors following on; valuation undisclosed."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "开源模型加专有模型与 Boltz Lab 平台两条线；2026-01-08 与 Pfizer 战略合作，用其历史数据精炼专属模型，化合物归 Pfizer，条款未披露；2026-06 发布专有模型 BoltzMol-1 与 BoltzProt-1。A 轮稿称与全球前 20 大药企中 6 家合作，点名 Pfizer、GSK、Takeda、BMS。",
+      "en": "Two lines: open models, plus proprietary models and the Boltz Lab platform. A 2026-01-08 strategic collaboration with Pfizer refines custom models on Pfizer's historical data, with compounds owned by Pfizer and terms undisclosed; proprietary BoltzMol-1 and BoltzProt-1 followed in 2026-06. The Series A release cites work with six of the 20 largest pharma companies, naming Pfizer, GSK, Takeda and BMS."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-boltz-2",
+      "model-boltzgen",
+      "model-alphafold3",
+      "model-chai-1",
+      "model-protenix",
+      "model-openfold3"
+    ]
   },
-  "weights_release": {
-   "date": "2024-11-17",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "权重随首个 release 以 MIT 许可公开",
-    "en": "Weights published with the first release under MIT"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/jwohlwend/boltz",
-   "verification": "partial",
-   "note": {
-    "zh": "以仓库说明为据，未另有发布页",
-    "en": "Based on the repository README; no separate release page"
-   }
+  "reading_notes": [
+    {
+      "zh": "两个成员的差距主要来自物理有效性引导，说明有效性判据对结果影响很大，比较时必须注明用的是哪个成员。",
+      "en": "The gap between the two members comes mainly from physical-validity steering, so the validity criterion matters a lot and comparisons must name which member is meant."
+    },
+    {
+      "zh": "所有具体数字都是第三方复跑，口径各异，不能当作严格排名。",
+      "en": "All concrete figures are third-party re-runs under differing protocols and cannot be read as a strict ranking."
+    },
+    {
+      "zh": "它的价值更在可复现与可微调，而不是榜单位次。",
+      "en": "Its value lies in reproducibility and fine-tunability rather than leaderboard position."
+    },
+    {
+      "zh": "后继模型的发布是同线事件，不等于这两个成员本身有更新。",
+      "en": "The successor's release is a same-line event and does not mean these two members were themselves updated."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "家族边界：只含 Boltz-1 与 Boltz-1x，后继与设计模型各自独立。",
+      "en": "Family boundary: Boltz-1 and Boltz-1x only; the successor and the design model stand alone."
+    },
+    {
+      "zh": "开发方未自报 benchmark 数值，页面数字全为第三方。",
+      "en": "The developers self-report no benchmark values; all figures are third-party."
+    },
+    {
+      "zh": "一条配对的依据只是本站自己的页面，显示为未核实。",
+      "en": "One pairing rests only on the site's own page and displays as unverified."
+    },
+    {
+      "zh": "权重发布日以仓库说明为据，未另有发布页（部分核实）。",
+      "en": "The weights-release date rests on the README with no separate release page (partially verified)."
+    },
+    {
+      "zh": "2026-06-16 的两个专有模型只有二手报道，不纳入本记录的事实。",
+      "en": "The two proprietary models of 2026-06-16 have secondary coverage only and are not adopted as facts here."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/jwohlwend/boltz",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2024.11.19.624167",
+      "title": {
+        "zh": "Boltz-1 预印本",
+        "en": "Boltz-1 preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/jwohlwend/boltz/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.24670",
+      "title": {
+        "zh": "第三方复跑论文",
+        "en": "Third-party re-run paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2505.01700v3",
+      "title": {
+        "zh": "benchmark 作者的重跑论文",
+        "en": "Re-run paper by the benchmark's authors"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://www.pulse.bot/biotech/news/boltz-pbc-launches-with-28m-to-democratize-ai-platforms-for-drug-discovery-aecd43c8-8e27-4e04-b86a-4d32e199f425",
+      "title": {
+        "zh": "维护方公益公司成立报道（二手）",
+        "en": "Coverage of the maintaining public benefit corporation's launch (second-hand)"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "family",
+      "was": {
+        "zh": "两个成员合写为同一次 2024-11 发布",
+        "en": "The two members were written up as a single 2024-11 release"
+      },
+      "now": {
+        "zh": "家族边界写明：Boltz-1 为 2024-11-17，Boltz-1x 的物理引导版本为 2025-04-26",
+        "en": "The family boundary is stated: Boltz-1 on 2024-11-17 and the steering version Boltz-1x on 2025-04-26"
+      },
+      "source_url": "https://github.com/jwohlwend/boltz/releases",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": {
+        "zh": "首发按预印本日期",
+        "en": "First release taken from the preprint date"
+      },
+      "now": {
+        "zh": "改为更早的首个代码发布日，预印本作为另一个里程碑",
+        "en": "Changed to the earlier first code release, with the preprint kept as a separate milestone"
+      },
+      "source_url": "https://github.com/jwohlwend/boltz/releases",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "benchmarks_reported",
+      "was": {
+        "zh": "第三方复跑的数字按开发方自报展示",
+        "en": "Third-party re-run figures were displayed as developer self-reports"
+      },
+      "now": {
+        "zh": "两条改为仅作比较引用，不计入成立关系",
+        "en": "Two rows become comparison-only citations and are not counted as established relations"
+      },
+      "source_url": null,
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://boltz.com/series-a",
+      "date_found": "2026-12-09"
+    }
+  ],
+  "unverified_fields": [
+    "benchmarks_reported[1]",
+    "release_milestones.weights_release",
+    "background.products_partnerships"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/boltz-1-1x/"
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-06-06",
-  "precision": "day",
-  "event_kind": "successor-model",
-  "basis": {
-   "zh": "同一条产品线的后继模型发布",
-   "en": "Successor in the same product line released"
-  },
-  "description": {
-   "zh": "[[m:model-boltz-2|Boltz-2]] 作为同线后继发布（加亲和力预测）；Boltz-1x 的物理引导为 2025-04-26 的 v1.0.0",
-   "en": "[[m:model-boltz-2|Boltz-2]] shipped as the same-line successor (adding affinity prediction); Boltz-1x's steering was v1.0.0 on 2025-04-26"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/jwohlwend/boltz/releases",
-  "verification": "verified",
-  "note": null
- },
- "status": "superseded",
- "status_note": {
-  "zh": "后继模型接棒，仍常作开源对照",
-  "en": "Superseded by its successor but still a common open control"
- },
- "what_it_does": {
-  "zh": "在公开评测上第一个逼近 [[m:model-alphafold3|AlphaFold 3]] 的全开源共折叠模型，覆盖蛋白、核酸与小分子复合物；1x 在推理时加 steering 势能，减少立体化学与空间冲突。它常作为 [[m:model-chai-1|Chai-1]]、[[m:model-protenix|Protenix]] 等论文里的开源对照。",
-  "en": "The first fully open co-folding model to approach [[m:model-alphafold3|AlphaFold 3]] on public evaluations, covering protein, nucleic-acid and small-molecule complexes; 1x adds steering potentials at inference to cut stereochemical and steric clashes. It is a standard open control in papers such as [[m:model-chai-1|Chai-1]] and [[m:model-protenix|Protenix]]."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PDB 加蒸馏；未列逐库规模，数据集按 MIT 发布",
-    "en": "PDB plus distillation; no per-database sizes, dataset released under MIT"
-   },
-   "source_url": "https://github.com/jwohlwend/boltz"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "两个成员都未报告湿实验",
-    "en": "Neither member reports wet-lab work"
-   },
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-05-posebusters",
-   "relation_type": "cited-as-comparison-only",
-   "source_type": "third",
-   "counted": false,
-   "eval_set": "PoseBusters V2, best@5",
-   "source_url": "https://arxiv.org/abs/2510.24670",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "数字出自第三方论文复跑，开发方未在此自报",
-    "en": "The figures come from a third-party re-run; the developers do not self-report here"
-   }
-  },
-  {
-   "benchmark_id": "bench-30-plinder",
-   "relation_type": "cited-as-comparison-only",
-   "source_type": "third",
-   "counted": false,
-   "eval_set": "Runs N' Poses, best@5",
-   "source_url": null,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "依据只是本站自己的页面（未核实）：转引第三方论文的数字",
-    "en": "The basis is the site's own page (unverified): figures quoted from a third-party paper"
-   }
-  },
-  {
-   "benchmark_id": "bench-31-foldbench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "maintainer leaderboard",
-   "source_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "维护方榜单收录 Boltz-1",
-    "en": "The maintainer leaderboard lists Boltz-1"
-   }
-  },
-  {
-   "benchmark_id": "bench-33-posex",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "benchmark authors' own sets",
-   "source_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由 benchmark 作者在自己的集合上评测",
-    "en": "Evaluated by the benchmark's authors on their own sets"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "第三方评测合集收录",
-    "en": "Inclusion in third-party evaluation suites"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "两套第三方评测工作（2026 年期刊与会议论文）都把它纳入多方法对比，转述为二手",
-    "en": "Two third-party evaluation efforts (a 2026 journal paper and a conference paper) include it in multi-method comparisons, relayed second-hand"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "技术报告的定性表述",
-    "en": "Qualitative statements in the technical report"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "摘要与仓库说明只给「达到同代闭源水平」一类定性表述，没有评测数值",
-    "en": "The abstract and README give only qualitative statements of parity with contemporary closed models, with no evaluation values"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "第三方复现的定性结论",
-    "en": "Qualitative finding from a third-party reproduction"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "一项复现报告称它对多数正构配体可用，未给汇总指标",
-    "en": "A reproduction report says it works for most orthosteric ligands, without summary metrics"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：首个在公开评测上达到同代闭源共折叠水平的全开源模型，代码、权重与数据集都按可商用许可发布。",
-  "en": "Developers report: the first fully open model to match contemporary closed co-folding quality on public evaluations, with code, weights and dataset under a commercially usable licence."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "它页面上的全部数值都来自第三方论文复跑，另有维护方榜单收录；开发方自己未报分，可复现性是最硬的证据。",
-  "en": "Every figure on its page comes from third-party re-runs, plus inclusion in a maintainer leaderboard; the developers report no scores themselves, so reproducibility is the firmest evidence."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "Boltz-1 出自 MIT CSAIL 与 Abdul Latif Jameel Clinic 的课题组（与 [[m:model-diffdock|DiffDock]] 同组），现由该组成员创办的公益公司 Boltz PBC 维护。Boltz PBC 2026-01-08 公开亮相；总部说法不一，Bessemer 称伦敦，与 Pfizer 联合稿落款马萨诸塞州剑桥。",
-   "en": "Boltz-1 came from an MIT CSAIL and Abdul Latif Jameel Clinic group (the [[m:model-diffdock|DiffDock]] group) and is now maintained by Boltz PBC, a public benefit corporation founded by members of that group. Boltz PBC launched publicly on 2026-01-08; its headquarters is reported inconsistently, as London by Bessemer and with a Cambridge, Massachusetts dateline on the joint Pfizer release."
-  },
-  "funding": {
-   "zh": "Boltz PBC 由风投支持：2026-01-08 宣布 2,800 万美元种子轮（Zetta Venture Partners、Amplify Partners、Andreessen Horowitz 等）；2026-11-18 宣布 1.1 亿美元 A 轮，Bessemer Venture Partners 领投，老股东跟投；估值未披露。",
-   "en": "Boltz PBC is venture-backed: a $28M seed round announced on 2026-01-08 (Zetta Venture Partners, Amplify Partners, Andreessen Horowitz and others) and a $110M Series A on 2026-11-18 led by Bessemer Venture Partners with existing investors following on; valuation undisclosed."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "开源模型加专有模型与 Boltz Lab 平台两条线；2026-01-08 与 Pfizer 战略合作，用其历史数据精炼专属模型，化合物归 Pfizer，条款未披露；2026-06 发布专有模型 BoltzMol-1 与 BoltzProt-1。A 轮稿称与全球前 20 大药企中 6 家合作，点名 Pfizer、GSK、Takeda、BMS。",
-   "en": "Two lines: open models, plus proprietary models and the Boltz Lab platform. A 2026-01-08 strategic collaboration with Pfizer refines custom models on Pfizer's historical data, with compounds owned by Pfizer and terms undisclosed; proprietary BoltzMol-1 and BoltzProt-1 followed in 2026-06. The Series A release cites work with six of the 20 largest pharma companies, naming Pfizer, GSK, Takeda and BMS."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-boltz-2",
-   "model-boltzgen",
-   "model-alphafold3",
-   "model-chai-1",
-   "model-protenix",
-   "model-openfold3"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "两个成员的差距主要来自物理有效性引导，说明有效性判据对结果影响很大，比较时必须注明用的是哪个成员。",
-   "en": "The gap between the two members comes mainly from physical-validity steering, so the validity criterion matters a lot and comparisons must name which member is meant."
-  },
-  {
-   "zh": "所有具体数字都是第三方复跑，口径各异，不能当作严格排名。",
-   "en": "All concrete figures are third-party re-runs under differing protocols and cannot be read as a strict ranking."
-  },
-  {
-   "zh": "它的价值更在可复现与可微调，而不是榜单位次。",
-   "en": "Its value lies in reproducibility and fine-tunability rather than leaderboard position."
-  },
-  {
-   "zh": "后继模型的发布是同线事件，不等于这两个成员本身有更新。",
-   "en": "The successor's release is a same-line event and does not mean these two members were themselves updated."
-  }
- ],
- "caveats": [
-  {
-   "zh": "家族边界：只含 Boltz-1 与 Boltz-1x，后继与设计模型各自独立。",
-   "en": "Family boundary: Boltz-1 and Boltz-1x only; the successor and the design model stand alone."
-  },
-  {
-   "zh": "开发方未自报 benchmark 数值，页面数字全为第三方。",
-   "en": "The developers self-report no benchmark values; all figures are third-party."
-  },
-  {
-   "zh": "一条配对的依据只是本站自己的页面，显示为未核实。",
-   "en": "One pairing rests only on the site's own page and displays as unverified."
-  },
-  {
-   "zh": "权重发布日以仓库说明为据，未另有发布页（部分核实）。",
-   "en": "The weights-release date rests on the README with no separate release page (partially verified)."
-  },
-  {
-   "zh": "2026-06-16 的两个专有模型只有二手报道，不纳入本记录的事实。",
-   "en": "The two proprietary models of 2026-06-16 have secondary coverage only and are not adopted as facts here."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/jwohlwend/boltz",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2024.11.19.624167",
-   "title": {
-    "zh": "Boltz-1 预印本",
-    "en": "Boltz-1 preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/jwohlwend/boltz/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2510.24670",
-   "title": {
-    "zh": "第三方复跑论文",
-    "en": "Third-party re-run paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2505.01700v3",
-   "title": {
-    "zh": "benchmark 作者的重跑论文",
-    "en": "Re-run paper by the benchmark's authors"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://www.pulse.bot/biotech/news/boltz-pbc-launches-with-28m-to-democratize-ai-platforms-for-drug-discovery-aecd43c8-8e27-4e04-b86a-4d32e199f425",
-   "title": {
-    "zh": "维护方公益公司成立报道（二手）",
-    "en": "Coverage of the maintaining public benefit corporation's launch (second-hand)"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "family",
-   "was": {
-    "zh": "两个成员合写为同一次 2024-11 发布",
-    "en": "The two members were written up as a single 2024-11 release"
-   },
-   "now": {
-    "zh": "家族边界写明：Boltz-1 为 2024-11-17，Boltz-1x 的物理引导版本为 2025-04-26",
-    "en": "The family boundary is stated: Boltz-1 on 2024-11-17 and the steering version Boltz-1x on 2025-04-26"
-   },
-   "source_url": "https://github.com/jwohlwend/boltz/releases",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": {
-    "zh": "首发按预印本日期",
-    "en": "First release taken from the preprint date"
-   },
-   "now": {
-    "zh": "改为更早的首个代码发布日，预印本作为另一个里程碑",
-    "en": "Changed to the earlier first code release, with the preprint kept as a separate milestone"
-   },
-   "source_url": "https://github.com/jwohlwend/boltz/releases",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "benchmarks_reported",
-   "was": {
-    "zh": "第三方复跑的数字按开发方自报展示",
-    "en": "Third-party re-run figures were displayed as developer self-reports"
-   },
-   "now": {
-    "zh": "两条改为仅作比较引用，不计入成立关系",
-    "en": "Two rows become comparison-only citations and are not counted as established relations"
-   },
-   "source_url": null,
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://boltz.com/series-a",
-   "date_found": "2026-12-09"
-  }
- ],
- "unverified_fields": [
-  "benchmarks_reported[1]",
-  "release_milestones.weights_release",
-  "background.products_partnerships"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-boltz-1-1x/",
-  "en": "/bio/benchmark/models/boltz-1-1x/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

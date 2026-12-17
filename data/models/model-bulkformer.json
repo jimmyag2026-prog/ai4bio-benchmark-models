@@ -1,453 +1,446 @@
 {
- "id": "model-bulkformer",
- "kind": "model",
- "short_slug": "bulkformer",
- "names": {
-  "display": {
-   "zh": "BulkFormer",
-   "en": "BulkFormer"
+  "id": "model-bulkformer",
+  "kind": "model",
+  "short_slug": "bulkformer",
+  "names": {
+    "display": {
+      "zh": "BulkFormer",
+      "en": "BulkFormer"
+    },
+    "full": null,
+    "aliases": [
+      "BulkFormer",
+      "BulkFormer-Atlas",
+      "BulkFormer-Latest"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "aliases": [
-   "BulkFormer",
-   "BulkFormer-Atlas",
-   "BulkFormer-Latest"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "BulkFormer (paper checkpoints)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-06-17",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本 v1",
+            "en": "Preprint v1"
+          },
+          "event_kind": "paper-revision",
+          "timestamp_utc": null,
+          "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
+          "verification": "unverified",
+          "note": null
+        }
+      },
+      {
+        "name": "BulkFormer-Atlas",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-11-04",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "仓库标签发布",
+            "en": "Repository tag release"
+          },
+          "event_kind": "new-weights",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/KangBoming/BulkFormer",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "BulkFormer-Latest",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-11-06",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "最终检查点提交",
+            "en": "Final checkpoint committed"
+          },
+          "event_kind": "new-weights",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/KangBoming/BulkFormer",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "论文版为五个参数档，2026-11 另发两个更大的新版，权重托管方式与许可声明不同",
+      "en": "The paper version spans five sizes, with two larger variants added in November 2026 under different hosting and licence statements"
+    }
+  },
+  "family_null_reason": null,
+  "domain": "genomics-rna",
+  "domains_secondary": [
+    "single-cell"
   ],
-  "ambiguous_aliases": []
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "BulkFormer (paper checkpoints)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-06-17",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "one_liner": {
+    "zh": "人类 bulk 转录组基础模型，约 1.5 亿参数",
+    "en": "Foundation model for human bulk transcriptomes at about 150 million parameters"
+  },
+  "org": {
+    "names": [
+      "Peking University (Department of Biomedical Informatics)",
+      "Jilin University",
+      "Wuhan Sports University (Wuhan Institute of Physical Education)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CN"
+  ],
+  "model_class": {
+    "zh": "转录组基础模型（掩码重建）",
+    "en": "Transcriptome foundation model (masked reconstruction)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "论文版代码与权重 MIT；2026-11 的两个新版权重托管在一个通用网盘，未单独声明许可",
+      "en": "Paper-version code and weights under MIT; the two November 2026 variants are hosted on a general file-sharing service with no separate licence statement"
+    }
+  },
+  "first_release": {
+    "date": "2025-06-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "预印本 v1",
       "en": "Preprint v1"
-     },
-     "event_kind": "paper-revision",
-     "timestamp_utc": null,
-     "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
-     "verification": "unverified",
-     "note": null
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
+    "verification": "unverified",
+    "note": {
+      "zh": "该日取自既有记录，本轮未复核",
+      "en": "The date comes from the existing record and was not rechecked this round"
     }
-   },
-   {
-    "name": "BulkFormer-Atlas",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-11-04",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "仓库标签发布",
-      "en": "Repository tag release"
-     },
-     "event_kind": "new-weights",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/KangBoming/BulkFormer",
-     "verification": "verified",
-     "note": null
-    }
-   },
-   {
-    "name": "BulkFormer-Latest",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-11-06",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-06-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
+      "verification": "unverified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-06-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
+      "verification": "unverified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2026-07",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "期刊发表（登记机构记录为该月）",
+        "en": "Journal publication (registry records that month)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1016/j.cels.2026.101657",
+      "verification": "partial",
+      "note": {
+        "zh": "中文报道称 2026-07-01 上线，出版方页面未复现",
+        "en": "A Chinese report gives 1 July 2026 online, not reproduced on the publisher page"
+      }
+    },
+    "code_release": {
+      "date": "2026-11-04",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "仓库标签发布两个新版",
+        "en": "Repository tag releasing two new variants"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/KangBoming/BulkFormer",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2026-11-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "最终检查点提交",
+        "en": "Final checkpoint committed"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/KangBoming/BulkFormer",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-11-06",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "最终检查点提交",
       "en": "Final checkpoint committed"
-     },
-     "event_kind": "new-weights",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/KangBoming/BulkFormer",
-     "verification": "verified",
-     "note": null
+    },
+    "event_kind": "new-weights",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/KangBoming/BulkFormer",
+    "verification": "verified",
+    "description": {
+      "zh": "仓库于 2026-11-04 打标发布两个新版模型，2026-11-06 提交其中一个的最终检查点；期刊论文发表于 2026-07。",
+      "en": "The repository tagged two new model variants on 4 November 2026 and committed the final checkpoint of one on 6 November 2026; the journal paper appeared in July 2026."
+    },
+    "note": {
+      "zh": "站上原记 2026-11-04，较新的提交为 11-06",
+      "en": "The site recorded 2026-11-04; the later commit is 11-06"
     }
-   }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有期刊发表与新权重发布",
+    "en": "Journal publication and new weights within 12 months"
+  },
+  "what_it_does": {
+    "zh": "面向人类 bulk 转录组：输入约两万个蛋白编码基因的表达量，预训练时随机遮蔽部分表达值并重建，用基因共表达图为注意力提供先验，下游以基因或样本嵌入接简单预测头，覆盖插补、疾病注释、预后、药物响应、化合物扰动与基因必需性。站内其余组学基础模型如 [[m:model-cellfm|CellFM]]、[[m:model-xtrimoscperturb-scfoundation|scFoundation]]、[[m:model-scgpt-geneformer|scGPT/Geneformer]] 都以单细胞数据预训练，本模型是唯一以 bulk 为对象者，也是论文中的对手。",
+    "en": "Works on human bulk RNA sequencing: it takes expression over about twenty thousand protein-coding genes, pretrains by masking and reconstructing values with a gene co-expression graph as an attention prior, and attaches simple heads to gene or sample embeddings for imputation, disease annotation, prognosis, drug response, compound perturbation and gene essentiality. The other omics foundation models here, such as [[m:model-cellfm|CellFM]], [[m:model-xtrimoscperturb-scfoundation|scFoundation]] and [[m:model-scgpt-geneformer|scGPT/Geneformer]], pretrain on single-cell data; this is the only bulk one, and those models are its comparisons."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "两个公开表达数据库中的人类 bulk 转录组，覆盖 20,010 个蛋白编码基因；样本数预印本写 522,769、发表版摘要写 581,503",
+        "en": "Human bulk transcriptomes from two public expression archives covering 20,010 protein-coding genes; the preprint gives 522,769 samples and the published abstract 581,503"
+      },
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "下游任务用公开队列与公开药物响应、必需性数据集",
+        "en": "Downstream tasks use public cohorts and public drug-response and essentiality datasets"
+      },
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "自建下游任务组",
+        "en": "Self-built downstream task set"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "预印本摘要列六项下游任务，发表版摘要只列五项，对手为单细胞基础模型与简单基线",
+        "en": "The preprint abstract lists six downstream tasks and the published abstract five, against single-cell foundation models and simple baselines"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "第三方泛癌突变探测",
+        "en": "Third-party pan-cancer mutation probing"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "LG AI Research 的会议摘要用冻结嵌入做线性探测，本模型排在两个单细胞基础模型之后",
+        "en": "An LG AI Research conference abstract probes frozen embeddings linearly and places this model behind two single-cell foundation models"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "一个公开 bulk 排行榜的快照",
+        "en": "A snapshot of a public bulk leaderboard"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "仓库自述新版与组织方基线拼接后在某日快照居首、单独使用时靠后，并自行提示排名会变动",
+        "en": "The repository states that the new variant combined with the organiser's baseline topped one day's snapshot while ranking lower alone, and warns that rankings move"
+      },
+      "source_type": "self"
+    }
   ],
-  "boundary": {
-   "zh": "论文版为五个参数档，2026-11 另发两个更大的新版，权重托管方式与许可声明不同",
-   "en": "The paper version spans five sizes, with two larger variants added in November 2026 under different hosting and licence statements"
-  }
- },
- "family_null_reason": null,
- "domain": "genomics-rna",
- "domains_secondary": [
-  "single-cell"
- ],
- "one_liner": {
-  "zh": "人类 bulk 转录组基础模型，约 1.5 亿参数",
-  "en": "Foundation model for human bulk transcriptomes at about 150 million parameters"
- },
- "org": {
-  "names": [
-   "Peking University (Department of Biomedical Informatics)",
-   "Jilin University",
-   "Wuhan Sports University (Wuhan Institute of Physical Education)"
+  "claimed_advantage": {
+    "zh": "开发方称：约 1.5 亿参数、在五十万份以上公开 bulk 样本上预训练的转录组基础模型，在自选的下游任务上全面优于单细胞基础模型与简单基线。",
+    "en": "Developers report: a roughly 150-million-parameter bulk transcriptome foundation model pretrained on over half a million public samples that beats single-cell foundation models and simple baselines across its chosen downstream tasks."
+  },
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "一家企业实验室的会议摘要在泛癌突变探测上把本模型排在两个单细胞基础模型之后；另有一家研究机构的预印本把它作为对照参考。",
+    "en": "A corporate lab's conference abstract ranks it behind two single-cell foundation models on pan-cancer mutation probing, and a research institute's preprint uses it as a comparison reference."
+  },
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "主体为北京大学基础医学院生物医学信息学系与血管稳态与重构全国重点实验室的团队，合作作者来自吉林大学药学院与武汉体育学院运动医学院（论文署名 Wuhan Institute of Physical Education）；论文 2026-07 发表于 Cell Systems。",
+      "en": "The core team is in the Department of Biomedical Informatics and the State Key Laboratory of Vascular Homeostasis and Remodeling, School of Basic Medical Sciences, Peking University; co-authors are at the School of Pharmaceutical Sciences, Jilin University and the School of Sports Medicine, Wuhan Sports University (listed as Wuhan Institute of Physical Education). The paper appeared in Cell Systems in 2026-07."
+    },
+    "funding": {
+      "zh": "国家自然科学基金资助：预印本登记国家杰出青年科学基金项目 62025102，Cell Systems 发表版另列 82427801。",
+      "en": "Funded by the National Natural Science Foundation of China: the preprint lists its National Outstanding Youth Science Fund grant 62025102, and the Cell Systems version adds grant 82427801."
+    },
+    "products_partnerships": {
+      "zh": "代码在 GitHub、权重在公开模型库维护，仓库另记录了向公开 bulk 排行榜的提交；无公司或药企合作披露。",
+      "en": "Code is maintained on GitHub and weights on a public model hub, with the repository also recording a submission to a public bulk leaderboard; no company or pharmaceutical partnership is disclosed."
+    },
+    "related_models": [
+      "model-cellfm",
+      "model-xtrimoscperturb-scfoundation",
+      "model-scgpt-geneformer"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
+  },
+  "reading_notes": [
+    {
+      "zh": "「全面胜出」是在作者自选任务上，用同一接口与为单细胞预训练的模型比较所得。",
+      "en": "The sweep is over tasks the authors chose, comparing models pretrained for single-cell data through one shared interface."
+    },
+    {
+      "zh": "第三方横评中它输给两个单细胞模型，说明优势随任务而变，不能当作 bulk 任务通吃。",
+      "en": "A third-party comparison places it behind two single-cell models, so the advantage varies by task rather than covering bulk work generally."
+    },
+    {
+      "zh": "预印本与发表版在样本量与任务数上口径不同，引用须写明版本。",
+      "en": "Preprint and published version differ on sample count and task count, so citations must state the version."
+    },
+    {
+      "zh": "价值在于填补只有单细胞、没有 bulk 的空白；规模在基础模型里偏小。",
+      "en": "Its value is filling the gap left by single-cell-only coverage; by foundation-model standards it is small."
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "转录组基础模型（掩码重建）",
-  "en": "Transcriptome foundation model (masked reconstruction)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "论文版代码与权重 MIT；2026-11 的两个新版权重托管在一个通用网盘，未单独声明许可",
-   "en": "Paper-version code and weights under MIT; the two November 2026 variants are hosted on a general file-sharing service with no separate licence statement"
-  }
- },
- "first_release": {
-  "date": "2025-06-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "预印本 v1",
-   "en": "Preprint v1"
-  },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
-  "verification": "unverified",
-  "note": {
-   "zh": "该日取自既有记录，本轮未复核",
-   "en": "The date comes from the existing record and was not rechecked this round"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-06-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
-   "verification": "unverified",
-   "note": null
-  },
-  "paper_v1": {
-   "date": "2025-06-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
-   "verification": "unverified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2026-07",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "期刊发表（登记机构记录为该月）",
-    "en": "Journal publication (registry records that month)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1016/j.cels.2026.101657",
-   "verification": "partial",
-   "note": {
-    "zh": "中文报道称 2026-07-01 上线，出版方页面未复现",
-    "en": "A Chinese report gives 1 July 2026 online, not reproduced on the publisher page"
-   }
-  },
-  "code_release": {
-   "date": "2026-11-04",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "仓库标签发布两个新版",
-    "en": "Repository tag releasing two new variants"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/KangBoming/BulkFormer",
-   "verification": "verified",
-   "note": null
-  },
-  "weights_release": {
-   "date": "2026-11-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "最终检查点提交",
-    "en": "Final checkpoint committed"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/KangBoming/BulkFormer",
-   "verification": "verified",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-11-06",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "最终检查点提交",
-   "en": "Final checkpoint committed"
-  },
-  "event_kind": "new-weights",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/KangBoming/BulkFormer",
-  "verification": "verified",
-  "description": {
-   "zh": "仓库于 2026-11-04 打标发布两个新版模型，2026-11-06 提交其中一个的最终检查点；期刊论文发表于 2026-07。",
-   "en": "The repository tagged two new model variants on 4 November 2026 and committed the final checkpoint of one on 6 November 2026; the journal paper appeared in July 2026."
-  },
-  "note": {
-   "zh": "站上原记 2026-11-04，较新的提交为 11-06",
-   "en": "The site recorded 2026-11-04; the later commit is 11-06"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有期刊发表与新权重发布",
-  "en": "Journal publication and new weights within 12 months"
- },
- "what_it_does": {
-  "zh": "面向人类 bulk 转录组：输入约两万个蛋白编码基因的表达量，预训练时随机遮蔽部分表达值并重建，用基因共表达图为注意力提供先验，下游以基因或样本嵌入接简单预测头，覆盖插补、疾病注释、预后、药物响应、化合物扰动与基因必需性。站内其余组学基础模型如 [[m:model-cellfm|CellFM]]、[[m:model-xtrimoscperturb-scfoundation|scFoundation]]、[[m:model-scgpt-geneformer|scGPT/Geneformer]] 都以单细胞数据预训练，本模型是唯一以 bulk 为对象者，也是论文中的对手。",
-  "en": "Works on human bulk RNA sequencing: it takes expression over about twenty thousand protein-coding genes, pretrains by masking and reconstructing values with a gene co-expression graph as an attention prior, and attaches simple heads to gene or sample embeddings for imputation, disease annotation, prognosis, drug response, compound perturbation and gene essentiality. The other omics foundation models here, such as [[m:model-cellfm|CellFM]], [[m:model-xtrimoscperturb-scfoundation|scFoundation]] and [[m:model-scgpt-geneformer|scGPT/Geneformer]], pretrain on single-cell data; this is the only bulk one, and those models are its comparisons."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "两个公开表达数据库中的人类 bulk 转录组，覆盖 20,010 个蛋白编码基因；样本数预印本写 522,769、发表版摘要写 581,503",
-    "en": "Human bulk transcriptomes from two public expression archives covering 20,010 protein-coding genes; the preprint gives 522,769 samples and the published abstract 581,503"
-   },
-   "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "下游任务用公开队列与公开药物响应、必需性数据集",
-    "en": "Downstream tasks use public cohorts and public drug-response and essentiality datasets"
-   },
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "自建下游任务组",
-    "en": "Self-built downstream task set"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "预印本摘要列六项下游任务，发表版摘要只列五项，对手为单细胞基础模型与简单基线",
-    "en": "The preprint abstract lists six downstream tasks and the published abstract five, against single-cell foundation models and simple baselines"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "第三方泛癌突变探测",
-    "en": "Third-party pan-cancer mutation probing"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "LG AI Research 的会议摘要用冻结嵌入做线性探测，本模型排在两个单细胞基础模型之后",
-    "en": "An LG AI Research conference abstract probes frozen embeddings linearly and places this model behind two single-cell foundation models"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "一个公开 bulk 排行榜的快照",
-    "en": "A snapshot of a public bulk leaderboard"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "仓库自述新版与组织方基线拼接后在某日快照居首、单独使用时靠后，并自行提示排名会变动",
-    "en": "The repository states that the new variant combined with the organiser's baseline topped one day's snapshot while ranking lower alone, and warns that rankings move"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：约 1.5 亿参数、在五十万份以上公开 bulk 样本上预训练的转录组基础模型，在自选的下游任务上全面优于单细胞基础模型与简单基线。",
-  "en": "Developers report: a roughly 150-million-parameter bulk transcriptome foundation model pretrained on over half a million public samples that beats single-cell foundation models and simple baselines across its chosen downstream tasks."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "一家企业实验室的会议摘要在泛癌突变探测上把本模型排在两个单细胞基础模型之后；另有一家研究机构的预印本把它作为对照参考。",
-  "en": "A corporate lab's conference abstract ranks it behind two single-cell foundation models on pan-cancer mutation probing, and a research institute's preprint uses it as a comparison reference."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "主体为北京大学基础医学院生物医学信息学系与血管稳态与重构全国重点实验室的团队，合作作者来自吉林大学药学院与武汉体育学院运动医学院（论文署名 Wuhan Institute of Physical Education）；论文 2026-07 发表于 Cell Systems。",
-   "en": "The core team is in the Department of Biomedical Informatics and the State Key Laboratory of Vascular Homeostasis and Remodeling, School of Basic Medical Sciences, Peking University; co-authors are at the School of Pharmaceutical Sciences, Jilin University and the School of Sports Medicine, Wuhan Sports University (listed as Wuhan Institute of Physical Education). The paper appeared in Cell Systems in 2026-07."
-  },
-  "funding": {
-   "zh": "国家自然科学基金资助：预印本登记国家杰出青年科学基金项目 62025102，Cell Systems 发表版另列 82427801。",
-   "en": "Funded by the National Natural Science Foundation of China: the preprint lists its National Outstanding Youth Science Fund grant 62025102, and the Cell Systems version adds grant 82427801."
-  },
-  "products_partnerships": {
-   "zh": "代码在 GitHub、权重在公开模型库维护，仓库另记录了向公开 bulk 排行榜的提交；无公司或药企合作披露。",
-   "en": "Code is maintained on GitHub and weights on a public model hub, with the repository also recording a submission to a public bulk leaderboard; no company or pharmaceutical partnership is disclosed."
-  },
-  "related_models": [
-   "model-cellfm",
-   "model-xtrimoscperturb-scfoundation",
-   "model-scgpt-geneformer"
+  "caveats": [
+    {
+      "zh": "站内 44 个 benchmark 上无配对，评测全部自建。",
+      "en": "It has no pairing among the 44 benchmarks here; all evaluations are self-built."
+    },
+    {
+      "zh": "首发日取自既有记录，本轮未复核。",
+      "en": "The first-release date comes from the existing record and was not rechecked."
+    },
+    {
+      "zh": "期刊上线日只有月级可证，中文报道的具体日未复现。",
+      "en": "The journal date is verifiable only to the month; the day given in a Chinese report was not reproduced."
+    },
+    {
+      "zh": "2026-11 新版权重托管在通用网盘，许可未单独声明。",
+      "en": "The November 2026 weights sit on a general file-sharing service with no separate licence statement."
+    },
+    {
+      "zh": "排行榜快照成绩由开发方自述，且其自承排名会变动。",
+      "en": "The leaderboard snapshot is self-reported, and the developer itself warns the ranking moves."
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "「全面胜出」是在作者自选任务上，用同一接口与为单细胞预训练的模型比较所得。",
-   "en": "The sweep is over tasks the authors chose, comparing models pretrained for single-cell data through one shared interface."
+  "sources": [
+    {
+      "url": "https://doi.org/10.1016/j.cels.2026.101657",
+      "title": {
+        "zh": "期刊论文 2026",
+        "en": "Journal paper 2026"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
+      "title": {
+        "zh": "预印本 2025",
+        "en": "Preprint 2025"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/KangBoming/BulkFormer",
+      "title": {
+        "zh": "代码仓库",
+        "en": "Code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://www.lgresearch.ai/publication/view?seq=157",
+      "title": {
+        "zh": "第三方会议摘要 2026",
+        "en": "Third-party conference abstract 2026"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": "2026-11-04（新版发布标签）",
+      "now": "2026-11-06（最终检查点提交）",
+      "source_url": "https://github.com/KangBoming/BulkFormer",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.paper_v1",
+    "release_milestones.journal_online",
+    "open_status.weights_license"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/bulkformer/"
   },
-  {
-   "zh": "第三方横评中它输给两个单细胞模型，说明优势随任务而变，不能当作 bulk 任务通吃。",
-   "en": "A third-party comparison places it behind two single-cell models, so the advantage varies by task rather than covering bulk work generally."
+  "names_full_null_reason": {
+    "zh": "名称为组合词，论文未给展开全名",
+    "en": "The name is a compound word with no expanded form in the paper"
   },
-  {
-   "zh": "预印本与发表版在样本量与任务数上口径不同，引用须写明版本。",
-   "en": "Preprint and published version differ on sample count and task count, so citations must state the version."
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {}
   },
-  {
-   "zh": "价值在于填补只有单细胞、没有 bulk 的空白；规模在基础模型里偏小。",
-   "en": "Its value is filling the gap left by single-cell-only coverage; by foundation-model standards it is small."
-  }
- ],
- "caveats": [
-  {
-   "zh": "站内 44 个 benchmark 上无配对，评测全部自建。",
-   "en": "It has no pairing among the 44 benchmarks here; all evaluations are self-built."
-  },
-  {
-   "zh": "首发日取自既有记录，本轮未复核。",
-   "en": "The first-release date comes from the existing record and was not rechecked."
-  },
-  {
-   "zh": "期刊上线日只有月级可证，中文报道的具体日未复现。",
-   "en": "The journal date is verifiable only to the month; the day given in a Chinese report was not reproduced."
-  },
-  {
-   "zh": "2026-11 新版权重托管在通用网盘，许可未单独声明。",
-   "en": "The November 2026 weights sit on a general file-sharing service with no separate licence statement."
-  },
-  {
-   "zh": "排行榜快照成绩由开发方自述，且其自承排名会变动。",
-   "en": "The leaderboard snapshot is self-reported, and the developer itself warns the ranking moves."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1016/j.cels.2026.101657",
-   "title": {
-    "zh": "期刊论文 2026",
-    "en": "Journal paper 2026"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2025.06.11.659222.full.pdf",
-   "title": {
-    "zh": "预印本 2025",
-    "en": "Preprint 2025"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/KangBoming/BulkFormer",
-   "title": {
-    "zh": "代码仓库",
-    "en": "Code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://www.lgresearch.ai/publication/view?seq=157",
-   "title": {
-    "zh": "第三方会议摘要 2026",
-    "en": "Third-party conference abstract 2026"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": "2026-11-04（新版发布标签）",
-   "now": "2026-11-06（最终检查点提交）",
-   "source_url": "https://github.com/KangBoming/BulkFormer",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.paper_v1",
-  "release_milestones.journal_online",
-  "open_status.weights_license"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-bulkformer/",
-  "en": "/bio/benchmark/models/bulkformer/"
- },
- "names_full_null_reason": {
-  "zh": "名称为组合词，论文未给展开全名",
-  "en": "The name is a compound word with no expanded form in the paper"
- },
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {}
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

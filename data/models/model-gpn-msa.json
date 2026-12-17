@@ -1,398 +1,391 @@
 {
- "id": "model-gpn-msa",
- "kind": "model",
- "short_slug": "gpn-msa",
- "names": {
-  "display": {
-   "zh": "GPN-MSA",
-   "en": "GPN-MSA"
+  "id": "model-gpn-msa",
+  "kind": "model",
+  "short_slug": "gpn-msa",
+  "names": {
+    "display": {
+      "zh": "GPN-MSA",
+      "en": "GPN-MSA"
+    },
+    "full": {
+      "zh": "基于多序列比对的基因组预训练网络（Genomic Pretrained Network with Multiple-Sequence Alignment）",
+      "en": "Genomic Pretrained Network with Multiple-Sequence Alignment"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "GPN-MSA",
+      "GPN-MSA-Sapiens",
+      "gpn-msa-sapiens"
+    ],
+    "ambiguous_aliases": [
+      "GPN"
+    ]
   },
-  "full": {
-   "zh": "基于多序列比对的基因组预训练网络（Genomic Pretrained Network with Multiple-Sequence Alignment）",
-   "en": "Genomic Pretrained Network with Multiple-Sequence Alignment"
+  "family": null,
+  "family_null_reason": {
+    "zh": "GPN、PhyloGPN、GPN-Star 是同一仓库中的其他模型；本条只覆盖人类版 GPN-MSA",
+    "en": "GPN, PhyloGPN and GPN-Star are other models in the same repository; this record covers the human GPN-MSA only"
   },
-  "full_null_reason": null,
-  "aliases": [
-   "GPN-MSA",
-   "GPN-MSA-Sapiens",
-   "gpn-msa-sapiens"
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "以多物种全基因组比对训练的 DNA 语言模型，预测全基因组变异效应",
+    "en": "DNA language model trained on a multispecies whole-genome alignment to predict genome-wide variant effects"
+  },
+  "org": {
+    "names": [
+      "University of California, Berkeley (Computer Science Division; Department of Statistics; Center for Computational Biology)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": [
-   "GPN"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "GPN、PhyloGPN、GPN-Star 是同一仓库中的其他模型；本条只覆盖人类版 GPN-MSA",
-  "en": "GPN, PhyloGPN and GPN-Star are other models in the same repository; this record covers the human GPN-MSA only"
- },
- "domain": "genomics-rna",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "以多物种全基因组比对训练的 DNA 语言模型，预测全基因组变异效应",
-  "en": "DNA language model trained on a multispecies whole-genome alignment to predict genome-wide variant effects"
- },
- "org": {
-  "names": [
-   "University of California, Berkeley (Computer Science Division; Department of Statistics; Center for Computational Biology)"
+  "model_class": {
+    "zh": "基于比对的 DNA 语言模型",
+    "en": "Alignment-based DNA language model"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT (Hugging Face model card)",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与 Hugging Face 权重均为 MIT；论文称权重、训练数据与 90 亿变异的预计算分数均公开",
+      "en": "Code and Hugging Face weights are MIT; the paper says weights, training data and precomputed scores for 9 billion variants are public"
+    }
+  },
+  "first_release": {
+    "date": "2023-10-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1",
+      "en": "bioRxiv preprint v1"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.10.10.561776",
+    "verification": "verified",
+    "note": {
+      "zh": "Hugging Face 仓库 2023-08-14 创建，不作依据",
+      "en": "The Hugging Face repository was created 2023-08-14 and is not used"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2023-10-11",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.10.10.561776",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-01-02",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Biotechnology 在线发表",
+        "en": "Nature Biotechnology online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41587-024-02511-w",
+      "verification": "verified",
+      "note": {
+        "zh": "出版版 PDF 与 Crossref 均为 2025-01-02；卷期 43(12) 标 2025-12",
+        "en": "Published PDF and Crossref both give 2025-01-02; issue 43(12) is dated 2025-12"
+      }
+    },
+    "code_release": {
+      "date": "2023-10-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 发布标签 0.4",
+        "en": "GitHub release tag 0.4"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2023-10-12T16:17:06Z",
+      "source_url": "https://github.com/songlab-cal/gpn/releases",
+      "verification": "partial",
+      "note": {
+        "zh": "仓库同时承载 GPN 等模型，该标签是否首次含 GPN-MSA 未核",
+        "en": "The repository also hosts GPN and others; whether this tag first included GPN-MSA is unchecked"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-09-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "后继模型 GPN-Star 在 Nature 在线发表",
+      "en": "Successor GPN-Star published online in Nature"
+    },
+    "event_kind": "successor-model",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41586-026-11005-5",
+    "verification": "verified",
+    "description": {
+      "zh": "官方 README 称 GPN-MSA 已被 GPN-Star 取代；GPN-MSA 权重自 2025-01-27 起无变化",
+      "en": "The official README says GPN-MSA is deprecated in favour of GPN-Star; its weights are unchanged since 2025-01-27"
+    },
+    "note": {
+      "zh": "Crossref 在线日；README 的论文链接指向同一 DOI",
+      "en": "Crossref online date; the README links the same DOI"
+    }
+  },
+  "status": "superseded",
+  "status_note": {
+    "zh": "官方 README 称已被 GPN-Star 取代",
+    "en": "The official README says it is deprecated in favour of GPN-Star"
+  },
+  "what_it_does": {
+    "zh": "在 hg38 与 UCSC 100 种脊椎动物全基因组比对上训练的掩码语言模型：去掉与人最近的 10 种灵长类，训练窗口取 128 bp 并偏重 phastCons 最保守的 5%；以比对列为输入，给出变异的对数似然比，并发布约 90 亿个可能单核苷酸变异的预计算分数。",
+    "en": "A masked language model trained on hg38 and the UCSC 100-vertebrate whole-genome alignment, excluding the 10 primates closest to human, on 128-bp windows weighted toward the 5% most conserved by phastCons. It takes alignment columns as input, outputs variant log-likelihood ratios, and precomputed scores for about 9 billion possible single-nucleotide variants are released."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "hg38 与 UCSC 100 种脊椎动物比对（去掉最近的 10 种灵长类）；训练不用人类变异标注",
+        "en": "hg38 and the UCSC 100-vertebrate alignment (10 closest primates removed); no human variant labels in training"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "无湿实验；评估用 ClinVar、gnomAD 等既有数据",
+        "en": "No wet lab; evaluation uses existing ClinVar, gnomAD and similar data"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-11-clinvar",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "Developer-built ClinVar test sets (missense): pathogenic vs gnomAD common (n=21,273 vs 15,402) AUROC 0.969 (CADD 0.963, ESM-1b 0.944); pathogenic vs ClinVar benign (n=21,275 vs 26,993) AUROC 0.907 (CADD and ESM-1b 0.914) (11d)",
+      "source_url": "https://www.zoology.ubc.ca/~otto/veg/Readings/Benegas2025.pdf",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "数值读自出版版 PDF 图中文字，方法对应关系按图序推定；Nature 官方页被 cookie 重定向挡住",
+        "en": "Values read from the published PDF's figure text, with method mapping inferred from figure order; the Nature page is blocked by a cookie redirect"
+      }
+    },
+    {
+      "benchmark_id": "bench-37-traitgym",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "TraitGym leaderboard, zero-shot, subset All, AUPRC by chromosome (weighted): Mendelian traits 0.6945 (se 0.0419; CADD 0.7122) and Complex traits 0.2236 (se 0.0094; CADD 0.2499) (37a, 37b)",
+      "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单 Space 最后修改 2025-03-07；TraitGym 与 GPN-MSA 来自同一实验室",
+        "en": "The leaderboard Space was last modified 2025-03-07; TraitGym and GPN-MSA come from the same lab"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "基于比对的 DNA 语言模型",
-  "en": "Alignment-based DNA language model"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT (Hugging Face model card)",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与 Hugging Face 权重均为 MIT；论文称权重、训练数据与 90 亿变异的预计算分数均公开",
-   "en": "Code and Hugging Face weights are MIT; the paper says weights, training data and precomputed scores for 9 billion variants are public"
-  }
- },
- "first_release": {
-  "date": "2023-10-11",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1",
-   "en": "bioRxiv preprint v1"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "论文内其余评估",
+        "en": "Other evaluations in the paper"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "另在 COSMIC、OMIM、深度突变扫描、DepMap 与 gnomAD 上评估",
+        "en": "Also evaluated on COSMIC, OMIM, deep mutational scanning, DepMap and gnomAD"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：ClinVar 致病对 gnomAD 常见错义变异的 AUROC 为 0.969，高于 CADD 与 ESM-1b；改用 ClinVar 良性对照时略低于二者。",
+    "en": "Developers report: AUROC 0.969 for ClinVar pathogenic vs gnomAD common missense variants, above CADD and ESM-1b; marginally behind both when ClinVar benign variants are the controls."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.10.10.561776",
-  "verification": "verified",
-  "note": {
-   "zh": "Hugging Face 仓库 2023-08-14 创建，不作依据",
-   "en": "The Hugging Face repository was created 2023-08-14 and is not used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2023-10-11",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.10.10.561776",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "TraitGym 榜单与基准都由同一实验室维护；未检出其他团队在站内协议上的独立评测",
+    "en": "The TraitGym board and benchmark are maintained by the same lab; no independent evaluation by other teams under a site protocol was found"
   },
-  "journal_online": {
-   "date": "2025-01-02",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Biotechnology 在线发表",
-    "en": "Nature Biotechnology online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41587-024-02511-w",
-   "verification": "verified",
-   "note": {
-    "zh": "出版版 PDF 与 Crossref 均为 2025-01-02；卷期 43(12) 标 2025-12",
-    "en": "Published PDF and Crossref both give 2025-01-02; issue 43(12) is dated 2025-12"
-   }
+  "background": {
+    "org_profile": {
+      "zh": "加州大学伯克利分校的学术团队，作者来自计算生物学研究生项目、计算机科学部、统计系与计算生物学中心；仓库由该校一个实验室维护。",
+      "en": "An academic team at UC Berkeley, with authors from the Computational Biology graduate group, Computer Science Division, Department of Statistics and Center for Computational Biology; the repository is maintained by a lab there."
+    },
+    "funding": {
+      "zh": "论文致谢：美国 NIH 国立综合医学研究所 R35-GM134922，以及 Koret–伯克利–特拉维夫大学计算生物学与生物信息学合作计划。",
+      "en": "The paper acknowledges NIH NIGMS grant R35-GM134922 and the Koret-UC Berkeley-Tel Aviv University Initiative in Computational Biology and Bioinformatics."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "同仓库另有 GPN、PhyloGPN 与后继 GPN-Star（Nature，2026-09-09）；TraitGym 基准由同一实验室发布。",
+      "en": "The same repository holds GPN, PhyloGPN and the successor GPN-Star (Nature, 2026-09-09); the TraitGym benchmark comes from the same lab."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "code_release": {
-   "date": "2023-10-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 发布标签 0.4",
-    "en": "GitHub release tag 0.4"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2023-10-12T16:17:06Z",
-   "source_url": "https://github.com/songlab-cal/gpn/releases",
-   "verification": "partial",
-   "note": {
-    "zh": "仓库同时承载 GPN 等模型，该标签是否首次含 GPN-MSA 未核",
-    "en": "The repository also hosts GPN and others; whether this tag first included GPN-MSA is unchecked"
-   }
+  "reading_notes": [
+    {
+      "zh": "11d 是作者自建的 ClinVar 测试集，换对照集后相对表现会变，不能当作统一口径。",
+      "en": "11d is a developer-built ClinVar set; relative performance shifts with the control set, so it is not a common protocol."
+    },
+    {
+      "zh": "TraitGym 上的差距落在标准误之内：孟德尔性状 0.694 与 CADD 0.712 相差小于一个标准误。",
+      "en": "On TraitGym the gap to CADD is within the standard error: 0.694 against 0.712 on Mendelian traits."
+    },
+    {
+      "zh": "它已被同实验室的 GPN-Star 取代，新工作应先看后继模型。",
+      "en": "It has been superseded by the same lab's GPN-Star, so new work should check the successor first."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "TraitGym 的基准与模型出自同一实验室，榜单成绩不是第三方评测。",
+      "en": "TraitGym's benchmark and this model come from the same lab, so board scores are not third-party evaluation."
+    },
+    {
+      "zh": "论文页面不可直接读取，11d 的数值取自第三方托管的出版版 PDF。",
+      "en": "The paper page could not be read directly; the 11d values come from a third-party-hosted copy of the published PDF."
+    },
+    {
+      "zh": "GitHub 标签 0.4 是否首次包含 GPN-MSA 未核，代码发布日为部分核实。",
+      "en": "Whether GitHub tag 0.4 first included GPN-MSA was not checked, so the code-release date is partly verified."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41587-024-02511-w",
+      "title": {
+        "zh": "Nature Biotechnology 论文（DOI）",
+        "en": "Nature Biotechnology paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://www.zoology.ubc.ca/~otto/veg/Readings/Benegas2025.pdf",
+      "title": {
+        "zh": "出版版 PDF（第三方托管副本）",
+        "en": "Published PDF (third-party-hosted copy)"
+      },
+      "kind": "second-hand",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/",
+      "title": {
+        "zh": "预印本全文（公共存档）",
+        "en": "Preprint full text (public archive)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.10.10.561776",
+      "title": {
+        "zh": "预印本版本记录（API）",
+        "en": "Preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/songlab-cal/gpn",
+      "title": {
+        "zh": "官方仓库（README 含取代说明）",
+        "en": "Official repository (README notes the deprecation)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/songlab-cal/gpn/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/songlab/gpn-msa-sapiens",
+      "title": {
+        "zh": "权重与模型卡（Hugging Face）",
+        "en": "Weights and model card (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+      "title": {
+        "zh": "TraitGym 榜单 Space",
+        "en": "TraitGym leaderboard Space"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-026-11005-5",
+      "title": {
+        "zh": "后继 GPN-Star（Nature，DOI）",
+        "en": "Successor GPN-Star (Nature, DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "benchmarks_reported[0] (method mapping inferred)",
+    "release_milestones.code_release",
+    "release_milestones.weights_release"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/gpn-msa/"
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-09-09",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "后继模型 GPN-Star 在 Nature 在线发表",
-   "en": "Successor GPN-Star published online in Nature"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 2,
+    "by_relation": {
+      "self-reported-modified-protocol": 1,
+      "official-participation": 1
+    }
   },
-  "event_kind": "successor-model",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1038/s41586-026-11005-5",
-  "verification": "verified",
-  "description": {
-   "zh": "官方 README 称 GPN-MSA 已被 GPN-Star 取代；GPN-MSA 权重自 2025-01-27 起无变化",
-   "en": "The official README says GPN-MSA is deprecated in favour of GPN-Star; its weights are unchanged since 2025-01-27"
-  },
-  "note": {
-   "zh": "Crossref 在线日；README 的论文链接指向同一 DOI",
-   "en": "Crossref online date; the README links the same DOI"
-  }
- },
- "status": "superseded",
- "status_note": {
-  "zh": "官方 README 称已被 GPN-Star 取代",
-  "en": "The official README says it is deprecated in favour of GPN-Star"
- },
- "what_it_does": {
-  "zh": "在 hg38 与 UCSC 100 种脊椎动物全基因组比对上训练的掩码语言模型：去掉与人最近的 10 种灵长类，训练窗口取 128 bp 并偏重 phastCons 最保守的 5%；以比对列为输入，给出变异的对数似然比，并发布约 90 亿个可能单核苷酸变异的预计算分数。",
-  "en": "A masked language model trained on hg38 and the UCSC 100-vertebrate whole-genome alignment, excluding the 10 primates closest to human, on 128-bp windows weighted toward the 5% most conserved by phastCons. It takes alignment columns as input, outputs variant log-likelihood ratios, and precomputed scores for about 9 billion possible single-nucleotide variants are released."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "hg38 与 UCSC 100 种脊椎动物比对（去掉最近的 10 种灵长类）；训练不用人类变异标注",
-    "en": "hg38 and the UCSC 100-vertebrate alignment (10 closest primates removed); no human variant labels in training"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "无湿实验；评估用 ClinVar、gnomAD 等既有数据",
-    "en": "No wet lab; evaluation uses existing ClinVar, gnomAD and similar data"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-11-clinvar",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "Developer-built ClinVar test sets (missense): pathogenic vs gnomAD common (n=21,273 vs 15,402) AUROC 0.969 (CADD 0.963, ESM-1b 0.944); pathogenic vs ClinVar benign (n=21,275 vs 26,993) AUROC 0.907 (CADD and ESM-1b 0.914) (11d)",
-   "source_url": "https://www.zoology.ubc.ca/~otto/veg/Readings/Benegas2025.pdf",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "数值读自出版版 PDF 图中文字，方法对应关系按图序推定；Nature 官方页被 cookie 重定向挡住",
-    "en": "Values read from the published PDF's figure text, with method mapping inferred from figure order; the Nature page is blocked by a cookie redirect"
-   }
-  },
-  {
-   "benchmark_id": "bench-37-traitgym",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "TraitGym leaderboard, zero-shot, subset All, AUPRC by chromosome (weighted): Mendelian traits 0.6945 (se 0.0419; CADD 0.7122) and Complex traits 0.2236 (se 0.0094; CADD 0.2499) (37a, 37b)",
-   "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单 Space 最后修改 2025-03-07；TraitGym 与 GPN-MSA 来自同一实验室",
-    "en": "The leaderboard Space was last modified 2025-03-07; TraitGym and GPN-MSA come from the same lab"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "论文内其余评估",
-    "en": "Other evaluations in the paper"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "另在 COSMIC、OMIM、深度突变扫描、DepMap 与 gnomAD 上评估",
-    "en": "Also evaluated on COSMIC, OMIM, deep mutational scanning, DepMap and gnomAD"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：ClinVar 致病对 gnomAD 常见错义变异的 AUROC 为 0.969，高于 CADD 与 ESM-1b；改用 ClinVar 良性对照时略低于二者。",
-  "en": "Developers report: AUROC 0.969 for ClinVar pathogenic vs gnomAD common missense variants, above CADD and ESM-1b; marginally behind both when ClinVar benign variants are the controls."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "TraitGym 榜单与基准都由同一实验室维护；未检出其他团队在站内协议上的独立评测",
-  "en": "The TraitGym board and benchmark are maintained by the same lab; no independent evaluation by other teams under a site protocol was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "加州大学伯克利分校的学术团队，作者来自计算生物学研究生项目、计算机科学部、统计系与计算生物学中心；仓库由该校一个实验室维护。",
-   "en": "An academic team at UC Berkeley, with authors from the Computational Biology graduate group, Computer Science Division, Department of Statistics and Center for Computational Biology; the repository is maintained by a lab there."
-  },
-  "funding": {
-   "zh": "论文致谢：美国 NIH 国立综合医学研究所 R35-GM134922，以及 Koret–伯克利–特拉维夫大学计算生物学与生物信息学合作计划。",
-   "en": "The paper acknowledges NIH NIGMS grant R35-GM134922 and the Koret-UC Berkeley-Tel Aviv University Initiative in Computational Biology and Bioinformatics."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "同仓库另有 GPN、PhyloGPN 与后继 GPN-Star（Nature，2026-09-09）；TraitGym 基准由同一实验室发布。",
-   "en": "The same repository holds GPN, PhyloGPN and the successor GPN-Star (Nature, 2026-09-09); the TraitGym benchmark comes from the same lab."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "11d 是作者自建的 ClinVar 测试集，换对照集后相对表现会变，不能当作统一口径。",
-   "en": "11d is a developer-built ClinVar set; relative performance shifts with the control set, so it is not a common protocol."
-  },
-  {
-   "zh": "TraitGym 上的差距落在标准误之内：孟德尔性状 0.694 与 CADD 0.712 相差小于一个标准误。",
-   "en": "On TraitGym the gap to CADD is within the standard error: 0.694 against 0.712 on Mendelian traits."
-  },
-  {
-   "zh": "它已被同实验室的 GPN-Star 取代，新工作应先看后继模型。",
-   "en": "It has been superseded by the same lab's GPN-Star, so new work should check the successor first."
-  }
- ],
- "caveats": [
-  {
-   "zh": "TraitGym 的基准与模型出自同一实验室，榜单成绩不是第三方评测。",
-   "en": "TraitGym's benchmark and this model come from the same lab, so board scores are not third-party evaluation."
-  },
-  {
-   "zh": "论文页面不可直接读取，11d 的数值取自第三方托管的出版版 PDF。",
-   "en": "The paper page could not be read directly; the 11d values come from a third-party-hosted copy of the published PDF."
-  },
-  {
-   "zh": "GitHub 标签 0.4 是否首次包含 GPN-MSA 未核，代码发布日为部分核实。",
-   "en": "Whether GitHub tag 0.4 first included GPN-MSA was not checked, so the code-release date is partly verified."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41587-024-02511-w",
-   "title": {
-    "zh": "Nature Biotechnology 论文（DOI）",
-    "en": "Nature Biotechnology paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://www.zoology.ubc.ca/~otto/veg/Readings/Benegas2025.pdf",
-   "title": {
-    "zh": "出版版 PDF（第三方托管副本）",
-    "en": "Published PDF (third-party-hosted copy)"
-   },
-   "kind": "second-hand",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592768/",
-   "title": {
-    "zh": "预印本全文（公共存档）",
-    "en": "Preprint full text (public archive)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.10.10.561776",
-   "title": {
-    "zh": "预印本版本记录（API）",
-    "en": "Preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/songlab-cal/gpn",
-   "title": {
-    "zh": "官方仓库（README 含取代说明）",
-    "en": "Official repository (README notes the deprecation)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/songlab-cal/gpn/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/songlab/gpn-msa-sapiens",
-   "title": {
-    "zh": "权重与模型卡（Hugging Face）",
-    "en": "Weights and model card (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-   "title": {
-    "zh": "TraitGym 榜单 Space",
-    "en": "TraitGym leaderboard Space"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41586-026-11005-5",
-   "title": {
-    "zh": "后继 GPN-Star（Nature，DOI）",
-    "en": "Successor GPN-Star (Nature, DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "benchmarks_reported[0] (method mapping inferred)",
-  "release_milestones.code_release",
-  "release_milestones.weights_release"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-gpn-msa/",
-  "en": "/bio/benchmark/models/gpn-msa/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 2,
-  "by_relation": {
-   "self-reported-modified-protocol": 1,
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

@@ -1,555 +1,549 @@
 {
- "id": "bench-10-guacamol",
- "kind": "benchmark",
- "nn": "10",
- "short_slug": "guacamol",
- "names": {
-  "display": {
-   "zh": "GuacaMol (+MOSES)",
-   "en": "GuacaMol (+MOSES)"
+  "id": "bench-10-guacamol",
+  "kind": "benchmark",
+  "nn": "10",
+  "short_slug": "guacamol",
+  "names": {
+    "display": {
+      "zh": "GuacaMol (+MOSES)",
+      "en": "GuacaMol (+MOSES)"
+    },
+    "full": {
+      "zh": "GuacaMol 分子生成基准（含姊妹基准 MOSES）",
+      "en": "GuacaMol molecular generation benchmark (with sibling MOSES)"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "GuacaMol",
+      "MOSES",
+      "Molecular Sets"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": {
-   "zh": "GuacaMol 分子生成基准（含姊妹基准 MOSES）",
-   "en": "GuacaMol molecular generation benchmark (with sibling MOSES)"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "GuacaMol",
-   "MOSES",
-   "Molecular Sets"
-  ],
-  "ambiguous_aliases": []
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "GuacaMol",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2018-11-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv 1811.09621 v1",
-      "en": "arXiv 1811.09621 v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/1811.09621",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "GuacaMol",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2018-11-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 1811.09621 v1",
+            "en": "arXiv 1811.09621 v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/1811.09621",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "MOSES",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2018-11-29",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 1811.12823 v1",
+            "en": "arXiv 1811.12823 v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/1811.12823",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "GuacaMol 含分布学习与目标导向任务；MOSES 为独立团队的姊妹基准，只有分布学习指标，数据取自 ZINC，二者分数不可互换。",
+      "en": "GuacaMol has distribution and goal-directed tasks; MOSES is a sibling benchmark from another team with distribution metrics only on ZINC data; scores do not transfer."
     }
-   },
-   {
-    "name": "MOSES",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2018-11-29",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv 1811.12823 v1",
-      "en": "arXiv 1811.12823 v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/1811.12823",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "generation",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "D",
+  "type_note": {
+    "zh": "计算 oracle 基准，无官方榜单",
+    "en": "Computed-oracle benchmark, no official board"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "计算 oracle 上的回顾性评测",
+      "en": "Retrospective on computed oracles"
     }
-   }
-  ],
-  "boundary": {
-   "zh": "GuacaMol 含分布学习与目标导向任务；MOSES 为独立团队的姊妹基准，只有分布学习指标，数据取自 ZINC，二者分数不可互换。",
-   "en": "GuacaMol has distribution and goal-directed tasks; MOSES is a sibling benchmark from another team with distribution metrics only on ZINC data; scores do not transfer."
-  }
- },
- "family_null_reason": null,
- "domain": "generation",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "D",
- "type_note": {
-  "zh": "计算 oracle 基准，无官方榜单",
-  "en": "Computed-oracle benchmark, no official board"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "计算 oracle 上的回顾性评测",
-   "en": "Retrospective on computed oracles"
-  }
- },
- "publisher": {
-  "orgs": [
-   "BenevolentAI",
-   "Insilico Medicine"
-  ],
-  "org_type": "mixed"
- },
- "one_liner": {
-  "zh": "分子生成的入场券式口径；真值全为计算 oracle，已停更，优化侧被 [[b:bench-19-pmo|PMO]] 取代。",
-  "en": "Entry-level molecular generation benchmark; computed oracles only, unmaintained, optimization side superseded by [[b:bench-19-pmo|PMO]]."
- },
- "first_release": {
-  "date": "2018-11-22",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GuacaMol 论文 arXiv v1（MOSES arXiv v1 为 2018-11-29）",
-   "en": "GuacaMol paper arXiv v1 (MOSES arXiv v1 2018-11-29)"
   },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/1811.09621",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2018-11-22",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GuacaMol arXiv 1811.09621 v1",
-    "en": "GuacaMol arXiv 1811.09621 v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/1811.09621",
-   "verification": "verified",
-   "note": null
+  "publisher": {
+    "orgs": [
+      "BenevolentAI",
+      "Insilico Medicine"
+    ],
+    "org_type": "mixed"
   },
-  "journal_online": {
-   "date": "2019-03-19",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "JCIM 2019 论文在线",
-    "en": "JCIM 2019 paper online"
-   },
-   "event_kind": "journal-online",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1021/acs.jcim.8b00839",
-   "verification": "partial",
-   "note": {
-    "zh": "日期来自核查笔记，DOI 页未逐日复核",
-    "en": "Date from audit notes; not re-checked on the DOI page"
-   }
+  "one_liner": {
+    "zh": "分子生成的入场券式口径；真值全为计算 oracle，已停更，优化侧被 [[b:bench-19-pmo|PMO]] 取代。",
+    "en": "Entry-level molecular generation benchmark; computed oracles only, unmaintained, optimization side superseded by [[b:bench-19-pmo|PMO]]."
   },
-  "code_release": {
-   "date": "2018-11-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "guacamol 0.3.1 上传 PyPI",
-    "en": "guacamol 0.3.1 uploaded to PyPI"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://pypi.org/project/guacamol/",
-   "verification": "verified",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2023-09-19",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "PyPI 上传 guacamol 0.5.5",
-   "en": "guacamol 0.5.5 uploaded to PyPI"
-  },
-  "event_kind": "code-maintenance-only",
-  "timestamp_utc": null,
-  "source_url": "https://pypi.org/project/guacamol/",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "guacamol 0.5.5 上传 PyPI（维护性）；MOSES 仓库最后提交为 2023-06-22。",
-   "en": "guacamol 0.5.5 uploaded to PyPI (maintenance); MOSES repo last commit 2023-06-22."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "项目已停更，无维护方公告。",
-  "en": "The project is unmaintained and no maintainer has announced anything."
- },
- "status": "frozen",
- "status_note": {
-  "zh": "2026 年内无实质更新：GuacaMol 最后更新 2024-02，MOSES 2024-07",
-  "en": "No substantive update in 2026: GuacaMol last updated 2024-02, MOSES 2024-07"
- },
- "scale": {
-  "summary": {
-   "zh": "5 个分布学习任务加 20 个目标导向任务；ChEMBL 24 子集训练 SMILES 1,273,104 个。",
-   "en": "5 distribution tasks plus 20 goal-directed tasks; ChEMBL 24 subset with 1,273,104 training SMILES."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "分布学习任务",
-     "en": "Distribution-learning tasks"
+  "first_release": {
+    "date": "2018-11-22",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GuacaMol 论文 arXiv v1（MOSES arXiv v1 为 2018-11-29）",
+      "en": "GuacaMol paper arXiv v1 (MOSES arXiv v1 2018-11-29)"
     },
-    "value": "5",
-    "unit": "tasks",
-    "version": "GuacaMol"
-   },
-   {
-    "label": {
-     "zh": "目标导向任务",
-     "en": "Goal-directed tasks"
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/1811.09621",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2018-11-22",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GuacaMol arXiv 1811.09621 v1",
+        "en": "GuacaMol arXiv 1811.09621 v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/1811.09621",
+      "verification": "verified",
+      "note": null
     },
-    "value": "20",
-    "unit": "tasks",
-    "version": "GuacaMol"
-   },
-   {
-    "label": {
-     "zh": "训练 / 验证 / 测试 SMILES",
-     "en": "Train / valid / test SMILES"
+    "journal_online": {
+      "date": "2019-03-19",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "JCIM 2019 论文在线",
+        "en": "JCIM 2019 paper online"
+      },
+      "event_kind": "journal-online",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1021/acs.jcim.8b00839",
+      "verification": "partial",
+      "note": {
+        "zh": "日期来自核查笔记，DOI 页未逐日复核",
+        "en": "Date from audit notes; not re-checked on the DOI page"
+      }
     },
-    "value": "1,273,104 / 79,568 / 238,706",
-    "unit": "SMILES",
-    "version": "GuacaMol (ChEMBL 24)"
-   },
-   {
-    "label": {
-     "zh": "MOSES 分子数",
-     "en": "MOSES molecules"
+    "code_release": {
+      "date": "2018-11-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "guacamol 0.3.1 上传 PyPI",
+        "en": "guacamol 0.3.1 uploaded to PyPI"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://pypi.org/project/guacamol/",
+      "verification": "verified",
+      "note": null
     },
-    "value": "1,936,962",
-    "unit": "molecules",
-    "version": "MOSES"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "无；真值为计算 oracle 与 ChEMBL 训练集。",
-  "en": "None; computational oracles and a ChEMBL training set."
- },
- "needs_own_wetlab": "yes-for-real-generalization",
- "what_it_measures": {
-  "task": {
-   "zh": "分子生成：5 个分布学习任务与 20 个由计算 oracle 打分的目标导向任务。",
-   "en": "Molecule generation: five distribution-learning tasks and 20 goal-directed tasks scored by computed oracles."
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "truth": {
-   "zh": "公开的手写计算函数（相似度、描述符、SMARTS、MPO），无实验标签。",
-   "en": "Public hand-written functions (similarity, descriptors, SMARTS, MPO); no experimental labels."
+  "latest_update": {
+    "date": "2023-09-19",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "PyPI 上传 guacamol 0.5.5",
+      "en": "guacamol 0.5.5 uploaded to PyPI"
+    },
+    "event_kind": "code-maintenance-only",
+    "timestamp_utc": null,
+    "source_url": "https://pypi.org/project/guacamol/",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "guacamol 0.5.5 上传 PyPI（维护性）；MOSES 仓库最后提交为 2023-06-22。",
+      "en": "guacamol 0.5.5 uploaded to PyPI (maintenance); MOSES repo last commit 2023-06-22."
+    }
   },
-  "metric_primary": {
-   "zh": "目标导向：20 任务加权得分之和（满分 20）",
-   "en": "Goal-directed: summed weighted score over 20 tasks (max 20)"
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "项目已停更，无维护方公告。",
+    "en": "The project is unmaintained and no maintainer has announced anything."
   },
-  "metric_secondary": [
-   {
-    "zh": "分布：Validity、Uniqueness、Novelty、KL、FCD",
-    "en": "Distribution: Validity, Uniqueness, Novelty, KL, FCD"
-   },
-   {
-    "zh": "MOSES：SNN、Frag、Scaf、IntDiv",
-    "en": "MOSES: SNN, Frag, Scaf, IntDiv"
-   }
-  ],
-  "version_traps": {
-   "zh": "无 oracle 调用预算，总分随调用数上升；GuacaMol 与 MOSES 指标不同；[[b:bench-19-pmo|PMO]] 的 oracle 多源自 GuacaMol，不是独立证据。",
-   "en": "No oracle-call budget, so totals grow with calls; GuacaMol and MOSES metrics differ; [[b:bench-19-pmo|PMO]] oracles largely derive from GuacaMol and are not independent."
+  "status": "frozen",
+  "status_note": {
+    "zh": "2026 年内无实质更新：GuacaMol 最后更新 2024-02，MOSES 2024-07",
+    "en": "No substantive update in 2026: GuacaMol last updated 2024-02, MOSES 2024-07"
   },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "no-ranking",
-  "metric": {
-   "zh": "目标导向：20 任务 top-1/10/100 加权得分之和（满分 20）；分布：Validity、Uniqueness、Novelty、KL、FCD",
-   "en": "goal-directed: sum of top-1/10/100 weighted scores over 20 tasks (max 20); distribution: Validity/Uniqueness/Novelty/KL/FCD"
+  "scale": {
+    "summary": {
+      "zh": "5 个分布学习任务加 20 个目标导向任务；ChEMBL 24 子集训练 SMILES 1,273,104 个。",
+      "en": "5 distribution tasks plus 20 goal-directed tasks; ChEMBL 24 subset with 1,273,104 training SMILES."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "分布学习任务",
+          "en": "Distribution-learning tasks"
+        },
+        "value": "5",
+        "unit": "tasks",
+        "version": "GuacaMol"
+      },
+      {
+        "label": {
+          "zh": "目标导向任务",
+          "en": "Goal-directed tasks"
+        },
+        "value": "20",
+        "unit": "tasks",
+        "version": "GuacaMol"
+      },
+      {
+        "label": {
+          "zh": "训练 / 验证 / 测试 SMILES",
+          "en": "Train / valid / test SMILES"
+        },
+        "value": "1,273,104 / 79,568 / 238,706",
+        "unit": "SMILES",
+        "version": "GuacaMol (ChEMBL 24)"
+      },
+      {
+        "label": {
+          "zh": "MOSES 分子数",
+          "en": "MOSES molecules"
+        },
+        "value": "1,936,962",
+        "unit": "molecules",
+        "version": "MOSES"
+      }
+    ]
   },
-  "eval_set": "GuacaMol 20 goal-directed + 5 distribution-learning tasks (ChEMBL 24 subset); MOSES as sibling",
-  "snapshot_date": {
-   "date": "2026-11-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "整理日（无官方榜单）",
-    "en": "Compilation date (no official board)"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": null,
-   "verification": "verified",
-   "note": null
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "无；真值为计算 oracle 与 ChEMBL 训练集。",
+    "en": "None; computational oracles and a ChEMBL training set."
   },
-  "board_url": null,
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "Graph GA",
-    "model_id": null,
-    "site_model": false,
-    "score": "20-task total 17.983 (original paper baselines: SMILES LSTM 17.340, SMILES GA 14.396, best-of-dataset 12.144, Graph MCTS 9.009)",
-    "score_unit": null,
+  "needs_own_wetlab": "yes-for-real-generalization",
+  "what_it_measures": {
+    "task": {
+      "zh": "分子生成：5 个分布学习任务与 20 个由计算 oracle 打分的目标导向任务。",
+      "en": "Molecule generation: five distribution-learning tasks and 20 goal-directed tasks scored by computed oracles."
+    },
+    "truth": {
+      "zh": "公开的手写计算函数（相似度、描述符、SMARTS、MPO），无实验标签。",
+      "en": "Public hand-written functions (similarity, descriptors, SMARTS, MPO); no experimental labels."
+    },
+    "metric_primary": {
+      "zh": "目标导向：20 任务加权得分之和（满分 20）",
+      "en": "Goal-directed: summed weighted score over 20 tasks (max 20)"
+    },
+    "metric_secondary": [
+      {
+        "zh": "分布：Validity、Uniqueness、Novelty、KL、FCD",
+        "en": "Distribution: Validity, Uniqueness, Novelty, KL, FCD"
+      },
+      {
+        "zh": "MOSES：SNN、Frag、Scaf、IntDiv",
+        "en": "MOSES: SNN, Frag, Scaf, IntDiv"
+      }
+    ],
+    "version_traps": {
+      "zh": "无 oracle 调用预算，总分随调用数上升；GuacaMol 与 MOSES 指标不同；[[b:bench-19-pmo|PMO]] 的 oracle 多源自 GuacaMol，不是独立证据。",
+      "en": "No oracle-call budget, so totals grow with calls; GuacaMol and MOSES metrics differ; [[b:bench-19-pmo|PMO]] oracles largely derive from GuacaMol and are not independent."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "no-ranking",
     "metric": {
-     "zh": "目标导向：20 任务 top-1/10/100 加权得分之和（满分 20）；分布：Validity、Uniqueness、Novelty、KL、FCD",
-     "en": "goal-directed: sum of top-1/10/100 weighted scores over 20 tasks (max 20); distribution: Validity/Uniqueness/Novelty/KL/FCD"
+      "zh": "目标导向：20 任务 top-1/10/100 加权得分之和（满分 20）；分布：Validity、Uniqueness、Novelty、KL、FCD",
+      "en": "goal-directed: sum of top-1/10/100 weighted scores over 20 tasks (max 20); distribution: Validity/Uniqueness/Novelty/KL/FCD"
     },
     "eval_set": "GuacaMol 20 goal-directed + 5 distribution-learning tasks (ChEMBL 24 subset); MOSES as sibling",
-    "source_type": "self",
-    "date": {
-     "date": "2018-11-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源（论文）给出的日期",
-      "en": "Date given by the ranking source (paper)"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/1811.09621",
-     "verification": "verified",
-     "note": {
-      "zh": "arXiv 1811.09621",
-      "en": "arXiv 1811.09621"
-     }
+    "snapshot_date": {
+      "date": "2026-11-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "整理日（无官方榜单）",
+        "en": "Compilation date (no official board)"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": null,
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://arxiv.org/abs/1811.09621",
-    "note": {
-     "zh": "非本站模型；数值取自原论文基线，本轮未复核；后续论文更高总分均为分散自报，无统一协议与种子方差。",
-     "en": "Not a site model; from the original paper baselines, not re-verified this round; later higher totals are scattered self-reports without common protocol or seed variance."
+    "board_url": null,
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "Graph GA",
+        "model_id": null,
+        "site_model": false,
+        "score": "20-task total 17.983 (original paper baselines: SMILES LSTM 17.340, SMILES GA 14.396, best-of-dataset 12.144, Graph MCTS 9.009)",
+        "score_unit": null,
+        "metric": {
+          "zh": "目标导向：20 任务 top-1/10/100 加权得分之和（满分 20）；分布：Validity、Uniqueness、Novelty、KL、FCD",
+          "en": "goal-directed: sum of top-1/10/100 weighted scores over 20 tasks (max 20); distribution: Validity/Uniqueness/Novelty/KL/FCD"
+        },
+        "eval_set": "GuacaMol 20 goal-directed + 5 distribution-learning tasks (ChEMBL 24 subset); MOSES as sibling",
+        "source_type": "self",
+        "date": {
+          "date": "2018-11-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源（论文）给出的日期",
+            "en": "Date given by the ranking source (paper)"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/1811.09621",
+          "verification": "verified",
+          "note": {
+            "zh": "arXiv 1811.09621",
+            "en": "arXiv 1811.09621"
+          }
+        },
+        "url": "https://arxiv.org/abs/1811.09621",
+        "note": {
+          "zh": "非本站模型；数值取自原论文基线，本轮未复核；后续论文更高总分均为分散自报，无统一协议与种子方差。",
+          "en": "Not a site model; from the original paper baselines, not re-verified this round; later higher totals are scattered self-reports without common protocol or seed variance."
+        },
+        "second_hand": true,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "GenMol",
+        "model_id": "model-genmol",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "目标导向：20 任务 top-1/10/100 加权得分之和（满分 20）；分布：Validity、Uniqueness、Novelty、KL、FCD",
+          "en": "goal-directed: sum of top-1/10/100 weighted scores over 20 tasks (max 20); distribution: Validity/Uniqueness/Novelty/KL/FCD"
+        },
+        "eval_set": "GuacaMol 20 goal-directed + 5 distribution-learning tasks (ChEMBL 24 subset); MOSES as sibling",
+        "source_type": "self",
+        "date": {
+          "date": "2025-01-10",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源（论文）给出的日期",
+            "en": "Date given by the ranking source (paper)"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2501.06158",
+          "verification": "verified",
+          "note": {
+            "zh": "arXiv 2501.06158",
+            "en": "arXiv 2501.06158"
+          }
+        },
+        "url": "https://arxiv.org/abs/2501.06158",
+        "note": {
+          "zh": "未报 GuacaMol 20 任务或 MOSES 分数，只用其数据训练基线；派生 oracle 成绩见 [[b:bench-19-pmo|PMO]]。",
+          "en": "Reports no GuacaMol 20-task or MOSES score, using the data only for baselines; derived-oracle results sit under [[b:bench-19-pmo|PMO]]."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "REINVENT 4",
+        "model_id": "model-reinvent-4",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "目标导向：20 任务 top-1/10/100 加权得分之和（满分 20）；分布：Validity、Uniqueness、Novelty、KL、FCD",
+          "en": "goal-directed: sum of top-1/10/100 weighted scores over 20 tasks (max 20); distribution: Validity/Uniqueness/Novelty/KL/FCD"
+        },
+        "eval_set": "GuacaMol 20 goal-directed + 5 distribution-learning tasks (ChEMBL 24 subset); MOSES as sibling",
+        "source_type": "self",
+        "date": {
+          "date": "2024",
+          "precision": "year",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源（论文）给出的日期",
+            "en": "Date given by the ranking source (paper)"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882833/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882833/",
+        "note": {
+          "zh": "论文只把 GuacaMol 与 MOSES 作为相关工作引用；流传数值属更早版本，由他人复表，配对不成立。",
+          "en": "The paper cites GuacaMol and MOSES only as related work; the circulating number belongs to an earlier version re-tabulated by others; no pairing."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "无官方榜单，本站模型均未在 GuacaMol 上报分，不给头条。",
+      "en": "No official board and no site model reports a GuacaMol score, so no headline is given."
     },
-    "second_hand": true,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "GenMol",
-    "model_id": "model-genmol",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "目标导向：20 任务 top-1/10/100 加权得分之和（满分 20）；分布：Validity、Uniqueness、Novelty、KL、FCD",
-     "en": "goal-directed: sum of top-1/10/100 weighted scores over 20 tasks (max 20); distribution: Validity/Uniqueness/Novelty/KL/FCD"
+    "caveat": {
+      "zh": "无官方榜单且本站模型均未报分；项目停更，优化侧被 [[b:bench-19-pmo|PMO]] 固定 10K 调用协议取代；分布任务可被平凡策略刷满。",
+      "en": "No official board and no site model reports a score; unmaintained, with optimization superseded by [[b:bench-19-pmo|PMO]]'s 10K-call protocol; distribution tasks are gameable."
     },
-    "eval_set": "GuacaMol 20 goal-directed + 5 distribution-learning tasks (ChEMBL 24 subset); MOSES as sibling",
-    "source_type": "self",
-    "date": {
-     "date": "2025-01-10",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源（论文）给出的日期",
-      "en": "Date given by the ranking source (paper)"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2501.06158",
-     "verification": "verified",
-     "note": {
-      "zh": "arXiv 2501.06158",
-      "en": "arXiv 2501.06158"
-     }
-    },
-    "url": "https://arxiv.org/abs/2501.06158",
-    "note": {
-     "zh": "未报 GuacaMol 20 任务或 MOSES 分数，只用其数据训练基线；派生 oracle 成绩见 [[b:bench-19-pmo|PMO]]。",
-     "en": "Reports no GuacaMol 20-task or MOSES score, using the data only for baselines; derived-oracle results sit under [[b:bench-19-pmo|PMO]]."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "REINVENT 4",
-    "model_id": "model-reinvent-4",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "目标导向：20 任务 top-1/10/100 加权得分之和（满分 20）；分布：Validity、Uniqueness、Novelty、KL、FCD",
-     "en": "goal-directed: sum of top-1/10/100 weighted scores over 20 tasks (max 20); distribution: Validity/Uniqueness/Novelty/KL/FCD"
-    },
-    "eval_set": "GuacaMol 20 goal-directed + 5 distribution-learning tasks (ChEMBL 24 subset); MOSES as sibling",
-    "source_type": "self",
-    "date": {
-     "date": "2024",
-     "precision": "year",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源（论文）给出的日期",
-      "en": "Date given by the ranking source (paper)"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882833/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10882833/",
-    "note": {
-     "zh": "论文只把 GuacaMol 与 MOSES 作为相关工作引用；流传数值属更早版本，由他人复表，配对不成立。",
-     "en": "The paper cites GuacaMol and MOSES only as related work; the circulating number belongs to an earlier version re-tabulated by others; no pairing."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [],
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 0,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
+  },
+  "how_to_use": {
+    "zh": "pip 安装 guacamol 生成数据并实现生成器接口；MOSES 用 molsets。建议先用 [[b:bench-19-pmo|PMO]] 的 10K 预算协议，至少 5 个种子；报告 oracle 调用数、AUC Top-10、质量过滤后得分，以及是否用 ChEMBL 以外数据。",
+    "en": "Install guacamol, build the data and implement a generator interface; MOSES uses molsets. Prefer the [[b:bench-19-pmo|PMO]] 10K-budget protocol with at least 5 seeds; report oracle calls, AUC Top-10, quality-filtered scores and any non-ChEMBL data."
+  },
+  "pairs_with": [
+    "bench-19-pmo",
+    "bench-07-uspto"
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "无官方榜单，本站模型均未在 GuacaMol 上报分，不给头条。",
-   "en": "No official board and no site model reports a GuacaMol score, so no headline is given."
-  },
-  "caveat": {
-   "zh": "无官方榜单且本站模型均未报分；项目停更，优化侧被 [[b:bench-19-pmo|PMO]] 固定 10K 调用协议取代；分布任务可被平凡策略刷满。",
-   "en": "No official board and no site model reports a score; unmaintained, with optimization superseded by [[b:bench-19-pmo|PMO]]'s 10K-call protocol; distribution tasks are gameable."
-  },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 0,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
+  "caveats": [
+    {
+      "zh": "真值全是可被直接优化的廉价计算 oracle；无调用预算，平凡改动即可刷满分布任务；优化侧已被 [[b:bench-19-pmo|PMO]] 取代。",
+      "en": "All truths are cheap computed oracles open to direct optimization; there is no oracle-call budget, and trivial edits can fill distribution tasks. [[b:bench-19-pmo|PMO]] superseded it for optimization."
+    },
+    {
+      "zh": "原文中得分最高的方法通过化学质量过滤的比例更低，得分与化学质量存在张力。",
+      "en": "In the original paper the top-scoring methods pass chemical quality filters less often, so score and chemistry quality pull apart."
+    },
+    {
+      "zh": "20 任务简单求和，无置信区间、不要求多种子；头部差距大概率在噪声内。",
+      "en": "The 20 tasks are simply summed with no CIs or seed requirement; top gaps are likely within noise."
+    },
+    {
+      "zh": "重发现与相似度类任务基本被解决；同分异构体与部分 MPO 仍有区分度。",
+      "en": "Rediscovery and similarity tasks are largely solved; isomer and some MPO tasks still discriminate."
+    },
+    {
+      "zh": "未见分数与真实活性或可合成性相关的证据。",
+      "en": "No evidence links scores to real activity or synthesizability."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1811.09621",
+      "title": {
+        "zh": "GuacaMol 论文（arXiv 1811.09621）",
+        "en": "GuacaMol paper (arXiv 1811.09621)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/BenevolentAI/guacamol",
+      "title": {
+        "zh": "GuacaMol 官方仓库",
+        "en": "GuacaMol repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/guacamol/",
+      "title": {
+        "zh": "guacamol（PyPI）",
+        "en": "guacamol on PyPI"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.12823",
+      "title": {
+        "zh": "MOSES 论文（arXiv 1811.12823）",
+        "en": "MOSES paper (arXiv 1811.12823)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/molecularsets/moses",
+      "title": {
+        "zh": "MOSES 仓库",
+        "en": "MOSES repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.12411",
+      "title": {
+        "zh": "PMO 论文（arXiv 2206.12411）",
+        "en": "PMO paper (arXiv 2206.12411)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.01385",
+      "title": {
+        "zh": "样本效率与过滤研究（arXiv 2212.01385）",
+        "en": "Sample efficiency and filtering study (arXiv 2212.01385)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_version",
+      "was": "no formal release",
+      "now": "PyPI releases guacamol 0.3.1 (2018-11-28) to 0.5.5 (2023-09-19)",
+      "reason": {
+        "zh": "PyPI 有正式版本记录，与\"无正式 release\"的说法矛盾。",
+        "en": "PyPI shows formal releases, contradicting the \"no formal release\" statement."
+      },
+      "source_url": "https://pypi.org/project/guacamol/",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "release_milestones.journal_online",
+    "ranking.entries[0]"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/guacamol/"
   }
- },
- "how_to_use": {
-  "zh": "pip 安装 guacamol 生成数据并实现生成器接口；MOSES 用 molsets。建议先用 [[b:bench-19-pmo|PMO]] 的 10K 预算协议，至少 5 个种子；报告 oracle 调用数、AUC Top-10、质量过滤后得分，以及是否用 ChEMBL 以外数据。",
-  "en": "Install guacamol, build the data and implement a generator interface; MOSES uses molsets. Prefer the [[b:bench-19-pmo|PMO]] 10K-budget protocol with at least 5 seeds; report oracle calls, AUC Top-10, quality-filtered scores and any non-ChEMBL data."
- },
- "pairs_with": [
-  "bench-19-pmo",
-  "bench-07-uspto"
- ],
- "caveats": [
-  {
-   "zh": "真值全是可被直接优化的廉价计算 oracle；无调用预算，平凡改动即可刷满分布任务；优化侧已被 [[b:bench-19-pmo|PMO]] 取代。",
-   "en": "All truths are cheap computed oracles open to direct optimization; there is no oracle-call budget, and trivial edits can fill distribution tasks. [[b:bench-19-pmo|PMO]] superseded it for optimization."
-  },
-  {
-   "zh": "原文中得分最高的方法通过化学质量过滤的比例更低，得分与化学质量存在张力。",
-   "en": "In the original paper the top-scoring methods pass chemical quality filters less often, so score and chemistry quality pull apart."
-  },
-  {
-   "zh": "20 任务简单求和，无置信区间、不要求多种子；头部差距大概率在噪声内。",
-   "en": "The 20 tasks are simply summed with no CIs or seed requirement; top gaps are likely within noise."
-  },
-  {
-   "zh": "重发现与相似度类任务基本被解决；同分异构体与部分 MPO 仍有区分度。",
-   "en": "Rediscovery and similarity tasks are largely solved; isomer and some MPO tasks still discriminate."
-  },
-  {
-   "zh": "未见分数与真实活性或可合成性相关的证据。",
-   "en": "No evidence links scores to real activity or synthesizability."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/1811.09621",
-   "title": {
-    "zh": "GuacaMol 论文（arXiv 1811.09621）",
-    "en": "GuacaMol paper (arXiv 1811.09621)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/BenevolentAI/guacamol",
-   "title": {
-    "zh": "GuacaMol 官方仓库",
-    "en": "GuacaMol repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/guacamol/",
-   "title": {
-    "zh": "guacamol（PyPI）",
-    "en": "guacamol on PyPI"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/1811.12823",
-   "title": {
-    "zh": "MOSES 论文（arXiv 1811.12823）",
-    "en": "MOSES paper (arXiv 1811.12823)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/molecularsets/moses",
-   "title": {
-    "zh": "MOSES 仓库",
-    "en": "MOSES repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2206.12411",
-   "title": {
-    "zh": "PMO 论文（arXiv 2206.12411）",
-    "en": "PMO paper (arXiv 2206.12411)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2212.01385",
-   "title": {
-    "zh": "样本效率与过滤研究（arXiv 2212.01385）",
-    "en": "Sample efficiency and filtering study (arXiv 2212.01385)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_version",
-   "was": "no formal release",
-   "now": "PyPI releases guacamol 0.3.1 (2018-11-28) to 0.5.5 (2023-09-19)",
-   "reason": {
-    "zh": "PyPI 有正式版本记录，与\"无正式 release\"的说法矛盾。",
-    "en": "PyPI shows formal releases, contradicting the \"no formal release\" statement."
-   },
-   "source_url": "https://pypi.org/project/guacamol/",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "release_milestones.journal_online",
-  "ranking.entries[0]"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-10-guacamol/",
-  "en": "/bio/benchmark/benchmarks/guacamol/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

@@ -1,410 +1,403 @@
 {
- "id": "model-k-dense",
- "kind": "model",
- "short_slug": "k-dense",
- "names": {
-  "display": {
-   "zh": "K-Dense",
-   "en": "K-Dense"
+  "id": "model-k-dense",
+  "kind": "model",
+  "short_slug": "k-dense",
+  "names": {
+    "display": {
+      "zh": "K-Dense",
+      "en": "K-Dense"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "产品与公司名，无展开全名",
+      "en": "Product and company name with no expanded form"
+    },
+    "aliases": [
+      "K-Dense",
+      "K-Dense Analyst",
+      "K-Dense Web",
+      "K-Dense Beta"
+    ],
+    "ambiguous_aliases": [
+      "K-Dense BYOK",
+      "Scientific Agent Skills"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "产品与公司名，无展开全名",
-   "en": "Product and company name with no expanded form"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "K-Dense Analyst (research system, arXiv paper)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-08-09",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "K-Dense Analyst 论文 arXiv v1 提交",
+            "en": "K-Dense Analyst paper submitted to arXiv (v1)"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2508.07043",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "K-Dense Web (hosted product)",
+        "id_or_null": null,
+        "first_release": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "已读页面均未写明 K-Dense Web 的首次公开日期",
+            "en": "No page read states the first public date of K-Dense Web"
+          },
+          "event_kind": "official-announcement",
+          "timestamp_utc": null,
+          "source_url": "https://www.k-dense.ai",
+          "verification": "unverified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "一条记录同时覆盖 Analyst 与 Web 两个产品；二者的版本对应关系已读页面未明说",
+      "en": "One record covers both Analyst and Web; the pages read do not state how their versions correspond"
+    }
   },
-  "aliases": [
-   "K-Dense",
-   "K-Dense Analyst",
-   "K-Dense Web",
-   "K-Dense Beta"
+  "family_null_reason": null,
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "面向科研分析的多智能体系统，含论文版 Analyst 与托管产品 Web，均不开源",
+    "en": "Multi-agent system for research analysis, with the paper system Analyst and the hosted product Web; neither is open source"
+  },
+  "org": {
+    "names": [
+      "K-Dense",
+      "Biostate AI",
+      "Bayosthiti AI"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "Analyst 论文由 Biostate AI 与 Bayosthiti AI 署名；Web 由 K-Dense 提供，二者关系已读页面未明说",
+    "en": "The Analyst paper is signed by Biostate AI and Bayosthiti AI; Web is offered by K-Dense, and the pages read do not state how they relate"
+  },
+  "country": [
+    "US",
+    "IN"
   ],
-  "ambiguous_aliases": [
-   "K-Dense BYOK",
-   "Scientific Agent Skills"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "K-Dense Analyst (research system, arXiv paper)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-08-09",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "model_class": {
+    "zh": "科研分析多智能体系统",
+    "en": "Research-analysis multi-agent system"
+  },
+  "open_status": {
+    "code": "closed",
+    "weights": "closed",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "Analyst 论文称将保持专有；Web 为付费托管产品。MIT 许可的 BYOK 与 Skills 库是另外的工具",
+      "en": "The Analyst paper says it stays proprietary and Web is a paid hosted product; the MIT-licensed BYOK and skills library are separate tools"
+    }
+  },
+  "first_release": {
+    "date": "2025-08-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "K-Dense Analyst 论文 arXiv v1 提交",
       "en": "K-Dense Analyst paper submitted to arXiv (v1)"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2508.07043",
-     "verification": "verified",
-     "note": null
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2508.07043",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-08-09",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "K-Dense Analyst 论文 arXiv v1 提交",
+        "en": "K-Dense Analyst paper submitted to arXiv (v1)"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2508.07043",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2025-09-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Biostate AI 发布 K-Dense Beta 的新闻稿（转载）",
+        "en": "Biostate AI press release launching K-Dense Beta (syndicated)"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://www.unite.ai/biostate-ai-launches-k-dense-beta-harvard-validates-ai-that-compresses-research-cycles-from-years-to-days/",
+      "verification": "partial",
+      "note": {
+        "zh": "K-Dense Beta 与 Web 的对应关系未核实",
+        "en": "How K-Dense Beta maps to Web is unverified"
+      }
     }
-   },
-   {
-    "name": "K-Dense Web (hosted product)",
-    "id_or_null": null,
-    "first_release": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "已读页面均未写明 K-Dense Web 的首次公开日期",
-      "en": "No page read states the first public date of K-Dense Web"
-     },
-     "event_kind": "official-announcement",
-     "timestamp_utc": null,
-     "source_url": "https://www.k-dense.ai",
-     "verification": "unverified",
-     "note": null
+  },
+  "latest_update": {
+    "date": "2026-03-06",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "K-Dense 博客页标注的更新日期",
+      "en": "\"Updated\" date shown on the K-Dense blog page"
+    },
+    "event_kind": "results-published",
+    "timestamp_utc": null,
+    "source_url": "https://www.k-dense.ai/blog/bixbench-verified-50",
+    "verification": "partial",
+    "description": {
+      "zh": "此后官网到 2026-10 仍发布使用案例与开源工具，未检出 Web 的版本号或新论文",
+      "en": "The site kept posting use cases and open-source tools through 2026-10; no Web version number or new paper found"
+    },
+    "note": {
+      "zh": "页面只显示更新日，无原始发布日",
+      "en": "The page shows an update date but no original publication date"
     }
-   }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "公司 2026-10 仍持续发布；闭源产品本身无版本号",
+    "en": "The company kept publishing through 2026-10; the closed product has no version number"
+  },
+  "what_it_does": {
+    "zh": "把研究问题拆解并自动执行的多智能体系统。Analyst 论文版用双层反馈环与十个专职智能体，在沙箱中编码、复核并写技术报告，底座为 Gemini 2.5 Pro；Web 为托管产品，自称可调用 250 余个数据库并规划、执行、写出研究。",
+    "en": "A multi-agent system that decomposes and executes research questions. The Analyst paper uses two nested feedback loops and ten specialised agents that code in a sandbox, review and write a technical report on Gemini 2.5 Pro; Web is the hosted product, said to access 250+ databases and to plan, run and write up research."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "论文描述为对既有大模型的编排，未说明是否自训练",
+        "en": "Described as orchestration of existing LLMs; own training is not stated"
+      },
+      "source_url": "https://arxiv.org/html/2508.07043v1"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2508.07043v1"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2508.07043v1"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "已读材料中的验证均为计算分析",
+        "en": "Validations in the material read are computational"
+      },
+      "source_url": "https://www.unite.ai/biostate-ai-launches-k-dense-beta-harvard-validates-ai-that-compresses-research-cycles-from-years-to-days/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-29-bixbench",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "BixBench full set (K-Dense Analyst, 29a) and BixBench-Verified-50 subset (K-Dense Web, 29b)",
+      "source_url": "https://arxiv.org/abs/2508.07043",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "全集 29.2% 属 Analyst；Verified-50 的 45/50 属 Web 且为子集；两者不可并排比较",
+        "en": "The 29.2% on the full set is Analyst; 45/50 on Verified-50 is Web on a subset; the two cannot be compared side by side"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "一条记录同时覆盖 Analyst 与 Web 两个产品；二者的版本对应关系已读页面未明说",
-   "en": "One record covers both Analyst and Web; the pages read do not state how their versions correspond"
-  }
- },
- "family_null_reason": null,
- "domain": "text-agents",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "面向科研分析的多智能体系统，含论文版 Analyst 与托管产品 Web，均不开源",
-  "en": "Multi-agent system for research analysis, with the paper system Analyst and the hosted product Web; neither is open source"
- },
- "org": {
-  "names": [
-   "K-Dense",
-   "Biostate AI",
-   "Bayosthiti AI"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "哈佛合作的转录组衰老时钟案例",
+        "en": "Harvard collaboration: transcriptomic aging clock case"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "新闻稿称合作方用 K-Dense 从公共数据构建衰老时钟，成果为预印本；二手转述",
+        "en": "A press release says a collaborator used K-Dense to build an aging clock from public data, reported as a preprint; second-hand"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "Analyst 论文由 Biostate AI 与 Bayosthiti AI 署名；Web 由 K-Dense 提供，二者关系已读页面未明说",
-  "en": "The Analyst paper is signed by Biostate AI and Bayosthiti AI; Web is offered by K-Dense, and the pages read do not state how they relate"
- },
- "country": [
-  "US",
-  "IN"
- ],
- "model_class": {
-  "zh": "科研分析多智能体系统",
-  "en": "Research-analysis multi-agent system"
- },
- "open_status": {
-  "code": "closed",
-  "weights": "closed",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "Analyst 论文称将保持专有；Web 为付费托管产品。MIT 许可的 BYOK 与 Skills 库是另外的工具",
-   "en": "The Analyst paper says it stays proprietary and Web is a paid hosted product; the MIT-licensed BYOK and skills library are separate tools"
-  }
- },
- "first_release": {
-  "date": "2025-08-09",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "K-Dense Analyst 论文 arXiv v1 提交",
-   "en": "K-Dense Analyst paper submitted to arXiv (v1)"
+  "claimed_advantage": {
+    "zh": "开发方称：Analyst 在 BixBench 全集上 29.2%，比最佳对照 GPT-5 高 6.3 个百分点；Web 在 Verified-50 上 45/50（90.0%）。",
+    "en": "Developers report: Analyst scores 29.2% on the full BixBench, 6.3 points above GPT-5; Web scores 45/50 (90.0%) on Verified-50."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2508.07043",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-08-09",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "K-Dense Analyst 论文 arXiv v1 提交",
-    "en": "K-Dense Analyst paper submitted to arXiv (v1)"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2508.07043",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方复现；Verified-50 整理方 Phylo 的页面不列 K-Dense",
+    "en": "No third-party reproduction found; the page of Phylo, which curated Verified-50, does not list K-Dense"
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2025-09-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Biostate AI 发布 K-Dense Beta 的新闻稿（转载）",
-    "en": "Biostate AI press release launching K-Dense Beta (syndicated)"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://www.unite.ai/biostate-ai-launches-k-dense-beta-harvard-validates-ai-that-compresses-research-cycles-from-years-to-days/",
-   "verification": "partial",
-   "note": {
-    "zh": "K-Dense Beta 与 Web 的对应关系未核实",
-    "en": "How K-Dense Beta maps to Web is unverified"
-   }
-  }
- },
- "latest_update": {
-  "date": "2026-03-06",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "K-Dense 博客页标注的更新日期",
-   "en": "\"Updated\" date shown on the K-Dense blog page"
+  "background": {
+    "org_profile": {
+      "zh": "K-Dense（开源许可证署名 K-Dense Inc.）提供科研智能体产品；Analyst 论文署名 Biostate AI（美国帕洛阿尔托）与 Bayosthiti AI（印度班加罗尔）。",
+      "en": "K-Dense (named K-Dense Inc. in its open-source licence) offers research-agent products; the Analyst paper is signed by Biostate AI (Palo Alto, USA) and Bayosthiti AI (Bengaluru, India)."
+    },
+    "funding": {
+      "zh": "K-Dense 官网列 Accel、Accel Atoms、Google AI Futures Fund 为支持方；2026-03 入选后两者的 AI 批次，金额未披露。Biostate AI 称 2025 年 A 轮 1,200 万美元由 Accel 领投。",
+      "en": "K-Dense's site lists Accel, Accel Atoms and Google AI Futures Fund as backers and it joined their 2026-03 AI cohort, amount undisclosed. Biostate AI says its 2025 Series A of USD 12M was led by Accel."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "Biostate AI 2025-09-17 新闻稿称 K-Dense Beta 是其平台，限设计合作伙伴；官网另列付费产品 K-Dense Web、Faraday、Enterprise 与免费开源工具。",
+      "en": "Biostate AI's 2025-09-17 press release calls K-Dense Beta part of its platform, limited to design partners; the site also lists paid K-Dense Web, Faraday, Enterprise and free open-source tools."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "event_kind": "results-published",
-  "timestamp_utc": null,
-  "source_url": "https://www.k-dense.ai/blog/bixbench-verified-50",
-  "verification": "partial",
-  "description": {
-   "zh": "此后官网到 2026-10 仍发布使用案例与开源工具，未检出 Web 的版本号或新论文",
-   "en": "The site kept posting use cases and open-source tools through 2026-10; no Web version number or new paper found"
+  "reading_notes": [
+    {
+      "zh": "全集数字属 Analyst（Gemini 2.5 Pro 底座），Verified-50 数字属 Web；Web 在全集上没有成绩。",
+      "en": "The full-set figure belongs to Analyst (Gemini 2.5 Pro backend) and the Verified-50 figure to Web; Web has no full-set result."
+    },
+    {
+      "zh": "Verified-50 是 Phylo 整理的 50 题子集，Web 数字为开发方自跑，其他系统分数引自 Phylo 页面。",
+      "en": "Verified-50 is a 50-question subset curated by Phylo; the Web figure is a developer run and other systems' scores come from Phylo's page."
+    },
+    {
+      "zh": "两项数字的题量、判分与运行条件不同，不能互相换算。",
+      "en": "The two figures differ in question set, grading and run conditions and cannot be converted."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "闭源，分数均为开发方自报；博客自己提醒提示词、工具与运行条件会影响结果。",
+      "en": "Closed source and all scores self-reported; the blog itself warns that prompts, tools and run conditions affect results."
+    },
+    {
+      "zh": "另有来源称全集为 34.4%，未能在原文核到，本记录不采用。",
+      "en": "One source gives 34.4% for the full set; it could not be found in the original paper and is not used."
+    },
+    {
+      "zh": "新闻稿称 K-Dense 是 Biostate AI 的产品，官网与 2026 年资料视其为独立公司，已读页面未说明是否分拆。",
+      "en": "A press release calls K-Dense a Biostate AI product while the site and 2026 material treat it as a separate company; the pages read do not say whether it was spun out."
+    },
+    {
+      "zh": "BixBench 版本只确认到 296 题（v1）；Web 的模型后端与重复次数博客未写明。",
+      "en": "Only the 296-question BixBench v1 is confirmed; the blog does not state Web's model backend or number of runs."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2508.07043",
+      "title": {
+        "zh": "K-Dense Analyst 论文（arXiv 摘要页）",
+        "en": "K-Dense Analyst paper (arXiv abstract)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2508.07043v1",
+      "title": {
+        "zh": "K-Dense Analyst 论文（arXiv v1 全文）",
+        "en": "K-Dense Analyst paper (arXiv v1 full text)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://www.k-dense.ai/blog/bixbench-verified-50",
+      "title": {
+        "zh": "K-Dense 博客：BixBench-Verified-50",
+        "en": "K-Dense blog: BixBench-Verified-50"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://www.k-dense.ai",
+      "title": {
+        "zh": "K-Dense 官网",
+        "en": "K-Dense website"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+      "title": {
+        "zh": "Phylo：Verified-50 与榜单说明",
+        "en": "Phylo: Verified-50 and comparison write-up"
+      },
+      "kind": "second-hand",
+      "date": null
+    },
+    {
+      "url": "https://www.unite.ai/biostate-ai-launches-k-dense-beta-harvard-validates-ai-that-compresses-research-cycles-from-years-to-days/",
+      "title": {
+        "zh": "Biostate AI K-Dense Beta 新闻稿（转载）",
+        "en": "Biostate AI K-Dense Beta press release (syndicated)"
+      },
+      "kind": "press",
+      "date": null
+    },
+    {
+      "url": "https://atoms.accel.com/news/meet-the-startups-in-ai-cohort-2026",
+      "title": {
+        "zh": "Accel Atoms 2026 批次页",
+        "en": "Accel Atoms 2026 cohort page"
+      },
+      "kind": "press",
+      "date": null
+    },
+    {
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "title": {
+        "zh": "K-Dense 开源技能库（含许可证署名）",
+        "en": "K-Dense open-source skills library (licence header)"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "family.members[1].first_release (K-Dense Web first public date)",
+    "country (K-Dense own location)",
+    "release_milestones.official_announcement (K-Dense Beta vs Web)",
+    "latest_update (no version number)",
+    "background.funding (amounts)"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/k-dense/"
   },
-  "note": {
-   "zh": "页面只显示更新日，无原始发布日",
-   "en": "The page shows an update date but no original publication date"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "公司 2026-10 仍持续发布；闭源产品本身无版本号",
-  "en": "The company kept publishing through 2026-10; the closed product has no version number"
- },
- "what_it_does": {
-  "zh": "把研究问题拆解并自动执行的多智能体系统。Analyst 论文版用双层反馈环与十个专职智能体，在沙箱中编码、复核并写技术报告，底座为 Gemini 2.5 Pro；Web 为托管产品，自称可调用 250 余个数据库并规划、执行、写出研究。",
-  "en": "A multi-agent system that decomposes and executes research questions. The Analyst paper uses two nested feedback loops and ten specialised agents that code in a sandbox, review and write a technical report on Gemini 2.5 Pro; Web is the hosted product, said to access 250+ databases and to plan, run and write up research."
- },
- "training_data": {
-  "a_public": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "论文描述为对既有大模型的编排，未说明是否自训练",
-    "en": "Described as orchestration of existing LLMs; own training is not stated"
-   },
-   "source_url": "https://arxiv.org/html/2508.07043v1"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-official-protocol": 1
+    }
   },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2508.07043v1"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2508.07043v1"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "已读材料中的验证均为计算分析",
-    "en": "Validations in the material read are computational"
-   },
-   "source_url": "https://www.unite.ai/biostate-ai-launches-k-dense-beta-harvard-validates-ai-that-compresses-research-cycles-from-years-to-days/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-29-bixbench",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "BixBench full set (K-Dense Analyst, 29a) and BixBench-Verified-50 subset (K-Dense Web, 29b)",
-   "source_url": "https://arxiv.org/abs/2508.07043",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "全集 29.2% 属 Analyst；Verified-50 的 45/50 属 Web 且为子集；两者不可并排比较",
-    "en": "The 29.2% on the full set is Analyst; 45/50 on Verified-50 is Web on a subset; the two cannot be compared side by side"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "哈佛合作的转录组衰老时钟案例",
-    "en": "Harvard collaboration: transcriptomic aging clock case"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "新闻稿称合作方用 K-Dense 从公共数据构建衰老时钟，成果为预印本；二手转述",
-    "en": "A press release says a collaborator used K-Dense to build an aging clock from public data, reported as a preprint; second-hand"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：Analyst 在 BixBench 全集上 29.2%，比最佳对照 GPT-5 高 6.3 个百分点；Web 在 Verified-50 上 45/50（90.0%）。",
-  "en": "Developers report: Analyst scores 29.2% on the full BixBench, 6.3 points above GPT-5; Web scores 45/50 (90.0%) on Verified-50."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方复现；Verified-50 整理方 Phylo 的页面不列 K-Dense",
-  "en": "No third-party reproduction found; the page of Phylo, which curated Verified-50, does not list K-Dense"
- },
- "background": {
-  "org_profile": {
-   "zh": "K-Dense（开源许可证署名 K-Dense Inc.）提供科研智能体产品；Analyst 论文署名 Biostate AI（美国帕洛阿尔托）与 Bayosthiti AI（印度班加罗尔）。",
-   "en": "K-Dense (named K-Dense Inc. in its open-source licence) offers research-agent products; the Analyst paper is signed by Biostate AI (Palo Alto, USA) and Bayosthiti AI (Bengaluru, India)."
-  },
-  "funding": {
-   "zh": "K-Dense 官网列 Accel、Accel Atoms、Google AI Futures Fund 为支持方；2026-03 入选后两者的 AI 批次，金额未披露。Biostate AI 称 2025 年 A 轮 1,200 万美元由 Accel 领投。",
-   "en": "K-Dense's site lists Accel, Accel Atoms and Google AI Futures Fund as backers and it joined their 2026-03 AI cohort, amount undisclosed. Biostate AI says its 2025 Series A of USD 12M was led by Accel."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "Biostate AI 2025-09-17 新闻稿称 K-Dense Beta 是其平台，限设计合作伙伴；官网另列付费产品 K-Dense Web、Faraday、Enterprise 与免费开源工具。",
-   "en": "Biostate AI's 2025-09-17 press release calls K-Dense Beta part of its platform, limited to design partners; the site also lists paid K-Dense Web, Faraday, Enterprise and free open-source tools."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "全集数字属 Analyst（Gemini 2.5 Pro 底座），Verified-50 数字属 Web；Web 在全集上没有成绩。",
-   "en": "The full-set figure belongs to Analyst (Gemini 2.5 Pro backend) and the Verified-50 figure to Web; Web has no full-set result."
-  },
-  {
-   "zh": "Verified-50 是 Phylo 整理的 50 题子集，Web 数字为开发方自跑，其他系统分数引自 Phylo 页面。",
-   "en": "Verified-50 is a 50-question subset curated by Phylo; the Web figure is a developer run and other systems' scores come from Phylo's page."
-  },
-  {
-   "zh": "两项数字的题量、判分与运行条件不同，不能互相换算。",
-   "en": "The two figures differ in question set, grading and run conditions and cannot be converted."
-  }
- ],
- "caveats": [
-  {
-   "zh": "闭源，分数均为开发方自报；博客自己提醒提示词、工具与运行条件会影响结果。",
-   "en": "Closed source and all scores self-reported; the blog itself warns that prompts, tools and run conditions affect results."
-  },
-  {
-   "zh": "另有来源称全集为 34.4%，未能在原文核到，本记录不采用。",
-   "en": "One source gives 34.4% for the full set; it could not be found in the original paper and is not used."
-  },
-  {
-   "zh": "新闻稿称 K-Dense 是 Biostate AI 的产品，官网与 2026 年资料视其为独立公司，已读页面未说明是否分拆。",
-   "en": "A press release calls K-Dense a Biostate AI product while the site and 2026 material treat it as a separate company; the pages read do not say whether it was spun out."
-  },
-  {
-   "zh": "BixBench 版本只确认到 296 题（v1）；Web 的模型后端与重复次数博客未写明。",
-   "en": "Only the 296-question BixBench v1 is confirmed; the blog does not state Web's model backend or number of runs."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2508.07043",
-   "title": {
-    "zh": "K-Dense Analyst 论文（arXiv 摘要页）",
-    "en": "K-Dense Analyst paper (arXiv abstract)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2508.07043v1",
-   "title": {
-    "zh": "K-Dense Analyst 论文（arXiv v1 全文）",
-    "en": "K-Dense Analyst paper (arXiv v1 full text)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://www.k-dense.ai/blog/bixbench-verified-50",
-   "title": {
-    "zh": "K-Dense 博客：BixBench-Verified-50",
-    "en": "K-Dense blog: BixBench-Verified-50"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://www.k-dense.ai",
-   "title": {
-    "zh": "K-Dense 官网",
-    "en": "K-Dense website"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
-   "title": {
-    "zh": "Phylo：Verified-50 与榜单说明",
-    "en": "Phylo: Verified-50 and comparison write-up"
-   },
-   "kind": "second-hand",
-   "date": null
-  },
-  {
-   "url": "https://www.unite.ai/biostate-ai-launches-k-dense-beta-harvard-validates-ai-that-compresses-research-cycles-from-years-to-days/",
-   "title": {
-    "zh": "Biostate AI K-Dense Beta 新闻稿（转载）",
-    "en": "Biostate AI K-Dense Beta press release (syndicated)"
-   },
-   "kind": "press",
-   "date": null
-  },
-  {
-   "url": "https://atoms.accel.com/news/meet-the-startups-in-ai-cohort-2026",
-   "title": {
-    "zh": "Accel Atoms 2026 批次页",
-    "en": "Accel Atoms 2026 cohort page"
-   },
-   "kind": "press",
-   "date": null
-  },
-  {
-   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-   "title": {
-    "zh": "K-Dense 开源技能库（含许可证署名）",
-    "en": "K-Dense open-source skills library (licence header)"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "family.members[1].first_release (K-Dense Web first public date)",
-  "country (K-Dense own location)",
-  "release_milestones.official_announcement (K-Dense Beta vs Web)",
-  "latest_update (no version number)",
-  "background.funding (amounts)"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-k-dense/",
-  "en": "/bio/benchmark/models/k-dense/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-official-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

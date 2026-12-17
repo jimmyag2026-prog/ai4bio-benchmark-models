@@ -1,782 +1,776 @@
 {
- "id": "bench-29-bixbench",
- "kind": "benchmark",
- "nn": "29",
- "short_slug": "bixbench",
- "names": {
-  "display": {
-   "zh": "BixBench",
-   "en": "BixBench"
+  "id": "bench-29-bixbench",
+  "kind": "benchmark",
+  "nn": "29",
+  "short_slug": "bixbench",
+  "names": {
+    "display": {
+      "zh": "BixBench",
+      "en": "BixBench"
+    },
+    "full": {
+      "zh": "生物信息分析 agent 评测（BixBench）",
+      "en": "A benchmark for bioinformatics analysis agents (BixBench)"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "BixBench",
+      "BixBench v1.5",
+      "BixBench3"
+    ],
+    "ambiguous_aliases": [
+      "Verified-50"
+    ]
   },
-  "full": {
-   "zh": "生物信息分析 agent 评测（BixBench）",
-   "en": "A benchmark for bioinformatics analysis agents (BixBench)"
+  "family": null,
+  "family_null_reason": {
+    "zh": "后继版本由另一家机构运营、任务与指标都不同，本站单列，不作同一家族。",
+    "en": "The successor is run by a different organisation with different tasks and metrics, so it is listed separately rather than as one family."
   },
-  "full_null_reason": null,
-  "aliases": [
-   "BixBench",
-   "BixBench v1.5",
-   "BixBench3"
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "E",
+  "type_note": {
+    "zh": "可执行的容器化评测环境，按结论判分",
+    "en": "Executable containerised evaluation environment, graded on conclusions"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "真值为已发表分析的结论，非实验验证",
+      "en": "Truth is the conclusions of published analyses, not experimental validation"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "FutureHouse",
+      "ScienceMachine"
+    ],
+    "org_type": "nonprofit-institute"
+  },
+  "one_liner": {
+    "zh": "让 agent 在容器里对真实数据写代码做生信分析，并按结论判分",
+    "en": "Agents write and run code on real data in a container to do bioinformatics analyses, graded on their conclusions."
+  },
+  "first_release": {
+    "date": "2025-02-28",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "论文 arXiv v1（2025-02-28）；数据集托管页的创建日早一天，但创建不等于公开可用。",
+      "en": "The paper's arXiv v1 (2025-02-28); the dataset hosting page was created a day earlier, but creation does not prove public availability."
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2503.00096",
+    "verification": "partial",
+    "note": {
+      "zh": "托管页创建日不作首发",
+      "en": "The hosting page's creation date is not used as first release"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-02-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "论文 arXiv v1",
+        "en": "The paper's arXiv v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2503.00096",
+      "verification": "partial",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-10-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方仓库最后一次合入",
+        "en": "Last merge in the official repository"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/Future-House/BixBench",
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-10-16",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "后继版本官方榜单页上的条目日期",
+      "en": "Entry dates on the successor's official leaderboard page"
+    },
+    "event_kind": "leaderboard-entry",
+    "timestamp_utc": null,
+    "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+    "verification": "partial",
+    "note": {
+      "zh": "榜单页只有逐条发布日，无整体快照日",
+      "en": "The board page carries per-entry publish dates but no overall snapshot date"
+    },
+    "description": {
+      "zh": "后继版本的榜单新增一条模型条目；原版本的最近事件是论文修订与仓库合入。",
+      "en": "A new model entry appeared on the successor's leaderboard; the original's latest events are a paper revision and a repository merge."
+    }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "组织方未公告原版本的新一版或新一轮评测。",
+    "en": "The organisers have not announced a new version or round for the original benchmark."
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "活跃；后继版本有官方榜单并在持续更新",
+    "en": "Active; the successor has an official board that keeps updating"
+  },
+  "scale": {
+    "summary": {
+      "zh": "初版 53 个 capsule、296 题；修订版约 61 个 capsule、205 题。",
+      "en": "First version: 53 capsules and 296 questions; the revision: about 61 capsules and 205 questions."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "capsule 数",
+          "en": "Capsules"
+        },
+        "value": "53",
+        "unit": null,
+        "version": "v1"
+      },
+      {
+        "label": {
+          "zh": "题目数",
+          "en": "Questions"
+        },
+        "value": "296",
+        "unit": null,
+        "version": "v1"
+      },
+      {
+        "label": {
+          "zh": "capsule 数",
+          "en": "Capsules"
+        },
+        "value": "约 61",
+        "unit": null,
+        "version": "v3 / repository v1.5"
+      },
+      {
+        "label": {
+          "zh": "题目数",
+          "en": "Questions"
+        },
+        "value": "205",
+        "unit": null,
+        "version": "v3 / repository v1.5"
+      },
+      {
+        "label": {
+          "zh": "后继版本任务数",
+          "en": "Tasks in the successor"
+        },
+        "value": "20",
+        "unit": null,
+        "version": "successor"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "无实验；版本更新是过滤式修订，不新增数据。",
+    "en": "No experiments; version updates are filtering revisions rather than new data."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "agent 在真实数据集上写并运行代码，完成多步生信分析，按结论判分。",
+      "en": "Agents write and run code on real datasets to complete multi-step bioinformatics analyses, graded on their conclusions."
+    },
+    "truth": {
+      "zh": "专家分析笔记本给出的结论，不是湿实验测量。",
+      "en": "Conclusions from expert analysis notebooks, not wet-lab measurements."
+    },
+    "metric_primary": {
+      "zh": "开放作答准确率（由模型判分）",
+      "en": "Open-answer accuracy, graded by a model"
+    },
+    "metric_secondary": [
+      {
+        "zh": "选择题准确率（含与不含“信息不足”选项）",
+        "en": "Multiple-choice accuracy, with and without a refusal option"
+      }
+    ],
+    "version_traps": {
+      "zh": "必须写明版本与子集：初版、修订版、第三方核验子集与后继版本的题量和指标都不同。",
+      "en": "State the version and subset: the first version, the revision, the third-party verified subset and the successor differ in question count and metric."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
+      "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+    },
+    "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
+    "snapshot_date": {
+      "date": "2026-11-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "gemini-4-argon",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "0.523",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
+          "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+        },
+        "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-16",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+        "note": {
+          "zh": "榜单第一名；条目标注的发布日为 2026-10-16",
+          "en": "Board top entry; the entry's published date is 2026-10-16"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "claude-fable-5.1 (with fallback)",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "0.515",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
+          "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+        },
+        "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
+        "source_type": "board",
+        "date": {
+          "date": "2026-09-21",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+        "note": {
+          "zh": "模型名按榜单原样抄录",
+          "en": "Model name copied verbatim from the board"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "claude-opus-5.5",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "0.502",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
+          "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+        },
+        "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
+        "source_type": "board",
+        "date": {
+          "date": "2026-09-30",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+        "note": null,
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 4,
+        "model_label": "gpt-6-astra",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "0.492",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
+          "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+        },
+        "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
+        "source_type": "board",
+        "date": {
+          "date": "2026-09-21",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+        "note": null,
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 5,
+        "model_label": "grok-4.6",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "0.488",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
+          "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+        },
+        "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
+        "source_type": "board",
+        "date": {
+          "date": "2026-09-21",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+        "note": {
+          "zh": "榜单共列 20 个模型，末位为 0.000",
+          "en": "The board lists 20 models, with the last at 0.000"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "Biomni",
+        "model_id": "model-biomni",
+        "site_model": true,
+        "score": "52.2% (full set) / 88.7% (Verified-50)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
+          "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+        },
+        "eval_set": "Original BixBench: full set, plus a third-party verified subset of 50 questions",
+        "source_type": "self",
+        "date": {
+          "date": "2026-02-03",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+        "note": {
+          "zh": "原版本而非后继版本；由其开发方自己跑，不与榜单同列",
+          "en": "On the original, not the successor; run by its own developer, so not ranked against the board"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "Kosmos/Edison Analysis",
+        "model_id": "model-kosmos",
+        "site_model": true,
+        "score": "46% (Edison self-report, full set); 42.4% full set / 78.0% Verified-50 (Phylo re-run)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
+          "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+        },
+        "eval_set": "Original BixBench: full set, plus a third-party verified subset of 50 questions",
+        "source_type": "third",
+        "date": {
+          "date": "2026-02-03",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+        "note": {
+          "zh": "原版本；自报方与后继版本的运营方同属一家，存在利益关联",
+          "en": "On the original; the self-reporting party is tied to the successor's operator"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": null,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "唯一的官方榜单属于后继版本，任务与指标都不同，与原版本的准确率不可比；原版本没有官方榜单，也没有官方核验子集，相关条目是自报或第三方数字。",
+      "en": "The only official board belongs to the successor, whose tasks and metric differ and do not compare with the original's accuracy; the original has no official board and no official verified subset, so those rows are self-reported or third-party numbers."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-frontier-llms",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arxiv.org/html/2503.00096v3",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "后继版本官方榜单；按模型集合计一格",
+        "en": "Successor's official board; counted as one family cell"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-kosmos",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://edisonscientific.com/news/introducing-edison-analysis",
+      "evidence_site_page_only": false,
+      "confidence": "low",
+      "verification": "unverified",
+      "note": {
+        "zh": "在原版本上的自报，产品与本站条目的对应关系不清，且不在后继榜单上",
+        "en": "Self-report on the original; the product's mapping to this site entry is unclear and it is not on the successor's board"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-biomni",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由其开发方在全集与核验子集上跑，使用自带 agent 框架",
+        "en": "Run by its developer on the full set and a verified subset with its own agent harness"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-co-scientist",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/2502.18864",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "官方材料中未检出相关报告",
+        "en": "No report found in official materials"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-gpt-rosalind",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://the-decoder.com/openai-launches-gpt-rosalind-a-reasoning-model-built-for-life-sciences-research/",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "disputed",
+      "note": {
+        "zh": "版本未说明，数字仅见二手报道",
+        "en": "Version unspecified and the numbers appear only in second-hand reports"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-intern-s",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "官方材料中未检出相关报告",
+        "en": "No report found in official materials"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-quine",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "官方材料中未检出相关报告",
+        "en": "No report found in official materials"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-verid",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "官方材料中未检出相关报告",
+        "en": "No report found in official materials"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-k-dense",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2508.07043",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "论文称较所比较的最佳大模型 GPT-5（22.9%）高 6.3 个百分点；是 K-Dense Analyst，不是 K-Dense Web",
+        "en": "The paper states it is 6.3 points above the best compared LLM, GPT-5 (22.9%); this is K-Dense Analyst, not K-Dense Web"
+      },
+      "resolution": {
+        "zh": "同一条目含两个产品：Analyst 报全集（官方口径），Web 报 Verified-50 子集（修改口径）",
+        "en": "The entry covers two products: Analyst reports the full set (official protocol) and Web reports the Verified-50 subset (modified protocol)"
+      }
+    }
   ],
-  "ambiguous_aliases": [
-   "Verified-50"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "后继版本由另一家机构运营、任务与指标都不同，本站单列，不作同一家族。",
-  "en": "The successor is run by a different organisation with different tasks and metrics, so it is listed separately rather than as one family."
- },
- "domain": "text-agents",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "E",
- "type_note": {
-  "zh": "可执行的容器化评测环境，按结论判分",
-  "en": "Executable containerised evaluation environment, graded on conclusions"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "真值为已发表分析的结论，非实验验证",
-   "en": "Truth is the conclusions of published analyses, not experimental validation"
-  }
- },
- "publisher": {
-  "orgs": [
-   "FutureHouse",
-   "ScienceMachine"
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 4,
+    "by_relation": {
+      "official-participation": 1,
+      "self-reported-official-protocol": 2,
+      "self-reported-modified-protocol": 1,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 5
+    }
+  },
+  "how_to_use": {
+    "zh": "按官方环境在容器内跑 agent，对每个 capsule 产出分析结论并用官方判分脚本计分，不需自补湿实验。报告须写明版本、题量、是否用核验子集、判分模型与 agent 框架，并区分开放作答与选择题；后继版本的分数不得与原版本混比。可搭配 [[b:bench-18-labbench|LAB-Bench]] 与 [[b:bench-41-bioml-bench|BioML-bench]]。",
+    "en": "Run the agent inside the official container environment, produce conclusions per capsule and score them with the official grader; no wet lab of your own is needed. Report the version, question count, whether a verified subset was used, the grading model and the agent harness, and separate open answers from multiple choice. Successor scores must not be mixed with the original's. Pair with [[b:bench-18-labbench|LAB-Bench]] and [[b:bench-41-bioml-bench|BioML-bench]]."
+  },
+  "pairs_with": [
+    "bench-18-labbench",
+    "bench-41-bioml-bench",
+    "bench-42-biomysterybench",
+    "bench-23-bioasq"
   ],
-  "org_type": "nonprofit-institute"
- },
- "one_liner": {
-  "zh": "让 agent 在容器里对真实数据写代码做生信分析，并按结论判分",
-  "en": "Agents write and run code on real data in a container to do bioinformatics analyses, graded on their conclusions."
- },
- "first_release": {
-  "date": "2025-02-28",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "论文 arXiv v1（2025-02-28）；数据集托管页的创建日早一天，但创建不等于公开可用。",
-   "en": "The paper's arXiv v1 (2025-02-28); the dataset hosting page was created a day earlier, but creation does not prove public availability."
-  },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2503.00096",
-  "verification": "partial",
-  "note": {
-   "zh": "托管页创建日不作首发",
-   "en": "The hosting page's creation date is not used as first release"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-02-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "论文 arXiv v1",
-    "en": "The paper's arXiv v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2503.00096",
-   "verification": "partial",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-10-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方仓库最后一次合入",
-    "en": "Last merge in the official repository"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/Future-House/BixBench",
-   "verification": "partial",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-10-16",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "后继版本官方榜单页上的条目日期",
-   "en": "Entry dates on the successor's official leaderboard page"
-  },
-  "event_kind": "leaderboard-entry",
-  "timestamp_utc": null,
-  "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-  "verification": "partial",
-  "note": {
-   "zh": "榜单页只有逐条发布日，无整体快照日",
-   "en": "The board page carries per-entry publish dates but no overall snapshot date"
-  },
-  "description": {
-   "zh": "后继版本的榜单新增一条模型条目；原版本的最近事件是论文修订与仓库合入。",
-   "en": "A new model entry appeared on the successor's leaderboard; the original's latest events are a paper revision and a repository merge."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "组织方未公告原版本的新一版或新一轮评测。",
-  "en": "The organisers have not announced a new version or round for the original benchmark."
- },
- "status": "active",
- "status_note": {
-  "zh": "活跃；后继版本有官方榜单并在持续更新",
-  "en": "Active; the successor has an official board that keeps updating"
- },
- "scale": {
-  "summary": {
-   "zh": "初版 53 个 capsule、296 题；修订版约 61 个 capsule、205 题。",
-   "en": "First version: 53 capsules and 296 questions; the revision: about 61 capsules and 205 questions."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "capsule 数",
-     "en": "Capsules"
+  "caveats": [
+    {
+      "zh": "真值出自单人分析，存在题目歧义与错误答案，第三方核验子集上的分数明显更高。",
+      "en": "The truth comes from a single analyst, with ambiguous questions and some wrong answers; scores on a third-party verified subset are markedly higher."
     },
-    "value": "53",
-    "unit": null,
-    "version": "v1"
-   },
-   {
-    "label": {
-     "zh": "题目数",
-     "en": "Questions"
+    {
+      "zh": "选择题版本信号很弱，开放作答由模型判分，判分器本身是误差来源。",
+      "en": "The multiple-choice version carries little signal, and open answers are graded by a model, which is itself a source of error."
     },
-    "value": "296",
-    "unit": null,
-    "version": "v1"
-   },
-   {
-    "label": {
-     "zh": "capsule 数",
-     "en": "Capsules"
+    {
+      "zh": "数据与题目公开，存在训练污染风险，且无时间冻结。",
+      "en": "The data and questions are public, so contamination is a risk and there is no time freeze."
     },
-    "value": "约 61",
-    "unit": null,
-    "version": "v3 / repository v1.5"
-   },
-   {
-    "label": {
-     "zh": "题目数",
-     "en": "Questions"
+    {
+      "zh": "引用分数必须标版本：各版本题量与子集不同，数值不可直接比较。",
+      "en": "Scores must state the version: question counts and subsets differ, so numbers do not compare directly."
     },
-    "value": "205",
-    "unit": null,
-    "version": "v3 / repository v1.5"
-   },
-   {
-    "label": {
-     "zh": "后继版本任务数",
-     "en": "Tasks in the successor"
-    },
-    "value": "20",
-    "unit": null,
-    "version": "successor"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "无实验；版本更新是过滤式修订，不新增数据。",
-  "en": "No experiments; version updates are filtering revisions rather than new data."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "agent 在真实数据集上写并运行代码，完成多步生信分析，按结论判分。",
-   "en": "Agents write and run code on real datasets to complete multi-step bioinformatics analyses, graded on their conclusions."
-  },
-  "truth": {
-   "zh": "专家分析笔记本给出的结论，不是湿实验测量。",
-   "en": "Conclusions from expert analysis notebooks, not wet-lab measurements."
-  },
-  "metric_primary": {
-   "zh": "开放作答准确率（由模型判分）",
-   "en": "Open-answer accuracy, graded by a model"
-  },
-  "metric_secondary": [
-   {
-    "zh": "选择题准确率（含与不含“信息不足”选项）",
-    "en": "Multiple-choice accuracy, with and without a refusal option"
-   }
+    {
+      "zh": "后继版本由商业机构运营并自报成绩，存在利益关联。",
+      "en": "The successor is operated by a commercial organisation that also self-reports results, which is a conflict of interest."
+    }
   ],
-  "version_traps": {
-   "zh": "必须写明版本与子集：初版、修订版、第三方核验子集与后继版本的题量和指标都不同。",
-   "en": "State the version and subset: the first version, the revision, the third-party verified subset and the successor differ in question count and metric."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
-   "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
-  },
-  "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
-  "snapshot_date": {
-   "date": "2026-11-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "gemini-4-argon",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "0.523",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
-     "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2503.00096",
+      "title": {
+        "zh": "原论文",
+        "en": "Original paper"
+      },
+      "kind": "preprint",
+      "date": null
     },
-    "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-16",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-     "verification": "verified",
-     "note": null
+    {
+      "url": "https://github.com/Future-House/BixBench",
+      "title": {
+        "zh": "官方仓库与评测环境",
+        "en": "Official repository and evaluation environment"
+      },
+      "kind": "repository",
+      "date": null
     },
-    "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-    "note": {
-     "zh": "榜单第一名；条目标注的发布日为 2026-10-16",
-     "en": "Board top entry; the entry's published date is 2026-10-16"
+    {
+      "url": "https://huggingface.co/datasets/futurehouse/BixBench",
+      "title": {
+        "zh": "官方数据集托管页",
+        "en": "Official dataset hosting page"
+      },
+      "kind": "repository",
+      "date": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "claude-fable-5.1 (with fallback)",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "0.515",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
-     "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
+    {
+      "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+      "title": {
+        "zh": "后继版本官方榜单页",
+        "en": "Official board page of the successor"
+      },
+      "kind": "leaderboard",
+      "date": null
     },
-    "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
-    "source_type": "board",
-    "date": {
-     "date": "2026-09-21",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-    "note": {
-     "zh": "模型名按榜单原样抄录",
-     "en": "Model name copied verbatim from the board"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "claude-opus-5.5",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "0.502",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
-     "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
-    },
-    "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
-    "source_type": "board",
-    "date": {
-     "date": "2026-09-30",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-    "note": null,
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 4,
-    "model_label": "gpt-6-astra",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "0.492",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
-     "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
-    },
-    "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
-    "source_type": "board",
-    "date": {
-     "date": "2026-09-21",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-    "note": null,
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 5,
-    "model_label": "grok-4.6",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "0.488",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
-     "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
-    },
-    "eval_set": "BixBench3 (successor benchmark, 20 research-study-scale tasks)",
-    "source_type": "board",
-    "date": {
-     "date": "2026-09-21",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-    "note": {
-     "zh": "榜单共列 20 个模型，末位为 0.000",
-     "en": "The board lists 20 models, with the last at 0.000"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "Biomni",
-    "model_id": "model-biomni",
-    "site_model": true,
-    "score": "52.2% (full set) / 88.7% (Verified-50)",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
-     "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
-    },
-    "eval_set": "Original BixBench: full set, plus a third-party verified subset of 50 questions",
-    "source_type": "self",
-    "date": {
-     "date": "2026-02-03",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
-    "note": {
-     "zh": "原版本而非后继版本；由其开发方自己跑，不与榜单同列",
-     "en": "On the original, not the successor; run by its own developer, so not ranked against the board"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "Kosmos/Edison Analysis",
-    "model_id": "model-kosmos",
-    "site_model": true,
-    "score": "46% (Edison self-report, full set); 42.4% full set / 78.0% Verified-50 (Phylo re-run)",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均分（后继版本 20 个任务，按源论文程序化判分）",
-     "en": "Average score over the successor's 20 tasks, scored programmatically against source papers"
-    },
-    "eval_set": "Original BixBench: full set, plus a third-party verified subset of 50 questions",
-    "source_type": "third",
-    "date": {
-     "date": "2026-02-03",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
-    "note": {
-     "zh": "原版本；自报方与后继版本的运营方同属一家，存在利益关联",
-     "en": "On the original; the self-reporting party is tied to the successor's operator"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+      "title": {
+        "zh": "第三方核验子集与复跑的博客",
+        "en": "Blog describing a third-party verified subset and re-runs"
+      },
+      "kind": "company-blog",
+      "date": null
+    }
   ],
-  "headline": 0,
-  "best_site_model": null,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "唯一的官方榜单属于后继版本，任务与指标都不同，与原版本的准确率不可比；原版本没有官方榜单，也没有官方核验子集，相关条目是自报或第三方数字。",
-   "en": "The only official board belongs to the successor, whose tasks and metric differ and do not compare with the original's accuracy; the original has no official board and no official verified subset, so those rows are self-reported or third-party numbers."
-  },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-frontier-llms",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arxiv.org/html/2503.00096v3",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "后继版本官方榜单；按模型集合计一格",
-    "en": "Successor's official board; counted as one family cell"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-kosmos",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://edisonscientific.com/news/introducing-edison-analysis",
-   "evidence_site_page_only": false,
-   "confidence": "low",
-   "verification": "unverified",
-   "note": {
-    "zh": "在原版本上的自报，产品与本站条目的对应关系不清，且不在后继榜单上",
-    "en": "Self-report on the original; the product's mapping to this site entry is unclear and it is not on the successor's board"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-biomni",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由其开发方在全集与核验子集上跑，使用自带 agent 框架",
-    "en": "Run by its developer on the full set and a verified subset with its own agent harness"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-co-scientist",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/2502.18864",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "官方材料中未检出相关报告",
-    "en": "No report found in official materials"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-gpt-rosalind",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://the-decoder.com/openai-launches-gpt-rosalind-a-reasoning-model-built-for-life-sciences-research/",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "disputed",
-   "note": {
-    "zh": "版本未说明，数字仅见二手报道",
-    "en": "Version unspecified and the numbers appear only in second-hand reports"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-intern-s",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "官方材料中未检出相关报告",
-    "en": "No report found in official materials"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-quine",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "官方材料中未检出相关报告",
-    "en": "No report found in official materials"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-verid",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "官方材料中未检出相关报告",
-    "en": "No report found in official materials"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-k-dense",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2508.07043",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "论文称较所比较的最佳大模型 GPT-5（22.9%）高 6.3 个百分点；是 K-Dense Analyst，不是 K-Dense Web",
-    "en": "The paper states it is 6.3 points above the best compared LLM, GPT-5 (22.9%); this is K-Dense Analyst, not K-Dense Web"
-   },
-   "resolution": {
-    "zh": "同一条目含两个产品：Analyst 报全集（官方口径），Web 报 Verified-50 子集（修改口径）",
-    "en": "The entry covers two products: Analyst reports the full set (official protocol) and Web reports the Verified-50 subset (modified protocol)"
-   }
+  "corrections": [
+    {
+      "field": "ranking.eval_set",
+      "was": "all ranking rows labelled as the successor's task set",
+      "now": "rows on the original benchmark are labelled as the original's full set plus a third-party verified subset",
+      "reason": {
+        "zh": "后继版本与原版本任务与指标不同，标签必须分开，否则两套分数会被误读为可比。",
+        "en": "The successor and the original differ in tasks and metric, so the labels must be separated or the two sets of scores read as comparable."
+      },
+      "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2025-03",
+      "now": "2025-02-28 (paper arXiv v1)",
+      "reason": {
+        "zh": "日期审计：论文 v1 的发布日早于编号所示月份，托管页创建日不作首发。",
+        "en": "Date audit: the paper's v1 date precedes the month implied by its identifier, and a hosting-page creation date is not a first release."
+      },
+      "source_url": "https://arxiv.org/abs/2503.00096",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "models_reported.7",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "删除 SciReasoner 配对：该模型两代论文的正文都没有在本基准上报分",
+        "en": "SciReasoner pairing removed: neither generation's paper reports a result on this benchmark"
+      },
+      "source_url": "https://arxiv.org/abs/2607.07708",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "latest_update",
+    "release_milestones.code_release",
+    "scale.items[2]",
+    "models_reported[1]",
+    "ranking.snapshot_date"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/bixbench/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 4,
-  "by_relation": {
-   "official-participation": 1,
-   "self-reported-official-protocol": 2,
-   "self-reported-modified-protocol": 1,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 5
-  }
- },
- "how_to_use": {
-  "zh": "按官方环境在容器内跑 agent，对每个 capsule 产出分析结论并用官方判分脚本计分，不需自补湿实验。报告须写明版本、题量、是否用核验子集、判分模型与 agent 框架，并区分开放作答与选择题；后继版本的分数不得与原版本混比。可搭配 [[b:bench-18-labbench|LAB-Bench]] 与 [[b:bench-41-bioml-bench|BioML-bench]]。",
-  "en": "Run the agent inside the official container environment, produce conclusions per capsule and score them with the official grader; no wet lab of your own is needed. Report the version, question count, whether a verified subset was used, the grading model and the agent harness, and separate open answers from multiple choice. Successor scores must not be mixed with the original's. Pair with [[b:bench-18-labbench|LAB-Bench]] and [[b:bench-41-bioml-bench|BioML-bench]]."
- },
- "pairs_with": [
-  "bench-18-labbench",
-  "bench-41-bioml-bench",
-  "bench-42-biomysterybench",
-  "bench-23-bioasq"
- ],
- "caveats": [
-  {
-   "zh": "真值出自单人分析，存在题目歧义与错误答案，第三方核验子集上的分数明显更高。",
-   "en": "The truth comes from a single analyst, with ambiguous questions and some wrong answers; scores on a third-party verified subset are markedly higher."
-  },
-  {
-   "zh": "选择题版本信号很弱，开放作答由模型判分，判分器本身是误差来源。",
-   "en": "The multiple-choice version carries little signal, and open answers are graded by a model, which is itself a source of error."
-  },
-  {
-   "zh": "数据与题目公开，存在训练污染风险，且无时间冻结。",
-   "en": "The data and questions are public, so contamination is a risk and there is no time freeze."
-  },
-  {
-   "zh": "引用分数必须标版本：各版本题量与子集不同，数值不可直接比较。",
-   "en": "Scores must state the version: question counts and subsets differ, so numbers do not compare directly."
-  },
-  {
-   "zh": "后继版本由商业机构运营并自报成绩，存在利益关联。",
-   "en": "The successor is operated by a commercial organisation that also self-reports results, which is a conflict of interest."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2503.00096",
-   "title": {
-    "zh": "原论文",
-    "en": "Original paper"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Future-House/BixBench",
-   "title": {
-    "zh": "官方仓库与评测环境",
-    "en": "Official repository and evaluation environment"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/futurehouse/BixBench",
-   "title": {
-    "zh": "官方数据集托管页",
-    "en": "Official dataset hosting page"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-   "title": {
-    "zh": "后继版本官方榜单页",
-    "en": "Official board page of the successor"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
-   "title": {
-    "zh": "第三方核验子集与复跑的博客",
-    "en": "Blog describing a third-party verified subset and re-runs"
-   },
-   "kind": "company-blog",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "ranking.eval_set",
-   "was": "all ranking rows labelled as the successor's task set",
-   "now": "rows on the original benchmark are labelled as the original's full set plus a third-party verified subset",
-   "reason": {
-    "zh": "后继版本与原版本任务与指标不同，标签必须分开，否则两套分数会被误读为可比。",
-    "en": "The successor and the original differ in tasks and metric, so the labels must be separated or the two sets of scores read as comparable."
-   },
-   "source_url": "https://advances.edisonscientific.com/benchmarks/bixbench3/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2025-03",
-   "now": "2025-02-28 (paper arXiv v1)",
-   "reason": {
-    "zh": "日期审计：论文 v1 的发布日早于编号所示月份，托管页创建日不作首发。",
-    "en": "Date audit: the paper's v1 date precedes the month implied by its identifier, and a hosting-page creation date is not a first release."
-   },
-   "source_url": "https://arxiv.org/abs/2503.00096",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "models_reported.7",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "删除 SciReasoner 配对：该模型两代论文的正文都没有在本基准上报分",
-    "en": "SciReasoner pairing removed: neither generation's paper reports a result on this benchmark"
-   },
-   "source_url": "https://arxiv.org/abs/2607.07708",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "latest_update",
-  "release_milestones.code_release",
-  "scale.items[2]",
-  "models_reported[1]",
-  "ranking.snapshot_date"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-29-bixbench/",
-  "en": "/bio/benchmark/benchmarks/bixbench/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

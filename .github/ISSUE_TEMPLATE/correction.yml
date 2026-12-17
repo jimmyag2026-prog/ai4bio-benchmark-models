@@ -1,0 +1,24 @@
+name: Correction
+description: Report a wrong or outdated value
+labels: [correction]
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record
+      description: Model, benchmark or organization ID (for example model-alphafold3)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it be
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Public URL that supports the correction
+    validations:
+      required: true

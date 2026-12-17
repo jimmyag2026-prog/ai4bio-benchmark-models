@@ -1,282 +1,278 @@
 {
- "id": "model-helixfold-s1",
- "kind": "model",
- "short_slug": "helixfold-s1",
- "names": {
-  "display": {
-   "zh": "HelixFold-S1",
-   "en": "HelixFold-S1"
+  "id": "model-helixfold-s1",
+  "kind": "model",
+  "short_slug": "helixfold-s1",
+  "names": {
+    "display": {
+      "zh": "HelixFold-S1",
+      "en": "HelixFold-S1"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "无单独全称",
+      "en": "No separate expanded name"
+    },
+    "aliases": [
+      "HelixFold-S1"
+    ],
+    "ambiguous_aliases": [
+      "HelixFold"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "无单独全称",
-   "en": "No separate expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一模型条目，非家族",
+    "en": "Single-model entry, not a family"
   },
-  "aliases": [
-   "HelixFold-S1"
+  "domain": "structure",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "在 HelixFold3 之上加接触引导采样的方法，不是新基座模型",
+    "en": "A contact-guided sampling method added on top of HelixFold3, not a new base model"
+  },
+  "org": {
+    "names": [
+      "Baidu"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "CN"
   ],
-  "ambiguous_aliases": [
-   "HelixFold"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一模型条目，非家族",
-  "en": "Single-model entry, not a family"
- },
- "domain": "structure",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "在 HelixFold3 之上加接触引导采样的方法，不是新基座模型",
-  "en": "A contact-guided sampling method added on top of HelixFold3, not a new base model"
- },
- "org": {
-  "names": [
-   "Baidu"
+  "model_class": {
+    "zh": "接触引导采样方法",
+    "en": "Contact-guided sampling method"
+  },
+  "open_status": {
+    "code": "closed",
+    "weights": "closed",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "称录用后开放代码与权重，未见发布；提供在线服务",
+      "en": "Code and weights promised after acceptance but not seen released; an online service is available"
+    }
+  },
+  "first_release": {
+    "date": "2025-07-12",
+    "precision": "day",
+    "event_kind": "preprint-posted",
+    "basis": {
+      "zh": "arXiv 2507.09251 v1（按原记录；仅 v3 日期获核实）",
+      "en": "arXiv 2507.09251 v1 (per the earlier record; only the v3 date was verified)"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2507.09251",
+    "verification": "partial",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-07-12",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "arXiv v1（日期未复核）",
+        "en": "arXiv v1 (date not re-verified)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2507.09251",
+      "verification": "partial",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2026-07-02",
+      "precision": "day",
+      "event_kind": "journal-publication",
+      "basis": {
+        "zh": "Nature Machine Intelligence 在线发表（Crossref）",
+        "en": "Nature Machine Intelligence online (Crossref)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s42256-026-01264-2",
+      "verification": "partial",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-07-19",
+    "precision": "day",
+    "event_kind": "paper-revision",
+    "basis": {
+      "zh": "arXiv v3 修订",
+      "en": "arXiv v3 revision"
+    },
+    "description": {
+      "zh": "arXiv v3 修订，发生在期刊在线发表（2026-07-02）之后；代码与权重仍未确认发布",
+      "en": "arXiv v3 revision, after journal online publication on 2026-07-02; code and weights still not confirmed released"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2507.09251",
+    "verification": "verified",
+    "note": null
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有期刊发表与论文修订",
+    "en": "Journal publication and paper revision within 12 months"
+  },
+  "what_it_does": {
+    "zh": "不是新基座模型，而是加在 HelixFold3 之上的采样方法：先预测链间接触，再据此采样可能的界面，用远少的采样量达到相近精度。",
+    "en": "Not a new base model but a sampling method on top of HelixFold3: it first predicts inter-chain contacts, then samples likely interfaces, reaching comparable accuracy with far fewer samples."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "2021-09-30 前的 PDB 条目加结构数据库蒸馏数据，抗体数据来自 SAbDab",
+        "en": "PDB entries before 2021-09-30 plus structure-database distillation data; antibody data from SAbDab"
+      },
+      "source_url": null
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "自建 PDB 界面集",
+        "en": "Self-built PDB interface sets"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "2021 年后 PDB 复合物：抗体-蛋白 221、蛋白-蛋白 198、配体 238、RNA 177、DNA 254",
+        "en": "Post-2021 PDB complexes: antibody-protein 221, protein-protein 198, ligand 238, RNA 177, DNA 254"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "采样效率",
+        "en": "Sampling efficiency"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "74 个抗体复合物上以约十分之一采样量与基线比较",
+        "en": "Compared with baselines on 74 antibody complexes at about one-tenth the sampling"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "接触引导采样方法",
-  "en": "Contact-guided sampling method"
- },
- "open_status": {
-  "code": "closed",
-  "weights": "closed",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "称录用后开放代码与权重，未见发布；提供在线服务",
-   "en": "Code and weights promised after acceptance but not seen released; an online service is available"
-  }
- },
- "first_release": {
-  "date": "2025-07-12",
-  "precision": "day",
-  "event_kind": "preprint-posted",
-  "basis": {
-   "zh": "arXiv 2507.09251 v1（按原记录；仅 v3 日期获核实）",
-   "en": "arXiv 2507.09251 v1 (per the earlier record; only the v3 date was verified)"
+  "claimed_advantage": {
+    "zh": "开发方称接触引导采样在约十分之一采样量下界面精度更高，抗体-抗原界面提升最大",
+    "en": "Developers report contact-guided sampling gives higher interface accuracy at about one-tenth the sampling, with the largest gain on antibody-antigen interfaces"
   },
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2507.09251",
-  "verification": "partial",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-07-12",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "arXiv v1（日期未复核）",
-    "en": "arXiv v1 (date not re-verified)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2507.09251",
-   "verification": "partial",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出独立证据",
+    "en": "No independent evidence found"
   },
-  "journal_online": {
-   "date": "2026-07-02",
-   "precision": "day",
-   "event_kind": "journal-publication",
-   "basis": {
-    "zh": "Nature Machine Intelligence 在线发表（Crossref）",
-    "en": "Nature Machine Intelligence online (Crossref)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s42256-026-01264-2",
-   "verification": "partial",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "开发方为百度（Nasdaq: BIDU；港交所: 9888，总部北京）的 PaddleHelix 团队，HelixFold3 技术报告署名 PaddleHelix Team, Baidu Inc.；模型基于百度飞桨（PaddlePaddle）框架，内部资助，人数未披露。",
+      "en": "The developer is the PaddleHelix team of Baidu (Nasdaq: BIDU; HKEX: 9888; headquartered in Beijing); the HelixFold3 technical report is signed PaddleHelix Team, Baidu Inc. The model is built on Baidu's PaddlePaddle framework and funded internally; headcount not disclosed."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "百度内部研发，不单独融资",
+      "en": "Internal Baidu R&D; no separate funding"
+    },
+    "products_partnerships": {
+      "zh": "同一团队的 HelixFold3 于 2024-08-15 在 PaddleHelix GitHub 开放代码与参数（限非商业学术用途），2024-08-30 上线服务器，2024-11 推出付费 API，2025-07 发布 HelixFold3.2；另有两个设计平台，未见 HelixFold4。",
+      "en": "The same team released HelixFold3 code and parameters on the PaddleHelix GitHub on 2024-08-15 (non-commercial academic use), launched a server on 2024-08-30, added a paid API in 2024-11 and released HelixFold3.2 in 2025-07; it also runs two design platforms, and no HelixFold4 has appeared."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-alphafold3"
+    ]
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-07-19",
-  "precision": "day",
-  "event_kind": "paper-revision",
-  "basis": {
-   "zh": "arXiv v3 修订",
-   "en": "arXiv v3 revision"
+  "reading_notes": [
+    {
+      "zh": "所有评测都是自建 PDB 子集，不在 44 项之内，按本轮口径在零配对名单上",
+      "en": "All evaluations are self-built PDB subsets outside the 44 benchmarks; on the zero-pairing list under this round's rules"
+    },
+    {
+      "zh": "代码与权重未发布，外部无法复现采样效率的说法",
+      "en": "Code and weights are unreleased, so the sampling-efficiency claim cannot be reproduced externally"
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "arXiv v1 日期与期刊在线日期均未完全核实",
+      "en": "Neither the arXiv v1 date nor the journal online date is fully verified"
+    },
+    {
+      "zh": "是方法而非基座模型，与共折叠模型不可直接并列",
+      "en": "It is a method, not a base model; not directly comparable with co-folding models"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2507.09251",
+      "title": {
+        "zh": "arXiv 预印本 2507.09251",
+        "en": "arXiv preprint 2507.09251"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s42256-026-01264-2",
+      "title": {
+        "zh": "期刊论文 DOI 10.1038/s42256-026-01264-2",
+        "en": "Journal article DOI 10.1038/s42256-026-01264-2"
+      },
+      "kind": "journal",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update.event_kind",
+      "was": {
+        "zh": "期刊发表",
+        "en": "Journal publication"
+      },
+      "now": {
+        "zh": "论文修订；期刊事件另按 2026-07-02 单列",
+        "en": "Paper revision; the journal event is listed separately under 2026-07-02"
+      },
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01264-2",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.journal_online"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/helixfold-s1/"
   },
-  "description": {
-   "zh": "arXiv v3 修订，发生在期刊在线发表（2026-07-02）之后；代码与权重仍未确认发布",
-   "en": "arXiv v3 revision, after journal online publication on 2026-07-02; code and weights still not confirmed released"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2507.09251",
-  "verification": "verified",
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有期刊发表与论文修订",
-  "en": "Journal publication and paper revision within 12 months"
- },
- "what_it_does": {
-  "zh": "不是新基座模型，而是加在 HelixFold3 之上的采样方法：先预测链间接触，再据此采样可能的界面，用远少的采样量达到相近精度。",
-  "en": "Not a new base model but a sampling method on top of HelixFold3: it first predicts inter-chain contacts, then samples likely interfaces, reaching comparable accuracy with far fewer samples."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "2021-09-30 前的 PDB 条目加结构数据库蒸馏数据，抗体数据来自 SAbDab",
-    "en": "PDB entries before 2021-09-30 plus structure-database distillation data; antibody data from SAbDab"
-   },
-   "source_url": null
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "自建 PDB 界面集",
-    "en": "Self-built PDB interface sets"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "2021 年后 PDB 复合物：抗体-蛋白 221、蛋白-蛋白 198、配体 238、RNA 177、DNA 254",
-    "en": "Post-2021 PDB complexes: antibody-protein 221, protein-protein 198, ligand 238, RNA 177, DNA 254"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "采样效率",
-    "en": "Sampling efficiency"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "74 个抗体复合物上以约十分之一采样量与基线比较",
-    "en": "Compared with baselines on 74 antibody complexes at about one-tenth the sampling"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称接触引导采样在约十分之一采样量下界面精度更高，抗体-抗原界面提升最大",
-  "en": "Developers report contact-guided sampling gives higher interface accuracy at about one-tenth the sampling, with the largest gain on antibody-antigen interfaces"
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出独立证据",
-  "en": "No independent evidence found"
- },
- "background": {
-  "org_profile": {
-   "zh": "开发方为百度（Nasdaq: BIDU；港交所: 9888，总部北京）的 PaddleHelix 团队，HelixFold3 技术报告署名 PaddleHelix Team, Baidu Inc.；模型基于百度飞桨（PaddlePaddle）框架，内部资助，人数未披露。",
-   "en": "The developer is the PaddleHelix team of Baidu (Nasdaq: BIDU; HKEX: 9888; headquartered in Beijing); the HelixFold3 technical report is signed PaddleHelix Team, Baidu Inc. The model is built on Baidu's PaddlePaddle framework and funded internally; headcount not disclosed."
-  },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "百度内部研发，不单独融资",
-   "en": "Internal Baidu R&D; no separate funding"
-  },
-  "products_partnerships": {
-   "zh": "同一团队的 HelixFold3 于 2024-08-15 在 PaddleHelix GitHub 开放代码与参数（限非商业学术用途），2024-08-30 上线服务器，2024-11 推出付费 API，2025-07 发布 HelixFold3.2；另有两个设计平台，未见 HelixFold4。",
-   "en": "The same team released HelixFold3 code and parameters on the PaddleHelix GitHub on 2024-08-15 (non-commercial academic use), launched a server on 2024-08-30, added a paid API in 2024-11 and released HelixFold3.2 in 2025-07; it also runs two design platforms, and no HelixFold4 has appeared."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-alphafold3"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "所有评测都是自建 PDB 子集，不在 44 项之内，按本轮口径在零配对名单上",
-   "en": "All evaluations are self-built PDB subsets outside the 44 benchmarks; on the zero-pairing list under this round's rules"
-  },
-  {
-   "zh": "代码与权重未发布，外部无法复现采样效率的说法",
-   "en": "Code and weights are unreleased, so the sampling-efficiency claim cannot be reproduced externally"
-  }
- ],
- "caveats": [
-  {
-   "zh": "arXiv v1 日期与期刊在线日期均未完全核实",
-   "en": "Neither the arXiv v1 date nor the journal online date is fully verified"
-  },
-  {
-   "zh": "是方法而非基座模型，与共折叠模型不可直接并列",
-   "en": "It is a method, not a base model; not directly comparable with co-folding models"
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2507.09251",
-   "title": {
-    "zh": "arXiv 预印本 2507.09251",
-    "en": "arXiv preprint 2507.09251"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s42256-026-01264-2",
-   "title": {
-    "zh": "期刊论文 DOI 10.1038/s42256-026-01264-2",
-    "en": "Journal article DOI 10.1038/s42256-026-01264-2"
-   },
-   "kind": "journal",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update.event_kind",
-   "was": {
-    "zh": "期刊发表",
-    "en": "Journal publication"
-   },
-   "now": {
-    "zh": "论文修订；期刊事件另按 2026-07-02 单列",
-    "en": "Paper revision; the journal event is listed separately under 2026-07-02"
-   },
-   "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01264-2",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.journal_online"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-helixfold-s1/",
-  "en": "/bio/benchmark/models/helixfold-s1/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

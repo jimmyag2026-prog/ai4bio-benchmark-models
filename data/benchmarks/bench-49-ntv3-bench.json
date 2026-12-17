@@ -1,671 +1,665 @@
 {
- "id": "bench-49-ntv3-bench",
- "kind": "benchmark",
- "nn": "49",
- "short_slug": "ntv3-bench",
- "names": {
-  "display": {
-   "zh": "NTv3 Benchmark",
-   "en": "NTv3 Benchmark"
+  "id": "bench-49-ntv3-bench",
+  "kind": "benchmark",
+  "nn": "49",
+  "short_slug": "ntv3-bench",
+  "names": {
+    "display": {
+      "zh": "NTv3 Benchmark",
+      "en": "NTv3 Benchmark"
+    },
+    "full": {
+      "zh": "Nucleotide Transformer v3 功能轨道预测基准",
+      "en": "Nucleotide Transformer v3 functional-track prediction benchmark"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "NTv3 Benchmark",
+      "NTv3_benchmark_dataset_revised"
+    ],
+    "ambiguous_aliases": [
+      "NTv3"
+    ]
   },
-  "full": {
-   "zh": "Nucleotide Transformer v3 功能轨道预测基准",
-   "en": "Nucleotide Transformer v3 functional-track prediction benchmark"
+  "family": null,
+  "family_null_reason": {
+    "zh": "初版与修订版是同一榜单的两个版本，不是家族成员。",
+    "en": "The initial and revised releases are two versions of one leaderboard, not family members."
   },
-  "full_null_reason": null,
-  "aliases": [
-   "NTv3 Benchmark",
-   "NTv3_benchmark_dataset_revised"
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "inclusion": "added-2026-11",
+  "type": "B",
+  "type_note": {
+    "zh": "固定轨道数据集，统一输入与统一预测头",
+    "en": "Fixed track datasets with one input length and one prediction head"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "回顾性公开数据，按区间切分，非盲测",
+      "en": "Retrospective public data, interval split, not blind"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "InstaDeep"
+    ],
+    "org_type": "platform-company"
+  },
+  "one_liner": {
+    "zh": "统一输入与预测头，比各基因组模型在多物种功能轨道上的表征能力",
+    "en": "Compares genome models' representations on multi-species functional tracks under one input length and head"
+  },
+  "first_release": {
+    "date": "2025-12-25",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "基准论文预印本第一版（bioRxiv）",
+      "en": "First version of the benchmark's preprint on bioRxiv"
+    },
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.22.695963",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-12-11",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单页面首次提交（当日创建，初始为模板）",
+        "en": "First commit to the leaderboard page, created that day from a template"
+      },
+      "event_kind": "data-release",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-12-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "data-release",
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.22.695963",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-10-29",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "榜单页面提交记录",
+      "en": "Commit history of the leaderboard page"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": null,
+    "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "10-28 用修订版替换初版（155 条轨道、11 个物种、10 个模型），初版榜移至末页；10-29 改引预印本第二版。",
+      "en": "On 28 October the initial release was replaced by the revised benchmark (155 tracks, 11 species, 10 models), with the old board kept as the last page; on 29 October the citation moved to preprint v2."
+    }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "运行方未公告下一次更新或新增物种。",
+    "en": "The operators have announced no further update or added species."
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "2026-10 刚换版；由模型作者自建自评",
+    "en": "Revised in October 2026 and built and run by the model's own authors"
+  },
+  "scale": {
+    "summary": {
+      "zh": "现行版 155 条轨道、11 个物种、7 类实验、10 个模型；初版为 106 个任务、7 个物种。",
+      "en": "Current release: 155 tracks, 11 species, 7 assay types and 10 models; the initial one had 106 tasks over 7 species."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "功能轨道数",
+          "en": "Functional tracks"
+        },
+        "value": "155",
+        "unit": null,
+        "version": "修订版 2026-10-29 / revised"
+      },
+      {
+        "label": {
+          "zh": "物种数",
+          "en": "Species"
+        },
+        "value": "11",
+        "unit": null,
+        "version": "修订版 2026-10-29 / revised"
+      },
+      {
+        "label": {
+          "zh": "人类轨道数",
+          "en": "Human tracks"
+        },
+        "value": "34",
+        "unit": null,
+        "version": "修订版 2026-10-29 / revised"
+      },
+      {
+        "label": {
+          "zh": "任务数",
+          "en": "Tasks"
+        },
+        "value": "106",
+        "unit": null,
+        "version": "初版 2025-12 / initial"
+      },
+      {
+        "label": {
+          "zh": "物种数",
+          "en": "Species"
+        },
+        "value": "7",
+        "unit": null,
+        "version": "初版 2025-12 / initial"
+      },
+      {
+        "label": {
+          "zh": "上榜模型数",
+          "en": "Models on the board"
+        },
+        "value": "10",
+        "unit": null,
+        "version": "修订版 2026-10-29 / revised"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "不做新实验；用已公开的 ATAC、ChIP、RNA-seq 等轨道数据。",
+    "en": "No new experiments; uses published ATAC, ChIP and RNA-seq style track data."
+  },
+  "needs_own_wetlab": "yes-for-real-generalization",
+  "what_it_measures": {
+    "task": {
+      "zh": "给定 32 kb 序列，用统一的单碱基预测头预测功能轨道信号，比较各模型表征而非训练配方。",
+      "en": "Given a 32 kb sequence, predict functional-track signal through one shared single-base head, so representations rather than training recipes are compared."
+    },
+    "truth": {
+      "zh": "11 个基因组上公开的可及性、组蛋白与转录因子结合、转录起始、RNA 结合、表达与翻译数据。",
+      "en": "Public accessibility, histone and TF binding, transcription initiation, RNA binding, expression and translation data across 11 genomes."
+    },
+    "metric_primary": {
+      "zh": "留出测试集上的 Pearson 相关",
+      "en": "Pearson correlation on the held-out test set"
+    },
+    "metric_secondary": [
+      {
+        "zh": "按实验类型分列的平均分",
+        "en": "Mean score broken down by assay type"
+      },
+      {
+        "zh": "达到最佳检查点的 GPU 小时",
+        "en": "GPU hours to the best checkpoint"
+      }
+    ],
+    "version_traps": {
+      "zh": "初版 106 任务 7 物种与现行版 155 轨道 11 物种不可混用；官方从不跨物种平均，任何总分都是自行汇总。",
+      "en": "The initial 106-task, 7-species release and the current 155-track, 11-species one cannot be mixed, and the organizers never average across species, so any overall score is someone's own aggregate."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
+      "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
+    },
+    "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
+    "snapshot_date": {
+      "date": "2026-10-29",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单页面最后一次更新的提交时间",
+        "en": "Commit time of the last update to the leaderboard page"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "NTv3 700M (tracks)",
+        "model_id": "model-ntv3",
+        "site_model": true,
+        "score": "0.636",
+        "score_unit": null,
+        "metric": {
+          "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
+          "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
+        },
+        "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-29",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单页面最后一次更新的提交时间",
+            "en": "Commit time of the last update to the leaderboard page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+        "note": {
+          "zh": "榜单与模型同属一方；人类 34 条轨道的平均 Pearson。",
+          "en": "The board and the model come from the same team; mean Pearson over 34 human tracks."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "AlphaGenome",
+        "model_id": "model-alphagenome",
+        "site_model": true,
+        "score": "0.627",
+        "score_unit": null,
+        "metric": {
+          "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
+          "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
+        },
+        "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-29",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单页面最后一次更新的提交时间",
+            "en": "Commit time of the last update to the leaderboard page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+        "note": {
+          "zh": "由运行方用 fold-1 检查点微调评测，非该模型作者自报；与第 1 名相差约 0.01。",
+          "en": "Fine-tuned and run by the board's operators from the fold-1 checkpoint, not self-reported; about 0.01 behind first place."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "Borzoi",
+        "model_id": "model-borzoi",
+        "site_model": true,
+        "score": "0.567",
+        "score_unit": null,
+        "metric": {
+          "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
+          "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
+        },
+        "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-29",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单页面最后一次更新的提交时间",
+            "en": "Commit time of the last update to the leaderboard page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+        "note": {
+          "zh": "由运行方评测的预训练序列到功能模型。",
+          "en": "A pretrained sequence-to-function model evaluated by the operators."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 4,
+        "model_label": "Residual CNN 44M",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.516",
+        "score_unit": null,
+        "metric": {
+          "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
+          "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
+        },
+        "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-29",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单页面最后一次更新的提交时间",
+            "en": "Commit time of the last update to the leaderboard page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+        "note": {
+          "zh": "从头训练的卷积基线，高于全部预训练语言模型。",
+          "en": "A convolutional baseline trained from scratch, above every pretrained language model."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 6,
+        "model_label": "Evo2 1B",
+        "model_id": "model-evo-2",
+        "site_model": true,
+        "score": "0.409",
+        "score_unit": null,
+        "metric": {
+          "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
+          "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
+        },
+        "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-29",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单页面最后一次更新的提交时间",
+            "en": "Commit time of the last update to the leaderboard page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+        "note": {
+          "zh": "只评了 1B 版本、单种子，且仅 5 个物种。",
+          "en": "Only the 1B version was run, on a single seed and five species."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 8,
+        "model_label": "NTv2 500M",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.382",
+        "score_unit": null,
+        "metric": {
+          "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
+          "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
+        },
+        "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-29",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "榜单页面最后一次更新的提交时间",
+            "en": "Commit time of the last update to the leaderboard page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+        "note": {
+          "zh": "NT v1 各版未上榜；该权重低于从头训练基线。",
+          "en": "No NT v1 checkpoint is on the board, and this one sits below the from-scratch baseline."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": null,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "榜由 NTv3 团队自建自评；官方不跨物种平均，此处取人类榜；人、牛、大鼠上前两名只差约 0.01。",
+      "en": "The board is built and run by the NTv3 team; it never averages across species, so the human board is shown, and the top two differ by about 0.01 on human, cattle and rat."
+    },
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-ntv3",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "现行版上以 NTv3 700M (tracks) 列于 11 个物种，均居首或次席；榜单由其作者运行。",
+        "en": "Listed as NTv3 700M (tracks) on all 11 species in the current release, first or second everywhere; the board is run by its authors."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-alphagenome",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "11 个物种中 10 个有分；人类用 fold-1 检查点以避开测试区。",
+        "en": "Scored on 10 of the 11 species, using the fold-1 checkpoint on human to avoid the test regions."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-borzoi",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "全部物种有分，是第三高的序列到功能模型。",
+        "en": "Scored on every species as the third sequence-to-function model."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-evo-2",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "只评了 Evo2 1B、单种子、5 个物种，不能代表 7B 或 40B。",
+        "en": "Only Evo2 1B was run, on one seed and five species, so it does not stand for the 7B or 40B models."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-nucleotide-transformer-v1-v2",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "榜页为脚本渲染，本轮未直接读到；榜单由开发方所属公司运行",
+        "en": "The board page is script-rendered and was not read directly this round; the board is run by the developers' company"
+      },
+      "resolution": {
+        "zh": "榜单组织方与模型开发方同属一家公司",
+        "en": "The board organizer and the model developer are the same company"
+      }
+    }
   ],
-  "ambiguous_aliases": [
-   "NTv3"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "初版与修订版是同一榜单的两个版本，不是家族成员。",
-  "en": "The initial and revised releases are two versions of one leaderboard, not family members."
- },
- "domain": "genomics-rna",
- "domains_secondary": [],
- "inclusion": "added-2026-11",
- "type": "B",
- "type_note": {
-  "zh": "固定轨道数据集，统一输入与统一预测头",
-  "en": "Fixed track datasets with one input length and one prediction head"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "回顾性公开数据，按区间切分，非盲测",
-   "en": "Retrospective public data, interval split, not blind"
-  }
- },
- "publisher": {
-  "orgs": [
-   "InstaDeep"
+  "non_pairings": [
+    {
+      "model_id": "model-alphamissense",
+      "note": {
+        "zh": "本榜只评轨道预测，不评变异效应，故与变异打分模型无配对。",
+        "en": "The board scores track prediction only, not variant effects, so variant scorers have no pairing here."
+      },
+      "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark"
+    }
   ],
-  "org_type": "platform-company"
- },
- "one_liner": {
-  "zh": "统一输入与预测头，比各基因组模型在多物种功能轨道上的表征能力",
-  "en": "Compares genome models' representations on multi-species functional tracks under one input length and head"
- },
- "first_release": {
-  "date": "2025-12-25",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "基准论文预印本第一版（bioRxiv）",
-   "en": "First version of the benchmark's preprint on bioRxiv"
+  "n_models_reported": {
+    "counted": 5,
+    "by_relation": {
+      "official-participation": 5,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.22.695963",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-12-11",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单页面首次提交（当日创建，初始为模板）",
-    "en": "First commit to the leaderboard page, created that day from a template"
-   },
-   "event_kind": "data-release",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "verification": "verified",
-   "note": null
+  "how_to_use": {
+    "zh": "从官方数据集取基因组、切分与轨道，按统一的 32 kb 输入与单碱基预测头训练读出层，按物种分别报 Pearson 并给出种子数。引用必须写明是初版还是现行修订版、哪个物种、多少条轨道；不要跨物种求平均，也不要把本榜成绩读成变异效应能力。可与 [[b:bench-08-enformer|Enformer]]、[[b:bench-38-bend|BEND]] 配套。",
+    "en": "Take the genomes, splits and tracks from the official dataset, train a readout on the shared 32 kb input and single-base head, and report Pearson per species with the number of seeds. State whether a number is from the initial or the current revised release, which species and how many tracks; never average across species, and do not read these scores as variant-effect ability. Pair with [[b:bench-08-enformer|Enformer]] and [[b:bench-38-bend|BEND]]."
   },
-  "paper_v1": {
-   "date": "2025-12-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "data-release",
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.22.695963",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-10-29",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "榜单页面提交记录",
-   "en": "Commit history of the leaderboard page"
-  },
-  "event_kind": "new-version",
-  "timestamp_utc": null,
-  "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "10-28 用修订版替换初版（155 条轨道、11 个物种、10 个模型），初版榜移至末页；10-29 改引预印本第二版。",
-   "en": "On 28 October the initial release was replaced by the revised benchmark (155 tracks, 11 species, 10 models), with the old board kept as the last page; on 29 October the citation moved to preprint v2."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "运行方未公告下一次更新或新增物种。",
-  "en": "The operators have announced no further update or added species."
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-10 刚换版；由模型作者自建自评",
-  "en": "Revised in October 2026 and built and run by the model's own authors"
- },
- "scale": {
-  "summary": {
-   "zh": "现行版 155 条轨道、11 个物种、7 类实验、10 个模型；初版为 106 个任务、7 个物种。",
-   "en": "Current release: 155 tracks, 11 species, 7 assay types and 10 models; the initial one had 106 tasks over 7 species."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "功能轨道数",
-     "en": "Functional tracks"
-    },
-    "value": "155",
-    "unit": null,
-    "version": "修订版 2026-10-29 / revised"
-   },
-   {
-    "label": {
-     "zh": "物种数",
-     "en": "Species"
-    },
-    "value": "11",
-    "unit": null,
-    "version": "修订版 2026-10-29 / revised"
-   },
-   {
-    "label": {
-     "zh": "人类轨道数",
-     "en": "Human tracks"
-    },
-    "value": "34",
-    "unit": null,
-    "version": "修订版 2026-10-29 / revised"
-   },
-   {
-    "label": {
-     "zh": "任务数",
-     "en": "Tasks"
-    },
-    "value": "106",
-    "unit": null,
-    "version": "初版 2025-12 / initial"
-   },
-   {
-    "label": {
-     "zh": "物种数",
-     "en": "Species"
-    },
-    "value": "7",
-    "unit": null,
-    "version": "初版 2025-12 / initial"
-   },
-   {
-    "label": {
-     "zh": "上榜模型数",
-     "en": "Models on the board"
-    },
-    "value": "10",
-    "unit": null,
-    "version": "修订版 2026-10-29 / revised"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "不做新实验；用已公开的 ATAC、ChIP、RNA-seq 等轨道数据。",
-  "en": "No new experiments; uses published ATAC, ChIP and RNA-seq style track data."
- },
- "needs_own_wetlab": "yes-for-real-generalization",
- "what_it_measures": {
-  "task": {
-   "zh": "给定 32 kb 序列，用统一的单碱基预测头预测功能轨道信号，比较各模型表征而非训练配方。",
-   "en": "Given a 32 kb sequence, predict functional-track signal through one shared single-base head, so representations rather than training recipes are compared."
-  },
-  "truth": {
-   "zh": "11 个基因组上公开的可及性、组蛋白与转录因子结合、转录起始、RNA 结合、表达与翻译数据。",
-   "en": "Public accessibility, histone and TF binding, transcription initiation, RNA binding, expression and translation data across 11 genomes."
-  },
-  "metric_primary": {
-   "zh": "留出测试集上的 Pearson 相关",
-   "en": "Pearson correlation on the held-out test set"
-  },
-  "metric_secondary": [
-   {
-    "zh": "按实验类型分列的平均分",
-    "en": "Mean score broken down by assay type"
-   },
-   {
-    "zh": "达到最佳检查点的 GPU 小时",
-    "en": "GPU hours to the best checkpoint"
-   }
+  "pairs_with": [
+    "bench-08-enformer",
+    "bench-38-bend",
+    "bench-45-dart-eval",
+    "bench-16-nt_gue",
+    "bench-37-traitgym"
   ],
-  "version_traps": {
-   "zh": "初版 106 任务 7 物种与现行版 155 轨道 11 物种不可混用；官方从不跨物种平均，任何总分都是自行汇总。",
-   "en": "The initial 106-task, 7-species release and the current 155-track, 11-species one cannot be mixed, and the organizers never average across species, so any overall score is someone's own aggregate."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
-   "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
-  },
-  "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
-  "snapshot_date": {
-   "date": "2026-10-29",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单页面最后一次更新的提交时间",
-    "en": "Commit time of the last update to the leaderboard page"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "NTv3 700M (tracks)",
-    "model_id": "model-ntv3",
-    "site_model": true,
-    "score": "0.636",
-    "score_unit": null,
-    "metric": {
-     "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
-     "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
+  "caveats": [
+    {
+      "zh": "基准由 NTv3 团队自建、自跑、自评，未见第三方复核。",
+      "en": "The benchmark is built, run and scored by the NTv3 team, with no third-party reproduction found."
     },
-    "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-29",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单页面最后一次更新的提交时间",
-      "en": "Commit time of the last update to the leaderboard page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-     "verification": "verified",
-     "note": null
+    {
+      "zh": "人、牛、大鼠上前两名只差约 0.01，低于同一模型三个种子间的典型波动。",
+      "en": "On human, cattle and rat the top two differ by about 0.01, below the typical spread across one model's three seeds."
     },
-    "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-    "note": {
-     "zh": "榜单与模型同属一方；人类 34 条轨道的平均 Pearson。",
-     "en": "The board and the model come from the same team; mean Pearson over 34 human tracks."
+    {
+      "zh": "官方结果中同一模型同一轨道的三种子标准差中位约 0.018，个别轨道更大。",
+      "en": "In the official results the median standard deviation across three seeds on one model and track is about 0.018, and higher on some tracks."
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "AlphaGenome",
-    "model_id": "model-alphagenome",
-    "site_model": true,
-    "score": "0.627",
-    "score_unit": null,
-    "metric": {
-     "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
-     "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
+    {
+      "zh": "只评轨道预测，不评变异效应或临床判读，成绩不能外推到这些用途。",
+      "en": "It scores track prediction only, not variant effects or clinical interpretation, so scores do not transfer to those uses."
     },
-    "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-29",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单页面最后一次更新的提交时间",
-      "en": "Commit time of the last update to the leaderboard page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-    "note": {
-     "zh": "由运行方用 fold-1 检查点微调评测，非该模型作者自报；与第 1 名相差约 0.01。",
-     "en": "Fine-tuned and run by the board's operators from the fold-1 checkpoint, not self-reported; about 0.01 behind first place."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "Borzoi",
-    "model_id": "model-borzoi",
-    "site_model": true,
-    "score": "0.567",
-    "score_unit": null,
-    "metric": {
-     "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
-     "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
-    },
-    "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-29",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单页面最后一次更新的提交时间",
-      "en": "Commit time of the last update to the leaderboard page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-    "note": {
-     "zh": "由运行方评测的预训练序列到功能模型。",
-     "en": "A pretrained sequence-to-function model evaluated by the operators."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 4,
-    "model_label": "Residual CNN 44M",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.516",
-    "score_unit": null,
-    "metric": {
-     "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
-     "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
-    },
-    "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-29",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单页面最后一次更新的提交时间",
-      "en": "Commit time of the last update to the leaderboard page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-    "note": {
-     "zh": "从头训练的卷积基线，高于全部预训练语言模型。",
-     "en": "A convolutional baseline trained from scratch, above every pretrained language model."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 6,
-    "model_label": "Evo2 1B",
-    "model_id": "model-evo-2",
-    "site_model": true,
-    "score": "0.409",
-    "score_unit": null,
-    "metric": {
-     "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
-     "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
-    },
-    "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-29",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单页面最后一次更新的提交时间",
-      "en": "Commit time of the last update to the leaderboard page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-    "note": {
-     "zh": "只评了 1B 版本、单种子，且仅 5 个物种。",
-     "en": "Only the 1B version was run, on a single seed and five species."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 8,
-    "model_label": "NTv2 500M",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.382",
-    "score_unit": null,
-    "metric": {
-     "zh": "测试集上每条轨道的 Pearson 相关，按物种内轨道平均",
-     "en": "Pearson correlation per track on the test set, averaged over a species' tracks"
-    },
-    "eval_set": "现行修订版（2026-10-29）人类榜：34 条轨道，取三个种子的平均",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-29",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "榜单页面最后一次更新的提交时间",
-      "en": "Commit time of the last update to the leaderboard page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-    "note": {
-     "zh": "NT v1 各版未上榜；该权重低于从头训练基线。",
-     "en": "No NT v1 checkpoint is on the board, and this one sits below the from-scratch baseline."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "zh": "各模型覆盖的物种不同，跨物种求平均会把不同题集混在一起。",
+      "en": "Models cover different species, so averaging across species mixes different task sets."
+    }
   ],
-  "headline": 0,
-  "best_site_model": null,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "榜由 NTv3 团队自建自评；官方不跨物种平均，此处取人类榜；人、牛、大鼠上前两名只差约 0.01。",
-   "en": "The board is built and run by the NTv3 team; it never averages across species, so the human board is shown, and the top two differ by about 0.01 on human, cattle and rat."
-  },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-ntv3",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "现行版上以 NTv3 700M (tracks) 列于 11 个物种，均居首或次席；榜单由其作者运行。",
-    "en": "Listed as NTv3 700M (tracks) on all 11 species in the current release, first or second everywhere; the board is run by its authors."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-alphagenome",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "11 个物种中 10 个有分；人类用 fold-1 检查点以避开测试区。",
-    "en": "Scored on 10 of the 11 species, using the fold-1 checkpoint on human to avoid the test regions."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-borzoi",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "全部物种有分，是第三高的序列到功能模型。",
-    "en": "Scored on every species as the third sequence-to-function model."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-evo-2",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "只评了 Evo2 1B、单种子、5 个物种，不能代表 7B 或 40B。",
-    "en": "Only Evo2 1B was run, on one seed and five species, so it does not stand for the 7B or 40B models."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-nucleotide-transformer-v1-v2",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "榜页为脚本渲染，本轮未直接读到；榜单由开发方所属公司运行",
-    "en": "The board page is script-rendered and was not read directly this round; the board is run by the developers' company"
-   },
-   "resolution": {
-    "zh": "榜单组织方与模型开发方同属一家公司",
-    "en": "The board organizer and the model developer are the same company"
-   }
+  "sources": [
+    {
+      "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "title": {
+        "zh": "官方榜单页面",
+        "en": "Official leaderboard page"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/InstaDeepAI/NTv3_benchmark_dataset_revised",
+      "title": {
+        "zh": "官方基准数据集（修订版）",
+        "en": "Official benchmark dataset, revised release"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2025.12.22.695963",
+      "title": {
+        "zh": "基准与模型的预印本",
+        "en": "Preprint describing the benchmark and the model"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark/resolve/main/data/ntv3_benchmark_results.csv",
+      "title": {
+        "zh": "官方结果表（逐模型、物种、轨道、种子）",
+        "en": "Official results table, one row per model, species, track and seed"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "scale",
+      "was": "106 tasks, 7 species",
+      "now": "155 tracks, 11 species in the current revised release; 106 tasks and 7 species belong to the 2025-12 initial release",
+      "reason": {
+        "zh": "官方页面 2026-10-29 已改版，旧规模只适用于初版。",
+        "en": "The official page was revised on 2026-10-29, so the old scale applies to the initial release only."
+      },
+      "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "date_found": "2026-11-18"
+    }
+  ],
+  "unverified_fields": [],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/ntv3-bench/"
   }
- ],
- "non_pairings": [
-  {
-   "model_id": "model-alphamissense",
-   "note": {
-    "zh": "本榜只评轨道预测，不评变异效应，故与变异打分模型无配对。",
-    "en": "The board scores track prediction only, not variant effects, so variant scorers have no pairing here."
-   },
-   "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark"
-  }
- ],
- "n_models_reported": {
-  "counted": 5,
-  "by_relation": {
-   "official-participation": 5,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "从官方数据集取基因组、切分与轨道，按统一的 32 kb 输入与单碱基预测头训练读出层，按物种分别报 Pearson 并给出种子数。引用必须写明是初版还是现行修订版、哪个物种、多少条轨道；不要跨物种求平均，也不要把本榜成绩读成变异效应能力。可与 [[b:bench-08-enformer|Enformer]]、[[b:bench-38-bend|BEND]] 配套。",
-  "en": "Take the genomes, splits and tracks from the official dataset, train a readout on the shared 32 kb input and single-base head, and report Pearson per species with the number of seeds. State whether a number is from the initial or the current revised release, which species and how many tracks; never average across species, and do not read these scores as variant-effect ability. Pair with [[b:bench-08-enformer|Enformer]] and [[b:bench-38-bend|BEND]]."
- },
- "pairs_with": [
-  "bench-08-enformer",
-  "bench-38-bend",
-  "bench-45-dart-eval",
-  "bench-16-nt_gue",
-  "bench-37-traitgym"
- ],
- "caveats": [
-  {
-   "zh": "基准由 NTv3 团队自建、自跑、自评，未见第三方复核。",
-   "en": "The benchmark is built, run and scored by the NTv3 team, with no third-party reproduction found."
-  },
-  {
-   "zh": "人、牛、大鼠上前两名只差约 0.01，低于同一模型三个种子间的典型波动。",
-   "en": "On human, cattle and rat the top two differ by about 0.01, below the typical spread across one model's three seeds."
-  },
-  {
-   "zh": "官方结果中同一模型同一轨道的三种子标准差中位约 0.018，个别轨道更大。",
-   "en": "In the official results the median standard deviation across three seeds on one model and track is about 0.018, and higher on some tracks."
-  },
-  {
-   "zh": "只评轨道预测，不评变异效应或临床判读，成绩不能外推到这些用途。",
-   "en": "It scores track prediction only, not variant effects or clinical interpretation, so scores do not transfer to those uses."
-  },
-  {
-   "zh": "各模型覆盖的物种不同，跨物种求平均会把不同题集混在一起。",
-   "en": "Models cover different species, so averaging across species mixes different task sets."
-  }
- ],
- "sources": [
-  {
-   "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "title": {
-    "zh": "官方榜单页面",
-    "en": "Official leaderboard page"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/InstaDeepAI/NTv3_benchmark_dataset_revised",
-   "title": {
-    "zh": "官方基准数据集（修订版）",
-    "en": "Official benchmark dataset, revised release"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.64898/2025.12.22.695963",
-   "title": {
-    "zh": "基准与模型的预印本",
-    "en": "Preprint describing the benchmark and the model"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark/resolve/main/data/ntv3_benchmark_results.csv",
-   "title": {
-    "zh": "官方结果表（逐模型、物种、轨道、种子）",
-    "en": "Official results table, one row per model, species, track and seed"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "scale",
-   "was": "106 tasks, 7 species",
-   "now": "155 tracks, 11 species in the current revised release; 106 tasks and 7 species belong to the 2025-12 initial release",
-   "reason": {
-    "zh": "官方页面 2026-10-29 已改版，旧规模只适用于初版。",
-    "en": "The official page was revised on 2026-10-29, so the old scale applies to the initial release only."
-   },
-   "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "date_found": "2026-11-18"
-  }
- ],
- "unverified_fields": [],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-49-ntv3-bench/",
-  "en": "/bio/benchmark/benchmarks/ntv3-bench/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

@@ -1,379 +1,372 @@
 {
- "id": "model-gena-lm",
- "kind": "model",
- "short_slug": "gena-lm",
- "names": {
-  "display": {
-   "zh": "GENA-LM",
-   "en": "GENA-LM"
+  "id": "model-gena-lm",
+  "kind": "model",
+  "short_slug": "gena-lm",
+  "names": {
+    "display": {
+      "zh": "GENA-LM",
+      "en": "GENA-LM"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 GENA-LM，无展开全名",
+      "en": "Official materials use GENA-LM only; no expanded name"
+    },
+    "aliases": [
+      "GENA-LM",
+      "GENA_LM",
+      "gena-lm-bert-base-t2t",
+      "gena-lm-bert-large-t2t",
+      "gena-lm-bigbird-base-t2t"
+    ],
+    "ambiguous_aliases": [
+      "GENA",
+      "ModernGENA"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 GENA-LM，无展开全名",
-   "en": "Official materials use GENA-LM only; no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只写 GENA-LM 一代（BERT 与 BigBird 两个架构族）；后继 ModernGENA 另述",
+    "en": "Covers the GENA-LM generation only (BERT and BigBird architecture families); the successor ModernGENA is described separately"
   },
-  "aliases": [
-   "GENA-LM",
-   "GENA_LM",
-   "gena-lm-bert-base-t2t",
-   "gena-lm-bert-large-t2t",
-   "gena-lm-bigbird-base-t2t"
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "用 BPE 分词、可处理约 3.6 万碱基输入的 DNA 掩码语言模型家族（BERT 与 BigBird）",
+    "en": "Family of DNA masked language models (BERT and BigBird) with BPE tokenization handling inputs of about 36,000 bases"
+  },
+  "org": {
+    "names": [
+      "AIRI (Artificial Intelligence Research Institute)",
+      "Institute of Cytology and Genetics",
+      "Moscow Institute of Physics and Technology",
+      "HSE University",
+      "London Institute for Mathematical Sciences"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "人工智能研究院与多所高校、研究所联合署名",
+    "en": "Co-authored by an AI research institute and several universities and institutes"
+  },
+  "country": [
+    "RU",
+    "GB"
   ],
-  "ambiguous_aliases": [
-   "GENA",
-   "ModernGENA"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只写 GENA-LM 一代（BERT 与 BigBird 两个架构族）；后继 ModernGENA 另述",
-  "en": "Covers the GENA-LM generation only (BERT and BigBird architecture families); the successor ModernGENA is described separately"
- },
- "domain": "genomics-rna",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "用 BPE 分词、可处理约 3.6 万碱基输入的 DNA 掩码语言模型家族（BERT 与 BigBird）",
-  "en": "Family of DNA masked language models (BERT and BigBird) with BPE tokenization handling inputs of about 36,000 bases"
- },
- "org": {
-  "names": [
-   "AIRI (Artificial Intelligence Research Institute)",
-   "Institute of Cytology and Genetics",
-   "Moscow Institute of Physics and Technology",
-   "HSE University",
-   "London Institute for Mathematical Sciences"
+  "model_class": {
+    "zh": "DNA 基础语言模型（掩码）",
+    "en": "DNA foundation language model"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": null,
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 MIT；权重在 AIRI 的 Hugging Face 组织公开下载，模型卡未写许可",
+      "en": "Code is MIT; weights are downloadable under AIRI's Hugging Face organisation with no licence on the model cards"
+    }
+  },
+  "first_release": {
+    "date": "2023-06-13",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1 posted",
+      "en": "bioRxiv preprint v1 posted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.06.12.544594",
+    "verification": "verified",
+    "note": {
+      "zh": "GitHub 与模型库仓库创建于 2022-06，不作首发依据",
+      "en": "The GitHub and hub repositories were created in 2022-06, which is not used as the first release"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2023-06-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1 posted",
+        "en": "bioRxiv preprint v1 posted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.06.12.544594",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-01-15",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nucleic Acids Research 在线发表",
+        "en": "Nucleic Acids Research online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/",
+      "verification": "verified",
+      "note": {
+        "zh": "全文页写发表日 2025-01-15",
+        "en": "The full-text page gives 2025-01-15"
+      }
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-04-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "后继 ModernGENA 预印本 v1 posted",
+      "en": "Successor ModernGENA preprint v1 posted"
+    },
+    "event_kind": "successor-model",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.21.719816",
+    "verification": "verified",
+    "description": {
+      "zh": "后继权重 2026-04 上线，仓库 README 同月改为推荐 ModernGENA；GENA-LM 自身无新权重",
+      "en": "Successor weights appeared in 2026-04 and the repository README moved to ModernGENA that month; GENA-LM itself has no new weights"
+    },
+    "note": null
+  },
+  "status": "superseded",
+  "status_note": {
+    "zh": "后继 ModernGENA 于 2026-04 发布",
+    "en": "The successor ModernGENA was released in 2026-04"
+  },
+  "what_it_does": {
+    "zh": "用 BERT-12L（110M）、BERT-24L（336M）与 BigBird 稀疏注意力（约 3.6 万碱基输入）做 DNA 掩码语言建模，以人类 T2T 基因组加 1000 Genomes 变异增强预训练，另有多物种与分类群专用版本和循环记忆扩展；配有网页服务 GENA-Web。",
+    "en": "Masked language models for DNA using BERT-12L (110M), BERT-24L (336M) and BigBird sparse attention (inputs of about 36,000 bases), pretrained on the human T2T genome augmented with 1000 Genomes variants, with multi-species and taxon-specific versions, a recurrent-memory extension and the GENA-Web service."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "人类 T2T 组装加 gnomAD 变异增强；多物种用 Ensembl 106 基因组",
+        "en": "The human T2T assembly augmented with gnomAD variants; multi-species versions use Ensembl release 106 genomes"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "已读页面只列公开资源",
+        "en": "The pages read list only public resources"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-38-bend",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "BEND chromosome-split tasks (38a) and other tasks (38b); GENA-LM BERT and BigBird",
+      "source_url": "https://arxiv.org/html/2311.12570v4",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "BEND 作者用冻结嵌入加两层 CNN 评测，权重未微调",
+        "en": "Run by the BEND authors with frozen embeddings and a two-layer CNN, without fine-tuning the weights"
+      }
+    },
+    {
+      "benchmark_id": "bench-45-dart-eval",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "DART-Eval regulatory-DNA suite (45a), GENA-LM bert-large-t2t (336M)",
+      "source_url": "https://arxiv.org/html/2412.05430",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "模型表列出 bert-large-t2t；零样本、探针与微调三种设置",
+        "en": "The model table lists bert-large-t2t, evaluated zero-shot, probed and fine-tuned"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "人工智能研究院与多所高校、研究所联合署名",
-  "en": "Co-authored by an AI research institute and several universities and institutes"
- },
- "country": [
-  "RU",
-  "GB"
- ],
- "model_class": {
-  "zh": "DNA 基础语言模型（掩码）",
-  "en": "DNA foundation language model"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": null,
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 MIT；权重在 AIRI 的 Hugging Face 组织公开下载，模型卡未写许可",
-   "en": "Code is MIT; weights are downloadable under AIRI's Hugging Face organisation with no licence on the model cards"
-  }
- },
- "first_release": {
-  "date": "2023-06-13",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1 posted",
-   "en": "bioRxiv preprint v1 posted"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "论文自带下游任务",
+        "en": "The paper's own downstream tasks"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "论文微调评测启动子、剪接位点、增强子活性等任务，并分析 TF 结合基序与变异效应",
+        "en": "The paper fine-tunes on promoters, splice sites and enhancer activity, and analyses TF-binding motifs and variant effects"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：模型开源，可在适度算力下微调，用于启动子、剪接位点等下游任务并辅助临床变异优先级排序。",
+    "en": "Developers report: the models are open and can be fine-tuned at modest compute for tasks such as promoters and splice sites, helping prioritise clinical variants."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.06.12.544594",
-  "verification": "verified",
-  "note": {
-   "zh": "GitHub 与模型库仓库创建于 2022-06，不作首发依据",
-   "en": "The GitHub and hub repositories were created in 2022-06, which is not used as the first release"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2023-06-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1 posted",
-    "en": "bioRxiv preprint v1 posted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.06.12.544594",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "BEND 与 DART-Eval 两项第三方评测都运行过其权重，结果因任务而异，见各自论文。",
+    "en": "The third-party BEND and DART-Eval evaluations both ran its weights, with results varying by task; see each paper."
   },
-  "journal_online": {
-   "date": "2025-01-15",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nucleic Acids Research 在线发表",
-    "en": "Nucleic Acids Research online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/",
-   "verification": "verified",
-   "note": {
-    "zh": "全文页写发表日 2025-01-15",
-    "en": "The full-text page gives 2025-01-15"
-   }
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "俄罗斯人工智能研究院 AIRI 牵头，联合细胞学与遗传学研究所、莫斯科物理技术学院、高等经济大学与伦敦数学科学研究所。",
+      "en": "Led by the Artificial Intelligence Research Institute (AIRI) in Russia with the Institute of Cytology and Genetics, the Moscow Institute of Physics and Technology, HSE University and the London Institute for Mathematical Sciences."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "已读部分未取到资助章节",
+      "en": "The funding section was not within the part read"
+    },
+    "products_partnerships": {
+      "zh": "提供网页服务 GENA-Web；2026-06 起同组织发布基于 GENA 与 ModernGENA 的 GENATATOR 注释模型。",
+      "en": "Offers the GENA-Web service; from 2026-06 the same organisation published GENATATOR annotation models built on GENA and ModernGENA."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-04-23",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "后继 ModernGENA 预印本 v1 posted",
-   "en": "Successor ModernGENA preprint v1 posted"
+  "reading_notes": [
+    {
+      "zh": "GENA-LM 有 BERT 与 BigBird 两版，BEND 两版都评，DART-Eval 只评 bert-large-t2t。",
+      "en": "GENA-LM has BERT and BigBird versions; BEND evaluates both while DART-Eval evaluates only bert-large-t2t."
+    },
+    {
+      "zh": "两个站内配对都来自第三方评测，开发方在这些协议上没有自报。",
+      "en": "Both site pairings come from third-party evaluations, with no developer self-report on these protocols."
+    },
+    {
+      "zh": "后继 ModernGENA 与 GENA-LM 是不同模型，成绩不能互相代替。",
+      "en": "The successor ModernGENA is a different model and its results cannot stand in for GENA-LM's."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "模型卡未写权重许可，使用条款不明。",
+      "en": "The model cards state no weights licence, so terms of use are unclear."
+    },
+    {
+      "zh": "预印本 v1 的 2023-06-13 取自版本 API；DOI 中的 06-12 不是发布日。",
+      "en": "The 2023-06-13 comes from the version API; the 06-12 in the DOI is not the posting date."
+    },
+    {
+      "zh": "后继 ModernGENA 的权重在模型库创建于 2026-04-17，早于其预印本日期。",
+      "en": "The successor ModernGENA weights were created on the hub on 2026-04-17, before its preprint date."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.06.12.544594",
+      "title": {
+        "zh": "预印本版本记录（API）",
+        "en": "Preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1093/nar/gkae1310",
+      "title": {
+        "zh": "NAR 论文（DOI）",
+        "en": "NAR paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/",
+      "title": {
+        "zh": "论文全文（公共存档）",
+        "en": "Paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://github.com/AIRI-Institute/GENA_LM",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/AIRI-Institute/gena-lm-bert-base-t2t",
+      "title": {
+        "zh": "模型卡（Hugging Face）",
+        "en": "Model card (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.21.719816",
+      "title": {
+        "zh": "后继 ModernGENA 预印本版本记录",
+        "en": "Successor ModernGENA preprint version record"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2311.12570v4",
+      "title": {
+        "zh": "BEND 基准论文",
+        "en": "BEND benchmark paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2412.05430",
+      "title": {
+        "zh": "DART-Eval 论文",
+        "en": "DART-Eval paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "background.funding",
+    "open_status.weights_license"
+  ],
+  "as_of": "2026-12-08",
+  "site_urls": {
+    "en": "/bio/benchmark/models/gena-lm/"
   },
-  "event_kind": "successor-model",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.21.719816",
-  "verification": "verified",
-  "description": {
-   "zh": "后继权重 2026-04 上线，仓库 README 同月改为推荐 ModernGENA；GENA-LM 自身无新权重",
-   "en": "Successor weights appeared in 2026-04 and the repository README moved to ModernGENA that month; GENA-LM itself has no new weights"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 2,
+    "by_relation": {
+      "third-party-evaluation": 2
+    }
   },
-  "note": null
- },
- "status": "superseded",
- "status_note": {
-  "zh": "后继 ModernGENA 于 2026-04 发布",
-  "en": "The successor ModernGENA was released in 2026-04"
- },
- "what_it_does": {
-  "zh": "用 BERT-12L（110M）、BERT-24L（336M）与 BigBird 稀疏注意力（约 3.6 万碱基输入）做 DNA 掩码语言建模，以人类 T2T 基因组加 1000 Genomes 变异增强预训练，另有多物种与分类群专用版本和循环记忆扩展；配有网页服务 GENA-Web。",
-  "en": "Masked language models for DNA using BERT-12L (110M), BERT-24L (336M) and BigBird sparse attention (inputs of about 36,000 bases), pretrained on the human T2T genome augmented with 1000 Genomes variants, with multi-species and taxon-specific versions, a recurrent-memory extension and the GENA-Web service."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "人类 T2T 组装加 gnomAD 变异增强；多物种用 Ensembl 106 基因组",
-    "en": "The human T2T assembly augmented with gnomAD variants; multi-species versions use Ensembl release 106 genomes"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "已读页面只列公开资源",
-    "en": "The pages read list only public resources"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-38-bend",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "BEND chromosome-split tasks (38a) and other tasks (38b); GENA-LM BERT and BigBird",
-   "source_url": "https://arxiv.org/html/2311.12570v4",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "BEND 作者用冻结嵌入加两层 CNN 评测，权重未微调",
-    "en": "Run by the BEND authors with frozen embeddings and a two-layer CNN, without fine-tuning the weights"
-   }
-  },
-  {
-   "benchmark_id": "bench-45-dart-eval",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "DART-Eval regulatory-DNA suite (45a), GENA-LM bert-large-t2t (336M)",
-   "source_url": "https://arxiv.org/html/2412.05430",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "模型表列出 bert-large-t2t；零样本、探针与微调三种设置",
-    "en": "The model table lists bert-large-t2t, evaluated zero-shot, probed and fine-tuned"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "论文自带下游任务",
-    "en": "The paper's own downstream tasks"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "论文微调评测启动子、剪接位点、增强子活性等任务，并分析 TF 结合基序与变异效应",
-    "en": "The paper fine-tunes on promoters, splice sites and enhancer activity, and analyses TF-binding motifs and variant effects"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：模型开源，可在适度算力下微调，用于启动子、剪接位点等下游任务并辅助临床变异优先级排序。",
-  "en": "Developers report: the models are open and can be fine-tuned at modest compute for tasks such as promoters and splice sites, helping prioritise clinical variants."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "BEND 与 DART-Eval 两项第三方评测都运行过其权重，结果因任务而异，见各自论文。",
-  "en": "The third-party BEND and DART-Eval evaluations both ran its weights, with results varying by task; see each paper."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "俄罗斯人工智能研究院 AIRI 牵头，联合细胞学与遗传学研究所、莫斯科物理技术学院、高等经济大学与伦敦数学科学研究所。",
-   "en": "Led by the Artificial Intelligence Research Institute (AIRI) in Russia with the Institute of Cytology and Genetics, the Moscow Institute of Physics and Technology, HSE University and the London Institute for Mathematical Sciences."
-  },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "已读部分未取到资助章节",
-   "en": "The funding section was not within the part read"
-  },
-  "products_partnerships": {
-   "zh": "提供网页服务 GENA-Web；2026-06 起同组织发布基于 GENA 与 ModernGENA 的 GENATATOR 注释模型。",
-   "en": "Offers the GENA-Web service; from 2026-06 the same organisation published GENATATOR annotation models built on GENA and ModernGENA."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "GENA-LM 有 BERT 与 BigBird 两版，BEND 两版都评，DART-Eval 只评 bert-large-t2t。",
-   "en": "GENA-LM has BERT and BigBird versions; BEND evaluates both while DART-Eval evaluates only bert-large-t2t."
-  },
-  {
-   "zh": "两个站内配对都来自第三方评测，开发方在这些协议上没有自报。",
-   "en": "Both site pairings come from third-party evaluations, with no developer self-report on these protocols."
-  },
-  {
-   "zh": "后继 ModernGENA 与 GENA-LM 是不同模型，成绩不能互相代替。",
-   "en": "The successor ModernGENA is a different model and its results cannot stand in for GENA-LM's."
-  }
- ],
- "caveats": [
-  {
-   "zh": "模型卡未写权重许可，使用条款不明。",
-   "en": "The model cards state no weights licence, so terms of use are unclear."
-  },
-  {
-   "zh": "预印本 v1 的 2023-06-13 取自版本 API；DOI 中的 06-12 不是发布日。",
-   "en": "The 2023-06-13 comes from the version API; the 06-12 in the DOI is not the posting date."
-  },
-  {
-   "zh": "后继 ModernGENA 的权重在模型库创建于 2026-04-17，早于其预印本日期。",
-   "en": "The successor ModernGENA weights were created on the hub on 2026-04-17, before its preprint date."
-  }
- ],
- "sources": [
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.06.12.544594",
-   "title": {
-    "zh": "预印本版本记录（API）",
-    "en": "Preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1093/nar/gkae1310",
-   "title": {
-    "zh": "NAR 论文（DOI）",
-    "en": "NAR paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734698/",
-   "title": {
-    "zh": "论文全文（公共存档）",
-    "en": "Paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://github.com/AIRI-Institute/GENA_LM",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/AIRI-Institute/gena-lm-bert-base-t2t",
-   "title": {
-    "zh": "模型卡（Hugging Face）",
-    "en": "Model card (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.21.719816",
-   "title": {
-    "zh": "后继 ModernGENA 预印本版本记录",
-    "en": "Successor ModernGENA preprint version record"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2311.12570v4",
-   "title": {
-    "zh": "BEND 基准论文",
-    "en": "BEND benchmark paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2412.05430",
-   "title": {
-    "zh": "DART-Eval 论文",
-    "en": "DART-Eval paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "background.funding",
-  "open_status.weights_license"
- ],
- "as_of": "2026-12-08",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-gena-lm/",
-  "en": "/bio/benchmark/models/gena-lm/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 2,
-  "by_relation": {
-   "third-party-evaluation": 2
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

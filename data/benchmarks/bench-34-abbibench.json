@@ -1,769 +1,763 @@
 {
- "id": "bench-34-abbibench",
- "kind": "benchmark",
- "nn": "34",
- "short_slug": "abbibench",
- "names": {
-  "display": {
-   "zh": "AbBiBench",
-   "en": "AbBiBench"
+  "id": "bench-34-abbibench",
+  "kind": "benchmark",
+  "nn": "34",
+  "short_slug": "abbibench",
+  "names": {
+    "display": {
+      "zh": "AbBiBench",
+      "en": "AbBiBench"
+    },
+    "full": {
+      "zh": "AbBiBench：抗体-抗原结合基准",
+      "en": "AbBiBench: antibody-antigen binding benchmark"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "AbBiBench",
+      "Antibody Binding Benchmark Dataset"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": {
-   "zh": "AbBiBench：抗体-抗原结合基准",
-   "en": "AbBiBench: antibody-antigen binding benchmark"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一数据集与一个维护方榜单，无家族成员。",
+    "en": "One dataset with one maintainer board; no family members."
   },
-  "full_null_reason": null,
-  "aliases": [
-   "AbBiBench",
-   "Antibody Binding Benchmark Dataset"
+  "domain": "antibody",
+  "domains_secondary": [],
+  "inclusion": "supplementary",
+  "type": "B",
+  "type_note": {
+    "zh": "固定集加零样本相关性榜单",
+    "en": "Fixed set with a zero-shot correlation board"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": [
+      "L2",
+      "L3"
+    ],
+    "qualifier": {
+      "zh": "回顾性公开测量，零样本评测",
+      "en": "Retrospective published measurements, evaluated zero-shot"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "Academic biomedical informatics group (repository MSBMI-SAFE)"
+    ],
+    "org_type": "academic-lab"
+  },
+  "one_liner": {
+    "zh": "以抗体-抗原复合物为单位的零样本打分相关性评测，补上抗体功能评测空白。",
+    "en": "Zero-shot scoring correlations evaluated on antibody-antigen complexes, filling a gap in antibody function evaluation."
+  },
+  "first_release": {
+    "date": "2025-05-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 2506.04235 v1（2025-05-23）；HF 数据集与仓库创建日不作首发",
+      "en": "arXiv 2506.04235 v1 (2025-05-23); the Hugging Face dataset and repository creation dates are not used as first release"
+    },
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2506.04235",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-05-23",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "论文 v1 为最早可证公开证据",
+        "en": "Paper v1 is the earliest verifiable public evidence"
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2506.04235",
+      "verification": "partial",
+      "note": {
+        "zh": "HF 数据集创建日 2025-04-22 更早，但创建不等于公开可得，仅作注",
+        "en": "The Hugging Face dataset was created 2025-04-22, but creation does not prove public availability and is recorded as a note only"
+      }
+    },
+    "paper_v1": {
+      "date": "2025-05-23",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 2506.04235 v1",
+        "en": "arXiv 2506.04235 v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2506.04235",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-11-03",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 论文 v3 修订",
+      "en": "arXiv paper v3 revision"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2506.04235",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "论文修订至 arXiv v3；仓库公开榜单于 2026-10-19 与论文评测对齐。",
+      "en": "Paper revised to arXiv v3; the repository board was aligned to the manuscript evaluation on 2026-10-19."
+    }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "维护方未公告新版本或新一轮评测。",
+    "en": "The maintainers have announced no new version or evaluation round."
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "活跃；仓库榜单为论文对应快照",
+    "en": "Active; the repository board is a snapshot matching the paper"
+  },
+  "scale": {
+    "summary": {
+      "zh": "216,560 条测量、13 个抗体、9 个抗原（v3 摘要）；HF 副本约 215,699 行。",
+      "en": "216,560 measurements, 13 antibodies, 9 antigens (v3 abstract); Hugging Face copy about 215,699 rows."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "实验测量条数",
+          "en": "Measurements"
+        },
+        "value": "216,560",
+        "unit": "measurements",
+        "version": "arXiv v3"
+      },
+      {
+        "label": {
+          "zh": "抗体 / 抗原",
+          "en": "Antibodies / antigens"
+        },
+        "value": "13 / 9",
+        "unit": null,
+        "version": "arXiv v3"
+      },
+      {
+        "label": {
+          "zh": "assay 数",
+          "en": "Assays"
+        },
+        "value": "16",
+        "unit": "assays",
+        "version": "board"
+      },
+      {
+        "label": {
+          "zh": "基础方法 / 实现",
+          "en": "Base methods / implementations"
+        },
+        "value": "20 / 23",
+        "unit": null,
+        "version": "board"
+      },
+      {
+        "label": {
+          "zh": "HF 数据集行数",
+          "en": "Hugging Face dataset rows"
+        },
+        "value": "~215,699",
+        "unit": "rows",
+        "version": "Hugging Face copy"
+      },
+      {
+        "label": {
+          "zh": "设计验证候选数",
+          "en": "Design validation candidates"
+        },
+        "value": "21",
+        "unit": "candidates",
+        "version": "arXiv v3"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "复用已发表的结合测量；新实验仅一次 21 个候选的反应性测试。",
+    "en": "Reuses published binding measurements; the only new experiment tests 21 candidates for reactivity."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "模型在抗体-抗原复合物上的零样本打分与实测结合的相关性，另有一次小规模设计验证。",
+      "en": "Zero-shot correlation between model scores on antibody-antigen complexes and measured binding, plus one small design validation."
+    },
+    "truth": {
+      "zh": "已发表的结合测量，按 assay 分列，不同量纲不混合。",
+      "en": "Published binding measurements kept separate by assay, with different units never mixed."
+    },
+    "metric_primary": {
+      "zh": "各 assay 的打分与实测相关系数",
+      "en": "Per-assay correlation between score and measurement"
+    },
+    "metric_secondary": [
+      {
+        "zh": "16 个 assay 的近似平均相关",
+        "en": "Approximate mean correlation over 16 assays"
+      },
+      {
+        "zh": "设计候选的反应性信号",
+        "en": "Reactivity signal for design candidates"
+      }
+    ],
+    "version_traps": {
+      "zh": "候选清单流传的旧版规模口径已被 v3 取代；榜单表头与页面说明的统计量写法不一致，以页面说明为准。",
+      "en": "Older circulating size figures are superseded by v3; the board header and the page note describe the statistic differently, and the page note governs."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
+      "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
+    },
+    "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
+    "snapshot_date": {
+      "date": "2026-10-19",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "仓库榜单自述的\"与论文一致的快照\"日期",
+        "en": "Date of the \"manuscript-matched snapshot\" stated on the repository board"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "ProteinMPNN",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.29",
+        "score_unit": null,
+        "metric": {
+          "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
+          "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
+        },
+        "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "仓库榜单快照日期",
+            "en": "Repository board snapshot date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+        "note": {
+          "zh": "非本站模型；总榜第一，属反折叠类方法。",
+          "en": "Not a site model; overall first; an inverse-folding method."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 4,
+        "model_label": "Boltz-2 (ipSAE)",
+        "model_id": "model-boltz-2",
+        "site_model": true,
+        "score": "0.14",
+        "score_unit": null,
+        "metric": {
+          "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
+          "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
+        },
+        "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "仓库榜单快照日期",
+            "en": "Repository board snapshot date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+        "note": {
+          "zh": "结构预测类，本站模型中名次最高。",
+          "en": "Structure-prediction category; the highest-ranked site model."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 10,
+        "model_label": "ESM-3",
+        "model_id": "model-esm3",
+        "site_model": true,
+        "score": "0.05",
+        "score_unit": null,
+        "metric": {
+          "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
+          "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
+        },
+        "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "仓库榜单快照日期",
+            "en": "Repository board snapshot date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+        "note": {
+          "zh": "掩码语言模型类。",
+          "en": "Masked language model category."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 11,
+        "model_label": "SaProt",
+        "model_id": "model-saprot",
+        "site_model": true,
+        "score": "0.04",
+        "score_unit": null,
+        "metric": {
+          "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
+          "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
+        },
+        "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "仓库榜单快照日期",
+            "en": "Repository board snapshot date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+        "note": {
+          "zh": "掩码语言模型类。",
+          "en": "Masked language model category."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 12,
+        "model_label": "ESMFold2 (ipSAE)",
+        "model_id": "model-esmfold2",
+        "site_model": true,
+        "score": "0.04",
+        "score_unit": null,
+        "metric": {
+          "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
+          "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
+        },
+        "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "仓库榜单快照日期",
+            "en": "Repository board snapshot date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+        "note": {
+          "zh": "结构预测类。",
+          "en": "Structure-prediction category."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 16,
+        "model_label": "ProSST",
+        "model_id": "model-prosst",
+        "site_model": true,
+        "score": "-0.00",
+        "score_unit": null,
+        "metric": {
+          "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
+          "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
+        },
+        "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "仓库榜单快照日期",
+            "en": "Repository board snapshot date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+        "note": {
+          "zh": "掩码语言模型类。",
+          "en": "Masked language model category."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 19,
+        "model_label": "AF3 (ipSAE)",
+        "model_id": "model-alphafold3",
+        "site_model": true,
+        "score": "-0.03",
+        "score_unit": null,
+        "metric": {
+          "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
+          "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
+        },
+        "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
+        "source_type": "board",
+        "date": {
+          "date": "2026-10-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "仓库榜单快照日期",
+            "en": "Repository board snapshot date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+        "note": {
+          "zh": "结构预测类。",
+          "en": "Structure-prediction category."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": 1,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "榜单在仓库 README 中，自述为与论文一致的快照：数值抄自论文图而非官方重跑；部分运行脚本与逐变体结果尚未公开，平均值为近似值，四舍五入后可能并列。",
+      "en": "The board sits in the repository README and states it is a manuscript-matched snapshot: values are copied from a paper figure, not an official rerun; some runners and per-variant results are not public, and rounded means can tie."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-alphafold3",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "榜单登记的界面置信度打分相关（非结构准确率），取自论文图，未重跑",
+        "en": "Benchmark-registered ipSAE correlation (not structure accuracy), read from paper figure, not rerun"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-boltz-2",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "榜单登记的界面置信度条目，非结构准确率",
+        "en": "Benchmark-registered ipSAE entry; not structure accuracy"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-esm3",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "榜单登记的打分条目",
+        "en": "Benchmark-registered score"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-esmfold2",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "榜单登记的界面置信度条目",
+        "en": "Benchmark-registered ipSAE entry"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-prosst",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "榜单登记的打分条目",
+        "en": "Benchmark-registered score"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-saprot",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "榜单登记的打分条目",
+        "en": "Benchmark-registered score"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-antiberty",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单为论文图 3a 的两位小数 Spearman，非重跑；16 个实验中 7 个为负值",
+        "en": "Leaderboard shows two-decimal Spearman values from paper Figure 3a, not a rerun; 7 of 16 assays are negative"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-antifold",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单为论文图 3a 的两位小数 Spearman，非重跑；表头把均值列写作 Approx. mean ρ²，数值实为 Spearman 均值",
+        "en": "Two-decimal Spearman values from paper Figure 3a, not a rerun; the header labels the mean column \"Approx. mean rho^2\" but the values are mean Spearman"
+      },
+      "resolution": null
+    }
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一数据集与一个维护方榜单，无家族成员。",
-  "en": "One dataset with one maintainer board; no family members."
- },
- "domain": "antibody",
- "domains_secondary": [],
- "inclusion": "supplementary",
- "type": "B",
- "type_note": {
-  "zh": "固定集加零样本相关性榜单",
-  "en": "Fixed set with a zero-shot correlation board"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": [
-   "L2",
-   "L3"
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 8,
+    "by_relation": {
+      "official-participation": 8,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
+  },
+  "how_to_use": {
+    "zh": "按仓库脚本在公开复合物集上零样本打分，逐 assay 报相关而非混合平均；需写明方法类别、打分定义、是否做过抗体相关微调与所用结构来源。要断言可替代实验筛选，须自备前瞻测量。",
+    "en": "Score the public complex set zero-shot with the repository scripts and report per-assay correlations rather than a pooled mean; state method category, score definition, any antibody-specific fine-tuning and the structure source. Claims of replacing experimental triage need prospective measurements."
+  },
+  "pairs_with": [
+    "bench-36-aintibody",
+    "bench-35-flab",
+    "bench-31-foldbench",
+    "bench-28-adaptyv"
   ],
-  "qualifier": {
-   "zh": "回顾性公开测量，零样本评测",
-   "en": "Retrospective published measurements, evaluated zero-shot"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Academic biomedical informatics group (repository MSBMI-SAFE)"
+  "caveats": [
+    {
+      "zh": "相关性偏低（榜首方法 16 个 assay 平均约 0.29），逐 assay 分列，不可混合不同量纲。",
+      "en": "Correlations are low (the top method averages about 0.29 across 16 assays); assays must be reported separately and units never mixed."
+    },
+    {
+      "zh": "设计验证仅 21 个候选，未报对照、重复数与阈值，只能说明有信号。",
+      "en": "The design validation covers 21 candidates with no reported controls, replicates or thresholds, so it shows signal only."
+    },
+    {
+      "zh": "榜单数值抄自论文图，非官方重跑；部分脚本与逐变体结果未公开，复现受限。",
+      "en": "Board values are copied from a paper figure rather than an official rerun; some runners and per-variant results are unpublished, limiting replication."
+    },
+    {
+      "zh": "论文称排序更适合优先挑选可能变好的变体，不适合排除弱变体。",
+      "en": "The paper states the ranking suits prioritising promising variants rather than excluding weak ones."
+    },
+    {
+      "zh": "数据为复用的已发表测量，组成受原研究选择影响，非统一测定。",
+      "en": "The data are reused published measurements shaped by the original studies rather than one uniform assay campaign."
+    }
   ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "以抗体-抗原复合物为单位的零样本打分相关性评测，补上抗体功能评测空白。",
-  "en": "Zero-shot scoring correlations evaluated on antibody-antigen complexes, filling a gap in antibody function evaluation."
- },
- "first_release": {
-  "date": "2025-05-23",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 2506.04235 v1（2025-05-23）；HF 数据集与仓库创建日不作首发",
-   "en": "arXiv 2506.04235 v1 (2025-05-23); the Hugging Face dataset and repository creation dates are not used as first release"
-  },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2506.04235",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-05-23",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "论文 v1 为最早可证公开证据",
-    "en": "Paper v1 is the earliest verifiable public evidence"
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2506.04235",
-   "verification": "partial",
-   "note": {
-    "zh": "HF 数据集创建日 2025-04-22 更早，但创建不等于公开可得，仅作注",
-    "en": "The Hugging Face dataset was created 2025-04-22, but creation does not prove public availability and is recorded as a note only"
-   }
-  },
-  "paper_v1": {
-   "date": "2025-05-23",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 2506.04235 v1",
-    "en": "arXiv 2506.04235 v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2506.04235",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-11-03",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 论文 v3 修订",
-   "en": "arXiv paper v3 revision"
-  },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2506.04235",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "论文修订至 arXiv v3；仓库公开榜单于 2026-10-19 与论文评测对齐。",
-   "en": "Paper revised to arXiv v3; the repository board was aligned to the manuscript evaluation on 2026-10-19."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "维护方未公告新版本或新一轮评测。",
-  "en": "The maintainers have announced no new version or evaluation round."
- },
- "status": "active",
- "status_note": {
-  "zh": "活跃；仓库榜单为论文对应快照",
-  "en": "Active; the repository board is a snapshot matching the paper"
- },
- "scale": {
-  "summary": {
-   "zh": "216,560 条测量、13 个抗体、9 个抗原（v3 摘要）；HF 副本约 215,699 行。",
-   "en": "216,560 measurements, 13 antibodies, 9 antigens (v3 abstract); Hugging Face copy about 215,699 rows."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "实验测量条数",
-     "en": "Measurements"
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2506.04235",
+      "title": {
+        "zh": "AbBiBench 论文（arXiv 2506.04235）",
+        "en": "AbBiBench paper (arXiv 2506.04235)"
+      },
+      "kind": "preprint",
+      "date": null
     },
-    "value": "216,560",
-    "unit": "measurements",
-    "version": "arXiv v3"
-   },
-   {
-    "label": {
-     "zh": "抗体 / 抗原",
-     "en": "Antibodies / antigens"
+    {
+      "url": "https://github.com/MSBMI-SAFE/AbBiBench",
+      "title": {
+        "zh": "AbBiBench 官方仓库与榜单",
+        "en": "AbBiBench official repository and board"
+      },
+      "kind": "leaderboard",
+      "date": null
     },
-    "value": "13 / 9",
-    "unit": null,
-    "version": "arXiv v3"
-   },
-   {
-    "label": {
-     "zh": "assay 数",
-     "en": "Assays"
-    },
-    "value": "16",
-    "unit": "assays",
-    "version": "board"
-   },
-   {
-    "label": {
-     "zh": "基础方法 / 实现",
-     "en": "Base methods / implementations"
-    },
-    "value": "20 / 23",
-    "unit": null,
-    "version": "board"
-   },
-   {
-    "label": {
-     "zh": "HF 数据集行数",
-     "en": "Hugging Face dataset rows"
-    },
-    "value": "~215,699",
-    "unit": "rows",
-    "version": "Hugging Face copy"
-   },
-   {
-    "label": {
-     "zh": "设计验证候选数",
-     "en": "Design validation candidates"
-    },
-    "value": "21",
-    "unit": "candidates",
-    "version": "arXiv v3"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "复用已发表的结合测量；新实验仅一次 21 个候选的反应性测试。",
-  "en": "Reuses published binding measurements; the only new experiment tests 21 candidates for reactivity."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "模型在抗体-抗原复合物上的零样本打分与实测结合的相关性，另有一次小规模设计验证。",
-   "en": "Zero-shot correlation between model scores on antibody-antigen complexes and measured binding, plus one small design validation."
-  },
-  "truth": {
-   "zh": "已发表的结合测量，按 assay 分列，不同量纲不混合。",
-   "en": "Published binding measurements kept separate by assay, with different units never mixed."
-  },
-  "metric_primary": {
-   "zh": "各 assay 的打分与实测相关系数",
-   "en": "Per-assay correlation between score and measurement"
-  },
-  "metric_secondary": [
-   {
-    "zh": "16 个 assay 的近似平均相关",
-    "en": "Approximate mean correlation over 16 assays"
-   },
-   {
-    "zh": "设计候选的反应性信号",
-    "en": "Reactivity signal for design candidates"
-   }
+    {
+      "url": "https://huggingface.co/datasets/AbBibench/Antibody_Binding_Benchmark_Dataset",
+      "title": {
+        "zh": "AbBiBench 数据集（Hugging Face，CC-BY-4.0）",
+        "en": "AbBiBench dataset (Hugging Face, CC-BY-4.0)"
+      },
+      "kind": "repository",
+      "date": null
+    }
   ],
-  "version_traps": {
-   "zh": "候选清单流传的旧版规模口径已被 v3 取代；榜单表头与页面说明的统计量写法不一致，以页面说明为准。",
-   "en": "Older circulating size figures are superseded by v3; the board header and the page note describe the statistic differently, and the page note governs."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
-   "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
-  },
-  "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
-  "snapshot_date": {
-   "date": "2026-10-19",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "仓库榜单自述的\"与论文一致的快照\"日期",
-    "en": "Date of the \"manuscript-matched snapshot\" stated on the repository board"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "ProteinMPNN",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.29",
-    "score_unit": null,
-    "metric": {
-     "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
-     "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
+  "corrections": [
+    {
+      "field": "scale",
+      "was": "about 184,500 measurements, 14 antibodies, 15 models",
+      "now": "216,560 measurements, 13 antibodies, 9 antigens (arXiv v3); 20 base methods / 23 implementations on the board",
+      "reason": {
+        "zh": "旧版口径已被 v3 摘要取代。",
+        "en": "Older figures are superseded by the v3 abstract."
+      },
+      "source_url": "https://arxiv.org/abs/2506.04235",
+      "date_found": "2026-11-16"
     },
-    "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "仓库榜单快照日期",
-      "en": "Repository board snapshot date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-     "verification": "verified",
-     "note": null
+    {
+      "field": "wetlab_note",
+      "was": "one wet-lab round of 21 candidates described as affinity validation",
+      "now": "the 216,560 values are reused published measurements and the only new experiment is a 21-candidate reactivity test, not an affinity measurement",
+      "reason": {
+        "zh": "新实验测的是反应性信号，不是亲和力。",
+        "en": "The new experiment measures a reactivity signal, not affinity."
+      },
+      "source_url": "https://arxiv.org/abs/2506.04235",
+      "date_found": "2026-11-16"
     },
-    "url": "https://github.com/MSBMI-SAFE/AbBiBench",
-    "note": {
-     "zh": "非本站模型；总榜第一，属反折叠类方法。",
-     "en": "Not a site model; overall first; an inverse-folding method."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 4,
-    "model_label": "Boltz-2 (ipSAE)",
-    "model_id": "model-boltz-2",
-    "site_model": true,
-    "score": "0.14",
-    "score_unit": null,
-    "metric": {
-     "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
-     "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
-    },
-    "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "仓库榜单快照日期",
-      "en": "Repository board snapshot date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://github.com/MSBMI-SAFE/AbBiBench",
-    "note": {
-     "zh": "结构预测类，本站模型中名次最高。",
-     "en": "Structure-prediction category; the highest-ranked site model."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 10,
-    "model_label": "ESM-3",
-    "model_id": "model-esm3",
-    "site_model": true,
-    "score": "0.05",
-    "score_unit": null,
-    "metric": {
-     "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
-     "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
-    },
-    "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "仓库榜单快照日期",
-      "en": "Repository board snapshot date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://github.com/MSBMI-SAFE/AbBiBench",
-    "note": {
-     "zh": "掩码语言模型类。",
-     "en": "Masked language model category."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 11,
-    "model_label": "SaProt",
-    "model_id": "model-saprot",
-    "site_model": true,
-    "score": "0.04",
-    "score_unit": null,
-    "metric": {
-     "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
-     "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
-    },
-    "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "仓库榜单快照日期",
-      "en": "Repository board snapshot date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://github.com/MSBMI-SAFE/AbBiBench",
-    "note": {
-     "zh": "掩码语言模型类。",
-     "en": "Masked language model category."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 12,
-    "model_label": "ESMFold2 (ipSAE)",
-    "model_id": "model-esmfold2",
-    "site_model": true,
-    "score": "0.04",
-    "score_unit": null,
-    "metric": {
-     "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
-     "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
-    },
-    "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "仓库榜单快照日期",
-      "en": "Repository board snapshot date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://github.com/MSBMI-SAFE/AbBiBench",
-    "note": {
-     "zh": "结构预测类。",
-     "en": "Structure-prediction category."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 16,
-    "model_label": "ProSST",
-    "model_id": "model-prosst",
-    "site_model": true,
-    "score": "-0.00",
-    "score_unit": null,
-    "metric": {
-     "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
-     "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
-    },
-    "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "仓库榜单快照日期",
-      "en": "Repository board snapshot date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://github.com/MSBMI-SAFE/AbBiBench",
-    "note": {
-     "zh": "掩码语言模型类。",
-     "en": "Masked language model category."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 19,
-    "model_label": "AF3 (ipSAE)",
-    "model_id": "model-alphafold3",
-    "site_model": true,
-    "score": "-0.03",
-    "score_unit": null,
-    "metric": {
-     "zh": "各 assay 分别评测的近似平均相关（页面说明为两位小数的 Spearman 相关，取自论文图）",
-     "en": "Approx. mean rho (header reads 'Approx. mean ρ² ↑'; page states values are two-decimal Spearman correlations from manuscript Figure 3a), each of 16 assays evaluated separately"
-    },
-    "eval_set": "AbBiBench manuscript-matched snapshot, 20 base methods / 23 implementations across 16 assays",
-    "source_type": "board",
-    "date": {
-     "date": "2026-10-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "仓库榜单快照日期",
-      "en": "Repository board snapshot date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://github.com/MSBMI-SAFE/AbBiBench",
-    "note": {
-     "zh": "结构预测类。",
-     "en": "Structure-prediction category."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "field": "models_reported",
+      "was": "six entries labelled as board results",
+      "now": "board values are correlations copied from a paper figure, so the entries are flagged unverified",
+      "reason": {
+        "zh": "榜单数值取自论文图，未经官方重跑，标为未核实。",
+        "en": "Board values come from a paper figure without an official rerun and are flagged unverified."
+      },
+      "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+      "date_found": "2026-11-16"
+    }
   ],
-  "headline": 0,
-  "best_site_model": 1,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "榜单在仓库 README 中，自述为与论文一致的快照：数值抄自论文图而非官方重跑；部分运行脚本与逐变体结果尚未公开，平均值为近似值，四舍五入后可能并列。",
-   "en": "The board sits in the repository README and states it is a manuscript-matched snapshot: values are copied from a paper figure, not an official rerun; some runners and per-variant results are not public, and rounded means can tie."
-  },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-alphafold3",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "榜单登记的界面置信度打分相关（非结构准确率），取自论文图，未重跑",
-    "en": "Benchmark-registered ipSAE correlation (not structure accuracy), read from paper figure, not rerun"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-boltz-2",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "榜单登记的界面置信度条目，非结构准确率",
-    "en": "Benchmark-registered ipSAE entry; not structure accuracy"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-esm3",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "榜单登记的打分条目",
-    "en": "Benchmark-registered score"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-esmfold2",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "榜单登记的界面置信度条目",
-    "en": "Benchmark-registered ipSAE entry"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-prosst",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "榜单登记的打分条目",
-    "en": "Benchmark-registered score"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-saprot",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "榜单登记的打分条目",
-    "en": "Benchmark-registered score"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-antiberty",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单为论文图 3a 的两位小数 Spearman，非重跑；16 个实验中 7 个为负值",
-    "en": "Leaderboard shows two-decimal Spearman values from paper Figure 3a, not a rerun; 7 of 16 assays are negative"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-antifold",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单为论文图 3a 的两位小数 Spearman，非重跑；表头把均值列写作 Approx. mean ρ²，数值实为 Spearman 均值",
-    "en": "Two-decimal Spearman values from paper Figure 3a, not a rerun; the header labels the mean column \"Approx. mean rho^2\" but the values are mean Spearman"
-   },
-   "resolution": null
+  "unverified_fields": [
+    "release_milestones.first_public_evidence",
+    "ranking.snapshot_date",
+    "ranking.entries[0]",
+    "ranking.entries[1]",
+    "ranking.entries[2]",
+    "ranking.entries[3]",
+    "ranking.entries[4]",
+    "ranking.entries[5]",
+    "ranking.entries[6]",
+    "models_reported[0]",
+    "models_reported[1]",
+    "models_reported[2]",
+    "models_reported[3]",
+    "models_reported[4]",
+    "models_reported[5]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/abbibench/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 8,
-  "by_relation": {
-   "official-participation": 8,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "按仓库脚本在公开复合物集上零样本打分，逐 assay 报相关而非混合平均；需写明方法类别、打分定义、是否做过抗体相关微调与所用结构来源。要断言可替代实验筛选，须自备前瞻测量。",
-  "en": "Score the public complex set zero-shot with the repository scripts and report per-assay correlations rather than a pooled mean; state method category, score definition, any antibody-specific fine-tuning and the structure source. Claims of replacing experimental triage need prospective measurements."
- },
- "pairs_with": [
-  "bench-36-aintibody",
-  "bench-35-flab",
-  "bench-31-foldbench",
-  "bench-28-adaptyv"
- ],
- "caveats": [
-  {
-   "zh": "相关性偏低（榜首方法 16 个 assay 平均约 0.29），逐 assay 分列，不可混合不同量纲。",
-   "en": "Correlations are low (the top method averages about 0.29 across 16 assays); assays must be reported separately and units never mixed."
-  },
-  {
-   "zh": "设计验证仅 21 个候选，未报对照、重复数与阈值，只能说明有信号。",
-   "en": "The design validation covers 21 candidates with no reported controls, replicates or thresholds, so it shows signal only."
-  },
-  {
-   "zh": "榜单数值抄自论文图，非官方重跑；部分脚本与逐变体结果未公开，复现受限。",
-   "en": "Board values are copied from a paper figure rather than an official rerun; some runners and per-variant results are unpublished, limiting replication."
-  },
-  {
-   "zh": "论文称排序更适合优先挑选可能变好的变体，不适合排除弱变体。",
-   "en": "The paper states the ranking suits prioritising promising variants rather than excluding weak ones."
-  },
-  {
-   "zh": "数据为复用的已发表测量，组成受原研究选择影响，非统一测定。",
-   "en": "The data are reused published measurements shaped by the original studies rather than one uniform assay campaign."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2506.04235",
-   "title": {
-    "zh": "AbBiBench 论文（arXiv 2506.04235）",
-    "en": "AbBiBench paper (arXiv 2506.04235)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/MSBMI-SAFE/AbBiBench",
-   "title": {
-    "zh": "AbBiBench 官方仓库与榜单",
-    "en": "AbBiBench official repository and board"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/AbBibench/Antibody_Binding_Benchmark_Dataset",
-   "title": {
-    "zh": "AbBiBench 数据集（Hugging Face，CC-BY-4.0）",
-    "en": "AbBiBench dataset (Hugging Face, CC-BY-4.0)"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "scale",
-   "was": "about 184,500 measurements, 14 antibodies, 15 models",
-   "now": "216,560 measurements, 13 antibodies, 9 antigens (arXiv v3); 20 base methods / 23 implementations on the board",
-   "reason": {
-    "zh": "旧版口径已被 v3 摘要取代。",
-    "en": "Older figures are superseded by the v3 abstract."
-   },
-   "source_url": "https://arxiv.org/abs/2506.04235",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "wetlab_note",
-   "was": "one wet-lab round of 21 candidates described as affinity validation",
-   "now": "the 216,560 values are reused published measurements and the only new experiment is a 21-candidate reactivity test, not an affinity measurement",
-   "reason": {
-    "zh": "新实验测的是反应性信号，不是亲和力。",
-    "en": "The new experiment measures a reactivity signal, not affinity."
-   },
-   "source_url": "https://arxiv.org/abs/2506.04235",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "models_reported",
-   "was": "six entries labelled as board results",
-   "now": "board values are correlations copied from a paper figure, so the entries are flagged unverified",
-   "reason": {
-    "zh": "榜单数值取自论文图，未经官方重跑，标为未核实。",
-    "en": "Board values come from a paper figure without an official rerun and are flagged unverified."
-   },
-   "source_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "release_milestones.first_public_evidence",
-  "ranking.snapshot_date",
-  "ranking.entries[0]",
-  "ranking.entries[1]",
-  "ranking.entries[2]",
-  "ranking.entries[3]",
-  "ranking.entries[4]",
-  "ranking.entries[5]",
-  "ranking.entries[6]",
-  "models_reported[0]",
-  "models_reported[1]",
-  "models_reported[2]",
-  "models_reported[3]",
-  "models_reported[4]",
-  "models_reported[5]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-34-abbibench/",
-  "en": "/bio/benchmark/benchmarks/abbibench/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

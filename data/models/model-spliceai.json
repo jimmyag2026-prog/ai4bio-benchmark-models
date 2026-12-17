@@ -1,518 +1,511 @@
 {
- "id": "model-spliceai",
- "kind": "model",
- "short_slug": "spliceai",
- "names": {
-  "display": {
-   "zh": "SpliceAI",
-   "en": "SpliceAI"
+  "id": "model-spliceai",
+  "kind": "model",
+  "short_slug": "spliceai",
+  "names": {
+    "display": {
+      "zh": "SpliceAI",
+      "en": "SpliceAI"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文与仓库只用 SpliceAI 这一名称，未给展开",
+      "en": "The paper and repository use only the name SpliceAI and give no expansion"
+    },
+    "aliases": [
+      "SpliceAI",
+      "spliceai",
+      "SpliceAI v1"
+    ],
+    "ambiguous_aliases": [
+      "SpliceAI2",
+      "SpliceAI-lookup"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文与仓库只用 SpliceAI 这一名称，未给展开",
-   "en": "The paper and repository use only the name SpliceAI and give no expansion"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "SpliceAI (v1.x, Cell 2019)",
+        "id_or_null": "model-spliceai",
+        "first_release": {
+          "date": "2019-01-17",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "Cell 在线发表",
+            "en": "Cell online"
+          },
+          "event_kind": "journal-publication",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1016/j.cell.2018.12.015",
+          "verification": "verified",
+          "note": {
+            "zh": "Europe PMC 与 Crossref 一致；未检出预印本",
+            "en": "Europe PMC and Crossref agree; no preprint found"
+          }
+        }
+      },
+      {
+        "name": "SpliceAI2 (successor, 2026)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-10-08",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "SpliceAI2 的 GitHub 发布 v2.0",
+            "en": "GitHub release v2.0 of SpliceAI2"
+          },
+          "event_kind": "code-release",
+          "timestamp_utc": "2026-10-08T12:50:12Z",
+          "source_url": "https://github.com/Illumina/SpliceAI2/releases/tag/v2.0",
+          "verification": "verified",
+          "note": {
+            "zh": "PyPI 同日上传；Hugging Face 仓库 2026-09-24 创建不作依据",
+            "en": "Uploaded to PyPI the same day; the 2026-09-24 Hugging Face repository creation is not used"
+          }
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "SpliceAI2 是 2026-10 的新架构后继，许可与输出不同；本页评测数字均属 v1",
+      "en": "SpliceAI2 is a 2026-10 successor with a new architecture, licence and outputs; every score on this page belongs to v1"
+    }
   },
-  "aliases": [
-   "SpliceAI",
-   "spliceai",
-   "SpliceAI v1"
+  "family_null_reason": null,
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "从前体 mRNA 序列预测剪接位点、并给变异打剪接影响分数的深度神经网络",
+    "en": "Deep neural network that predicts splice sites from pre-mRNA sequence and scores variants for splicing effects"
+  },
+  "org": {
+    "names": [
+      "Illumina, Inc. (Illumina Artificial Intelligence Laboratory)"
+    ]
+  },
+  "org_type": "platform-company",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": [
-   "SpliceAI2",
-   "SpliceAI-lookup"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "SpliceAI (v1.x, Cell 2019)",
-    "id_or_null": "model-spliceai",
-    "first_release": {
-     "date": "2019-01-17",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "model_class": {
+    "zh": "剪接位点预测的深度神经网络",
+    "en": "Deep network for splice-site prediction"
+  },
+  "open_status": {
+    "code": "partial",
+    "weights": "non-commercial",
+    "weights_license": "CC BY-NC 4.0 (spliceai/models/LICENSE: five .h5 models shipped in the repository and the PyPI package)",
+    "code_license": "PolyForm Strict 1.0.0 since 2025-07-18 (earlier GPLv3; PyPI metadata still says GPLv3)",
+    "license_changed": {
+      "date": "2025-07-18",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 提交：代码许可由 GPLv3 改为 PolyForm Strict 1.0.0",
+        "en": "GitHub commit: code licence changed from GPLv3 to PolyForm Strict 1.0.0"
+      },
+      "event_kind": "documentation-update",
+      "timestamp_utc": "2025-07-18T18:55:26Z",
+      "source_url": "https://github.com/Illumina/SpliceAI/commits/master/LICENSE",
+      "verification": "verified",
+      "note": {
+        "zh": "模型许可 CC BY-NC 4.0 不变",
+        "en": "The CC BY-NC 4.0 model licence is unchanged"
+      }
+    },
+    "note": {
+      "zh": "代码仅限非商业使用、不得再分发或改作；模型 CC BY-NC 4.0；商用须向 Illumina 购买许可",
+      "en": "Code is non-commercial only with no redistribution or derivatives; models are CC BY-NC 4.0; commercial use needs a licence from Illumina"
+    }
+  },
+  "first_release": {
+    "date": "2019-01-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "Cell 在线发表",
       "en": "Cell online"
-     },
-     "event_kind": "journal-publication",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1016/j.cell.2018.12.015",
-     "verification": "verified",
-     "note": {
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1016/j.cell.2018.12.015",
+    "verification": "verified",
+    "note": {
       "zh": "Europe PMC 与 Crossref 一致；未检出预印本",
       "en": "Europe PMC and Crossref agree; no preprint found"
-     }
     }
-   },
-   {
-    "name": "SpliceAI2 (successor, 2026)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-10-08",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "SpliceAI2 的 GitHub 发布 v2.0",
-      "en": "GitHub release v2.0 of SpliceAI2"
-     },
-     "event_kind": "code-release",
-     "timestamp_utc": "2026-10-08T12:50:12Z",
-     "source_url": "https://github.com/Illumina/SpliceAI2/releases/tag/v2.0",
-     "verification": "verified",
-     "note": {
-      "zh": "PyPI 同日上传；Hugging Face 仓库 2026-09-24 创建不作依据",
-      "en": "Uploaded to PyPI the same day; the 2026-09-24 Hugging Face repository creation is not used"
-     }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": null,
+    "journal_online": {
+      "date": "2019-01-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Cell 在线发表",
+        "en": "Cell online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1016/j.cell.2018.12.015",
+      "verification": "verified",
+      "note": {
+        "zh": "Europe PMC 与 Crossref 一致；未检出预印本",
+        "en": "Europe PMC and Crossref agree; no preprint found"
+      }
+    },
+    "code_release": {
+      "date": "2019-02-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "PyPI 首个版本 1.2",
+        "en": "First PyPI release 1.2"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2019-02-17T22:28:03Z",
+      "source_url": "https://pypi.org/project/spliceai/#history",
+      "verification": "verified",
+      "note": {
+        "zh": "GitHub 仓库 2018-11 已有初始提交，不作依据",
+        "en": "The repository had an initial commit in 2018-11, which is not used"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-10-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "后继 SpliceAI2 v2.0 发布",
+      "en": "Successor SpliceAI2 v2.0 released"
+    },
+    "event_kind": "successor-model",
+    "timestamp_utc": "2026-10-08T12:50:12Z",
+    "source_url": "https://github.com/Illumina/SpliceAI2/releases/tag/v2.0",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "后继 SpliceAI2 发布；v1 末版 1.3.1 为 2020-03，仓库现为归档状态",
+      "en": "Successor SpliceAI2 released; the last v1 version is 1.3.1 from 2020-03 and the repository is now archived"
     }
-   }
+  },
+  "status": "superseded",
+  "status_note": {
+    "zh": "后继 SpliceAI2 于 2026-10 发布；v1 仓库已归档",
+    "en": "Successor SpliceAI2 released 2026-10; the v1 repository is archived"
+  },
+  "what_it_does": {
+    "zh": "深度神经网络（仓库附 5 个 .h5 模型文件）：从前体 mRNA 序列逐位置预测剪接位点，比较参考与突变序列，给出受体/供体获得与丢失的 4 个变异分数（DS_AG、DS_AL、DS_DG、DS_DL）及其位置。",
+    "en": "A deep neural network (five .h5 model files in the repository) that predicts splice sites per position from pre-mRNA sequence. Comparing reference and mutated sequence it returns four variant scores for acceptor and donor gain and loss (DS_AG, DS_AL, DS_DG, DS_DL) and their positions."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "据第三方论文：以已知转录本的剪接位点注释为标签；Cell 方法全文未能打开",
+        "en": "Per a third-party paper: labels come from splice-site annotations of known transcripts; the Cell methods were not opened"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10734170/"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": "https://doi.org/10.1016/j.cell.2018.12.015"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": "https://doi.org/10.1016/j.cell.2018.12.015"
+    },
+    "d_wetlab_validation_only": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "摘要称 28 例患者中 21 例经 RNA-seq 验证；是否自行实验未核",
+        "en": "The abstract reports 21 of 28 patients validated by RNA-seq; whether the experiments were the authors' own was not checked"
+      },
+      "source_url": "https://europepmc.org/article/MED/30661751"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-38-bend",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "BEND 2.0 Table 1 (arXiv v1 2026-11-02; board snapshot 2026-10-22), Splicing effects endpoint (OpenSplice: 590,104 interventions, 466 genes): SpliceAI native 'published minigene score', macro-gene Spearman 0.674 (95% bootstrap interval 0.659-0.689); the other seven endpoints are unsupported or unevaluated for SpliceAI",
+      "source_url": "https://arxiv.org/abs/2611.03806",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "BEND 2.0 正文称 SpliceAI 即 2019 年 Cell 论文的模型（v1）；该行由 BEND 2.0 组织方运行原生输出，不是开发方提交；这是 BEND 2.0 而非原版 38a/38b 协议",
+        "en": "BEND 2.0 cites the 2019 Cell model (v1) as SpliceAI; the BEND 2.0 organisers ran its native output, not the developers; this is BEND 2.0, not the original 38a/38b protocols"
+      }
+    },
+    {
+      "benchmark_id": "bench-13-cagi",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "counted": false,
+      "eval_set": "CAGI6 Splicing VUS challenge, 56 clinically ascertained variants validated by RT-PCR; SpliceAI run by the assessors as a comparator (cutoff 0.2): AUC on scores 0.919 (95% CI 0.841-0.964), AUC on binary calls 0.826, accuracy 0.804, sensitivity 0.757, specificity 0.895",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976748/",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "评估者事后运行的对照，不是参赛提交；故记为回溯使用、不计入",
+        "en": "Run afterwards by the assessors as a comparator, not a submission; recorded as retrospective use and not counted"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "SpliceAI2 是 2026-10 的新架构后继，许可与输出不同；本页评测数字均属 v1",
-   "en": "SpliceAI2 is a 2026-10 successor with a new architecture, licence and outputs; every score on this page belongs to v1"
-  }
- },
- "family_null_reason": null,
- "domain": "genomics-rna",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "从前体 mRNA 序列预测剪接位点、并给变异打剪接影响分数的深度神经网络",
-  "en": "Deep neural network that predicts splice sites from pre-mRNA sequence and scores variants for splicing effects"
- },
- "org": {
-  "names": [
-   "Illumina, Inc. (Illumina Artificial Intelligence Laboratory)"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "MPSA 剪接预测器基准（Genome Biology 2023）",
+        "en": "MPSA splice-predictor benchmark (Genome Biology 2023)"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "8 个预测器中 SpliceAI 与 Pangolin 和实测一致性最高；BRCA1 变异在 deltaMax≥0.06 时敏感度 98.2%、特异度 80.7%",
+        "en": "SpliceAI and Pangolin agree best with measured effects among eight predictors; on BRCA1 variants at deltaMax 0.06 or more, sensitivity 98.2% and specificity 80.7%"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "患者 RNA-seq 验证",
+        "en": "Patient RNA-seq validation"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "孤独症与智力障碍患者中预测会改变剪接的新生突变，28 例有 21 例经 RNA-seq 验证（摘要，自报）",
+        "en": "De novo mutations predicted to alter splicing in autism and intellectual-disability patients: 21 of 28 validated by RNA-seq (abstract, self-reported)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "后继论文在 OpenSplice MPRA 上的对照",
+        "en": "Successor paper's comparison on the OpenSplice MPRA"
+      },
+      "category": "related-model-evaluation",
+      "detail": {
+        "zh": "SpliceAI2 论文记 SpliceAI 的 Spearman 为 0.55、SpliceAI2 为 0.59（后继方自报，口径与 BEND 2.0 不同）",
+        "en": "The SpliceAI2 manuscript gives Spearman 0.55 for SpliceAI and 0.59 for SpliceAI2 (successor's own report, a different protocol from BEND 2.0)"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "platform-company",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "剪接位点预测的深度神经网络",
-  "en": "Deep network for splice-site prediction"
- },
- "open_status": {
-  "code": "partial",
-  "weights": "non-commercial",
-  "weights_license": "CC BY-NC 4.0 (spliceai/models/LICENSE: five .h5 models shipped in the repository and the PyPI package)",
-  "code_license": "PolyForm Strict 1.0.0 since 2025-07-18 (earlier GPLv3; PyPI metadata still says GPLv3)",
-  "license_changed": {
-   "date": "2025-07-18",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 提交：代码许可由 GPLv3 改为 PolyForm Strict 1.0.0",
-    "en": "GitHub commit: code licence changed from GPLv3 to PolyForm Strict 1.0.0"
-   },
-   "event_kind": "documentation-update",
-   "timestamp_utc": "2025-07-18T18:55:26Z",
-   "source_url": "https://github.com/Illumina/SpliceAI/commits/master/LICENSE",
-   "verification": "verified",
-   "note": {
-    "zh": "模型许可 CC BY-NC 4.0 不变",
-    "en": "The CC BY-NC 4.0 model licence is unchanged"
-   }
+  "claimed_advantage": {
+    "zh": "开发方称：可从序列精确预测剪接位点与隐性剪接变异，估计 9%–11% 的罕见病致病突变属此类。",
+    "en": "Developers report accurate prediction of splice sites and cryptic splice variants from sequence, and estimate that 9%-11% of pathogenic mutations in rare disorders are of this class."
   },
-  "note": {
-   "zh": "代码仅限非商业使用、不得再分发或改作；模型 CC BY-NC 4.0；商用须向 Illumina 购买许可",
-   "en": "Code is non-commercial only with no redistribution or derivatives; models are CC BY-NC 4.0; commercial use needs a licence from Illumina"
-  }
- },
- "first_release": {
-  "date": "2019-01-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "Cell 在线发表",
-   "en": "Cell online"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "MPSA 基准（Genome Biology 2023）称其与 Pangolin 一致性最高；CAGI6 评估者运行得评分 AUC 0.919。",
+    "en": "An MPSA benchmark (Genome Biology 2023) finds it, with Pangolin, in best agreement with measurements; CAGI6 assessors measured an AUC of 0.919 on scores."
   },
-  "event_kind": "journal-publication",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1016/j.cell.2018.12.015",
-  "verification": "verified",
-  "note": {
-   "zh": "Europe PMC 与 Crossref 一致；未检出预印本",
-   "en": "Europe PMC and Crossref agree; no preprint found"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": null,
-  "journal_online": {
-   "date": "2019-01-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Cell 在线发表",
-    "en": "Cell online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1016/j.cell.2018.12.015",
-   "verification": "verified",
-   "note": {
-    "zh": "Europe PMC 与 Crossref 一致；未检出预印本",
-    "en": "Europe PMC and Crossref agree; no preprint found"
-   }
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "Illumina 是 1998 年成立、总部在美国圣迭戈的基因组测序公司；论文署名单位是其 Illumina 人工智能实验室。",
+      "en": "Illumina, a genomic sequencing company founded in 1998 and headquartered in San Diego; the paper is signed by its Illumina Artificial Intelligence Laboratory."
+    },
+    "funding": {
+      "zh": "Cell 论文在 Crossref 登记的资助：Simons Foundation Autism Research Initiative（402281、574598）与 Simons Foundation。",
+      "en": "Funders registered at Crossref for the Cell paper: Simons Foundation Autism Research Initiative (402281, 574598) and the Simons Foundation."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "预计算分数经 BaseSpace 与 DRAGEN Annotation 提供；Broad 研究所托管 SpliceAI-lookup 网页；同公司另有 PrimateAI-3D。",
+      "en": "Precomputed scores are offered through BaseSpace and DRAGEN Annotation; the Broad Institute hosts the SpliceAI-lookup web page; the company also offers PrimateAI-3D."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "code_release": {
-   "date": "2019-02-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "PyPI 首个版本 1.2",
-    "en": "First PyPI release 1.2"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2019-02-17T22:28:03Z",
-   "source_url": "https://pypi.org/project/spliceai/#history",
-   "verification": "verified",
-   "note": {
-    "zh": "GitHub 仓库 2018-11 已有初始提交，不作依据",
-    "en": "The repository had an initial commit in 2018-11, which is not used"
-   }
+  "reading_notes": [
+    {
+      "zh": "BEND 2.0 的 0.674 是按基因取宏平均的 Spearman，且仅 OpenSplice 一个端点有值。",
+      "en": "BEND 2.0's 0.674 is a macro-gene Spearman and exists for the OpenSplice endpoint only."
+    },
+    {
+      "zh": "同一 OpenSplice 数据上，后继论文记 SpliceAI 为 0.55；两者口径不同，不可并列。",
+      "en": "On the same OpenSplice data the successor paper records 0.55 for SpliceAI; the protocols differ and the figures should not be set side by side."
+    },
+    {
+      "zh": "CAGI6 的 AUC 0.919 来自 56 个变异的小样本，评估者自选截断值 0.2。",
+      "en": "The CAGI6 AUC of 0.919 rests on 56 variants, with a cutoff of 0.2 chosen by the assessors."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发取 Cell 在线日；GitHub 仓库 2018-11 已有初始提交，不作首发依据。",
+      "en": "First release is the Cell online date; the repository's 2018-11 initial commit is not used."
+    },
+    {
+      "zh": "Cell 论文全文（403）未能打开，训练数据与方法细节只来自摘要与第三方论文。",
+      "en": "The Cell full text returned 403, so training and method details come only from the abstract and third-party papers."
+    },
+    {
+      "zh": "代码许可 2025-07-18 由 GPLv3 改为 PolyForm Strict；PyPI 元数据仍写 GPLv3。",
+      "en": "The code licence changed from GPLv3 to PolyForm Strict on 2025-07-18; PyPI metadata still says GPLv3."
+    },
+    {
+      "zh": "SpliceAI2 是后继而非 v1 更新，权重在 Hugging Face 需点击同意，仅限非商业机构。",
+      "en": "SpliceAI2 is a successor, not a v1 update; its weights on Hugging Face need click-through terms and are for non-commercial organisations only."
+    },
+    {
+      "zh": "CAGI6 配对是评估者运行的对照，不是参赛提交；BEND 2.0 条目为组织方运行的 v1 原生输出。",
+      "en": "The CAGI6 pairing is an assessor-run comparator, not a submission; the BEND 2.0 entry is v1's native output run by the organisers."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1016/j.cell.2018.12.015",
+      "title": {
+        "zh": "SpliceAI 论文（Cell 2019，DOI）",
+        "en": "SpliceAI paper (Cell 2019, DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://europepmc.org/article/MED/30661751",
+      "title": {
+        "zh": "SpliceAI 论文的 Europe PMC 记录（摘要、资助）",
+        "en": "Europe PMC record of the SpliceAI paper (abstract, grants)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Illumina/SpliceAI",
+      "title": {
+        "zh": "官方仓库（README、LICENSE，已归档）",
+        "en": "Official repository (README, LICENSE; archived)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/spliceai/",
+      "title": {
+        "zh": "PyPI 软件包页",
+        "en": "PyPI package page"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Illumina/SpliceAI2",
+      "title": {
+        "zh": "后继 SpliceAI2 官方仓库",
+        "en": "Successor SpliceAI2 official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/illumina-ai/SpliceAI2",
+      "title": {
+        "zh": "SpliceAI2 的 Hugging Face 模型页（条款）",
+        "en": "SpliceAI2 model page on Hugging Face (terms)"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://www.illumina.com/science/genomics-research/articles/introducing-spliceai2--the-next-generation-of-splicing-and-trans.html",
+      "title": {
+        "zh": "SpliceAI2 官方说明文章",
+        "en": "Official SpliceAI2 introduction article"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.03806",
+      "title": {
+        "zh": "BEND 2.0 论文（arXiv）",
+        "en": "BEND 2.0 paper (arXiv)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://github.com/MachineLearningLifeScience/BEND2",
+      "title": {
+        "zh": "BEND 2.0 官方仓库与榜单数据",
+        "en": "BEND 2.0 official repository and leaderboard data"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976748/",
+      "title": {
+        "zh": "CAGI6 剪接 VUS 挑战评估论文",
+        "en": "CAGI6 Splicing VUS challenge assessment paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10734170/",
+      "title": {
+        "zh": "MPSA 剪接预测器基准论文",
+        "en": "MPSA splice-predictor benchmark paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://www.illumina.com/company/about-us.html",
+      "title": {
+        "zh": "Illumina 公司页（成立年与总部）",
+        "en": "Illumina company page (founding year and headquarters)"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update.description.zh",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "v1 末版 1.3.1 的发布时间由 2020-05 改为 2020-03（PyPI 与 GitHub 发布页均为 2020-03-07）。",
+        "en": "The release date of the last v1 version, 1.3.1, was corrected from 2020-05 to 2020-03 (2020-03-07 on PyPI and the GitHub release page)."
+      },
+      "source_url": "https://pypi.org/project/spliceai/1.3.1/",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "training_data (Cell methods not opened; labels per a third-party description)",
+    "wetlab_validation (21 of 28 patients from the abstract only)",
+    "release_milestones.weights_release (models ship inside the package; first inclusion date not checked)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/spliceai/"
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-10-08",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "后继 SpliceAI2 v2.0 发布",
-   "en": "Successor SpliceAI2 v2.0 released"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "event_kind": "successor-model",
-  "timestamp_utc": "2026-10-08T12:50:12Z",
-  "source_url": "https://github.com/Illumina/SpliceAI2/releases/tag/v2.0",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "后继 SpliceAI2 发布；v1 末版 1.3.1 为 2020-03，仓库现为归档状态",
-   "en": "Successor SpliceAI2 released; the last v1 version is 1.3.1 from 2020-03 and the repository is now archived"
-  }
- },
- "status": "superseded",
- "status_note": {
-  "zh": "后继 SpliceAI2 于 2026-10 发布；v1 仓库已归档",
-  "en": "Successor SpliceAI2 released 2026-10; the v1 repository is archived"
- },
- "what_it_does": {
-  "zh": "深度神经网络（仓库附 5 个 .h5 模型文件）：从前体 mRNA 序列逐位置预测剪接位点，比较参考与突变序列，给出受体/供体获得与丢失的 4 个变异分数（DS_AG、DS_AL、DS_DG、DS_DL）及其位置。",
-  "en": "A deep neural network (five .h5 model files in the repository) that predicts splice sites per position from pre-mRNA sequence. Comparing reference and mutated sequence it returns four variant scores for acceptor and donor gain and loss (DS_AG, DS_AL, DS_DG, DS_DL) and their positions."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "据第三方论文：以已知转录本的剪接位点注释为标签；Cell 方法全文未能打开",
-    "en": "Per a third-party paper: labels come from splice-site annotations of known transcripts; the Cell methods were not opened"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10734170/"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": "https://doi.org/10.1016/j.cell.2018.12.015"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": "https://doi.org/10.1016/j.cell.2018.12.015"
-  },
-  "d_wetlab_validation_only": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "摘要称 28 例患者中 21 例经 RNA-seq 验证；是否自行实验未核",
-    "en": "The abstract reports 21 of 28 patients validated by RNA-seq; whether the experiments were the authors' own was not checked"
-   },
-   "source_url": "https://europepmc.org/article/MED/30661751"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-38-bend",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "BEND 2.0 Table 1 (arXiv v1 2026-11-02; board snapshot 2026-10-22), Splicing effects endpoint (OpenSplice: 590,104 interventions, 466 genes): SpliceAI native 'published minigene score', macro-gene Spearman 0.674 (95% bootstrap interval 0.659-0.689); the other seven endpoints are unsupported or unevaluated for SpliceAI",
-   "source_url": "https://arxiv.org/abs/2611.03806",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "BEND 2.0 正文称 SpliceAI 即 2019 年 Cell 论文的模型（v1）；该行由 BEND 2.0 组织方运行原生输出，不是开发方提交；这是 BEND 2.0 而非原版 38a/38b 协议",
-    "en": "BEND 2.0 cites the 2019 Cell model (v1) as SpliceAI; the BEND 2.0 organisers ran its native output, not the developers; this is BEND 2.0, not the original 38a/38b protocols"
-   }
-  },
-  {
-   "benchmark_id": "bench-13-cagi",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "counted": false,
-   "eval_set": "CAGI6 Splicing VUS challenge, 56 clinically ascertained variants validated by RT-PCR; SpliceAI run by the assessors as a comparator (cutoff 0.2): AUC on scores 0.919 (95% CI 0.841-0.964), AUC on binary calls 0.826, accuracy 0.804, sensitivity 0.757, specificity 0.895",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976748/",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "评估者事后运行的对照，不是参赛提交；故记为回溯使用、不计入",
-    "en": "Run afterwards by the assessors as a comparator, not a submission; recorded as retrospective use and not counted"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "MPSA 剪接预测器基准（Genome Biology 2023）",
-    "en": "MPSA splice-predictor benchmark (Genome Biology 2023)"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "8 个预测器中 SpliceAI 与 Pangolin 和实测一致性最高；BRCA1 变异在 deltaMax≥0.06 时敏感度 98.2%、特异度 80.7%",
-    "en": "SpliceAI and Pangolin agree best with measured effects among eight predictors; on BRCA1 variants at deltaMax 0.06 or more, sensitivity 98.2% and specificity 80.7%"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "患者 RNA-seq 验证",
-    "en": "Patient RNA-seq validation"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "孤独症与智力障碍患者中预测会改变剪接的新生突变，28 例有 21 例经 RNA-seq 验证（摘要，自报）",
-    "en": "De novo mutations predicted to alter splicing in autism and intellectual-disability patients: 21 of 28 validated by RNA-seq (abstract, self-reported)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "后继论文在 OpenSplice MPRA 上的对照",
-    "en": "Successor paper's comparison on the OpenSplice MPRA"
-   },
-   "category": "related-model-evaluation",
-   "detail": {
-    "zh": "SpliceAI2 论文记 SpliceAI 的 Spearman 为 0.55、SpliceAI2 为 0.59（后继方自报，口径与 BEND 2.0 不同）",
-    "en": "The SpliceAI2 manuscript gives Spearman 0.55 for SpliceAI and 0.59 for SpliceAI2 (successor's own report, a different protocol from BEND 2.0)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：可从序列精确预测剪接位点与隐性剪接变异，估计 9%–11% 的罕见病致病突变属此类。",
-  "en": "Developers report accurate prediction of splice sites and cryptic splice variants from sequence, and estimate that 9%-11% of pathogenic mutations in rare disorders are of this class."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "MPSA 基准（Genome Biology 2023）称其与 Pangolin 一致性最高；CAGI6 评估者运行得评分 AUC 0.919。",
-  "en": "An MPSA benchmark (Genome Biology 2023) finds it, with Pangolin, in best agreement with measurements; CAGI6 assessors measured an AUC of 0.919 on scores."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "Illumina 是 1998 年成立、总部在美国圣迭戈的基因组测序公司；论文署名单位是其 Illumina 人工智能实验室。",
-   "en": "Illumina, a genomic sequencing company founded in 1998 and headquartered in San Diego; the paper is signed by its Illumina Artificial Intelligence Laboratory."
-  },
-  "funding": {
-   "zh": "Cell 论文在 Crossref 登记的资助：Simons Foundation Autism Research Initiative（402281、574598）与 Simons Foundation。",
-   "en": "Funders registered at Crossref for the Cell paper: Simons Foundation Autism Research Initiative (402281, 574598) and the Simons Foundation."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "预计算分数经 BaseSpace 与 DRAGEN Annotation 提供；Broad 研究所托管 SpliceAI-lookup 网页；同公司另有 PrimateAI-3D。",
-   "en": "Precomputed scores are offered through BaseSpace and DRAGEN Annotation; the Broad Institute hosts the SpliceAI-lookup web page; the company also offers PrimateAI-3D."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "BEND 2.0 的 0.674 是按基因取宏平均的 Spearman，且仅 OpenSplice 一个端点有值。",
-   "en": "BEND 2.0's 0.674 is a macro-gene Spearman and exists for the OpenSplice endpoint only."
-  },
-  {
-   "zh": "同一 OpenSplice 数据上，后继论文记 SpliceAI 为 0.55；两者口径不同，不可并列。",
-   "en": "On the same OpenSplice data the successor paper records 0.55 for SpliceAI; the protocols differ and the figures should not be set side by side."
-  },
-  {
-   "zh": "CAGI6 的 AUC 0.919 来自 56 个变异的小样本，评估者自选截断值 0.2。",
-   "en": "The CAGI6 AUC of 0.919 rests on 56 variants, with a cutoff of 0.2 chosen by the assessors."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发取 Cell 在线日；GitHub 仓库 2018-11 已有初始提交，不作首发依据。",
-   "en": "First release is the Cell online date; the repository's 2018-11 initial commit is not used."
-  },
-  {
-   "zh": "Cell 论文全文（403）未能打开，训练数据与方法细节只来自摘要与第三方论文。",
-   "en": "The Cell full text returned 403, so training and method details come only from the abstract and third-party papers."
-  },
-  {
-   "zh": "代码许可 2025-07-18 由 GPLv3 改为 PolyForm Strict；PyPI 元数据仍写 GPLv3。",
-   "en": "The code licence changed from GPLv3 to PolyForm Strict on 2025-07-18; PyPI metadata still says GPLv3."
-  },
-  {
-   "zh": "SpliceAI2 是后继而非 v1 更新，权重在 Hugging Face 需点击同意，仅限非商业机构。",
-   "en": "SpliceAI2 is a successor, not a v1 update; its weights on Hugging Face need click-through terms and are for non-commercial organisations only."
-  },
-  {
-   "zh": "CAGI6 配对是评估者运行的对照，不是参赛提交；BEND 2.0 条目为组织方运行的 v1 原生输出。",
-   "en": "The CAGI6 pairing is an assessor-run comparator, not a submission; the BEND 2.0 entry is v1's native output run by the organisers."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1016/j.cell.2018.12.015",
-   "title": {
-    "zh": "SpliceAI 论文（Cell 2019，DOI）",
-    "en": "SpliceAI paper (Cell 2019, DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://europepmc.org/article/MED/30661751",
-   "title": {
-    "zh": "SpliceAI 论文的 Europe PMC 记录（摘要、资助）",
-    "en": "Europe PMC record of the SpliceAI paper (abstract, grants)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Illumina/SpliceAI",
-   "title": {
-    "zh": "官方仓库（README、LICENSE，已归档）",
-    "en": "Official repository (README, LICENSE; archived)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/spliceai/",
-   "title": {
-    "zh": "PyPI 软件包页",
-    "en": "PyPI package page"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Illumina/SpliceAI2",
-   "title": {
-    "zh": "后继 SpliceAI2 官方仓库",
-    "en": "Successor SpliceAI2 official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/illumina-ai/SpliceAI2",
-   "title": {
-    "zh": "SpliceAI2 的 Hugging Face 模型页（条款）",
-    "en": "SpliceAI2 model page on Hugging Face (terms)"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://www.illumina.com/science/genomics-research/articles/introducing-spliceai2--the-next-generation-of-splicing-and-trans.html",
-   "title": {
-    "zh": "SpliceAI2 官方说明文章",
-    "en": "Official SpliceAI2 introduction article"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2611.03806",
-   "title": {
-    "zh": "BEND 2.0 论文（arXiv）",
-    "en": "BEND 2.0 paper (arXiv)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://github.com/MachineLearningLifeScience/BEND2",
-   "title": {
-    "zh": "BEND 2.0 官方仓库与榜单数据",
-    "en": "BEND 2.0 official repository and leaderboard data"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976748/",
-   "title": {
-    "zh": "CAGI6 剪接 VUS 挑战评估论文",
-    "en": "CAGI6 Splicing VUS challenge assessment paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10734170/",
-   "title": {
-    "zh": "MPSA 剪接预测器基准论文",
-    "en": "MPSA splice-predictor benchmark paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://www.illumina.com/company/about-us.html",
-   "title": {
-    "zh": "Illumina 公司页（成立年与总部）",
-    "en": "Illumina company page (founding year and headquarters)"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update.description.zh",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "v1 末版 1.3.1 的发布时间由 2020-05 改为 2020-03（PyPI 与 GitHub 发布页均为 2020-03-07）。",
-    "en": "The release date of the last v1 version, 1.3.1, was corrected from 2020-05 to 2020-03 (2020-03-07 on PyPI and the GitHub release page)."
-   },
-   "source_url": "https://pypi.org/project/spliceai/1.3.1/",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "training_data (Cell methods not opened; labels per a third-party description)",
-  "wetlab_validation (21 of 28 patients from the abstract only)",
-  "release_milestones.weights_release (models ship inside the package; first inclusion date not checked)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-spliceai/",
-  "en": "/bio/benchmark/models/spliceai/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

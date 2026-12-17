@@ -1,470 +1,466 @@
 {
- "id": "model-bindcraft",
- "kind": "model",
- "short_slug": "bindcraft",
- "names": {
-  "display": {
-   "zh": "BindCraft",
-   "en": "BindCraft"
+  "id": "model-bindcraft",
+  "kind": "model",
+  "short_slug": "bindcraft",
+  "names": {
+    "display": {
+      "zh": "BindCraft",
+      "en": "BindCraft"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "来源只用 BindCraft，无展开全名",
+      "en": "Sources use BindCraft only; no expanded name"
+    },
+    "aliases": [
+      "BindCraft"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "来源只用 BindCraft，无展开全名",
-   "en": "Sources use BindCraft only; no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一流程，只有版本迭代，无家族成员",
+    "en": "A single pipeline with version iterations; no family members"
   },
-  "aliases": [
-   "BindCraft"
+  "domain": "protein",
+  "domains_secondary": [
+    "generation"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一流程，只有版本迭代，无家族成员",
-  "en": "A single pipeline with version iterations; no family members"
- },
- "domain": "protein",
- "domains_secondary": [
-  "generation"
- ],
- "one_liner": {
-  "zh": "开源 binder 设计流程，反传共折叠网络做幻觉式设计，无需额外训练",
-  "en": "Open binder design pipeline that backpropagates through a co-folding network, with no extra training"
- },
- "org": {
-  "names": [
-   "EPFL (Laboratory of Protein Design and Immunoengineering)",
-   "MIT"
+  "one_liner": {
+    "zh": "开源 binder 设计流程，反传共折叠网络做幻觉式设计，无需额外训练",
+    "en": "Open binder design pipeline that backpropagates through a co-folding network, with no extra training"
+  },
+  "org": {
+    "names": [
+      "EPFL (Laboratory of Protein Design and Immunoengineering)",
+      "MIT"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CH",
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CH",
-  "US"
- ],
- "model_class": {
-  "zh": "设计（幻觉 / 反向传播）",
-  "en": "Design (hallucination via backpropagation)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 MIT；无自有权重，安装时下载 AF2 参数（CC BY 4.0）；PyRosetta 商用须另取许可",
-   "en": "Code is MIT; no weights of its own, installer fetches AlphaFold2 parameters (CC BY 4.0); PyRosetta needs a separate commercial licence"
-  }
- },
- "first_release": {
-  "date": "2024-10-01",
-  "precision": "day",
-  "event_kind": "preprint-posted",
-  "basis": {
-   "zh": "bioRxiv v1（其后 v2 2024-12-07、v3 2025-04-25）",
-   "en": "bioRxiv v1 (later v2 2024-12-07, v3 2025-04-25)"
+  "model_class": {
+    "zh": "设计（幻觉 / 反向传播）",
+    "en": "Design (hallucination via backpropagation)"
   },
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.30.615802",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-10-01",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "bioRxiv v1（其后 v2 2024-12-07、v3 2025-04-25）",
-    "en": "bioRxiv v1 (later v2 2024-12-07, v3 2025-04-25)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.30.615802",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 MIT；无自有权重，安装时下载 AF2 参数（CC BY 4.0）；PyRosetta 商用须另取许可",
+      "en": "Code is MIT; no weights of its own, installer fetches AlphaFold2 parameters (CC BY 4.0); PyRosetta needs a separate commercial licence"
+    }
   },
-  "paper_v1": {
-   "date": "2024-10-01",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "bioRxiv v1（其后 v2 2024-12-07、v3 2025-04-25）",
-    "en": "bioRxiv v1 (later v2 2024-12-07, v3 2025-04-25)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.30.615802",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2025-08-27",
-   "precision": "day",
-   "event_kind": "journal-online",
-   "basis": {
-    "zh": "期刊正式在线（Crossref；纸本卷期 2025-10-09）",
-    "en": "Journal version online (Crossref; print issue 2025-10-09)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41586-025-09429-6",
-   "verification": "verified",
-   "note": {
-    "zh": "单列为独立里程碑，不与 2026 的补丁合并",
-    "en": "Listed as its own milestone and never merged with the 2026 patch"
-   }
-  },
-  "code_release": {
-   "date": null,
-   "precision": null,
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "仓库公开但首次发布日本轮未取到",
-    "en": "The repository is public but its first release date was not retrieved this round"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/martinpacesa/BindCraft",
-   "verification": "unverified",
-   "note": {
-    "zh": "未核实：只知仓库持续提交至 2026-09-21",
-    "en": "Unverified: only continuing commits through 2026-09-21 are known"
-   }
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-04-17",
-  "precision": "day",
-  "event_kind": "patch",
-  "basis": {
-   "zh": "标签 v1.5.3（小修复）",
-   "en": "Tag v1.5.3 (small fixes)"
-  },
-  "description": {
-   "zh": "v1.5.3 小修复；期刊正式在线 2025-08-27 单列为另一里程碑；至 2026-09-21 的提交为安装与笔记本维护。",
-   "en": "v1.5.3 small fixes; the journal version online 2025-08-27 is a separate milestone; commits to 2026-09-21 are install and notebook maintenance."
-  },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/martinpacesa/BindCraft/releases",
-  "verification": "verified",
-  "note": {
-   "zh": "原记录把该日期当期刊发表，已订正为补丁",
-   "en": "The earlier record treated this date as the journal publication; corrected to a patch"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有标签发布与持续提交",
-  "en": "Tagged release and ongoing commits within 12 months"
- },
- "what_it_does": {
-  "zh": "把靶蛋白与 binder 一起交给共折叠网络，迭代调整 binder 序列使预测置信度最高，允许一定诱导契合；没有生成模型，也不需要训练。与 [[m:model-rfdiffusion2-3|RFdiffusion2/3]]、[[m:model-boltzgen|BoltzGen]]、[[m:model-germinal|Germinal]] 相比最轻、最易复现。",
-  "en": "It folds target and binder together in a co-folding network and iteratively edits the binder sequence to maximise predicted confidence, allowing some induced fit; there is no generative model and no training. Compared with [[m:model-rfdiffusion2-3|RFdiffusion2/3]], [[m:model-boltzgen|BoltzGen]] and [[m:model-germinal|Germinal]] it is the lightest and easiest to reproduce."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "无自有训练，直接用第三方共折叠模型的现成权重，其训练数据为 PDB 等公开库",
-    "en": "No training of its own; it uses a third-party co-folding model's off-the-shelf weights, trained on PDB and other public data"
-   },
-   "source_url": "https://www.nature.com/articles/s41586-025-09429-6"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "无私有或授权数据",
-    "en": "No private or licensed data"
-   },
-   "source_url": "https://www.nature.com/articles/s41586-025-09429-6"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "无自产训练数据",
-    "en": "No own training data"
-   },
-   "source_url": "https://www.nature.com/articles/s41586-025-09429-6"
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "有，作者自做湿实验验证",
-    "en": "Yes: the authors ran the wet-lab validation themselves"
-   },
-   "source_url": "https://www.nature.com/articles/s41586-025-09429-6"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "12 靶点实验成功率（自报）",
-    "en": "Experimental binder success across 12 targets (self-reported)"
-   },
-   "modality": "mini-binder",
-   "targets": 12,
-   "designs_tested": null,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "12 个靶点；比率是受测设计中结合的比例，逐靶点分母很小",
-    "en": "Twelve targets; the rate is the share of tested designs that bound, and per-target denominators are very small"
-   },
-   "success_rate": "逐靶 10–100%，均值 46.3%（期刊正文） | 10-100% per target, average 46.3% (journal body text)",
-   "affinity_best": null,
-   "version": "期刊版 / journal version",
-   "source_type": "self",
-   "source_url": "https://www.nature.com/articles/s41586-025-09429-6",
-   "date": {
-    "date": "2025-08-27",
+  "first_release": {
+    "date": "2024-10-01",
     "precision": "day",
-    "event_kind": "journal-online",
+    "event_kind": "preprint-posted",
     "basis": {
-     "zh": "期刊正式在线（Crossref；纸本卷期 2025-10-09）",
-     "en": "Journal version online (Crossref; print issue 2025-10-09)"
+      "zh": "bioRxiv v1（其后 v2 2024-12-07、v3 2025-04-25）",
+      "en": "bioRxiv v1 (later v2 2024-12-07, v3 2025-04-25)"
     },
     "timestamp_utc": null,
-    "source_url": "https://doi.org/10.1038/s41586-025-09429-6",
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.30.615802",
     "verification": "verified",
-    "note": {
-     "zh": "单列为独立里程碑，不与 2026 的补丁合并",
-     "en": "Listed as its own milestone and never merged with the 2026 patch"
-    }
-   },
-   "verification": "verified",
-   "note": {
-    "zh": "46.3% 直接写在期刊正文，原先的「二手汇总」标签已去掉；作者自做实验，不是独立复现",
-    "en": "The 46.3% figure is stated directly in the journal body text, so the earlier 'second-hand summary' label is dropped; the authors ran the experiments themselves, so this is not independent replication"
-   }
-  }
- ],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-28-adaptyv",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "Nipah 赛与 EGFR 赛 / Nipah and EGFR rounds",
-   "source_url": "https://adaptyvbio.substack.com/p/protein-design-competition-results",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "作者本人参加 Nipah 赛，EGFR 赛 top10 出现该工具；赛事官方不按工具给命中率，记录为二手",
-    "en": "The authors entered the Nipah round and the tool appears in an EGFR round top-10; the organisers publish no per-tool hit rates, so the record is second-hand"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "12 靶点自建湿实验集",
-    "en": "Own 12-target wet-lab set"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "作者自选靶点，报告受测设计中的结合比例，逐靶分母很小（自报）",
-    "en": "Self-chosen targets with the share of tested designs that bound; per-target denominators are very small (self-reported)"
-   },
-   "source_type": "self"
+    "note": null
   },
-  {
-   "label": {
-    "zh": "应用演示",
-    "en": "Application demonstrations"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "阻断花粉过敏原的 binder，以及改善基因治疗载体的肽；作者称正扩展到肽类",
-    "en": "Binders blocking a pollen allergen and peptides improving a gene-therapy vector; the authors say they are extending to peptides"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：无需额外训练，多数靶点一次设计即可拿到结合体，受测设计中约 46.3% 结合（期刊正文，自报）。",
-  "en": "Developers report that with no extra training most targets yield binders in one design round, with about 46.3% of tested designs binding (journal body text, self-reported)."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "公开赛不按工具统计命中率，赛中表现只能靠参赛者自报（二手）",
-  "en": "The competition publishes no per-tool hit rates, so performance there rests on entrants' own accounts (second-hand)"
- },
- "background": {
-  "org_profile": {
-   "zh": "学术项目，无公司实体：出自 EPFL（洛桑联邦理工学院）工程学院的蛋白设计与免疫工程实验室（LPDI），合作方为 MIT；论文作者另来自苏黎世大学、瓦赫宁根大学、布法罗大学、洛桑大学医院与 Visterra 公司。论文 2025-08-27 在 Nature 在线发表（646 卷 483 页）。",
-   "en": "An academic project with no company: it comes from the Laboratory of Protein Design and Immunoengineering (LPDI) in EPFL's School of Engineering, with MIT as partner; other authors are from the University of Zurich, Wageningen University, the University at Buffalo, Lausanne University Hospital and Visterra Inc. The paper appeared in Nature online on 2025-08-27 (vol. 646, p. 483)."
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-10-01",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "bioRxiv v1（其后 v2 2024-12-07、v3 2025-04-25）",
+        "en": "bioRxiv v1 (later v2 2024-12-07, v3 2025-04-25)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.30.615802",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2024-10-01",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "bioRxiv v1（其后 v2 2024-12-07、v3 2025-04-25）",
+        "en": "bioRxiv v1 (later v2 2024-12-07, v3 2025-04-25)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.30.615802",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-08-27",
+      "precision": "day",
+      "event_kind": "journal-online",
+      "basis": {
+        "zh": "期刊正式在线（Crossref；纸本卷期 2025-10-09）",
+        "en": "Journal version online (Crossref; print issue 2025-10-09)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41586-025-09429-6",
+      "verification": "verified",
+      "note": {
+        "zh": "单列为独立里程碑，不与 2026 的补丁合并",
+        "en": "Listed as its own milestone and never merged with the 2026 patch"
+      }
+    },
+    "code_release": {
+      "date": null,
+      "precision": null,
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "仓库公开但首次发布日本轮未取到",
+        "en": "The repository is public but its first release date was not retrieved this round"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/martinpacesa/BindCraft",
+      "verification": "unverified",
+      "note": {
+        "zh": "未核实：只知仓库持续提交至 2026-09-21",
+        "en": "Unverified: only continuing commits through 2026-09-21 are known"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "具体基金只列在期刊论文致谢节，新闻稿未列",
-   "en": "Grants are listed only in the journal acknowledgements, not in the news release"
-  },
-  "products_partnerships": null,
-  "products_partnerships_null_reason": {
-   "zh": "学术项目，无产品与药企合作",
-   "en": "Academic project; no product and no pharma partnership"
-  },
-  "related_models": [
-   "model-rfdiffusion2-3",
-   "model-boltzgen",
-   "model-germinal",
-   "model-mosaic"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "10–100% 的区间很宽，均值依赖靶点选择，不等于任意靶点的期望命中率。",
-   "en": "The 10-100% span is wide and its average depends on target choice, so it is not an expected rate for an arbitrary target."
-  },
-  {
-   "zh": "以共折叠置信度为设计目标，使该置信度无法再作独立筛选器，这是该类方法的已知问题。",
-   "en": "Optimising a co-folding confidence score as the design objective disqualifies that score as an independent filter, a known issue for this family."
-  },
-  {
-   "zh": "[[b:bench-28-adaptyv|Adaptyv 竞赛]] 不按工具统计，赛中表现只能靠参赛者自报。",
-   "en": "The [[b:bench-28-adaptyv|Adaptyv competition]] does not report per tool, so performance there rests on entrants' own accounts."
-  },
-  {
-   "zh": "开源、无训练，是它被广泛当作基线的原因。",
-   "en": "Being open and training-free is why it is so widely used as a baseline."
-  }
- ],
- "caveats": [
-  {
-   "zh": "成功率是「受测设计中结合的比例」，逐靶点分母很小。",
-   "en": "The success rate is the share of tested designs that bound, with very small per-target denominators."
-  },
-  {
-   "zh": "不在任何站内 benchmark 上报分，唯一配对是公开赛参赛记录（二手）。",
-   "en": "It reports no site benchmark score; its only pairing is a competition entry record (second-hand)."
-  },
-  {
-   "zh": "本身无权重，设计质量受所依赖共折叠模型的偏差影响。",
-   "en": "It has no weights of its own, so design quality inherits the biases of the co-folding model it depends on."
-  },
-  {
-   "zh": "仓库首次发布日期未核实。",
-   "en": "The repository's first release date is unverified."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41586-025-09429-6",
-   "title": {
-    "zh": "期刊论文 DOI",
-    "en": "Journal paper DOI"
-   },
-   "kind": "journal",
-   "date": {
-    "date": "2025-08-27",
+  "latest_update": {
+    "date": "2026-04-17",
     "precision": "day",
-    "event_kind": "journal-online",
+    "event_kind": "patch",
     "basis": {
-     "zh": "期刊正式在线（Crossref；纸本卷期 2025-10-09）",
-     "en": "Journal version online (Crossref; print issue 2025-10-09)"
+      "zh": "标签 v1.5.3（小修复）",
+      "en": "Tag v1.5.3 (small fixes)"
+    },
+    "description": {
+      "zh": "v1.5.3 小修复；期刊正式在线 2025-08-27 单列为另一里程碑；至 2026-09-21 的提交为安装与笔记本维护。",
+      "en": "v1.5.3 small fixes; the journal version online 2025-08-27 is a separate milestone; commits to 2026-09-21 are install and notebook maintenance."
     },
     "timestamp_utc": null,
-    "source_url": "https://doi.org/10.1038/s41586-025-09429-6",
+    "source_url": "https://github.com/martinpacesa/BindCraft/releases",
     "verification": "verified",
     "note": {
-     "zh": "单列为独立里程碑，不与 2026 的补丁合并",
-     "en": "Listed as its own milestone and never merged with the 2026 patch"
+      "zh": "原记录把该日期当期刊发表，已订正为补丁",
+      "en": "The earlier record treated this date as the journal publication; corrected to a patch"
     }
-   }
   },
-  {
-   "url": "https://www.nature.com/articles/s41586-025-09429-6",
-   "title": {
-    "zh": "期刊论文页",
-    "en": "Journal article page"
-   },
-   "kind": "journal",
-   "date": null
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有标签发布与持续提交",
+    "en": "Tagged release and ongoing commits within 12 months"
   },
-  {
-   "url": "https://github.com/martinpacesa/BindCraft/releases",
-   "title": {
-    "zh": "官方仓库 releases",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
+  "what_it_does": {
+    "zh": "把靶蛋白与 binder 一起交给共折叠网络，迭代调整 binder 序列使预测置信度最高，允许一定诱导契合；没有生成模型，也不需要训练。与 [[m:model-rfdiffusion2-3|RFdiffusion2/3]]、[[m:model-boltzgen|BoltzGen]]、[[m:model-germinal|Germinal]] 相比最轻、最易复现。",
+    "en": "It folds target and binder together in a co-folding network and iteratively edits the binder sequence to maximise predicted confidence, allowing some induced fit; there is no generative model and no training. Compared with [[m:model-rfdiffusion2-3|RFdiffusion2/3]], [[m:model-boltzgen|BoltzGen]] and [[m:model-germinal|Germinal]] it is the lightest and easiest to reproduce."
   },
-  {
-   "url": "https://news.epfl.ch/news/an-open-source-ai-platform-to-democratize-protei-2/",
-   "title": {
-    "zh": "校方新闻稿",
-    "en": "University news release"
-   },
-   "kind": "press",
-   "date": null
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "无自有训练，直接用第三方共折叠模型的现成权重，其训练数据为 PDB 等公开库",
+        "en": "No training of its own; it uses a third-party co-folding model's off-the-shelf weights, trained on PDB and other public data"
+      },
+      "source_url": "https://www.nature.com/articles/s41586-025-09429-6"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "无私有或授权数据",
+        "en": "No private or licensed data"
+      },
+      "source_url": "https://www.nature.com/articles/s41586-025-09429-6"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "无自产训练数据",
+        "en": "No own training data"
+      },
+      "source_url": "https://www.nature.com/articles/s41586-025-09429-6"
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "有，作者自做湿实验验证",
+        "en": "Yes: the authors ran the wet-lab validation themselves"
+      },
+      "source_url": "https://www.nature.com/articles/s41586-025-09429-6"
+    }
   },
-  {
-   "url": "https://adaptyvbio.substack.com/p/protein-design-competition-results",
-   "title": {
-    "zh": "竞赛结果博客（二手）",
-    "en": "Competition results blog (second-hand)"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update.event_kind",
-   "was": {
-    "zh": "2026-04-17 记为期刊发表",
-    "en": "2026-04-17 was recorded as the journal publication"
-   },
-   "now": {
-    "zh": "该日期是 v1.5.3 小修复，事件类型改为补丁；期刊在线 2025-08-27 单列",
-    "en": "That date is the v1.5.3 small fix, so the kind becomes patch; the journal version online 2025-08-27 is listed separately"
-   },
-   "source_url": "https://github.com/martinpacesa/BindCraft/releases",
-   "date_found": "2026-11-16"
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "12 靶点实验成功率（自报）",
+        "en": "Experimental binder success across 12 targets (self-reported)"
+      },
+      "modality": "mini-binder",
+      "targets": 12,
+      "designs_tested": null,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "12 个靶点；比率是受测设计中结合的比例，逐靶点分母很小",
+        "en": "Twelve targets; the rate is the share of tested designs that bound, and per-target denominators are very small"
+      },
+      "success_rate": "逐靶 10–100%，均值 46.3%（期刊正文） | 10-100% per target, average 46.3% (journal body text)",
+      "affinity_best": null,
+      "version": "期刊版 / journal version",
+      "source_type": "self",
+      "source_url": "https://www.nature.com/articles/s41586-025-09429-6",
+      "date": {
+        "date": "2025-08-27",
+        "precision": "day",
+        "event_kind": "journal-online",
+        "basis": {
+          "zh": "期刊正式在线（Crossref；纸本卷期 2025-10-09）",
+          "en": "Journal version online (Crossref; print issue 2025-10-09)"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.1038/s41586-025-09429-6",
+        "verification": "verified",
+        "note": {
+          "zh": "单列为独立里程碑，不与 2026 的补丁合并",
+          "en": "Listed as its own milestone and never merged with the 2026 patch"
+        }
+      },
+      "verification": "verified",
+      "note": {
+        "zh": "46.3% 直接写在期刊正文，原先的「二手汇总」标签已去掉；作者自做实验，不是独立复现",
+        "en": "The 46.3% figure is stated directly in the journal body text, so the earlier 'second-hand summary' label is dropped; the authors ran the experiments themselves, so this is not independent replication"
+      }
+    }
+  ],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-28-adaptyv",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "Nipah 赛与 EGFR 赛 / Nipah and EGFR rounds",
+      "source_url": "https://adaptyvbio.substack.com/p/protein-design-competition-results",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "作者本人参加 Nipah 赛，EGFR 赛 top10 出现该工具；赛事官方不按工具给命中率，记录为二手",
+        "en": "The authors entered the Nipah round and the tool appears in an EGFR round top-10; the organisers publish no per-tool hit rates, so the record is second-hand"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "12 靶点自建湿实验集",
+        "en": "Own 12-target wet-lab set"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "作者自选靶点，报告受测设计中的结合比例，逐靶分母很小（自报）",
+        "en": "Self-chosen targets with the share of tested designs that bound; per-target denominators are very small (self-reported)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "应用演示",
+        "en": "Application demonstrations"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "阻断花粉过敏原的 binder，以及改善基因治疗载体的肽；作者称正扩展到肽类",
+        "en": "Binders blocking a pollen allergen and peptides improving a gene-therapy vector; the authors say they are extending to peptides"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：无需额外训练，多数靶点一次设计即可拿到结合体，受测设计中约 46.3% 结合（期刊正文，自报）。",
+    "en": "Developers report that with no extra training most targets yield binders in one design round, with about 46.3% of tested designs binding (journal body text, self-reported)."
   },
-  {
-   "field": "wetlab_validation",
-   "was": {
-    "zh": "均值 46.3% 标为二手汇总",
-    "en": "The 46.3% average was labelled a second-hand summary"
-   },
-   "now": {
-    "zh": "该数字直接写在期刊正文，去掉二手标签；比率为受测设计中结合的比例",
-    "en": "The figure is stated directly in the journal body text, so the second-hand label is dropped; the rate is the share of tested designs that bound"
-   },
-   "source_url": "https://www.nature.com/articles/s41586-025-09429-6",
-   "date_found": "2026-11-16"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "公开赛不按工具统计命中率，赛中表现只能靠参赛者自报（二手）",
+    "en": "The competition publishes no per-tool hit rates, so performance there rests on entrants' own accounts (second-hand)"
   },
-  {
-   "field": "open_status.code_license",
-   "was": {
-    "zh": "代码许可留空，备注只说依赖第三方权重与其许可",
-    "en": "The code licence was blank and the note only said it depends on third-party weights and their licence"
-   },
-   "now": {
-    "zh": "代码许可为 MIT；所依赖的 AF2 参数为 CC BY 4.0，安装的 PyRosetta 商用须另取许可",
-    "en": "The code licence is MIT; the AlphaFold2 parameters it depends on are CC BY 4.0, and the PyRosetta it installs needs a separate commercial licence"
-   },
-   "source_url": "https://github.com/martinpacesa/BindCraft",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "release_milestones.code_release",
-  "benchmarks_reported[0]",
-  "open_status.weights"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-bindcraft/",
-  "en": "/bio/benchmark/models/bindcraft/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "background": {
+    "org_profile": {
+      "zh": "学术项目，无公司实体：出自 EPFL（洛桑联邦理工学院）工程学院的蛋白设计与免疫工程实验室（LPDI），合作方为 MIT；论文作者另来自苏黎世大学、瓦赫宁根大学、布法罗大学、洛桑大学医院与 Visterra 公司。论文 2025-08-27 在 Nature 在线发表（646 卷 483 页）。",
+      "en": "An academic project with no company: it comes from the Laboratory of Protein Design and Immunoengineering (LPDI) in EPFL's School of Engineering, with MIT as partner; other authors are from the University of Zurich, Wageningen University, the University at Buffalo, Lausanne University Hospital and Visterra Inc. The paper appeared in Nature online on 2025-08-27 (vol. 646, p. 483)."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "具体基金只列在期刊论文致谢节，新闻稿未列",
+      "en": "Grants are listed only in the journal acknowledgements, not in the news release"
+    },
+    "products_partnerships": null,
+    "products_partnerships_null_reason": {
+      "zh": "学术项目，无产品与药企合作",
+      "en": "Academic project; no product and no pharma partnership"
+    },
+    "related_models": [
+      "model-rfdiffusion2-3",
+      "model-boltzgen",
+      "model-germinal",
+      "model-mosaic"
+    ]
+  },
+  "reading_notes": [
+    {
+      "zh": "10–100% 的区间很宽，均值依赖靶点选择，不等于任意靶点的期望命中率。",
+      "en": "The 10-100% span is wide and its average depends on target choice, so it is not an expected rate for an arbitrary target."
+    },
+    {
+      "zh": "以共折叠置信度为设计目标，使该置信度无法再作独立筛选器，这是该类方法的已知问题。",
+      "en": "Optimising a co-folding confidence score as the design objective disqualifies that score as an independent filter, a known issue for this family."
+    },
+    {
+      "zh": "[[b:bench-28-adaptyv|Adaptyv 竞赛]] 不按工具统计，赛中表现只能靠参赛者自报。",
+      "en": "The [[b:bench-28-adaptyv|Adaptyv competition]] does not report per tool, so performance there rests on entrants' own accounts."
+    },
+    {
+      "zh": "开源、无训练，是它被广泛当作基线的原因。",
+      "en": "Being open and training-free is why it is so widely used as a baseline."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "成功率是「受测设计中结合的比例」，逐靶点分母很小。",
+      "en": "The success rate is the share of tested designs that bound, with very small per-target denominators."
+    },
+    {
+      "zh": "不在任何站内 benchmark 上报分，唯一配对是公开赛参赛记录（二手）。",
+      "en": "It reports no site benchmark score; its only pairing is a competition entry record (second-hand)."
+    },
+    {
+      "zh": "本身无权重，设计质量受所依赖共折叠模型的偏差影响。",
+      "en": "It has no weights of its own, so design quality inherits the biases of the co-folding model it depends on."
+    },
+    {
+      "zh": "仓库首次发布日期未核实。",
+      "en": "The repository's first release date is unverified."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41586-025-09429-6",
+      "title": {
+        "zh": "期刊论文 DOI",
+        "en": "Journal paper DOI"
+      },
+      "kind": "journal",
+      "date": {
+        "date": "2025-08-27",
+        "precision": "day",
+        "event_kind": "journal-online",
+        "basis": {
+          "zh": "期刊正式在线（Crossref；纸本卷期 2025-10-09）",
+          "en": "Journal version online (Crossref; print issue 2025-10-09)"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.1038/s41586-025-09429-6",
+        "verification": "verified",
+        "note": {
+          "zh": "单列为独立里程碑，不与 2026 的补丁合并",
+          "en": "Listed as its own milestone and never merged with the 2026 patch"
+        }
+      }
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-025-09429-6",
+      "title": {
+        "zh": "期刊论文页",
+        "en": "Journal article page"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/martinpacesa/BindCraft/releases",
+      "title": {
+        "zh": "官方仓库 releases",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://news.epfl.ch/news/an-open-source-ai-platform-to-democratize-protei-2/",
+      "title": {
+        "zh": "校方新闻稿",
+        "en": "University news release"
+      },
+      "kind": "press",
+      "date": null
+    },
+    {
+      "url": "https://adaptyvbio.substack.com/p/protein-design-competition-results",
+      "title": {
+        "zh": "竞赛结果博客（二手）",
+        "en": "Competition results blog (second-hand)"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update.event_kind",
+      "was": {
+        "zh": "2026-04-17 记为期刊发表",
+        "en": "2026-04-17 was recorded as the journal publication"
+      },
+      "now": {
+        "zh": "该日期是 v1.5.3 小修复，事件类型改为补丁；期刊在线 2025-08-27 单列",
+        "en": "That date is the v1.5.3 small fix, so the kind becomes patch; the journal version online 2025-08-27 is listed separately"
+      },
+      "source_url": "https://github.com/martinpacesa/BindCraft/releases",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "wetlab_validation",
+      "was": {
+        "zh": "均值 46.3% 标为二手汇总",
+        "en": "The 46.3% average was labelled a second-hand summary"
+      },
+      "now": {
+        "zh": "该数字直接写在期刊正文，去掉二手标签；比率为受测设计中结合的比例",
+        "en": "The figure is stated directly in the journal body text, so the second-hand label is dropped; the rate is the share of tested designs that bound"
+      },
+      "source_url": "https://www.nature.com/articles/s41586-025-09429-6",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.code_license",
+      "was": {
+        "zh": "代码许可留空，备注只说依赖第三方权重与其许可",
+        "en": "The code licence was blank and the note only said it depends on third-party weights and their licence"
+      },
+      "now": {
+        "zh": "代码许可为 MIT；所依赖的 AF2 参数为 CC BY 4.0，安装的 PyRosetta 商用须另取许可",
+        "en": "The code licence is MIT; the AlphaFold2 parameters it depends on are CC BY 4.0, and the PyRosetta it installs needs a separate commercial licence"
+      },
+      "source_url": "https://github.com/martinpacesa/BindCraft",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "release_milestones.code_release",
+    "benchmarks_reported[0]",
+    "open_status.weights"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/bindcraft/"
+  },
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

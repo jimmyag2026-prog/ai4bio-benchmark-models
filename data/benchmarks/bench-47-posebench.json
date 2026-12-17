@@ -1,674 +1,668 @@
 {
- "id": "bench-47-posebench",
- "kind": "benchmark",
- "nn": "47",
- "short_slug": "posebench",
- "names": {
-  "display": {
-   "zh": "PoseBench / DockGen",
-   "en": "PoseBench / DockGen"
+  "id": "bench-47-posebench",
+  "kind": "benchmark",
+  "nn": "47",
+  "short_slug": "posebench",
+  "names": {
+    "display": {
+      "zh": "PoseBench / DockGen",
+      "en": "PoseBench / DockGen"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "两个名字都不是缩写，没有需要展开的全称。",
+      "en": "Neither name is an abbreviation, so there is no expanded form."
+    },
+    "aliases": [
+      "PoseBench",
+      "DockGen",
+      "DockGen-E",
+      "DockGen-clusters"
+    ],
+    "ambiguous_aliases": [
+      "Astex Diverse",
+      "CASP15 set"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "两个名字都不是缩写，没有需要展开的全称。",
-   "en": "Neither name is an abbreviation, so there is no expanded form."
-  },
-  "aliases": [
-   "PoseBench",
-   "DockGen",
-   "DockGen-E",
-   "DockGen-clusters"
-  ],
-  "ambiguous_aliases": [
-   "Astex Diverse",
-   "CASP15 set"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "DockGen (new-pocket generalization set)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2024-02-28",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv 2402.18396 v1",
-      "en": "arXiv 2402.18396 v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/html/2402.18396v1",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "DockGen (new-pocket generalization set)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2024-02-28",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 2402.18396 v1",
+            "en": "arXiv 2402.18396 v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/html/2402.18396v1",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "PoseBench (four-dataset docking suite)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2024-05-23",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 2405.14108 v1",
+            "en": "arXiv 2405.14108 v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2405.14108",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "DockGen 是口袋泛化数据集；PoseBench 是跑四套数据集的评测流水线，内含其改造版。",
+      "en": "DockGen is a pocket-generalization dataset; PoseBench is an evaluation pipeline over four datasets that includes a reworked version of it."
     }
-   },
-   {
-    "name": "PoseBench (four-dataset docking suite)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2024-05-23",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv 2405.14108 v1",
-      "en": "arXiv 2405.14108 v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2405.14108",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "structure",
+  "domains_secondary": [
+    "small-molecule"
+  ],
+  "inclusion": "added-2026-11",
+  "type": "C+B",
+  "type_note": {
+    "zh": "开源评测流水线，加四套静态复合物集",
+    "en": "Open-source evaluation pipeline plus four static complex sets"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L3",
+    "range": null,
+    "qualifier": {
+      "zh": "时间切分与结构域留出，非盲测",
+      "en": "Time splits and domain hold-out, not blind"
     }
-   }
-  ],
-  "boundary": {
-   "zh": "DockGen 是口袋泛化数据集；PoseBench 是跑四套数据集的评测流水线，内含其改造版。",
-   "en": "DockGen is a pocket-generalization dataset; PoseBench is an evaluation pipeline over four datasets that includes a reworked version of it."
-  }
- },
- "family_null_reason": null,
- "domain": "structure",
- "domains_secondary": [
-  "small-molecule"
- ],
- "inclusion": "added-2026-11",
- "type": "C+B",
- "type_note": {
-  "zh": "开源评测流水线，加四套静态复合物集",
-  "en": "Open-source evaluation pipeline plus four static complex sets"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L3",
-  "range": null,
-  "qualifier": {
-   "zh": "时间切分与结构域留出，非盲测",
-   "en": "Time splits and domain hold-out, not blind"
-  }
- },
- "publisher": {
-  "orgs": [
-   "University of Missouri",
-   "Massachusetts Institute of Technology, CSAIL"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "同一套输入与脚本下，对接与共折叠方法在四套难度递增集上的位姿准确度",
-  "en": "Pose accuracy of docking and co-folding methods on four datasets of rising difficulty under one input and scoring pipeline"
- },
- "first_release": {
-  "date": "2024-02-28",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "DockGen 预印本 arXiv 2402.18396 v1（本条最早的公开里程碑）",
-   "en": "DockGen preprint arXiv 2402.18396 v1, the earliest public milestone of this entry"
   },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/html/2402.18396v1",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-02-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "DockGen 预印本 v1",
-    "en": "DockGen preprint v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/html/2402.18396v1",
-   "verification": "verified",
-   "note": null
+  "publisher": {
+    "orgs": [
+      "University of Missouri",
+      "Massachusetts Institute of Technology, CSAIL"
+    ],
+    "org_type": "academic-lab"
   },
-  "journal_online": {
-   "date": "2025-12-31",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "评测流水线论文期刊在线",
-    "en": "Pipeline paper published online in a journal"
-   },
-   "event_kind": "journal-online",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s42256-025-01160-1",
-   "verification": "verified",
-   "note": null
+  "one_liner": {
+    "zh": "同一套输入与脚本下，对接与共折叠方法在四套难度递增集上的位姿准确度",
+    "en": "Pose accuracy of docking and co-folding methods on four datasets of rising difficulty under one input and scoring pipeline"
   },
-  "code_release": {
-   "date": "2024-08-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "评测流水线首个公开发行版本（0.4.0）",
-    "en": "First public package release of the pipeline (0.4.0)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://pypi.org/project/posebench/",
-   "verification": "verified",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-03-21",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方仓库发行版本 v1.1.0",
-   "en": "Release v1.1.0 of the official repository"
-  },
-  "event_kind": "new-version",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/BioinfoMachineLearning/PoseBench/releases",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "v1.1.0 修正 v1.0.0 中主配体打分的缺陷，三套主配体集上各方法成绩平均下调约 15%，v1.0.0 的数字须重跑。",
-   "en": "v1.1.0 fixes a primary-ligand scoring bug in v1.0.0; results on the three primary-ligand datasets drop by about 15% on average, so v1.0.0 numbers must be rerun."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "维护方未公告新一轮评测或新数据集版本。",
-  "en": "The maintainers have announced no new round or dataset version."
- },
- "status": "active",
- "status_note": {
-  "zh": "流水线持续维护并接收新方法；四套集合本身冻结",
-  "en": "The pipeline is maintained and accepts new methods; the four sets themselves are frozen"
- },
- "scale": {
-  "summary": {
-   "zh": "四套集合：易例 85、时间切分 308（分析用 130）、新口袋 122、多配体 19 个复合物。",
-   "en": "Four sets: 85 easy cases, 308 time-split cases (130 used in analyses), 122 novel pockets and 19 multi-ligand complexes."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "复合物数",
-     "en": "Complexes"
+  "first_release": {
+    "date": "2024-02-28",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "DockGen 预印本 arXiv 2402.18396 v1（本条最早的公开里程碑）",
+      "en": "DockGen preprint arXiv 2402.18396 v1, the earliest public milestone of this entry"
     },
-    "value": "85",
-    "unit": null,
-    "version": "Astex Diverse"
-   },
-   {
-    "label": {
-     "zh": "复合物数（其中 130 个在截止日之后、用于后续分析）",
-     "en": "Complexes, of which 130 fall after the cutoff and are used in later analyses"
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/html/2402.18396v1",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-02-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "DockGen 预印本 v1",
+        "en": "DockGen preprint v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/html/2402.18396v1",
+      "verification": "verified",
+      "note": null
     },
-    "value": "308",
-    "unit": null,
-    "version": "PoseBusters Benchmark"
-   },
-   {
-    "label": {
-     "zh": "生物学相关装配体数",
-     "en": "Biologically relevant assemblies"
+    "journal_online": {
+      "date": "2025-12-31",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "评测流水线论文期刊在线",
+        "en": "Pipeline paper published online in a journal"
+      },
+      "event_kind": "journal-online",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s42256-025-01160-1",
+      "verification": "verified",
+      "note": null
     },
-    "value": "122",
-    "unit": null,
-    "version": "DockGen-E"
-   },
-   {
-    "label": {
-     "zh": "多配体复合物数（含 102 个配体片段）",
-     "en": "Multi-ligand complexes, holding 102 ligand fragments"
+    "code_release": {
+      "date": "2024-08-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "评测流水线首个公开发行版本（0.4.0）",
+        "en": "First public package release of the pipeline (0.4.0)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://pypi.org/project/posebench/",
+      "verification": "verified",
+      "note": null
     },
-    "value": "19",
-    "unit": null,
-    "version": "CASP15"
-   },
-   {
-    "label": {
-     "zh": "原始 DockGen 测试复合物数（另有 141 个验证）",
-     "en": "Complexes in the original DockGen test split, with 141 more in validation"
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-03-21",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "官方仓库发行版本 v1.1.0",
+      "en": "Release v1.1.0 of the official repository"
     },
-    "value": "189",
-    "unit": null,
-    "version": "DockGen (Corso 2024)"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "不做新实验；全部复用公开晶体结构。",
-  "en": "No new experiments; all cases reuse public crystal structures."
- },
- "needs_own_wetlab": "yes-for-real-generalization",
- "what_it_measures": {
-  "task": {
-   "zh": "用预测的无配体蛋白结构做位姿预测，覆盖单配体、新口袋与多配体三类情形。",
-   "en": "Predict ligand poses onto predicted apo protein structures, covering single-ligand, novel-pocket and multi-ligand cases."
+    "event_kind": "new-version",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/BioinfoMachineLearning/PoseBench/releases",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "v1.1.0 修正 v1.0.0 中主配体打分的缺陷，三套主配体集上各方法成绩平均下调约 15%，v1.0.0 的数字须重跑。",
+      "en": "v1.1.0 fixes a primary-ligand scoring bug in v1.0.0; results on the three primary-ligand datasets drop by about 15% on average, so v1.0.0 numbers must be rerun."
+    }
   },
-  "truth": {
-   "zh": "公开晶体复合物结构，按来源分为易例、时间切分与结构域留出三档。",
-   "en": "Public crystal complexes, grouped into easy, time-split and domain-hold-out tiers by provenance."
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "维护方未公告新一轮评测或新数据集版本。",
+    "en": "The maintainers have announced no new round or dataset version."
   },
-  "metric_primary": {
-   "zh": "位姿 RMSD≤2Å 且通过有效性检查的比例",
-   "en": "Share with pose RMSD under 2 A and validity checks passed"
+  "status": "active",
+  "status_note": {
+    "zh": "流水线持续维护并接收新方法；四套集合本身冻结",
+    "en": "The pipeline is maintained and accepts new methods; the four sets themselves are frozen"
   },
-  "metric_secondary": [
-   {
-    "zh": "配体质心 RMSD≤1Å",
-    "en": "Ligand centroid RMSD under 1 A"
-   },
-   {
-    "zh": "相互作用指纹匹配度",
-    "en": "Protein-ligand interaction fingerprint match"
-   }
-  ],
-  "version_traps": {
-   "zh": "同一套新口袋集在流水线里叫 DockGen、在另一篇论文里叫 DockGen-E，且那篇论文两处图注把样本量写成 14 与 122；v1.0.0 与 v1.1.0 的分数差约 15%。",
-   "en": "The same novel-pocket set is called DockGen in the pipeline and DockGen-E elsewhere, and that paper's two figure captions give its size as 14 and as 122; scores differ by about 15% between v1.0.0 and v1.1.0."
+  "scale": {
+    "summary": {
+      "zh": "四套集合：易例 85、时间切分 308（分析用 130）、新口袋 122、多配体 19 个复合物。",
+      "en": "Four sets: 85 easy cases, 308 time-split cases (130 used in analyses), 122 novel pockets and 19 multi-ligand complexes."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "复合物数",
+          "en": "Complexes"
+        },
+        "value": "85",
+        "unit": null,
+        "version": "Astex Diverse"
+      },
+      {
+        "label": {
+          "zh": "复合物数（其中 130 个在截止日之后、用于后续分析）",
+          "en": "Complexes, of which 130 fall after the cutoff and are used in later analyses"
+        },
+        "value": "308",
+        "unit": null,
+        "version": "PoseBusters Benchmark"
+      },
+      {
+        "label": {
+          "zh": "生物学相关装配体数",
+          "en": "Biologically relevant assemblies"
+        },
+        "value": "122",
+        "unit": null,
+        "version": "DockGen-E"
+      },
+      {
+        "label": {
+          "zh": "多配体复合物数（含 102 个配体片段）",
+          "en": "Multi-ligand complexes, holding 102 ligand fragments"
+        },
+        "value": "19",
+        "unit": null,
+        "version": "CASP15"
+      },
+      {
+        "label": {
+          "zh": "原始 DockGen 测试复合物数（另有 141 个验证）",
+          "en": "Complexes in the original DockGen test split, with 141 more in validation"
+        },
+        "value": "189",
+        "unit": null,
+        "version": "DockGen (Corso 2024)"
+      }
+    ]
   },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "third-party",
-  "metric": {
-   "zh": "位姿 RMSD≤2Å 且通过有效性检查的成功率",
-   "en": "Success rate at pose RMSD under 2 A with validity checks passed"
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "不做新实验；全部复用公开晶体结构。",
+    "en": "No new experiments; all cases reuse public crystal structures."
   },
-  "eval_set": "PoseBench v1.1.0, four datasets (Astex Diverse / PoseBusters Benchmark / DockGen-E / CASP15)",
-  "snapshot_date": {
-   "date": "2026-03-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "new-version",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/BioinfoMachineLearning/PoseBench/releases",
-   "verification": "verified",
-   "note": null
+  "needs_own_wetlab": "yes-for-real-generalization",
+  "what_it_measures": {
+    "task": {
+      "zh": "用预测的无配体蛋白结构做位姿预测，覆盖单配体、新口袋与多配体三类情形。",
+      "en": "Predict ligand poses onto predicted apo protein structures, covering single-ligand, novel-pocket and multi-ligand cases."
+    },
+    "truth": {
+      "zh": "公开晶体复合物结构，按来源分为易例、时间切分与结构域留出三档。",
+      "en": "Public crystal complexes, grouped into easy, time-split and domain-hold-out tiers by provenance."
+    },
+    "metric_primary": {
+      "zh": "位姿 RMSD≤2Å 且通过有效性检查的比例",
+      "en": "Share with pose RMSD under 2 A and validity checks passed"
+    },
+    "metric_secondary": [
+      {
+        "zh": "配体质心 RMSD≤1Å",
+        "en": "Ligand centroid RMSD under 1 A"
+      },
+      {
+        "zh": "相互作用指纹匹配度",
+        "en": "Protein-ligand interaction fingerprint match"
+      }
+    ],
+    "version_traps": {
+      "zh": "同一套新口袋集在流水线里叫 DockGen、在另一篇论文里叫 DockGen-E，且那篇论文两处图注把样本量写成 14 与 122；v1.0.0 与 v1.1.0 的分数差约 15%。",
+      "en": "The same novel-pocket set is called DockGen in the pipeline and DockGen-E elsewhere, and that paper's two figure captions give its size as 14 and as 122; scores differ by about 15% between v1.0.0 and v1.1.0."
+    },
+    "version_traps_null_reason": null
   },
-  "board_url": null,
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "AlphaFold 3",
-    "model_id": "model-alphafold3",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
+  "ranking": {
+    "status": "third-party",
     "metric": {
-     "zh": "位姿 RMSD≤2Å 且通过有效性检查的成功率",
-     "en": "Success rate at pose RMSD under 2 A with validity checks passed"
+      "zh": "位姿 RMSD≤2Å 且通过有效性检查的成功率",
+      "en": "Success rate at pose RMSD under 2 A with validity checks passed"
     },
-    "eval_set": "PoseBench, all four datasets, with MSAs",
-    "source_type": "third",
-    "date": {
-     "date": "2026-03-20",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/html/2405.14108v7",
-     "verification": "verified",
-     "note": null
+    "eval_set": "PoseBench v1.1.0, four datasets (Astex Diverse / PoseBusters Benchmark / DockGen-E / CASP15)",
+    "snapshot_date": {
+      "date": "2026-03-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "new-version",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/BioinfoMachineLearning/PoseBench/releases",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://arxiv.org/html/2405.14108v7",
-    "note": {
-     "zh": "由评测方跑出：四套集上均为带 MSA 组的第一；具体百分比只在图中，正文未给",
-     "en": "Run by the benchmark team: top-ranked with MSAs on all four datasets, with the percentages shown only in figures"
+    "board_url": null,
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "AlphaFold 3",
+        "model_id": "model-alphafold3",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "位姿 RMSD≤2Å 且通过有效性检查的成功率",
+          "en": "Success rate at pose RMSD under 2 A with validity checks passed"
+        },
+        "eval_set": "PoseBench, all four datasets, with MSAs",
+        "source_type": "third",
+        "date": {
+          "date": "2026-03-20",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/html/2405.14108v7",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/html/2405.14108v7",
+        "note": {
+          "zh": "由评测方跑出：四套集上均为带 MSA 组的第一；具体百分比只在图中，正文未给",
+          "en": "Run by the benchmark team: top-ranked with MSAs on all four datasets, with the percentages shown only in figures"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "Boltz-1 / Boltz-1x",
+        "model_id": "model-boltz-1-1x",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "位姿 RMSD≤2Å 且通过有效性检查的成功率",
+          "en": "Success rate at pose RMSD under 2 A with validity checks passed"
+        },
+        "eval_set": "PoseBench, Astex Diverse and PoseBusters Benchmark, without MSAs",
+        "source_type": "third",
+        "date": {
+          "date": "2026-03-20",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/html/2405.14108v7",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/html/2405.14108v7",
+        "note": {
+          "zh": "无 MSA 组在两套集上排第一",
+          "en": "Top-ranked without MSAs on two of the datasets"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "Chai-1",
+        "model_id": "model-chai-1",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "位姿 RMSD≤2Å 且通过有效性检查的成功率",
+          "en": "Success rate at pose RMSD under 2 A with validity checks passed"
+        },
+        "eval_set": "PoseBench, DockGen-E, without MSAs",
+        "source_type": "third",
+        "date": {
+          "date": "2026-03-20",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/html/2405.14108v7",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/html/2405.14108v7",
+        "note": {
+          "zh": "无 MSA 组在新口袋集上排第一",
+          "en": "Top-ranked without MSAs on the novel-pocket set"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "DiffDock-L",
+        "model_id": "model-diffdock",
+        "site_model": true,
+        "score": "22.6%",
+        "score_unit": null,
+        "metric": {
+          "zh": "Top-1 位姿 RMSD<2Å 的成功率",
+          "en": "Success rate at top-1 pose RMSD under 2 A"
+        },
+        "eval_set": "DockGen test split (Corso 2024, 189 complexes)",
+        "source_type": "self",
+        "date": {
+          "date": "2024-02-28",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/html/2402.18396v1",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/html/2402.18396v1",
+        "note": {
+          "zh": "原始新口袋集论文的自报值；同表搜索式对接基线为 17.5% 与 7.9%",
+          "en": "Self-reported in the paper that introduced the novel-pocket set; search-based docking baselines in the same table reach 17.5% and 7.9%"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": 0,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "名次由评测方给出，成功率只在图中；各方法训练截止不同，新口袋集与部分模型训练期重叠。",
+      "en": "The ranks come from the benchmark team and the success rates live only in figures; methods differ in training cutoff and the novel-pocket set overlaps some models' training windows."
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "Boltz-1 / Boltz-1x",
-    "model_id": "model-boltz-1-1x",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "位姿 RMSD≤2Å 且通过有效性检查的成功率",
-     "en": "Success rate at pose RMSD under 2 A with validity checks passed"
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-alphafold3",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "评测方在四套集上运行，预测结果已存档公开",
+        "en": "Run by the benchmark team on all four datasets, with predictions archived publicly"
+      },
+      "resolution": null
     },
-    "eval_set": "PoseBench, Astex Diverse and PoseBusters Benchmark, without MSAs",
-    "source_type": "third",
-    "date": {
-     "date": "2026-03-20",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/html/2405.14108v7",
-     "verification": "verified",
-     "note": null
+    {
+      "model_id": "model-chai-1",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "评测方在四套集上运行",
+        "en": "Run by the benchmark team on all four datasets"
+      },
+      "resolution": null
     },
-    "url": "https://arxiv.org/html/2405.14108v7",
-    "note": {
-     "zh": "无 MSA 组在两套集上排第一",
-     "en": "Top-ranked without MSAs on two of the datasets"
+    {
+      "model_id": "model-boltz-1-1x",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "评测方运行的是 Boltz-1；Boltz-2 被刻意排除",
+        "en": "The benchmark team ran Boltz-1; Boltz-2 was deliberately excluded"
+      },
+      "resolution": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "Chai-1",
-    "model_id": "model-chai-1",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "位姿 RMSD≤2Å 且通过有效性检查的成功率",
-     "en": "Success rate at pose RMSD under 2 A with validity checks passed"
+    {
+      "model_id": "model-vina",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "作为常规对接基线由评测方运行，四套集齐全",
+        "en": "Run by the benchmark team as the conventional docking baseline on all four datasets"
+      },
+      "resolution": null
     },
-    "eval_set": "PoseBench, DockGen-E, without MSAs",
-    "source_type": "third",
-    "date": {
-     "date": "2026-03-20",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/html/2405.14108v7",
-     "verification": "verified",
-     "note": null
+    {
+      "model_id": "model-diffdock",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2402.18396v1",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "新口袋集原论文中的自报成绩（DiffDock 与 DiffDock-L），另由评测方在四套集上复跑",
+        "en": "Self-reported in the paper that introduced the novel-pocket set (DiffDock and DiffDock-L), and also rerun by the benchmark team on all four datasets"
+      },
+      "resolution": null
     },
-    "url": "https://arxiv.org/html/2405.14108v7",
-    "note": {
-     "zh": "无 MSA 组在新口袋集上排第一",
-     "en": "Top-ranked without MSAs on the novel-pocket set"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "DiffDock-L",
-    "model_id": "model-diffdock",
-    "site_model": true,
-    "score": "22.6%",
-    "score_unit": null,
-    "metric": {
-     "zh": "Top-1 位姿 RMSD<2Å 的成功率",
-     "en": "Success rate at top-1 pose RMSD under 2 A"
-    },
-    "eval_set": "DockGen test split (Corso 2024, 189 complexes)",
-    "source_type": "self",
-    "date": {
-     "date": "2024-02-28",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/html/2402.18396v1",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://arxiv.org/html/2402.18396v1",
-    "note": {
-     "zh": "原始新口袋集论文的自报值；同表搜索式对接基线为 17.5% 与 7.9%",
-     "en": "Self-reported in the paper that introduced the novel-pocket set; search-based docking baselines in the same table reach 17.5% and 7.9%"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "model_id": "model-rfaa",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2405.14108v7",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "论文称其为共折叠基线并在各数据集上运行；成功率只在图中，未录入数值",
+        "en": "Listed as a co-folding baseline run on each dataset; rates appear only in figures and are not recorded"
+      },
+      "resolution": {
+        "zh": "两个协议（47a、47b）合并为同一 benchmark 的一条配对",
+        "en": "Both protocols (47a, 47b) fold into one pairing on the same benchmark"
+      }
+    }
   ],
-  "headline": 0,
-  "best_site_model": 0,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "名次由评测方给出，成功率只在图中；各方法训练截止不同，新口袋集与部分模型训练期重叠。",
-   "en": "The ranks come from the benchmark team and the success rates live only in figures; methods differ in training cutoff and the novel-pocket set overlaps some models' training windows."
+  "non_pairings": [
+    {
+      "model_id": "model-boltz-2",
+      "note": {
+        "zh": "评测方说明为维持时间切分有效性未纳入该模型，改用其前一代，故不构成配对。",
+        "en": "The benchmark team states it was left out to keep the time split valid and used the previous generation instead, so there is no pairing."
+      },
+      "source_url": "https://arxiv.org/html/2405.14108v7"
+    }
+  ],
+  "n_models_reported": {
+    "counted": 6,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 1,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 5,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-alphafold3",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "评测方在四套集上运行，预测结果已存档公开",
-    "en": "Run by the benchmark team on all four datasets, with predictions archived publicly"
-   },
-   "resolution": null
+  "how_to_use": {
+    "zh": "安装评测流水线，按文档对四套集跑推理，由脚本统一做结构对齐、打分与有效性检查；静态即可跑完。报告须写明流水线版本（v1.0.0 与 v1.1.0 差约 15%）、用的是哪套数据集、是否提供 MSA、重复次数，以及自家训练截止日与新口袋集的重叠。可搭配 [[b:bench-05-posebusters|PoseBusters]] 与 [[b:bench-30-plinder|PLINDER]]。",
+    "en": "Install the pipeline, run inference on the four datasets as documented and let the scripts handle alignment, scoring and validity checks; it runs statically. Report the pipeline version (v1.0.0 and v1.1.0 differ by about 15%), which dataset, whether MSAs were supplied, how many repeats, and the overlap between your training cutoff and the novel-pocket set. Pair with [[b:bench-05-posebusters|PoseBusters]] and [[b:bench-30-plinder|PLINDER]]."
   },
-  {
-   "model_id": "model-chai-1",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "评测方在四套集上运行",
-    "en": "Run by the benchmark team on all four datasets"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-boltz-1-1x",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "评测方运行的是 Boltz-1；Boltz-2 被刻意排除",
-    "en": "The benchmark team ran Boltz-1; Boltz-2 was deliberately excluded"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-vina",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "作为常规对接基线由评测方运行，四套集齐全",
-    "en": "Run by the benchmark team as the conventional docking baseline on all four datasets"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-diffdock",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2402.18396v1",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "新口袋集原论文中的自报成绩（DiffDock 与 DiffDock-L），另由评测方在四套集上复跑",
-    "en": "Self-reported in the paper that introduced the novel-pocket set (DiffDock and DiffDock-L), and also rerun by the benchmark team on all four datasets"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-rfaa",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2405.14108v7",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "论文称其为共折叠基线并在各数据集上运行；成功率只在图中，未录入数值",
-    "en": "Listed as a co-folding baseline run on each dataset; rates appear only in figures and are not recorded"
-   },
-   "resolution": {
-    "zh": "两个协议（47a、47b）合并为同一 benchmark 的一条配对",
-    "en": "Both protocols (47a, 47b) fold into one pairing on the same benchmark"
-   }
+  "pairs_with": [
+    "bench-05-posebusters",
+    "bench-33-posex",
+    "bench-30-plinder",
+    "bench-31-foldbench",
+    "bench-01-casp"
+  ],
+  "caveats": [
+    {
+      "zh": "新口袋集的样本量在相关论文两处写法不一（14 与 122），跨论文引用极易串口径。",
+      "en": "The novel-pocket set's size is given as both 14 and 122 in one paper, so cross-paper citations easily mix protocols."
+    },
+    {
+      "zh": "v1.0.0 的主配体打分有缺陷，v1.1.0 后各方法成绩平均下调约 15%，旧数字不可直接引用。",
+      "en": "Primary-ligand scoring in v1.0.0 was buggy; after v1.1.0 results fall by about 15% on average, so older numbers cannot be quoted."
+    },
+    {
+      "zh": "新口袋集的复合物自 2019 年起入库，与多个共折叠模型的训练期重叠。",
+      "en": "Complexes in the novel-pocket set were deposited from 2019 onward and overlap several co-folding models' training windows."
+    },
+    {
+      "zh": "各方法的 MSA、模板与采样预算不同，单次推理耗时相差两个数量级。",
+      "en": "Methods differ in MSAs, templates and sampling budget, and inference times differ by two orders of magnitude."
+    },
+    {
+      "zh": "位姿准确不等于亲和力或筛选富集，该套件不评价这两项。",
+      "en": "Pose accuracy is neither affinity nor screening enrichment, and the suite scores neither."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2405.14108",
+      "title": {
+        "zh": "评测流水线预印本",
+        "en": "Pipeline preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s42256-025-01160-1",
+      "title": {
+        "zh": "评测流水线期刊版",
+        "en": "Journal version of the pipeline paper"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/BioinfoMachineLearning/PoseBench",
+      "title": {
+        "zh": "官方仓库（方法清单与运行命令）",
+        "en": "Official repository with the method table and run commands"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2402.18396v1",
+      "title": {
+        "zh": "新口袋泛化集原论文",
+        "en": "Original paper of the novel-pocket generalization set"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2412.10966v3",
+      "title": {
+        "zh": "引用该套件并给出另一组图注样本量的模型论文",
+        "en": "A model paper citing the suite and giving a different sample size in its captions"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.19138652",
+      "title": {
+        "zh": "预测结果与预处理数据存档",
+        "en": "Archive of predictions and preprocessed data"
+      },
+      "kind": "archive",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "ranking.entries[0].score",
+    "ranking.entries[1].score",
+    "ranking.entries[2].score"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/posebench/"
   }
- ],
- "non_pairings": [
-  {
-   "model_id": "model-boltz-2",
-   "note": {
-    "zh": "评测方说明为维持时间切分有效性未纳入该模型，改用其前一代，故不构成配对。",
-    "en": "The benchmark team states it was left out to keep the time split valid and used the previous generation instead, so there is no pairing."
-   },
-   "source_url": "https://arxiv.org/html/2405.14108v7"
-  }
- ],
- "n_models_reported": {
-  "counted": 6,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 1,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 5,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "安装评测流水线，按文档对四套集跑推理，由脚本统一做结构对齐、打分与有效性检查；静态即可跑完。报告须写明流水线版本（v1.0.0 与 v1.1.0 差约 15%）、用的是哪套数据集、是否提供 MSA、重复次数，以及自家训练截止日与新口袋集的重叠。可搭配 [[b:bench-05-posebusters|PoseBusters]] 与 [[b:bench-30-plinder|PLINDER]]。",
-  "en": "Install the pipeline, run inference on the four datasets as documented and let the scripts handle alignment, scoring and validity checks; it runs statically. Report the pipeline version (v1.0.0 and v1.1.0 differ by about 15%), which dataset, whether MSAs were supplied, how many repeats, and the overlap between your training cutoff and the novel-pocket set. Pair with [[b:bench-05-posebusters|PoseBusters]] and [[b:bench-30-plinder|PLINDER]]."
- },
- "pairs_with": [
-  "bench-05-posebusters",
-  "bench-33-posex",
-  "bench-30-plinder",
-  "bench-31-foldbench",
-  "bench-01-casp"
- ],
- "caveats": [
-  {
-   "zh": "新口袋集的样本量在相关论文两处写法不一（14 与 122），跨论文引用极易串口径。",
-   "en": "The novel-pocket set's size is given as both 14 and 122 in one paper, so cross-paper citations easily mix protocols."
-  },
-  {
-   "zh": "v1.0.0 的主配体打分有缺陷，v1.1.0 后各方法成绩平均下调约 15%，旧数字不可直接引用。",
-   "en": "Primary-ligand scoring in v1.0.0 was buggy; after v1.1.0 results fall by about 15% on average, so older numbers cannot be quoted."
-  },
-  {
-   "zh": "新口袋集的复合物自 2019 年起入库，与多个共折叠模型的训练期重叠。",
-   "en": "Complexes in the novel-pocket set were deposited from 2019 onward and overlap several co-folding models' training windows."
-  },
-  {
-   "zh": "各方法的 MSA、模板与采样预算不同，单次推理耗时相差两个数量级。",
-   "en": "Methods differ in MSAs, templates and sampling budget, and inference times differ by two orders of magnitude."
-  },
-  {
-   "zh": "位姿准确不等于亲和力或筛选富集，该套件不评价这两项。",
-   "en": "Pose accuracy is neither affinity nor screening enrichment, and the suite scores neither."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2405.14108",
-   "title": {
-    "zh": "评测流水线预印本",
-    "en": "Pipeline preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s42256-025-01160-1",
-   "title": {
-    "zh": "评测流水线期刊版",
-    "en": "Journal version of the pipeline paper"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/BioinfoMachineLearning/PoseBench",
-   "title": {
-    "zh": "官方仓库（方法清单与运行命令）",
-    "en": "Official repository with the method table and run commands"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2402.18396v1",
-   "title": {
-    "zh": "新口袋泛化集原论文",
-    "en": "Original paper of the novel-pocket generalization set"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2412.10966v3",
-   "title": {
-    "zh": "引用该套件并给出另一组图注样本量的模型论文",
-    "en": "A model paper citing the suite and giving a different sample size in its captions"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.5281/zenodo.19138652",
-   "title": {
-    "zh": "预测结果与预处理数据存档",
-    "en": "Archive of predictions and preprocessed data"
-   },
-   "kind": "archive",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "ranking.entries[0].score",
-  "ranking.entries[1].score",
-  "ranking.entries[2].score"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-47-posebench/",
-  "en": "/bio/benchmark/benchmarks/posebench/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

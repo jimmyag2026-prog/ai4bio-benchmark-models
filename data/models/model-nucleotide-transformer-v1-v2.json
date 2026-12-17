@@ -1,477 +1,470 @@
 {
- "id": "model-nucleotide-transformer-v1-v2",
- "kind": "model",
- "short_slug": "nucleotide-transformer-v1-v2",
- "names": {
-  "display": {
-   "zh": "Nucleotide Transformer v1/v2",
-   "en": "Nucleotide Transformer v1/v2"
+  "id": "model-nucleotide-transformer-v1-v2",
+  "kind": "model",
+  "short_slug": "nucleotide-transformer-v1-v2",
+  "names": {
+    "display": {
+      "zh": "Nucleotide Transformer v1/v2",
+      "en": "Nucleotide Transformer v1/v2"
+    },
+    "full": {
+      "zh": "Nucleotide Transformer（NT-H/MS/1000G 与 NT-v2）",
+      "en": "Nucleotide Transformer (NT-H/MS/1000G and NT-v2)"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "Nucleotide Transformer v1",
+      "Nucleotide Transformer v2",
+      "NT-H",
+      "NT-MS",
+      "NT-1000G",
+      "NT-v2",
+      "NT-500M-human",
+      "NT-2500M-multi",
+      "NTv2"
+    ],
+    "ambiguous_aliases": [
+      "Nucleotide Transformer",
+      "NT",
+      "NTv3"
+    ]
   },
-  "full": {
-   "zh": "Nucleotide Transformer（NT-H/MS/1000G 与 NT-v2）",
-   "en": "Nucleotide Transformer (NT-H/MS/1000G and NT-v2)"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "NT v1 (500M human ref, 500M 1000G, 2.5B 1000G, 2.5B multi-species)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2023-01-15",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "bioRxiv 预印本 v1 posted",
+            "en": "bioRxiv preprint v1 posted"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.01.11.523679",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "NT-v2 (50M to 500M, multi-species, 12 kb context)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2023-07-27",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "Hugging Face 仓库创建日（权重首次发布日未核）",
+            "en": "Hugging Face repository creation date (first weights publication unchecked)"
+          },
+          "event_kind": "new-weights",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/api/models?author=InstaDeepAI",
+          "verification": "partial",
+          "note": {
+            "zh": "仓库创建日不作首发依据，仅作线索",
+            "en": "A repository creation date is not a first-release basis; a lead only"
+          }
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "v1 与 v2 同属 2024 年期刊论文；第三代见 [[m:model-ntv3|NTv3]]，不在本记录内",
+      "en": "v1 and v2 belong to the 2024 journal paper; the third generation is [[m:model-ntv3|NTv3]] and is outside this record"
+    }
   },
-  "full_null_reason": null,
-  "aliases": [
-   "Nucleotide Transformer v1",
-   "Nucleotide Transformer v2",
-   "NT-H",
-   "NT-MS",
-   "NT-1000G",
-   "NT-v2",
-   "NT-500M-human",
-   "NT-2500M-multi",
-   "NTv2"
+  "family_null_reason": null,
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "在人类与多物种基因组上预训练的 DNA 掩码语言模型，v1 为 500M–2.5B、v2 为 50M–500M",
+    "en": "DNA masked language models pretrained on human and multi-species genomes: v1 at 500M-2.5B parameters, v2 at 50M-500M"
+  },
+  "org": {
+    "names": [
+      "InstaDeep",
+      "NVIDIA",
+      "Technical University of Munich"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "InstaDeep、英伟达与慕尼黑工业大学联合署名",
+    "en": "Co-authored by InstaDeep, NVIDIA and the Technical University of Munich"
+  },
+  "country": [
+    "GB",
+    "US",
+    "DE"
   ],
-  "ambiguous_aliases": [
-   "Nucleotide Transformer",
-   "NT",
-   "NTv3"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "NT v1 (500M human ref, 500M 1000G, 2.5B 1000G, 2.5B multi-species)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2023-01-15",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "model_class": {
+    "zh": "DNA 基础语言模型（掩码）",
+    "en": "DNA foundation language model"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "CC BY-NC-SA 4.0 (Hugging Face model cards)",
+    "code_license": "CC BY-NC-SA 4.0 (repository LICENSE)",
+    "license_changed": null,
+    "note": {
+      "zh": "v1 与 v2 权重在模型库为 CC BY-NC-SA 4.0；仓库代码同为该许可，仅限非商业",
+      "en": "v1 and v2 weights carry CC BY-NC-SA 4.0 on the model hub and the repository code uses the same licence, for non-commercial use only"
+    }
+  },
+  "first_release": {
+    "date": "2023-01-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "bioRxiv 预印本 v1 posted",
       "en": "bioRxiv preprint v1 posted"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.01.11.523679",
-     "verification": "verified",
-     "note": null
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.01.11.523679",
+    "verification": "verified",
+    "note": {
+      "zh": "模型库仓库创建日 2023-04（v1）、2023-07（v2）不作首发依据",
+      "en": "Hub repository creation dates (2023-04 for v1, 2023-07 for v2) are not used"
     }
-   },
-   {
-    "name": "NT-v2 (50M to 500M, multi-species, 12 kb context)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2023-07-27",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "Hugging Face 仓库创建日（权重首次发布日未核）",
-      "en": "Hugging Face repository creation date (first weights publication unchecked)"
-     },
-     "event_kind": "new-weights",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/api/models?author=InstaDeepAI",
-     "verification": "partial",
-     "note": {
-      "zh": "仓库创建日不作首发依据，仅作线索",
-      "en": "A repository creation date is not a first-release basis; a lead only"
-     }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2023-01-15",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1 posted",
+        "en": "bioRxiv preprint v1 posted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.01.11.523679",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2024-11-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Methods 在线发表（卷期 2025-02）",
+        "en": "Nature Methods online (issue dated 2025-02)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/",
+      "verification": "verified",
+      "note": {
+        "zh": "全文页与 Crossref 同为 2024-11-28",
+        "en": "The full-text page and Crossref agree on 2024-11-28"
+      }
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2025-12-25",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "后继 NTv3 预印本 v1 posted",
+      "en": "Successor NTv3 preprint v1 posted"
+    },
+    "event_kind": "successor-model",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
+    "verification": "verified",
+    "description": {
+      "zh": "NTv3 于 2026-02-18 官方博客发布权重家族；v1/v2 权重未见更新，论文为 2024-11-28 的 Nature Methods 版",
+      "en": "NTv3's weight family followed in the 2026-02-18 official blog; no v1/v2 weights update was found, and the paper is the 2024-11-28 Nature Methods version"
+    },
+    "note": null
+  },
+  "status": "superseded",
+  "status_note": {
+    "zh": "后继 NTv3 已发布，同仓库持续同步新代码",
+    "en": "The successor NTv3 is out, with the same repository syncing its newer code"
+  },
+  "what_it_does": {
+    "zh": "v1 含 4 个模型（500M 人类参考基因组、500M 与 2.5B 的 1000 Genomes、2.5B 多物种）；v2 为 50M–500M 的多物种模型，上下文 12 kb，改用旋转位置编码与门控线性单元。输出序列嵌入，可探针或微调用于调控元件、剪接与变异效应等任务。",
+    "en": "v1 has four models (500M on the human reference, 500M and 2.5B on 1000 Genomes, 2.5B multi-species); v2 is a 50M-500M multi-species series with a 12 kb context, rotary position embeddings and gated linear units. They output sequence embeddings for probing or fine-tuning on regulatory-element, splicing and variant-effect tasks."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "人类参考基因组、1000 Genomes 的 3,202 个人类基因组、约 850 个物种的 RefSeq 基因组",
+        "en": "The human reference genome, 3,202 human genomes from 1000 Genomes, and RefSeq genomes of about 850 species"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "已读论文页只提公开资源",
+        "en": "The paper page read mentions only public resources"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "论文无湿实验，复用已发表实验数据",
+        "en": "The paper has no wet-lab work and reuses published experimental data"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/"
     }
-   }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-16-nt_gue",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "NT benchmark, 18 tasks (self-reported, v1 and NT-v2) and GUE (third-party runs of four v1 models) (16a)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "GUE 中只见 v1 的四个模型，未见 NT-v2；NT 基准为开发方自报",
+        "en": "GUE shows only four v1 models and no NT-v2; the NT benchmark is developer-reported"
+      }
+    },
+    {
+      "benchmark_id": "bench-38-bend",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "BEND chromosome-split tasks (38a) and other tasks (38b); NT-H, NT-MS, NT-1000G and NT-V2",
+      "source_url": "https://arxiv.org/html/2311.12570v4",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "BEND 作者用冻结嵌入加两层 CNN 评测，权重未微调",
+        "en": "Run by the BEND authors with frozen embeddings and a two-layer CNN, without fine-tuning the weights"
+      }
+    },
+    {
+      "benchmark_id": "bench-45-dart-eval",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "DART-Eval regulatory-DNA suite (45a), v2-500m-multi-species only",
+      "source_url": "https://arxiv.org/html/2412.05430",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "只评了 v2 的 500M 多物种版；v1 各版未评",
+        "en": "Only the v2 500M multi-species checkpoint was evaluated; no v1 checkpoint was"
+      }
+    },
+    {
+      "benchmark_id": "bench-49-ntv3-bench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "NTv3 Benchmark board, NTv2 500M entry (49a)",
+      "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "榜单由 NT 系作者所属公司运行；只有 v2 的 500M 版上榜，v1 各版未上榜",
+        "en": "The board is run by the NT authors' company; only the v2 500M checkpoint is listed and no v1 checkpoint is"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "v1 与 v2 同属 2024 年期刊论文；第三代见 [[m:model-ntv3|NTv3]]，不在本记录内",
-   "en": "v1 and v2 belong to the 2024 journal paper; the third generation is [[m:model-ntv3|NTv3]] and is outside this record"
-  }
- },
- "family_null_reason": null,
- "domain": "genomics-rna",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "在人类与多物种基因组上预训练的 DNA 掩码语言模型，v1 为 500M–2.5B、v2 为 50M–500M",
-  "en": "DNA masked language models pretrained on human and multi-species genomes: v1 at 500M-2.5B parameters, v2 at 50M-500M"
- },
- "org": {
-  "names": [
-   "InstaDeep",
-   "NVIDIA",
-   "Technical University of Munich"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "复用已发表数据的变异效应分析",
+        "en": "Variant-effect analyses on published data"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "论文复用已发表的 MST1R 剪接与 DeepSTARR 增强子突变数据做分析",
+        "en": "The paper reuses published MST1R splicing and DeepSTARR enhancer mutagenesis data for analysis"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "InstaDeep、英伟达与慕尼黑工业大学联合署名",
-  "en": "Co-authored by InstaDeep, NVIDIA and the Technical University of Munich"
- },
- "country": [
-  "GB",
-  "US",
-  "DE"
- ],
- "model_class": {
-  "zh": "DNA 基础语言模型（掩码）",
-  "en": "DNA foundation language model"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "CC BY-NC-SA 4.0 (Hugging Face model cards)",
-  "code_license": "CC BY-NC-SA 4.0 (repository LICENSE)",
-  "license_changed": null,
-  "note": {
-   "zh": "v1 与 v2 权重在模型库为 CC BY-NC-SA 4.0；仓库代码同为该许可，仅限非商业",
-   "en": "v1 and v2 weights carry CC BY-NC-SA 4.0 on the model hub and the repository code uses the same licence, for non-commercial use only"
-  }
- },
- "first_release": {
-  "date": "2023-01-15",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1 posted",
-   "en": "bioRxiv preprint v1 posted"
+  "claimed_advantage": {
+    "zh": "开发方称：在 18 项基因组预测任务上与 Enformer、HyenaDNA、DNABERT-2 等比较，总体表现最好，部分染色质与增强子任务除外。",
+    "en": "Developers report: best overall across 18 genomic prediction tasks against Enformer, HyenaDNA and DNABERT-2, except on some chromatin and enhancer tasks."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.01.11.523679",
-  "verification": "verified",
-  "note": {
-   "zh": "模型库仓库创建日 2023-04（v1）、2023-07（v2）不作首发依据",
-   "en": "Hub repository creation dates (2023-04 for v1, 2023-07 for v2) are not used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2023-01-15",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1 posted",
-    "en": "bioRxiv preprint v1 posted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.01.11.523679",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "BEND 与 DART-Eval 两项第三方评测都运行过其权重，结果因任务而异，见各自论文。",
+    "en": "The third-party BEND and DART-Eval evaluations both ran its weights, with results varying by task; see each paper."
   },
-  "journal_online": {
-   "date": "2024-11-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Methods 在线发表（卷期 2025-02）",
-    "en": "Nature Methods online (issue dated 2025-02)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/",
-   "verification": "verified",
-   "note": {
-    "zh": "全文页与 Crossref 同为 2024-11-28",
-    "en": "The full-text page and Crossref agree on 2024-11-28"
-   }
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "伦敦的 InstaDeep 与英伟达、慕尼黑工业大学联合；模型在英伟达 Cambridge-1 超算上训练，2.5B 模型用 128 张 A100 训练 28 天。",
+      "en": "InstaDeep of London with NVIDIA and the Technical University of Munich; trained on NVIDIA's Cambridge-1 supercomputer, with the 2.5B models using 128 A100 GPUs for 28 days."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "论文可见部分未列资助方",
+      "en": "The visible part of the paper lists no funders"
+    },
+    "products_partnerships": {
+      "zh": "权重在 InstaDeep 的 Hugging Face 组织；论文同时发布 NT 基准排行榜；后继 NTv3 与同一仓库共存。",
+      "en": "Weights are under InstaDeep's Hugging Face organisation, the paper launched an NT benchmark leaderboard, and the successor NTv3 shares the same repository."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-ntv3"
+    ]
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-12-25",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "后继 NTv3 预印本 v1 posted",
-   "en": "Successor NTv3 preprint v1 posted"
+  "reading_notes": [
+    {
+      "zh": "各 benchmark 评的权重不同：BEND 含 v1 与 v2 四个模型，DART-Eval 与 NTv3 榜只有 v2 的 500M 版。",
+      "en": "Different benchmarks test different weights: BEND covers four v1 and v2 models, while DART-Eval and the NTv3 board have only the v2 500M checkpoint."
+    },
+    {
+      "zh": "NTv3 榜单由开发方所属公司运行，榜上只有 v2 的 500M 版。",
+      "en": "The NTv3 board is run by the developers' company and lists only the v2 500M checkpoint."
+    },
+    {
+      "zh": "v1/v2 与 NTv3 在多数协议上没有同口径成绩，不能互相替代。",
+      "en": "v1/v2 and NTv3 have no like-for-like results on most protocols, so neither stands in for the other."
+    },
+    {
+      "zh": "同一开发方的第三代 NTv3 已发布，两者权重与评测口径不同，成绩不能互相替代。见 [[m:model-ntv3|NTv3]]。",
+      "en": "The same developer has released a third generation, NTv3; weights and evaluation settings differ, so scores do not carry across. See [[m:model-ntv3|NTv3]]."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "权重与代码均为 CC BY-NC-SA 4.0，仅限非商业使用。",
+      "en": "Weights and code are CC BY-NC-SA 4.0, for non-commercial use only."
+    },
+    {
+      "zh": "Hugging Face 仓库创建日只作线索，权重首次发布日期未核。",
+      "en": "Hugging Face repository creation dates are leads only and the first weights publication date is unchecked."
+    },
+    {
+      "zh": "NTv3 榜与 GUE 页未能直接读到，对应配对按部分核实处理。",
+      "en": "The NTv3 board and GUE pages could not be read directly, so those pairings are treated as partially verified."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.01.11.523679",
+      "title": {
+        "zh": "预印本版本记录（API）",
+        "en": "Preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41592-024-02523-z",
+      "title": {
+        "zh": "Nature Methods 论文（DOI）",
+        "en": "Nature Methods paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/",
+      "title": {
+        "zh": "论文全文（公共存档）",
+        "en": "Paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://github.com/instadeepai/nucleotide-transformer",
+      "title": {
+        "zh": "官方仓库（含 LICENSE）",
+        "en": "Official repository (with LICENSE)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/InstaDeepAI/nucleotide-transformer-v2-500m-multi-species",
+      "title": {
+        "zh": "NT-v2 模型卡（Hugging Face）",
+        "en": "NT-v2 model card (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://instadeep.com/2026/02/modelling-the-genome-with-ntv3/",
+      "title": {
+        "zh": "后继 NTv3 官方博客",
+        "en": "Successor NTv3 official blog"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2311.12570v4",
+      "title": {
+        "zh": "BEND 基准论文",
+        "en": "BEND benchmark paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2412.05430",
+      "title": {
+        "zh": "DART-Eval 论文",
+        "en": "DART-Eval paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "title": {
+        "zh": "NTv3 Benchmark 榜单",
+        "en": "NTv3 Benchmark board"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "claimed_advantage",
+    "benchmarks_reported[0]",
+    "benchmarks_reported[3]",
+    "family.members[1].first_release"
+  ],
+  "as_of": "2026-12-08",
+  "site_urls": {
+    "en": "/bio/benchmark/models/nucleotide-transformer-v1-v2/"
   },
-  "event_kind": "successor-model",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695963",
-  "verification": "verified",
-  "description": {
-   "zh": "NTv3 于 2026-02-18 官方博客发布权重家族；v1/v2 权重未见更新，论文为 2024-11-28 的 Nature Methods 版",
-   "en": "NTv3's weight family followed in the 2026-02-18 official blog; no v1/v2 weights update was found, and the paper is the 2024-11-28 Nature Methods version"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 4,
+    "by_relation": {
+      "self-reported-official-protocol": 1,
+      "third-party-evaluation": 2,
+      "official-participation": 1
+    }
   },
-  "note": null
- },
- "status": "superseded",
- "status_note": {
-  "zh": "后继 NTv3 已发布，同仓库持续同步新代码",
-  "en": "The successor NTv3 is out, with the same repository syncing its newer code"
- },
- "what_it_does": {
-  "zh": "v1 含 4 个模型（500M 人类参考基因组、500M 与 2.5B 的 1000 Genomes、2.5B 多物种）；v2 为 50M–500M 的多物种模型，上下文 12 kb，改用旋转位置编码与门控线性单元。输出序列嵌入，可探针或微调用于调控元件、剪接与变异效应等任务。",
-  "en": "v1 has four models (500M on the human reference, 500M and 2.5B on 1000 Genomes, 2.5B multi-species); v2 is a 50M-500M multi-species series with a 12 kb context, rotary position embeddings and gated linear units. They output sequence embeddings for probing or fine-tuning on regulatory-element, splicing and variant-effect tasks."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "人类参考基因组、1000 Genomes 的 3,202 个人类基因组、约 850 个物种的 RefSeq 基因组",
-    "en": "The human reference genome, 3,202 human genomes from 1000 Genomes, and RefSeq genomes of about 850 species"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "已读论文页只提公开资源",
-    "en": "The paper page read mentions only public resources"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "论文无湿实验，复用已发表实验数据",
-    "en": "The paper has no wet-lab work and reuses published experimental data"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-16-nt_gue",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "NT benchmark, 18 tasks (self-reported, v1 and NT-v2) and GUE (third-party runs of four v1 models) (16a)",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "GUE 中只见 v1 的四个模型，未见 NT-v2；NT 基准为开发方自报",
-    "en": "GUE shows only four v1 models and no NT-v2; the NT benchmark is developer-reported"
-   }
-  },
-  {
-   "benchmark_id": "bench-38-bend",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "BEND chromosome-split tasks (38a) and other tasks (38b); NT-H, NT-MS, NT-1000G and NT-V2",
-   "source_url": "https://arxiv.org/html/2311.12570v4",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "BEND 作者用冻结嵌入加两层 CNN 评测，权重未微调",
-    "en": "Run by the BEND authors with frozen embeddings and a two-layer CNN, without fine-tuning the weights"
-   }
-  },
-  {
-   "benchmark_id": "bench-45-dart-eval",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "DART-Eval regulatory-DNA suite (45a), v2-500m-multi-species only",
-   "source_url": "https://arxiv.org/html/2412.05430",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "只评了 v2 的 500M 多物种版；v1 各版未评",
-    "en": "Only the v2 500M multi-species checkpoint was evaluated; no v1 checkpoint was"
-   }
-  },
-  {
-   "benchmark_id": "bench-49-ntv3-bench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "NTv3 Benchmark board, NTv2 500M entry (49a)",
-   "source_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "榜单由 NT 系作者所属公司运行；只有 v2 的 500M 版上榜，v1 各版未上榜",
-    "en": "The board is run by the NT authors' company; only the v2 500M checkpoint is listed and no v1 checkpoint is"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "复用已发表数据的变异效应分析",
-    "en": "Variant-effect analyses on published data"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "论文复用已发表的 MST1R 剪接与 DeepSTARR 增强子突变数据做分析",
-    "en": "The paper reuses published MST1R splicing and DeepSTARR enhancer mutagenesis data for analysis"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在 18 项基因组预测任务上与 Enformer、HyenaDNA、DNABERT-2 等比较，总体表现最好，部分染色质与增强子任务除外。",
-  "en": "Developers report: best overall across 18 genomic prediction tasks against Enformer, HyenaDNA and DNABERT-2, except on some chromatin and enhancer tasks."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "BEND 与 DART-Eval 两项第三方评测都运行过其权重，结果因任务而异，见各自论文。",
-  "en": "The third-party BEND and DART-Eval evaluations both ran its weights, with results varying by task; see each paper."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "伦敦的 InstaDeep 与英伟达、慕尼黑工业大学联合；模型在英伟达 Cambridge-1 超算上训练，2.5B 模型用 128 张 A100 训练 28 天。",
-   "en": "InstaDeep of London with NVIDIA and the Technical University of Munich; trained on NVIDIA's Cambridge-1 supercomputer, with the 2.5B models using 128 A100 GPUs for 28 days."
-  },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "论文可见部分未列资助方",
-   "en": "The visible part of the paper lists no funders"
-  },
-  "products_partnerships": {
-   "zh": "权重在 InstaDeep 的 Hugging Face 组织；论文同时发布 NT 基准排行榜；后继 NTv3 与同一仓库共存。",
-   "en": "Weights are under InstaDeep's Hugging Face organisation, the paper launched an NT benchmark leaderboard, and the successor NTv3 shares the same repository."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-ntv3"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "各 benchmark 评的权重不同：BEND 含 v1 与 v2 四个模型，DART-Eval 与 NTv3 榜只有 v2 的 500M 版。",
-   "en": "Different benchmarks test different weights: BEND covers four v1 and v2 models, while DART-Eval and the NTv3 board have only the v2 500M checkpoint."
-  },
-  {
-   "zh": "NTv3 榜单由开发方所属公司运行，榜上只有 v2 的 500M 版。",
-   "en": "The NTv3 board is run by the developers' company and lists only the v2 500M checkpoint."
-  },
-  {
-   "zh": "v1/v2 与 NTv3 在多数协议上没有同口径成绩，不能互相替代。",
-   "en": "v1/v2 and NTv3 have no like-for-like results on most protocols, so neither stands in for the other."
-  },
-  {
-   "zh": "同一开发方的第三代 NTv3 已发布，两者权重与评测口径不同，成绩不能互相替代。见 [[m:model-ntv3|NTv3]]。",
-   "en": "The same developer has released a third generation, NTv3; weights and evaluation settings differ, so scores do not carry across. See [[m:model-ntv3|NTv3]]."
-  }
- ],
- "caveats": [
-  {
-   "zh": "权重与代码均为 CC BY-NC-SA 4.0，仅限非商业使用。",
-   "en": "Weights and code are CC BY-NC-SA 4.0, for non-commercial use only."
-  },
-  {
-   "zh": "Hugging Face 仓库创建日只作线索，权重首次发布日期未核。",
-   "en": "Hugging Face repository creation dates are leads only and the first weights publication date is unchecked."
-  },
-  {
-   "zh": "NTv3 榜与 GUE 页未能直接读到，对应配对按部分核实处理。",
-   "en": "The NTv3 board and GUE pages could not be read directly, so those pairings are treated as partially verified."
-  }
- ],
- "sources": [
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2023.01.11.523679",
-   "title": {
-    "zh": "预印本版本记录（API）",
-    "en": "Preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41592-024-02523-z",
-   "title": {
-    "zh": "Nature Methods 论文（DOI）",
-    "en": "Nature Methods paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/",
-   "title": {
-    "zh": "论文全文（公共存档）",
-    "en": "Paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://github.com/instadeepai/nucleotide-transformer",
-   "title": {
-    "zh": "官方仓库（含 LICENSE）",
-    "en": "Official repository (with LICENSE)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/InstaDeepAI/nucleotide-transformer-v2-500m-multi-species",
-   "title": {
-    "zh": "NT-v2 模型卡（Hugging Face）",
-    "en": "NT-v2 model card (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://instadeep.com/2026/02/modelling-the-genome-with-ntv3/",
-   "title": {
-    "zh": "后继 NTv3 官方博客",
-    "en": "Successor NTv3 official blog"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2311.12570v4",
-   "title": {
-    "zh": "BEND 基准论文",
-    "en": "BEND benchmark paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2412.05430",
-   "title": {
-    "zh": "DART-Eval 论文",
-    "en": "DART-Eval paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "title": {
-    "zh": "NTv3 Benchmark 榜单",
-    "en": "NTv3 Benchmark board"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "claimed_advantage",
-  "benchmarks_reported[0]",
-  "benchmarks_reported[3]",
-  "family.members[1].first_release"
- ],
- "as_of": "2026-12-08",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-nucleotide-transformer-v1-v2/",
-  "en": "/bio/benchmark/models/nucleotide-transformer-v1-v2/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 4,
-  "by_relation": {
-   "self-reported-official-protocol": 1,
-   "third-party-evaluation": 2,
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

@@ -1,484 +1,480 @@
 {
- "id": "model-amplify",
- "kind": "model",
- "short_slug": "amplify",
- "names": {
-  "display": {
-   "zh": "AMPLIFY",
-   "en": "AMPLIFY"
+  "id": "model-amplify",
+  "kind": "model",
+  "short_slug": "amplify",
+  "names": {
+    "display": {
+      "zh": "AMPLIFY",
+      "en": "AMPLIFY"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "名称为模型代号，论文未给展开全名",
+      "en": "The name is a model codename with no expanded form in the paper"
+    },
+    "aliases": [
+      "AMPLIFY",
+      "AMPLIFY 350M",
+      "AMPLIFY 120M"
+    ],
+    "ambiguous_aliases": [
+      "Amplify"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "名称为模型代号，论文未给展开全名",
-   "en": "The name is a model codename with no expanded form in the paper"
+  "family": null,
+  "family_null_reason": {
+    "zh": "120M 与 350M 是同一模型的两个规模，不单列成员",
+    "en": "120M and 350M are two sizes of one model, not separate members"
   },
-  "aliases": [
-   "AMPLIFY",
-   "AMPLIFY 350M",
-   "AMPLIFY 120M"
+  "domain": "protein",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "小规模蛋白语言模型，论点是数据质量比参数规模更重要",
+    "en": "Small protein language models arguing data quality matters more than scale"
+  },
+  "org": {
+    "names": [
+      "Mila",
+      "Polytechnique Montréal",
+      "Amgen"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "Mila、Polytechnique Montréal 的学术团队与 Amgen 研究团队的联合项目",
+    "en": "A joint project of academic teams at Mila and Polytechnique Montréal with an Amgen research team"
+  },
+  "country": [
+    "CA",
+    "US"
   ],
-  "ambiguous_aliases": [
-   "Amplify"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "120M 与 350M 是同一模型的两个规模，不单列成员",
-  "en": "120M and 350M are two sizes of one model, not separate members"
- },
- "domain": "protein",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "小规模蛋白语言模型，论点是数据质量比参数规模更重要",
-  "en": "Small protein language models arguing data quality matters more than scale"
- },
- "org": {
-  "names": [
-   "Mila",
-   "Polytechnique Montréal",
-   "Amgen"
+  "model_class": {
+    "zh": "蛋白语言模型（小规模）",
+    "en": "Protein language model (small scale)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码、数据与权重全部公开，代码仓库、四个权重库与 Zenodo 存档均为 MIT",
+      "en": "Code, data and weights are all public; the code repository, four weight repositories and the Zenodo archive are all MIT"
+    }
+  },
+  "first_release": {
+    "date": "2024-09-23",
+    "precision": "day",
+    "event_kind": "preprint-posted",
+    "basis": {
+      "zh": "预印本 v1 公开（仓库首批提交 2024-09-19、权重 2024-09-30 不作首发）",
+      "en": "Preprint v1 posted; the 2024-09-19 first commits and 2024-09-30 weights do not count as first release"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1101/2024.09.23.614603",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-09-23",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2024.09.23.614603",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2024-09-23",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2024.09.23.614603",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2024-09-19",
+      "precision": "day",
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "仓库首批提交",
+        "en": "First repository commits"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/chandar-lab/AMPLIFY/commits/main",
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2024-09-30",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "公开模型库上线权重",
+        "en": "Weights published to a public model hub"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/chandar-lab/AMPLIFY_350M/commits/main",
+      "verification": "partial",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-10-19",
+    "precision": "day",
+    "event_kind": "successor-model",
+    "basis": {
+      "zh": "后继模型 recAMPLIFY 预印本 v1",
+      "en": "Preprint v1 of the successor recAMPLIFY"
+    },
+    "description": {
+      "zh": "同一实验室发布 recAMPLIFY：参数更少的递归蛋白语言模型，用与 AMPLIFY 相同的训练数据，直接与 AMPLIFY-350M 对比；权重于 2026-10-20 上线模型托管站，代码在本模型仓库的独立分支。AMPLIFY 本体最近一次论文事件是 2026-01-05 的预印本 v2 修订，主分支最后提交 2025-07-17",
+      "en": "The same lab released recAMPLIFY, a smaller recursive protein language model trained on the same data as AMPLIFY and compared directly with AMPLIFY-350M; its weights went up on the model hub on 2026-10-20 and its code sits on a separate branch of this model's repository. AMPLIFY's own latest paper event is the 2026-01-05 preprint v2 revision, and its main branch was last committed on 2025-07-17"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2610.26747",
+    "verification": "verified",
+    "note": null
+  },
+  "status": "superseded",
+  "status_note": {
+    "zh": "本体 2025 年后无新版本或主分支代码更新；同一实验室的后继模型 recAMPLIFY 于 2026-10 发布",
+    "en": "No new release or main-branch code change since 2025; the same lab released the successor recAMPLIFY in 2026-10"
+  },
+  "what_it_does": {
+    "zh": "用现代架构、清洗去偏的训练数据与高效代码库，训出远小于同代大模型的蛋白语言模型，用来检验「越大越好」是否成立。定位是研究基线而非产品，与 [[m:model-esm3|ESM3]]、[[m:model-esm-c|ESM C]] 的规模路线相对。",
+    "en": "Uses a modern architecture, cleaned and debiased training data and an efficient codebase to train protein language models far smaller than their contemporaries, to test whether bigger is always better. It is a research baseline rather than a product, positioned against the scale-first route of [[m:model-esm3|ESM3]] and [[m:model-esm-c|ESM C]]."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "三个公开库合成为一个公开数据集（序列库、抗体库与结构分类库）",
+        "en": "Three public databases combined into one public dataset: a sequence database, an antibody database and a structural-classification database"
+      },
+      "source_url": "https://huggingface.co/datasets/chandar-lab/UR100P"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "未见私有或授权数据",
+        "en": "No private or licensed data reported"
+      },
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "留出序列库的伪困惑度",
+        "en": "Held-out UniProt pseudo-perplexity"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "与多个规模的既有蛋白语言模型比留出似然，称小模型可与最大基线一较高下",
+        "en": "Held-out likelihood against existing protein language models at several scales, claiming the small model is competitive with the largest baseline"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "掩码残基序列恢复",
+        "en": "Masked-residue sequence recovery"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "按保守度分组的人类蛋白组恢复率，另测超长上下文扩展，含作者自己重训的对照",
+        "en": "Recovery on the human proteome grouped by conservation plus a long-context extension, including the authors' own retrained controls"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "无监督接触预测",
+        "en": "Unsupervised contact prediction"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "用注意力图加逻辑回归与随机森林做接触预测，基线在逻辑回归下更好，换随机森林差距缩小",
+        "en": "Attention-map contact prediction with logistic regression and random forest: the baseline is better with logistic regression and the gap shrinks with random forest"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "无序区判别",
+        "en": "Disorder discrimination"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "无序蛋白库对假设蛋白的判别，并把嵌入相似度与结构预测置信度对照",
+        "en": "Discrimination of a disorder database against hypothetical proteins, with embedding similarity compared to structure-prediction confidence"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "推理吞吐与设计流程",
+        "en": "Inference throughput and design pipeline"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "单卡每秒蛋白数（称比最大基线快一个量级以上）与结构加反折叠流程的序列恢复",
+        "en": "Proteins per second on one GPU, claimed more than an order of magnitude faster than the largest baseline, plus sequence recovery in a folding-and-inverse-folding pipeline"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "Mila、Polytechnique Montréal 的学术团队与 Amgen 研究团队的联合项目",
-  "en": "A joint project of academic teams at Mila and Polytechnique Montréal with an Amgen research team"
- },
- "country": [
-  "CA",
-  "US"
- ],
- "model_class": {
-  "zh": "蛋白语言模型（小规模）",
-  "en": "Protein language model (small scale)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码、数据与权重全部公开，代码仓库、四个权重库与 Zenodo 存档均为 MIT",
-   "en": "Code, data and weights are all public; the code repository, four weight repositories and the Zenodo archive are all MIT"
-  }
- },
- "first_release": {
-  "date": "2024-09-23",
-  "precision": "day",
-  "event_kind": "preprint-posted",
-  "basis": {
-   "zh": "预印本 v1 公开（仓库首批提交 2024-09-19、权重 2024-09-30 不作首发）",
-   "en": "Preprint v1 posted; the 2024-09-19 first commits and 2024-09-30 weights do not count as first release"
+  "claimed_advantage": {
+    "zh": "开发方称：3.5 亿参数模型在伪困惑度上追平甚至超过参数多 43 倍的最大基线，训练算力约少 17 倍、推理显著更快，原因在数据质量。",
+    "en": "Developers report that a 350M model matches or arguably beats a baseline with 43x more parameters on pseudo-perplexity, with about 17x less training compute and much faster inference, attributing this to data quality."
   },
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2024.09.23.614603",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-09-23",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2024.09.23.614603",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "官方榜逐行查过无其条目，也未检出第三方评测",
+    "en": "A row-by-row check of the official board found no entry, and no third-party evaluation was found"
   },
-  "paper_v1": {
-   "date": "2024-09-23",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2024.09.23.614603",
-   "verification": "verified",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "学术加产业合作，无独立公司：由蒙特利尔的 Mila（魁北克人工智能研究所，非营利）与 Polytechnique Montréal 的实验室，联合 Amgen（加州 Thousand Oaks，纳斯达克代码 AMGN）的研究团队开发；Zenodo 记录另列 CIFAR（加拿大高等研究院）署名。",
+      "en": "An academic-industry collaboration with no separate company: developed by Mila (the nonprofit Quebec AI Institute in Montreal) and a Polytechnique Montréal lab with a research team at Amgen (Thousand Oaks, California; Nasdaq: AMGN). The Zenodo record also lists CIFAR (Canadian Institute for Advanced Research)."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "论文未单列资金来源，不推断",
+      "en": "The paper does not itemise funding; nothing inferred"
+    },
+    "products_partnerships": {
+      "zh": "公开 120M 与 350M 两个规模及训练数据集；NVIDIA 的 BioNeMo 框架已收录 AMPLIFY（文档注明非 NVIDIA 开发）。研究问题针对 [[m:model-esm3|ESM3]]、[[m:model-esm-c|ESM C]] 代表的规模路线。",
+      "en": "Releases 120M and 350M sizes with the training dataset, and NVIDIA's BioNeMo Framework includes AMPLIFY (its docs note NVIDIA did not develop it). Its research question targets the scale-first route represented by [[m:model-esm3|ESM3]] and [[m:model-esm-c|ESM C]]."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-esm3",
+      "model-esm-c",
+      "model-saprot"
+    ]
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2024-09-19",
-   "precision": "day",
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "仓库首批提交",
-    "en": "First repository commits"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/chandar-lab/AMPLIFY/commits/main",
-   "verification": "partial",
-   "note": null
+  "reading_notes": [
+    {
+      "zh": "它的贡献是方法论；官方零样本榜上没有它的条目，不能进入榜单位次比较。",
+      "en": "Its contribution is methodological; it has no entry on the official zero-shot board and cannot enter board comparisons."
+    },
+    {
+      "zh": "「超过最大基线」限定在「部分任务」，没有公开的任务清单与数值。",
+      "en": "The \"beats the largest baseline\" claim is limited to \"some tasks\" with no public task list or figures."
+    },
+    {
+      "zh": "自评任务多为自建或站外 benchmark，与站内 44 项不可比。",
+      "en": "Most self-evaluations are own-built or off-site benchmarks, not comparable with the 44 on this site."
+    },
+    {
+      "zh": "开源完整（含训练数据集），复现门槛低，适合做对照基线。",
+      "en": "Fully open, dataset included, so it is cheap to reproduce and useful as a control baseline."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "零配对：按本轮关系口径，它与站内 44 项 benchmark 没有成立的配对。",
+      "en": "Zero pairings: under this round's relation rules it has no established pairing with the 44 site benchmarks."
+    },
+    {
+      "zh": "自报优势的任务清单未公开，无法核对（未核实）。",
+      "en": "The task list behind the claimed advantage is not public and cannot be checked (unverified)."
+    },
+    {
+      "zh": "许可口径冲突：权重标 MIT，另处写过 Apache 2.0。",
+      "en": "Licence statements conflict: MIT for the weights, Apache 2.0 elsewhere."
+    },
+    {
+      "zh": "无湿实验，也无第三方评测。后继 recAMPLIFY 的结果不能套用到本模型。",
+      "en": "No wet lab and no third-party evaluation. Results from the successor recAMPLIFY do not carry over to this model."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1101/2024.09.23.614603",
+      "title": {
+        "zh": "AMPLIFY 预印本（v1 2024-09，v2 2026-01）",
+        "en": "AMPLIFY preprint (v1 2024-09, v2 2026-01)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/chandar-lab/AMPLIFY_120M",
+      "title": {
+        "zh": "权重与模型卡（120M）",
+        "en": "Weights and model card (120M)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/chandar-lab/UR100P",
+      "title": {
+        "zh": "公开训练数据集",
+        "en": "Public training dataset"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/chandar-lab/AMPLIFY/commits/main",
+      "title": {
+        "zh": "官方仓库提交记录",
+        "en": "Official repository commit history"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://mila.quebec/en/insight/is-bigger-always-better-democratizing-ai-protein-discovery",
+      "title": {
+        "zh": "研究所介绍页（自报口径）",
+        "en": "Institute explainer page with the developer framing"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://docs.nvidia.com/bionemo-framework/2.6.3/models/amplify",
+      "title": {
+        "zh": "第三方框架文档",
+        "en": "Third-party framework documentation"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.23.614603",
+      "title": {
+        "zh": "预印本版本元数据",
+        "en": "Preprint version metadata"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "title": {
+        "zh": "ProteinGym 官方汇总表（逐行确认无其条目）",
+        "en": "ProteinGym official summary table, checked row by row with no entry"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.26747",
+      "title": {
+        "zh": "后继模型 recAMPLIFY 预印本（2026-10）",
+        "en": "Successor recAMPLIFY preprint (2026-10)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/chandar-lab/recamplify",
+      "title": {
+        "zh": "后继模型 recAMPLIFY 权重",
+        "en": "Successor recAMPLIFY weights"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update.event_kind",
+      "was": {
+        "zh": "标为新版本",
+        "en": "Recorded as a new version"
+      },
+      "now": {
+        "zh": "改为论文修订：2026-01-05 是预印本 v2，不是新模型版本，且无期刊版",
+        "en": "Changed to a paper revision: 2026-01-05 is preprint v2, not a new model version, and no journal version exists"
+      },
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.23.614603",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update.description",
+      "was": {
+        "zh": "只写 v2 修订与一处代码改动",
+        "en": "Said only \"v2 revision\" plus one code change"
+      },
+      "now": {
+        "zh": "补齐 v1/v2 日期对应、明确无期刊版、代码只有小改动（最后提交 2025-07-17）",
+        "en": "Adds the v1 and v2 dates, states there is no journal version and that code changes are minor with the last commit on 2025-07-17"
+      },
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.23.614603",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.code_license",
+      "was": {
+        "zh": "代码许可留空，备注称页面另处写过 Apache 2.0、口径冲突",
+        "en": "The code licence was empty and the note cited a conflicting Apache 2.0 mention elsewhere"
+      },
+      "now": {
+        "zh": "代码仓库 LICENSE 为 MIT，与权重库和 Zenodo 一致，无冲突",
+        "en": "The code repository LICENSE is MIT, matching the weight repositories and Zenodo, with no conflict"
+      },
+      "source_url": "https://github.com/chandar-lab/AMPLIFY/blob/main/LICENSE",
+      "date_found": "2026-12-13"
+    },
+    {
+      "field": "status",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "状态由维护改为本体停更、有后继：同一实验室 2026-10 发布后继模型 recAMPLIFY，本体主分支 2025-07 后无提交",
+        "en": "Status changed from maintained to superseded: the same lab released the successor recAMPLIFY in 2026-10, and this model's main branch has had no commit since 2025-07"
+      },
+      "source_url": "https://arxiv.org/abs/2610.26747",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "claimed_advantage",
+    "open_status.code_license",
+    "release_milestones.code_release",
+    "release_milestones.weights_release"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/amplify/"
   },
-  "weights_release": {
-   "date": "2024-09-30",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "公开模型库上线权重",
-    "en": "Weights published to a public model hub"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/chandar-lab/AMPLIFY_350M/commits/main",
-   "verification": "partial",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-10-19",
-  "precision": "day",
-  "event_kind": "successor-model",
-  "basis": {
-   "zh": "后继模型 recAMPLIFY 预印本 v1",
-   "en": "Preprint v1 of the successor recAMPLIFY"
-  },
-  "description": {
-   "zh": "同一实验室发布 recAMPLIFY：参数更少的递归蛋白语言模型，用与 AMPLIFY 相同的训练数据，直接与 AMPLIFY-350M 对比；权重于 2026-10-20 上线模型托管站，代码在本模型仓库的独立分支。AMPLIFY 本体最近一次论文事件是 2026-01-05 的预印本 v2 修订，主分支最后提交 2025-07-17",
-   "en": "The same lab released recAMPLIFY, a smaller recursive protein language model trained on the same data as AMPLIFY and compared directly with AMPLIFY-350M; its weights went up on the model hub on 2026-10-20 and its code sits on a separate branch of this model's repository. AMPLIFY's own latest paper event is the 2026-01-05 preprint v2 revision, and its main branch was last committed on 2025-07-17"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2610.26747",
-  "verification": "verified",
-  "note": null
- },
- "status": "superseded",
- "status_note": {
-  "zh": "本体 2025 年后无新版本或主分支代码更新；同一实验室的后继模型 recAMPLIFY 于 2026-10 发布",
-  "en": "No new release or main-branch code change since 2025; the same lab released the successor recAMPLIFY in 2026-10"
- },
- "what_it_does": {
-  "zh": "用现代架构、清洗去偏的训练数据与高效代码库，训出远小于同代大模型的蛋白语言模型，用来检验「越大越好」是否成立。定位是研究基线而非产品，与 [[m:model-esm3|ESM3]]、[[m:model-esm-c|ESM C]] 的规模路线相对。",
-  "en": "Uses a modern architecture, cleaned and debiased training data and an efficient codebase to train protein language models far smaller than their contemporaries, to test whether bigger is always better. It is a research baseline rather than a product, positioned against the scale-first route of [[m:model-esm3|ESM3]] and [[m:model-esm-c|ESM C]]."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "三个公开库合成为一个公开数据集（序列库、抗体库与结构分类库）",
-    "en": "Three public databases combined into one public dataset: a sequence database, an antibody database and a structural-classification database"
-   },
-   "source_url": "https://huggingface.co/datasets/chandar-lab/UR100P"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "未见私有或授权数据",
-    "en": "No private or licensed data reported"
-   },
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "留出序列库的伪困惑度",
-    "en": "Held-out UniProt pseudo-perplexity"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "与多个规模的既有蛋白语言模型比留出似然，称小模型可与最大基线一较高下",
-    "en": "Held-out likelihood against existing protein language models at several scales, claiming the small model is competitive with the largest baseline"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "掩码残基序列恢复",
-    "en": "Masked-residue sequence recovery"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "按保守度分组的人类蛋白组恢复率，另测超长上下文扩展，含作者自己重训的对照",
-    "en": "Recovery on the human proteome grouped by conservation plus a long-context extension, including the authors' own retrained controls"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "无监督接触预测",
-    "en": "Unsupervised contact prediction"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "用注意力图加逻辑回归与随机森林做接触预测，基线在逻辑回归下更好，换随机森林差距缩小",
-    "en": "Attention-map contact prediction with logistic regression and random forest: the baseline is better with logistic regression and the gap shrinks with random forest"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "无序区判别",
-    "en": "Disorder discrimination"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "无序蛋白库对假设蛋白的判别，并把嵌入相似度与结构预测置信度对照",
-    "en": "Discrimination of a disorder database against hypothetical proteins, with embedding similarity compared to structure-prediction confidence"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "推理吞吐与设计流程",
-    "en": "Inference throughput and design pipeline"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "单卡每秒蛋白数（称比最大基线快一个量级以上）与结构加反折叠流程的序列恢复",
-    "en": "Proteins per second on one GPU, claimed more than an order of magnitude faster than the largest baseline, plus sequence recovery in a folding-and-inverse-folding pipeline"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：3.5 亿参数模型在伪困惑度上追平甚至超过参数多 43 倍的最大基线，训练算力约少 17 倍、推理显著更快，原因在数据质量。",
-  "en": "Developers report that a 350M model matches or arguably beats a baseline with 43x more parameters on pseudo-perplexity, with about 17x less training compute and much faster inference, attributing this to data quality."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "官方榜逐行查过无其条目，也未检出第三方评测",
-  "en": "A row-by-row check of the official board found no entry, and no third-party evaluation was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "学术加产业合作，无独立公司：由蒙特利尔的 Mila（魁北克人工智能研究所，非营利）与 Polytechnique Montréal 的实验室，联合 Amgen（加州 Thousand Oaks，纳斯达克代码 AMGN）的研究团队开发；Zenodo 记录另列 CIFAR（加拿大高等研究院）署名。",
-   "en": "An academic-industry collaboration with no separate company: developed by Mila (the nonprofit Quebec AI Institute in Montreal) and a Polytechnique Montréal lab with a research team at Amgen (Thousand Oaks, California; Nasdaq: AMGN). The Zenodo record also lists CIFAR (Canadian Institute for Advanced Research)."
-  },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "论文未单列资金来源，不推断",
-   "en": "The paper does not itemise funding; nothing inferred"
-  },
-  "products_partnerships": {
-   "zh": "公开 120M 与 350M 两个规模及训练数据集；NVIDIA 的 BioNeMo 框架已收录 AMPLIFY（文档注明非 NVIDIA 开发）。研究问题针对 [[m:model-esm3|ESM3]]、[[m:model-esm-c|ESM C]] 代表的规模路线。",
-   "en": "Releases 120M and 350M sizes with the training dataset, and NVIDIA's BioNeMo Framework includes AMPLIFY (its docs note NVIDIA did not develop it). Its research question targets the scale-first route represented by [[m:model-esm3|ESM3]] and [[m:model-esm-c|ESM C]]."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-esm3",
-   "model-esm-c",
-   "model-saprot"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "它的贡献是方法论；官方零样本榜上没有它的条目，不能进入榜单位次比较。",
-   "en": "Its contribution is methodological; it has no entry on the official zero-shot board and cannot enter board comparisons."
-  },
-  {
-   "zh": "「超过最大基线」限定在「部分任务」，没有公开的任务清单与数值。",
-   "en": "The \"beats the largest baseline\" claim is limited to \"some tasks\" with no public task list or figures."
-  },
-  {
-   "zh": "自评任务多为自建或站外 benchmark，与站内 44 项不可比。",
-   "en": "Most self-evaluations are own-built or off-site benchmarks, not comparable with the 44 on this site."
-  },
-  {
-   "zh": "开源完整（含训练数据集），复现门槛低，适合做对照基线。",
-   "en": "Fully open, dataset included, so it is cheap to reproduce and useful as a control baseline."
-  }
- ],
- "caveats": [
-  {
-   "zh": "零配对：按本轮关系口径，它与站内 44 项 benchmark 没有成立的配对。",
-   "en": "Zero pairings: under this round's relation rules it has no established pairing with the 44 site benchmarks."
-  },
-  {
-   "zh": "自报优势的任务清单未公开，无法核对（未核实）。",
-   "en": "The task list behind the claimed advantage is not public and cannot be checked (unverified)."
-  },
-  {
-   "zh": "许可口径冲突：权重标 MIT，另处写过 Apache 2.0。",
-   "en": "Licence statements conflict: MIT for the weights, Apache 2.0 elsewhere."
-  },
-  {
-   "zh": "无湿实验，也无第三方评测。后继 recAMPLIFY 的结果不能套用到本模型。",
-   "en": "No wet lab and no third-party evaluation. Results from the successor recAMPLIFY do not carry over to this model."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1101/2024.09.23.614603",
-   "title": {
-    "zh": "AMPLIFY 预印本（v1 2024-09，v2 2026-01）",
-    "en": "AMPLIFY preprint (v1 2024-09, v2 2026-01)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/chandar-lab/AMPLIFY_120M",
-   "title": {
-    "zh": "权重与模型卡（120M）",
-    "en": "Weights and model card (120M)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/chandar-lab/UR100P",
-   "title": {
-    "zh": "公开训练数据集",
-    "en": "Public training dataset"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/chandar-lab/AMPLIFY/commits/main",
-   "title": {
-    "zh": "官方仓库提交记录",
-    "en": "Official repository commit history"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://mila.quebec/en/insight/is-bigger-always-better-democratizing-ai-protein-discovery",
-   "title": {
-    "zh": "研究所介绍页（自报口径）",
-    "en": "Institute explainer page with the developer framing"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://docs.nvidia.com/bionemo-framework/2.6.3/models/amplify",
-   "title": {
-    "zh": "第三方框架文档",
-    "en": "Third-party framework documentation"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.23.614603",
-   "title": {
-    "zh": "预印本版本元数据",
-    "en": "Preprint version metadata"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "title": {
-    "zh": "ProteinGym 官方汇总表（逐行确认无其条目）",
-    "en": "ProteinGym official summary table, checked row by row with no entry"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2610.26747",
-   "title": {
-    "zh": "后继模型 recAMPLIFY 预印本（2026-10）",
-    "en": "Successor recAMPLIFY preprint (2026-10)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/chandar-lab/recamplify",
-   "title": {
-    "zh": "后继模型 recAMPLIFY 权重",
-    "en": "Successor recAMPLIFY weights"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update.event_kind",
-   "was": {
-    "zh": "标为新版本",
-    "en": "Recorded as a new version"
-   },
-   "now": {
-    "zh": "改为论文修订：2026-01-05 是预印本 v2，不是新模型版本，且无期刊版",
-    "en": "Changed to a paper revision: 2026-01-05 is preprint v2, not a new model version, and no journal version exists"
-   },
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.23.614603",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update.description",
-   "was": {
-    "zh": "只写 v2 修订与一处代码改动",
-    "en": "Said only \"v2 revision\" plus one code change"
-   },
-   "now": {
-    "zh": "补齐 v1/v2 日期对应、明确无期刊版、代码只有小改动（最后提交 2025-07-17）",
-    "en": "Adds the v1 and v2 dates, states there is no journal version and that code changes are minor with the last commit on 2025-07-17"
-   },
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.23.614603",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "open_status.code_license",
-   "was": {
-    "zh": "代码许可留空，备注称页面另处写过 Apache 2.0、口径冲突",
-    "en": "The code licence was empty and the note cited a conflicting Apache 2.0 mention elsewhere"
-   },
-   "now": {
-    "zh": "代码仓库 LICENSE 为 MIT，与权重库和 Zenodo 一致，无冲突",
-    "en": "The code repository LICENSE is MIT, matching the weight repositories and Zenodo, with no conflict"
-   },
-   "source_url": "https://github.com/chandar-lab/AMPLIFY/blob/main/LICENSE",
-   "date_found": "2026-12-13"
-  },
-  {
-   "field": "status",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "状态由维护改为本体停更、有后继：同一实验室 2026-10 发布后继模型 recAMPLIFY，本体主分支 2025-07 后无提交",
-    "en": "Status changed from maintained to superseded: the same lab released the successor recAMPLIFY in 2026-10, and this model's main branch has had no commit since 2025-07"
-   },
-   "source_url": "https://arxiv.org/abs/2610.26747",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "claimed_advantage",
-  "open_status.code_license",
-  "release_milestones.code_release",
-  "release_milestones.weights_release"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-amplify/",
-  "en": "/bio/benchmark/models/amplify/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

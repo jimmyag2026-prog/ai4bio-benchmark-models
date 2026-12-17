@@ -1,599 +1,593 @@
 {
- "id": "model-alphafold3",
- "kind": "model",
- "short_slug": "alphafold3",
- "names": {
-  "display": {
-   "zh": "AlphaFold 3",
-   "en": "AlphaFold 3"
+  "id": "model-alphafold3",
+  "kind": "model",
+  "short_slug": "alphafold3",
+  "names": {
+    "display": {
+      "zh": "AlphaFold 3",
+      "en": "AlphaFold 3"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 AlphaFold 3，无更长的展开名",
+      "en": "No expanded name; official materials use AlphaFold 3"
+    },
+    "aliases": [
+      "AlphaFold 3",
+      "AlphaFold3",
+      "AF3"
+    ],
+    "ambiguous_aliases": [
+      "AlphaFold",
+      "AlphaFold Server"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 AlphaFold 3，无更长的展开名",
-   "en": "No expanded name; official materials use AlphaFold 3"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一模型记录；前代复合物模型 [[m:model-af2-multimer|AF2-Multimer]] 另有记录",
+    "en": "Single-model record; the earlier complex model [[m:model-af2-multimer|AF2-Multimer]] has its own record"
   },
-  "aliases": [
-   "AlphaFold 3",
-   "AlphaFold3",
-   "AF3"
+  "domain": "structure",
+  "domains_secondary": [
+    "small-molecule"
   ],
-  "ambiguous_aliases": [
-   "AlphaFold",
-   "AlphaFold Server"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一模型记录；前代复合物模型 [[m:model-af2-multimer|AF2-Multimer]] 另有记录",
-  "en": "Single-model record; the earlier complex model [[m:model-af2-multimer|AF2-Multimer]] has its own record"
- },
- "domain": "structure",
- "domains_secondary": [
-  "small-molecule"
- ],
- "one_liner": {
-  "zh": "生物分子共折叠模型，后续共折叠模型几乎都以它为对照基线",
-  "en": "Biomolecular co-folding model that later co-folding models use as the reference baseline"
- },
- "org": {
-  "names": [
-   "Google DeepMind",
-   "Isomorphic Labs"
+  "one_liner": {
+    "zh": "生物分子共折叠模型，后续共折叠模型几乎都以它为对照基线",
+    "en": "Biomolecular co-folding model that later co-folding models use as the reference baseline"
+  },
+  "org": {
+    "names": [
+      "Google DeepMind",
+      "Isomorphic Labs"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "GB"
   ],
-  "global_entity_ids": [
-   "isomorphic-labs"
-  ]
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "GB"
- ],
- "model_class": {
-  "zh": "共折叠（蛋白 / 核酸 / 小分子 / 离子）",
-  "en": "Co-folding (protein / nucleic acid / small molecule / ion)"
- },
- "open_status": {
-  "code": "partial",
-  "weights": "non-commercial",
-  "weights_license": "AlphaFold 3 Model Parameters Terms of Use (non-commercial use by non-commercial organisations only; Prohibited Use Policy applies); commercial use via Google Cloud subscription",
-  "code_license": "Apache-2.0 from v3.0.3 (2026-06-09)",
-  "license_changed": {
-   "date": "2026-06-09",
-   "precision": "day",
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "v3.0.3 发布说明把代码许可改为 Apache-2.0",
-    "en": "v3.0.3 release notes relicensed the code to Apache-2.0"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/google-deepmind/alphafold3/releases",
-   "verification": "verified",
-   "note": null
+  "model_class": {
+    "zh": "共折叠（蛋白 / 核酸 / 小分子 / 离子）",
+    "en": "Co-folding (protein / nucleic acid / small molecule / ion)"
   },
-  "note": {
-   "zh": "代码 Apache-2.0；权重可从官方存储桶直链下载，但条款仅限非商业机构做非商业用途，商用须走云平台订阅",
-   "en": "Code is Apache-2.0; weights download from an official bucket link, but terms allow non-commercial use by non-commercial organisations only, with commercial use via a cloud subscription"
-  }
- },
- "first_release": {
-  "date": "2024-05-08",
-  "precision": "day",
-  "event_kind": "journal-publication",
-  "basis": {
-   "zh": "期刊论文上线，同日官方服务上线；代码与权重 2024-11-11 随 v3.0.0 发布",
-   "en": "Journal paper online with the official server the same day; code and weights followed with v3.0.0 on 2024-11-11"
+  "open_status": {
+    "code": "partial",
+    "weights": "non-commercial",
+    "weights_license": "AlphaFold 3 Model Parameters Terms of Use (non-commercial use by non-commercial organisations only; Prohibited Use Policy applies); commercial use via Google Cloud subscription",
+    "code_license": "Apache-2.0 from v3.0.3 (2026-06-09)",
+    "license_changed": {
+      "date": "2026-06-09",
+      "precision": "day",
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "v3.0.3 发布说明把代码许可改为 Apache-2.0",
+        "en": "v3.0.3 release notes relicensed the code to Apache-2.0"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/google-deepmind/alphafold3/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "note": {
+      "zh": "代码 Apache-2.0；权重可从官方存储桶直链下载，但条款仅限非商业机构做非商业用途，商用须走云平台订阅",
+      "en": "Code is Apache-2.0; weights download from an official bucket link, but terms allow non-commercial use by non-commercial organisations only, with commercial use via a cloud subscription"
+    }
   },
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1038/s41586-024-07487-w",
-  "verification": "partial",
-  "note": {
-   "zh": "本轮未保存该日期的一手元数据，故标未核实",
-   "en": "No primary metadata for this date was saved this round, so it is marked unverified"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": null,
-  "journal_online": {
-   "date": "2024-05-08",
-   "precision": "day",
-   "event_kind": "journal-publication",
-   "basis": {
-    "zh": "期刊论文上线",
-    "en": "Journal paper online"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41586-024-07487-w",
-   "verification": "partial",
-   "note": null
+  "first_release": {
+    "date": "2024-05-08",
+    "precision": "day",
+    "event_kind": "journal-publication",
+    "basis": {
+      "zh": "期刊论文上线，同日官方服务上线；代码与权重 2024-11-11 随 v3.0.0 发布",
+      "en": "Journal paper online with the official server the same day; code and weights followed with v3.0.0 on 2024-11-11"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41586-024-07487-w",
+    "verification": "partial",
+    "note": {
+      "zh": "本轮未保存该日期的一手元数据，故标未核实",
+      "en": "No primary metadata for this date was saved this round, so it is marked unverified"
+    }
   },
-  "code_release": {
-   "date": "2024-11-11",
-   "precision": "day",
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "GitHub v3.0.0 公开代码",
-    "en": "Code public with GitHub v3.0.0"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/google-deepmind/alphafold3/releases",
-   "verification": "verified",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": null,
+    "journal_online": {
+      "date": "2024-05-08",
+      "precision": "day",
+      "event_kind": "journal-publication",
+      "basis": {
+        "zh": "期刊论文上线",
+        "en": "Journal paper online"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41586-024-07487-w",
+      "verification": "partial",
+      "note": null
+    },
+    "code_release": {
+      "date": "2024-11-11",
+      "precision": "day",
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "GitHub v3.0.0 公开代码",
+        "en": "Code public with GitHub v3.0.0"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/google-deepmind/alphafold3/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2024-11-11",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "权重随 v3.0.0 按申请提供",
+        "en": "Weights available on request with v3.0.0"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/google-deepmind/alphafold3/releases",
+      "verification": "partial",
+      "note": {
+        "zh": "条款未复核",
+        "en": "Terms not re-verified"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2024-05-08",
+      "precision": "day",
+      "event_kind": "product-update",
+      "basis": {
+        "zh": "官方服务上线公告",
+        "en": "Official server launch announcement"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41586-024-07487-w",
+      "verification": "partial",
+      "note": null
+    }
   },
-  "weights_release": {
-   "date": "2024-11-11",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "权重随 v3.0.0 按申请提供",
-    "en": "Weights available on request with v3.0.0"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/google-deepmind/alphafold3/releases",
-   "verification": "partial",
-   "note": {
-    "zh": "条款未复核",
-    "en": "Terms not re-verified"
-   }
+  "latest_update": {
+    "date": "2026-10-30",
+    "precision": "day",
+    "event_kind": "code-release",
+    "basis": {
+      "zh": "GitHub v3.0.5 发布",
+      "en": "GitHub release v3.0.5"
+    },
+    "description": {
+      "zh": "v3.0.5 加速搜索与 MSA 特征化，新增 CPU 选项与分片工具；v3.0.3（2026-06-09）把代码许可改为 Apache-2.0",
+      "en": "v3.0.5 speeds up search and MSA featurisation and adds a CPU flag and a shard helper; v3.0.3 (2026-06-09) relicensed the code to Apache-2.0"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/google-deepmind/alphafold3/releases",
+    "verification": "verified",
+    "note": null
   },
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2024-05-08",
-   "precision": "day",
-   "event_kind": "product-update",
-   "basis": {
-    "zh": "官方服务上线公告",
-    "en": "Official server launch announcement"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41586-024-07487-w",
-   "verification": "partial",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-10-30",
-  "precision": "day",
-  "event_kind": "code-release",
-  "basis": {
-   "zh": "GitHub v3.0.5 发布",
-   "en": "GitHub release v3.0.5"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有代码发布，未见新一代模型",
+    "en": "Code releases within 12 months, no new generation"
   },
-  "description": {
-   "zh": "v3.0.5 加速搜索与 MSA 特征化，新增 CPU 选项与分片工具；v3.0.3（2026-06-09）把代码许可改为 Apache-2.0",
-   "en": "v3.0.5 speeds up search and MSA featurisation and adds a CPU flag and a shard helper; v3.0.3 (2026-06-09) relicensed the code to Apache-2.0"
+  "what_it_does": {
+    "zh": "用扩散模块直接生成全原子坐标，一个模型覆盖蛋白-配体、蛋白-核酸与抗体-抗原复合物。它是共折叠的事实标准：[[m:model-boltz-1-1x|Boltz-1/1x]]、[[m:model-chai-1|Chai-1]]、[[m:model-protenix|Protenix]]、[[m:model-openfold3|OpenFold3]] 等开源路线的出发点就是复现或逼近它。",
+    "en": "A diffusion module generates all-atom coordinates directly, covering protein-ligand, protein-nucleic-acid and antibody-antigen complexes in one model. It is the de facto co-folding standard: open efforts such as [[m:model-boltz-1-1x|Boltz-1/1x]], [[m:model-chai-1|Chai-1]], [[m:model-protenix|Protenix]] and [[m:model-openfold3|OpenFold3]] set out to reproduce or approach it."
   },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/google-deepmind/alphafold3/releases",
-  "verification": "verified",
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有代码发布，未见新一代模型",
-  "en": "Code releases within 12 months, no new generation"
- },
- "what_it_does": {
-  "zh": "用扩散模块直接生成全原子坐标，一个模型覆盖蛋白-配体、蛋白-核酸与抗体-抗原复合物。它是共折叠的事实标准：[[m:model-boltz-1-1x|Boltz-1/1x]]、[[m:model-chai-1|Chai-1]]、[[m:model-protenix|Protenix]]、[[m:model-openfold3|OpenFold3]] 等开源路线的出发点就是复现或逼近它。",
-  "en": "A diffusion module generates all-atom coordinates directly, covering protein-ligand, protein-nucleic-acid and antibody-antigen complexes in one model. It is the de facto co-folding standard: open efforts such as [[m:model-boltz-1-1x|Boltz-1/1x]], [[m:model-chai-1|Chai-1]], [[m:model-protenix|Protenix]] and [[m:model-openfold3|OpenFold3]] set out to reproduce or approach it."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "公开 PDB 加蒸馏数据；论文未给逐库规模",
-    "en": "Public PDB plus distillation data; the paper gives no per-database sizes"
-   },
-   "source_url": "https://doi.org/10.1038/s41586-024-07487-w"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "公开 PDB 加蒸馏数据；论文未给逐库规模",
+        "en": "Public PDB plus distillation data; the paper gives no per-database sizes"
+      },
+      "source_url": "https://doi.org/10.1038/s41586-024-07487-w"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "开发方未报告湿实验",
+        "en": "The developers report no wet-lab work"
+      },
+      "source_url": null
+    }
   },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-01-casp",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "CASP15 public RNA targets",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "论文回溯使用赛后公开靶点；CASP16 中它只作为其他组管线的组件，官方榜无独立条目",
+        "en": "The paper reuses released targets post hoc; in CASP16 it appears only as a component of other groups' pipelines, with no entry of its own"
+      }
+    },
+    {
+      "benchmark_id": "bench-05-posebusters",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "PoseBusters V1 (428), official set",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "V1 为自报官方口径；V2 的数字是第三方复算",
+        "en": "V1 is a self-report on the official set; V2 figures are third-party recomputations"
+      }
+    },
+    {
+      "benchmark_id": "bench-12-dude",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "counted": false,
+      "eval_set": null,
+      "source_url": null,
+      "confidence": "low",
+      "verification": "unverified",
+      "note": {
+        "zh": "依据只是本站自己的页面（未核实）：仅一篇二手摘要提到该家族，无数值，基准论文未评它",
+        "en": "The basis is the site's own page (unverified): one second-hand abstract mentions the family, with no values, and the benchmark paper does not evaluate it"
+      }
+    },
+    {
+      "benchmark_id": "bench-15-cameo",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "operator-run complex and ligand baseline, 2024-01 to 2025-06",
+      "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750032/",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由运营方自跑作基线，不是开发方提交",
+        "en": "Run by the operators as a baseline, not a developer submission"
+      }
+    },
+    {
+      "benchmark_id": "bench-22-capri",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "counted": false,
+      "eval_set": "CASP16 complexes",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "官方评估材料无独立条目，说法为二手（未核实）",
+        "en": "The official assessment has no entry of its own; the claim is second-hand (unverified)"
+      }
+    },
+    {
+      "benchmark_id": "bench-25-rnapuzzles",
+      "relation_type": "cited-as-comparison-only",
+      "source_type": "third",
+      "counted": false,
+      "eval_set": "CASP15 RNA, quoted in another paper",
+      "source_url": "https://arxiv.org/abs/2412.10743",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "数字取自它自己的论文、被第三方转引，不是该赛事条目",
+        "en": "The figure comes from its own paper quoted by a third party, not from that challenge"
+      }
+    },
+    {
+      "benchmark_id": "bench-30-plinder",
+      "relation_type": "cited-as-comparison-only",
+      "source_type": "third",
+      "counted": false,
+      "eval_set": "Runs N' Poses, best@5",
+      "source_url": "https://arxiv.org/pdf/2510.24670",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "二手转引（第三方论文），非开发方自报",
+        "en": "Quoted second-hand from a third-party paper, not a developer self-report"
+      }
+    },
+    {
+      "benchmark_id": "bench-31-foldbench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "maintainer leaderboard",
+      "source_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "high",
+      "verification": "verified",
+      "note": null
+    },
+    {
+      "benchmark_id": "bench-33-posex",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "self-docking / cross-docking, benchmark authors' run",
+      "source_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由 benchmark 作者按同协议重跑",
+        "en": "Re-run by the benchmark's authors under the same protocol"
+      }
+    },
+    {
+      "benchmark_id": "bench-34-abbibench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "registered interface-score entry",
+      "source_url": null,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "依据只是本站自己的页面（未核实）：该条目是从论文图读出的界面打分相关性，不是结构精度，也未重跑",
+        "en": "The basis is the site's own page (unverified): the entry is an interface-score correlation read off a paper figure, not structure accuracy, and was not re-run"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "第三方前瞻性晶体结构评测",
+        "en": "Third-party prospective crystal-structure evaluation"
+      },
+      "category": "third-party-prospective-evaluation",
+      "detail": {
+        "zh": "约 551–557 个新解析复合物上的前瞻比较：姿态质量好，但置信度不宜直接用于虚筛排序（预印本加二手）",
+        "en": "A prospective comparison on about 551-557 newly solved complexes: good pose quality, but confidence is not fit for virtual-screening ranking (preprint plus second-hand)"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "2026 年新榜单中的对照角色",
+        "en": "Role as a control in 2026 boards"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "多数新模型的论文把它列为主要对照，开发方自己很少报新评测",
+        "en": "Most new models' papers list it as the main control, while the developers rarely report new evaluations"
+      },
+      "source_type": "third"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：蛋白-配体对接显著优于传统 docking 工具，并把蛋白、核酸、小分子与离子复合物统一到一个模型里。",
+    "en": "Developers report: protein-ligand docking is significantly better than classical docking tools, with protein, nucleic acid, small-molecule and ion complexes unified in one model."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "多篇第三方论文按更严口径复算过它，维护方榜单也收录；防泄漏 split 的结论是相似度越低越差，存在记忆成分。",
+    "en": "Several third-party papers recomputed it under stricter protocols and a maintainer leaderboard includes it; leakage-controlled splits show accuracy falling as similarity drops, indicating memorisation."
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "开发方未报告湿实验",
-    "en": "The developers report no wet-lab work"
-   },
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-01-casp",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "CASP15 public RNA targets",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "论文回溯使用赛后公开靶点；CASP16 中它只作为其他组管线的组件，官方榜无独立条目",
-    "en": "The paper reuses released targets post hoc; in CASP16 it appears only as a component of other groups' pipelines, with no entry of its own"
-   }
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "AlphaFold 3 由 Google DeepMind 与 Isomorphic Labs 联合开发。两者同属 Alphabet：Isomorphic Labs 2021 年在 Alphabet 内部分拆成立，总部伦敦，另设美国马萨诸塞州剑桥与瑞士洛桑办公室，定位 AI 药物设计公司；Google DeepMind 用 Alphabet 内部预算。",
+      "en": "AlphaFold 3 was developed jointly by Google DeepMind and Isomorphic Labs, both part of Alphabet. Isomorphic Labs was spun out within Alphabet in 2021, is headquartered in London with offices in Cambridge, Massachusetts and Lausanne, Switzerland, and positions itself as an AI drug-design company; Google DeepMind runs on Alphabet's internal budget."
+    },
+    "funding": {
+      "zh": "Isomorphic Labs 自 2025-03 起对外融资，风投与 Alphabet 共同出资：2026-05-12 的 21 亿美元 B 轮由 Thrive Capital 领投；2026-11-17 公布 50 亿美元 C 轮，Greenoaks 与 Sequoia Capital 共同领投，Alphabet 继续出资。各轮估值均未披露。",
+      "en": "Isomorphic Labs has raised external capital since 2025-03, from venture investors alongside Alphabet: a $2.1B Series B led by Thrive Capital on 2026-05-12, and a $5B Series C announced on 2026-11-17, co-led by Greenoaks and Sequoia Capital with Alphabet investing again. No valuation has been disclosed."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "Isomorphic Labs 2024-01 与 Eli Lilly、Novartis 签约，首付合计 8,250 万美元、里程碑最高约 29 亿美元（据行业媒体）；Novartis 合作 2025-02 扩展，最多新增三个研究项目；合作页另列 Johnson & Johnson 与 MSD。内部引擎 [[m:model-isodde|IsoDDE]]（2026-02-10 披露）在其之上扩展。",
+      "en": "Isomorphic Labs signed deals with Eli Lilly and Novartis in 2024-01, totalling $82.5M upfront and up to about $2.9B in milestones (per trade press); Novartis expanded its deal in 2025-02 by up to three programmes, and the partnerships page also lists Johnson & Johnson and MSD. The internal engine [[m:model-isodde|IsoDDE]] (disclosed 2026-02-10) extends it."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-af2-multimer",
+      "model-openfold3",
+      "model-protenix",
+      "model-boltz-1-1x",
+      "model-chai-1",
+      "model-isodde"
+    ]
   },
-  {
-   "benchmark_id": "bench-05-posebusters",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "PoseBusters V1 (428), official set",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "V1 为自报官方口径；V2 的数字是第三方复算",
-    "en": "V1 is a self-report on the official set; V2 figures are third-party recomputations"
-   }
+  "reading_notes": [
+    {
+      "zh": "同一模型在不同论文里的对接成绩相差一大截，来源是 [[b:bench-05-posebusters|PoseBusters]] 的 V1/V2 版本、样本数与选姿态规则不同，不能跨论文直接比较。",
+      "en": "Its docking results differ widely across papers because [[b:bench-05-posebusters|PoseBusters]] V1 and V2, sample counts and pose-selection rules differ; the numbers are not comparable across papers."
+    },
+    {
+      "zh": "按训练相似度分层后所有共折叠模型都变差，它的高分要按相似度分箱读。",
+      "en": "All co-folding models degrade once results are stratified by similarity to training data, so its high scores should be read per similarity bin."
+    },
+    {
+      "zh": "第三方前瞻评测里姿态质量好，但置信度不足以直接做虚筛排序。",
+      "en": "In third-party prospective evaluations pose quality is good, but confidence is not sufficient for virtual-screening ranking on its own."
+    },
+    {
+      "zh": "代码已 Apache-2.0，权重仍按申请且条款未确认；判断可商用性要看权重那一侧。",
+      "en": "The code is Apache-2.0 while the weights remain on request with unconfirmed terms, so commercial usability turns on the weights side."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "代码与权重条款分离：权重条款未确认，不得由代码许可推断（未核实）。",
+      "en": "Code and weights terms are separate: the weights terms are unconfirmed and must not be inferred from the code licence (unverified)."
+    },
+    {
+      "zh": "首发日期缺一手元数据，标为部分核实。",
+      "en": "The first-release date lacks primary metadata and is marked partially verified."
+    },
+    {
+      "zh": "两条配对的依据只是本站自己的页面，必须显示为未核实。",
+      "en": "Two pairings rest only on the site's own pages and must display as unverified."
+    },
+    {
+      "zh": "官方评估材料里没有它的独立条目的赛事，本记录不计为成立关系。",
+      "en": "Challenges whose official assessments contain no entry of its own are not counted as established relations here."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41586-024-07487-w",
+      "title": {
+        "zh": "模型原始期刊论文",
+        "en": "The model's original journal paper"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
+      "title": {
+        "zh": "论文全文（公共存档）",
+        "en": "Paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphafold3/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.10743",
+      "title": {
+        "zh": "第三方复算论文之一",
+        "en": "One of the third-party recomputation papers"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2510.24670",
+      "title": {
+        "zh": "第三方复算论文之二",
+        "en": "A second third-party recomputation paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750032/",
+      "title": {
+        "zh": "连续自动评测运营方的基线论文",
+        "en": "Baseline paper by the continuous-evaluation operators"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://github.com/BEAM-Labs/FoldBench",
+      "title": {
+        "zh": "维护方榜单仓库",
+        "en": "Maintainer leaderboard repository"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2505.01700v3",
+      "title": {
+        "zh": "benchmark 作者的重跑论文",
+        "en": "Re-run paper by the benchmark's authors"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://isomorphiclabs.com/articles/isomorphic-labs-announces-600m-external-investment-round",
+      "title": {
+        "zh": "首轮外部融资官方公告",
+        "en": "Official announcement of the first external round"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "open_status",
+      "was": {
+        "zh": "代码与权重都只限非商用学术申请",
+        "en": "Code and weights are both limited to non-commercial academic request"
+      },
+      "now": {
+        "zh": "代码自 v3.0.3（2026-06-09）起 Apache-2.0；权重按申请提供，条款单列且仍未确认",
+        "en": "Code is Apache-2.0 from v3.0.3 (2026-06-09); weights are on request with their own, still unconfirmed terms"
+      },
+      "source_url": "https://github.com/google-deepmind/alphafold3/releases",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": {
+        "zh": "首发按期刊上线日视为完全核实",
+        "en": "The first release was treated as fully verified from the journal date"
+      },
+      "now": {
+        "zh": "日期不变，但本轮无一手元数据，降为部分核实",
+        "en": "The date stands, but with no primary metadata this round it is downgraded to partially verified"
+      },
+      "source_url": "https://doi.org/10.1038/s41586-024-07487-w",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "benchmarks_reported",
+      "was": {
+        "zh": "第三方复算与开发方自报混成同一栏",
+        "en": "Third-party recomputations and developer self-reports were merged into one cell"
+      },
+      "now": {
+        "zh": "按七种关系类型分开：官方榜单、自报官方口径、第三方重跑与未证实各自成条",
+        "en": "Split across the seven relation types: official board, self-report on the official protocol, third-party re-run and unconfirmed each stand alone"
+      },
+      "source_url": null,
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.weights",
+      "was": {
+        "zh": "权重按申请提供（on-request），条款未复核",
+        "en": "Weights on request, terms not re-verified"
+      },
+      "now": {
+        "zh": "权重由官方存储桶公开直链下载、无需申请表，但条款限非商业使用",
+        "en": "Weights download from a public official link with no request form, but the terms restrict use to non-commercial"
+      },
+      "source_url": "https://github.com/google-deepmind/alphafold3/blob/main/README.md",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.weights_release",
+    "benchmarks_reported[2]",
+    "benchmarks_reported[4]",
+    "benchmarks_reported[9]"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/alphafold3/"
   },
-  {
-   "benchmark_id": "bench-12-dude",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "counted": false,
-   "eval_set": null,
-   "source_url": null,
-   "confidence": "low",
-   "verification": "unverified",
-   "note": {
-    "zh": "依据只是本站自己的页面（未核实）：仅一篇二手摘要提到该家族，无数值，基准论文未评它",
-    "en": "The basis is the site's own page (unverified): one second-hand abstract mentions the family, with no values, and the benchmark paper does not evaluate it"
-   }
-  },
-  {
-   "benchmark_id": "bench-15-cameo",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "operator-run complex and ligand baseline, 2024-01 to 2025-06",
-   "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750032/",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由运营方自跑作基线，不是开发方提交",
-    "en": "Run by the operators as a baseline, not a developer submission"
-   }
-  },
-  {
-   "benchmark_id": "bench-22-capri",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "counted": false,
-   "eval_set": "CASP16 complexes",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "官方评估材料无独立条目，说法为二手（未核实）",
-    "en": "The official assessment has no entry of its own; the claim is second-hand (unverified)"
-   }
-  },
-  {
-   "benchmark_id": "bench-25-rnapuzzles",
-   "relation_type": "cited-as-comparison-only",
-   "source_type": "third",
-   "counted": false,
-   "eval_set": "CASP15 RNA, quoted in another paper",
-   "source_url": "https://arxiv.org/abs/2412.10743",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "数字取自它自己的论文、被第三方转引，不是该赛事条目",
-    "en": "The figure comes from its own paper quoted by a third party, not from that challenge"
-   }
-  },
-  {
-   "benchmark_id": "bench-30-plinder",
-   "relation_type": "cited-as-comparison-only",
-   "source_type": "third",
-   "counted": false,
-   "eval_set": "Runs N' Poses, best@5",
-   "source_url": "https://arxiv.org/pdf/2510.24670",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "二手转引（第三方论文），非开发方自报",
-    "en": "Quoted second-hand from a third-party paper, not a developer self-report"
-   }
-  },
-  {
-   "benchmark_id": "bench-31-foldbench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "maintainer leaderboard",
-   "source_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "high",
-   "verification": "verified",
-   "note": null
-  },
-  {
-   "benchmark_id": "bench-33-posex",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "self-docking / cross-docking, benchmark authors' run",
-   "source_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由 benchmark 作者按同协议重跑",
-    "en": "Re-run by the benchmark's authors under the same protocol"
-   }
-  },
-  {
-   "benchmark_id": "bench-34-abbibench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "registered interface-score entry",
-   "source_url": null,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "依据只是本站自己的页面（未核实）：该条目是从论文图读出的界面打分相关性，不是结构精度，也未重跑",
-    "en": "The basis is the site's own page (unverified): the entry is an interface-score correlation read off a paper figure, not structure accuracy, and was not re-run"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "第三方前瞻性晶体结构评测",
-    "en": "Third-party prospective crystal-structure evaluation"
-   },
-   "category": "third-party-prospective-evaluation",
-   "detail": {
-    "zh": "约 551–557 个新解析复合物上的前瞻比较：姿态质量好，但置信度不宜直接用于虚筛排序（预印本加二手）",
-    "en": "A prospective comparison on about 551-557 newly solved complexes: good pose quality, but confidence is not fit for virtual-screening ranking (preprint plus second-hand)"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "2026 年新榜单中的对照角色",
-    "en": "Role as a control in 2026 boards"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "多数新模型的论文把它列为主要对照，开发方自己很少报新评测",
-    "en": "Most new models' papers list it as the main control, while the developers rarely report new evaluations"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：蛋白-配体对接显著优于传统 docking 工具，并把蛋白、核酸、小分子与离子复合物统一到一个模型里。",
-  "en": "Developers report: protein-ligand docking is significantly better than classical docking tools, with protein, nucleic acid, small-molecule and ion complexes unified in one model."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "多篇第三方论文按更严口径复算过它，维护方榜单也收录；防泄漏 split 的结论是相似度越低越差，存在记忆成分。",
-  "en": "Several third-party papers recomputed it under stricter protocols and a maintainer leaderboard includes it; leakage-controlled splits show accuracy falling as similarity drops, indicating memorisation."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "AlphaFold 3 由 Google DeepMind 与 Isomorphic Labs 联合开发。两者同属 Alphabet：Isomorphic Labs 2021 年在 Alphabet 内部分拆成立，总部伦敦，另设美国马萨诸塞州剑桥与瑞士洛桑办公室，定位 AI 药物设计公司；Google DeepMind 用 Alphabet 内部预算。",
-   "en": "AlphaFold 3 was developed jointly by Google DeepMind and Isomorphic Labs, both part of Alphabet. Isomorphic Labs was spun out within Alphabet in 2021, is headquartered in London with offices in Cambridge, Massachusetts and Lausanne, Switzerland, and positions itself as an AI drug-design company; Google DeepMind runs on Alphabet's internal budget."
-  },
-  "funding": {
-   "zh": "Isomorphic Labs 自 2025-03 起对外融资，风投与 Alphabet 共同出资：2026-05-12 的 21 亿美元 B 轮由 Thrive Capital 领投；2026-11-17 公布 50 亿美元 C 轮，Greenoaks 与 Sequoia Capital 共同领投，Alphabet 继续出资。各轮估值均未披露。",
-   "en": "Isomorphic Labs has raised external capital since 2025-03, from venture investors alongside Alphabet: a $2.1B Series B led by Thrive Capital on 2026-05-12, and a $5B Series C announced on 2026-11-17, co-led by Greenoaks and Sequoia Capital with Alphabet investing again. No valuation has been disclosed."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "Isomorphic Labs 2024-01 与 Eli Lilly、Novartis 签约，首付合计 8,250 万美元、里程碑最高约 29 亿美元（据行业媒体）；Novartis 合作 2025-02 扩展，最多新增三个研究项目；合作页另列 Johnson & Johnson 与 MSD。内部引擎 [[m:model-isodde|IsoDDE]]（2026-02-10 披露）在其之上扩展。",
-   "en": "Isomorphic Labs signed deals with Eli Lilly and Novartis in 2024-01, totalling $82.5M upfront and up to about $2.9B in milestones (per trade press); Novartis expanded its deal in 2025-02 by up to three programmes, and the partnerships page also lists Johnson & Johnson and MSD. The internal engine [[m:model-isodde|IsoDDE]] (disclosed 2026-02-10) extends it."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-af2-multimer",
-   "model-openfold3",
-   "model-protenix",
-   "model-boltz-1-1x",
-   "model-chai-1",
-   "model-isodde"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "同一模型在不同论文里的对接成绩相差一大截，来源是 [[b:bench-05-posebusters|PoseBusters]] 的 V1/V2 版本、样本数与选姿态规则不同，不能跨论文直接比较。",
-   "en": "Its docking results differ widely across papers because [[b:bench-05-posebusters|PoseBusters]] V1 and V2, sample counts and pose-selection rules differ; the numbers are not comparable across papers."
-  },
-  {
-   "zh": "按训练相似度分层后所有共折叠模型都变差，它的高分要按相似度分箱读。",
-   "en": "All co-folding models degrade once results are stratified by similarity to training data, so its high scores should be read per similarity bin."
-  },
-  {
-   "zh": "第三方前瞻评测里姿态质量好，但置信度不足以直接做虚筛排序。",
-   "en": "In third-party prospective evaluations pose quality is good, but confidence is not sufficient for virtual-screening ranking on its own."
-  },
-  {
-   "zh": "代码已 Apache-2.0，权重仍按申请且条款未确认；判断可商用性要看权重那一侧。",
-   "en": "The code is Apache-2.0 while the weights remain on request with unconfirmed terms, so commercial usability turns on the weights side."
-  }
- ],
- "caveats": [
-  {
-   "zh": "代码与权重条款分离：权重条款未确认，不得由代码许可推断（未核实）。",
-   "en": "Code and weights terms are separate: the weights terms are unconfirmed and must not be inferred from the code licence (unverified)."
-  },
-  {
-   "zh": "首发日期缺一手元数据，标为部分核实。",
-   "en": "The first-release date lacks primary metadata and is marked partially verified."
-  },
-  {
-   "zh": "两条配对的依据只是本站自己的页面，必须显示为未核实。",
-   "en": "Two pairings rest only on the site's own pages and must display as unverified."
-  },
-  {
-   "zh": "官方评估材料里没有它的独立条目的赛事，本记录不计为成立关系。",
-   "en": "Challenges whose official assessments contain no entry of its own are not counted as established relations here."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41586-024-07487-w",
-   "title": {
-    "zh": "模型原始期刊论文",
-    "en": "The model's original journal paper"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
-   "title": {
-    "zh": "论文全文（公共存档）",
-    "en": "Paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://github.com/google-deepmind/alphafold3/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2412.10743",
-   "title": {
-    "zh": "第三方复算论文之一",
-    "en": "One of the third-party recomputation papers"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/pdf/2510.24670",
-   "title": {
-    "zh": "第三方复算论文之二",
-    "en": "A second third-party recomputation paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750032/",
-   "title": {
-    "zh": "连续自动评测运营方的基线论文",
-    "en": "Baseline paper by the continuous-evaluation operators"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://github.com/BEAM-Labs/FoldBench",
-   "title": {
-    "zh": "维护方榜单仓库",
-    "en": "Maintainer leaderboard repository"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2505.01700v3",
-   "title": {
-    "zh": "benchmark 作者的重跑论文",
-    "en": "Re-run paper by the benchmark's authors"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://isomorphiclabs.com/articles/isomorphic-labs-announces-600m-external-investment-round",
-   "title": {
-    "zh": "首轮外部融资官方公告",
-    "en": "Official announcement of the first external round"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "open_status",
-   "was": {
-    "zh": "代码与权重都只限非商用学术申请",
-    "en": "Code and weights are both limited to non-commercial academic request"
-   },
-   "now": {
-    "zh": "代码自 v3.0.3（2026-06-09）起 Apache-2.0；权重按申请提供，条款单列且仍未确认",
-    "en": "Code is Apache-2.0 from v3.0.3 (2026-06-09); weights are on request with their own, still unconfirmed terms"
-   },
-   "source_url": "https://github.com/google-deepmind/alphafold3/releases",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": {
-    "zh": "首发按期刊上线日视为完全核实",
-    "en": "The first release was treated as fully verified from the journal date"
-   },
-   "now": {
-    "zh": "日期不变，但本轮无一手元数据，降为部分核实",
-    "en": "The date stands, but with no primary metadata this round it is downgraded to partially verified"
-   },
-   "source_url": "https://doi.org/10.1038/s41586-024-07487-w",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "benchmarks_reported",
-   "was": {
-    "zh": "第三方复算与开发方自报混成同一栏",
-    "en": "Third-party recomputations and developer self-reports were merged into one cell"
-   },
-   "now": {
-    "zh": "按七种关系类型分开：官方榜单、自报官方口径、第三方重跑与未证实各自成条",
-    "en": "Split across the seven relation types: official board, self-report on the official protocol, third-party re-run and unconfirmed each stand alone"
-   },
-   "source_url": null,
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "open_status.weights",
-   "was": {
-    "zh": "权重按申请提供（on-request），条款未复核",
-    "en": "Weights on request, terms not re-verified"
-   },
-   "now": {
-    "zh": "权重由官方存储桶公开直链下载、无需申请表，但条款限非商业使用",
-    "en": "Weights download from a public official link with no request form, but the terms restrict use to non-commercial"
-   },
-   "source_url": "https://github.com/google-deepmind/alphafold3/blob/main/README.md",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.weights_release",
-  "benchmarks_reported[2]",
-  "benchmarks_reported[4]",
-  "benchmarks_reported[9]"
- ],
- "as_of": "2026-12-13",
- "global_entity": "alphafold3",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-alphafold3/",
-  "en": "/bio/benchmark/models/alphafold3/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }
