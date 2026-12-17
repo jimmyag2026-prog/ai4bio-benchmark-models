@@ -1,731 +1,725 @@
 {
- "id": "bench-37-traitgym",
- "kind": "benchmark",
- "nn": "37",
- "short_slug": "traitgym",
- "names": {
-  "display": {
-   "zh": "TraitGym",
-   "en": "TraitGym"
-  },
-  "full": null,
-  "full_null_reason": {
-   "zh": "作者只用 TraitGym 这一名称，无全称。",
-   "en": "The authors use only the name TraitGym; no expanded form exists."
-  },
-  "aliases": [
-   "TraitGym"
-  ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "两个子集属同一数据集的配置，不构成家族。",
-  "en": "The two subsets are configurations of one dataset, not a family."
- },
- "domain": "genomics-rna",
- "domains_secondary": [],
- "inclusion": "supplementary",
- "type": "B",
- "type_note": {
-  "zh": "固定变异集加公开榜单。",
-  "en": "Fixed variant set plus a public leaderboard."
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L3",
-  "range": null,
-  "qualifier": {
-   "zh": "对照精细匹配的回顾性评测，非盲测。",
-   "en": "Retrospective evaluation with carefully matched controls; not blind."
-  }
- },
- "publisher": {
-  "orgs": [
-   "University of California, Berkeley"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "非编码因果变异与匹配对照的二分类基准。",
-  "en": "Benchmark classifying causal non-coding variants against matched controls."
- },
- "first_release": {
-  "date": "2025-02-12",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1（10.1101/2025.02.11.637758）；HF 数据集与榜单的创建日不作首发证据",
-   "en": "bioRxiv preprint v1 (10.1101/2025.02.11.637758); Hugging Face dataset and leaderboard creation dates are not used as first-release evidence"
-  },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2025.02.11.637758",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": null,
-   "precision": null,
-   "year_hint": null,
-   "basis": {
-    "zh": "HF 数据集 2025-01-26、榜单 2025-02-06 创建，按口径不作首发证据。",
-    "en": "The Hugging Face dataset (2025-01-26) and leaderboard (2025-02-06) creation dates are excluded as first-release evidence."
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/datasets/songlab/TraitGym",
-   "verification": "unverified",
-   "note": null
-  },
-  "paper_v1": {
-   "date": "2025-02-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2025.02.11.637758",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-03-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 标签 0.1（提交日）",
-    "en": "GitHub tag 0.1 (commit date)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/songlab-cal/TraitGym/releases/tag/0.1",
-   "verification": "verified",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-03-25",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 标签 0.1 的提交日；此后主分支仅有 CI 提交",
-   "en": "commit date of GitHub tag 0.1; since then main has only a CI commit"
-  },
-  "event_kind": "code-maintenance-only",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/songlab-cal/TraitGym",
-  "verification": "partial",
-  "note": {
-   "zh": "未检出 release 对象，日期取标签提交日。",
-   "en": "No release object was found; the date is the tag's commit date."
-  },
-  "description": {
-   "zh": "代码标签 0.1；此后主分支仅 CI 提交（2026-01-19），另有未合入的修订分支；论文 v2 在 2025-03-04。",
-   "en": "Code tag 0.1; since then main has only a CI commit (2026-01-19) plus unmerged revision branches; paper v2 appeared on 2025-03-04."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "作者未公告新版本；修订分支无公告日期。",
-  "en": "The authors have announced no new version; the revision branches carry no announced date."
- },
- "status": "low-frequency",
- "status_note": {
-  "zh": "榜单仍在线，但自 2025-03 无新条目；论文仍为预印本。",
-  "en": "The leaderboard is still online but has had no new entries since 2025-03; the paper is still a preprint."
- },
- "scale": {
-  "summary": {
-   "zh": "孟德尔集 338 个变异（113 性状）；复杂性状集 1,140 个（83 性状）；各配 9 个匹配对照。",
-   "en": "338 Mendelian variants (113 traits); 1,140 complex-trait variants (83 traits); nine matched controls each."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "孟德尔因果变异",
-     "en": "Mendelian causal variants"
+  "id": "bench-37-traitgym",
+  "kind": "benchmark",
+  "nn": "37",
+  "short_slug": "traitgym",
+  "names": {
+    "display": {
+      "zh": "TraitGym",
+      "en": "TraitGym"
     },
-    "value": "338",
-    "unit": null,
-    "version": "matched_9"
-   },
-   {
-    "label": {
-     "zh": "孟德尔对照",
-     "en": "Mendelian controls"
+    "full": null,
+    "full_null_reason": {
+      "zh": "作者只用 TraitGym 这一名称，无全称。",
+      "en": "The authors use only the name TraitGym; no expanded form exists."
     },
-    "value": "3,042",
-    "unit": null,
-    "version": "matched_9"
-   },
-   {
-    "label": {
-     "zh": "复杂性状变异",
-     "en": "Complex-trait variants"
-    },
-    "value": "1,140",
-    "unit": null,
-    "version": "matched_9"
-   },
-   {
-    "label": {
-     "zh": "复杂性状对照",
-     "en": "Complex-trait controls"
-    },
-    "value": "10,260",
-    "unit": null,
-    "version": "matched_9"
-   },
-   {
-    "label": {
-     "zh": "覆盖性状",
-     "en": "Traits covered"
-    },
-    "value": "113 / 83",
-    "unit": null,
-    "version": "Mendelian / complex"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "复用公开的 OMIM 与 UK Biobank fine-mapping 结果，不新增变异。",
-  "en": "Reuses public OMIM and UK Biobank fine-mapping results; no variants are added."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "二分类：区分已知或强候选的非编码因果调控变异与按位置、后果等条件匹配的对照变异。",
-   "en": "Binary classification separating known or strong-candidate causal non-coding regulatory variants from controls matched on position, consequence and related covariates."
+    "aliases": [
+      "TraitGym"
+    ],
+    "ambiguous_aliases": []
   },
-  "truth": {
-   "zh": "孟德尔集来自 OMIM 的因果变异；复杂性状集来自统计 fine-mapping 的候选。",
-   "en": "Mendelian positives come from OMIM causal variants; complex-trait positives come from statistical fine-mapping candidates."
+  "family": null,
+  "family_null_reason": {
+    "zh": "两个子集属同一数据集的配置，不构成家族。",
+    "en": "The two subsets are configurations of one dataset, not a family."
   },
-  "metric_primary": {
-   "zh": "按染色体加权平均的 AUPRC。",
-   "en": "AUPRC weighted-averaged by chromosome."
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "inclusion": "supplementary",
+  "type": "B",
+  "type_note": {
+    "zh": "固定变异集加公开榜单。",
+    "en": "Fixed variant set plus a public leaderboard."
   },
-  "metric_secondary": [
-   {
-    "zh": "自助法标准误。",
-    "en": "Bootstrap standard error."
-   }
-  ],
-  "version_traps": {
-   "zh": "须标明子集（孟德尔或复杂性状）与配置（matched_9 或 all），以及是零样本还是线性探针，三者的名次不可互换。",
-   "en": "State the subset (Mendelian or complex traits), the configuration (matched_9 or all) and whether the track is zero-shot or linear probing; standings are not interchangeable."
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L3",
+    "range": null,
+    "qualifier": {
+      "zh": "对照精细匹配的回顾性评测，非盲测。",
+      "en": "Retrospective evaluation with carefully matched controls; not blind."
+    }
   },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
-   "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
+  "publisher": {
+    "orgs": [
+      "University of California, Berkeley"
+    ],
+    "org_type": "academic-lab"
   },
-  "eval_set": "TraitGym Mendelian traits (matched_9) and complex traits (matched_9), zero-shot and linear-probing tracks",
-  "snapshot_date": {
-   "date": "2025-03-07",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-   "verification": "verified",
-   "note": null
+  "one_liner": {
+    "zh": "非编码因果变异与匹配对照的二分类基准。",
+    "en": "Benchmark classifying causal non-coding variants against matched controls."
   },
-  "board_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "CADD",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.712 (se 0.038)",
-    "score_unit": null,
-    "metric": {
-     "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
-     "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
-    },
-    "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
-    "source_type": "board",
-    "date": {
-     "date": "2025-03-07",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-    "note": {
-     "zh": "非站内模型；孟德尔集零样本第 1。",
-     "en": "Not a site model; first on the Mendelian set, zero-shot."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 5,
-    "model_label": "Evo2 40B",
-    "model_id": "model-evo-2",
-    "site_model": true,
-    "score": "0.557 (se 0.051)",
-    "score_unit": null,
-    "metric": {
-     "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
-     "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
-    },
-    "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
-    "source_type": "board",
-    "date": {
-     "date": "2025-03-07",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-    "note": {
-     "zh": "孟德尔集零样本；7B 为 0.385（第 10），1B 为 0.254（第 13）。",
-     "en": "Mendelian set, zero-shot; the 7B checkpoint scores 0.385 (rank 10) and the 1B 0.254 (rank 13)."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 7,
-    "model_label": "Borzoi",
-    "model_id": "model-borzoi",
-    "site_model": true,
-    "score": "0.436 (se 0.052)",
-    "score_unit": null,
-    "metric": {
-     "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
-     "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
-    },
-    "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
-    "source_type": "board",
-    "date": {
-     "date": "2025-03-07",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-    "note": {
-     "zh": "孟德尔集零样本。",
-     "en": "Mendelian set, zero-shot."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 1,
-    "model_label": "Enformer",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.303 (se 0.010)",
-    "score_unit": null,
-    "metric": {
-     "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
-     "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
-    },
-    "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
-    "source_type": "board",
-    "date": {
-     "date": "2025-03-07",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-    "note": {
-     "zh": "非站内模型页；复杂性状线性探针第 1，站内只有同名 benchmark 条目。",
-     "en": "No site model page; first on complex traits with linear probing, where the site has only the same-named benchmark entry."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "Borzoi",
-    "model_id": "model-borzoi",
-    "site_model": true,
-    "score": "0.297 (se 0.014)",
-    "score_unit": null,
-    "metric": {
-     "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
-     "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
-    },
-    "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
-    "source_type": "board",
-    "date": {
-     "date": "2025-03-07",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-    "note": {
-     "zh": "复杂性状线性探针；榜上站内模型的最好位次。",
-     "en": "Complex traits, linear probing; the best standing of any site model on the board."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 9,
-    "model_label": "Evo2 40B",
-    "model_id": "model-evo-2",
-    "site_model": true,
-    "score": "0.153 (se 0.007)",
-    "score_unit": null,
-    "metric": {
-     "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
-     "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
-    },
-    "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
-    "source_type": "board",
-    "date": {
-     "date": "2025-03-07",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-    "note": {
-     "zh": "复杂性状线性探针。",
-     "en": "Complex traits, linear probing."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
-  ],
-  "headline": 0,
-  "best_site_model": 1,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "榜单快照为 2025-03-07，此后无新模型；名次按子集与设定分片，不可跨片比较；数值用榜单自身的取舍位数。",
-   "en": "The board snapshot is 2025-03-07 with no models added since; ranks are per subset and track and cannot be compared across slices; values keep the board's own rounding."
-  },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-alphagenome",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "使用本集变异与匹配对照，但用富集口径而非 AUPRC，与榜单不可比。",
-    "en": "Uses the variant set and matched controls but reports enrichment rather than AUPRC, so it is not board-comparable."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-borzoi",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://doi.org/10.1101/2025.02.11.637758",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由基准作者在本集上评测。",
-    "en": "Evaluated on this set by the benchmark's authors."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-evo-2",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "由基准作者在本集上评测。",
-    "en": "Evaluated on this set by the benchmark's authors."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-gpn-msa",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "TraitGym 基准与 GPN-MSA 来自同一实验室",
-    "en": "The TraitGym benchmark and GPN-MSA come from the same lab"
-   },
-   "resolution": {
-    "zh": "TraitGym 基准与 GPN-MSA 来自同一实验室",
-    "en": "The TraitGym benchmark and GPN-MSA come from the same lab"
-   }
-  }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 4,
-  "by_relation": {
-   "official-participation": 1,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 1,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 2,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "从 Hugging Face 取数据，按配套脚本打分。在孟德尔与复杂性状两个 matched_9 配置上分别报按染色体加权的 AUPRC 与标准误；与基于比对的方法同表，并报与集成基线的差距；按变异类别拆分，避免被某一类主导；写明是零样本还是线性探针。用了本集的变异不等于进了它的榜。要证明对新性状有效，需独立的功能验证或前瞻变异集。",
-  "en": "Take the data from Hugging Face and score with the provided scripts. Report chromosome-weighted AUPRC with standard errors separately for the Mendelian and complex-trait matched_9 configurations; table alignment-based methods alongside and give the gap to an ensemble baseline; split by variant class so one class cannot dominate; state whether the track is zero-shot or linear probing. Using the variant set is not the same as entering the board, and new-trait claims need independent functional validation or a prospective variant set."
- },
- "pairs_with": [
-  "bench-08-enformer",
-  "bench-11-clinvar",
-  "bench-16-nt_gue",
-  "bench-38-bend",
-  "bench-13-cagi"
- ],
- "caveats": [
-  {
-   "zh": "复杂性状的正例来自统计 fine-mapping，因果性是概率性的，非实验证实。",
-   "en": "Complex-trait positives come from statistical fine-mapping, so causality is probabilistic rather than experimentally confirmed."
-  },
-  {
-   "zh": "孟德尔集仅 338 个正例，性状分布不均，小差距不应读作排名。",
-   "en": "The Mendelian set has only 338 positives unevenly spread across traits, so small gaps are not a ranking."
-  },
-  {
-   "zh": "非盲测：变异与对照均来自公开数据，可能落在模型训练语料内。",
-   "en": "Not blind: variants and controls come from public data that may sit inside model training corpora."
-  },
-  {
-   "zh": "结论分层：基于比对的方法在孟德尔与复杂疾病性状占优，轨迹模型在复杂非疾病性状更好。",
-   "en": "Results are stratified: alignment-based methods lead on Mendelian and complex disease traits, while track-prediction models do better on complex non-disease traits."
-  },
-  {
-   "zh": "榜单自 2025-03 无新条目；[[m:model-alphagenome|AlphaGenome]] 不在榜上，其用法口径不同。",
-   "en": "The board has had no entries since 2025-03, and [[m:model-alphagenome|AlphaGenome]] is absent from it, using a different protocol."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1101/2025.02.11.637758",
-   "title": {
-    "zh": "TraitGym 预印本（bioRxiv 10.1101/2025.02.11.637758）",
-    "en": "TraitGym preprint (bioRxiv 10.1101/2025.02.11.637758)"
-   },
-   "kind": "preprint",
-   "date": {
+  "first_release": {
     "date": "2025-02-12",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "bioRxiv v1",
-     "en": "bioRxiv v1"
+      "zh": "bioRxiv 预印本 v1（10.1101/2025.02.11.637758）；HF 数据集与榜单的创建日不作首发证据",
+      "en": "bioRxiv preprint v1 (10.1101/2025.02.11.637758); Hugging Face dataset and leaderboard creation dates are not used as first-release evidence"
     },
     "event_kind": "paper-v1",
     "timestamp_utc": null,
     "source_url": "https://doi.org/10.1101/2025.02.11.637758",
     "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758v2",
-   "title": {
-    "zh": "TraitGym 预印本 v2",
-    "en": "TraitGym preprint v2"
-   },
-   "kind": "preprint",
-   "date": {
-    "date": "2025-03-04",
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": null,
+      "precision": null,
+      "year_hint": null,
+      "basis": {
+        "zh": "HF 数据集 2025-01-26、榜单 2025-02-06 创建，按口径不作首发证据。",
+        "en": "The Hugging Face dataset (2025-01-26) and leaderboard (2025-02-06) creation dates are excluded as first-release evidence."
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/datasets/songlab/TraitGym",
+      "verification": "unverified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-02-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2025.02.11.637758",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-03-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 标签 0.1（提交日）",
+        "en": "GitHub tag 0.1 (commit date)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/songlab-cal/TraitGym/releases/tag/0.1",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2025-03-25",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "bioRxiv v2",
-     "en": "bioRxiv v2"
+      "zh": "GitHub 标签 0.1 的提交日；此后主分支仅有 CI 提交",
+      "en": "commit date of GitHub tag 0.1; since then main has only a CI commit"
     },
-    "event_kind": "paper-revision",
+    "event_kind": "code-maintenance-only",
     "timestamp_utc": null,
-    "source_url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758v2",
-    "verification": "verified",
-    "note": null
-   }
-  },
-  {
-   "url": "https://github.com/songlab-cal/TraitGym",
-   "title": {
-    "zh": "官方仓库 songlab-cal/TraitGym",
-    "en": "Official repository songlab-cal/TraitGym"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/songlab/TraitGym",
-   "title": {
-    "zh": "Hugging Face 数据集",
-    "en": "Hugging Face dataset"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-   "title": {
-    "zh": "Hugging Face 榜单",
-    "en": "Hugging Face leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": {
-    "date": "2025-03-07",
-    "precision": "day",
-    "year_hint": null,
-    "basis": {
-     "zh": "榜单空间最后修改日",
-     "en": "leaderboard Space last modified"
+    "source_url": "https://github.com/songlab-cal/TraitGym",
+    "verification": "partial",
+    "note": {
+      "zh": "未检出 release 对象，日期取标签提交日。",
+      "en": "No release object was found; the date is the tag's commit date."
     },
-    "event_kind": "leaderboard-entry",
-    "timestamp_utc": null,
-    "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-    "verification": "verified",
-    "note": null
-   }
+    "description": {
+      "zh": "代码标签 0.1；此后主分支仅 CI 提交（2026-01-19），另有未合入的修订分支；论文 v2 在 2025-03-04。",
+      "en": "Code tag 0.1; since then main has only a CI commit (2026-01-19) plus unmerged revision branches; paper v2 appeared on 2025-03-04."
+    }
   },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851941/",
-   "title": {
-    "zh": "AlphaGenome 论文（Nature 2026，PMC12851941）",
-    "en": "AlphaGenome paper (Nature 2026, PMC12851941)"
-   },
-   "kind": "journal",
-   "date": null
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "作者未公告新版本；修订分支无公告日期。",
+    "en": "The authors have announced no new version; the revision branches carry no announced date."
+  },
+  "status": "low-frequency",
+  "status_note": {
+    "zh": "榜单仍在线，但自 2025-03 无新条目；论文仍为预印本。",
+    "en": "The leaderboard is still online but has had no new entries since 2025-03; the paper is still a preprint."
+  },
+  "scale": {
+    "summary": {
+      "zh": "孟德尔集 338 个变异（113 性状）；复杂性状集 1,140 个（83 性状）；各配 9 个匹配对照。",
+      "en": "338 Mendelian variants (113 traits); 1,140 complex-trait variants (83 traits); nine matched controls each."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "孟德尔因果变异",
+          "en": "Mendelian causal variants"
+        },
+        "value": "338",
+        "unit": null,
+        "version": "matched_9"
+      },
+      {
+        "label": {
+          "zh": "孟德尔对照",
+          "en": "Mendelian controls"
+        },
+        "value": "3,042",
+        "unit": null,
+        "version": "matched_9"
+      },
+      {
+        "label": {
+          "zh": "复杂性状变异",
+          "en": "Complex-trait variants"
+        },
+        "value": "1,140",
+        "unit": null,
+        "version": "matched_9"
+      },
+      {
+        "label": {
+          "zh": "复杂性状对照",
+          "en": "Complex-trait controls"
+        },
+        "value": "10,260",
+        "unit": null,
+        "version": "matched_9"
+      },
+      {
+        "label": {
+          "zh": "覆盖性状",
+          "en": "Traits covered"
+        },
+        "value": "113 / 83",
+        "unit": null,
+        "version": "Mendelian / complex"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "复用公开的 OMIM 与 UK Biobank fine-mapping 结果，不新增变异。",
+    "en": "Reuses public OMIM and UK Biobank fine-mapping results; no variants are added."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "二分类：区分已知或强候选的非编码因果调控变异与按位置、后果等条件匹配的对照变异。",
+      "en": "Binary classification separating known or strong-candidate causal non-coding regulatory variants from controls matched on position, consequence and related covariates."
+    },
+    "truth": {
+      "zh": "孟德尔集来自 OMIM 的因果变异；复杂性状集来自统计 fine-mapping 的候选。",
+      "en": "Mendelian positives come from OMIM causal variants; complex-trait positives come from statistical fine-mapping candidates."
+    },
+    "metric_primary": {
+      "zh": "按染色体加权平均的 AUPRC。",
+      "en": "AUPRC weighted-averaged by chromosome."
+    },
+    "metric_secondary": [
+      {
+        "zh": "自助法标准误。",
+        "en": "Bootstrap standard error."
+      }
+    ],
+    "version_traps": {
+      "zh": "须标明子集（孟德尔或复杂性状）与配置（matched_9 或 all），以及是零样本还是线性探针，三者的名次不可互换。",
+      "en": "State the subset (Mendelian or complex traits), the configuration (matched_9 or all) and whether the track is zero-shot or linear probing; standings are not interchangeable."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
+      "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
+    },
+    "eval_set": "TraitGym Mendelian traits (matched_9) and complex traits (matched_9), zero-shot and linear-probing tracks",
+    "snapshot_date": {
+      "date": "2025-03-07",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "CADD",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.712 (se 0.038)",
+        "score_unit": null,
+        "metric": {
+          "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
+          "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
+        },
+        "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
+        "source_type": "board",
+        "date": {
+          "date": "2025-03-07",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+        "note": {
+          "zh": "非站内模型；孟德尔集零样本第 1。",
+          "en": "Not a site model; first on the Mendelian set, zero-shot."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 5,
+        "model_label": "Evo2 40B",
+        "model_id": "model-evo-2",
+        "site_model": true,
+        "score": "0.557 (se 0.051)",
+        "score_unit": null,
+        "metric": {
+          "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
+          "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
+        },
+        "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
+        "source_type": "board",
+        "date": {
+          "date": "2025-03-07",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+        "note": {
+          "zh": "孟德尔集零样本；7B 为 0.385（第 10），1B 为 0.254（第 13）。",
+          "en": "Mendelian set, zero-shot; the 7B checkpoint scores 0.385 (rank 10) and the 1B 0.254 (rank 13)."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 7,
+        "model_label": "Borzoi",
+        "model_id": "model-borzoi",
+        "site_model": true,
+        "score": "0.436 (se 0.052)",
+        "score_unit": null,
+        "metric": {
+          "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
+          "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
+        },
+        "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
+        "source_type": "board",
+        "date": {
+          "date": "2025-03-07",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+        "note": {
+          "zh": "孟德尔集零样本。",
+          "en": "Mendelian set, zero-shot."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 1,
+        "model_label": "Enformer",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.303 (se 0.010)",
+        "score_unit": null,
+        "metric": {
+          "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
+          "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
+        },
+        "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
+        "source_type": "board",
+        "date": {
+          "date": "2025-03-07",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+        "note": {
+          "zh": "非站内模型页；复杂性状线性探针第 1，站内只有同名 benchmark 条目。",
+          "en": "No site model page; first on complex traits with linear probing, where the site has only the same-named benchmark entry."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "Borzoi",
+        "model_id": "model-borzoi",
+        "site_model": true,
+        "score": "0.297 (se 0.014)",
+        "score_unit": null,
+        "metric": {
+          "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
+          "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
+        },
+        "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
+        "source_type": "board",
+        "date": {
+          "date": "2025-03-07",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+        "note": {
+          "zh": "复杂性状线性探针；榜上站内模型的最好位次。",
+          "en": "Complex traits, linear probing; the best standing of any site model on the board."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 9,
+        "model_label": "Evo2 40B",
+        "model_id": "model-evo-2",
+        "site_model": true,
+        "score": "0.153 (se 0.007)",
+        "score_unit": null,
+        "metric": {
+          "zh": "按染色体加权平均的 AUPRC（主指标），附标准误",
+          "en": "AUPRC weighted-averaged by chromosome (main metric), with standard error"
+        },
+        "eval_set": "TraitGym Mendelian traits (matched_9) and Complex traits (matched_9), subset 'all', zero-shot and linear-probing tracks",
+        "source_type": "board",
+        "date": {
+          "date": "2025-03-07",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+        "note": {
+          "zh": "复杂性状线性探针。",
+          "en": "Complex traits, linear probing."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": 1,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "榜单快照为 2025-03-07，此后无新模型；名次按子集与设定分片，不可跨片比较；数值用榜单自身的取舍位数。",
+      "en": "The board snapshot is 2025-03-07 with no models added since; ranks are per subset and track and cannot be compared across slices; values keep the board's own rounding."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-alphagenome",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "使用本集变异与匹配对照，但用富集口径而非 AUPRC，与榜单不可比。",
+        "en": "Uses the variant set and matched controls but reports enrichment rather than AUPRC, so it is not board-comparable."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-borzoi",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://doi.org/10.1101/2025.02.11.637758",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由基准作者在本集上评测。",
+        "en": "Evaluated on this set by the benchmark's authors."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-evo-2",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "由基准作者在本集上评测。",
+        "en": "Evaluated on this set by the benchmark's authors."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-gpn-msa",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "TraitGym 基准与 GPN-MSA 来自同一实验室",
+        "en": "The TraitGym benchmark and GPN-MSA come from the same lab"
+      },
+      "resolution": {
+        "zh": "TraitGym 基准与 GPN-MSA 来自同一实验室",
+        "en": "The TraitGym benchmark and GPN-MSA come from the same lab"
+      }
+    }
+  ],
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 4,
+    "by_relation": {
+      "official-participation": 1,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 1,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 2,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
+  },
+  "how_to_use": {
+    "zh": "从 Hugging Face 取数据，按配套脚本打分。在孟德尔与复杂性状两个 matched_9 配置上分别报按染色体加权的 AUPRC 与标准误；与基于比对的方法同表，并报与集成基线的差距；按变异类别拆分，避免被某一类主导；写明是零样本还是线性探针。用了本集的变异不等于进了它的榜。要证明对新性状有效，需独立的功能验证或前瞻变异集。",
+    "en": "Take the data from Hugging Face and score with the provided scripts. Report chromosome-weighted AUPRC with standard errors separately for the Mendelian and complex-trait matched_9 configurations; table alignment-based methods alongside and give the gap to an ensemble baseline; split by variant class so one class cannot dominate; state whether the track is zero-shot or linear probing. Using the variant set is not the same as entering the board, and new-trait claims need independent functional validation or a prospective variant set."
+  },
+  "pairs_with": [
+    "bench-08-enformer",
+    "bench-11-clinvar",
+    "bench-16-nt_gue",
+    "bench-38-bend",
+    "bench-13-cagi"
+  ],
+  "caveats": [
+    {
+      "zh": "复杂性状的正例来自统计 fine-mapping，因果性是概率性的，非实验证实。",
+      "en": "Complex-trait positives come from statistical fine-mapping, so causality is probabilistic rather than experimentally confirmed."
+    },
+    {
+      "zh": "孟德尔集仅 338 个正例，性状分布不均，小差距不应读作排名。",
+      "en": "The Mendelian set has only 338 positives unevenly spread across traits, so small gaps are not a ranking."
+    },
+    {
+      "zh": "非盲测：变异与对照均来自公开数据，可能落在模型训练语料内。",
+      "en": "Not blind: variants and controls come from public data that may sit inside model training corpora."
+    },
+    {
+      "zh": "结论分层：基于比对的方法在孟德尔与复杂疾病性状占优，轨迹模型在复杂非疾病性状更好。",
+      "en": "Results are stratified: alignment-based methods lead on Mendelian and complex disease traits, while track-prediction models do better on complex non-disease traits."
+    },
+    {
+      "zh": "榜单自 2025-03 无新条目；[[m:model-alphagenome|AlphaGenome]] 不在榜上，其用法口径不同。",
+      "en": "The board has had no entries since 2025-03, and [[m:model-alphagenome|AlphaGenome]] is absent from it, using a different protocol."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1101/2025.02.11.637758",
+      "title": {
+        "zh": "TraitGym 预印本（bioRxiv 10.1101/2025.02.11.637758）",
+        "en": "TraitGym preprint (bioRxiv 10.1101/2025.02.11.637758)"
+      },
+      "kind": "preprint",
+      "date": {
+        "date": "2025-02-12",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "bioRxiv v1",
+          "en": "bioRxiv v1"
+        },
+        "event_kind": "paper-v1",
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.1101/2025.02.11.637758",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758v2",
+      "title": {
+        "zh": "TraitGym 预印本 v2",
+        "en": "TraitGym preprint v2"
+      },
+      "kind": "preprint",
+      "date": {
+        "date": "2025-03-04",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "bioRxiv v2",
+          "en": "bioRxiv v2"
+        },
+        "event_kind": "paper-revision",
+        "timestamp_utc": null,
+        "source_url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758v2",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://github.com/songlab-cal/TraitGym",
+      "title": {
+        "zh": "官方仓库 songlab-cal/TraitGym",
+        "en": "Official repository songlab-cal/TraitGym"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/songlab/TraitGym",
+      "title": {
+        "zh": "Hugging Face 数据集",
+        "en": "Hugging Face dataset"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+      "title": {
+        "zh": "Hugging Face 榜单",
+        "en": "Hugging Face leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": {
+        "date": "2025-03-07",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "榜单空间最后修改日",
+          "en": "leaderboard Space last modified"
+        },
+        "event_kind": "leaderboard-entry",
+        "timestamp_utc": null,
+        "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851941/",
+      "title": {
+        "zh": "AlphaGenome 论文（Nature 2026，PMC12851941）",
+        "en": "AlphaGenome paper (Nature 2026, PMC12851941)"
+      },
+      "kind": "journal",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": "2025-07-04",
+      "now": "2025-03-25",
+      "reason": {
+        "zh": "只检出标签 0.1（提交日 2025-03-25），无 release 对象；HF 数据集与榜单的最后修改日分别为 2025-03-25 与 2025-03-07，原日期无出处。",
+        "en": "Only tag 0.1 (commit date 2025-03-25) was found, with no release object; the Hugging Face dataset and leaderboard were last modified 2025-03-25 and 2025-03-07, and the earlier date has no source."
+      },
+      "source_url": "https://github.com/songlab-cal/TraitGym",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update_kind",
+      "was": "new-version",
+      "now": "code-maintenance-only",
+      "reason": {
+        "zh": "此后主分支只有 CI 提交，修订分支未合入，不构成新版本。",
+        "en": "Since then main carries only a CI commit and the revision branches are unmerged, which is not a new version."
+      },
+      "source_url": "https://github.com/songlab-cal/TraitGym/branches",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "status_note",
+      "was": "leaderboard continuously running",
+      "now": "leaderboard still online but no new entries since 2025-03",
+      "reason": {
+        "zh": "榜单空间最后修改为 2025-03-07，“持续运行”在站上读作仍在收新条目。",
+        "en": "The leaderboard Space was last modified 2025-03-07, while “continuously running” reads as still accepting entries."
+      },
+      "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update",
+    "ranking.snapshot_date",
+    "models_reported[0]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/traitgym/"
   }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": "2025-07-04",
-   "now": "2025-03-25",
-   "reason": {
-    "zh": "只检出标签 0.1（提交日 2025-03-25），无 release 对象；HF 数据集与榜单的最后修改日分别为 2025-03-25 与 2025-03-07，原日期无出处。",
-    "en": "Only tag 0.1 (commit date 2025-03-25) was found, with no release object; the Hugging Face dataset and leaderboard were last modified 2025-03-25 and 2025-03-07, and the earlier date has no source."
-   },
-   "source_url": "https://github.com/songlab-cal/TraitGym",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update_kind",
-   "was": "new-version",
-   "now": "code-maintenance-only",
-   "reason": {
-    "zh": "此后主分支只有 CI 提交，修订分支未合入，不构成新版本。",
-    "en": "Since then main carries only a CI commit and the revision branches are unmerged, which is not a new version."
-   },
-   "source_url": "https://github.com/songlab-cal/TraitGym/branches",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "status_note",
-   "was": "leaderboard continuously running",
-   "now": "leaderboard still online but no new entries since 2025-03",
-   "reason": {
-    "zh": "榜单空间最后修改为 2025-03-07，“持续运行”在站上读作仍在收新条目。",
-    "en": "The leaderboard Space was last modified 2025-03-07, while “continuously running” reads as still accepting entries."
-   },
-   "source_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "latest_update",
-  "ranking.snapshot_date",
-  "models_reported[0]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-37-traitgym/",
-  "en": "/bio/benchmark/benchmarks/traitgym/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

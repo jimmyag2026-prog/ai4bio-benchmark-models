@@ -1,395 +1,388 @@
 {
- "id": "model-txgemma",
- "kind": "model",
- "short_slug": "txgemma",
- "names": {
-  "display": {
-   "zh": "TxGemma",
-   "en": "TxGemma"
+  "id": "model-txgemma",
+  "kind": "model",
+  "short_slug": "txgemma",
+  "names": {
+    "display": {
+      "zh": "TxGemma",
+      "en": "TxGemma"
+    },
+    "full": null,
+    "aliases": [
+      "TxGemma",
+      "txgemma-9b-predict"
+    ],
+    "ambiguous_aliases": [
+      "Gemma"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "TxGemma",
-   "txgemma-9b-predict"
+  "family": "Gemma",
+  "family_null_reason": null,
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "text-agents"
   ],
-  "ambiguous_aliases": [
-   "Gemma"
-  ]
- },
- "family": "Gemma",
- "family_null_reason": null,
- "domain": "small-molecule",
- "domains_secondary": [
-  "text-agents"
- ],
- "one_liner": {
-  "zh": "在通用开源基座上用公开治疗数据集指令微调的药物研发 LLM 系列（三档参数、预测与对话两版）",
-  "en": "A family of drug-discovery LLMs (three sizes, predict and chat variants) instruction-tuned from an open general base on a public therapeutics dataset library"
- },
- "org": {
-  "names": [
-   "Google DeepMind",
-   "Google Research"
+  "one_liner": {
+    "zh": "在通用开源基座上用公开治疗数据集指令微调的药物研发 LLM 系列（三档参数、预测与对话两版）",
+    "en": "A family of drug-discovery LLMs (three sizes, predict and chat variants) instruction-tuned from an open general base on a public therapeutics dataset library"
+  },
+  "org": {
+    "names": [
+      "Google DeepMind",
+      "Google Research"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "GB",
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "GB",
-  "US"
- ],
- "model_class": {
-  "zh": "药物研发 LLM（指令微调）",
-  "en": "Drug-discovery LLM (instruction-tuned)"
- },
- "open_status": {
-  "code": "partial",
-  "weights": "open",
-  "weights_license": "Health AI Developer Foundations Terms of Use (Hugging Face licence: other); no non-commercial restriction in the terms text; Prohibited Use Policy applies",
-  "code_license": "Apache-2.0 (example notebooks; the terms state recipe, inference and training code are Apache-2.0)",
-  "license_changed": null,
-  "note": {
-   "zh": "权重需登录并点击同意开发方健康 AI 条款，条款未限非商用；发布版仅用商业许可数据训练，与论文版不同",
-   "en": "Weights need a login and click-through to the developer health-AI terms, which do not bar commercial use; the released version used only commercially licensed training data, unlike the paper version"
-  }
- },
- "first_release": {
-  "date": "2025-03-25",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "开发方官方博客发布开放权重",
-   "en": "Developer blog announcing the open weights"
+  "model_class": {
+    "zh": "药物研发 LLM（指令微调）",
+    "en": "Drug-discovery LLM (instruction-tuned)"
   },
-  "event_kind": "official-announcement",
-  "timestamp_utc": null,
-  "source_url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
-  "verification": "verified",
-  "note": {
-   "zh": "模型托管站仓库创建日 2025-03-21 按本轮口径不作首发；论文 v1 为 2025-04-08",
-   "en": "The model hub repository creation date of 2025-03-21 is not used as first release under this round's rule; the paper v1 is 2025-04-08"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-03-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方博客",
-    "en": "Official blog"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "partial",
+    "weights": "open",
+    "weights_license": "Health AI Developer Foundations Terms of Use (Hugging Face licence: other); no non-commercial restriction in the terms text; Prohibited Use Policy applies",
+    "code_license": "Apache-2.0 (example notebooks; the terms state recipe, inference and training code are Apache-2.0)",
+    "license_changed": null,
+    "note": {
+      "zh": "权重需登录并点击同意开发方健康 AI 条款，条款未限非商用；发布版仅用商业许可数据训练，与论文版不同",
+      "en": "Weights need a login and click-through to the developer health-AI terms, which do not bar commercial use; the released version used only commercially licensed training data, unlike the paper version"
+    }
   },
-  "paper_v1": {
-   "date": "2025-04-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2504.06196",
-   "verification": "verified",
-   "note": null
+  "first_release": {
+    "date": "2025-03-25",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "开发方官方博客发布开放权重",
+      "en": "Developer blog announcing the open weights"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
+    "verification": "verified",
+    "note": {
+      "zh": "模型托管站仓库创建日 2025-03-21 按本轮口径不作首发；论文 v1 为 2025-04-08",
+      "en": "The model hub repository creation date of 2025-03-21 is not used as first release under this round's rule; the paper v1 is 2025-04-08"
+    }
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": {
-   "date": "2025-03-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "三档权重随发布开放（需同意开发方条款）",
-    "en": "All three sizes released with the announcement, subject to the developer's terms"
-   },
-   "event_kind": "weights-release",
-   "timestamp_utc": null,
-   "source_url": "https://developers.google.com/health-ai-developer-foundations/txgemma/model-card",
-   "verification": "verified",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-03-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方博客",
+        "en": "Official blog"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-04-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2504.06196",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": {
+      "date": "2025-03-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "三档权重随发布开放（需同意开发方条款）",
+        "en": "All three sizes released with the announcement, subject to the developer's terms"
+      },
+      "event_kind": "weights-release",
+      "timestamp_utc": null,
+      "source_url": "https://developers.google.com/health-ai-developer-foundations/txgemma/model-card",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2025-03-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方博客发布开放权重",
+        "en": "Official blog announcing open weights"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
+      "verification": "verified",
+      "note": null
+    }
   },
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2025-03-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方博客发布开放权重",
-    "en": "Official blog announcing open weights"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2025-04-10",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "模型托管站三个仓库的最后修改日",
-   "en": "Last modification date of the three model hub repositories"
+  "latest_update": {
+    "date": "2025-04-10",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "模型托管站三个仓库的最后修改日",
+      "en": "Last modification date of the three model hub repositories"
+    },
+    "event_kind": "code-maintenance-only",
+    "timestamp_utc": null,
+    "source_url": "https://huggingface.co/google/txgemma-9b-predict",
+    "verification": "verified",
+    "description": {
+      "zh": "该日期是仓库修改，不是新模型版本；截至 2026-11-16 未检出更晚的 TxGemma 版本",
+      "en": "That date is a repository modification, not a new model version; no later TxGemma version was found as of 2026-11-16"
+    },
+    "note": null
   },
-  "event_kind": "code-maintenance-only",
-  "timestamp_utc": null,
-  "source_url": "https://huggingface.co/google/txgemma-9b-predict",
-  "verification": "verified",
-  "description": {
-   "zh": "该日期是仓库修改，不是新模型版本；截至 2026-11-16 未检出更晚的 TxGemma 版本",
-   "en": "That date is a repository modification, not a new model version; no later TxGemma version was found as of 2026-11-16"
+  "status": "maintained",
+  "status_note": {
+    "zh": "12 个月内无新版本，仅有仓库修改记录",
+    "en": "No new version within 12 months, only repository modifications"
   },
-  "note": null
- },
- "status": "maintained",
- "status_note": {
-  "zh": "12 个月内无新版本，仅有仓库修改记录",
-  "en": "No new version within 12 months, only repository modifications"
- },
- "what_it_does": {
-  "zh": "把一个公开治疗数据集库的任务改写成指令数据，在通用开源基座上微调，使一个模型覆盖分类、回归与生成，面向小分子与蛋白等治疗实体；预测版给结构化输出，对话版给自然语言解释，论文另提出 agent 形态。它是同机构前一代闭源药物 LLM 的开放后继，常被 [[m:model-enchant-v1-v2|Enchant]]、[[m:model-ether0|ether0]] 等论文当对照。",
-  "en": "Rewrites the tasks of a public therapeutics dataset library as instruction data and fine-tunes an open general base so that one model covers classification, regression and generation across small-molecule and protein therapeutic entities; the predict variant gives structured output, the chat variant natural-language explanation, and the paper adds an agent form. It is the open successor to the same organisation's earlier closed drug LLM and is often used as a comparator in papers such as [[m:model-enchant-v1-v2|Enchant]] and [[m:model-ether0|ether0]]."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "一个公开治疗数据集库的 66 个任务、超过 1,500 万条数据点",
-    "en": "66 tasks and over 15 million data points from a public therapeutics dataset library"
-   },
-   "source_url": "https://arxiv.org/abs/2504.06196"
+  "what_it_does": {
+    "zh": "把一个公开治疗数据集库的任务改写成指令数据，在通用开源基座上微调，使一个模型覆盖分类、回归与生成，面向小分子与蛋白等治疗实体；预测版给结构化输出，对话版给自然语言解释，论文另提出 agent 形态。它是同机构前一代闭源药物 LLM 的开放后继，常被 [[m:model-enchant-v1-v2|Enchant]]、[[m:model-ether0|ether0]] 等论文当对照。",
+    "en": "Rewrites the tasks of a public therapeutics dataset library as instruction data and fine-tunes an open general base so that one model covers classification, regression and generation across small-molecule and protein therapeutic entities; the predict variant gives structured output, the chat variant natural-language explanation, and the paper adds an agent form. It is the open successor to the same organisation's earlier closed drug LLM and is often used as a comparator in papers such as [[m:model-enchant-v1-v2|Enchant]] and [[m:model-ether0|ether0]]."
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "公开权重只用商业许可数据集，论文版另用了非商用许可数据集",
-    "en": "The public weights use only commercially licensed datasets; the paper version also used non-commercial ones"
-   },
-   "source_url": "https://developers.google.com/health-ai-developer-foundations/txgemma/model-card"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "一个公开治疗数据集库的 66 个任务、超过 1,500 万条数据点",
+        "en": "66 tasks and over 15 million data points from a public therapeutics dataset library"
+      },
+      "source_url": "https://arxiv.org/abs/2504.06196"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "公开权重只用商业许可数据集，论文版另用了非商用许可数据集",
+        "en": "The public weights use only commercially licensed datasets; the paper version also used non-commercial ones"
+      },
+      "source_url": "https://developers.google.com/health-ai-developer-foundations/txgemma/model-card"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/abs/2504.06196"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/abs/2504.06196"
+    }
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/abs/2504.06196"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/abs/2504.06196"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-04-tdc",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2504.06196",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "论文在该库的 66 个任务上按推荐划分自报结果，并分别与专用模型、通用模型两套对照计数",
-    "en": "The paper reports results on 66 tasks of that library under its recommended splits, counted separately against specialist and against general-purpose comparators"
-   }
-  },
-  {
-   "benchmark_id": "bench-04-tdc",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://iambic.ai/post/enchantv2",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "Iambic Therapeutics 在其激酶任务集上跑了中间档参数版本，作为自家模型的对照；评测集非该库官方划分",
-    "en": "Iambic Therapeutics ran the mid-size variant on its kinase task set as a comparator for its own model; the evaluation set is not that library's official split"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "agent 形态的任务演示",
-    "en": "Agent-form task demonstrations"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "论文把模型接入工具做多步任务演示，属作者自设，不在站内 benchmark 范围",
-    "en": "The paper wires the model to tools for multi-step task demonstrations, author-defined and outside the benchmarks on this site"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：一个开放权重模型即可覆盖该数据集库的大部分任务，在多数任务上达到或超过专用模型。",
-  "en": "Developers report that a single open-weights model covers most tasks of that dataset library, matching or beating specialist models on most of them."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "Iambic Therapeutics 在自有激酶任务集上把它作为对照跑过，属第三方评测但非官方划分。",
-  "en": "Iambic Therapeutics ran it as a comparator on its own kinase task set: a third-party evaluation, though not on an official split."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "开发方为 Alphabet 旗下的 Google DeepMind 与 Google Research。Google DeepMind 2010 年创立于伦敦，2014 年被 Google 收购，2023-04 与 Google Research 的 Brain 团队合并；本模型通过 Google 的 Health AI Developer Foundations 项目发布，属内部研究。",
-   "en": "Developed by Google DeepMind and Google Research, both part of Alphabet. Google DeepMind was founded in London in 2010, acquired by Google in 2014 and merged with the Brain team from Google Research in 2023-04; this model was released through Google's Health AI Developer Foundations programme as internal research."
-  },
-  "funding": null,
-  "products_partnerships": {
-   "zh": "前作为 Google 基于另一基座的闭源药物 LLM Tx-LLM；基座为 Google DeepMind 的开源通用模型 Gemma 2；同体系的结构生物学工作见 [[m:model-alphafold3|AlphaFold 3]]。",
-   "en": "Its predecessor was Tx-LLM, Google's closed drug LLM on a different base; the base here is Gemma 2, Google DeepMind's open general model; related structural-biology work is [[m:model-alphafold3|AlphaFold 3]]."
-  },
-  "related_models": [
-   "model-alphafold3",
-   "model-enchant-v1-v2",
-   "model-ether0"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-04-tdc",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2504.06196",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "论文在该库的 66 个任务上按推荐划分自报结果，并分别与专用模型、通用模型两套对照计数",
+        "en": "The paper reports results on 66 tasks of that library under its recommended splits, counted separately against specialist and against general-purpose comparators"
+      }
+    },
+    {
+      "benchmark_id": "bench-04-tdc",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://iambic.ai/post/enchantv2",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "Iambic Therapeutics 在其激酶任务集上跑了中间档参数版本，作为自家模型的对照；评测集非该库官方划分",
+        "en": "Iambic Therapeutics ran the mid-size variant on its kinase task set as a comparator for its own model; the evaluation set is not that library's official split"
+      }
+    }
   ],
-  "funding_null_reason": {
-   "zh": "Alphabet 内部研发，无单独融资。",
-   "en": "Internal Alphabet research with no separate financing."
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "agent 形态的任务演示",
+        "en": "Agent-form task demonstrations"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "论文把模型接入工具做多步任务演示，属作者自设，不在站内 benchmark 范围",
+        "en": "The paper wires the model to tools for multi-step task demonstrations, author-defined and outside the benchmarks on this site"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：一个开放权重模型即可覆盖该数据集库的大部分任务，在多数任务上达到或超过专用模型。",
+    "en": "Developers report that a single open-weights model covers most tasks of that dataset library, matching or beating specialist models on most of them."
   },
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "它的卖点是一个模型覆盖大量任务，不是在某一任务上登顶。",
-   "en": "Its selling point is covering many tasks in one model, not topping any single task."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "Iambic Therapeutics 在自有激酶任务集上把它作为对照跑过，属第三方评测但非官方划分。",
+    "en": "Iambic Therapeutics ran it as a comparator on its own kinase task set: a third-party evaluation, though not on an official split."
   },
-  {
-   "zh": "论文对「专用模型」与「通用模型」各有一套计数口径，复述时不能混用。",
-   "en": "The paper keeps separate counts against specialist and against general-purpose comparators; the two must not be merged when quoted."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "开发方为 Alphabet 旗下的 Google DeepMind 与 Google Research。Google DeepMind 2010 年创立于伦敦，2014 年被 Google 收购，2023-04 与 Google Research 的 Brain 团队合并；本模型通过 Google 的 Health AI Developer Foundations 项目发布，属内部研究。",
+      "en": "Developed by Google DeepMind and Google Research, both part of Alphabet. Google DeepMind was founded in London in 2010, acquired by Google in 2014 and merged with the Brain team from Google Research in 2023-04; this model was released through Google's Health AI Developer Foundations programme as internal research."
+    },
+    "funding": null,
+    "products_partnerships": {
+      "zh": "前作为 Google 基于另一基座的闭源药物 LLM Tx-LLM；基座为 Google DeepMind 的开源通用模型 Gemma 2；同体系的结构生物学工作见 [[m:model-alphafold3|AlphaFold 3]]。",
+      "en": "Its predecessor was Tx-LLM, Google's closed drug LLM on a different base; the base here is Gemma 2, Google DeepMind's open general model; related structural-biology work is [[m:model-alphafold3|AlphaFold 3]]."
+    },
+    "related_models": [
+      "model-alphafold3",
+      "model-enchant-v1-v2",
+      "model-ether0"
+    ],
+    "funding_null_reason": {
+      "zh": "Alphabet 内部研发，无单独融资。",
+      "en": "Internal Alphabet research with no separate financing."
+    },
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "论文版与公开权重的训练数据不同，用开放权重复现可能达不到论文结果。",
-   "en": "The paper version and the public weights were trained on different data, so reproducing the paper with the open weights may fall short."
+  "reading_notes": [
+    {
+      "zh": "它的卖点是一个模型覆盖大量任务，不是在某一任务上登顶。",
+      "en": "Its selling point is covering many tasks in one model, not topping any single task."
+    },
+    {
+      "zh": "论文对「专用模型」与「通用模型」各有一套计数口径，复述时不能混用。",
+      "en": "The paper keeps separate counts against specialist and against general-purpose comparators; the two must not be merged when quoted."
+    },
+    {
+      "zh": "论文版与公开权重的训练数据不同，用开放权重复现可能达不到论文结果。",
+      "en": "The paper version and the public weights were trained on different data, so reproducing the paper with the open weights may fall short."
+    },
+    {
+      "zh": "训练与评测同出一个数据集库，对真实项目的外推未经验证。",
+      "en": "Training and evaluation come from the same dataset library, so transfer to real projects is unverified."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发日期以官方博客为准，模型托管站的仓库创建日不作首发证据。",
+      "en": "First release follows the official blog; the model hub's repository creation date is not used as evidence."
+    },
+    {
+      "zh": "2025-04-10 是仓库修改日，站上不得写成新版本。",
+      "en": "2025-04-10 is a repository modification date and must not be presented as a new version."
+    },
+    {
+      "zh": "第三方激酶任务集不是该数据集库的官方划分，数值不可与官方口径并列。",
+      "en": "The third-party kinase task set is not that library's official split, so its figures cannot be listed beside official-protocol ones."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2504.06196",
+      "title": {
+        "zh": "论文预印本",
+        "en": "Paper preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://developers.google.com/health-ai-developer-foundations/txgemma/model-card",
+      "title": {
+        "zh": "模型卡",
+        "en": "Model card"
+      },
+      "kind": "official-page",
+      "date": null
+    },
+    {
+      "url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
+      "title": {
+        "zh": "发布博客",
+        "en": "Launch blog"
+      },
+      "kind": "blog",
+      "date": "2025-03-25"
+    },
+    {
+      "url": "https://huggingface.co/google/txgemma-9b-predict",
+      "title": {
+        "zh": "模型托管站仓库",
+        "en": "Model hub repository"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://iambic.ai/post/enchantv2",
+      "title": {
+        "zh": "第三方评测帖",
+        "en": "Third-party evaluation post"
+      },
+      "kind": "blog",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": "无后续更新（N/A）",
+      "now": "2025-04-10 的仓库修改，类型记为仅维护，不是新版本",
+      "source_url": "https://huggingface.co/google/txgemma-9b-predict",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2025-03（出处为记忆，未取证）",
+      "now": "2025-03-25，依据官方发布博客",
+      "source_url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.weights",
+      "was": {
+        "zh": "research-only（条款限研究用途）",
+        "en": "Research-only (terms limit use to research)"
+      },
+      "now": {
+        "zh": "open：HAI-DEF 条款正文未限定仅非商业，门控为 Hugging Face 登录后点击同意（自动通过），另受禁用政策约束",
+        "en": "Open: the HAI-DEF terms text does not limit use to non-commercial; access is a Hugging Face login plus click-through (auto-approved), and a prohibited-use policy applies"
+      },
+      "source_url": "https://developers.google.com/health-ai-developer-foundations/terms",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "open_status.code_license"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/txgemma/"
   },
-  {
-   "zh": "训练与评测同出一个数据集库，对真实项目的外推未经验证。",
-   "en": "Training and evaluation come from the same dataset library, so transfer to real projects is unverified."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发日期以官方博客为准，模型托管站的仓库创建日不作首发证据。",
-   "en": "First release follows the official blog; the model hub's repository creation date is not used as evidence."
+  "names_full_null_reason": {
+    "zh": "名称为产品名，模型卡未给展开全名",
+    "en": "The name is a product name; the model card gives no expanded form"
   },
-  {
-   "zh": "2025-04-10 是仓库修改日，站上不得写成新版本。",
-   "en": "2025-04-10 is a repository modification date and must not be presented as a new version."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-official-protocol": 1,
+      "third-party-evaluation": 1
+    }
   },
-  {
-   "zh": "第三方激酶任务集不是该数据集库的官方划分，数值不可与官方口径并列。",
-   "en": "The third-party kinase task set is not that library's official split, so its figures cannot be listed beside official-protocol ones."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2504.06196",
-   "title": {
-    "zh": "论文预印本",
-    "en": "Paper preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://developers.google.com/health-ai-developer-foundations/txgemma/model-card",
-   "title": {
-    "zh": "模型卡",
-    "en": "Model card"
-   },
-   "kind": "official-page",
-   "date": null
-  },
-  {
-   "url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
-   "title": {
-    "zh": "发布博客",
-    "en": "Launch blog"
-   },
-   "kind": "blog",
-   "date": "2025-03-25"
-  },
-  {
-   "url": "https://huggingface.co/google/txgemma-9b-predict",
-   "title": {
-    "zh": "模型托管站仓库",
-    "en": "Model hub repository"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://iambic.ai/post/enchantv2",
-   "title": {
-    "zh": "第三方评测帖",
-    "en": "Third-party evaluation post"
-   },
-   "kind": "blog",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": "无后续更新（N/A）",
-   "now": "2025-04-10 的仓库修改，类型记为仅维护，不是新版本",
-   "source_url": "https://huggingface.co/google/txgemma-9b-predict",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2025-03（出处为记忆，未取证）",
-   "now": "2025-03-25，依据官方发布博客",
-   "source_url": "https://developers.googleblog.com/introducing-txgemma-open-models-improving-therapeutics-development/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "open_status.weights",
-   "was": {
-    "zh": "research-only（条款限研究用途）",
-    "en": "Research-only (terms limit use to research)"
-   },
-   "now": {
-    "zh": "open：HAI-DEF 条款正文未限定仅非商业，门控为 Hugging Face 登录后点击同意（自动通过），另受禁用政策约束",
-    "en": "Open: the HAI-DEF terms text does not limit use to non-commercial; access is a Hugging Face login plus click-through (auto-approved), and a prohibited-use policy applies"
-   },
-   "source_url": "https://developers.google.com/health-ai-developer-foundations/terms",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "open_status.code_license"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-txgemma/",
-  "en": "/bio/benchmark/models/txgemma/"
- },
- "names_full_null_reason": {
-  "zh": "名称为产品名，模型卡未给展开全名",
-  "en": "The name is a product name; the model card gives no expanded form"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-official-protocol": 1,
-   "third-party-evaluation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

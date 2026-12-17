@@ -1,550 +1,544 @@
 {
- "id": "bench-59-lifescibench",
- "kind": "benchmark",
- "nn": "59",
- "short_slug": "lifescibench",
- "names": {
-  "display": {
-   "zh": "LifeSciBench",
-   "en": "LifeSciBench"
-  },
-  "full": null,
-  "full_null_reason": {
-   "zh": "名称不是缩写，没有需要展开的全称。",
-   "en": "The name is not an abbreviation, so there is no expanded form."
-  },
-  "aliases": [
-   "LifeSciBench",
-   "Life Sci Bench"
-  ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一题集，没有多个版本或成员。",
-  "en": "A single task set with no versions or members."
- },
- "domain": "text-agents",
- "domains_secondary": [],
- "inclusion": "added-2026-11",
- "type": "E",
- "type_note": {
-  "zh": "专家出题的开放任务集，按 rubric 评分",
-  "en": "Expert-written open-ended tasks graded against rubrics"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "真值为专家 rubric，非实验验证",
-   "en": "Truth is expert rubrics, not experiments"
-  }
- },
- "publisher": {
-  "orgs": [
-   "OpenAI",
-   "Tacit Labs"
-  ],
-  "org_type": "big-tech-lab"
- },
- "one_liner": {
-  "zh": "生命科学研究级开放任务：750 题、专家 rubric 评分，出题方与榜首同属 OpenAI",
-  "en": "Research-level life-science tasks: 750 items graded on expert rubrics; publisher and top model are both OpenAI."
- },
- "first_release": {
-  "date": "2026-06-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "OpenAI 发布公告（经媒体报道核实日期）",
-   "en": "OpenAI announcement (date confirmed via press coverage)"
-  },
-  "event_kind": "official-announcement",
-  "timestamp_utc": null,
-  "source_url": "https://gigazine.net/gsc_news/en/20260618-openai-lifescibench",
-  "verification": "partial",
-  "note": {
-   "zh": "官方页面拒绝抓取，日期取自媒体报道",
-   "en": "The official page refused automated access; the date comes from press coverage"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2026-08-22",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.64898/2026.08.13.744657",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2026-06-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "OpenAI 发布公告（经媒体报道核实日期）",
-    "en": "OpenAI announcement (date confirmed via press coverage)"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://gigazine.net/gsc_news/en/20260618-openai-lifescibench",
-   "verification": "partial",
-   "note": {
-    "zh": "官方页面拒绝抓取，日期取自媒体报道",
-    "en": "The official page refused automated access; the date comes from press coverage"
-   }
-  }
- },
- "latest_update": {
-  "date": "2026-08-22",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1",
-   "en": "bioRxiv preprint v1"
-  },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.64898/2026.08.13.744657",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "预印本上 bioRxiv，给出 5 个模型的成绩；之后未见更新或公开榜单。",
-   "en": "The preprint appeared on bioRxiv with scores for five models; no later update or public board was found."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "维护方未公告新版本或新一轮评测的日期。",
-  "en": "The maintainers have not announced a date for a new version or round."
- },
- "status": "low-frequency",
- "status_note": {
-  "zh": "只有发布时一次成绩快照，无公开榜单",
-  "en": "Only one score snapshot at release; no public board"
- },
- "scale": {
-  "summary": {
-   "zh": "750 道专家任务，173 名出题人，19,020 条 rubric 准则；7 类工作流、7 个领域。",
-   "en": "750 expert tasks from 173 authors with 19,020 rubric criteria, across 7 workflows and 7 domains."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "任务数",
-     "en": "Tasks"
+  "id": "bench-59-lifescibench",
+  "kind": "benchmark",
+  "nn": "59",
+  "short_slug": "lifescibench",
+  "names": {
+    "display": {
+      "zh": "LifeSciBench",
+      "en": "LifeSciBench"
     },
-    "value": "750",
-    "unit": null,
-    "version": "preprint v1"
-   },
-   {
-    "label": {
-     "zh": "出题专家人数",
-     "en": "Expert task writers"
+    "full": null,
+    "full_null_reason": {
+      "zh": "名称不是缩写，没有需要展开的全称。",
+      "en": "The name is not an abbreviation, so there is no expanded form."
     },
-    "value": "173",
-    "unit": null,
-    "version": "preprint v1"
-   },
-   {
-    "label": {
-     "zh": "rubric 准则条数",
-     "en": "Rubric criteria"
+    "aliases": [
+      "LifeSciBench",
+      "Life Sci Bench"
+    ],
+    "ambiguous_aliases": []
+  },
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一题集，没有多个版本或成员。",
+    "en": "A single task set with no versions or members."
+  },
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "inclusion": "added-2026-11",
+  "type": "E",
+  "type_note": {
+    "zh": "专家出题的开放任务集，按 rubric 评分",
+    "en": "Expert-written open-ended tasks graded against rubrics"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "真值为专家 rubric，非实验验证",
+      "en": "Truth is expert rubrics, not experiments"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "OpenAI",
+      "Tacit Labs"
+    ],
+    "org_type": "big-tech-lab"
+  },
+  "one_liner": {
+    "zh": "生命科学研究级开放任务：750 题、专家 rubric 评分，出题方与榜首同属 OpenAI",
+    "en": "Research-level life-science tasks: 750 items graded on expert rubrics; publisher and top model are both OpenAI."
+  },
+  "first_release": {
+    "date": "2026-06-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "OpenAI 发布公告（经媒体报道核实日期）",
+      "en": "OpenAI announcement (date confirmed via press coverage)"
     },
-    "value": "19,020",
-    "unit": null,
-    "version": "preprint v1"
-   },
-   {
-    "label": {
-     "zh": "工作流类别",
-     "en": "Workflow categories"
-    },
-    "value": "7",
-    "unit": null,
-    "version": "preprint v1"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "不做实验；任务改编自真实研究工作，由专家写参考 rubric。",
-  "en": "No experiments; tasks adapt real research work with expert-written rubrics."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "单轮作答真实生命科学研究任务（实验设计、数据解读等），可带附件，允许联网。",
-   "en": "Single-turn answers to realistic life-science research tasks such as experiment design and data interpretation, with attachments and web access."
-  },
-  "truth": {
-   "zh": "出题专家写的逐条 rubric，入库需专家一致。",
-   "en": "Expert-written per-task rubrics, admitted only with expert agreement."
-  },
-  "metric_primary": {
-   "zh": "归一化 rubric 分",
-   "en": "Normalized rubric score"
-  },
-  "metric_secondary": [
-   {
-    "zh": "任务通过率（≥70% 为通过）",
-    "en": "Task pass rate (pass at 70% or more)"
-   }
-  ],
-  "version_traps": {
-   "zh": "部分分与通过率可能分歧；引用须写明是哪一个指标，以及是否带附件、是否联网。",
-   "en": "Partial credit and pass rate can diverge; state which metric is quoted and whether attachments and web access were used."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "self-reported",
-  "metric": {
-   "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
-   "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
-  },
-  "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
-  "snapshot_date": {
-   "date": "2026-08-22",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.64898/2026.08.13.744657",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": null,
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "GPT-Rosalind",
-    "model_id": "model-gpt-rosalind",
-    "site_model": true,
-    "score": "0.576 (36.1%)",
-    "score_unit": null,
-    "metric": {
-     "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
-     "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
-    },
-    "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
-    "source_type": "self",
-    "date": {
-     "date": "2026-08-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本 bioRxiv v1 日期",
-      "en": "bioRxiv v1 date of the preprint"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.64898/2026.08.13.744657",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://gigazine.net/gsc_news/en/20260618-openai-lifescibench",
+    "verification": "partial",
     "note": {
-     "zh": "出题方 OpenAI 自家模型；评分器模型未披露",
-     "en": "The publisher's own model; the grader model is not disclosed"
+      "zh": "官方页面拒绝抓取，日期取自媒体报道",
+      "en": "The official page refused automated access; the date comes from press coverage"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2026-08-22",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.64898/2026.08.13.744657",
+      "verification": "verified",
+      "note": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "GPT-5.5",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "0.519 (25.7%)",
-    "score_unit": null,
-    "metric": {
-     "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
-     "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2026-06-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "OpenAI 发布公告（经媒体报道核实日期）",
+        "en": "OpenAI announcement (date confirmed via press coverage)"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://gigazine.net/gsc_news/en/20260618-openai-lifescibench",
+      "verification": "partial",
+      "note": {
+        "zh": "官方页面拒绝抓取，日期取自媒体报道",
+        "en": "The official page refused automated access; the date comes from press coverage"
+      }
+    }
+  },
+  "latest_update": {
+    "date": "2026-08-22",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1",
+      "en": "bioRxiv preprint v1"
     },
-    "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
-    "source_type": "self",
-    "date": {
-     "date": "2026-08-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本 bioRxiv v1 日期",
-      "en": "bioRxiv v1 date of the preprint"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.64898/2026.08.13.744657",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
-    "note": {
-     "zh": "出题方自家通用模型",
-     "en": "The publisher's own general model"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "Gemini 3.1 Pro",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "0.515 (23.6%)",
-    "score_unit": null,
-    "metric": {
-     "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
-     "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
-    },
-    "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
-    "source_type": "third",
-    "date": {
-     "date": "2026-08-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本 bioRxiv v1 日期",
-      "en": "bioRxiv v1 date of the preprint"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.64898/2026.08.13.744657",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
-    "note": {
-     "zh": "由出题方 OpenAI 运行",
-     "en": "Run by the publisher, OpenAI"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 4,
-    "model_label": "GPT-5.4",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "0.479 (20.7%)",
-    "score_unit": null,
-    "metric": {
-     "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
-     "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
-    },
-    "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
-    "source_type": "self",
-    "date": {
-     "date": "2026-08-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本 bioRxiv v1 日期",
-      "en": "bioRxiv v1 date of the preprint"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.64898/2026.08.13.744657",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.64898/2026.08.13.744657",
+    "verification": "verified",
     "note": null,
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 5,
-    "model_label": "Grok 4.3",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.399 (13.0%)",
-    "score_unit": null,
+    "description": {
+      "zh": "预印本上 bioRxiv，给出 5 个模型的成绩；之后未见更新或公开榜单。",
+      "en": "The preprint appeared on bioRxiv with scores for five models; no later update or public board was found."
+    }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "维护方未公告新版本或新一轮评测的日期。",
+    "en": "The maintainers have not announced a date for a new version or round."
+  },
+  "status": "low-frequency",
+  "status_note": {
+    "zh": "只有发布时一次成绩快照，无公开榜单",
+    "en": "Only one score snapshot at release; no public board"
+  },
+  "scale": {
+    "summary": {
+      "zh": "750 道专家任务，173 名出题人，19,020 条 rubric 准则；7 类工作流、7 个领域。",
+      "en": "750 expert tasks from 173 authors with 19,020 rubric criteria, across 7 workflows and 7 domains."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "任务数",
+          "en": "Tasks"
+        },
+        "value": "750",
+        "unit": null,
+        "version": "preprint v1"
+      },
+      {
+        "label": {
+          "zh": "出题专家人数",
+          "en": "Expert task writers"
+        },
+        "value": "173",
+        "unit": null,
+        "version": "preprint v1"
+      },
+      {
+        "label": {
+          "zh": "rubric 准则条数",
+          "en": "Rubric criteria"
+        },
+        "value": "19,020",
+        "unit": null,
+        "version": "preprint v1"
+      },
+      {
+        "label": {
+          "zh": "工作流类别",
+          "en": "Workflow categories"
+        },
+        "value": "7",
+        "unit": null,
+        "version": "preprint v1"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "不做实验；任务改编自真实研究工作，由专家写参考 rubric。",
+    "en": "No experiments; tasks adapt real research work with expert-written rubrics."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "单轮作答真实生命科学研究任务（实验设计、数据解读等），可带附件，允许联网。",
+      "en": "Single-turn answers to realistic life-science research tasks such as experiment design and data interpretation, with attachments and web access."
+    },
+    "truth": {
+      "zh": "出题专家写的逐条 rubric，入库需专家一致。",
+      "en": "Expert-written per-task rubrics, admitted only with expert agreement."
+    },
+    "metric_primary": {
+      "zh": "归一化 rubric 分",
+      "en": "Normalized rubric score"
+    },
+    "metric_secondary": [
+      {
+        "zh": "任务通过率（≥70% 为通过）",
+        "en": "Task pass rate (pass at 70% or more)"
+      }
+    ],
+    "version_traps": {
+      "zh": "部分分与通过率可能分歧；引用须写明是哪一个指标，以及是否带附件、是否联网。",
+      "en": "Partial credit and pass rate can diverge; state which metric is quoted and whether attachments and web access were used."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "self-reported",
     "metric": {
-     "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
-     "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
+      "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
+      "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
     },
     "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
-    "source_type": "third",
-    "date": {
-     "date": "2026-08-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本 bioRxiv v1 日期",
-      "en": "bioRxiv v1 date of the preprint"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.64898/2026.08.13.744657",
-     "verification": "verified",
-     "note": null
+    "snapshot_date": {
+      "date": "2026-08-22",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.64898/2026.08.13.744657",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
-    "note": {
-     "zh": "由出题方 OpenAI 运行；非本站模型",
-     "en": "Run by the publisher, OpenAI; not a site model"
+    "board_url": null,
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "GPT-Rosalind",
+        "model_id": "model-gpt-rosalind",
+        "site_model": true,
+        "score": "0.576 (36.1%)",
+        "score_unit": null,
+        "metric": {
+          "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
+          "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
+        },
+        "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
+        "source_type": "self",
+        "date": {
+          "date": "2026-08-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本 bioRxiv v1 日期",
+            "en": "bioRxiv v1 date of the preprint"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.64898/2026.08.13.744657",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+        "note": {
+          "zh": "出题方 OpenAI 自家模型；评分器模型未披露",
+          "en": "The publisher's own model; the grader model is not disclosed"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "GPT-5.5",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "0.519 (25.7%)",
+        "score_unit": null,
+        "metric": {
+          "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
+          "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
+        },
+        "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
+        "source_type": "self",
+        "date": {
+          "date": "2026-08-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本 bioRxiv v1 日期",
+            "en": "bioRxiv v1 date of the preprint"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.64898/2026.08.13.744657",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+        "note": {
+          "zh": "出题方自家通用模型",
+          "en": "The publisher's own general model"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "Gemini 3.1 Pro",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "0.515 (23.6%)",
+        "score_unit": null,
+        "metric": {
+          "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
+          "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
+        },
+        "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
+        "source_type": "third",
+        "date": {
+          "date": "2026-08-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本 bioRxiv v1 日期",
+            "en": "bioRxiv v1 date of the preprint"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.64898/2026.08.13.744657",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+        "note": {
+          "zh": "由出题方 OpenAI 运行",
+          "en": "Run by the publisher, OpenAI"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 4,
+        "model_label": "GPT-5.4",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "0.479 (20.7%)",
+        "score_unit": null,
+        "metric": {
+          "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
+          "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
+        },
+        "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
+        "source_type": "self",
+        "date": {
+          "date": "2026-08-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本 bioRxiv v1 日期",
+            "en": "bioRxiv v1 date of the preprint"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.64898/2026.08.13.744657",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+        "note": null,
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 5,
+        "model_label": "Grok 4.3",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.399 (13.0%)",
+        "score_unit": null,
+        "metric": {
+          "zh": "问题加权归一化 rubric 分；括号内为任务通过率（rubric 分≥70%）",
+          "en": "Problem-weighted normalized rubric score; task pass rate (rubric score of at least 70%) in brackets"
+        },
+        "eval_set": "LifeSciBench, 750 tasks, single-turn, unrestricted web browsing",
+        "source_type": "third",
+        "date": {
+          "date": "2026-08-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本 bioRxiv v1 日期",
+            "en": "bioRxiv v1 date of the preprint"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.64898/2026.08.13.744657",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+        "note": {
+          "zh": "由出题方 OpenAI 运行；非本站模型",
+          "en": "Run by the publisher, OpenAI; not a site model"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": null,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "全部数字出自出题方 OpenAI 的预印本，榜首也是其自家模型；评分器未披露，无独立复跑。",
+      "en": "All numbers come from the publisher's own preprint and the top model is also OpenAI's; the grader is undisclosed and nobody has re-run it."
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-gpt-rosalind",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "出题方自报，750 题全集；出题方与模型同属 OpenAI",
+        "en": "Publisher self-report on all 750 tasks; benchmark and model are both OpenAI's"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-frontier-llms",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "GPT-5.5、GPT-5.4 为自报；Gemini 3.1 Pro 由出题方运行",
+        "en": "GPT-5.5 and GPT-5.4 are self-reported; Gemini 3.1 Pro was run by the publisher"
+      },
+      "resolution": null
+    }
   ],
-  "headline": 0,
-  "best_site_model": null,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "全部数字出自出题方 OpenAI 的预印本，榜首也是其自家模型；评分器未披露，无独立复跑。",
-   "en": "All numbers come from the publisher's own preprint and the top model is also OpenAI's; the grader is undisclosed and nobody has re-run it."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 2,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 2,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-gpt-rosalind",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "出题方自报，750 题全集；出题方与模型同属 OpenAI",
-    "en": "Publisher self-report on all 750 tasks; benchmark and model are both OpenAI's"
-   },
-   "resolution": null
+  "how_to_use": {
+    "zh": "任务、rubric 与附件未公开，外部目前无法复跑，只能引用预印本中的数字。引用时须写明指标（归一化分或通过率）、单轮作答、允许联网，并注明出题方与被测模型同属一家、评分器未披露。可对照 [[b:bench-18-labbench|LAB-Bench]] 与 [[b:bench-42-biomysterybench|BioMysteryBench]]。",
+    "en": "Tasks, rubrics and attachments are not public, so outsiders cannot re-run it and can only cite the preprint. State the metric (normalized score or pass rate), single-turn answering and web access, and note that the publisher also built the top model and that the grader is undisclosed. Compare with [[b:bench-18-labbench|LAB-Bench]] and [[b:bench-42-biomysterybench|BioMysteryBench]]."
   },
-  {
-   "model_id": "model-frontier-llms",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "GPT-5.5、GPT-5.4 为自报；Gemini 3.1 Pro 由出题方运行",
-    "en": "GPT-5.5 and GPT-5.4 are self-reported; Gemini 3.1 Pro was run by the publisher"
-   },
-   "resolution": null
+  "pairs_with": [
+    "bench-18-labbench",
+    "bench-42-biomysterybench",
+    "bench-29-bixbench"
+  ],
+  "caveats": [
+    {
+      "zh": "出题方 OpenAI 同时是被测方，榜首 GPT-Rosalind 也是其模型；论文自行披露了这层机构关系。",
+      "en": "The publisher, OpenAI, is also a tested party and its GPT-Rosalind tops the table; the paper discloses this relationship itself."
+    },
+    {
+      "zh": "自动评分器用的是哪个模型没有披露，与专家抽检的一致性数字也未在正文给出。",
+      "en": "The model used as the automatic grader is not disclosed, and the expert spot-check agreement figures are not given in the text."
+    },
+    {
+      "zh": "任务、rubric 与附件未公开，外部无法复跑或核查评分。",
+      "en": "Tasks, rubrics and attachments are not public, so outsiders cannot re-run or audit the grading."
+    },
+    {
+      "zh": "允许无限制联网，检索与推理能力混在同一分数里；部分答案可能可直接检索到。",
+      "en": "Unrestricted web browsing is allowed, so retrieval and reasoning are mixed in one score, and some answers may be findable online."
+    },
+    {
+      "zh": "没有人类专家或无附件基线，分数难以换算成真实研究中的可用程度。",
+      "en": "There is no human-expert or no-attachment baseline, so scores are hard to translate into usefulness in real research."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+      "title": {
+        "zh": "预印本 PDF（开发方托管）",
+        "en": "Preprint PDF hosted by the developer"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.64898/2026.08.13.744657",
+      "title": {
+        "zh": "bioRxiv 预印本",
+        "en": "bioRxiv preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://openai.com/index/introducing-life-sci-bench/",
+      "title": {
+        "zh": "开发方发布公告",
+        "en": "Developer announcement"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://gigazine.net/gsc_news/en/20260618-openai-lifescibench",
+      "title": {
+        "zh": "发布当日的媒体报道",
+        "en": "Press coverage on release"
+      },
+      "kind": "press",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.official_announcement"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/lifescibench/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 2,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 2,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "任务、rubric 与附件未公开，外部目前无法复跑，只能引用预印本中的数字。引用时须写明指标（归一化分或通过率）、单轮作答、允许联网，并注明出题方与被测模型同属一家、评分器未披露。可对照 [[b:bench-18-labbench|LAB-Bench]] 与 [[b:bench-42-biomysterybench|BioMysteryBench]]。",
-  "en": "Tasks, rubrics and attachments are not public, so outsiders cannot re-run it and can only cite the preprint. State the metric (normalized score or pass rate), single-turn answering and web access, and note that the publisher also built the top model and that the grader is undisclosed. Compare with [[b:bench-18-labbench|LAB-Bench]] and [[b:bench-42-biomysterybench|BioMysteryBench]]."
- },
- "pairs_with": [
-  "bench-18-labbench",
-  "bench-42-biomysterybench",
-  "bench-29-bixbench"
- ],
- "caveats": [
-  {
-   "zh": "出题方 OpenAI 同时是被测方，榜首 GPT-Rosalind 也是其模型；论文自行披露了这层机构关系。",
-   "en": "The publisher, OpenAI, is also a tested party and its GPT-Rosalind tops the table; the paper discloses this relationship itself."
-  },
-  {
-   "zh": "自动评分器用的是哪个模型没有披露，与专家抽检的一致性数字也未在正文给出。",
-   "en": "The model used as the automatic grader is not disclosed, and the expert spot-check agreement figures are not given in the text."
-  },
-  {
-   "zh": "任务、rubric 与附件未公开，外部无法复跑或核查评分。",
-   "en": "Tasks, rubrics and attachments are not public, so outsiders cannot re-run or audit the grading."
-  },
-  {
-   "zh": "允许无限制联网，检索与推理能力混在同一分数里；部分答案可能可直接检索到。",
-   "en": "Unrestricted web browsing is allowed, so retrieval and reasoning are mixed in one score, and some answers may be findable online."
-  },
-  {
-   "zh": "没有人类专家或无附件基线，分数难以换算成真实研究中的可用程度。",
-   "en": "There is no human-expert or no-attachment baseline, so scores are hard to translate into usefulness in real research."
-  }
- ],
- "sources": [
-  {
-   "url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
-   "title": {
-    "zh": "预印本 PDF（开发方托管）",
-    "en": "Preprint PDF hosted by the developer"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.64898/2026.08.13.744657",
-   "title": {
-    "zh": "bioRxiv 预印本",
-    "en": "bioRxiv preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://openai.com/index/introducing-life-sci-bench/",
-   "title": {
-    "zh": "开发方发布公告",
-    "en": "Developer announcement"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://gigazine.net/gsc_news/en/20260618-openai-lifescibench",
-   "title": {
-    "zh": "发布当日的媒体报道",
-    "en": "Press coverage on release"
-   },
-   "kind": "press",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.official_announcement"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-59-lifescibench/",
-  "en": "/bio/benchmark/benchmarks/lifescibench/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

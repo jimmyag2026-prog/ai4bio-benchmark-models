@@ -1,339 +1,332 @@
 {
- "id": "model-lingshu-cell",
- "kind": "model",
- "short_slug": "lingshu-cell",
- "names": {
-  "display": {
-   "zh": "Lingshu-Cell（灵枢·细胞）",
-   "en": "Lingshu-Cell"
+  "id": "model-lingshu-cell",
+  "kind": "model",
+  "short_slug": "lingshu-cell",
+  "names": {
+    "display": {
+      "zh": "Lingshu-Cell（灵枢·细胞）",
+      "en": "Lingshu-Cell"
+    },
+    "full": null,
+    "aliases": [
+      "Lingshu-Cell",
+      "灵枢·细胞"
+    ],
+    "ambiguous_aliases": [
+      "Lingshu"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "Lingshu-Cell",
-   "灵枢·细胞"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一模型，无后续版本",
+    "en": "A single model with no later version"
+  },
+  "domain": "single-cell",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "阿里巴巴达摩院的生成式细胞世界模型，用掩码离散扩散建模转录组分布",
+    "en": "Alibaba DAMO Academy generative cell world model using masked discrete diffusion over transcriptomes"
+  },
+  "org": {
+    "names": [
+      "Alibaba DAMO Academy"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "CN"
   ],
-  "ambiguous_aliases": [
-   "Lingshu"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一模型，无后续版本",
-  "en": "A single model with no later version"
- },
- "domain": "single-cell",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "阿里巴巴达摩院的生成式细胞世界模型，用掩码离散扩散建模转录组分布",
-  "en": "Alibaba DAMO Academy generative cell world model using masked discrete diffusion over transcriptomes"
- },
- "org": {
-  "names": [
-   "Alibaba DAMO Academy"
+  "model_class": {
+    "zh": "单细胞生成模型 / 虚拟细胞",
+    "en": "Single-cell generative / virtual cell"
+  },
+  "open_status": {
+    "code": "closed",
+    "weights": "closed",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "项目主页与论文均未给出代码仓库和权重；参数量未报告",
+      "en": "Neither the project page nor the paper gives a code repository or weights; parameter count not reported"
+    }
+  },
+  "first_release": {
+    "date": "2026-03-26",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1",
+      "en": "arXiv preprint v1"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://export.arxiv.org/api/query?id_list=2603.25240",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2026-03-26",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1",
+        "en": "arXiv preprint v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://export.arxiv.org/api/query?id_list=2603.25240",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2026-03-26",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1",
+        "en": "arXiv preprint v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://export.arxiv.org/api/query?id_list=2603.25240",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-03-26",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "只有 arXiv v1",
+      "en": "Only arXiv v1 exists"
+    },
+    "event_kind": "none-since-release",
+    "timestamp_utc": null,
+    "source_url": "https://export.arxiv.org/api/query?id_list=2603.25240",
+    "verification": "verified",
+    "description": {
+      "zh": "未检出发布后更新（截至 2026-11-16）；无新版本、代码或权重",
+      "en": "No later sourced event found (as of 2026-11-16); no new version, code or weights"
+    },
+    "note": null
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "2026-03 首发，12 个月内",
+    "en": "First released 2026-03, within 12 months"
+  },
+  "what_it_does": {
+    "zh": "把表达量离散为 token，用掩码离散扩散学习约 1.8 万个基因的细胞状态分布，可无条件生成，也可按细胞类型、供体与扰动条件生成；为降低注意力成本先把基因 token 分组压缩。与 [[m:model-state|STATE]] 直接回归扰动前后状态不同，它的目标是分布而非均值响应；也不像 [[m:model-cellfm|CellFM]] 那样以细胞嵌入为主要输出。",
+    "en": "Discretises expression into tokens and learns the distribution of cell states over about 18k genes by masked discrete diffusion, generating unconditionally or conditioned on cell type, donor and perturbation; gene tokens are grouped and compressed to cut attention cost. Unlike [[m:model-state|STATE]], which regresses pre- to post-perturbation states, it targets distributions rather than mean responses, and unlike [[m:model-cellfm|CellFM]] its main output is not a cell embedding."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PARSE 10M PBMC、CZ CELLxGENE、scBaseCount、VCC H1 训练数据及公开扰动数据集",
+        "en": "PARSE 10M PBMC, CZ CELLxGENE, scBaseCount, VCC H1 training data and public perturbation datasets"
+      },
+      "source_url": "https://arxiv.org/pdf/2603.25240"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "论文未披露，未发现使用",
+        "en": "Not disclosed in the paper; no use found"
+      },
+      "source_url": "https://arxiv.org/pdf/2603.25240"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "扰动数据由 Arc 与 Parse 等第三方产出",
+        "en": "Perturbation data were produced by third parties such as Arc and Parse"
+      },
+      "source_url": "https://arxiv.org/pdf/2603.25240"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-24-vcc",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/pdf/2603.25240",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "作者在 VCC H1 公开榜单数据上赛后补评，论文附录自述为事后评估并与参赛条目分开，不是比赛提交，不能记为榜单第一",
+        "en": "The authors evaluated post hoc on the public VCC H1 leaderboard data; the appendix labels it post-hoc and separates it from entries. Not a competition submission and not a board first place"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "单细胞生成模型 / 虚拟细胞",
-  "en": "Single-cell generative / virtual cell"
- },
- "open_status": {
-  "code": "closed",
-  "weights": "closed",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "项目主页与论文均未给出代码仓库和权重；参数量未报告",
-   "en": "Neither the project page nor the paper gives a code repository or weights; parameter count not reported"
-  }
- },
- "first_release": {
-  "date": "2026-03-26",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1",
-   "en": "arXiv preprint v1"
-  },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://export.arxiv.org/api/query?id_list=2603.25240",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2026-03-26",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1",
-    "en": "arXiv preprint v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://export.arxiv.org/api/query?id_list=2603.25240",
-   "verification": "verified",
-   "note": null
-  },
-  "paper_v1": {
-   "date": "2026-03-26",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1",
-    "en": "arXiv preprint v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://export.arxiv.org/api/query?id_list=2603.25240",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-03-26",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "只有 arXiv v1",
-   "en": "Only arXiv v1 exists"
-  },
-  "event_kind": "none-since-release",
-  "timestamp_utc": null,
-  "source_url": "https://export.arxiv.org/api/query?id_list=2603.25240",
-  "verification": "verified",
-  "description": {
-   "zh": "未检出发布后更新（截至 2026-11-16）；无新版本、代码或权重",
-   "en": "No later sourced event found (as of 2026-11-16); no new version, code or weights"
-  },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-03 首发，12 个月内",
-  "en": "First released 2026-03, within 12 months"
- },
- "what_it_does": {
-  "zh": "把表达量离散为 token，用掩码离散扩散学习约 1.8 万个基因的细胞状态分布，可无条件生成，也可按细胞类型、供体与扰动条件生成；为降低注意力成本先把基因 token 分组压缩。与 [[m:model-state|STATE]] 直接回归扰动前后状态不同，它的目标是分布而非均值响应；也不像 [[m:model-cellfm|CellFM]] 那样以细胞嵌入为主要输出。",
-  "en": "Discretises expression into tokens and learns the distribution of cell states over about 18k genes by masked discrete diffusion, generating unconditionally or conditioned on cell type, donor and perturbation; gene tokens are grouped and compressed to cut attention cost. Unlike [[m:model-state|STATE]], which regresses pre- to post-perturbation states, it targets distributions rather than mean responses, and unlike [[m:model-cellfm|CellFM]] its main output is not a cell embedding."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PARSE 10M PBMC、CZ CELLxGENE、scBaseCount、VCC H1 训练数据及公开扰动数据集",
-    "en": "PARSE 10M PBMC, CZ CELLxGENE, scBaseCount, VCC H1 training data and public perturbation datasets"
-   },
-   "source_url": "https://arxiv.org/pdf/2603.25240"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "论文未披露，未发现使用",
-    "en": "Not disclosed in the paper; no use found"
-   },
-   "source_url": "https://arxiv.org/pdf/2603.25240"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "扰动数据由 Arc 与 Parse 等第三方产出",
-    "en": "Perturbation data were produced by third parties such as Arc and Parse"
-   },
-   "source_url": "https://arxiv.org/pdf/2603.25240"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-24-vcc",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/pdf/2603.25240",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "作者在 VCC H1 公开榜单数据上赛后补评，论文附录自述为事后评估并与参赛条目分开，不是比赛提交，不能记为榜单第一",
-    "en": "The authors evaluated post hoc on the public VCC H1 leaderboard data; the appendix labels it post-hoc and separates it from entries. Not a competition submission and not a board first place"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "细胞因子扰动预测（PARSE PBMC）",
-    "en": "Cytokine perturbation prediction (PARSE PBMC)"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "12 名供体 × 90 种细胞因子条件，与 PertMean、STATE、scGPT、scVI 对比；只给柱图，无逐项数值表",
-    "en": "12 donors × 90 cytokine conditions against PertMean, STATE, scGPT and scVI; bar charts only, no per-metric table"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "转录组分布复现",
-    "en": "Transcriptome distribution reproduction"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "在九个组织、多个物种的数据上复现分布、marker 基因与亚型比例，作者自报",
-    "en": "Reproduces distributions, marker genes and subtype proportions across nine tissues and several species; author-reported"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：生成式建模细胞状态分布，在 VCC H1 遗传扰动榜单的事后比较中取得最佳平均名次，并在细胞因子扰动预测上平均最好。",
-  "en": "Developers report: generative modelling of cell-state distributions, the best mean rank in a post-hoc comparison on the VCC H1 genetic-perturbation board, and the best average on cytokine perturbation prediction."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "代码与权重未公开，未检出第三方复现",
-  "en": "Code and weights are not public; no third-party reproduction found"
- },
- "background": {
-  "org_profile": {
-   "zh": "达摩院是阿里巴巴集团的研究机构，2017-10-11 宣布成立；阿里巴巴当时称三年研发投入逾 150 亿美元（中文媒体口径约 1000 亿元人民币），首批 7 个实验室设在中、美、俄、以色列与新加坡。属大厂实验室，不独立融资。",
-   "en": "DAMO Academy is Alibaba Group's research arm, announced on 2017-10-11; Alibaba then said it would invest over USD 15 billion in R&D over three years (about RMB 100 billion in Chinese media) and named seven initial labs in China, the US, Russia, Israel and Singapore. It is a big-tech lab without separate financing."
-  },
-  "funding": {
-   "zh": "资金来自阿里巴巴集团内部研发预算；该团队的单独预算未公开。",
-   "en": "Funded from Alibaba's internal R&D budget; the team's own budget is not public."
-  },
-  "products_partnerships": {
-   "zh": "达摩院近期另有材料发现智能体等科学类项目；该团队未披露药企合作，数据侧依赖 Arc Institute 的 VCC 数据。",
-   "en": "DAMO has other recent science projects such as a materials-discovery agent; the team discloses no pharma partnerships and relies on Arc Institute's VCC data."
-  },
-  "related_models": [
-   "model-state",
-   "model-cellfm",
-   "model-stack",
-   "model-tahoe-x1",
-   "model-xtrimoscperturb-scfoundation"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "细胞因子扰动预测（PARSE PBMC）",
+        "en": "Cytokine perturbation prediction (PARSE PBMC)"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "12 名供体 × 90 种细胞因子条件，与 PertMean、STATE、scGPT、scVI 对比；只给柱图，无逐项数值表",
+        "en": "12 donors × 90 cytokine conditions against PertMean, STATE, scGPT and scVI; bar charts only, no per-metric table"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "转录组分布复现",
+        "en": "Transcriptome distribution reproduction"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "在九个组织、多个物种的数据上复现分布、marker 基因与亚型比例，作者自报",
+        "en": "Reproduces distributions, marker genes and subtype proportions across nine tissues and several species; author-reported"
+      },
+      "source_type": "self"
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "最佳平均名次主要由少数指标拉动，另有指标接近末尾，选指标会改变结论。",
-   "en": "The best mean rank is driven by a few metrics while another sits near the bottom, so metric choice changes the conclusion."
+  "claimed_advantage": {
+    "zh": "开发方称：生成式建模细胞状态分布，在 VCC H1 遗传扰动榜单的事后比较中取得最佳平均名次，并在细胞因子扰动预测上平均最好。",
+    "en": "Developers report: generative modelling of cell-state distributions, the best mean rank in a post-hoc comparison on the VCC H1 genetic-perturbation board, and the best average on cytokine perturbation prediction."
   },
-  {
-   "zh": "评测是赛后在公开数据上做的，没有走比赛盲测流程。",
-   "en": "Evaluation was post hoc on public data and did not go through the blind challenge process."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "代码与权重未公开，未检出第三方复现",
+    "en": "Code and weights are not public; no third-party reproduction found"
   },
-  {
-   "zh": "VCC 阶段的独立评测普遍显示简单基线难以超越，本模型的优势需要第三方复现。",
-   "en": "Independent VCC-era evaluations generally find simple baselines hard to beat, so its edge needs third-party reproduction."
+  "background": {
+    "org_profile": {
+      "zh": "达摩院是阿里巴巴集团的研究机构，2017-10-11 宣布成立；阿里巴巴当时称三年研发投入逾 150 亿美元（中文媒体口径约 1000 亿元人民币），首批 7 个实验室设在中、美、俄、以色列与新加坡。属大厂实验室，不独立融资。",
+      "en": "DAMO Academy is Alibaba Group's research arm, announced on 2017-10-11; Alibaba then said it would invest over USD 15 billion in R&D over three years (about RMB 100 billion in Chinese media) and named seven initial labs in China, the US, Russia, Israel and Singapore. It is a big-tech lab without separate financing."
+    },
+    "funding": {
+      "zh": "资金来自阿里巴巴集团内部研发预算；该团队的单独预算未公开。",
+      "en": "Funded from Alibaba's internal R&D budget; the team's own budget is not public."
+    },
+    "products_partnerships": {
+      "zh": "达摩院近期另有材料发现智能体等科学类项目；该团队未披露药企合作，数据侧依赖 Arc Institute 的 VCC 数据。",
+      "en": "DAMO has other recent science projects such as a materials-discovery agent; the team discloses no pharma partnerships and relies on Arc Institute's VCC data."
+    },
+    "related_models": [
+      "model-state",
+      "model-cellfm",
+      "model-stack",
+      "model-tahoe-x1",
+      "model-xtrimoscperturb-scfoundation"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "代码与权重未公开，无法在其他 benchmark 上交叉检验。",
-   "en": "Without code or weights it cannot be cross-checked on other benchmarks."
-  }
- ],
- "caveats": [
-  {
-   "zh": "与 VCC 的关系是事后数据复用，不计为参赛。",
-   "en": "The VCC relation is post-hoc data reuse, not counted as participation."
+  "reading_notes": [
+    {
+      "zh": "最佳平均名次主要由少数指标拉动，另有指标接近末尾，选指标会改变结论。",
+      "en": "The best mean rank is driven by a few metrics while another sits near the bottom, so metric choice changes the conclusion."
+    },
+    {
+      "zh": "评测是赛后在公开数据上做的，没有走比赛盲测流程。",
+      "en": "Evaluation was post hoc on public data and did not go through the blind challenge process."
+    },
+    {
+      "zh": "VCC 阶段的独立评测普遍显示简单基线难以超越，本模型的优势需要第三方复现。",
+      "en": "Independent VCC-era evaluations generally find simple baselines hard to beat, so its edge needs third-party reproduction."
+    },
+    {
+      "zh": "代码与权重未公开，无法在其他 benchmark 上交叉检验。",
+      "en": "Without code or weights it cannot be cross-checked on other benchmarks."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "与 VCC 的关系是事后数据复用，不计为参赛。",
+      "en": "The VCC relation is post-hoc data reuse, not counted as participation."
+    },
+    {
+      "zh": "参数量与许可均未公开。",
+      "en": "Parameter count and licence are not published."
+    },
+    {
+      "zh": "全部结果为作者自报。",
+      "en": "All results are author-reported."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2603.25240",
+      "title": {
+        "zh": "arXiv 预印本",
+        "en": "arXiv preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://alibaba-damo-academy.github.io/lingshu-cell-homepage",
+      "title": {
+        "zh": "项目主页",
+        "en": "Project page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://virtualcellchallenge.org/leaderboard",
+      "title": {
+        "zh": "VCC 榜单",
+        "en": "VCC leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://export.arxiv.org/api/query?id_list=2603.25240",
+      "title": {
+        "zh": "arXiv 版本记录",
+        "en": "arXiv version record"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://www.cnbc.com/2017/10/11/alibaba-says-will-pour-15-billion-into-global-research-program.html",
+      "title": {
+        "zh": "达摩院成立报道",
+        "en": "DAMO Academy launch coverage"
+      },
+      "kind": "press",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/lingshu-cell/"
   },
-  {
-   "zh": "参数量与许可均未公开。",
-   "en": "Parameter count and licence are not published."
+  "names_full_null_reason": {
+    "zh": "论文未给展开全名",
+    "en": "The paper gives no expanded name"
   },
-  {
-   "zh": "全部结果为作者自报。",
-   "en": "All results are author-reported."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2603.25240",
-   "title": {
-    "zh": "arXiv 预印本",
-    "en": "arXiv preprint"
-   },
-   "kind": "preprint",
-   "date": null
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {
+      "retrospective-dataset-use": 1
+    }
   },
-  {
-   "url": "https://alibaba-damo-academy.github.io/lingshu-cell-homepage",
-   "title": {
-    "zh": "项目主页",
-    "en": "Project page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://virtualcellchallenge.org/leaderboard",
-   "title": {
-    "zh": "VCC 榜单",
-    "en": "VCC leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://export.arxiv.org/api/query?id_list=2603.25240",
-   "title": {
-    "zh": "arXiv 版本记录",
-    "en": "arXiv version record"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://www.cnbc.com/2017/10/11/alibaba-says-will-pour-15-billion-into-global-research-program.html",
-   "title": {
-    "zh": "达摩院成立报道",
-    "en": "DAMO Academy launch coverage"
-   },
-   "kind": "press",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-lingshu-cell/",
-  "en": "/bio/benchmark/models/lingshu-cell/"
- },
- "names_full_null_reason": {
-  "zh": "论文未给展开全名",
-  "en": "The paper gives no expanded name"
- },
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {
-   "retrospective-dataset-use": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

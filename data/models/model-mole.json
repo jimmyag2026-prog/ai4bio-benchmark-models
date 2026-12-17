@@ -1,408 +1,399 @@
 {
- "id": "model-mole",
- "kind": "model",
- "short_slug": "mole",
- "names": {
-  "display": {
-   "zh": "MolE",
-   "en": "MolE"
+  "id": "model-mole",
+  "kind": "model",
+  "short_slug": "mole",
+  "names": {
+    "display": {
+      "zh": "MolE",
+      "en": "MolE"
+    },
+    "full": null,
+    "aliases": [
+      "MolE"
+    ],
+    "ambiguous_aliases": [
+      "MolE model",
+      "Mole"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "MolE"
+  "family": null,
+  "family_null_reason": {
+    "zh": "同门后继 [[m:model-minimol|MiniMol]] 有独立记录，不并为家族",
+    "en": "The sibling successor [[m:model-minimol|MiniMol]] has its own record; no family entry"
+  },
+  "domain": "small-molecule",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "分子图基础模型，把解耦注意力改造到分子图上做性质预测",
+    "en": "Molecular-graph foundation model adapting disentangled attention to graphs for property prediction"
+  },
+  "org": {
+    "names": [
+      "Recursion Pharmaceuticals"
+    ]
+  },
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": [
-   "MolE model",
-   "Mole"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "同门后继 [[m:model-minimol|MiniMol]] 有独立记录，不并为家族",
-  "en": "The sibling successor [[m:model-minimol|MiniMol]] has its own record; no family entry"
- },
- "domain": "small-molecule",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "分子图基础模型，把解耦注意力改造到分子图上做性质预测",
-  "en": "Molecular-graph foundation model adapting disentangled attention to graphs for property prediction"
- },
- "org": {
-  "names": [
-   "Recursion Pharmaceuticals"
+  "model_class": {
+    "zh": "性质预测（分子图基础模型）",
+    "en": "Property prediction (molecular-graph foundation model)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "closed",
+    "weights_license": null,
+    "code_license": "CC-BY-NC",
+    "license_changed": null,
+    "note": {
+      "zh": "代码非商用开放，完整预训练权重未放出；第三方容器提供较小的预训练检查点",
+      "en": "Code is open for non-commercial use and the full pretrained weights are not released; a third-party container offers a smaller pretrained checkpoint"
+    }
+  },
+  "first_release": {
+    "date": "2022-11-03",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 2211.02657 v1 提交",
+      "en": "arXiv 2211.02657 v1 submitted"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2211.02657",
+    "verification": "verified",
+    "note": {
+      "zh": "站上以期刊发表（2024-11）为发布；首发按预印本 v1",
+      "en": "The site treated the 2024-11 journal publication as the release; first release follows the preprint v1"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2022-11-03",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2211.02657",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2022-11-03",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2211.02657",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2024-11-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "期刊发表（DOI 10.1038/s41467-024-53751-y）",
+        "en": "Journal publication (DOI 10.1038/s41467-024-53751-y)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41467-024-53751-y",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2024-10-04",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "公开代码仓库首次提交",
+        "en": "First commit in the public code repository"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/recursionpharma/mole_public",
+      "verification": "partial",
+      "note": {
+        "zh": "最后提交约 2025-06（据仓库徽章）",
+        "en": "Last commit around 2025-06 per repository badges"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2024-11-12",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "期刊发表",
+      "en": "Journal publication"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1038/s41467-024-53751-y",
+    "verification": "verified",
+    "description": {
+      "zh": "期刊发表；公开代码仓库首次提交 2024-10-04，最后提交约 2025-06。这是最近一次有出处的实质事件",
+      "en": "Journal publication; the public code repository's first commit was 2024-10-04 and the last around 2025-06. This is the latest sourced substantive event"
+    },
+    "note": null
+  },
+  "status": "maintained",
+  "status_note": {
+    "zh": "期刊发表后仅见仓库维护提交，后继模型已出",
+    "en": "Only maintenance commits since publication, and a successor model exists"
+  },
+  "what_it_does": {
+    "zh": "直接处理分子图：原子标识作输入 token，图上拓扑距离作相对位置信息；预训练分自监督（遮盖原子并预测邻域环境）与图级监督两步，下游做分子性质与活性预测。同门后继 [[m:model-minimol|MiniMol]] 用约十分之一参数自报在多数同类任务上更好，本模型因此成为该赛道的参照点，与 [[m:model-admet-ai|ADMET-AI]]、[[m:model-kermt|KERMT]] 同处 ADMET 竞争位。",
+    "en": "Works directly on molecular graphs with atom identities as tokens and graph topological distance as relative position, pretraining first self-supervised (masking atoms and predicting their neighbourhood) and then with graph-level supervision, for downstream property and activity prediction. The sibling successor [[m:model-minimol|MiniMol]] self-reports better results on most comparable tasks with roughly a tenth of the parameters, which makes this model a reference point alongside [[m:model-admet-ai|ADMET-AI]] and [[m:model-kermt|KERMT]] in ADMET work."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "自监督阶段用一个公开化合物库的约 8.42 亿分子图（另对更小子集做对照），监督预训练阶段约 45.6 万分子，活性标签取自一个公开生物活性库",
+        "en": "Self-supervised on about 842 million molecular graphs from a public compound library (with smaller subsets as controls), then supervised pretraining on about 456,000 molecules with labels from a public bioactivity database"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "论文无湿实验验证",
+        "en": "The paper reports no wet-lab validation"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-04-tdc",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://doi.org/10.1038/s41467-024-53751-y",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "关系按配对文件记为官方榜单，但本轮全量扫 22 个官方分任务榜未检出该模型任何一行：期刊版是与 2023-09 榜单快照的对比，不能当作当前榜单位次，此条按未核实显示",
+        "en": "The pairing file records an official board relation, but this round's full sweep of the 22 official sub-task leaderboards found no row for the model: the journal version compares against a 2023-09 board snapshot and must not be read as a current board position, so this row is shown as unverified"
+      }
+    }
   ],
-  "global_entity_ids": [
-   "recursion-pharmaceuticals"
-  ]
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "性质预测（分子图基础模型）",
-  "en": "Property prediction (molecular-graph foundation model)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "closed",
-  "weights_license": null,
-  "code_license": "CC-BY-NC",
-  "license_changed": null,
-  "note": {
-   "zh": "代码非商用开放，完整预训练权重未放出；第三方容器提供较小的预训练检查点",
-   "en": "Code is open for non-commercial use and the full pretrained weights are not released; a third-party container offers a smaller pretrained checkpoint"
-  }
- },
- "first_release": {
-  "date": "2022-11-03",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 2211.02657 v1 提交",
-   "en": "arXiv 2211.02657 v1 submitted"
-  },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2211.02657",
-  "verification": "verified",
-  "note": {
-   "zh": "站上以期刊发表（2024-11）为发布；首发按预印本 v1",
-   "en": "The site treated the 2024-11 journal publication as the release; first release follows the preprint v1"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2022-11-03",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2211.02657",
-   "verification": "verified",
-   "note": null
-  },
-  "paper_v1": {
-   "date": "2022-11-03",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2211.02657",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2024-11-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "期刊发表（DOI 10.1038/s41467-024-53751-y）",
-    "en": "Journal publication (DOI 10.1038/s41467-024-53751-y)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41467-024-53751-y",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": {
-   "date": "2024-10-04",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "公开代码仓库首次提交",
-    "en": "First commit in the public code repository"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/recursionpharma/mole_public",
-   "verification": "partial",
-   "note": {
-    "zh": "最后提交约 2025-06（据仓库徽章）",
-    "en": "Last commit around 2025-06 per repository badges"
-   }
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2024-11-12",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "期刊发表",
-   "en": "Journal publication"
-  },
-  "event_kind": "journal-publication",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1038/s41467-024-53751-y",
-  "verification": "verified",
-  "description": {
-   "zh": "期刊发表；公开代码仓库首次提交 2024-10-04，最后提交约 2025-06。这是最近一次有出处的实质事件",
-   "en": "Journal publication; the public code repository's first commit was 2024-10-04 and the last around 2025-06. This is the latest sourced substantive event"
-  },
-  "note": null
- },
- "status": "maintained",
- "status_note": {
-  "zh": "期刊发表后仅见仓库维护提交，后继模型已出",
-  "en": "Only maintenance commits since publication, and a successor model exists"
- },
- "what_it_does": {
-  "zh": "直接处理分子图：原子标识作输入 token，图上拓扑距离作相对位置信息；预训练分自监督（遮盖原子并预测邻域环境）与图级监督两步，下游做分子性质与活性预测。同门后继 [[m:model-minimol|MiniMol]] 用约十分之一参数自报在多数同类任务上更好，本模型因此成为该赛道的参照点，与 [[m:model-admet-ai|ADMET-AI]]、[[m:model-kermt|KERMT]] 同处 ADMET 竞争位。",
-  "en": "Works directly on molecular graphs with atom identities as tokens and graph topological distance as relative position, pretraining first self-supervised (masking atoms and predicting their neighbourhood) and then with graph-level supervision, for downstream property and activity prediction. The sibling successor [[m:model-minimol|MiniMol]] self-reports better results on most comparable tasks with roughly a tenth of the parameters, which makes this model a reference point alongside [[m:model-admet-ai|ADMET-AI]] and [[m:model-kermt|KERMT]] in ADMET work."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "自监督阶段用一个公开化合物库的约 8.42 亿分子图（另对更小子集做对照），监督预训练阶段约 45.6 万分子，活性标签取自一个公开生物活性库",
-    "en": "Self-supervised on about 842 million molecular graphs from a public compound library (with smaller subsets as controls), then supervised pretraining on about 456,000 molecules with labels from a public bioactivity database"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "论文无湿实验验证",
-    "en": "The paper reports no wet-lab validation"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-04-tdc",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://doi.org/10.1038/s41467-024-53751-y",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "关系按配对文件记为官方榜单，但本轮全量扫 22 个官方分任务榜未检出该模型任何一行：期刊版是与 2023-09 榜单快照的对比，不能当作当前榜单位次，此条按未核实显示",
-    "en": "The pairing file records an official board relation, but this round's full sweep of the 22 official sub-task leaderboards found no row for the model: the journal version compares against a 2023-09 board snapshot and must not be read as a current board position, so this row is shown as unverified"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "预训练规模消融",
-    "en": "Pretraining scale ablation"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "对更小的分子图子集做对照，评估自监督规模对下游的影响，均为作者自报",
-    "en": "Controls on smaller molecular-graph subsets assessing how self-supervised scale affects downstream tasks; author-reported"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "与传统基线的对比",
-    "en": "Comparison against classical baselines"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "部分任务上指纹加梯度提升等传统方法仍具竞争力，这一点由作者与后续工作共同指出",
-    "en": "On some tasks fingerprint plus gradient-boosting baselines remain competitive, a point made both by the authors and by later work"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：把解耦注意力迁移到分子图并配合两阶段预训练，在当时的公开 ADMET 任务组上多数任务优于已发表最佳结果（对比的是 2023-09 榜单快照）。",
-  "en": "Developers report: moving disentangled attention to molecular graphs with two-stage pretraining beat the then-published best results on most tasks of a public ADMET task group (the comparison is a 2023-09 board snapshot)."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出独立第三方评测；后继模型的对比由同一机构发布，不算独立",
-  "en": "No independent third-party evaluation was found; the successor's comparison comes from the same organisation and is not independent"
- },
- "background": {
-  "org_profile": {
-   "zh": "开发方 Recursion Pharmaceuticals 于 2013 年在盐湖城成立，2021-04 在纳斯达克上市（RXRX），源自高内涵细胞显微图像的机器学习研究；2024-11-20 完成对英国 Exscientia 的全股票收购，FY2025 年报称员工近 600 人。2026-01-01 起更换首席执行官，2026-10-31 起由新董事长主持董事会。",
-   "en": "The developer, Recursion Pharmaceuticals, was founded in Salt Lake City in 2013 and listed on Nasdaq (RXRX) in 2021-04, growing out of machine learning on high-content cell microscopy. It completed an all-stock acquisition of the UK's Exscientia on 2024-11-20; its FY2025 annual report cites close to 600 employees. A new chief executive took office on 2026-01-01 and a new board chair on 2026-10-31."
-  },
-  "funding": {
-   "zh": "上市公司：2021-04 IPO 毛募资约 5.018 亿美元；2023-07-12 NVIDIA 以定向增发（PIPE）投资 5,000 万美元并开展基础模型合作；2024-06 与 2026-10 各有约 2 亿美元公开增发。",
-   "en": "A listed company: its 2021-04 IPO raised about $501.8M gross; on 2023-07-12 NVIDIA invested $50M through a private placement (PIPE) alongside a foundation-model collaboration; public follow-on offerings of about $200M each followed in 2024-06 and 2026-10."
-  },
-  "products_partnerships": {
-   "zh": "与 Roche/Genentech（2021-12 起）和 Sanofi（2022-01 起）有药物发现合作，截至 2026-11-02 公告分别累计收到首付款与里程碑 2.16 亿与 1.44 亿美元。MolE 论文（Nature Communications，2024-11-12）仅署名 Recursion，一位作者现任职于 Novo Nordisk；有行业媒体称本模型与 Novo Nordisk 共同发布，与署名不符。",
-   "en": "Drug-discovery collaborations with Roche/Genentech (from 2021-12) and Sanofi (from 2022-01) had yielded $216M and $144M in upfront and milestone payments as of the 2026-11-02 release. The MolE paper (Nature Communications, 2024-11-12) lists only Recursion, with one author now at Novo Nordisk; a trade outlet's claim of joint release with Novo Nordisk does not match the authorship."
-  },
-  "related_models": [
-   "model-minimol",
-   "model-admet-ai",
-   "model-kermt"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "预训练规模消融",
+        "en": "Pretraining scale ablation"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "对更小的分子图子集做对照，评估自监督规模对下游的影响，均为作者自报",
+        "en": "Controls on smaller molecular-graph subsets assessing how self-supervised scale affects downstream tasks; author-reported"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "与传统基线的对比",
+        "en": "Comparison against classical baselines"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "部分任务上指纹加梯度提升等传统方法仍具竞争力，这一点由作者与后续工作共同指出",
+        "en": "On some tasks fingerprint plus gradient-boosting baselines remain competitive, a point made both by the authors and by later work"
+      },
+      "source_type": "self"
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "「多数任务第一」只能归于其 2024 年论文与 2023-09 的榜单快照：本轮全量扫 22 个官方分任务榜未检出该模型任何一行，不能写成当前榜单位次。",
-   "en": "The \"first on most tasks\" claim belongs to its 2024 paper and a 2023-09 board snapshot only: this round's sweep of all 22 official sub-task leaderboards found no row for the model, so it cannot be presented as a current board position."
+  "claimed_advantage": {
+    "zh": "开发方称：把解耦注意力迁移到分子图并配合两阶段预训练，在当时的公开 ADMET 任务组上多数任务优于已发表最佳结果（对比的是 2023-09 榜单快照）。",
+    "en": "Developers report: moving disentangled attention to molecular graphs with two-stage pretraining beat the then-published best results on most tasks of a public ADMET task group (the comparison is a 2023-09 board snapshot)."
   },
-  {
-   "zh": "预印本与期刊版的计数不同，说明这类名次对快照时点极敏感。",
-   "en": "Preprint and journal versions count differently, showing how sensitive such rankings are to the snapshot date."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出独立第三方评测；后继模型的对比由同一机构发布，不算独立",
+    "en": "No independent third-party evaluation was found; the successor's comparison comes from the same organisation and is not independent"
   },
-  {
-   "zh": "完整权重未放出，外部无法独立复现整模型，只能用第三方的较小检查点。",
-   "en": "The full weights are not released, so outsiders cannot reproduce the whole model and must use a third-party smaller checkpoint."
+  "background": {
+    "org_profile": {
+      "zh": "开发方 Recursion Pharmaceuticals 于 2013 年在盐湖城成立，2021-04 在纳斯达克上市（RXRX），源自高内涵细胞显微图像的机器学习研究；2024-11-20 完成对英国 Exscientia 的全股票收购，FY2025 年报称员工近 600 人。2026-01-01 起更换首席执行官，2026-10-31 起由新董事长主持董事会。",
+      "en": "The developer, Recursion Pharmaceuticals, was founded in Salt Lake City in 2013 and listed on Nasdaq (RXRX) in 2021-04, growing out of machine learning on high-content cell microscopy. It completed an all-stock acquisition of the UK's Exscientia on 2024-11-20; its FY2025 annual report cites close to 600 employees. A new chief executive took office on 2026-01-01 and a new board chair on 2026-10-31."
+    },
+    "funding": {
+      "zh": "上市公司：2021-04 IPO 毛募资约 5.018 亿美元；2023-07-12 NVIDIA 以定向增发（PIPE）投资 5,000 万美元并开展基础模型合作；2024-06 与 2026-10 各有约 2 亿美元公开增发。",
+      "en": "A listed company: its 2021-04 IPO raised about $501.8M gross; on 2023-07-12 NVIDIA invested $50M through a private placement (PIPE) alongside a foundation-model collaboration; public follow-on offerings of about $200M each followed in 2024-06 and 2026-10."
+    },
+    "products_partnerships": {
+      "zh": "与 Roche/Genentech（2021-12 起）和 Sanofi（2022-01 起）有药物发现合作，截至 2026-11-02 公告分别累计收到首付款与里程碑 2.16 亿与 1.44 亿美元。MolE 论文（Nature Communications，2024-11-12）仅署名 Recursion，一位作者现任职于 Novo Nordisk；有行业媒体称本模型与 Novo Nordisk 共同发布，与署名不符。",
+      "en": "Drug-discovery collaborations with Roche/Genentech (from 2021-12) and Sanofi (from 2022-01) had yielded $216M and $144M in upfront and milestone payments as of the 2026-11-02 release. The MolE paper (Nature Communications, 2024-11-12) lists only Recursion, with one author now at Novo Nordisk; a trade outlet's claim of joint release with Novo Nordisk does not match the authorship."
+    },
+    "related_models": [
+      "model-minimol",
+      "model-admet-ai",
+      "model-kermt"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "部分 [[b:bench-04-tdc|TDC]] 任务上传统指纹方法仍具竞争力，别把任务组名次当普适优势。",
-   "en": "On some [[b:bench-04-tdc|TDC]] tasks classical fingerprint methods remain competitive, so a task-group ranking is not a general advantage."
+  "reading_notes": [
+    {
+      "zh": "「多数任务第一」只能归于其 2024 年论文与 2023-09 的榜单快照：本轮全量扫 22 个官方分任务榜未检出该模型任何一行，不能写成当前榜单位次。",
+      "en": "The \"first on most tasks\" claim belongs to its 2024 paper and a 2023-09 board snapshot only: this round's sweep of all 22 official sub-task leaderboards found no row for the model, so it cannot be presented as a current board position."
+    },
+    {
+      "zh": "预印本与期刊版的计数不同，说明这类名次对快照时点极敏感。",
+      "en": "Preprint and journal versions count differently, showing how sensitive such rankings are to the snapshot date."
+    },
+    {
+      "zh": "完整权重未放出，外部无法独立复现整模型，只能用第三方的较小检查点。",
+      "en": "The full weights are not released, so outsiders cannot reproduce the whole model and must use a third-party smaller checkpoint."
+    },
+    {
+      "zh": "部分 [[b:bench-04-tdc|TDC]] 任务上传统指纹方法仍具竞争力，别把任务组名次当普适优势。",
+      "en": "On some [[b:bench-04-tdc|TDC]] tasks classical fingerprint methods remain competitive, so a task-group ranking is not a general advantage."
+    },
+    {
+      "zh": "本页仅指论文代码声明所指向的开发方官方仓库，检索时另有同名但无关的项目。",
+      "en": "This page refers only to the developer's official repository cited in the paper's code statement; unrelated projects share the name."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "官方分任务榜上未检出该模型条目，榜单关系按未核实显示。",
+      "en": "No row for the model was found on the official sub-task leaderboards, so the board relation is shown as unverified."
+    },
+    {
+      "zh": "对比口径是 2023-09 的榜单快照，已被后续模型超越。",
+      "en": "The comparison is a 2023-09 board snapshot and has since been surpassed."
+    },
+    {
+      "zh": "完整预训练权重未发布。",
+      "en": "The full pretrained weights are not released."
+    },
+    {
+      "zh": "共同发布机构的口径在媒体与论文之间不一致。",
+      "en": "Media and paper accounts disagree on which organisations co-released the model."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41467-024-53751-y",
+      "title": {
+        "zh": "期刊论文 2024",
+        "en": "Journal paper 2024"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/",
+      "title": {
+        "zh": "期刊全文（公开库）",
+        "en": "Journal full text (public archive)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.02657",
+      "title": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/recursionpharma/mole_public",
+      "title": {
+        "zh": "代码仓库",
+        "en": "Code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "title": {
+        "zh": "官方任务组榜单总览（本轮核查依据）",
+        "en": "Official task-group leaderboard overview (basis of this round's check)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "benchmarks_reported",
+      "was": "22 项任务中 10 项第一（作为榜单位次陈述）",
+      "now": "该说法只属其 2024 年论文与 2023-09 快照；全量扫 22 个官方分任务榜未检出任何一行，不作当前榜单位次",
+      "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2024-11（期刊发表）",
+      "now": "2022-11-03（arXiv v1）",
+      "source_url": "https://arxiv.org/abs/2211.02657",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 2 处错误或过时",
+        "en": "2 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/",
+      "date_found": "2026-12-09"
+    }
+  ],
+  "unverified_fields": [
+    "benchmarks_reported[0]",
+    "release_milestones.code_release",
+    "background.products_partnerships"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/mole/"
   },
-  {
-   "zh": "本页仅指论文代码声明所指向的开发方官方仓库，检索时另有同名但无关的项目。",
-   "en": "This page refers only to the developer's official repository cited in the paper's code statement; unrelated projects share the name."
-  }
- ],
- "caveats": [
-  {
-   "zh": "官方分任务榜上未检出该模型条目，榜单关系按未核实显示。",
-   "en": "No row for the model was found on the official sub-task leaderboards, so the board relation is shown as unverified."
+  "names_full_null_reason": {
+    "zh": "论文未给展开全名",
+    "en": "The paper gives no expanded name"
   },
-  {
-   "zh": "对比口径是 2023-09 的榜单快照，已被后续模型超越。",
-   "en": "The comparison is a 2023-09 board snapshot and has since been surpassed."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "完整预训练权重未发布。",
-   "en": "The full pretrained weights are not released."
-  },
-  {
-   "zh": "共同发布机构的口径在媒体与论文之间不一致。",
-   "en": "Media and paper accounts disagree on which organisations co-released the model."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41467-024-53751-y",
-   "title": {
-    "zh": "期刊论文 2024",
-    "en": "Journal paper 2024"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/",
-   "title": {
-    "zh": "期刊全文（公开库）",
-    "en": "Journal full text (public archive)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2211.02657",
-   "title": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/recursionpharma/mole_public",
-   "title": {
-    "zh": "代码仓库",
-    "en": "Code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-   "title": {
-    "zh": "官方任务组榜单总览（本轮核查依据）",
-    "en": "Official task-group leaderboard overview (basis of this round's check)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "benchmarks_reported",
-   "was": "22 项任务中 10 项第一（作为榜单位次陈述）",
-   "now": "该说法只属其 2024 年论文与 2023-09 快照；全量扫 22 个官方分任务榜未检出任何一行，不作当前榜单位次",
-   "source_url": "https://tdcommons.ai/benchmark/admet_group/overview/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2024-11（期刊发表）",
-   "now": "2022-11-03（arXiv v1）",
-   "source_url": "https://arxiv.org/abs/2211.02657",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 2 处错误或过时",
-    "en": "2 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557931/",
-   "date_found": "2026-12-09"
-  }
- ],
- "unverified_fields": [
-  "benchmarks_reported[0]",
-  "release_milestones.code_release",
-  "background.products_partnerships"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-mole/",
-  "en": "/bio/benchmark/models/mole/"
- },
- "names_full_null_reason": {
-  "zh": "论文未给展开全名",
-  "en": "The paper gives no expanded name"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库有开发方公司页，但无该模型的实体页",
-  "en": "The site-wide entity library has a page for the developer company but none for this model"
- },
- "status_head": null
+  "status_head": null
 }

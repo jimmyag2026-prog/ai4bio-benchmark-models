@@ -1,397 +1,388 @@
 {
- "id": "model-molgps",
- "kind": "model",
- "short_slug": "molgps",
- "names": {
-  "display": {
-   "zh": "MolGPS (Graphium)",
-   "en": "MolGPS (Graphium)"
+  "id": "model-molgps",
+  "kind": "model",
+  "short_slug": "molgps",
+  "names": {
+    "display": {
+      "zh": "MolGPS (Graphium)",
+      "en": "MolGPS (Graphium)"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 MolGPS，无展开全名",
+      "en": "Official materials use MolGPS only; no expanded name"
+    },
+    "aliases": [
+      "MolGPS",
+      "MolGPS (Graphium)"
+    ],
+    "ambiguous_aliases": [
+      "Graphium"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 MolGPS，无展开全名",
-   "en": "Official materials use MolGPS only; no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "MolGPS 是论文最终的 1B 与 3B 模型；Graphium 是同名训练库，不是模型",
+    "en": "MolGPS is the paper's final 1B and 3B model; Graphium is the training library of that name, not a model"
   },
-  "aliases": [
-   "MolGPS",
-   "MolGPS (Graphium)"
+  "domain": "small-molecule",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "在约 500 万分子的多源标签上预训练、规模到 1B 与 3B 的分子图基础模型",
+    "en": "Molecular graph foundation model scaled to 1B and 3B parameters, pretrained on multi-source labels for about five million molecules"
+  },
+  "org": {
+    "names": [
+      "Valence Labs (Recursion)",
+      "Mila",
+      "Université de Montréal",
+      "McGill University",
+      "NVIDIA",
+      "University of Toronto",
+      "Vector Institute"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "Valence Labs（Recursion）、蒙特利尔大学、麦吉尔大学、多伦多大学、Mila、Vector 研究所与英伟达联合署名",
+    "en": "Co-authored by Valence Labs (Recursion), Université de Montréal, McGill University, the University of Toronto, Mila, the Vector Institute and NVIDIA"
+  },
+  "country": [
+    "CA",
+    "US"
   ],
-  "ambiguous_aliases": [
-   "Graphium"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "MolGPS 是论文最终的 1B 与 3B 模型；Graphium 是同名训练库，不是模型",
-  "en": "MolGPS is the paper's final 1B and 3B model; Graphium is the training library of that name, not a model"
- },
- "domain": "small-molecule",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "在约 500 万分子的多源标签上预训练、规模到 1B 与 3B 的分子图基础模型",
-  "en": "Molecular graph foundation model scaled to 1B and 3B parameters, pretrained on multi-source labels for about five million molecules"
- },
- "org": {
-  "names": [
-   "Valence Labs (Recursion)",
-   "Mila",
-   "Université de Montréal",
-   "McGill University",
-   "NVIDIA",
-   "University of Toronto",
-   "Vector Institute"
+  "model_class": {
+    "zh": "分子图神经网络基础模型",
+    "en": "Molecular GNN foundation model"
+  },
+  "open_status": {
+    "code": "partial",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "Apache-2.0 (Graphium library)",
+    "license_changed": null,
+    "note": {
+      "zh": "训练库 Graphium 为 Apache-2.0；未找到 MolGPS 公开检查点，库文档称只提供一个调试用占位检查点",
+      "en": "The training library Graphium is Apache-2.0; no public MolGPS checkpoint was found and the library docs say only a dummy debugging checkpoint is provided"
+    }
+  },
+  "first_release": {
+    "date": "2024-04-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1 提交",
+      "en": "arXiv preprint v1 submitted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2404.11568",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-04-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1 提交",
+        "en": "arXiv preprint v1 submitted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2404.11568",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2024",
+      "precision": "year",
+      "year_hint": null,
+      "basis": {
+        "zh": "NeurIPS 2024 论文集",
+        "en": "NeurIPS 2024 proceedings"
+      },
+      "event_kind": "conference-publication",
+      "timestamp_utc": null,
+      "source_url": "https://neurips.cc/virtual/2024/poster/93869",
+      "verification": "partial",
+      "note": {
+        "zh": "会议页只写 2024，具体日期未核",
+        "en": "The conference page gives only 2024"
+      }
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2024-09-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv v4 修订",
+      "en": "arXiv v4 revision"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2404.11568",
+    "verification": "verified",
+    "description": {
+      "zh": "训练库最近一次 PyPI 发布为 2024-06-28，最近提交为 2025-05-06 的存储路径更新；未找到 2026 年实质更新",
+      "en": "The library's last PyPI release is 2024-06-28 and its latest commit is a 2025-05-06 storage-path update; no 2026 substantive update was found"
+    },
+    "note": null
+  },
+  "status": "maintained",
+  "status_note": {
+    "zh": "2026 年无实质更新；库 3.0 合并请求 2026-01 被关闭未合并",
+    "en": "No substantive update in 2026; a library 3.0 pull request was closed unmerged in 2026-01"
+  },
+  "what_it_does": {
+    "zh": "在约 500 万分子的大规模多任务数据（量子、生物测定、细胞成像表型等）上预训练图神经网络，最终模型为 1B 与 3B 规模；研究消息传递、图 Transformer 与混合结构随深度、宽度、数据量的缩放，再用于下游分子性质预测。",
+    "en": "Pretrains graph neural networks on large multitask data for about five million molecules (quantum, bioassay, cell-imaging phenotypes and more), with final models at 1B and 3B parameters; it studies how message-passing, graph-Transformer and hybrid networks scale with depth, width and data, then applies them to downstream property prediction."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "LargeMix（PCBA、PCQM4M 等）与约 50 万分子的细胞成像表型数据 Phenomics",
+        "en": "LargeMix (PCBA, PCQM4M and others) and the roughly 500k-molecule cell-imaging Phenomics set"
+      },
+      "source_url": "https://arxiv.org/html/2404.11568v4"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文未提专有或合作药企数据",
+        "en": "The paper mentions no proprietary or partner-pharma data"
+      },
+      "source_url": "https://arxiv.org/html/2404.11568v4"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2404.11568v4"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2404.11568v4"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-03-moleculenet",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "MoleculeNet BACE, BBBP, ClinTox, SIDER, same split as GraphMVP (03b)",
+      "source_url": "https://arxiv.org/html/2404.11568v4",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "只报四个数据集，切分沿用对照论文，论文正文未写明是否 scaffold；成绩未转引",
+        "en": "Only four datasets, with the split taken from the comparison paper and not stated as scaffold in the text; scores not quoted"
+      }
+    },
+    {
+      "benchmark_id": "bench-27-polaris",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "12 Polaris ADME/DTI tasks, fine-tuning and probing (27c)",
+      "source_url": "https://arxiv.org/html/2404.11568v4",
+      "confidence": "low",
+      "verification": "partial",
+      "note": {
+        "zh": "任务在附录里只以编号出现，数据集名与逐任务数值未公开，第三方无法核对到具体 benchmark",
+        "en": "Tasks appear only as numbers in the appendix with no dataset names or per-task values, so third parties cannot trace them to specific benchmarks"
+      }
+    },
+    {
+      "benchmark_id": "bench-52-biogen-adme",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "Polaris adme-fang-v1 solubility benchmark (adme-fang-solu-reg-v1), entry 1B_MolGPS-ens_LargeMix-and-Phenomics (52a)",
+      "source_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "榜上条目以模型名提交，页面不显示提交方；该论文正文未提 Biogen ADME",
+        "en": "The entry is submitted under the model name and the page shows no submitter; the paper's text does not mention Biogen ADME"
+      }
+    }
   ],
-  "global_entity_ids": [
-   "recursion-pharmaceuticals"
-  ]
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "Valence Labs（Recursion）、蒙特利尔大学、麦吉尔大学、多伦多大学、Mila、Vector 研究所与英伟达联合署名",
-  "en": "Co-authored by Valence Labs (Recursion), Université de Montréal, McGill University, the University of Toronto, Mila, the Vector Institute and NVIDIA"
- },
- "country": [
-  "CA",
-  "US"
- ],
- "model_class": {
-  "zh": "分子图神经网络基础模型",
-  "en": "Molecular GNN foundation model"
- },
- "open_status": {
-  "code": "partial",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "Apache-2.0 (Graphium library)",
-  "license_changed": null,
-  "note": {
-   "zh": "训练库 Graphium 为 Apache-2.0；未找到 MolGPS 公开检查点，库文档称只提供一个调试用占位检查点",
-   "en": "The training library Graphium is Apache-2.0; no public MolGPS checkpoint was found and the library docs say only a dummy debugging checkpoint is provided"
-  }
- },
- "first_release": {
-  "date": "2024-04-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1 提交",
-   "en": "arXiv preprint v1 submitted"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "38 项下游任务",
+        "en": "38 downstream tasks"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "论文称在 38 项下游任务中的 26 项超过此前最优；任务清单与数值此处不转引",
+        "en": "The paper reports surpassing prior best results on 26 of 38 downstream tasks; the task list and values are not quoted here"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在 38 项下游任务中的 26 项超过此前最优。",
+    "en": "Developers report: it surpasses prior state-of-the-art results on 26 of 38 downstream tasks."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2404.11568",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-04-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1 提交",
-    "en": "arXiv preprint v1 submitted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2404.11568",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "榜单条目不显示提交方，无法判断是否第三方运行；未检出其他独立评测",
+    "en": "The leaderboard entry shows no submitter, so third-party running cannot be judged; no other independent evaluation was found"
   },
-  "journal_online": {
-   "date": "2024",
-   "precision": "year",
-   "year_hint": null,
-   "basis": {
-    "zh": "NeurIPS 2024 论文集",
-    "en": "NeurIPS 2024 proceedings"
-   },
-   "event_kind": "conference-publication",
-   "timestamp_utc": null,
-   "source_url": "https://neurips.cc/virtual/2024/poster/93869",
-   "verification": "partial",
-   "note": {
-    "zh": "会议页只写 2024，具体日期未核",
-    "en": "The conference page gives only 2024"
-   }
+  "background": {
+    "org_profile": {
+      "zh": "Valence Labs 是 Recursion 旗下的 AI 研究团队（其官网自述由 Recursion 驱动）；论文作者还来自蒙特利尔大学、Mila、麦吉尔大学、英伟达、多伦多大学与 Vector 研究所。",
+      "en": "Valence Labs is an AI research team within Recursion, which its site describes as powered by Recursion; the paper's authors also come from Université de Montréal, Mila, McGill University, NVIDIA, the University of Toronto and the Vector Institute."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "论文无致谢或资助章节",
+      "en": "The paper has no acknowledgments or funding section"
+    },
+    "products_partnerships": {
+      "zh": "训练代码在开源库 Graphium（Apache-2.0）；Polaris 榜单有以 MolGPS 命名的条目。",
+      "en": "Training code is in the open library Graphium (Apache-2.0), and the Polaris leaderboard holds entries named after MolGPS."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-minimol",
+      "model-chemprop-v2"
+    ]
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2024-09-11",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv v4 修订",
-   "en": "arXiv v4 revision"
+  "reading_notes": [
+    {
+      "zh": "MolGPS 是论文的模型名，Graphium 是同名训练库，二者不要混用。",
+      "en": "MolGPS is the paper's model and Graphium the library of that name, so the two should not be conflated."
+    },
+    {
+      "zh": "27c 的 12 个任务在附录中只有编号，第三方无法核对到具体 Polaris benchmark。",
+      "en": "The 12 tasks in 27c carry only numbers in the appendix, so third parties cannot trace them to specific Polaris benchmarks."
+    },
+    {
+      "zh": "Polaris 榜上条目以模型名提交，论文正文并未提到 Biogen ADME。",
+      "en": "The Polaris entry is submitted under the model name, while the paper's text does not mention Biogen ADME."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "未找到 MolGPS 公开检查点；权重状态记为不明，而非闭源。",
+      "en": "No public MolGPS checkpoint was found; the weights are recorded as unclear rather than closed."
+    },
+    {
+      "zh": "活跃度证据有限：只核到 2025-05 的最后提交，2026 年无实质更新证据，不等于已停止维护。",
+      "en": "Activity evidence is limited: the last commit found is from 2025-05 and no 2026 substantive update was found, which does not mean maintenance has stopped."
+    },
+    {
+      "zh": "榜单页另有两个同类条目，与本模型的关系未核。",
+      "en": "The leaderboard page lists other entries whose relation to this model is unchecked."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2404.11568",
+      "title": {
+        "zh": "arXiv 摘要页",
+        "en": "arXiv abstract page"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.11568v4",
+      "title": {
+        "zh": "论文全文（arXiv HTML v4）",
+        "en": "Paper full text (arXiv HTML v4)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://neurips.cc/virtual/2024/poster/93869",
+      "title": {
+        "zh": "NeurIPS 2024 会议页",
+        "en": "NeurIPS 2024 conference page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://github.com/datamol-io/graphium",
+      "title": {
+        "zh": "训练库 Graphium",
+        "en": "Graphium training library"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/datamol-io/graphium/blob/main/docs/pretrained_models.md",
+      "title": {
+        "zh": "库文档：预训练模型说明",
+        "en": "Library docs: pretrained models"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/graphium/",
+      "title": {
+        "zh": "PyPI 发布记录",
+        "en": "PyPI release history"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+      "title": {
+        "zh": "Polaris 榜单页（Biogen 溶解度）",
+        "en": "Polaris leaderboard page (Biogen solubility)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://www.valencelabs.com/?p=62",
+      "title": {
+        "zh": "Valence Labs 官网",
+        "en": "Valence Labs website"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "open_status.weights",
+    "latest_update (activity evidence)",
+    "benchmarks_reported[0]",
+    "benchmarks_reported[1]",
+    "journal_online.date"
+  ],
+  "as_of": "2026-12-08",
+  "site_urls": {
+    "en": "/bio/benchmark/models/molgps/"
   },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2404.11568",
-  "verification": "verified",
-  "description": {
-   "zh": "训练库最近一次 PyPI 发布为 2024-06-28，最近提交为 2025-05-06 的存储路径更新；未找到 2026 年实质更新",
-   "en": "The library's last PyPI release is 2024-06-28 and its latest commit is a 2025-05-06 storage-path update; no 2026 substantive update was found"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 3,
+    "by_relation": {
+      "self-reported-modified-protocol": 2,
+      "official-participation": 1
+    }
   },
-  "note": null
- },
- "status": "maintained",
- "status_note": {
-  "zh": "2026 年无实质更新；库 3.0 合并请求 2026-01 被关闭未合并",
-  "en": "No substantive update in 2026; a library 3.0 pull request was closed unmerged in 2026-01"
- },
- "what_it_does": {
-  "zh": "在约 500 万分子的大规模多任务数据（量子、生物测定、细胞成像表型等）上预训练图神经网络，最终模型为 1B 与 3B 规模；研究消息传递、图 Transformer 与混合结构随深度、宽度、数据量的缩放，再用于下游分子性质预测。",
-  "en": "Pretrains graph neural networks on large multitask data for about five million molecules (quantum, bioassay, cell-imaging phenotypes and more), with final models at 1B and 3B parameters; it studies how message-passing, graph-Transformer and hybrid networks scale with depth, width and data, then applies them to downstream property prediction."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "LargeMix（PCBA、PCQM4M 等）与约 50 万分子的细胞成像表型数据 Phenomics",
-    "en": "LargeMix (PCBA, PCQM4M and others) and the roughly 500k-molecule cell-imaging Phenomics set"
-   },
-   "source_url": "https://arxiv.org/html/2404.11568v4"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文未提专有或合作药企数据",
-    "en": "The paper mentions no proprietary or partner-pharma data"
-   },
-   "source_url": "https://arxiv.org/html/2404.11568v4"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2404.11568v4"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2404.11568v4"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-03-moleculenet",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "MoleculeNet BACE, BBBP, ClinTox, SIDER, same split as GraphMVP (03b)",
-   "source_url": "https://arxiv.org/html/2404.11568v4",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "只报四个数据集，切分沿用对照论文，论文正文未写明是否 scaffold；成绩未转引",
-    "en": "Only four datasets, with the split taken from the comparison paper and not stated as scaffold in the text; scores not quoted"
-   }
-  },
-  {
-   "benchmark_id": "bench-27-polaris",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "12 Polaris ADME/DTI tasks, fine-tuning and probing (27c)",
-   "source_url": "https://arxiv.org/html/2404.11568v4",
-   "confidence": "low",
-   "verification": "partial",
-   "note": {
-    "zh": "任务在附录里只以编号出现，数据集名与逐任务数值未公开，第三方无法核对到具体 benchmark",
-    "en": "Tasks appear only as numbers in the appendix with no dataset names or per-task values, so third parties cannot trace them to specific benchmarks"
-   }
-  },
-  {
-   "benchmark_id": "bench-52-biogen-adme",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "Polaris adme-fang-v1 solubility benchmark (adme-fang-solu-reg-v1), entry 1B_MolGPS-ens_LargeMix-and-Phenomics (52a)",
-   "source_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "榜上条目以模型名提交，页面不显示提交方；该论文正文未提 Biogen ADME",
-    "en": "The entry is submitted under the model name and the page shows no submitter; the paper's text does not mention Biogen ADME"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "38 项下游任务",
-    "en": "38 downstream tasks"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "论文称在 38 项下游任务中的 26 项超过此前最优；任务清单与数值此处不转引",
-    "en": "The paper reports surpassing prior best results on 26 of 38 downstream tasks; the task list and values are not quoted here"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在 38 项下游任务中的 26 项超过此前最优。",
-  "en": "Developers report: it surpasses prior state-of-the-art results on 26 of 38 downstream tasks."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "榜单条目不显示提交方，无法判断是否第三方运行；未检出其他独立评测",
-  "en": "The leaderboard entry shows no submitter, so third-party running cannot be judged; no other independent evaluation was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "Valence Labs 是 Recursion 旗下的 AI 研究团队（其官网自述由 Recursion 驱动）；论文作者还来自蒙特利尔大学、Mila、麦吉尔大学、英伟达、多伦多大学与 Vector 研究所。",
-   "en": "Valence Labs is an AI research team within Recursion, which its site describes as powered by Recursion; the paper's authors also come from Université de Montréal, Mila, McGill University, NVIDIA, the University of Toronto and the Vector Institute."
-  },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "论文无致谢或资助章节",
-   "en": "The paper has no acknowledgments or funding section"
-  },
-  "products_partnerships": {
-   "zh": "训练代码在开源库 Graphium（Apache-2.0）；Polaris 榜单有以 MolGPS 命名的条目。",
-   "en": "Training code is in the open library Graphium (Apache-2.0), and the Polaris leaderboard holds entries named after MolGPS."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-minimol",
-   "model-chemprop-v2"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "MolGPS 是论文的模型名，Graphium 是同名训练库，二者不要混用。",
-   "en": "MolGPS is the paper's model and Graphium the library of that name, so the two should not be conflated."
-  },
-  {
-   "zh": "27c 的 12 个任务在附录中只有编号，第三方无法核对到具体 Polaris benchmark。",
-   "en": "The 12 tasks in 27c carry only numbers in the appendix, so third parties cannot trace them to specific Polaris benchmarks."
-  },
-  {
-   "zh": "Polaris 榜上条目以模型名提交，论文正文并未提到 Biogen ADME。",
-   "en": "The Polaris entry is submitted under the model name, while the paper's text does not mention Biogen ADME."
-  }
- ],
- "caveats": [
-  {
-   "zh": "未找到 MolGPS 公开检查点；权重状态记为不明，而非闭源。",
-   "en": "No public MolGPS checkpoint was found; the weights are recorded as unclear rather than closed."
-  },
-  {
-   "zh": "活跃度证据有限：只核到 2025-05 的最后提交，2026 年无实质更新证据，不等于已停止维护。",
-   "en": "Activity evidence is limited: the last commit found is from 2025-05 and no 2026 substantive update was found, which does not mean maintenance has stopped."
-  },
-  {
-   "zh": "榜单页另有两个同类条目，与本模型的关系未核。",
-   "en": "The leaderboard page lists other entries whose relation to this model is unchecked."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2404.11568",
-   "title": {
-    "zh": "arXiv 摘要页",
-    "en": "arXiv abstract page"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2404.11568v4",
-   "title": {
-    "zh": "论文全文（arXiv HTML v4）",
-    "en": "Paper full text (arXiv HTML v4)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://neurips.cc/virtual/2024/poster/93869",
-   "title": {
-    "zh": "NeurIPS 2024 会议页",
-    "en": "NeurIPS 2024 conference page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://github.com/datamol-io/graphium",
-   "title": {
-    "zh": "训练库 Graphium",
-    "en": "Graphium training library"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/datamol-io/graphium/blob/main/docs/pretrained_models.md",
-   "title": {
-    "zh": "库文档：预训练模型说明",
-    "en": "Library docs: pretrained models"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/graphium/",
-   "title": {
-    "zh": "PyPI 发布记录",
-    "en": "PyPI release history"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
-   "title": {
-    "zh": "Polaris 榜单页（Biogen 溶解度）",
-    "en": "Polaris leaderboard page (Biogen solubility)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://www.valencelabs.com/?p=62",
-   "title": {
-    "zh": "Valence Labs 官网",
-    "en": "Valence Labs website"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "open_status.weights",
-  "latest_update (activity evidence)",
-  "benchmarks_reported[0]",
-  "benchmarks_reported[1]",
-  "journal_online.date"
- ],
- "as_of": "2026-12-08",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-molgps/",
-  "en": "/bio/benchmark/models/molgps/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 3,
-  "by_relation": {
-   "self-reported-modified-protocol": 2,
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

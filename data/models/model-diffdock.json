@@ -1,435 +1,431 @@
 {
- "id": "model-diffdock",
- "kind": "model",
- "short_slug": "diffdock",
- "names": {
-  "display": {
-   "zh": "DiffDock",
-   "en": "DiffDock"
+  "id": "model-diffdock",
+  "kind": "model",
+  "short_slug": "diffdock",
+  "names": {
+    "display": {
+      "zh": "DiffDock",
+      "en": "DiffDock"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 DiffDock，无展开全名",
+      "en": "Official materials use DiffDock only; no expanded name"
+    },
+    "aliases": [
+      "DiffDock",
+      "DiffDock-L"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 DiffDock，无展开全名",
-   "en": "Official materials use DiffDock only; no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "记录覆盖 DiffDock 与同仓库后继 DiffDock-L，不另立家族成员",
+    "en": "The record covers DiffDock and its in-repo successor DiffDock-L without separate family members"
   },
-  "aliases": [
-   "DiffDock",
-   "DiffDock-L"
+  "domain": "structure",
+  "domains_secondary": [
+    "small-molecule"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "记录覆盖 DiffDock 与同仓库后继 DiffDock-L，不另立家族成员",
-  "en": "The record covers DiffDock and its in-repo successor DiffDock-L without separate family members"
- },
- "domain": "structure",
- "domains_secondary": [
-  "small-molecule"
- ],
- "one_liner": {
-  "zh": "扩散式盲对接模型，现多作深度学习对接的基线",
-  "en": "Diffusion-based blind docking, now used mainly as the deep-learning docking baseline"
- },
- "org": {
-  "names": [
-   "MIT (CSAIL / Jameel Clinic)"
+  "one_liner": {
+    "zh": "扩散式盲对接模型，现多作深度学习对接的基线",
+    "en": "Diffusion-based blind docking, now used mainly as the deep-learning docking baseline"
+  },
+  "org": {
+    "names": [
+      "MIT (CSAIL / Jameel Clinic)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "盲对接（扩散生成 + 置信度排序）",
-  "en": "Blind docking (diffusion plus confidence ranking)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT (README: code and model weights are released under MIT)",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与权重均为 MIT（README 明文）；权重为仓库发布页压缩包，DiffDock-L 为默认版本",
-   "en": "Code and weights are both MIT per the README; weights are a release-page archive and DiffDock-L is the default version"
-  }
- },
- "first_release": {
-  "date": "2022-10-04",
-  "precision": "day",
-  "event_kind": "preprint-posted",
-  "basis": {
-   "zh": "arXiv v1（会议版次年发表）",
-   "en": "arXiv v1 (conference version the following year)"
+  "model_class": {
+    "zh": "盲对接（扩散生成 + 置信度排序）",
+    "en": "Blind docking (diffusion plus confidence ranking)"
   },
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2210.01776",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2022-10-04",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2210.01776",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT (README: code and model weights are released under MIT)",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与权重均为 MIT（README 明文）；权重为仓库发布页压缩包，DiffDock-L 为默认版本",
+      "en": "Code and weights are both MIT per the README; weights are a release-page archive and DiffDock-L is the default version"
+    }
   },
-  "paper_v1": {
-   "date": "2022-10-04",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2210.01776",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": {
-   "date": "2024-02-28",
-   "precision": "day",
-   "event_kind": "new-version",
-   "basis": {
-    "zh": "GitHub v1.1（DiffDock-L）",
-    "en": "GitHub v1.1 (DiffDock-L)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/gcorso/DiffDock/releases",
-   "verification": "verified",
-   "note": null
-  },
-  "weights_release": {
-   "date": "2024-02-28",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "DiffDock-L 权重随 v1.1 发布",
-    "en": "DiffDock-L weights shipped with v1.1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/gcorso/DiffDock/releases",
-   "verification": "verified",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2024-02-28",
-  "precision": "day",
-  "event_kind": "new-version",
-  "basis": {
-   "zh": "GitHub v1.1：DiffDock-L 发布",
-   "en": "GitHub v1.1: DiffDock-L release"
-  },
-  "description": {
-   "zh": "DiffDock-L 以更大增广数据与置信度自举训练，同年入会；此后 v1.1.1–v1.1.3（至 2024-09-04）为修复，最后提交 2025-05-02",
-   "en": "DiffDock-L was trained with larger augmented data and confidence bootstrapping and appeared at that year's conference; v1.1.1-v1.1.3 (to 2024-09-04) are fixes and the last commit is 2025-05-02"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/gcorso/DiffDock/releases",
-  "verification": "verified",
-  "note": null
- },
- "status": "maintained",
- "status_note": {
-  "zh": "未见新一代，后续活动为维护",
-  "en": "No newer generation; later activity is maintenance"
- },
- "what_it_does": {
-  "zh": "把对接当作生成问题：在配体的平移、旋转与扭转自由度上扩散采样，再由置信度模型给候选姿态排序；DiffDock-L 是数据更多的后继。在共折叠时代它的角色是深度学习对接基线，对照 [[m:model-vina|Vina]] 的物理打分线与 [[m:model-alphafold3|AlphaFold3]]、[[m:model-neuralplexer3|NeuralPLexer3]]。",
-  "en": "Treats docking as generation: it diffuses over ligand translation, rotation and torsion, then ranks candidate poses with a confidence model, and DiffDock-L is the larger-data successor. In the co-folding era it serves as the deep-learning docking baseline against the physics-scoring line of [[m:model-vina|Vina]] and against [[m:model-alphafold3|AlphaFold3]] and [[m:model-neuralplexer3|NeuralPLexer3]]."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PDBBind；DiffDock-L 另加 PDB 其他复合物与从真实结构侧链切出配体的合成增广",
-    "en": "PDBBind, with DiffDock-L adding other PDB complexes and synthetic augmentation that cuts ligands from real structures"
-   },
-   "source_url": "https://arxiv.org/abs/2402.18396"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-05-posebusters",
-   "relation_type": "cited-as-comparison-only",
-   "source_type": "third",
-   "counted": false,
-   "eval_set": "PoseBusters V2 comparison table in a third-party paper",
-   "source_url": "https://arxiv.org/abs/2412.10743",
-   "confidence": "medium",
-   "verification": "verified",
-   "note": {
-    "zh": "数字来自他人论文的对照表，不是开发方自报，也不等于后继版本的官方成绩",
-    "en": "The number comes from another paper's comparison table, not from the developers, and is not the successor's official result"
-   }
-  },
-  {
-   "benchmark_id": "bench-12-dude",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "LIT-PCBA virtual-screening study by a third party",
-   "source_url": "https://arxiv.org/abs/2605.01681",
-   "confidence": "medium",
-   "verification": "verified",
-   "note": {
-    "zh": "第三方研究在筛选任务上运行本模型系，姿态生成强不等于筛选强",
-    "en": "A third-party study ran this family on a screening task; strong pose generation does not imply strong screening"
-   }
-  },
-  {
-   "benchmark_id": "bench-33-posex",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "PoseX, rerun by the benchmark authors",
-   "source_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium",
-   "verification": "verified",
-   "note": {
-    "zh": "本轮新增的配对，由 [[b:bench-33-posex|PoseX]] 论文自行评测",
-    "en": "A pairing added this round, evaluated by the [[b:bench-33-posex|PoseX]] paper itself"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "盲对接自报集",
-    "en": "Self-reported blind-docking sets"
-   },
-   "category": "self-report",
-   "detail": {
-    "zh": "DiffDock-L 论文在两个盲对接测试集上自报 top-1 成绩，口径为固定采样次数，与物理有效性口径不同（不给数值）",
-    "en": "The DiffDock-L paper self-reports top-1 results on two blind-docking sets under a fixed sampling budget, a different protocol from physical-validity checks (no figures)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "综述转述",
-    "en": "Second-hand reviews"
-   },
-   "category": "second-hand",
-   "detail": {
-    "zh": "它优于其他盲对接方法的说法部分经综述转述，不是独立复算（二手）",
-    "en": "The claim that it beats other blind-docking methods partly reaches readers through reviews rather than independent reruns (second-hand)"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "基线角色",
-    "en": "Baseline role"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "多篇共折叠与对接论文把它当深度学习基线反复复跑，结论随任务变化",
-    "en": "Several co-folding and docking papers rerun it as the deep-learning baseline, with conclusions that vary by task"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称 DiffDock-L 以更大增广数据与置信度自举训练，在盲对接上优于其他盲对接方法（自报，部分经综述转述）。",
-  "en": "Developers report that DiffDock-L, trained with larger augmented data and confidence bootstrapping, beats other blind-docking methods (self-reported, partly relayed by reviews)."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "第三方论文与 benchmark 作者都复跑过它，结论是作为基线：物理有效性与筛选能力均不占优（不给数值）。",
-  "en": "Third-party papers and benchmark authors have rerun it; the conclusion is a baseline role, with no edge in physical validity or screening (no figures)."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "学术组，无公司：DiffDock（ICLR 2023）出自 MIT CSAIL 与 MIT Abdul Latif Jameel Clinic for Machine Learning in Health 的课题组，作者当时多为在读博士生与该校教授。",
-   "en": "An academic group with no company: DiffDock (ICLR 2023) came from a group at MIT CSAIL and the MIT Abdul Latif Jameel Clinic for Machine Learning in Health, whose authors were then mostly doctoral students and MIT faculty."
-  },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "学术项目，未披露资助金额",
-   "en": "Academic project; funding amounts undisclosed"
-  },
-  "products_partnerships": {
-   "zh": "后继 DiffDock-L（ICLR 2024）为仓库默认版本。与 [[m:model-boltz-1-1x|Boltz-1]]、[[m:model-boltz-2|Boltz-2]] 出自同一 MIT 课题组，DiffDock 的共同第一作者之一后来联合创办了维护 Boltz 系列的 Boltz PBC。",
-   "en": "The successor DiffDock-L (ICLR 2024) is the repository default. It comes from the same MIT group as [[m:model-boltz-1-1x|Boltz-1]] and [[m:model-boltz-2|Boltz-2]]; one of DiffDock's co-first authors later co-founded Boltz PBC, which maintains the Boltz series."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-vina",
-   "model-boltz-2",
-   "model-neuralplexer3",
-   "model-alphafold3"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "它的基准数字多来自他人论文，口径不统一，只能当基线读。",
-   "en": "Most of its benchmark figures come from other papers under mixed protocols and should be read as a baseline only."
-  },
-  {
-   "zh": "自报的盲对接口径与物理有效性口径不同，不要互换。",
-   "en": "Its self-reported blind-docking protocol differs from physical-validity checks; do not swap them."
-  },
-  {
-   "zh": "虚拟筛选上它没有优势，姿态生成强不等于筛选强。",
-   "en": "It has no edge in virtual screening; strong pose generation does not imply strong screening."
-  },
-  {
-   "zh": "口袋已知时经典对接反而更高，但两者设置不同。",
-   "en": "Classical docking scores higher when the pocket is known, but the settings differ."
-  }
- ],
- "caveats": [
-  {
-   "zh": "开发方未在站内 benchmark 上自报，三条关系都来自第三方。",
-   "en": "The developers self-report on none of the site's benchmarks; all three relations come from third parties."
-  },
-  {
-   "zh": "PoseBusters 一条只是被引用作比较，不计入已建立关系。",
-   "en": "The PoseBusters line is cited as comparison only and does not count as an established relation."
-  },
-  {
-   "zh": "最近一次实质更新在 2024-02，之后只有修复与维护。",
-   "en": "The last substantive update was 2024-02, followed only by fixes and maintenance."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2210.01776",
-   "title": {
-    "zh": "DiffDock 论文",
-    "en": "DiffDock paper"
-   },
-   "kind": "preprint",
-   "date": {
+  "first_release": {
     "date": "2022-10-04",
     "precision": "day",
     "event_kind": "preprint-posted",
     "basis": {
-     "zh": "arXiv v1",
-     "en": "arXiv v1"
+      "zh": "arXiv v1（会议版次年发表）",
+      "en": "arXiv v1 (conference version the following year)"
     },
     "timestamp_utc": null,
     "source_url": "https://arxiv.org/abs/2210.01776",
     "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://arxiv.org/abs/2402.18396",
-   "title": {
-    "zh": "DiffDock-L 论文",
-    "en": "DiffDock-L paper"
-   },
-   "kind": "preprint",
-   "date": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2022-10-04",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2210.01776",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2022-10-04",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2210.01776",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2024-02-28",
+      "precision": "day",
+      "event_kind": "new-version",
+      "basis": {
+        "zh": "GitHub v1.1（DiffDock-L）",
+        "en": "GitHub v1.1 (DiffDock-L)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/gcorso/DiffDock/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2024-02-28",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "DiffDock-L 权重随 v1.1 发布",
+        "en": "DiffDock-L weights shipped with v1.1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/gcorso/DiffDock/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
   },
-  {
-   "url": "https://github.com/gcorso/DiffDock/releases",
-   "title": {
-    "zh": "DiffDock GitHub 版本页",
-    "en": "DiffDock GitHub releases"
-   },
-   "kind": "repository",
-   "date": null
+  "latest_update": {
+    "date": "2024-02-28",
+    "precision": "day",
+    "event_kind": "new-version",
+    "basis": {
+      "zh": "GitHub v1.1：DiffDock-L 发布",
+      "en": "GitHub v1.1: DiffDock-L release"
+    },
+    "description": {
+      "zh": "DiffDock-L 以更大增广数据与置信度自举训练，同年入会；此后 v1.1.1–v1.1.3（至 2024-09-04）为修复，最后提交 2025-05-02",
+      "en": "DiffDock-L was trained with larger augmented data and confidence bootstrapping and appeared at that year's conference; v1.1.1-v1.1.3 (to 2024-09-04) are fixes and the last commit is 2025-05-02"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/gcorso/DiffDock/releases",
+    "verification": "verified",
+    "note": null
   },
-  {
-   "url": "https://arxiv.org/abs/2412.10743",
-   "title": {
-    "zh": "第三方对照表（共折叠论文）",
-    "en": "Third-party comparison table in a co-folding paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
+  "status": "maintained",
+  "status_note": {
+    "zh": "未见新一代，后续活动为维护",
+    "en": "No newer generation; later activity is maintenance"
   },
-  {
-   "url": "https://arxiv.org/abs/2605.01681",
-   "title": {
-    "zh": "第三方虚拟筛选评测",
-    "en": "Third-party virtual-screening study"
-   },
-   "kind": "third-party-paper",
-   "date": null
+  "what_it_does": {
+    "zh": "把对接当作生成问题：在配体的平移、旋转与扭转自由度上扩散采样，再由置信度模型给候选姿态排序；DiffDock-L 是数据更多的后继。在共折叠时代它的角色是深度学习对接基线，对照 [[m:model-vina|Vina]] 的物理打分线与 [[m:model-alphafold3|AlphaFold3]]、[[m:model-neuralplexer3|NeuralPLexer3]]。",
+    "en": "Treats docking as generation: it diffuses over ligand translation, rotation and torsion, then ranks candidate poses with a confidence model, and DiffDock-L is the larger-data successor. In the co-folding era it serves as the deep-learning docking baseline against the physics-scoring line of [[m:model-vina|Vina]] and against [[m:model-alphafold3|AlphaFold3]] and [[m:model-neuralplexer3|NeuralPLexer3]]."
   },
-  {
-   "url": "https://arxiv.org/html/2505.01700v3",
-   "title": {
-    "zh": "benchmark 作者的评测论文",
-    "en": "Evaluation paper by the benchmark authors"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://arxiv.org/abs/2210.01776v2",
-   "date_found": "2026-12-09"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PDBBind；DiffDock-L 另加 PDB 其他复合物与从真实结构侧链切出配体的合成增广",
+        "en": "PDBBind, with DiffDock-L adding other PDB complexes and synthetic augmentation that cuts ligands from real structures"
+      },
+      "source_url": "https://arxiv.org/abs/2402.18396"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
   },
-  {
-   "field": "open_status.weights_license",
-   "was": {
-    "zh": "许可空缺",
-    "en": "Licence blank"
-   },
-   "now": {
-    "zh": "README 明文写代码与权重均为 MIT",
-    "en": "The README states that code and model weights are both MIT"
-   },
-   "source_url": "https://github.com/gcorso/DiffDock/blob/main/README.md",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-diffdock/",
-  "en": "/bio/benchmark/models/diffdock/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-05-posebusters",
+      "relation_type": "cited-as-comparison-only",
+      "source_type": "third",
+      "counted": false,
+      "eval_set": "PoseBusters V2 comparison table in a third-party paper",
+      "source_url": "https://arxiv.org/abs/2412.10743",
+      "confidence": "medium",
+      "verification": "verified",
+      "note": {
+        "zh": "数字来自他人论文的对照表，不是开发方自报，也不等于后继版本的官方成绩",
+        "en": "The number comes from another paper's comparison table, not from the developers, and is not the successor's official result"
+      }
+    },
+    {
+      "benchmark_id": "bench-12-dude",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "LIT-PCBA virtual-screening study by a third party",
+      "source_url": "https://arxiv.org/abs/2605.01681",
+      "confidence": "medium",
+      "verification": "verified",
+      "note": {
+        "zh": "第三方研究在筛选任务上运行本模型系，姿态生成强不等于筛选强",
+        "en": "A third-party study ran this family on a screening task; strong pose generation does not imply strong screening"
+      }
+    },
+    {
+      "benchmark_id": "bench-33-posex",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "PoseX, rerun by the benchmark authors",
+      "source_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium",
+      "verification": "verified",
+      "note": {
+        "zh": "本轮新增的配对，由 [[b:bench-33-posex|PoseX]] 论文自行评测",
+        "en": "A pairing added this round, evaluated by the [[b:bench-33-posex|PoseX]] paper itself"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "盲对接自报集",
+        "en": "Self-reported blind-docking sets"
+      },
+      "category": "self-report",
+      "detail": {
+        "zh": "DiffDock-L 论文在两个盲对接测试集上自报 top-1 成绩，口径为固定采样次数，与物理有效性口径不同（不给数值）",
+        "en": "The DiffDock-L paper self-reports top-1 results on two blind-docking sets under a fixed sampling budget, a different protocol from physical-validity checks (no figures)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "综述转述",
+        "en": "Second-hand reviews"
+      },
+      "category": "second-hand",
+      "detail": {
+        "zh": "它优于其他盲对接方法的说法部分经综述转述，不是独立复算（二手）",
+        "en": "The claim that it beats other blind-docking methods partly reaches readers through reviews rather than independent reruns (second-hand)"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "基线角色",
+        "en": "Baseline role"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "多篇共折叠与对接论文把它当深度学习基线反复复跑，结论随任务变化",
+        "en": "Several co-folding and docking papers rerun it as the deep-learning baseline, with conclusions that vary by task"
+      },
+      "source_type": "third"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称 DiffDock-L 以更大增广数据与置信度自举训练，在盲对接上优于其他盲对接方法（自报，部分经综述转述）。",
+    "en": "Developers report that DiffDock-L, trained with larger augmented data and confidence bootstrapping, beats other blind-docking methods (self-reported, partly relayed by reviews)."
+  },
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "第三方论文与 benchmark 作者都复跑过它，结论是作为基线：物理有效性与筛选能力均不占优（不给数值）。",
+    "en": "Third-party papers and benchmark authors have rerun it; the conclusion is a baseline role, with no edge in physical validity or screening (no figures)."
+  },
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "学术组，无公司：DiffDock（ICLR 2023）出自 MIT CSAIL 与 MIT Abdul Latif Jameel Clinic for Machine Learning in Health 的课题组，作者当时多为在读博士生与该校教授。",
+      "en": "An academic group with no company: DiffDock (ICLR 2023) came from a group at MIT CSAIL and the MIT Abdul Latif Jameel Clinic for Machine Learning in Health, whose authors were then mostly doctoral students and MIT faculty."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "学术项目，未披露资助金额",
+      "en": "Academic project; funding amounts undisclosed"
+    },
+    "products_partnerships": {
+      "zh": "后继 DiffDock-L（ICLR 2024）为仓库默认版本。与 [[m:model-boltz-1-1x|Boltz-1]]、[[m:model-boltz-2|Boltz-2]] 出自同一 MIT 课题组，DiffDock 的共同第一作者之一后来联合创办了维护 Boltz 系列的 Boltz PBC。",
+      "en": "The successor DiffDock-L (ICLR 2024) is the repository default. It comes from the same MIT group as [[m:model-boltz-1-1x|Boltz-1]] and [[m:model-boltz-2|Boltz-2]]; one of DiffDock's co-first authors later co-founded Boltz PBC, which maintains the Boltz series."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-vina",
+      "model-boltz-2",
+      "model-neuralplexer3",
+      "model-alphafold3"
+    ]
+  },
+  "reading_notes": [
+    {
+      "zh": "它的基准数字多来自他人论文，口径不统一，只能当基线读。",
+      "en": "Most of its benchmark figures come from other papers under mixed protocols and should be read as a baseline only."
+    },
+    {
+      "zh": "自报的盲对接口径与物理有效性口径不同，不要互换。",
+      "en": "Its self-reported blind-docking protocol differs from physical-validity checks; do not swap them."
+    },
+    {
+      "zh": "虚拟筛选上它没有优势，姿态生成强不等于筛选强。",
+      "en": "It has no edge in virtual screening; strong pose generation does not imply strong screening."
+    },
+    {
+      "zh": "口袋已知时经典对接反而更高，但两者设置不同。",
+      "en": "Classical docking scores higher when the pocket is known, but the settings differ."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "开发方未在站内 benchmark 上自报，三条关系都来自第三方。",
+      "en": "The developers self-report on none of the site's benchmarks; all three relations come from third parties."
+    },
+    {
+      "zh": "PoseBusters 一条只是被引用作比较，不计入已建立关系。",
+      "en": "The PoseBusters line is cited as comparison only and does not count as an established relation."
+    },
+    {
+      "zh": "最近一次实质更新在 2024-02，之后只有修复与维护。",
+      "en": "The last substantive update was 2024-02, followed only by fixes and maintenance."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2210.01776",
+      "title": {
+        "zh": "DiffDock 论文",
+        "en": "DiffDock paper"
+      },
+      "kind": "preprint",
+      "date": {
+        "date": "2022-10-04",
+        "precision": "day",
+        "event_kind": "preprint-posted",
+        "basis": {
+          "zh": "arXiv v1",
+          "en": "arXiv v1"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://arxiv.org/abs/2210.01776",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.18396",
+      "title": {
+        "zh": "DiffDock-L 论文",
+        "en": "DiffDock-L paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/gcorso/DiffDock/releases",
+      "title": {
+        "zh": "DiffDock GitHub 版本页",
+        "en": "DiffDock GitHub releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.10743",
+      "title": {
+        "zh": "第三方对照表（共折叠论文）",
+        "en": "Third-party comparison table in a co-folding paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.01681",
+      "title": {
+        "zh": "第三方虚拟筛选评测",
+        "en": "Third-party virtual-screening study"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2505.01700v3",
+      "title": {
+        "zh": "benchmark 作者的评测论文",
+        "en": "Evaluation paper by the benchmark authors"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://arxiv.org/abs/2210.01776v2",
+      "date_found": "2026-12-09"
+    },
+    {
+      "field": "open_status.weights_license",
+      "was": {
+        "zh": "许可空缺",
+        "en": "Licence blank"
+      },
+      "now": {
+        "zh": "README 明文写代码与权重均为 MIT",
+        "en": "The README states that code and model weights are both MIT"
+      },
+      "source_url": "https://github.com/gcorso/DiffDock/blob/main/README.md",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/diffdock/"
+  },
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

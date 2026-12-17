@@ -1,457 +1,451 @@
 {
- "id": "model-profluent-e1",
- "kind": "model",
- "short_slug": "profluent-e1",
- "names": {
-  "display": {
-   "zh": "Profluent-E1",
-   "en": "Profluent-E1"
+  "id": "model-profluent-e1",
+  "kind": "model",
+  "short_slug": "profluent-e1",
+  "names": {
+    "display": {
+      "zh": "Profluent-E1",
+      "en": "Profluent-E1"
+    },
+    "full": null,
+    "aliases": [
+      "Profluent-E1",
+      "E1-600m"
+    ],
+    "ambiguous_aliases": [
+      "E1"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "Profluent-E1",
-   "E1-600m"
-  ],
-  "ambiguous_aliases": [
-   "E1"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "E1-150M",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-11-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本与权重同期发布",
-      "en": "Preprint and weights released together"
-     },
-     "event_kind": "new-weights",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
-     "verification": "partial",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "E1-150M",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-11-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本与权重同期发布",
+            "en": "Preprint and weights released together"
+          },
+          "event_kind": "new-weights",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
+          "verification": "partial",
+          "note": null
+        }
+      },
+      {
+        "name": "E1-300M",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-11-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本与权重同期发布",
+            "en": "Preprint and weights released together"
+          },
+          "event_kind": "new-weights",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
+          "verification": "partial",
+          "note": null
+        }
+      },
+      {
+        "name": "E1-600M",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-11-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本与权重同期发布",
+            "en": "Preprint and weights released together"
+          },
+          "event_kind": "new-weights",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
+          "verification": "partial",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "同一论文内的三个参数规模，共用训练集与许可；不含同机构的生成式模型",
+      "en": "Three parameter sizes from one paper sharing training set and licence; the sibling generative model is excluded"
     }
-   },
-   {
-    "name": "E1-300M",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-11-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本与权重同期发布",
-      "en": "Preprint and weights released together"
-     },
-     "event_kind": "new-weights",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
-     "verification": "partial",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "protein",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "检索增强的蛋白编码器，用于突变效应打分与表征",
+    "en": "Retrieval-augmented protein encoder for mutation-effect scoring and representation"
+  },
+  "org": {
+    "names": [
+      "Profluent"
+    ]
+  },
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "US"
+  ],
+  "model_class": {
+    "zh": "蛋白语言模型（检索增强编码器）",
+    "en": "Protein language model (retrieval-augmented encoder)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Profluent-E1 Clickthrough License Agreement (free, perpetual, commercial use allowed; attribution required; terminable on breach)",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码单独使用按 Apache-2.0；权重按开发方 clickthrough 协议，免费、可商用，须署名，违约可终止",
+      "en": "Code alone is Apache-2.0; weights fall under the developer's clickthrough licence: free, commercial use allowed, attribution required, terminable on breach"
     }
-   },
-   {
-    "name": "E1-600M",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-11-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本与权重同期发布",
-      "en": "Preprint and weights released together"
-     },
-     "event_kind": "new-weights",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
-     "verification": "partial",
-     "note": null
+  },
+  "first_release": {
+    "date": "2025-11-13",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "预印本 v1（权重同期上线）",
+      "en": "Preprint v1, with weights posted at the same time"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1101/2025.11.12.688125",
+    "verification": "unverified",
+    "note": {
+      "zh": "DOI 请求失败，日期本轮未复核",
+      "en": "The DOI request failed, so the date was not reverified this round"
     }
-   }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-11-09",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "权重仓库上线",
+        "en": "Weights repository posted"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
+      "verification": "unverified",
+      "note": {
+        "zh": "仓库日期不得作为首发依据，仅记录",
+        "en": "Repository dates may not serve as first-release evidence and are recorded only"
+      }
+    },
+    "paper_v1": {
+      "date": "2025-11-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2025.11.12.688125",
+      "verification": "unverified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-11-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "代码仓库公开",
+        "en": "Code repository made public"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/Profluent-AI/E1",
+      "verification": "unverified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2025-11-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "三个规模的权重公开",
+        "en": "Weights for three sizes made public"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
+      "verification": "unverified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-03-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "仓库变更日志条目",
+      "en": "Repository changelog entry"
+    },
+    "event_kind": "code-maintenance-only",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/Profluent-AI/E1",
+    "verification": "verified",
+    "description": {
+      "zh": "仓库变更日志记一次 MSA 采样代码的缺陷修复，其余未变；无新权重。",
+      "en": "The repository changelog records one bug fix in the MSA sampling code and nothing else; no new weights."
+    },
+    "note": null
+  },
+  "status": "maintained",
+  "status_note": {
+    "zh": "仅见维护性提交，无新版本或新权重",
+    "en": "Only maintenance commits; no new version or weights"
+  },
+  "what_it_does": {
+    "zh": "编码器模型，可只输入单条序列，也可把检索到的同源序列当作上下文，用于突变效应打分与表征。参数量小、支持检索，是它与同机构生成式模型 [[m:model-progen3|ProGen3]] 的分工；同方向的上下文学习模型还有 [[m:model-poet-2|PoET-2]]。",
+    "en": "An encoder that takes either a single sequence or retrieved homologues as context, used for mutation-effect scoring and representation. Its small size and retrieval mode set it apart from the sibling generative model [[m:model-progen3|ProGen3]]; [[m:model-poet-2|PoET-2]] works in the same in-context direction."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "开发方自行整理的基因组与宏基因组序列集，论文称训练用了约 4 万亿 token",
+        "en": "A genomic and metagenomic sequence set curated by the developer, with training reported at about 4 trillion tokens"
+      },
+      "source_url": "https://doi.org/10.1101/2025.11.12.688125"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "论文未说明该集合是否含授权数据",
+        "en": "The paper does not say whether the set contains licensed data"
+      },
+      "source_url": "https://doi.org/10.1101/2025.11.12.688125"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-02-proteingym",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "替换突变 assay 的零样本打分，仓库只给曲线图，不给逐模型数值，官方汇总表上也无条目",
+        "en": "Zero-shot scoring on substitution assays; the repository shows curves rather than per-model values and the official summary table holds no entry"
+      }
+    },
+    {
+      "benchmark_id": "bench-15-cameo",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "事后取该连续评测的靶点做无监督接触图，只有曲线",
+        "en": "Post-hoc use of that continuous evaluation's targets for unsupervised contact maps, curves only"
+      }
+    },
+    {
+      "benchmark_id": "bench-01-casp",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.11.12.688125v1.full",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "用某届 CASP 的靶点做长程接触图评测，数值在论文表格中，本轮未取到",
+        "en": "Long-range contact-map evaluation on one CASP round's targets; the values sit in a paper table and were not retrieved this round"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "同一论文内的三个参数规模，共用训练集与许可；不含同机构的生成式模型",
-   "en": "Three parameter sizes from one paper sharing training set and licence; the sibling generative model is excluded"
-  }
- },
- "family_null_reason": null,
- "domain": "protein",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "检索增强的蛋白编码器，用于突变效应打分与表征",
-  "en": "Retrieval-augmented protein encoder for mutation-effect scoring and representation"
- },
- "org": {
-  "names": [
-   "Profluent"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "与同量级蛋白语言模型对比",
+        "en": "Comparison with similar-size protein language models"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "仓库给参数量对指标的曲线，与两个开源编码器及两个上下文模型并列",
+        "en": "The repository plots size against metric alongside two open encoders and two in-context models"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": [
-   "profluent"
-  ]
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "蛋白语言模型（检索增强编码器）",
-  "en": "Protein language model (retrieval-augmented encoder)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Profluent-E1 Clickthrough License Agreement (free, perpetual, commercial use allowed; attribution required; terminable on breach)",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码单独使用按 Apache-2.0；权重按开发方 clickthrough 协议，免费、可商用，须署名，违约可终止",
-   "en": "Code alone is Apache-2.0; weights fall under the developer's clickthrough licence: free, commercial use allowed, attribution required, terminable on breach"
-  }
- },
- "first_release": {
-  "date": "2025-11-13",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "预印本 v1（权重同期上线）",
-   "en": "Preprint v1, with weights posted at the same time"
+  "claimed_advantage": {
+    "zh": "开发方称：同量级单序列模式优于两个常见开源编码器，检索增强后超过两个上下文学习模型；公开材料只给曲线，无数值。",
+    "en": "Developers report: the single-sequence mode beats two common open encoders at similar size and the retrieval mode surpasses two in-context models; the public material gives curves, not values."
   },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2025.11.12.688125",
-  "verification": "unverified",
-  "note": {
-   "zh": "DOI 请求失败，日期本轮未复核",
-   "en": "The DOI request failed, so the date was not reverified this round"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-11-09",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "权重仓库上线",
-    "en": "Weights repository posted"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
-   "verification": "unverified",
-   "note": {
-    "zh": "仓库日期不得作为首发依据，仅记录",
-    "en": "Repository dates may not serve as first-release evidence and are recorded only"
-   }
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "截至 2026-11-16 官方榜单文件中未检出该模型条目，也未检出第三方评测",
+    "en": "No entry for the model was found in the official leaderboard file as of 2026-11-16, and no third-party evaluation was found"
   },
-  "paper_v1": {
-   "date": "2025-11-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2025.11.12.688125",
-   "verification": "unverified",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "Profluent（Profluent Bio Inc.）是 2022 年成立、总部加州 Emeryville 的 AI 原生蛋白与基因编辑公司，自研 [[m:model-progen3|ProGen3]]、[[m:model-profluent-e1|Profluent-E1]] 与 AI 设计的基因编辑器 OpenCRISPR-1。",
+      "en": "Profluent (Profluent Bio Inc.) is an AI-native protein and gene-editing company founded in 2022 and headquartered in Emeryville, California. It builds [[m:model-progen3|ProGen3]], [[m:model-profluent-e1|Profluent-E1]] and the AI-designed gene editor OpenCRISPR-1 in house."
+    },
+    "funding": {
+      "zh": "2025-11-19 公告 1.06 亿美元融资，Altimeter Capital 与 Bezos Expeditions 联合领投，Spark Capital、Insight Partners、Air Street Capital 参投，公司称累计 1.5 亿美元，均为风投；估值未官方披露，据媒体报道接近 10 亿美元。",
+      "en": "On 2025-11-19 it announced US$106M co-led by Altimeter Capital and Bezos Expeditions, with Spark Capital, Insight Partners and Air Street Capital, bringing its stated total to US$150M, all venture capital. No valuation is officially disclosed; media reports put it near US$1B."
+    },
+    "products_partnerships": {
+      "zh": "2026-04-28 与 Eli Lilly 就 AI 设计的位点特异性重组酶签署多项目研究合作：Lilly 获独家许可，Profluent 获首付与研发资金（金额未披露），里程碑最高 22.5 亿美元并含分层特许权使用费；2026-09-30 与 BioMarin 合作设计酶疗法（条款未披露）；2026-12-01 发布蛋白工程自动化产品 Design Studio。",
+      "en": "On 2026-04-28 it signed a multi-programme research collaboration with Eli Lilly on AI-designed site-specific recombinases: Lilly gets exclusive licences; Profluent gets an undisclosed upfront and research funding, up to US$2.25B in milestones and tiered royalties. A BioMarin enzyme-therapy collaboration followed on 2026-09-30 (terms undisclosed), and the Design Studio protein-engineering product launched on 2026-12-01."
+    },
+    "related_models": [
+      "model-progen3",
+      "model-poet-2",
+      "model-esm-c"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-11-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "代码仓库公开",
-    "en": "Code repository made public"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/Profluent-AI/E1",
-   "verification": "unverified",
-   "note": null
-  },
-  "weights_release": {
-   "date": "2025-11-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "三个规模的权重公开",
-    "en": "Weights for three sizes made public"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/Profluent-Bio/E1-600m",
-   "verification": "unverified",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-03-09",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "仓库变更日志条目",
-   "en": "Repository changelog entry"
-  },
-  "event_kind": "code-maintenance-only",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/Profluent-AI/E1",
-  "verification": "verified",
-  "description": {
-   "zh": "仓库变更日志记一次 MSA 采样代码的缺陷修复，其余未变；无新权重。",
-   "en": "The repository changelog records one bug fix in the MSA sampling code and nothing else; no new weights."
-  },
-  "note": null
- },
- "status": "maintained",
- "status_note": {
-  "zh": "仅见维护性提交，无新版本或新权重",
-  "en": "Only maintenance commits; no new version or weights"
- },
- "what_it_does": {
-  "zh": "编码器模型，可只输入单条序列，也可把检索到的同源序列当作上下文，用于突变效应打分与表征。参数量小、支持检索，是它与同机构生成式模型 [[m:model-progen3|ProGen3]] 的分工；同方向的上下文学习模型还有 [[m:model-poet-2|PoET-2]]。",
-  "en": "An encoder that takes either a single sequence or retrieved homologues as context, used for mutation-effect scoring and representation. Its small size and retrieval mode set it apart from the sibling generative model [[m:model-progen3|ProGen3]]; [[m:model-poet-2|PoET-2]] works in the same in-context direction."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "开发方自行整理的基因组与宏基因组序列集，论文称训练用了约 4 万亿 token",
-    "en": "A genomic and metagenomic sequence set curated by the developer, with training reported at about 4 trillion tokens"
-   },
-   "source_url": "https://doi.org/10.1101/2025.11.12.688125"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "论文未说明该集合是否含授权数据",
-    "en": "The paper does not say whether the set contains licensed data"
-   },
-   "source_url": "https://doi.org/10.1101/2025.11.12.688125"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-02-proteingym",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "替换突变 assay 的零样本打分，仓库只给曲线图，不给逐模型数值，官方汇总表上也无条目",
-    "en": "Zero-shot scoring on substitution assays; the repository shows curves rather than per-model values and the official summary table holds no entry"
-   }
-  },
-  {
-   "benchmark_id": "bench-15-cameo",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "事后取该连续评测的靶点做无监督接触图，只有曲线",
-    "en": "Post-hoc use of that continuous evaluation's targets for unsupervised contact maps, curves only"
-   }
-  },
-  {
-   "benchmark_id": "bench-01-casp",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.11.12.688125v1.full",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "用某届 CASP 的靶点做长程接触图评测，数值在论文表格中，本轮未取到",
-    "en": "Long-range contact-map evaluation on one CASP round's targets; the values sit in a paper table and were not retrieved this round"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "与同量级蛋白语言模型对比",
-    "en": "Comparison with similar-size protein language models"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "仓库给参数量对指标的曲线，与两个开源编码器及两个上下文模型并列",
-    "en": "The repository plots size against metric alongside two open encoders and two in-context models"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：同量级单序列模式优于两个常见开源编码器，检索增强后超过两个上下文学习模型；公开材料只给曲线，无数值。",
-  "en": "Developers report: the single-sequence mode beats two common open encoders at similar size and the retrieval mode surpasses two in-context models; the public material gives curves, not values."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "截至 2026-11-16 官方榜单文件中未检出该模型条目，也未检出第三方评测",
-  "en": "No entry for the model was found in the official leaderboard file as of 2026-11-16, and no third-party evaluation was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "Profluent（Profluent Bio Inc.）是 2022 年成立、总部加州 Emeryville 的 AI 原生蛋白与基因编辑公司，自研 [[m:model-progen3|ProGen3]]、[[m:model-profluent-e1|Profluent-E1]] 与 AI 设计的基因编辑器 OpenCRISPR-1。",
-   "en": "Profluent (Profluent Bio Inc.) is an AI-native protein and gene-editing company founded in 2022 and headquartered in Emeryville, California. It builds [[m:model-progen3|ProGen3]], [[m:model-profluent-e1|Profluent-E1]] and the AI-designed gene editor OpenCRISPR-1 in house."
-  },
-  "funding": {
-   "zh": "2025-11-19 公告 1.06 亿美元融资，Altimeter Capital 与 Bezos Expeditions 联合领投，Spark Capital、Insight Partners、Air Street Capital 参投，公司称累计 1.5 亿美元，均为风投；估值未官方披露，据媒体报道接近 10 亿美元。",
-   "en": "On 2025-11-19 it announced US$106M co-led by Altimeter Capital and Bezos Expeditions, with Spark Capital, Insight Partners and Air Street Capital, bringing its stated total to US$150M, all venture capital. No valuation is officially disclosed; media reports put it near US$1B."
-  },
-  "products_partnerships": {
-   "zh": "2026-04-28 与 Eli Lilly 就 AI 设计的位点特异性重组酶签署多项目研究合作：Lilly 获独家许可，Profluent 获首付与研发资金（金额未披露），里程碑最高 22.5 亿美元并含分层特许权使用费；2026-09-30 与 BioMarin 合作设计酶疗法（条款未披露）；2026-12-01 发布蛋白工程自动化产品 Design Studio。",
-   "en": "On 2026-04-28 it signed a multi-programme research collaboration with Eli Lilly on AI-designed site-specific recombinases: Lilly gets exclusive licences; Profluent gets an undisclosed upfront and research funding, up to US$2.25B in milestones and tiered royalties. A BioMarin enzyme-therapy collaboration followed on 2026-09-30 (terms undisclosed), and the Design Studio protein-engineering product launched on 2026-12-01."
-  },
-  "related_models": [
-   "model-progen3",
-   "model-poet-2",
-   "model-esm-c"
+  "reading_notes": [
+    {
+      "zh": "论文与仓库只给曲线图，「超过某模型」只能当方向性声明，不能当可核数值。",
+      "en": "Paper and repository give curves only, so claims of beating another model read as directional, not as checkable numbers."
+    },
+    {
+      "zh": "检索增强模型与单序列模型在同一榜上不可直接比，要看模式再比。",
+      "en": "Retrieval-augmented and single-sequence models are not directly comparable on the same board; the mode must be matched first."
+    },
+    {
+      "zh": "接触图用的是连续评测与某届 CASP 的已发布靶点，属事后使用，不是参赛。",
+      "en": "The contact-map work reuses released targets from a continuous evaluation and one CASP round after the fact; it is not participation."
+    },
+    {
+      "zh": "训练集为自建私有整理，外部无法复现数据构成。",
+      "en": "The training set is a privately curated collection, so its composition cannot be reproduced externally."
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "论文与仓库只给曲线图，「超过某模型」只能当方向性声明，不能当可核数值。",
-   "en": "Paper and repository give curves only, so claims of beating another model read as directional, not as checkable numbers."
+  "caveats": [
+    {
+      "zh": "首发日来自预印本，本轮 DOI 请求失败，日期标未核实。",
+      "en": "The first-release date comes from the preprint; the DOI request failed this round, so it is marked unverified."
+    },
+    {
+      "zh": "公开材料无逐模型数值，所有对比结论不可复核。",
+      "en": "The public material carries no per-model values, so no comparison can be rechecked."
+    },
+    {
+      "zh": "官方榜单文件上没有该模型条目。",
+      "en": "The official leaderboard file holds no entry for the model."
+    },
+    {
+      "zh": "训练集是否含授权数据未披露。",
+      "en": "Whether the training set contains licensed data is not disclosed."
+    },
+    {
+      "zh": "最近一次事件只是代码缺陷修复，不是新版本。",
+      "en": "The latest event is a code bug fix, not a new version."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1101/2025.11.12.688125",
+      "title": {
+        "zh": "预印本 2025",
+        "en": "Preprint 2025"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.11.12.688125v1.full",
+      "title": {
+        "zh": "预印本全文",
+        "en": "Preprint full text"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Profluent-AI/E1",
+      "title": {
+        "zh": "代码仓库",
+        "en": "Code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/Profluent-Bio/E1-600m",
+      "title": {
+        "zh": "权重仓库（600M）",
+        "en": "Weights repository (600M)"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "open_status.weights_license",
+      "was": {
+        "zh": "权重许可留空，备注只称带署名要求的宽松许可",
+        "en": "The weights licence was empty and the note only described a permissive licence with attribution"
+      },
+      "now": {
+        "zh": "权重许可为 Profluent-E1 Clickthrough License Agreement：免费、可商用、须署名、违约可终止",
+        "en": "The weights licence is the Profluent-E1 Clickthrough License Agreement: free, commercial use allowed, attribution required, terminable on breach"
+      },
+      "source_url": "https://github.com/Profluent-AI/E1/blob/main/LICENSE",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.paper_v1",
+    "release_milestones.code_release",
+    "release_milestones.weights_release",
+    "training_data.b_private_licensed",
+    "benchmarks_reported"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/profluent-e1/"
   },
-  {
-   "zh": "检索增强模型与单序列模型在同一榜上不可直接比，要看模式再比。",
-   "en": "Retrieval-augmented and single-sequence models are not directly comparable on the same board; the mode must be matched first."
+  "names_full_null_reason": {
+    "zh": "论文标题用 E1 指代，未给展开全名",
+    "en": "The paper refers to it as E1 and gives no expanded form"
   },
-  {
-   "zh": "接触图用的是连续评测与某届 CASP 的已发布靶点，属事后使用，不是参赛。",
-   "en": "The contact-map work reuses released targets from a continuous evaluation and one CASP round after the fact; it is not participation."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-official-protocol": 1,
+      "retrospective-dataset-use": 2
+    }
   },
-  {
-   "zh": "训练集为自建私有整理，外部无法复现数据构成。",
-   "en": "The training set is a privately curated collection, so its composition cannot be reproduced externally."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发日来自预印本，本轮 DOI 请求失败，日期标未核实。",
-   "en": "The first-release date comes from the preprint; the DOI request failed this round, so it is marked unverified."
-  },
-  {
-   "zh": "公开材料无逐模型数值，所有对比结论不可复核。",
-   "en": "The public material carries no per-model values, so no comparison can be rechecked."
-  },
-  {
-   "zh": "官方榜单文件上没有该模型条目。",
-   "en": "The official leaderboard file holds no entry for the model."
-  },
-  {
-   "zh": "训练集是否含授权数据未披露。",
-   "en": "Whether the training set contains licensed data is not disclosed."
-  },
-  {
-   "zh": "最近一次事件只是代码缺陷修复，不是新版本。",
-   "en": "The latest event is a code bug fix, not a new version."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1101/2025.11.12.688125",
-   "title": {
-    "zh": "预印本 2025",
-    "en": "Preprint 2025"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2025.11.12.688125v1.full",
-   "title": {
-    "zh": "预印本全文",
-    "en": "Preprint full text"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Profluent-AI/E1",
-   "title": {
-    "zh": "代码仓库",
-    "en": "Code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/Profluent-Bio/E1-600m",
-   "title": {
-    "zh": "权重仓库（600M）",
-    "en": "Weights repository (600M)"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "open_status.weights_license",
-   "was": {
-    "zh": "权重许可留空，备注只称带署名要求的宽松许可",
-    "en": "The weights licence was empty and the note only described a permissive licence with attribution"
-   },
-   "now": {
-    "zh": "权重许可为 Profluent-E1 Clickthrough License Agreement：免费、可商用、须署名、违约可终止",
-    "en": "The weights licence is the Profluent-E1 Clickthrough License Agreement: free, commercial use allowed, attribution required, terminable on breach"
-   },
-   "source_url": "https://github.com/Profluent-AI/E1/blob/main/LICENSE",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.paper_v1",
-  "release_milestones.code_release",
-  "release_milestones.weights_release",
-  "training_data.b_private_licensed",
-  "benchmarks_reported"
- ],
- "as_of": "2026-12-13",
- "global_entity": "profluent",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-profluent-e1/",
-  "en": "/bio/benchmark/models/profluent-e1/"
- },
- "names_full_null_reason": {
-  "zh": "论文标题用 E1 指代，未给展开全名",
-  "en": "The paper refers to it as E1 and gives no expanded form"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-official-protocol": 1,
-   "retrospective-dataset-use": 2
-  }
- },
- "global_entity_null_reason": null,
- "status_head": null
+  "status_head": null
 }

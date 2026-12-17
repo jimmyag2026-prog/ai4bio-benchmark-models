@@ -1,447 +1,440 @@
 {
- "id": "model-foldseek",
- "kind": "model",
- "short_slug": "foldseek",
- "names": {
-  "display": {
-   "zh": "Foldseek",
-   "en": "Foldseek"
+  "id": "model-foldseek",
+  "kind": "model",
+  "short_slug": "foldseek",
+  "names": {
+    "display": {
+      "zh": "Foldseek",
+      "en": "Foldseek"
+    },
+    "full": null,
+    "aliases": [
+      "Foldseek",
+      "foldseek",
+      "Foldseek-Multimer",
+      "Foldseek 3Di",
+      "Foldseek-Interface"
+    ],
+    "ambiguous_aliases": [
+      "Foldseek2",
+      "Foldseek-derived 3Di tokens"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "Foldseek",
-   "foldseek",
-   "Foldseek-Multimer",
-   "Foldseek 3Di",
-   "Foldseek-Interface"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "Foldseek (monomer search and clustering)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2022-02-09",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "GitHub 首个发布 1-3c64211",
+            "en": "First GitHub release 1-3c64211"
+          },
+          "event_kind": "code-release",
+          "timestamp_utc": "2022-02-09T17:31:00Z",
+          "source_url": "https://github.com/steineggerlab/foldseek/releases",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "Foldseek-Multimer (complex alignment and clustering)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2024-04-14",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "bioRxiv 预印本",
+            "en": "bioRxiv preprint"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1101/2024.04.14.589414",
+          "verification": "partial",
+          "note": {
+            "zh": "取自 Crossref 的发布日期",
+            "en": "Date from Crossref"
+          }
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "一条记录覆盖单体搜索与复合物模块，二者共用同一仓库、许可与版本号",
+      "en": "One record covers monomer search and the complex module, which share one repository, licence and version line"
+    }
+  },
+  "family_null_reason": null,
+  "domain": "structure",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": [
-   "Foldseek2",
-   "Foldseek-derived 3Di tokens"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "Foldseek (monomer search and clustering)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2022-02-09",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "one_liner": {
+    "zh": "用学得的 3Di 结构字母表做蛋白结构快速搜索与聚类的开源工具",
+    "en": "Open-source tool that searches and clusters protein structures using a learned 3Di structural alphabet"
+  },
+  "org": {
+    "names": [
+      "Seoul National University (School of Biological Sciences; Artificial Intelligence Institute; Institute of Molecular Biology and Genetics)",
+      "Max Planck Institute for Multidisciplinary Sciences (Quantitative and Computational Biology Group), Göttingen",
+      "Campus Institute Data Science (CIDAS), Göttingen"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "KR",
+    "DE"
+  ],
+  "model_class": {
+    "zh": "结构比对与搜索工具（学得的字母表）",
+    "en": "Structure alignment and search tool"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "No separate weights file; the learned 3Di encoder ships inside the GPL-3.0 program (ProstT5 weights for sequence input are downloaded separately)",
+    "code_license": "GPL-3.0",
+    "license_changed": null,
+    "note": {
+      "zh": "GPLv3 开源；3Di 编码器随程序打包，无单独权重文件",
+      "en": "GPLv3 open source; the 3Di encoder is bundled with the program and there is no separate weights file"
+    }
+  },
+  "first_release": {
+    "date": "2022-02-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "GitHub 首个发布 1-3c64211",
       "en": "First GitHub release 1-3c64211"
-     },
-     "event_kind": "code-release",
-     "timestamp_utc": "2022-02-09T17:31:00Z",
-     "source_url": "https://github.com/steineggerlab/foldseek/releases",
-     "verification": "verified",
-     "note": null
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": "2022-02-09T17:31:00Z",
+    "source_url": "https://github.com/steineggerlab/foldseek/releases",
+    "verification": "verified",
+    "note": {
+      "zh": "同日 bioRxiv 预印本发布",
+      "en": "The bioRxiv preprint appeared the same day"
     }
-   },
-   {
-    "name": "Foldseek-Multimer (complex alignment and clustering)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2024-04-14",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "bioRxiv 预印本",
-      "en": "bioRxiv preprint"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1101/2024.04.14.589414",
-     "verification": "partial",
-     "note": {
-      "zh": "取自 Crossref 的发布日期",
-      "en": "Date from Crossref"
-     }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2022-02-09",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本",
+        "en": "bioRxiv preprint"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2022.02.07.479398",
+      "verification": "partial",
+      "note": {
+        "zh": "取自 Crossref 的发布日期",
+        "en": "Date from Crossref"
+      }
+    },
+    "journal_online": {
+      "date": "2023-05-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Biotechnology 发表（Foldseek 论文）",
+        "en": "Nature Biotechnology (Foldseek paper)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41587-023-01773-0",
+      "verification": "verified",
+      "note": {
+        "zh": "Crossref 在线日，与发布 6-29e2557 同日",
+        "en": "Crossref online date, the same day as release 6-29e2557"
+      }
+    },
+    "code_release": {
+      "date": "2022-02-09",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 首个发布 1-3c64211",
+        "en": "First GitHub release 1-3c64211"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2022-02-09T17:31:00Z",
+      "source_url": "https://github.com/steineggerlab/foldseek/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-12-01",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 发布 11-b853a93",
+      "en": "GitHub release 11-b853a93"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": "2026-12-01T03:37:00Z",
+    "source_url": "https://github.com/steineggerlab/foldseek/releases/tag/11-b853a93",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "第 11 版：加入 LoL-align 概率比对、界面搜索与聚类、增量结构聚类、TED 数据库；之后 12 月仍有提交",
+      "en": "Release 11 adds LoL-align probabilistic alignment, interface search and clustering, incremental structural clustering and TED databases; commits continued in 12/2026"
     }
-   }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "2026-12-01 发布第 11 版，仓库 12 月仍有提交",
+    "en": "Release 11 on 2026-12-01; commits continued in December"
+  },
+  "what_it_does": {
+    "zh": "把蛋白三级结构转成学得的 3Di 结构字母序列，再用 MMseqs2 式的序列搜索流程在大规模结构库中检索与聚类；Foldseek-Multimer 将其扩展到复合物比对。另可借 ProstT5 直接从序列预测 3Di，并有 GPU 版本。",
+    "en": "Converts protein tertiary structure into sequences of a learned 3Di structural alphabet and searches and clusters large structure databases with an MMseqs2-style sequence pipeline; Foldseek-Multimer extends this to complex alignment. ProstT5 can predict 3Di directly from sequence, and a GPU build exists."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "3Di 的 VQ-VAE 在 SCOPe40 上训练（按 fold 以 80/20 分为训练集与验证集）；另用 AlphaFold DB v1 抽样的 10 万个结构训练 E 值校准网络",
+        "en": "The 3Di VQ-VAE was trained on SCOPe40, split 80/20 by fold into training and validation sets; a separate E-value calibration network was trained on 100,000 structures sampled from AlphaFold DB v1"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文只用公开结构库",
+        "en": "The paper uses only public structure databases"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "已读论文中的评估均为计算评估",
+        "en": "Evaluations in the paper read are computational"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-67-venusx",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "VenusX pair-level InterPro family alignment, arXiv v1 Table 6, AUC (%), F50 / P50 by annotation type; Foldseek 3Di: Act 96.0 / 96.5, BindI 92.6 / 80.6, Evo 88.3 / 99.0, Motif 74.8 / 64.9, Dom not evaluated; 3Di-AA: 96.1 / 96.5, 92.6 / 80.1, 88.4 / 99.0, 74.7 / 64.7 (67a)",
+      "source_url": "https://arxiv.org/html/2505.11812v1",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "基准作者把它当对齐基线运行，标准差为三折；论文未写 Foldseek 版本号",
+        "en": "The benchmark authors ran it as an alignment baseline, with standard deviation over three folds; the paper gives no Foldseek version"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "一条记录覆盖单体搜索与复合物模块，二者共用同一仓库、许可与版本号",
-   "en": "One record covers monomer search and the complex module, which share one repository, licence and version line"
-  }
- },
- "family_null_reason": null,
- "domain": "structure",
- "domains_secondary": [
-  "protein"
- ],
- "one_liner": {
-  "zh": "用学得的 3Di 结构字母表做蛋白结构快速搜索与聚类的开源工具",
-  "en": "Open-source tool that searches and clusters protein structures using a learned 3Di structural alphabet"
- },
- "org": {
-  "names": [
-   "Seoul National University (School of Biological Sciences; Artificial Intelligence Institute; Institute of Molecular Biology and Genetics)",
-   "Max Planck Institute for Multidisciplinary Sciences (Quantitative and Computational Biology Group), Göttingen",
-   "Campus Institute Data Science (CIDAS), Göttingen"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "Foldseek 论文：SCOPe40 单域搜索",
+        "en": "Foldseek paper: SCOPe40 single-domain search"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "灵敏度为 Dali 的 86%、TM-align 的 88%、CE 的 133%，时间降低四到五个数量级",
+        "en": "Sensitivity 86% of Dali, 88% of TM-align and 133% of CE with four to five orders of magnitude less time"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "KR",
-  "DE"
- ],
- "model_class": {
-  "zh": "结构比对与搜索工具（学得的字母表）",
-  "en": "Structure alignment and search tool"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "No separate weights file; the learned 3Di encoder ships inside the GPL-3.0 program (ProstT5 weights for sequence input are downloaded separately)",
-  "code_license": "GPL-3.0",
-  "license_changed": null,
-  "note": {
-   "zh": "GPLv3 开源；3Di 编码器随程序打包，无单独权重文件",
-   "en": "GPLv3 open source; the 3Di encoder is bundled with the program and there is no separate weights file"
-  }
- },
- "first_release": {
-  "date": "2022-02-09",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 首个发布 1-3c64211",
-   "en": "First GitHub release 1-3c64211"
+  "claimed_advantage": {
+    "zh": "开发方称：灵敏度为 Dali 的 86%、TM-align 的 88%、CE 的 133%，计算时间降低四到五个数量级。",
+    "en": "Developers report: 86%, 88% and 133% of the sensitivities of Dali, TM-align and CE, with four to five orders of magnitude less computation time."
   },
-  "event_kind": "code-release",
-  "timestamp_utc": "2022-02-09T17:31:00Z",
-  "source_url": "https://github.com/steineggerlab/foldseek/releases",
-  "verification": "verified",
-  "note": {
-   "zh": "同日 bioRxiv 预印本发布",
-   "en": "The bioRxiv preprint appeared the same day"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2022-02-09",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本",
-    "en": "bioRxiv preprint"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2022.02.07.479398",
-   "verification": "partial",
-   "note": {
-    "zh": "取自 Crossref 的发布日期",
-    "en": "Date from Crossref"
-   }
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "VenusX 基准论文把它作为结构对齐基线：八个设置中 AUC 为 64.9% 至 99.0%，在三个设置居首。",
+    "en": "The VenusX benchmark paper runs it as a structural-alignment baseline: AUC from 64.9% to 99.0% over eight settings, first in three."
   },
-  "journal_online": {
-   "date": "2023-05-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Biotechnology 发表（Foldseek 论文）",
-    "en": "Nature Biotechnology (Foldseek paper)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41587-023-01773-0",
-   "verification": "verified",
-   "note": {
-    "zh": "Crossref 在线日，与发布 6-29e2557 同日",
-    "en": "Crossref online date, the same day as release 6-29e2557"
-   }
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "首尔大学生命科学学院、人工智能研究所与分子生物学与遗传学研究所，联合德国马克斯·普朗克多学科科学研究所（哥廷根）定量与计算生物学组的学术团队；署名单位另含哥廷根数据科学校园研究所（CIDAS）。",
+      "en": "An academic team at Seoul National University (School of Biological Sciences, Artificial Intelligence Institute, Institute of Molecular Biology and Genetics) with the Quantitative and Computational Biology Group at the Max Planck Institute for Multidisciplinary Sciences, Göttingen; the Campus Institute Data Science (CIDAS), Göttingen, is also listed."
+    },
+    "funding": {
+      "zh": "论文致谢韩国国家研究基金会、三星 DS 研究基金、首尔大学创新研究者计划与德国教育与研究部（horizontal4meta）；开放获取经费来自马克斯·普朗克学会。",
+      "en": "The paper acknowledges the National Research Foundation of Korea, the Samsung DS Research Fund, a Seoul National University researcher programme and the German Ministry for Education and Research (horizontal4meta); open access was funded by the Max Planck Society."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "官方网页服务器 search.foldseek.com 可搜 AlphaFold DB 与 PDB；同组的 MMseqs2 提供底层流程，另有 GPU 版与 StrucTTY 终端查看器。",
+      "en": "The official web server search.foldseek.com searches AlphaFold DB and PDB; the same group's MMseqs2 supplies the underlying pipeline, with a GPU build and the StrucTTY terminal viewer alongside."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-saprot"
+    ]
   },
-  "code_release": {
-   "date": "2022-02-09",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 首个发布 1-3c64211",
-    "en": "First GitHub release 1-3c64211"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2022-02-09T17:31:00Z",
-   "source_url": "https://github.com/steineggerlab/foldseek/releases",
-   "verification": "verified",
-   "note": null
+  "reading_notes": [
+    {
+      "zh": "它在 VenusX 里是对齐基线而非被训练的模型：按比对打分排序算 AUC，口径不同于深度学习模型。",
+      "en": "In VenusX it is an alignment baseline rather than a trained model: AUC comes from ranking alignment scores, unlike the deep-learning models."
+    },
+    {
+      "zh": "3Di 与 3Di-AA 两种模式数字几乎相同；同表纯序列的 BLAST 为 49.9% 至 71.7%。",
+      "en": "The 3Di and 3Di-AA modes give nearly the same numbers; sequence-only BLAST in the same table scores 49.9% to 71.7%."
+    },
+    {
+      "zh": "SaProt 等模型借用的 Foldseek 结构词元，不是本工具的成绩。",
+      "en": "Foldseek-derived structure tokens used by models such as SaProt are not results of this tool."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "本记录同时覆盖 Foldseek 与 Foldseek-Multimer；Multimer 论文本次未逐项核对。",
+      "en": "This record covers Foldseek and Foldseek-Multimer; the Multimer paper was not checked item by item."
+    },
+    {
+      "zh": "VenusX 数值取自 arXiv v1，Dom 设置未评；论文未写 Foldseek 版本。",
+      "en": "VenusX figures come from arXiv v1, the Dom setting was not evaluated, and the paper names no Foldseek version."
+    },
+    {
+      "zh": "它是搜索工具而非单一带权重的模型；数据库另行下载，AFDB50 默认需约 151 GB 内存。",
+      "en": "It is a search tool, not a single weights model; databases are downloaded separately and AFDB50 needs about 151 GB of RAM by default."
+    },
+    {
+      "zh": "第 11 版新增的 LoL-align 与界面搜索尚无独立评测被核到。",
+      "en": "No independent evaluation of the new LoL-align and interface search in release 11 was found."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/steineggerlab/foldseek",
+      "title": {
+        "zh": "官方仓库（README、GPL-3.0）",
+        "en": "Official repository (README, GPL-3.0)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/steineggerlab/foldseek/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/",
+      "title": {
+        "zh": "Foldseek 论文全文（公共存档）",
+        "en": "Foldseek paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41587-023-01773-0",
+      "title": {
+        "zh": "Foldseek 论文（DOI）",
+        "en": "Foldseek paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41592-025-02593-7",
+      "title": {
+        "zh": "Foldseek-Multimer 论文（Nature Methods）",
+        "en": "Foldseek-Multimer paper (Nature Methods)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2024.04.14.589414",
+      "title": {
+        "zh": "Foldseek-Multimer 预印本",
+        "en": "Foldseek-Multimer preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2505.11812v1",
+      "title": {
+        "zh": "VenusX 基准论文 v1（表 6）",
+        "en": "VenusX benchmark paper v1 (Table 6)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://search.foldseek.com",
+      "title": {
+        "zh": "官方网页服务器",
+        "en": "Official web server"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "training_data.a_public.detail",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "更正 3Di 训练数据：VQ-VAE 在 SCOPe40 上训练，AlphaFold DB v1 的 10 万个结构用于 E 值校准网络，而非 VQ-VAE。",
+        "en": "Corrected the 3Di training data: the VQ-VAE was trained on SCOPe40, and the 100,000 AlphaFold DB v1 structures trained the E-value calibration network, not the VQ-VAE."
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "release_milestones.paper_v1 (date from Crossref)",
+    "family.members[1].first_release (date from Crossref)",
+    "Foldseek-Multimer paper contents (not opened)",
+    "parameter count of the 3Di encoder",
+    "web server usage limits"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/foldseek/"
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-12-01",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 11-b853a93",
-   "en": "GitHub release 11-b853a93"
+  "names_full_null_reason": {
+    "zh": "官方只用 Foldseek 这一名称，未给展开",
+    "en": "Documentation and papers use only the name Foldseek and give no expansion"
   },
-  "event_kind": "new-version",
-  "timestamp_utc": "2026-12-01T03:37:00Z",
-  "source_url": "https://github.com/steineggerlab/foldseek/releases/tag/11-b853a93",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "第 11 版：加入 LoL-align 概率比对、界面搜索与聚类、增量结构聚类、TED 数据库；之后 12 月仍有提交",
-   "en": "Release 11 adds LoL-align probabilistic alignment, interface search and clustering, incremental structural clustering and TED databases; commits continued in 12/2026"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-12-01 发布第 11 版，仓库 12 月仍有提交",
-  "en": "Release 11 on 2026-12-01; commits continued in December"
- },
- "what_it_does": {
-  "zh": "把蛋白三级结构转成学得的 3Di 结构字母序列，再用 MMseqs2 式的序列搜索流程在大规模结构库中检索与聚类；Foldseek-Multimer 将其扩展到复合物比对。另可借 ProstT5 直接从序列预测 3Di，并有 GPU 版本。",
-  "en": "Converts protein tertiary structure into sequences of a learned 3Di structural alphabet and searches and clusters large structure databases with an MMseqs2-style sequence pipeline; Foldseek-Multimer extends this to complex alignment. ProstT5 can predict 3Di directly from sequence, and a GPU build exists."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "3Di 的 VQ-VAE 在 SCOPe40 上训练（按 fold 以 80/20 分为训练集与验证集）；另用 AlphaFold DB v1 抽样的 10 万个结构训练 E 值校准网络",
-    "en": "The 3Di VQ-VAE was trained on SCOPe40, split 80/20 by fold into training and validation sets; a separate E-value calibration network was trained on 100,000 structures sampled from AlphaFold DB v1"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/"
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "third-party-evaluation": 1
+    }
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文只用公开结构库",
-    "en": "The paper uses only public structure databases"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "已读论文中的评估均为计算评估",
-    "en": "Evaluations in the paper read are computational"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-67-venusx",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "VenusX pair-level InterPro family alignment, arXiv v1 Table 6, AUC (%), F50 / P50 by annotation type; Foldseek 3Di: Act 96.0 / 96.5, BindI 92.6 / 80.6, Evo 88.3 / 99.0, Motif 74.8 / 64.9, Dom not evaluated; 3Di-AA: 96.1 / 96.5, 92.6 / 80.1, 88.4 / 99.0, 74.7 / 64.7 (67a)",
-   "source_url": "https://arxiv.org/html/2505.11812v1",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "基准作者把它当对齐基线运行，标准差为三折；论文未写 Foldseek 版本号",
-    "en": "The benchmark authors ran it as an alignment baseline, with standard deviation over three folds; the paper gives no Foldseek version"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "Foldseek 论文：SCOPe40 单域搜索",
-    "en": "Foldseek paper: SCOPe40 single-domain search"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "灵敏度为 Dali 的 86%、TM-align 的 88%、CE 的 133%，时间降低四到五个数量级",
-    "en": "Sensitivity 86% of Dali, 88% of TM-align and 133% of CE with four to five orders of magnitude less time"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：灵敏度为 Dali 的 86%、TM-align 的 88%、CE 的 133%，计算时间降低四到五个数量级。",
-  "en": "Developers report: 86%, 88% and 133% of the sensitivities of Dali, TM-align and CE, with four to five orders of magnitude less computation time."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "VenusX 基准论文把它作为结构对齐基线：八个设置中 AUC 为 64.9% 至 99.0%，在三个设置居首。",
-  "en": "The VenusX benchmark paper runs it as a structural-alignment baseline: AUC from 64.9% to 99.0% over eight settings, first in three."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "首尔大学生命科学学院、人工智能研究所与分子生物学与遗传学研究所，联合德国马克斯·普朗克多学科科学研究所（哥廷根）定量与计算生物学组的学术团队；署名单位另含哥廷根数据科学校园研究所（CIDAS）。",
-   "en": "An academic team at Seoul National University (School of Biological Sciences, Artificial Intelligence Institute, Institute of Molecular Biology and Genetics) with the Quantitative and Computational Biology Group at the Max Planck Institute for Multidisciplinary Sciences, Göttingen; the Campus Institute Data Science (CIDAS), Göttingen, is also listed."
-  },
-  "funding": {
-   "zh": "论文致谢韩国国家研究基金会、三星 DS 研究基金、首尔大学创新研究者计划与德国教育与研究部（horizontal4meta）；开放获取经费来自马克斯·普朗克学会。",
-   "en": "The paper acknowledges the National Research Foundation of Korea, the Samsung DS Research Fund, a Seoul National University researcher programme and the German Ministry for Education and Research (horizontal4meta); open access was funded by the Max Planck Society."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "官方网页服务器 search.foldseek.com 可搜 AlphaFold DB 与 PDB；同组的 MMseqs2 提供底层流程，另有 GPU 版与 StrucTTY 终端查看器。",
-   "en": "The official web server search.foldseek.com searches AlphaFold DB and PDB; the same group's MMseqs2 supplies the underlying pipeline, with a GPU build and the StrucTTY terminal viewer alongside."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-saprot"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "它在 VenusX 里是对齐基线而非被训练的模型：按比对打分排序算 AUC，口径不同于深度学习模型。",
-   "en": "In VenusX it is an alignment baseline rather than a trained model: AUC comes from ranking alignment scores, unlike the deep-learning models."
-  },
-  {
-   "zh": "3Di 与 3Di-AA 两种模式数字几乎相同；同表纯序列的 BLAST 为 49.9% 至 71.7%。",
-   "en": "The 3Di and 3Di-AA modes give nearly the same numbers; sequence-only BLAST in the same table scores 49.9% to 71.7%."
-  },
-  {
-   "zh": "SaProt 等模型借用的 Foldseek 结构词元，不是本工具的成绩。",
-   "en": "Foldseek-derived structure tokens used by models such as SaProt are not results of this tool."
-  }
- ],
- "caveats": [
-  {
-   "zh": "本记录同时覆盖 Foldseek 与 Foldseek-Multimer；Multimer 论文本次未逐项核对。",
-   "en": "This record covers Foldseek and Foldseek-Multimer; the Multimer paper was not checked item by item."
-  },
-  {
-   "zh": "VenusX 数值取自 arXiv v1，Dom 设置未评；论文未写 Foldseek 版本。",
-   "en": "VenusX figures come from arXiv v1, the Dom setting was not evaluated, and the paper names no Foldseek version."
-  },
-  {
-   "zh": "它是搜索工具而非单一带权重的模型；数据库另行下载，AFDB50 默认需约 151 GB 内存。",
-   "en": "It is a search tool, not a single weights model; databases are downloaded separately and AFDB50 needs about 151 GB of RAM by default."
-  },
-  {
-   "zh": "第 11 版新增的 LoL-align 与界面搜索尚无独立评测被核到。",
-   "en": "No independent evaluation of the new LoL-align and interface search in release 11 was found."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/steineggerlab/foldseek",
-   "title": {
-    "zh": "官方仓库（README、GPL-3.0）",
-    "en": "Official repository (README, GPL-3.0)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/steineggerlab/foldseek/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/",
-   "title": {
-    "zh": "Foldseek 论文全文（公共存档）",
-    "en": "Foldseek paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41587-023-01773-0",
-   "title": {
-    "zh": "Foldseek 论文（DOI）",
-    "en": "Foldseek paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41592-025-02593-7",
-   "title": {
-    "zh": "Foldseek-Multimer 论文（Nature Methods）",
-    "en": "Foldseek-Multimer paper (Nature Methods)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2024.04.14.589414",
-   "title": {
-    "zh": "Foldseek-Multimer 预印本",
-    "en": "Foldseek-Multimer preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2505.11812v1",
-   "title": {
-    "zh": "VenusX 基准论文 v1（表 6）",
-    "en": "VenusX benchmark paper v1 (Table 6)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://search.foldseek.com",
-   "title": {
-    "zh": "官方网页服务器",
-    "en": "Official web server"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "training_data.a_public.detail",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "更正 3Di 训练数据：VQ-VAE 在 SCOPe40 上训练，AlphaFold DB v1 的 10 万个结构用于 E 值校准网络，而非 VQ-VAE。",
-    "en": "Corrected the 3Di training data: the VQ-VAE was trained on SCOPe40, and the 100,000 AlphaFold DB v1 structures trained the E-value calibration network, not the VQ-VAE."
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869269/",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "release_milestones.paper_v1 (date from Crossref)",
-  "family.members[1].first_release (date from Crossref)",
-  "Foldseek-Multimer paper contents (not opened)",
-  "parameter count of the 3Di encoder",
-  "web server usage limits"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-foldseek/",
-  "en": "/bio/benchmark/models/foldseek/"
- },
- "names_full_null_reason": {
-  "zh": "官方只用 Foldseek 这一名称，未给展开",
-  "en": "Documentation and papers use only the name Foldseek and give no expansion"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "third-party-evaluation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

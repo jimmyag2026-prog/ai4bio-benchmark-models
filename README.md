@@ -14,7 +14,24 @@ AI for Bio 模型与评测基准的结构化数据集：模型、benchmark、模
 | Funding rounds | 237 |
 | Access links (weights, code, hosted, API) | 1,049 |
 
-The same data is browsable at <https://sparkscience.xyz/bio/benchmark/> (English) and <https://jimmyresearch.com/AI4S/bio/benchmarks/> (中文). The `site_path_*` columns are paths on those two sites.
+The same data is browsable at <https://sparkscience.xyz/bio/benchmark/>. The `site_path` column is a path on that site.
+
+**License:** CC BY-NC 4.0 for non-commercial use. Commercial use requires a separate written license; see [COMMERCIAL.md](COMMERCIAL.md).
+
+非商业使用遵循 CC BY-NC 4.0；任何商业使用须事先取得书面授权，见 [COMMERCIAL.md](COMMERCIAL.md)。欢迎通过 PR 修正和补充，规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## Use it directly
+
+Pin a release tag so the data you reference does not change under you:
+
+```python
+import pandas as pd
+base = "https://raw.githubusercontent.com/jimmyag2026-prog/ai4bio-benchmark-models/v2026.12.13/tables/"
+models = pd.read_csv(base + "models.csv")
+pairings = pd.read_csv(base + "pairings.csv")
+```
+
+Replace the tag with `main` to follow the latest merged data. A single record is at `…/<tag>/data/models/model-alphafold3.json`. Releases are listed in [CHANGELOG.md](CHANGELOG.md); cite the dataset using [CITATION.cff](CITATION.cff).
 
 ## Layout
 
@@ -29,6 +46,7 @@ data/                     source of truth (JSON, bilingual zh/en)
   stale_models.json         models with no substantive update in 2026
 tables/                   flat CSVs generated from data/ (for spreadsheets and pandas)
 scripts/build_tables.py   regenerates tables/ from data/
+scripts/validate.py       checks IDs, cross-references and that tables/ is current (also runs on every PR)
 ```
 
 ## Tables
@@ -88,18 +106,21 @@ The CSVs carry the main fields only. Long-form fields (what the model does, trai
 
 **Model `access_type`**: `open-weights`, `gated-weights`, `code-only`, `api-only`, `web-server-only`, `partner-only`, `mixed`, `not-available`.
 
+## Text conventions
+
+Long-form text fields link to other records inline as `[[m:model-id|Label]]` (model) and `[[b:bench-id|Label]]` (benchmark).
+
 ## Caveats
 
-- This is a point-in-time snapshot. Licenses, funding figures and leaderboard positions change.
+- Each release is a point-in-time snapshot. Licenses, funding figures and leaderboard positions change.
 - Each record lists its own `unverified_fields`, `corrections` and `sources`. Check them before relying on a specific value.
 - Funding totals and valuations come from public reports; `verification` and `total_raised_basis` say how each figure was derived.
-- License fields summarize the terms as read on the snapshot date. They are not legal advice; read the original terms before use.
+- License fields for the listed models summarize their terms as read on the snapshot date. They are not legal advice; read the original terms before use.
 - English names are missing for some protocols (87 of 113 have one).
+- 25 pairings do not have an `evidence_url` yet.
 
-## Rebuild the tables
+## Contributing and updates
 
-```
-python3 scripts/build_tables.py
-```
+Corrections and additions go through pull requests: edit the JSON under `data/`, run `python3 scripts/build_tables.py` and `python3 scripts/validate.py`, and open a PR. Details and the licensing terms for contributions are in [CONTRIBUTING.md](CONTRIBUTING.md). To report a problem without editing files, open an issue.
 
-No dependencies beyond the Python standard library.
+Merged changes land on `main`. Tagged releases (`vYYYY.MM.DD`) are cut from `main` and are the stable references. The scripts need only the Python standard library.

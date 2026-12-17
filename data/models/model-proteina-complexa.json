@@ -1,551 +1,544 @@
 {
- "id": "model-proteina-complexa",
- "kind": "model",
- "short_slug": "proteina-complexa",
- "names": {
-  "display": {
-   "zh": "Proteina-Complexa",
-   "en": "Proteina-Complexa"
+  "id": "model-proteina-complexa",
+  "kind": "model",
+  "short_slug": "proteina-complexa",
+  "names": {
+    "display": {
+      "zh": "Proteina-Complexa",
+      "en": "Proteina-Complexa"
+    },
+    "full": null,
+    "aliases": [
+      "Proteina-Complexa"
+    ],
+    "ambiguous_aliases": [
+      "Proteina"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "Proteina-Complexa"
+  "family": null,
+  "family_null_reason": {
+    "zh": "前作 Proteina / [[m:model-la-proteina|La-Proteina]] 与下游酶设计模型各有自己的记录，不并为家族",
+    "en": "The predecessors Proteina / [[m:model-la-proteina|La-Proteina]] and the downstream enzyme-design model have their own records; no family entry"
+  },
+  "domain": "protein",
+  "domains_secondary": [
+    "generation",
+    "small-molecule"
   ],
-  "ambiguous_aliases": [
-   "Proteina"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "前作 Proteina / [[m:model-la-proteina|La-Proteina]] 与下游酶设计模型各有自己的记录，不并为家族",
-  "en": "The predecessors Proteina / [[m:model-la-proteina|La-Proteina]] and the downstream enzyme-design model have their own records; no family entry"
- },
- "domain": "protein",
- "domains_secondary": [
-  "generation",
-  "small-molecule"
- ],
- "one_liner": {
-  "zh": "全原子 binder 设计模型，生成式预训练加测试时算力扩展",
-  "en": "All-atom binder design model combining generative pretraining with test-time compute"
- },
- "org": {
-  "names": [
-   "NVIDIA (Fundamental Generative AI Research Group, GenAIR)"
+  "one_liner": {
+    "zh": "全原子 binder 设计模型，生成式预训练加测试时算力扩展",
+    "en": "All-atom binder design model combining generative pretraining with test-time compute"
+  },
+  "org": {
+    "names": [
+      "NVIDIA (Fundamental Generative AI Research Group, GenAIR)"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "设计（全原子 binder 生成 + 测试时优化）",
-  "en": "Design (all-atom binder generation + test-time optimisation)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "NVIDIA Open Model License (Hugging Face tag nvidia-open-model-license; repository licenses/license_weights.txt; 'Models are commercially usable')",
-  "code_license": "Apache-2.0 (repository licenses/license_code.txt; root LICENSE only points to the licenses/ folder, so GitHub shows NOASSERTION)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0；三个检查点在 HF 与 NGC 公开，HF 无门槛，NVIDIA 开放模型许可允许商用",
-   "en": "Code is Apache-2.0; the three checkpoints are public on Hugging Face (no gate) and NGC under the NVIDIA Open Model License, which allows commercial use"
-  }
- },
- "first_release": {
-  "date": "2026-01-26",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "开发机构研究页公布（会议 Oral 论文）",
-   "en": "Developer research page publication (conference oral paper)"
+  "model_class": {
+    "zh": "设计（全原子 binder 生成 + 测试时优化）",
+    "en": "Design (all-atom binder generation + test-time optimisation)"
   },
-  "event_kind": "official-announcement",
-  "timestamp_utc": null,
-  "source_url": "https://research.nvidia.com/publication/2026-01_proteina-complexa-scaling-atomistic-protein-binder-design-generative",
-  "verification": "verified",
-  "note": {
-   "zh": "最早可证公开证据；方法论文 arXiv v1 为 2026-03-30",
-   "en": "Earliest sourced public evidence; the method paper's arXiv v1 is 2026-03-30"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2026-01-26",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "研究页公布",
-    "en": "Research page publication"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://research.nvidia.com/publication/2026-01_proteina-complexa-scaling-atomistic-protein-binder-design-generative",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "NVIDIA Open Model License (Hugging Face tag nvidia-open-model-license; repository licenses/license_weights.txt; 'Models are commercially usable')",
+    "code_license": "Apache-2.0 (repository licenses/license_code.txt; root LICENSE only points to the licenses/ folder, so GitHub shows NOASSERTION)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0；三个检查点在 HF 与 NGC 公开，HF 无门槛，NVIDIA 开放模型许可允许商用",
+      "en": "Code is Apache-2.0; the three checkpoints are public on Hugging Face (no gate) and NGC under the NVIDIA Open Model License, which allows commercial use"
+    }
   },
-  "paper_v1": {
-   "date": "2026-03-30",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "方法论文 arXiv v1",
-    "en": "Method paper arXiv v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2603.27950",
-   "verification": "verified",
-   "note": null
+  "first_release": {
+    "date": "2026-01-26",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "开发机构研究页公布（会议 Oral 论文）",
+      "en": "Developer research page publication (conference oral paper)"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://research.nvidia.com/publication/2026-01_proteina-complexa-scaling-atomistic-protein-binder-design-generative",
+    "verification": "verified",
+    "note": {
+      "zh": "最早可证公开证据；方法论文 arXiv v1 为 2026-03-30",
+      "en": "Earliest sourced public evidence; the method paper's arXiv v1 is 2026-03-30"
+    }
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-03-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 1.0.0 提交",
-    "en": "GitHub 1.0.0 commit"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
-   "verification": "partial",
-   "note": {
-    "zh": "站上原记 03-15，差异在时区级",
-    "en": "The site recorded 03-15; the difference is timezone-level"
-   }
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2026-01-26",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "研究页公布",
+        "en": "Research page publication"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://research.nvidia.com/publication/2026-01_proteina-complexa-scaling-atomistic-protein-binder-design-generative",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2026-03-30",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "方法论文 arXiv v1",
+        "en": "Method paper arXiv v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2603.27950",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-03-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 1.0.0 提交",
+        "en": "GitHub 1.0.0 commit"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
+      "verification": "partial",
+      "note": {
+        "zh": "站上原记 03-15，差异在时区级",
+        "en": "The site recorded 03-15; the difference is timezone-level"
+      }
+    },
+    "weights_release": {
+      "date": "2026-03-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "模型目录上线检查点（binder / 配体 / 酶 motif 三套）",
+        "en": "Checkpoints on the model catalogue (binder / ligand / enzyme-motif sets)"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/clara/models/proteina_complexa",
+      "verification": "partial",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2026-01-26",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "研究页",
+        "en": "Research page"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://research.nvidia.com/publication/2026-01_proteina-complexa-scaling-atomistic-protein-binder-design-generative",
+      "verification": "verified",
+      "note": null
+    }
   },
-  "weights_release": {
-   "date": "2026-03-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "模型目录上线检查点（binder / 配体 / 酶 motif 三套）",
-    "en": "Checkpoints on the model catalogue (binder / ligand / enzyme-motif sets)"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/clara/models/proteina_complexa",
-   "verification": "partial",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2026-01-26",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "研究页",
-    "en": "Research page"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://research.nvidia.com/publication/2026-01_proteina-complexa-scaling-atomistic-protein-binder-design-generative",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-09-18",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "湿实验预印本 posted（与方法论文分开）",
-   "en": "Wet-lab preprint posted (separate from the method paper)"
-  },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-  "verification": "verified",
-  "description": {
-   "zh": "湿实验战役的预印本上线；此前为方法论文 v1（2026-03-30）、代码与检查点（2026-03-16）、研究页（2026-01-26）。之后到 2026-11-11 的提交为安装与环境改动",
-   "en": "The wet-lab campaign preprint went up; earlier distinct events are the method paper v1 (2026-03-30), code and checkpoints (2026-03-16) and the research page (2026-01-26). Commits through 2026-11-11 are install and environment changes"
-  },
-  "note": {
-   "zh": "原记为代码发布，kind 改为预印本上线",
-   "en": "Previously recorded as a code release; kind corrected to preprint posted"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有预印本与代码活动",
-  "en": "Preprint and code activity within 12 months"
- },
- "what_it_does": {
-  "zh": "把生成建模与幻觉式序列优化统一，直接生成 binder 的序列与结构，不需单独逆折叠步骤，并在推理时投入更多算力提高命中率；分阶段训练（单体、合成二聚体、PDB 多聚体、蛋白-配体对），另扩展到小分子靶点与酶 motif 设计。与 [[m:model-boltzgen|BoltzGen]] 同为开源生成式 binder 设计，与 [[m:model-rfdiffusion2-3|RFdiffusion2/3]] 相比更强调测试时算力与合成数据规模。",
-  "en": "Unifies generative modelling with hallucination-style sequence optimisation, emitting binder sequence and structure directly without a separate inverse-folding step and spending extra compute at inference to raise hit rates; staged training (monomers, synthetic dimers, PDB multimers, protein-ligand pairs) with extensions to small-molecule targets and enzyme motif design. Like [[m:model-boltzgen|BoltzGen]] it is open generative binder design; compared with [[m:model-rfdiffusion2-3|RFdiffusion2/3]] it leans on test-time compute and synthetic data scale."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "前作的 4,600 万结构-序列对、PDB 多聚体、[[b:bench-30-plinder|PLINDER]] 蛋白-配体对，另加合成二聚体数据集",
-    "en": "The predecessor's 46M structure-sequence pairs, PDB multimers, [[b:bench-30-plinder|PLINDER]] protein-ligand pairs, plus a synthetic dimer dataset"
-   },
-   "source_url": "https://arxiv.org/abs/2603.27950"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "未见把湿实验结果回灌训练的说法",
-    "en": "No claim of feeding wet-lab results back into training"
-   },
-   "source_url": "https://arxiv.org/abs/2603.27950"
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "大规模合作湿实验仅用于验证",
-    "en": "Large partner wet-lab campaign used for validation only"
-   },
-   "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "全对全多重噬菌体展示筛选",
-    "en": "All-to-all multiplexed phage display"
-   },
-   "targets": 127,
-   "designs_tested": 1015870,
-   "hits": 115,
-   "denominator_basis": {
-    "zh": "1,015,870 条设计序列在一次多重战役中对 127 个靶点读出",
-    "en": "1,015,870 designed sequences screened against 127 targets in one multiplexed campaign"
-   },
-   "success_rate": "在靶 115/127（91%）；靶点特异 92/127（72%）；多特异 78/127（61%） | on-target 115/127 (91%); target-specific 92/127 (72%); poly-specific 78/127 (61%)",
-   "affinity_best": null,
-   "version": "wet-lab preprint (posted 2026-09-18), not the method paper",
-   "source_type": "self",
-   "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-   "date": {
+  "latest_update": {
     "date": "2026-09-18",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "湿实验预印本 posted",
-     "en": "Wet-lab preprint posted"
+      "zh": "湿实验预印本 posted（与方法论文分开）",
+      "en": "Wet-lab preprint posted (separate from the method paper)"
     },
     "event_kind": "paper-revision",
     "timestamp_utc": null,
     "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
     "verification": "verified",
-    "note": null
-   },
-   "verification": "verified",
-   "executor": {
-    "zh": "合作实验室执行，不是独立复现",
-    "en": "Partner-lab executed; not independent replication"
-   },
-   "unverified_marker": null,
-   "note": {
-    "zh": "特异与多特异两集不互斥；133 是包含该 127 靶面板的项目级总数，严禁相加",
-    "en": "Specific and poly-specific sets are not mutually exclusive; 133 is the programme-wide total that contains this 127-target panel and must never be added to it"
-   }
-  },
-  {
-   "campaign": {
-    "zh": "算力匹配对照（计算与实验混合）",
-    "en": "Compute-matched comparison (computational and experimental mix)"
-   },
-   "targets": 83,
-   "designs_tested": 32469,
-   "hits": 702,
-   "denominator_basis": {
-    "zh": "83 个靶点、32,469 条共设计序列；702 个在靶命中，其中 607 个特异",
-    "en": "83 targets, 32,469 codesigned sequences; 702 on-target hits of which 607 specific"
-   },
-   "success_rate": "1.87%",
-   "affinity_best": null,
-   "version": "method paper",
-   "source_type": "self",
-   "source_url": "https://arxiv.org/abs/2603.27950",
-   "date": {
-    "date": "2026-03-30",
-    "precision": "day",
-    "year_hint": null,
-    "basis": {
-     "zh": "方法论文 v1",
-     "en": "Method paper v1"
+    "description": {
+      "zh": "湿实验战役的预印本上线；此前为方法论文 v1（2026-03-30）、代码与检查点（2026-03-16）、研究页（2026-01-26）。之后到 2026-11-11 的提交为安装与环境改动",
+      "en": "The wet-lab campaign preprint went up; earlier distinct events are the method paper v1 (2026-03-30), code and checkpoints (2026-03-16) and the research page (2026-01-26). Commits through 2026-11-11 are install and environment changes"
     },
-    "event_kind": "paper-revision",
-    "timestamp_utc": null,
-    "source_url": "https://arxiv.org/abs/2603.27950",
-    "verification": "verified",
-    "note": null
-   },
-   "verification": "verified",
-   "executor": {
-    "zh": "开发方自报",
-    "en": "Developer-reported"
-   },
-   "unverified_marker": null,
-   "note": {
-    "zh": "同表中的对照数字出自开发方自己的运行，不是独立重跑",
-    "en": "Comparator numbers in the same table are the developers' own runs, not independent re-runs"
-   }
-  }
- ],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-28-adaptyv",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "项目页写明参赛并链到组织方页面，但组织方页面未检出模型名，按口径归为组织方未确认的自报参赛",
-    "en": "The project page states participation and links the organiser page, which does not name the model; recorded as self-reported participation the organiser has not confirmed"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "酶 motif 设计任务集（41 项）",
-    "en": "Enzyme motif design task set (41 tasks)"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "论文报告原子级 motif 酶设计 41 项任务，与前代设计模型对比；该任务集不在 44 项内",
-    "en": "The paper reports 41 atomic-motif enzyme tasks against an earlier design model; that task set is outside the 44"
-   },
-   "source_type": "self"
+    "note": {
+      "zh": "原记为代码发布，kind 改为预印本上线",
+      "en": "Previously recorded as a code release; kind corrected to preprint posted"
+    }
   },
-  {
-   "label": {
-    "zh": "自建全对全湿实验面板",
-    "en": "Own all-to-all wet-lab panel"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "127 靶点面板为开发方自建读出，不是公开 benchmark",
-    "en": "The 127-target panel is a developer-built readout, not a public benchmark"
-   },
-   "source_type": "self"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有预印本与代码活动",
+    "en": "Preprint and code activity within 12 months"
   },
-  {
-   "label": {
-    "zh": "合作战役（项目级 133 靶点口径）",
-    "en": "Partner campaign (programme-wide 133-target framing)"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "项目页称超百万候选覆盖 133 个靶点，127 靶面板是其子集",
-    "en": "The project page cites over a million candidates across 133 targets; the 127-target panel is a subset"
-   },
-   "source_type": "self"
+  "what_it_does": {
+    "zh": "把生成建模与幻觉式序列优化统一，直接生成 binder 的序列与结构，不需单独逆折叠步骤，并在推理时投入更多算力提高命中率；分阶段训练（单体、合成二聚体、PDB 多聚体、蛋白-配体对），另扩展到小分子靶点与酶 motif 设计。与 [[m:model-boltzgen|BoltzGen]] 同为开源生成式 binder 设计，与 [[m:model-rfdiffusion2-3|RFdiffusion2/3]] 相比更强调测试时算力与合成数据规模。",
+    "en": "Unifies generative modelling with hallucination-style sequence optimisation, emitting binder sequence and structure directly without a separate inverse-folding step and spending extra compute at inference to raise hit rates; staged training (monomers, synthetic dimers, PDB multimers, protein-ligand pairs) with extensions to small-molecule targets and enzyme motif design. Like [[m:model-boltzgen|BoltzGen]] it is open generative binder design; compared with [[m:model-rfdiffusion2-3|RFdiffusion2/3]] it leans on test-time compute and synthetic data scale."
   },
-  {
-   "label": {
-    "zh": "算力匹配的计算成功率对比",
-    "en": "Compute-matched in-silico success comparison"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "摘要称在同等算力下计算成功率高于既有生成与幻觉方法",
-    "en": "The abstract claims higher in-silico success than prior generative and hallucination methods at matched compute"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：合成二聚体数据预训练加测试时算力，使计算成功率高于既有方法，并在 127 靶点合并筛选中 91% 的靶点拿到在靶命中。",
-  "en": "Developers report: pretraining on synthetic dimer data plus test-time compute gives higher in-silico success than prior methods, with on-target hits for 91% of 127 targets in a pooled screen."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "湿实验由合作实验室执行、结果由开发方汇总；未检出独立评测",
-  "en": "Wet-lab work was partner-executed and developer-compiled; no independent evaluation found"
- },
- "background": {
-  "org_profile": {
-   "zh": "开发方是 NVIDIA（纳斯达克代码 NVDA，总部加州 Santa Clara）Learning and Perception Research 下属的基础生成式 AI 研究组（GenAIR），模型列入 NVIDIA Clara 开放模型，资金来自公司研发预算。论文（ICLR 2026）合著单位含牛津大学、Mila、蒙特利尔大学、HEC Montréal、AITHYRA 与首尔国立大学。",
-   "en": "Developed by NVIDIA's Fundamental Generative AI Research (GenAIR) group within Learning and Perception Research (NVIDIA: Nasdaq NVDA, Santa Clara, California); the model is part of NVIDIA Clara open models and funded from corporate R&D. Co-authors of the ICLR 2026 paper are at the University of Oxford, Mila, Université de Montréal, HEC Montréal, AITHYRA and Seoul National University."
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "前作的 4,600 万结构-序列对、PDB 多聚体、[[b:bench-30-plinder|PLINDER]] 蛋白-配体对，另加合成二聚体数据集",
+        "en": "The predecessor's 46M structure-sequence pairs, PDB multimers, [[b:bench-30-plinder|PLINDER]] protein-ligand pairs, plus a synthetic dimer dataset"
+      },
+      "source_url": "https://arxiv.org/abs/2603.27950"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "未见把湿实验结果回灌训练的说法",
+        "en": "No claim of feeding wet-lab results back into training"
+      },
+      "source_url": "https://arxiv.org/abs/2603.27950"
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "大规模合作湿实验仅用于验证",
+        "en": "Large partner wet-lab campaign used for validation only"
+      },
+      "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/"
+    }
   },
-  "funding": null,
-  "products_partnerships": {
-   "zh": "项目页列出的湿实验合作方为 Manifold Bio、CRO 公司 Viva Biotech、Novo Nordisk，以及 Duke University、University of Cambridge、LMU Munich、Leipzig University 四所大学，多为验证合作，未披露金额。",
-   "en": "The project page lists wet-lab partners Manifold Bio, the CRO Viva Biotech, Novo Nordisk, and four universities: Duke, Cambridge, LMU Munich and Leipzig. These are mostly validation collaborations with undisclosed terms."
-  },
-  "related_models": [
-   "model-la-proteina",
-   "model-rfdiffusion2-3",
-   "model-boltzgen",
-   "model-proteina"
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "全对全多重噬菌体展示筛选",
+        "en": "All-to-all multiplexed phage display"
+      },
+      "targets": 127,
+      "designs_tested": 1015870,
+      "hits": 115,
+      "denominator_basis": {
+        "zh": "1,015,870 条设计序列在一次多重战役中对 127 个靶点读出",
+        "en": "1,015,870 designed sequences screened against 127 targets in one multiplexed campaign"
+      },
+      "success_rate": "在靶 115/127（91%）；靶点特异 92/127（72%）；多特异 78/127（61%） | on-target 115/127 (91%); target-specific 92/127 (72%); poly-specific 78/127 (61%)",
+      "affinity_best": null,
+      "version": "wet-lab preprint (posted 2026-09-18), not the method paper",
+      "source_type": "self",
+      "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+      "date": {
+        "date": "2026-09-18",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "湿实验预印本 posted",
+          "en": "Wet-lab preprint posted"
+        },
+        "event_kind": "paper-revision",
+        "timestamp_utc": null,
+        "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+        "verification": "verified",
+        "note": null
+      },
+      "verification": "verified",
+      "executor": {
+        "zh": "合作实验室执行，不是独立复现",
+        "en": "Partner-lab executed; not independent replication"
+      },
+      "unverified_marker": null,
+      "note": {
+        "zh": "特异与多特异两集不互斥；133 是包含该 127 靶面板的项目级总数，严禁相加",
+        "en": "Specific and poly-specific sets are not mutually exclusive; 133 is the programme-wide total that contains this 127-target panel and must never be added to it"
+      }
+    },
+    {
+      "campaign": {
+        "zh": "算力匹配对照（计算与实验混合）",
+        "en": "Compute-matched comparison (computational and experimental mix)"
+      },
+      "targets": 83,
+      "designs_tested": 32469,
+      "hits": 702,
+      "denominator_basis": {
+        "zh": "83 个靶点、32,469 条共设计序列；702 个在靶命中，其中 607 个特异",
+        "en": "83 targets, 32,469 codesigned sequences; 702 on-target hits of which 607 specific"
+      },
+      "success_rate": "1.87%",
+      "affinity_best": null,
+      "version": "method paper",
+      "source_type": "self",
+      "source_url": "https://arxiv.org/abs/2603.27950",
+      "date": {
+        "date": "2026-03-30",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "方法论文 v1",
+          "en": "Method paper v1"
+        },
+        "event_kind": "paper-revision",
+        "timestamp_utc": null,
+        "source_url": "https://arxiv.org/abs/2603.27950",
+        "verification": "verified",
+        "note": null
+      },
+      "verification": "verified",
+      "executor": {
+        "zh": "开发方自报",
+        "en": "Developer-reported"
+      },
+      "unverified_marker": null,
+      "note": {
+        "zh": "同表中的对照数字出自开发方自己的运行，不是独立重跑",
+        "en": "Comparator numbers in the same table are the developers' own runs, not independent re-runs"
+      }
+    }
   ],
-  "funding_null_reason": {
-   "zh": "公司内部研发预算，无模型层面的融资",
-   "en": "Internal corporate R&D budget; no model-level funding"
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-28-adaptyv",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "项目页写明参赛并链到组织方页面，但组织方页面未检出模型名，按口径归为组织方未确认的自报参赛",
+        "en": "The project page states participation and links the organiser page, which does not name the model; recorded as self-reported participation the organiser has not confirmed"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "酶 motif 设计任务集（41 项）",
+        "en": "Enzyme motif design task set (41 tasks)"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "论文报告原子级 motif 酶设计 41 项任务，与前代设计模型对比；该任务集不在 44 项内",
+        "en": "The paper reports 41 atomic-motif enzyme tasks against an earlier design model; that task set is outside the 44"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "自建全对全湿实验面板",
+        "en": "Own all-to-all wet-lab panel"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "127 靶点面板为开发方自建读出，不是公开 benchmark",
+        "en": "The 127-target panel is a developer-built readout, not a public benchmark"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "合作战役（项目级 133 靶点口径）",
+        "en": "Partner campaign (programme-wide 133-target framing)"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "项目页称超百万候选覆盖 133 个靶点，127 靶面板是其子集",
+        "en": "The project page cites over a million candidates across 133 targets; the 127-target panel is a subset"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "算力匹配的计算成功率对比",
+        "en": "Compute-matched in-silico success comparison"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "摘要称在同等算力下计算成功率高于既有生成与幻觉方法",
+        "en": "The abstract claims higher in-silico success than prior generative and hallucination methods at matched compute"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：合成二聚体数据预训练加测试时算力，使计算成功率高于既有方法，并在 127 靶点合并筛选中 91% 的靶点拿到在靶命中。",
+    "en": "Developers report: pretraining on synthetic dimer data plus test-time compute gives higher in-silico success than prior methods, with on-target hits for 91% of 127 targets in a pooled screen."
   },
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "127 与 133 是两件事：127 是全对全面板，133 是项目级总靶点数且包含前者，引用命中率要写 115/127。",
-   "en": "127 and 133 are different things: 127 is the pooled panel, 133 the programme-wide total that contains it; cite hits as 115/127."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "湿实验由合作实验室执行、结果由开发方汇总；未检出独立评测",
+    "en": "Wet-lab work was partner-executed and developer-compiled; no independent evaluation found"
   },
-  {
-   "zh": "湿实验数字必须引湿实验预印本，不是方法论文；两者是不同事件。",
-   "en": "Wet-lab figures must cite the wet-lab preprint, not the method paper; they are separate events."
+  "background": {
+    "org_profile": {
+      "zh": "开发方是 NVIDIA（纳斯达克代码 NVDA，总部加州 Santa Clara）Learning and Perception Research 下属的基础生成式 AI 研究组（GenAIR），模型列入 NVIDIA Clara 开放模型，资金来自公司研发预算。论文（ICLR 2026）合著单位含牛津大学、Mila、蒙特利尔大学、HEC Montréal、AITHYRA 与首尔国立大学。",
+      "en": "Developed by NVIDIA's Fundamental Generative AI Research (GenAIR) group within Learning and Perception Research (NVIDIA: Nasdaq NVDA, Santa Clara, California); the model is part of NVIDIA Clara open models and funded from corporate R&D. Co-authors of the ICLR 2026 paper are at the University of Oxford, Mila, Université de Montréal, HEC Montréal, AITHYRA and Seoul National University."
+    },
+    "funding": null,
+    "products_partnerships": {
+      "zh": "项目页列出的湿实验合作方为 Manifold Bio、CRO 公司 Viva Biotech、Novo Nordisk，以及 Duke University、University of Cambridge、LMU Munich、Leipzig University 四所大学，多为验证合作，未披露金额。",
+      "en": "The project page lists wet-lab partners Manifold Bio, the CRO Viva Biotech, Novo Nordisk, and four universities: Duke, Cambridge, LMU Munich and Leipzig. These are mostly validation collaborations with undisclosed terms."
+    },
+    "related_models": [
+      "model-la-proteina",
+      "model-rfdiffusion2-3",
+      "model-boltzgen",
+      "model-proteina"
+    ],
+    "funding_null_reason": {
+      "zh": "公司内部研发预算，无模型层面的融资",
+      "en": "Internal corporate R&D budget; no model-level funding"
+    },
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "命中定义是「该靶点至少一条设计结合」，不是逐设计命中率；且依赖测试时算力，与单次生成的模型不可直接比。",
-   "en": "A hit means at least one binding design per target, not a per-design rate, and the result depends on test-time compute, so it is not directly comparable with single-shot models."
+  "reading_notes": [
+    {
+      "zh": "127 与 133 是两件事：127 是全对全面板，133 是项目级总靶点数且包含前者，引用命中率要写 115/127。",
+      "en": "127 and 133 are different things: 127 is the pooled panel, 133 the programme-wide total that contains it; cite hits as 115/127."
+    },
+    {
+      "zh": "湿实验数字必须引湿实验预印本，不是方法论文；两者是不同事件。",
+      "en": "Wet-lab figures must cite the wet-lab preprint, not the method paper; they are separate events."
+    },
+    {
+      "zh": "命中定义是「该靶点至少一条设计结合」，不是逐设计命中率；且依赖测试时算力，与单次生成的模型不可直接比。",
+      "en": "A hit means at least one binding design per target, not a per-design rate, and the result depends on test-time compute, so it is not directly comparable with single-shot models."
+    },
+    {
+      "zh": "[[b:bench-28-adaptyv|Adaptyv]] 的参赛为自报、组织方未确认；[[b:bench-40-motifbench|MotifBench]] 论文未提及，[[b:bench-30-plinder|PLINDER]] 只作训练数据。",
+      "en": "[[b:bench-28-adaptyv|Adaptyv]] participation is self-reported and unconfirmed by the organiser; [[b:bench-40-motifbench|MotifBench]] is not mentioned in the paper and [[b:bench-30-plinder|PLINDER]] appears only as training data."
+    },
+    {
+      "zh": "本模型直接建立在 La-Proteina 上，与更早的 Proteina 是经 La-Proteina 的间接继承关系。见 [[m:model-proteina|Proteina]]。",
+      "en": "This model builds directly on La-Proteina and relates to the earlier Proteina only through it. See [[m:model-proteina|Proteina]]."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "唯一站内配对为组织方未确认的自报参赛。",
+      "en": "The only site pairing is self-reported participation the organiser has not confirmed."
+    },
+    {
+      "zh": "大规模湿实验是验证而非训练，不构成数据飞轮。",
+      "en": "The large wet-lab campaign is validation, not training; it is not a data flywheel."
+    },
+    {
+      "zh": "许可证表述在代码页与模型目录页不一致。",
+      "en": "Licence wording differs between the code page and the model catalogue page."
+    },
+    {
+      "zh": "合成数据路线的收益基本由开发方自报支持。",
+      "en": "The benefit of the synthetic-data route rests on developer reports."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2603.27950",
+      "title": {
+        "zh": "方法论文 arXiv 2603.27950",
+        "en": "Method paper, arXiv 2603.27950"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+      "title": {
+        "zh": "项目页（含湿实验预印本）",
+        "en": "Project page (with wet-lab preprint)"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://research.nvidia.com/publication/2026-01_proteina-complexa-scaling-atomistic-protein-binder-design-generative",
+      "title": {
+        "zh": "研究发表页",
+        "en": "Research publication page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
+      "title": {
+        "zh": "代码仓库",
+        "en": "Code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/clara/models/proteina_complexa",
+      "title": {
+        "zh": "模型目录检查点页",
+        "en": "Model catalogue checkpoint page"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "wetlab_validation",
+      "was": "92 个靶点特异（无分母）、漏记多特异",
+      "now": "115/127、92/127、78/127，并引湿实验预印本",
+      "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update",
+      "was": "2026-03-30，代码发布",
+      "now": "2026-09-18，湿实验预印本上线",
+      "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "benchmarks_reported",
+      "was": "零配对",
+      "now": "[[b:bench-28-adaptyv|Adaptyv]] 改协议自报，模型离开零配对名单",
+      "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "benchmarks_reported",
+      "was": "候选配对 [[b:bench-40-motifbench|MotifBench]]、[[b:bench-30-plinder|PLINDER]]",
+      "now": "均非配对：前者论文未提及，后者仅作训练数据",
+      "source_url": "https://arxiv.org/abs/2603.27950",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.weights",
+      "was": {
+        "zh": "权重记为仅限研究，检查点只经公司模型目录下载，许可表述两处不一致",
+        "en": "Weights were listed as research-only, downloadable only from the company catalogue, with inconsistent licence wording"
+      },
+      "now": {
+        "zh": "权重按 NVIDIA 开放模型许可发布、明确可商用，并在 Hugging Face 无门槛公开",
+        "en": "Weights are released under the NVIDIA Open Model License, stated as commercially usable, and are public on Hugging Face with no gate"
+      },
+      "source_url": "https://huggingface.co/nvidia/NV-Proteina-Complexa-Protein-Target-160M-v1",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "open_status.code_license",
+    "release_milestones.code_release",
+    "release_milestones.weights_release"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/proteina-complexa/"
   },
-  {
-   "zh": "[[b:bench-28-adaptyv|Adaptyv]] 的参赛为自报、组织方未确认；[[b:bench-40-motifbench|MotifBench]] 论文未提及，[[b:bench-30-plinder|PLINDER]] 只作训练数据。",
-   "en": "[[b:bench-28-adaptyv|Adaptyv]] participation is self-reported and unconfirmed by the organiser; [[b:bench-40-motifbench|MotifBench]] is not mentioned in the paper and [[b:bench-30-plinder|PLINDER]] appears only as training data."
+  "names_full_null_reason": {
+    "zh": "论文只用模型名，无展开全名",
+    "en": "The paper uses the model name only; no expanded name"
   },
-  {
-   "zh": "本模型直接建立在 La-Proteina 上，与更早的 Proteina 是经 La-Proteina 的间接继承关系。见 [[m:model-proteina|Proteina]]。",
-   "en": "This model builds directly on La-Proteina and relates to the earlier Proteina only through it. See [[m:model-proteina|Proteina]]."
-  }
- ],
- "caveats": [
-  {
-   "zh": "唯一站内配对为组织方未确认的自报参赛。",
-   "en": "The only site pairing is self-reported participation the organiser has not confirmed."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-modified-protocol": 1
+    }
   },
-  {
-   "zh": "大规模湿实验是验证而非训练，不构成数据飞轮。",
-   "en": "The large wet-lab campaign is validation, not training; it is not a data flywheel."
-  },
-  {
-   "zh": "许可证表述在代码页与模型目录页不一致。",
-   "en": "Licence wording differs between the code page and the model catalogue page."
-  },
-  {
-   "zh": "合成数据路线的收益基本由开发方自报支持。",
-   "en": "The benefit of the synthetic-data route rests on developer reports."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2603.27950",
-   "title": {
-    "zh": "方法论文 arXiv 2603.27950",
-    "en": "Method paper, arXiv 2603.27950"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-   "title": {
-    "zh": "项目页（含湿实验预印本）",
-    "en": "Project page (with wet-lab preprint)"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://research.nvidia.com/publication/2026-01_proteina-complexa-scaling-atomistic-protein-binder-design-generative",
-   "title": {
-    "zh": "研究发表页",
-    "en": "Research publication page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
-   "title": {
-    "zh": "代码仓库",
-    "en": "Code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/clara/models/proteina_complexa",
-   "title": {
-    "zh": "模型目录检查点页",
-    "en": "Model catalogue checkpoint page"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "wetlab_validation",
-   "was": "92 个靶点特异（无分母）、漏记多特异",
-   "now": "115/127、92/127、78/127，并引湿实验预印本",
-   "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update",
-   "was": "2026-03-30，代码发布",
-   "now": "2026-09-18，湿实验预印本上线",
-   "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "benchmarks_reported",
-   "was": "零配对",
-   "now": "[[b:bench-28-adaptyv|Adaptyv]] 改协议自报，模型离开零配对名单",
-   "source_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "benchmarks_reported",
-   "was": "候选配对 [[b:bench-40-motifbench|MotifBench]]、[[b:bench-30-plinder|PLINDER]]",
-   "now": "均非配对：前者论文未提及，后者仅作训练数据",
-   "source_url": "https://arxiv.org/abs/2603.27950",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "open_status.weights",
-   "was": {
-    "zh": "权重记为仅限研究，检查点只经公司模型目录下载，许可表述两处不一致",
-    "en": "Weights were listed as research-only, downloadable only from the company catalogue, with inconsistent licence wording"
-   },
-   "now": {
-    "zh": "权重按 NVIDIA 开放模型许可发布、明确可商用，并在 Hugging Face 无门槛公开",
-    "en": "Weights are released under the NVIDIA Open Model License, stated as commercially usable, and are public on Hugging Face with no gate"
-   },
-   "source_url": "https://huggingface.co/nvidia/NV-Proteina-Complexa-Protein-Target-160M-v1",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "open_status.code_license",
-  "release_milestones.code_release",
-  "release_milestones.weights_release"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-proteina-complexa/",
-  "en": "/bio/benchmark/models/proteina-complexa/"
- },
- "names_full_null_reason": {
-  "zh": "论文只用模型名，无展开全名",
-  "en": "The paper uses the model name only; no expanded name"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-modified-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

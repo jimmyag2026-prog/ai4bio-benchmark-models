@@ -1,619 +1,613 @@
 {
- "id": "bench-57-catpred-db",
- "kind": "benchmark",
- "nn": "57",
- "short_slug": "catpred-db",
- "names": {
-  "display": {
-   "zh": "CatPred-DB",
-   "en": "CatPred-DB"
+  "id": "bench-57-catpred-db",
+  "kind": "benchmark",
+  "nn": "57",
+  "short_slug": "catpred-db",
+  "names": {
+    "display": {
+      "zh": "CatPred-DB",
+      "en": "CatPred-DB"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "原论文只用 CatPred-DB 这一名称，未给展开全称。",
+      "en": "The paper uses only the name CatPred-DB and gives no expanded form."
+    },
+    "aliases": [
+      "CatPred-DB"
+    ],
+    "ambiguous_aliases": [
+      "CatPred"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "原论文只用 CatPred-DB 这一名称，未给展开全称。",
-   "en": "The paper uses only the name CatPred-DB and gives no expanded form."
+  "family": null,
+  "family_null_reason": {
+    "zh": "kcat、Km、Ki 三套是同一数据集的参数子集，不是家族成员。",
+    "en": "The kcat, Km and Ki sets are parameter subsets of one dataset, not family members."
   },
-  "aliases": [
-   "CatPred-DB"
+  "domain": "protein",
+  "domains_secondary": [],
+  "inclusion": "added-2026-11",
+  "type": "B",
+  "type_note": {
+    "zh": "静态文献汇编数据集，带同一性分档",
+    "en": "Static literature-compiled dataset with identity-tiered splits"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "真值为文献汇编的动力学常数",
+      "en": "Truth is kinetics compiled from literature"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "The Pennsylvania State University",
+      "Center for Bioenergy Innovation"
+    ],
+    "org_type": "academic-lab"
+  },
+  "one_liner": {
+    "zh": "酶动力学常数预测数据集：kcat、Km、Ki 三套，带同一性分档",
+    "en": "Enzyme kinetics dataset for kcat, Km and Ki with identity-tiered splits"
+  },
+  "first_release": {
+    "date": "2025-01-30",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "官方仓库首个标签版本 1.0.0",
+      "en": "First tagged release, 1.0.0, in the official repository"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": "2025-01-30T18:11:47Z",
+    "source_url": "https://github.com/maranasgroup/CatPred/releases/tag/1.0.0",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": null,
+    "journal_online": {
+      "date": "2025-02-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Communications 在线发表",
+        "en": "Published online in Nature Communications"
+      },
+      "event_kind": "results-published",
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2025-01-30",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方仓库标签版本 1.0.0",
+        "en": "Tagged release 1.0.0 in the official repository"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2025-01-30T18:11:47Z",
+      "source_url": "https://github.com/maranasgroup/CatPred/releases/tag/1.0.0",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-06-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "官方仓库主分支的提交记录",
+      "en": "Commit history on the official repository's main branch"
+    },
+    "event_kind": "code-maintenance-only",
+    "timestamp_utc": "2026-06-15T00:22:37Z",
+    "source_url": "https://github.com/maranasgroup/CatPred/commits",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "官方仓库合并了一次依赖安全更新；数据集版本与划分未变，仍是发布时的三套参数集。",
+      "en": "The repository merged a dependency security update; the dataset version and splits are unchanged, still the three parameter sets as released."
+    }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "维护方未公告新版本数据集或新一轮评测。",
+    "en": "The maintainers have announced no new dataset version or evaluation round."
+  },
+  "status": "frozen",
+  "status_note": {
+    "zh": "数据集自发布未更新，仓库仅做维护",
+    "en": "The dataset is unchanged since release and the repository only gets maintenance"
+  },
+  "scale": {
+    "summary": {
+      "zh": "kcat 23,197 条、Km 41,174 条、Ki 11,929 条；OOD 分四档同一性。",
+      "en": "23,197 kcat records, 41,174 Km and 11,929 Ki, with OOD subsets at four identity cutoffs."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "kcat 条目数",
+          "en": "kcat records"
+        },
+        "value": "23,197",
+        "unit": null,
+        "version": "release"
+      },
+      {
+        "label": {
+          "zh": "Km 条目数",
+          "en": "Km records"
+        },
+        "value": "41,174",
+        "unit": null,
+        "version": "release"
+      },
+      {
+        "label": {
+          "zh": "Ki 条目数",
+          "en": "Ki records"
+        },
+        "value": "11,929",
+        "unit": null,
+        "version": "release"
+      },
+      {
+        "label": {
+          "zh": "主划分",
+          "en": "Main split"
+        },
+        "value": "80-10-10",
+        "unit": null,
+        "version": "release"
+      },
+      {
+        "label": {
+          "zh": "OOD 同一性档（99/80/60/40%）",
+          "en": "OOD identity cutoffs (99/80/60/40%)"
+        },
+        "value": "4",
+        "unit": null,
+        "version": "release"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "不做新实验；数据取自 BRENDA、SABIO-RK 等文献汇编。",
+    "en": "No new experiments; the data comes from literature compilations such as BRENDA and SABIO-RK."
+  },
+  "needs_own_wetlab": "yes-for-real-generalization",
+  "what_it_measures": {
+    "task": {
+      "zh": "给定酶序列与底物，预测 kcat、Km 或 Ki，在 log10 尺度上回归。",
+      "en": "Given an enzyme sequence and a substrate, regress kcat, Km or Ki in log10 units."
+    },
+    "truth": {
+      "zh": "文献汇编的动力学常数；重复条目 kcat 取最大值，Km 与 Ki 取几何均值。",
+      "en": "Kinetics compiled from literature; duplicate records take the maximum for kcat and the geometric mean for Km and Ki."
+    },
+    "metric_primary": {
+      "zh": "kcat held-out 的 R²（log10 尺度）",
+      "en": "R2 on the held-out kcat split, in log10 units"
+    },
+    "metric_secondary": [
+      {
+        "zh": "MAE（log10 尺度）",
+        "en": "MAE in log10 units"
+      },
+      {
+        "zh": "落在 ±1 个数量级内的比例",
+        "en": "Share of predictions within one order of magnitude"
+      }
+    ],
+    "version_traps": {
+      "zh": "必须写明是随机 held-out 还是哪一档同一性 OOD：同一模型两者相差约 0.2 个 R²。",
+      "en": "State whether a number is the random held-out split or which identity-tiered OOD subset: the same model differs by about 0.2 R2."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "self-reported",
+    "metric": {
+      "zh": "kcat held-out 的 R²（log10 尺度）",
+      "en": "R2 on the held-out kcat split, in log10 units"
+    },
+    "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
+    "snapshot_date": {
+      "date": "2025-12",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "第三方论文的 arXiv 编号所示月份（页面未给投稿日）",
+        "en": "Month implied by the third-party paper's arXiv identifier; the page gives no submission date"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
+      "verification": "partial",
+      "note": {
+        "zh": "页面未显示投稿日期，月份由编号推得。",
+        "en": "The page shows no submission date; the month is inferred from the identifier."
+      }
+    },
+    "board_url": null,
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "CatPred",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.602",
+        "score_unit": null,
+        "metric": {
+          "zh": "kcat held-out 的 R²（log10 尺度）",
+          "en": "R2 on the held-out kcat split, in log10 units"
+        },
+        "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
+        "source_type": "self",
+        "date": {
+          "date": "2025-02-28",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "数据集与成绩所在论文的在线发表日",
+            "en": "Online publication date of the paper holding the dataset and scores"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+        "note": {
+          "zh": "数据集作者自报，十次重复均值；同一模型 OOD 档降到 0.404",
+          "en": "Self-reported by the dataset's authors as a mean of ten replicates; the same model drops to 0.404 on the OOD subset"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "EnzyCLIP",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.594",
+        "score_unit": null,
+        "metric": {
+          "zh": "kcat held-out 的 R²（log10 尺度）",
+          "en": "R2 on the held-out kcat split, in log10 units"
+        },
+        "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
+        "source_type": "self",
+        "date": {
+          "date": "2025-12",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "第三方论文的 arXiv 编号所示月份（页面未给投稿日）",
+            "en": "Month implied by the third-party paper's arXiv identifier; the page gives no submission date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
+          "verification": "partial",
+          "note": {
+            "zh": "页面未显示投稿日期，月份由编号推得。",
+            "en": "The page shows no submission date; the month is inferred from the identifier."
+          }
+        },
+        "url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
+        "note": {
+          "zh": "作者自报；正文写 0.593、图中 0.594，自相矛盾，且不报 Ki 与 OOD",
+          "en": "Self-reported; the text says 0.593 while the figure shows 0.594, and it reports neither Ki nor OOD"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "UniKP",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.591",
+        "score_unit": null,
+        "metric": {
+          "zh": "kcat held-out 的 R²（log10 尺度）",
+          "en": "R2 on the held-out kcat split, in log10 units"
+        },
+        "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
+        "source_type": "third",
+        "date": {
+          "date": "2025-12",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "第三方论文的 arXiv 编号所示月份（页面未给投稿日）",
+            "en": "Month implied by the third-party paper's arXiv identifier; the page gives no submission date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
+          "verification": "partial",
+          "note": {
+            "zh": "页面未显示投稿日期，月份由编号推得。",
+            "en": "The page shows no submission date; the month is inferred from the identifier."
+          }
+        },
+        "url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
+        "note": {
+          "zh": "由他人在本数据集上复跑得到，非该模型作者自报",
+          "en": "Rerun on this dataset by another group, not reported by that model's own authors"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 4,
+        "model_label": "DLKcat",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.224",
+        "score_unit": null,
+        "metric": {
+          "zh": "kcat held-out 的 R²（log10 尺度）",
+          "en": "R2 on the held-out kcat split, in log10 units"
+        },
+        "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
+        "source_type": "third",
+        "date": {
+          "date": "2025-12",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "第三方论文的 arXiv 编号所示月份（页面未给投稿日）",
+            "en": "Month implied by the third-party paper's arXiv identifier; the page gives no submission date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
+          "verification": "partial",
+          "note": {
+            "zh": "页面未显示投稿日期，月份由编号推得。",
+            "en": "The page shows no submission date; the month is inferred from the identifier."
+          }
+        },
+        "url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
+        "note": {
+          "zh": "同表对照项；在 kcat 上被官方简单基线压过",
+          "en": "A comparison row in the same table; it trails the official simple baseline on kcat"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 5,
+        "model_label": "官方简单基线（最相似 3 条训练酶取均值）",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.315",
+        "score_unit": null,
+        "metric": {
+          "zh": "kcat held-out 的 R²（log10 尺度）",
+          "en": "R2 on the held-out kcat split, in log10 units"
+        },
+        "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
+        "source_type": "self",
+        "date": {
+          "date": "2025-02-28",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "数据集与成绩所在论文的在线发表日",
+            "en": "Online publication date of the paper holding the dataset and scores"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+        "note": {
+          "zh": "非模型，是数据集作者给的最近邻基线；OOD 低同一性档 R² 转负",
+          "en": "Not a model but the dataset authors' nearest-neighbour baseline; its R2 turns negative at the low-identity OOD cutoffs"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": null,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "无官方榜单；分数或为自报或为他人复跑，held-out 是随机划分，40% 同一性档降到 0.365。",
+      "en": "No official board; scores are self-reported or rerun by others, the held-out split is random, and the 40% identity subset falls to 0.365."
+    },
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-catpred",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "括号内为十次重复的标准误；正文另给 0.607、0.648、0.639 等略有不同的数",
+        "en": "Brackets are standard errors over ten replicates; the text also gives slightly different numbers such as 0.607, 0.648 and 0.639"
+      },
+      "resolution": {
+        "zh": "CatPred-DB 由同一团队发布；表 2 为十次重复训练的均值（标准误）",
+        "en": "CatPred-DB is released by the same team; Table 2 gives means (standard errors) of ten replicate trainings"
+      }
+    },
+    {
+      "model_id": "model-unikp",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "CatPred 论文是 CatPred-DB 的出处；Ki 的 p 值正文为 0.526，图例为 0.539，且未给 UniKP 的 Ki 数值",
+        "en": "The CatPred paper is the source of CatPred-DB; the Ki p-value is 0.526 in the text and 0.539 in the legend, and no UniKP Ki value is given"
+      },
+      "resolution": {
+        "zh": "UniKP 作者没有在 CatPred-DB 上报分；成绩来自 CatPred 与 EnzyCLIP 两篇论文，作者均为竞争模型的开发者",
+        "en": "The UniKP authors did not report on CatPred-DB; the scores come from the CatPred and EnzyCLIP papers, whose authors develop competing models"
+      }
+    },
+    {
+      "model_id": "model-enzyclip",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2512.00379",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "同图的对照数值疑为转引自对应论文；EnzyCLIP 未报 Ki 与 OOD 档",
+        "en": "The comparison values in the same figures look quoted from the respective papers; EnzyCLIP reports no Ki or OOD bands"
+      },
+      "resolution": {
+        "zh": "论文在 CatPred-DB 数据上用自己的随机划分评测，未写明使用发布的划分；只有 kcat 与 Km",
+        "en": "The paper evaluates on CatPred-DB data with its own random split and does not say it used the released split; kcat and Km only"
+      }
+    }
   ],
-  "ambiguous_aliases": [
-   "CatPred"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "kcat、Km、Ki 三套是同一数据集的参数子集，不是家族成员。",
-  "en": "The kcat, Km and Ki sets are parameter subsets of one dataset, not family members."
- },
- "domain": "protein",
- "domains_secondary": [],
- "inclusion": "added-2026-11",
- "type": "B",
- "type_note": {
-  "zh": "静态文献汇编数据集，带同一性分档",
-  "en": "Static literature-compiled dataset with identity-tiered splits"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "真值为文献汇编的动力学常数",
-   "en": "Truth is kinetics compiled from literature"
-  }
- },
- "publisher": {
-  "orgs": [
-   "The Pennsylvania State University",
-   "Center for Bioenergy Innovation"
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 3,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 1,
+      "self-reported-modified-protocol": 1,
+      "third-party-evaluation": 1,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
+  },
+  "how_to_use": {
+    "zh": "从官方仓库或 Zenodo 取数据，按自带的 80-10-10 划分训练，并报 99/80/60/40% 四档同一性 OOD 成绩，与「最相似 3 条训练酶取均值」的基线对照。只报随机 held-out 不支持泛化结论。序列不重叠切分参见 [[b:bench-26-flip|FLIP]]。",
+    "en": "Take the data from the official repository or Zenodo, train on the provided 80-10-10 split, and report the 99/80/60/40 percent identity OOD subsets alongside the authors' nearest-neighbour baseline. A random held-out number alone supports no generalization claim. For sequence-disjoint splitting practice see [[b:bench-26-flip|FLIP]]."
+  },
+  "pairs_with": [
+    "bench-02-proteingym",
+    "bench-26-flip",
+    "bench-44-fsmol"
   ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "酶动力学常数预测数据集：kcat、Km、Ki 三套，带同一性分档",
-  "en": "Enzyme kinetics dataset for kcat, Km and Ki with identity-tiered splits"
- },
- "first_release": {
-  "date": "2025-01-30",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方仓库首个标签版本 1.0.0",
-   "en": "First tagged release, 1.0.0, in the official repository"
-  },
-  "event_kind": "code-release",
-  "timestamp_utc": "2025-01-30T18:11:47Z",
-  "source_url": "https://github.com/maranasgroup/CatPred/releases/tag/1.0.0",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": null,
-  "journal_online": {
-   "date": "2025-02-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Communications 在线发表",
-    "en": "Published online in Nature Communications"
-   },
-   "event_kind": "results-published",
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": {
-   "date": "2025-01-30",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方仓库标签版本 1.0.0",
-    "en": "Tagged release 1.0.0 in the official repository"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2025-01-30T18:11:47Z",
-   "source_url": "https://github.com/maranasgroup/CatPred/releases/tag/1.0.0",
-   "verification": "verified",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-06-15",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方仓库主分支的提交记录",
-   "en": "Commit history on the official repository's main branch"
-  },
-  "event_kind": "code-maintenance-only",
-  "timestamp_utc": "2026-06-15T00:22:37Z",
-  "source_url": "https://github.com/maranasgroup/CatPred/commits",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "官方仓库合并了一次依赖安全更新；数据集版本与划分未变，仍是发布时的三套参数集。",
-   "en": "The repository merged a dependency security update; the dataset version and splits are unchanged, still the three parameter sets as released."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "维护方未公告新版本数据集或新一轮评测。",
-  "en": "The maintainers have announced no new dataset version or evaluation round."
- },
- "status": "frozen",
- "status_note": {
-  "zh": "数据集自发布未更新，仓库仅做维护",
-  "en": "The dataset is unchanged since release and the repository only gets maintenance"
- },
- "scale": {
-  "summary": {
-   "zh": "kcat 23,197 条、Km 41,174 条、Ki 11,929 条；OOD 分四档同一性。",
-   "en": "23,197 kcat records, 41,174 Km and 11,929 Ki, with OOD subsets at four identity cutoffs."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "kcat 条目数",
-     "en": "kcat records"
+  "caveats": [
+    {
+      "zh": "标签来自多源文献汇编，pH、温度与底物条件未统一。",
+      "en": "Labels come from several literature compilations, with pH, temperature and substrate conditions not harmonised."
     },
-    "value": "23,197",
-    "unit": null,
-    "version": "release"
-   },
-   {
-    "label": {
-     "zh": "Km 条目数",
-     "en": "Km records"
+    {
+      "zh": "主表的 held-out 是随机划分，同源冗余使分数虚高。",
+      "en": "The headline held-out split is random, so homology redundancy inflates the scores."
     },
-    "value": "41,174",
-    "unit": null,
-    "version": "release"
-   },
-   {
-    "label": {
-     "zh": "Ki 条目数",
-     "en": "Ki records"
+    {
+      "zh": "换到 40% 同一性档，kcat 的 R² 从 0.60 降到 0.365，简单基线甚至转负。",
+      "en": "At the 40% identity cutoff kcat R2 falls from 0.60 to 0.365, and the simple baseline even turns negative."
     },
-    "value": "11,929",
-    "unit": null,
-    "version": "release"
-   },
-   {
-    "label": {
-     "zh": "主划分",
-     "en": "Main split"
+    {
+      "zh": "作者自承误差主要来自数据本身的实验不确定性，重复条目的离散度未报。",
+      "en": "The authors state that experimental uncertainty in the data dominates the error, and the spread among duplicate records is not reported."
     },
-    "value": "80-10-10",
-    "unit": null,
-    "version": "release"
-   },
-   {
-    "label": {
-     "zh": "OOD 同一性档（99/80/60/40%）",
-     "en": "OOD identity cutoffs (99/80/60/40%)"
-    },
-    "value": "4",
-    "unit": null,
-    "version": "release"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "不做新实验；数据取自 BRENDA、SABIO-RK 等文献汇编。",
-  "en": "No new experiments; the data comes from literature compilations such as BRENDA and SABIO-RK."
- },
- "needs_own_wetlab": "yes-for-real-generalization",
- "what_it_measures": {
-  "task": {
-   "zh": "给定酶序列与底物，预测 kcat、Km 或 Ki，在 log10 尺度上回归。",
-   "en": "Given an enzyme sequence and a substrate, regress kcat, Km or Ki in log10 units."
-  },
-  "truth": {
-   "zh": "文献汇编的动力学常数；重复条目 kcat 取最大值，Km 与 Ki 取几何均值。",
-   "en": "Kinetics compiled from literature; duplicate records take the maximum for kcat and the geometric mean for Km and Ki."
-  },
-  "metric_primary": {
-   "zh": "kcat held-out 的 R²（log10 尺度）",
-   "en": "R2 on the held-out kcat split, in log10 units"
-  },
-  "metric_secondary": [
-   {
-    "zh": "MAE（log10 尺度）",
-    "en": "MAE in log10 units"
-   },
-   {
-    "zh": "落在 ±1 个数量级内的比例",
-    "en": "Share of predictions within one order of magnitude"
-   }
+    {
+      "zh": "各家报分口径不一：有的只报 held-out 的 kcat 与 Km，不报 Ki 与 OOD。",
+      "en": "Reporting practice varies: some papers give only held-out kcat and Km, with no Ki and no OOD."
+    }
   ],
-  "version_traps": {
-   "zh": "必须写明是随机 held-out 还是哪一档同一性 OOD：同一模型两者相差约 0.2 个 R²。",
-   "en": "State whether a number is the random held-out split or which identity-tiered OOD subset: the same model differs by about 0.2 R2."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "self-reported",
-  "metric": {
-   "zh": "kcat held-out 的 R²（log10 尺度）",
-   "en": "R2 on the held-out kcat split, in log10 units"
-  },
-  "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
-  "snapshot_date": {
-   "date": "2025-12",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "第三方论文的 arXiv 编号所示月份（页面未给投稿日）",
-    "en": "Month implied by the third-party paper's arXiv identifier; the page gives no submission date"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
-   "verification": "partial",
-   "note": {
-    "zh": "页面未显示投稿日期，月份由编号推得。",
-    "en": "The page shows no submission date; the month is inferred from the identifier."
-   }
-  },
-  "board_url": null,
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "CatPred",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.602",
-    "score_unit": null,
-    "metric": {
-     "zh": "kcat held-out 的 R²（log10 尺度）",
-     "en": "R2 on the held-out kcat split, in log10 units"
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+      "title": {
+        "zh": "原论文（数据集与基线出处）",
+        "en": "Original paper defining the dataset and baselines"
+      },
+      "kind": "journal",
+      "date": null
     },
-    "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
-    "source_type": "self",
-    "date": {
-     "date": "2025-02-28",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "数据集与成绩所在论文的在线发表日",
-      "en": "Online publication date of the paper holding the dataset and scores"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-     "verification": "verified",
-     "note": null
+    {
+      "url": "https://github.com/maranasgroup/CatPred",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
     },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-    "note": {
-     "zh": "数据集作者自报，十次重复均值；同一模型 OOD 档降到 0.404",
-     "en": "Self-reported by the dataset's authors as a mean of ten replicates; the same model drops to 0.404 on the OOD subset"
+    {
+      "url": "https://doi.org/10.5281/zenodo.14775076",
+      "title": {
+        "zh": "官方数据集存档",
+        "en": "Official dataset archive"
+      },
+      "kind": "archive",
+      "date": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "EnzyCLIP",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.594",
-    "score_unit": null,
-    "metric": {
-     "zh": "kcat held-out 的 R²（log10 尺度）",
-     "en": "R2 on the held-out kcat split, in log10 units"
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
+      "title": {
+        "zh": "在本数据集上报分的第三方论文",
+        "en": "Third-party paper reporting scores on this dataset"
+      },
+      "kind": "third-party-paper",
+      "date": null
     },
-    "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
-    "source_type": "self",
-    "date": {
-     "date": "2025-12",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "第三方论文的 arXiv 编号所示月份（页面未给投稿日）",
-      "en": "Month implied by the third-party paper's arXiv identifier; the page gives no submission date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
-     "verification": "partial",
-     "note": {
-      "zh": "页面未显示投稿日期，月份由编号推得。",
-      "en": "The page shows no submission date; the month is inferred from the identifier."
-     }
-    },
-    "url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
-    "note": {
-     "zh": "作者自报；正文写 0.593、图中 0.594，自相矛盾，且不报 Ki 与 OOD",
-     "en": "Self-reported; the text says 0.593 while the figure shows 0.594, and it reports neither Ki nor OOD"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "UniKP",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.591",
-    "score_unit": null,
-    "metric": {
-     "zh": "kcat held-out 的 R²（log10 尺度）",
-     "en": "R2 on the held-out kcat split, in log10 units"
-    },
-    "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
-    "source_type": "third",
-    "date": {
-     "date": "2025-12",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "第三方论文的 arXiv 编号所示月份（页面未给投稿日）",
-      "en": "Month implied by the third-party paper's arXiv identifier; the page gives no submission date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
-     "verification": "partial",
-     "note": {
-      "zh": "页面未显示投稿日期，月份由编号推得。",
-      "en": "The page shows no submission date; the month is inferred from the identifier."
-     }
-    },
-    "url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
-    "note": {
-     "zh": "由他人在本数据集上复跑得到，非该模型作者自报",
-     "en": "Rerun on this dataset by another group, not reported by that model's own authors"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 4,
-    "model_label": "DLKcat",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.224",
-    "score_unit": null,
-    "metric": {
-     "zh": "kcat held-out 的 R²（log10 尺度）",
-     "en": "R2 on the held-out kcat split, in log10 units"
-    },
-    "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
-    "source_type": "third",
-    "date": {
-     "date": "2025-12",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "第三方论文的 arXiv 编号所示月份（页面未给投稿日）",
-      "en": "Month implied by the third-party paper's arXiv identifier; the page gives no submission date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
-     "verification": "partial",
-     "note": {
-      "zh": "页面未显示投稿日期，月份由编号推得。",
-      "en": "The page shows no submission date; the month is inferred from the identifier."
-     }
-    },
-    "url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
-    "note": {
-     "zh": "同表对照项；在 kcat 上被官方简单基线压过",
-     "en": "A comparison row in the same table; it trails the official simple baseline on kcat"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 5,
-    "model_label": "官方简单基线（最相似 3 条训练酶取均值）",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.315",
-    "score_unit": null,
-    "metric": {
-     "zh": "kcat held-out 的 R²（log10 尺度）",
-     "en": "R2 on the held-out kcat split, in log10 units"
-    },
-    "eval_set": "CatPred-DB kcat held-out (random 80-10-10 split)",
-    "source_type": "self",
-    "date": {
-     "date": "2025-02-28",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "数据集与成绩所在论文的在线发表日",
-      "en": "Online publication date of the paper holding the dataset and scores"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-    "note": {
-     "zh": "非模型，是数据集作者给的最近邻基线；OOD 低同一性档 R² 转负",
-     "en": "Not a model but the dataset authors' nearest-neighbour baseline; its R2 turns negative at the low-identity OOD cutoffs"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "url": "https://arxiv.org/abs/2507.14639",
+      "title": {
+        "zh": "论证序列不重叠切分必要性的第三方论文",
+        "en": "Third-party paper arguing for sequence-disjoint splits"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
   ],
-  "headline": 0,
-  "best_site_model": null,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "无官方榜单；分数或为自报或为他人复跑，held-out 是随机划分，40% 同一性档降到 0.365。",
-   "en": "No official board; scores are self-reported or rerun by others, the held-out split is random, and the 40% identity subset falls to 0.365."
-  },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-catpred",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "括号内为十次重复的标准误；正文另给 0.607、0.648、0.639 等略有不同的数",
-    "en": "Brackets are standard errors over ten replicates; the text also gives slightly different numbers such as 0.607, 0.648 and 0.639"
-   },
-   "resolution": {
-    "zh": "CatPred-DB 由同一团队发布；表 2 为十次重复训练的均值（标准误）",
-    "en": "CatPred-DB is released by the same team; Table 2 gives means (standard errors) of ten replicate trainings"
-   }
-  },
-  {
-   "model_id": "model-unikp",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "CatPred 论文是 CatPred-DB 的出处；Ki 的 p 值正文为 0.526，图例为 0.539，且未给 UniKP 的 Ki 数值",
-    "en": "The CatPred paper is the source of CatPred-DB; the Ki p-value is 0.526 in the text and 0.539 in the legend, and no UniKP Ki value is given"
-   },
-   "resolution": {
-    "zh": "UniKP 作者没有在 CatPred-DB 上报分；成绩来自 CatPred 与 EnzyCLIP 两篇论文，作者均为竞争模型的开发者",
-    "en": "The UniKP authors did not report on CatPred-DB; the scores come from the CatPred and EnzyCLIP papers, whose authors develop competing models"
-   }
-  },
-  {
-   "model_id": "model-enzyclip",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2512.00379",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "同图的对照数值疑为转引自对应论文；EnzyCLIP 未报 Ki 与 OOD 档",
-    "en": "The comparison values in the same figures look quoted from the respective papers; EnzyCLIP reports no Ki or OOD bands"
-   },
-   "resolution": {
-    "zh": "论文在 CatPred-DB 数据上用自己的随机划分评测，未写明使用发布的划分；只有 kcat 与 Km",
-    "en": "The paper evaluates on CatPred-DB data with its own random split and does not say it used the released split; kcat and Km only"
-   }
+  "corrections": [
+    {
+      "field": "models_reported",
+      "was": "KinForm listed as reporting scores on this dataset",
+      "now": "Removed: that paper reports on other kinetics datasets and never names this one",
+      "reason": {
+        "zh": "该论文用的是另外三套动力学数据集，全文不出现本数据集名称。",
+        "en": "That paper uses three other kinetics datasets and never mentions this one."
+      },
+      "source_url": "https://arxiv.org/abs/2507.14639",
+      "date_found": "2026-11-18"
+    }
+  ],
+  "unverified_fields": [
+    "ranking.snapshot_date.date",
+    "ranking.entries[1].date.date",
+    "ranking.entries[2].date.date",
+    "ranking.entries[3].date.date"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/catpred-db/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 3,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 1,
-   "self-reported-modified-protocol": 1,
-   "third-party-evaluation": 1,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "从官方仓库或 Zenodo 取数据，按自带的 80-10-10 划分训练，并报 99/80/60/40% 四档同一性 OOD 成绩，与「最相似 3 条训练酶取均值」的基线对照。只报随机 held-out 不支持泛化结论。序列不重叠切分参见 [[b:bench-26-flip|FLIP]]。",
-  "en": "Take the data from the official repository or Zenodo, train on the provided 80-10-10 split, and report the 99/80/60/40 percent identity OOD subsets alongside the authors' nearest-neighbour baseline. A random held-out number alone supports no generalization claim. For sequence-disjoint splitting practice see [[b:bench-26-flip|FLIP]]."
- },
- "pairs_with": [
-  "bench-02-proteingym",
-  "bench-26-flip",
-  "bench-44-fsmol"
- ],
- "caveats": [
-  {
-   "zh": "标签来自多源文献汇编，pH、温度与底物条件未统一。",
-   "en": "Labels come from several literature compilations, with pH, temperature and substrate conditions not harmonised."
-  },
-  {
-   "zh": "主表的 held-out 是随机划分，同源冗余使分数虚高。",
-   "en": "The headline held-out split is random, so homology redundancy inflates the scores."
-  },
-  {
-   "zh": "换到 40% 同一性档，kcat 的 R² 从 0.60 降到 0.365，简单基线甚至转负。",
-   "en": "At the 40% identity cutoff kcat R2 falls from 0.60 to 0.365, and the simple baseline even turns negative."
-  },
-  {
-   "zh": "作者自承误差主要来自数据本身的实验不确定性，重复条目的离散度未报。",
-   "en": "The authors state that experimental uncertainty in the data dominates the error, and the spread among duplicate records is not reported."
-  },
-  {
-   "zh": "各家报分口径不一：有的只报 held-out 的 kcat 与 Km，不报 Ki 与 OOD。",
-   "en": "Reporting practice varies: some papers give only held-out kcat and Km, with no Ki and no OOD."
-  }
- ],
- "sources": [
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-   "title": {
-    "zh": "原论文（数据集与基线出处）",
-    "en": "Original paper defining the dataset and baselines"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/maranasgroup/CatPred",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.5281/zenodo.14775076",
-   "title": {
-    "zh": "官方数据集存档",
-    "en": "Official dataset archive"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://ar5iv.labs.arxiv.org/html/2512.00379",
-   "title": {
-    "zh": "在本数据集上报分的第三方论文",
-    "en": "Third-party paper reporting scores on this dataset"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2507.14639",
-   "title": {
-    "zh": "论证序列不重叠切分必要性的第三方论文",
-    "en": "Third-party paper arguing for sequence-disjoint splits"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "models_reported",
-   "was": "KinForm listed as reporting scores on this dataset",
-   "now": "Removed: that paper reports on other kinetics datasets and never names this one",
-   "reason": {
-    "zh": "该论文用的是另外三套动力学数据集，全文不出现本数据集名称。",
-    "en": "That paper uses three other kinetics datasets and never mentions this one."
-   },
-   "source_url": "https://arxiv.org/abs/2507.14639",
-   "date_found": "2026-11-18"
-  }
- ],
- "unverified_fields": [
-  "ranking.snapshot_date.date",
-  "ranking.entries[1].date.date",
-  "ranking.entries[2].date.date",
-  "ranking.entries[3].date.date"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-57-catpred-db/",
-  "en": "/bio/benchmark/benchmarks/catpred-db/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

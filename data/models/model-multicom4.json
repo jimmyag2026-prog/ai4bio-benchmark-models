@@ -1,351 +1,344 @@
 {
- "id": "model-multicom4",
- "kind": "model",
- "short_slug": "multicom4",
- "names": {
-  "display": {
-   "zh": "MULTICOM4",
-   "en": "MULTICOM4"
+  "id": "model-multicom4",
+  "kind": "model",
+  "short_slug": "multicom4",
+  "names": {
+    "display": {
+      "zh": "MULTICOM4",
+      "en": "MULTICOM4"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文与仓库只用 MULTICOM4 这一名称，未给展开",
+      "en": "The paper and repository use only the name MULTICOM4 and give no expansion"
+    },
+    "aliases": [
+      "MULTICOM4"
+    ],
+    "ambiguous_aliases": [
+      "MULTICOM",
+      "MULTICOM_human",
+      "MULTICOM_AI",
+      "MULTICOM_LLM",
+      "MULTICOM_GATE"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文与仓库只用 MULTICOM4 这一名称，未给展开",
-   "en": "The paper and repository use only the name MULTICOM4 and give no expansion"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖 MULTICOM4 系统；同实验室的 MULTICOM_ligand 等是另一系统",
+    "en": "Covers the MULTICOM4 system only; the same lab's MULTICOM_ligand and others are separate systems"
   },
-  "aliases": [
-   "MULTICOM4"
+  "domain": "structure",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "在 AlphaFold2/3 之上整合自研模块的蛋白复合物结构预测系统",
+    "en": "Protein-complex structure prediction system layering in-house modules on AlphaFold2/3"
+  },
+  "org": {
+    "names": [
+      "University of Missouri"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": [
-   "MULTICOM",
-   "MULTICOM_human",
-   "MULTICOM_AI",
-   "MULTICOM_LLM",
-   "MULTICOM_GATE"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖 MULTICOM4 系统；同实验室的 MULTICOM_ligand 等是另一系统",
-  "en": "Covers the MULTICOM4 system only; the same lab's MULTICOM_ligand and others are separate systems"
- },
- "domain": "structure",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "在 AlphaFold2/3 之上整合自研模块的蛋白复合物结构预测系统",
-  "en": "Protein-complex structure prediction system layering in-house modules on AlphaFold2/3"
- },
- "org": {
-  "names": [
-   "University of Missouri"
+  "model_class": {
+    "zh": "结构预测管线（AF2/AF3 集成）",
+    "en": "Structure-prediction pipeline (AF2/AF3)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "仓库 LICENSE 为 MIT（GitHub 未识别标识）；系统无自有权重，依赖另行下载的 AlphaFold 参数与数据库",
+      "en": "LICENSE file is MIT (GitHub shows no SPDX tag); no weights of its own, it relies on separately downloaded AlphaFold parameters and databases"
+    }
+  },
+  "first_release": {
+    "date": "2025-03-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1",
+      "en": "bioRxiv preprint v1"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.03.06.641913",
+    "verification": "verified",
+    "note": {
+      "zh": "CASP16 预测在 2024 年赛季提交，公开论文晚于此",
+      "en": "CASP16 predictions were submitted in the 2024 season; the paper came later"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-03-11",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.03.06.641913",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-06-02",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Proteins 在线发表",
+        "en": "Proteins online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1002/prot.26850",
+      "verification": "verified",
+      "note": {
+        "zh": "Crossref 在线日；卷期 94(1) 标 2026-01",
+        "en": "Crossref online date; issue 94(1) is dated 2026-01"
+      }
+    },
+    "code_release": {
+      "date": "2025-09-11",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 发布 v1.0.0",
+        "en": "GitHub release v1.0.0"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2025-09-11T21:04:20Z",
+      "source_url": "https://github.com/BioinfoMachineLearning/MULTICOM4/releases",
+      "verification": "verified",
+      "note": {
+        "zh": "同日另有标签 v.1.0.1；仓库 2023 年已创建，不作依据",
+        "en": "A second tag v.1.0.1 came the same day; the 2023 repository creation is not used"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2025-09-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 发布 v1.0.0 / v.1.0.1",
+      "en": "GitHub releases v1.0.0 / v.1.0.1"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/BioinfoMachineLearning/MULTICOM4/releases",
+    "verification": "verified",
+    "description": {
+      "zh": "此后仅有配置与安装说明提交（2025-11、2026-08）；2026-01 卷期不是新论文",
+      "en": "Later commits are config and install notes only (2025-11, 2026-08); the 2026-01 issue is not a new paper"
+    },
+    "note": null
+  },
+  "status": "maintained",
+  "status_note": {
+    "zh": "最近发布 2025-09；此后仅维护性提交",
+    "en": "Last release 2025-09; only maintenance commits since"
+  },
+  "what_it_does": {
+    "zh": "在 AlphaFold2 与 AlphaFold3 之上组合自研模块：预测亚基数（PreStoi）、利用序列与结构比较生成多样 MSA、处理建模异常，并用深度学习打分挑选模型。用于蛋白复合物与单体结构预测，在 CASP16 以 MULTICOM_* 组名参赛。",
+    "en": "Layers in-house modules on AlphaFold2 and AlphaFold3: stoichiometry prediction (PreStoi), diverse MSA generation from sequence and structure comparison, handling of modelling failures, and deep-learning model-quality scoring to pick outputs. Used for complex and monomer prediction and entered CASP16 under MULTICOM_* group names."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "底层 AF2/AF3 由他人训练；论文未描述自研打分模块的训练数据",
+        "en": "Underlying AF2/AF3 were trained by others; the paper does not describe training data of the in-house scorers"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "纯计算研究，用 CASP16 公布的实验结构评估",
+        "en": "Computational study scored against experimental structures released by CASP16"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-01-casp",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "CASP16 protein-complex (oligomer) category, Phase 0 (no stoichiometry) and Phase 1 (stoichiometry given); CASP group names MULTICOM_human / MULTICOM_AI / MULTICOM_LLM / MULTICOM_GATE (01a)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154902",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜上组名是 MULTICOM_* 系列，不叫 MULTICOM4；论文与评估论文都把它们对应到该系统",
+        "en": "CASP lists MULTICOM_* group names, not MULTICOM4; the developers' paper links them to this system"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "结构预测管线（AF2/AF3 集成）",
-  "en": "Structure-prediction pipeline (AF2/AF3)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "仓库 LICENSE 为 MIT（GitHub 未识别标识）；系统无自有权重，依赖另行下载的 AlphaFold 参数与数据库",
-   "en": "LICENSE file is MIT (GitHub shows no SPDX tag); no weights of its own, it relies on separately downloaded AlphaFold parameters and databases"
-  }
- },
- "first_release": {
-  "date": "2025-03-11",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1",
-   "en": "bioRxiv preprint v1"
+  "other_evaluations": [],
+  "claimed_advantage": {
+    "zh": "开发方称：CASP16 阶段 0 中 MULTICOM 组表现最好（top-1 平均 TM-score 0.752）；阶段 1 中 MULTICOM_human 位列 88 组第 4。",
+    "en": "Developers report: MULTICOM predictors performed best in CASP16 Phase 0 (MULTICOM_human top-1 mean TM-score 0.752) and MULTICOM_human ranked 4th of 88 predictors in Phase 1."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.03.06.641913",
-  "verification": "verified",
-  "note": {
-   "zh": "CASP16 预测在 2024 年赛季提交，公开论文晚于此",
-   "en": "CASP16 predictions were submitted in the 2024 season; the paper came later"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-03-11",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.03.06.641913",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "CASP16 复合物评估论文称阶段 1 前五组中四个属 MULTICOM 系列；全阶段排名中 Kiharalab 居首，MULTICOM 紧随。",
+    "en": "A CASP16 complex assessment says four of the top five Phase 1 groups were MULTICOM series; in the all-phase ranking another group was first, with MULTICOM close behind."
   },
-  "journal_online": {
-   "date": "2025-06-02",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Proteins 在线发表",
-    "en": "Proteins online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1002/prot.26850",
-   "verification": "verified",
-   "note": {
-    "zh": "Crossref 在线日；卷期 94(1) 标 2026-01",
-    "en": "Crossref online date; issue 94(1) is dated 2026-01"
-   }
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "美国密苏里大学电气工程与计算机科学系 NextGen Precision Health 的学术团队；仓库说明称其为该校生物信息与机器学习实验室。",
+      "en": "An academic team in the Department of Electrical Engineering & Computer Science (NextGen Precision Health), University of Missouri; the repository calls it the university's Bioinformatics and Machine Learning Lab."
+    },
+    "funding": {
+      "zh": "论文致谢：美国国家科学基金会 DBI2308699，国立卫生研究院 R01GM093123、R01GM146340。",
+      "en": "The paper acknowledges US National Science Foundation grant DBI2308699 and NIH grants R01GM093123 and R01GM146340."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "同实验室另有配体系统 MULTICOM_ligand（独立仓库，2025-01 创建），不属本条目。",
+      "en": "The same lab has a separate ligand system, MULTICOM_ligand (own repository, created 2025-01), not covered here."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "code_release": {
-   "date": "2025-09-11",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 发布 v1.0.0",
-    "en": "GitHub release v1.0.0"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2025-09-11T21:04:20Z",
-   "source_url": "https://github.com/BioinfoMachineLearning/MULTICOM4/releases",
-   "verification": "verified",
-   "note": {
-    "zh": "同日另有标签 v.1.0.1；仓库 2023 年已创建，不作依据",
-    "en": "A second tag v.1.0.1 came the same day; the 2023 repository creation is not used"
-   }
+  "reading_notes": [
+    {
+      "zh": "CASP 榜上的名字是 MULTICOM_* 组，MULTICOM4 是其背后的系统，二者不能直接划等号。",
+      "en": "CASP lists MULTICOM_* groups; MULTICOM4 is the system behind them, and the two names are not interchangeable."
+    },
+    {
+      "zh": "阶段 0、阶段 1 与全阶段排名口径不同，本记录不把任一名次写成总体第一。",
+      "en": "Phase 0, Phase 1 and all-phase rankings differ; no single rank is presented as overall first."
+    },
+    {
+      "zh": "名次来自论文与评估论文正文；官方得分页未能打开核对。",
+      "en": "Ranks come from the papers' text; the official score pages could not be opened."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "系统依赖 AlphaFold2/3 与大型数据库，自身不带权重，复现需另行获取这些资源。",
+      "en": "The system depends on AlphaFold2/3 and large databases and ships no weights; reproducing it needs those resources separately."
+    },
+    {
+      "zh": "GitHub 未识别出许可标识，以 LICENSE 原文（MIT）为准。",
+      "en": "GitHub shows no licence identifier; the LICENSE text (MIT) is authoritative."
+    },
+    {
+      "zh": "CAPRI Round 57 参赛名单列有该实验室的组，但未找到其评分，不登记为配对。",
+      "en": "The CAPRI Round 57 list includes the lab's team but no score was found, so no pairing is registered."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/",
+      "title": {
+        "zh": "论文作者稿（公共存档）",
+        "en": "Paper author manuscript (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1002/prot.26850",
+      "title": {
+        "zh": "Proteins 论文（DOI）",
+        "en": "Proteins paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.03.06.641913",
+      "title": {
+        "zh": "预印本版本记录（API）",
+        "en": "Preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://par.nsf.gov/biblio/10684338",
+      "title": {
+        "zh": "论文页（NSF 公共获取）",
+        "en": "Paper page (NSF public access)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://github.com/BioinfoMachineLearning/MULTICOM4",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/BioinfoMachineLearning/MULTICOM4/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154902",
+      "title": {
+        "zh": "CASP16 复合物评估论文",
+        "en": "CASP16 complex assessment paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "release_milestones.first_public_evidence",
+    "training_data.a_public",
+    "benchmarks_reported[0] (official score tables not opened)"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/multicom4/"
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-09-11",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 v1.0.0 / v.1.0.1",
-   "en": "GitHub releases v1.0.0 / v.1.0.1"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/BioinfoMachineLearning/MULTICOM4/releases",
-  "verification": "verified",
-  "description": {
-   "zh": "此后仅有配置与安装说明提交（2025-11、2026-08）；2026-01 卷期不是新论文",
-   "en": "Later commits are config and install notes only (2025-11, 2026-08); the 2026-01 issue is not a new paper"
-  },
-  "note": null
- },
- "status": "maintained",
- "status_note": {
-  "zh": "最近发布 2025-09；此后仅维护性提交",
-  "en": "Last release 2025-09; only maintenance commits since"
- },
- "what_it_does": {
-  "zh": "在 AlphaFold2 与 AlphaFold3 之上组合自研模块：预测亚基数（PreStoi）、利用序列与结构比较生成多样 MSA、处理建模异常，并用深度学习打分挑选模型。用于蛋白复合物与单体结构预测，在 CASP16 以 MULTICOM_* 组名参赛。",
-  "en": "Layers in-house modules on AlphaFold2 and AlphaFold3: stoichiometry prediction (PreStoi), diverse MSA generation from sequence and structure comparison, handling of modelling failures, and deep-learning model-quality scoring to pick outputs. Used for complex and monomer prediction and entered CASP16 under MULTICOM_* group names."
- },
- "training_data": {
-  "a_public": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "底层 AF2/AF3 由他人训练；论文未描述自研打分模块的训练数据",
-    "en": "Underlying AF2/AF3 were trained by others; the paper does not describe training data of the in-house scorers"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "纯计算研究，用 CASP16 公布的实验结构评估",
-    "en": "Computational study scored against experimental structures released by CASP16"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-01-casp",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "CASP16 protein-complex (oligomer) category, Phase 0 (no stoichiometry) and Phase 1 (stoichiometry given); CASP group names MULTICOM_human / MULTICOM_AI / MULTICOM_LLM / MULTICOM_GATE (01a)",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154902",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜上组名是 MULTICOM_* 系列，不叫 MULTICOM4；论文与评估论文都把它们对应到该系统",
-    "en": "CASP lists MULTICOM_* group names, not MULTICOM4; the developers' paper links them to this system"
-   }
-  }
- ],
- "other_evaluations": [],
- "claimed_advantage": {
-  "zh": "开发方称：CASP16 阶段 0 中 MULTICOM 组表现最好（top-1 平均 TM-score 0.752）；阶段 1 中 MULTICOM_human 位列 88 组第 4。",
-  "en": "Developers report: MULTICOM predictors performed best in CASP16 Phase 0 (MULTICOM_human top-1 mean TM-score 0.752) and MULTICOM_human ranked 4th of 88 predictors in Phase 1."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "CASP16 复合物评估论文称阶段 1 前五组中四个属 MULTICOM 系列；全阶段排名中 Kiharalab 居首，MULTICOM 紧随。",
-  "en": "A CASP16 complex assessment says four of the top five Phase 1 groups were MULTICOM series; in the all-phase ranking another group was first, with MULTICOM close behind."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "美国密苏里大学电气工程与计算机科学系 NextGen Precision Health 的学术团队；仓库说明称其为该校生物信息与机器学习实验室。",
-   "en": "An academic team in the Department of Electrical Engineering & Computer Science (NextGen Precision Health), University of Missouri; the repository calls it the university's Bioinformatics and Machine Learning Lab."
-  },
-  "funding": {
-   "zh": "论文致谢：美国国家科学基金会 DBI2308699，国立卫生研究院 R01GM093123、R01GM146340。",
-   "en": "The paper acknowledges US National Science Foundation grant DBI2308699 and NIH grants R01GM093123 and R01GM146340."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "同实验室另有配体系统 MULTICOM_ligand（独立仓库，2025-01 创建），不属本条目。",
-   "en": "The same lab has a separate ligand system, MULTICOM_ligand (own repository, created 2025-01), not covered here."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "CASP 榜上的名字是 MULTICOM_* 组，MULTICOM4 是其背后的系统，二者不能直接划等号。",
-   "en": "CASP lists MULTICOM_* groups; MULTICOM4 is the system behind them, and the two names are not interchangeable."
-  },
-  {
-   "zh": "阶段 0、阶段 1 与全阶段排名口径不同，本记录不把任一名次写成总体第一。",
-   "en": "Phase 0, Phase 1 and all-phase rankings differ; no single rank is presented as overall first."
-  },
-  {
-   "zh": "名次来自论文与评估论文正文；官方得分页未能打开核对。",
-   "en": "Ranks come from the papers' text; the official score pages could not be opened."
-  }
- ],
- "caveats": [
-  {
-   "zh": "系统依赖 AlphaFold2/3 与大型数据库，自身不带权重，复现需另行获取这些资源。",
-   "en": "The system depends on AlphaFold2/3 and large databases and ships no weights; reproducing it needs those resources separately."
-  },
-  {
-   "zh": "GitHub 未识别出许可标识，以 LICENSE 原文（MIT）为准。",
-   "en": "GitHub shows no licence identifier; the LICENSE text (MIT) is authoritative."
-  },
-  {
-   "zh": "CAPRI Round 57 参赛名单列有该实验室的组，但未找到其评分，不登记为配对。",
-   "en": "The CAPRI Round 57 list includes the lab's team but no score was found, so no pairing is registered."
-  }
- ],
- "sources": [
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/",
-   "title": {
-    "zh": "论文作者稿（公共存档）",
-    "en": "Paper author manuscript (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1002/prot.26850",
-   "title": {
-    "zh": "Proteins 论文（DOI）",
-    "en": "Proteins paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.03.06.641913",
-   "title": {
-    "zh": "预印本版本记录（API）",
-    "en": "Preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://par.nsf.gov/biblio/10684338",
-   "title": {
-    "zh": "论文页（NSF 公共获取）",
-    "en": "Paper page (NSF public access)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://github.com/BioinfoMachineLearning/MULTICOM4",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/BioinfoMachineLearning/MULTICOM4/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154902",
-   "title": {
-    "zh": "CASP16 复合物评估论文",
-    "en": "CASP16 complex assessment paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "release_milestones.first_public_evidence",
-  "training_data.a_public",
-  "benchmarks_reported[0] (official score tables not opened)"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-multicom4/",
-  "en": "/bio/benchmark/models/multicom4/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

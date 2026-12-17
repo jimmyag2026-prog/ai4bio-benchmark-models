@@ -1,395 +1,391 @@
 {
- "id": "model-intellifold-2",
- "kind": "model",
- "short_slug": "intellifold-2",
- "names": {
-  "display": {
-   "zh": "IntelliFold-2",
-   "en": "IntelliFold-2"
+  "id": "model-intellifold-2",
+  "kind": "model",
+  "short_slug": "intellifold-2",
+  "names": {
+    "display": {
+      "zh": "IntelliFold-2",
+      "en": "IntelliFold-2"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 IntelliFold-2，无展开全名",
+      "en": "Official materials use IntelliFold-2 only; no expanded name"
+    },
+    "aliases": [
+      "IntelliFold-2",
+      "IntelliFold-v2"
+    ],
+    "ambiguous_aliases": [
+      "IntelliFold",
+      "IntFold",
+      "IntFOLD"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 IntelliFold-2，无展开全名",
-   "en": "Official materials use IntelliFold-2 only; no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖 IntelliFold-2（Flash/标准/Pro），前代 IntFold 另计",
+    "en": "Covers IntelliFold-2 (Flash/standard/Pro) only; IntFold counted as predecessor"
   },
-  "aliases": [
-   "IntelliFold-2",
-   "IntelliFold-v2"
+  "domain": "structure",
+  "domains_secondary": [
+    "antibody"
   ],
-  "ambiguous_aliases": [
-   "IntelliFold",
-   "IntFold",
-   "IntFOLD"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖 IntelliFold-2（Flash/标准/Pro），前代 IntFold 另计",
-  "en": "Covers IntelliFold-2 (Flash/standard/Pro) only; IntFold counted as predecessor"
- },
- "domain": "structure",
- "domains_secondary": [
-  "antibody"
- ],
- "one_liner": {
-  "zh": "香港 IntelliGen AI 的 AF3 改进型共折叠模型，Flash 与标准版开放、Pro 仅服务器",
-  "en": "Hong Kong co-folding model billed as an AF3 improvement; Pro tier is server-only"
- },
- "org": {
-  "names": [
-   "IntelliGen AI"
+  "one_liner": {
+    "zh": "香港 IntelliGen AI 的 AF3 改进型共折叠模型，Flash 与标准版开放、Pro 仅服务器",
+    "en": "Hong Kong co-folding model billed as an AF3 improvement; Pro tier is server-only"
+  },
+  "org": {
+    "names": [
+      "IntelliGen AI"
+    ]
+  },
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "HK"
   ],
-  "global_entity_ids": []
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "HK"
- ],
- "model_class": {
-  "zh": "共折叠（蛋白/核酸/小分子）",
-  "en": "Co-folding (protein/nucleic acid/small molecule)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "Flash 与标准版代码、权重均 Apache-2.0 可商用；Pro 版只在服务器提供，无法复现",
-   "en": "Flash and standard code and weights are Apache-2.0 and commercial-use; the Pro tier is server-only and not reproducible"
-  }
- },
- "first_release": {
-  "date": "2026-02-07",
-  "precision": "day",
-  "event_kind": "code-release",
-  "basis": {
-   "zh": "GitHub release v2.0.0（同月 bioRxiv 技术报告日期未核）",
-   "en": "GitHub release v2.0.0 (the same month's bioRxiv report was not date-checked)"
+  "model_class": {
+    "zh": "共折叠（蛋白/核酸/小分子）",
+    "en": "Co-folding (protein/nucleic acid/small molecule)"
   },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
-  "verification": "partial",
-  "note": {
-   "zh": "前代 IntFold 的 2025-07 发布不作本记录首发",
-   "en": "The predecessor IntFold release of 2025-07 is not this record's first release"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2026-02-07",
-   "precision": "day",
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "GitHub release v2.0.0",
-    "en": "GitHub release v2.0.0"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
-   "verification": "partial",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "Flash 与标准版代码、权重均 Apache-2.0 可商用；Pro 版只在服务器提供，无法复现",
+      "en": "Flash and standard code and weights are Apache-2.0 and commercial-use; the Pro tier is server-only and not reproducible"
+    }
   },
-  "paper_v1": {
-   "date": "2026-02",
-   "precision": "month",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "bioRxiv 技术报告（发布说明）",
-    "en": "bioRxiv technical report (release notes)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.64898/2026.02.09.704787",
-   "verification": "unverified",
-   "note": {
-    "zh": "只有月份，具体日期未核实 / unverified",
-    "en": "Month only; the exact day is unverified"
-   }
-  },
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-02-07",
-   "precision": "day",
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "GitHub release v2.0.0",
-    "en": "GitHub release v2.0.0"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
-   "verification": "partial",
-   "note": null
-  },
-  "weights_release": {
-   "date": "2026-02-07",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "Hugging Face 模型卡公开 Flash 与标准版权重",
-    "en": "Hugging Face card published the Flash and standard weights"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/intelligenAI/intellifold",
-   "verification": "partial",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-06-23",
-  "precision": "day",
-  "event_kind": "code-release",
-  "basis": {
-   "zh": "GitHub release v2.0.4",
-   "en": "GitHub release v2.0.4"
-  },
-  "description": {
-   "zh": "v2.0.3 把推理换到 AlphaFold 3 的 JAX 引擎（HF 卡 06-15 更新），v2.0.4 于 06-23 发布；此后提交为 steering 修复等维护",
-   "en": "v2.0.3 moved inference onto the AlphaFold 3 JAX engine (HF card updated 06-15) and v2.0.4 followed on 06-23; later commits are steering fixes and maintenance"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
-  "verification": "verified",
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "有标签版本，提交延续至 2026-10（维护）",
-  "en": "Tagged releases, with commits to 2026-10 as maintenance"
- },
- "what_it_does": {
-  "zh": "对蛋白、核酸与小分子复合物做共折叠预测，定位为 [[m:model-alphafold3|AlphaFold3]] 架构的改进；公开版分 Flash 与标准版，Pro 版只随服务器提供，属开放权重加商业服务的组合。与 [[m:model-protenix|Protenix]]、[[m:model-seedfold|SeedFold]] 同属 AF3 的开放复现与改进线。",
-  "en": "Predicts co-folded complexes of proteins, nucleic acids and small molecules, positioned as an improvement on the [[m:model-alphafold3|AlphaFold3]] architecture. Flash and standard builds are public while the Pro tier ships only with the hosted service, combining open weights with a commercial offering. It sits in the same open AF3-reproduction line as [[m:model-protenix|Protenix]] and [[m:model-seedfold|SeedFold]]."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PDB 重处理加自蒸馏数据，细节未报告",
-    "en": "Reprocessed PDB plus self-distillation data; details not reported"
-   },
-   "source_url": "https://doi.org/10.64898/2026.02.09.704787"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-31-foldbench",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "FoldBench antibody-antigen / protein-ligand",
-   "source_url": "https://doi.org/10.64898/2026.02.09.704787",
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "发布说明只以图片给出结果，正文未报告可引用的表格",
-    "en": "The release notes show results only as images; no citable table in the text"
-   }
-  },
-  {
-   "benchmark_id": "bench-05-posebusters",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "PoseBusters V2 (README, steering option)",
-   "source_url": "https://github.com/IntelliGen-AI/IntelliFold",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "README 只给近似值，未说明采样与选姿态规则，不宜与他人论文横比",
-    "en": "The README gives approximate values only and states no sampling or pose-selection rule, so it is not comparable across papers"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "前代 IntFold 的自报评测",
-    "en": "Predecessor IntFold self-report"
-   },
-   "category": "self-report",
-   "detail": {
-    "zh": "2025-07 技术报告在 [[b:bench-31-foldbench|FoldBench]] 上自报蛋白-蛋白与抗体-抗原结果，属前代口径，两代不得混用",
-    "en": "The 2025-07 report self-reported protein-protein and antibody-antigen results on [[b:bench-31-foldbench|FoldBench]]; that is the predecessor's protocol and the two generations must not be mixed"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "可控适配器与排序方法",
-    "en": "Controllable adapters and ranking"
-   },
-   "category": "capability-claim",
-   "detail": {
-    "zh": "前代论文另称带变构状态、结构约束、亲和力预测适配器与无需训练的相似度排序（自报）",
-    "en": "The predecessor paper also claims allosteric-state, constraint and affinity adapters plus a training-free similarity ranking (self-reported)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称在 FoldBench 的抗体-抗原与蛋白-配体任务上优于 AlphaFold3；发布说明未给可引用的表格数值（自报）。",
-  "en": "Developers report gains over AlphaFold3 on FoldBench antibody-antigen and protein-ligand tasks; the release notes give no citable table (self-reported)."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未见第三方复现或榜单收录",
-  "en": "No third-party rerun or board entry found"
- },
- "background": {
-  "org_profile": {
-   "zh": "IntelliGen AI 是 AI 药物发现初创公司，据媒体报道总部香港、2024 年成立。团队 2025-07 以 The IntFold Team, IntelliGen AI 署名发布 IntFold 技术报告，模型后改称 IntelliFold，IntelliFold 2 发布说明日期为 2026-02-07；员工规模未公开。",
-   "en": "IntelliGen AI is an AI drug-discovery start-up, reported by media to be based in Hong Kong and founded in 2024. The team published the IntFold technical report in 2025-07 as The IntFold Team, IntelliGen AI; the model was later renamed IntelliFold, and the IntelliFold 2 release note is dated 2026-02-07. Headcount is not public."
-  },
-  "funding": {
-   "zh": "据媒体报道（Pandaily 2025-12-22）已完成数千万美元天使轮，此前 SCMP 报道为计划募集；金额、日期与投资方均无官方披露（二手，未核实）。",
-   "en": "Pandaily reported on 2025-12-22 that an angel round of tens of millions of US dollars had closed, after SCMP had described it as planned; no official amount, date or investors have been published (second-hand, unverified)."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "开源包默认 v2-Flash，可选 v2，代码与参数为 Apache 2.0；完整最新版经 IntelliFold Server 提供。公开材料未见药企合作。",
-   "en": "The open package defaults to v2-Flash with v2 selectable, code and parameters under Apache 2.0; the full latest version is offered through the IntelliFold Server. No pharma partnership appears in public material."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-alphafold3",
-   "model-protenix",
-   "model-seedfold"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "官方主张落在 FoldBench，但缺可引用表格，只能当厂商主张。",
-   "en": "The headline claim sits on FoldBench but has no citable table, so it stays a vendor claim."
-  },
-  {
-   "zh": "PoseBusters 一项只有 README 近似值，和他人论文的口径不同。",
-   "en": "The PoseBusters line exists only as README approximations under a different protocol."
-  },
-  {
-   "zh": "前代 IntFold 与本代口径不同，两代结果不要混着读。",
-   "en": "IntFold and this generation use different protocols; do not read their results together."
-  }
- ],
- "caveats": [
-  {
-   "zh": "Pro 版不开放，服务器上的最佳结果无法复现。",
-   "en": "The Pro tier is closed, so its best server-side results cannot be reproduced."
-  },
-  {
-   "zh": "Runs N' Poses 未见官方报告，按配对不成立处理。",
-   "en": "No official Runs N' Poses report was found, so that pairing is treated as absent."
-  },
-  {
-   "zh": "公司与融资信息多为媒体口径，未经官方确认。",
-   "en": "Company and funding details come from media reports, not official confirmation."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.64898/2026.02.09.704787",
-   "title": {
-    "zh": "IntelliFold-2 bioRxiv 技术报告",
-    "en": "IntelliFold-2 bioRxiv technical report"
-   },
-   "kind": "preprint",
-   "date": {
-    "date": "2026-02",
-    "precision": "month",
-    "event_kind": "preprint-posted",
+  "first_release": {
+    "date": "2026-02-07",
+    "precision": "day",
+    "event_kind": "code-release",
     "basis": {
-     "zh": "bioRxiv 发布月",
-     "en": "bioRxiv posting month"
+      "zh": "GitHub release v2.0.0（同月 bioRxiv 技术报告日期未核）",
+      "en": "GitHub release v2.0.0 (the same month's bioRxiv report was not date-checked)"
     },
     "timestamp_utc": null,
-    "source_url": "https://doi.org/10.64898/2026.02.09.704787",
-    "verification": "unverified",
+    "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
+    "verification": "partial",
+    "note": {
+      "zh": "前代 IntFold 的 2025-07 发布不作本记录首发",
+      "en": "The predecessor IntFold release of 2025-07 is not this record's first release"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2026-02-07",
+      "precision": "day",
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "GitHub release v2.0.0",
+        "en": "GitHub release v2.0.0"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
+      "verification": "partial",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2026-02",
+      "precision": "month",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "bioRxiv 技术报告（发布说明）",
+        "en": "bioRxiv technical report (release notes)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.64898/2026.02.09.704787",
+      "verification": "unverified",
+      "note": {
+        "zh": "只有月份，具体日期未核实 / unverified",
+        "en": "Month only; the exact day is unverified"
+      }
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-02-07",
+      "precision": "day",
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "GitHub release v2.0.0",
+        "en": "GitHub release v2.0.0"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2026-02-07",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "Hugging Face 模型卡公开 Flash 与标准版权重",
+        "en": "Hugging Face card published the Flash and standard weights"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/intelligenAI/intellifold",
+      "verification": "partial",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-06-23",
+    "precision": "day",
+    "event_kind": "code-release",
+    "basis": {
+      "zh": "GitHub release v2.0.4",
+      "en": "GitHub release v2.0.4"
+    },
+    "description": {
+      "zh": "v2.0.3 把推理换到 AlphaFold 3 的 JAX 引擎（HF 卡 06-15 更新），v2.0.4 于 06-23 发布；此后提交为 steering 修复等维护",
+      "en": "v2.0.3 moved inference onto the AlphaFold 3 JAX engine (HF card updated 06-15) and v2.0.4 followed on 06-23; later commits are steering fixes and maintenance"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
+    "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
-   "title": {
-    "zh": "IntelliFold GitHub 版本页",
-    "en": "IntelliFold GitHub releases"
-   },
-   "kind": "repository",
-   "date": null
+  "status": "active",
+  "status_note": {
+    "zh": "有标签版本，提交延续至 2026-10（维护）",
+    "en": "Tagged releases, with commits to 2026-10 as maintenance"
   },
-  {
-   "url": "https://huggingface.co/intelligenAI/intellifold",
-   "title": {
-    "zh": "Hugging Face 模型卡",
-    "en": "Hugging Face model card"
-   },
-   "kind": "repository",
-   "date": null
+  "what_it_does": {
+    "zh": "对蛋白、核酸与小分子复合物做共折叠预测，定位为 [[m:model-alphafold3|AlphaFold3]] 架构的改进；公开版分 Flash 与标准版，Pro 版只随服务器提供，属开放权重加商业服务的组合。与 [[m:model-protenix|Protenix]]、[[m:model-seedfold|SeedFold]] 同属 AF3 的开放复现与改进线。",
+    "en": "Predicts co-folded complexes of proteins, nucleic acids and small molecules, positioned as an improvement on the [[m:model-alphafold3|AlphaFold3]] architecture. Flash and standard builds are public while the Pro tier ships only with the hosted service, combining open weights with a commercial offering. It sits in the same open AF3-reproduction line as [[m:model-protenix|Protenix]] and [[m:model-seedfold|SeedFold]]."
   },
-  {
-   "url": "https://arxiv.org/abs/2507.02025",
-   "title": {
-    "zh": "前代 IntFold 技术报告",
-    "en": "Predecessor IntFold technical report"
-   },
-   "kind": "preprint",
-   "date": null
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PDB 重处理加自蒸馏数据，细节未报告",
+        "en": "Reprocessed PDB plus self-distillation data; details not reported"
+      },
+      "source_url": "https://doi.org/10.64898/2026.02.09.704787"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
   },
-  {
-   "url": "https://www.scmp.com/tech/tech-trends/article/3317704/hong-kong-start-intelligen-ai-aims-challenge-google-deepmind-drug-discovery",
-   "title": {
-    "zh": "媒体报道：公司背景",
-    "en": "Press report on the company"
-   },
-   "kind": "press",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": {
-    "zh": "2026-06-16（v2.0.3）",
-    "en": "2026-06-16 (v2.0.3)"
-   },
-   "now": {
-    "zh": "2026-06-23（v2.0.4 为更晚的标签版本）",
-    "en": "2026-06-23 (v2.0.4 is the later tagged release)"
-   },
-   "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "release_milestones.paper_v1.date",
-  "background.funding"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-intellifold-2/",
-  "en": "/bio/benchmark/models/intellifold-2/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-31-foldbench",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "FoldBench antibody-antigen / protein-ligand",
+      "source_url": "https://doi.org/10.64898/2026.02.09.704787",
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "发布说明只以图片给出结果，正文未报告可引用的表格",
+        "en": "The release notes show results only as images; no citable table in the text"
+      }
+    },
+    {
+      "benchmark_id": "bench-05-posebusters",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "PoseBusters V2 (README, steering option)",
+      "source_url": "https://github.com/IntelliGen-AI/IntelliFold",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "README 只给近似值，未说明采样与选姿态规则，不宜与他人论文横比",
+        "en": "The README gives approximate values only and states no sampling or pose-selection rule, so it is not comparable across papers"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "前代 IntFold 的自报评测",
+        "en": "Predecessor IntFold self-report"
+      },
+      "category": "self-report",
+      "detail": {
+        "zh": "2025-07 技术报告在 [[b:bench-31-foldbench|FoldBench]] 上自报蛋白-蛋白与抗体-抗原结果，属前代口径，两代不得混用",
+        "en": "The 2025-07 report self-reported protein-protein and antibody-antigen results on [[b:bench-31-foldbench|FoldBench]]; that is the predecessor's protocol and the two generations must not be mixed"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "可控适配器与排序方法",
+        "en": "Controllable adapters and ranking"
+      },
+      "category": "capability-claim",
+      "detail": {
+        "zh": "前代论文另称带变构状态、结构约束、亲和力预测适配器与无需训练的相似度排序（自报）",
+        "en": "The predecessor paper also claims allosteric-state, constraint and affinity adapters plus a training-free similarity ranking (self-reported)"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称在 FoldBench 的抗体-抗原与蛋白-配体任务上优于 AlphaFold3；发布说明未给可引用的表格数值（自报）。",
+    "en": "Developers report gains over AlphaFold3 on FoldBench antibody-antigen and protein-ligand tasks; the release notes give no citable table (self-reported)."
+  },
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未见第三方复现或榜单收录",
+    "en": "No third-party rerun or board entry found"
+  },
+  "background": {
+    "org_profile": {
+      "zh": "IntelliGen AI 是 AI 药物发现初创公司，据媒体报道总部香港、2024 年成立。团队 2025-07 以 The IntFold Team, IntelliGen AI 署名发布 IntFold 技术报告，模型后改称 IntelliFold，IntelliFold 2 发布说明日期为 2026-02-07；员工规模未公开。",
+      "en": "IntelliGen AI is an AI drug-discovery start-up, reported by media to be based in Hong Kong and founded in 2024. The team published the IntFold technical report in 2025-07 as The IntFold Team, IntelliGen AI; the model was later renamed IntelliFold, and the IntelliFold 2 release note is dated 2026-02-07. Headcount is not public."
+    },
+    "funding": {
+      "zh": "据媒体报道（Pandaily 2025-12-22）已完成数千万美元天使轮，此前 SCMP 报道为计划募集；金额、日期与投资方均无官方披露（二手，未核实）。",
+      "en": "Pandaily reported on 2025-12-22 that an angel round of tens of millions of US dollars had closed, after SCMP had described it as planned; no official amount, date or investors have been published (second-hand, unverified)."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "开源包默认 v2-Flash，可选 v2，代码与参数为 Apache 2.0；完整最新版经 IntelliFold Server 提供。公开材料未见药企合作。",
+      "en": "The open package defaults to v2-Flash with v2 selectable, code and parameters under Apache 2.0; the full latest version is offered through the IntelliFold Server. No pharma partnership appears in public material."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-alphafold3",
+      "model-protenix",
+      "model-seedfold"
+    ]
+  },
+  "reading_notes": [
+    {
+      "zh": "官方主张落在 FoldBench，但缺可引用表格，只能当厂商主张。",
+      "en": "The headline claim sits on FoldBench but has no citable table, so it stays a vendor claim."
+    },
+    {
+      "zh": "PoseBusters 一项只有 README 近似值，和他人论文的口径不同。",
+      "en": "The PoseBusters line exists only as README approximations under a different protocol."
+    },
+    {
+      "zh": "前代 IntFold 与本代口径不同，两代结果不要混着读。",
+      "en": "IntFold and this generation use different protocols; do not read their results together."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "Pro 版不开放，服务器上的最佳结果无法复现。",
+      "en": "The Pro tier is closed, so its best server-side results cannot be reproduced."
+    },
+    {
+      "zh": "Runs N' Poses 未见官方报告，按配对不成立处理。",
+      "en": "No official Runs N' Poses report was found, so that pairing is treated as absent."
+    },
+    {
+      "zh": "公司与融资信息多为媒体口径，未经官方确认。",
+      "en": "Company and funding details come from media reports, not official confirmation."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.64898/2026.02.09.704787",
+      "title": {
+        "zh": "IntelliFold-2 bioRxiv 技术报告",
+        "en": "IntelliFold-2 bioRxiv technical report"
+      },
+      "kind": "preprint",
+      "date": {
+        "date": "2026-02",
+        "precision": "month",
+        "event_kind": "preprint-posted",
+        "basis": {
+          "zh": "bioRxiv 发布月",
+          "en": "bioRxiv posting month"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.64898/2026.02.09.704787",
+        "verification": "unverified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
+      "title": {
+        "zh": "IntelliFold GitHub 版本页",
+        "en": "IntelliFold GitHub releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/intelligenAI/intellifold",
+      "title": {
+        "zh": "Hugging Face 模型卡",
+        "en": "Hugging Face model card"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.02025",
+      "title": {
+        "zh": "前代 IntFold 技术报告",
+        "en": "Predecessor IntFold technical report"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3317704/hong-kong-start-intelligen-ai-aims-challenge-google-deepmind-drug-discovery",
+      "title": {
+        "zh": "媒体报道：公司背景",
+        "en": "Press report on the company"
+      },
+      "kind": "press",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": {
+        "zh": "2026-06-16（v2.0.3）",
+        "en": "2026-06-16 (v2.0.3)"
+      },
+      "now": {
+        "zh": "2026-06-23（v2.0.4 为更晚的标签版本）",
+        "en": "2026-06-23 (v2.0.4 is the later tagged release)"
+      },
+      "source_url": "https://github.com/IntelliGen-AI/IntelliFold/releases",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "release_milestones.paper_v1.date",
+    "background.funding"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/intellifold-2/"
+  },
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

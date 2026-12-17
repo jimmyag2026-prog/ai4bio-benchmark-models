@@ -1,532 +1,526 @@
 {
- "id": "bench-54-omol25",
- "kind": "benchmark",
- "nn": "54",
- "short_slug": "omol25",
- "names": {
-  "display": {
-   "zh": "OMol25 + FAIR Chemistry 榜单",
-   "en": "OMol25 and the FAIR Chemistry leaderboard"
+  "id": "bench-54-omol25",
+  "kind": "benchmark",
+  "nn": "54",
+  "short_slug": "omol25",
+  "names": {
+    "display": {
+      "zh": "OMol25 + FAIR Chemistry 榜单",
+      "en": "OMol25 and the FAIR Chemistry leaderboard"
+    },
+    "full": {
+      "zh": "Open Molecules 2025 数据集及其公开提交榜单",
+      "en": "The Open Molecules 2025 dataset and its public submission leaderboard"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "OMol25",
+      "Open Molecules 2025",
+      "FAIR Chemistry leaderboard"
+    ],
+    "ambiguous_aliases": [
+      "OMol",
+      "S2EF",
+      "fairchem"
+    ]
   },
-  "full": {
-   "zh": "Open Molecules 2025 数据集及其公开提交榜单",
-   "en": "The Open Molecules 2025 dataset and its public submission leaderboard"
+  "family": null,
+  "family_null_reason": {
+    "zh": "一套数据集加一个榜单，不同切分属版本而非家族成员。",
+    "en": "One dataset with one board; the splits are versions, not family members."
   },
-  "full_null_reason": null,
-  "aliases": [
-   "OMol25",
-   "Open Molecules 2025",
-   "FAIR Chemistry leaderboard"
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "OMol",
-   "S2EF",
-   "fairchem"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "一套数据集加一个榜单，不同切分属版本而非家族成员。",
-  "en": "One dataset with one board; the splits are versions, not family members."
- },
- "domain": "small-molecule",
- "domains_secondary": [
-  "structure"
- ],
- "inclusion": "added-2026-11",
- "type": "B+C",
- "type_note": {
-  "zh": "超大静态计算题库，加常设提交榜单",
-  "en": "A very large static computed dataset plus a standing submission board"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L1",
-  "range": null,
-  "qualifier": {
-   "zh": "标签是量化计算结果，不是实验测量",
-   "en": "Labels are quantum-chemistry calculations, not experimental measurements"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Meta FAIR Chemistry",
-   "University of California, Berkeley"
-  ],
-  "org_type": "big-tech-lab"
- },
- "one_liner": {
-  "zh": "机器学习势能：在上亿次量化计算上复现能量与受力的常设榜单",
-  "en": "Machine-learning potentials: a standing board for reproducing energies and forces over a hundred million quantum calculations"
- },
- "first_release": {
-  "date": "2025-05-13",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "数据集与基线模型论文预印本 v1",
-   "en": "Preprint v1 of the dataset and baseline-model paper"
+  "inclusion": "added-2026-11",
+  "type": "B+C",
+  "type_note": {
+    "zh": "超大静态计算题库，加常设提交榜单",
+    "en": "A very large static computed dataset plus a standing submission board"
   },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2505.08762",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-05-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 2505.08762 v1",
-    "en": "arXiv 2505.08762 v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2505.08762",
-   "verification": "verified",
-   "note": null
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L1",
+    "range": null,
+    "qualifier": {
+      "zh": "标签是量化计算结果，不是实验测量",
+      "en": "Labels are quantum-chemistry calculations, not experimental measurements"
+    }
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2025-08-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "公开提交榜单上线（最早一批提交同日）",
-    "en": "The public submission board went live, with its first entries the same day"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-11-16",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "公开榜单最新一条提交的日期",
-   "en": "Date of the newest submission on the public board"
+  "publisher": {
+    "orgs": [
+      "Meta FAIR Chemistry",
+      "University of California, Berkeley"
+    ],
+    "org_type": "big-tech-lab"
   },
-  "event_kind": "leaderboard-entry",
-  "timestamp_utc": null,
-  "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "榜单仍在接收外部提交，最新一条来自独立评测方；主榜首位自 2025 年 8 月以来未被超过。",
-   "en": "The board still takes outside submissions, the newest from an independent evaluator, while the main split's top entry has stood since August 2025."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "榜单常开，组织方未公告截止日或新一轮。",
-  "en": "The board is always open and the organizers announce no deadline or new round."
- },
- "status": "active",
- "status_note": {
-  "zh": "榜单持续接收提交，2026 年仍有新模型上榜",
-  "en": "The board keeps taking submissions and new models appeared in 2026"
- },
- "scale": {
-  "summary": {
-   "zh": "一亿次以上量化计算、约 8300 万个体系、83 种元素，单体系最多 350 个原子。",
-   "en": "More than a hundred million quantum calculations over about 83 million systems and 83 elements, with up to 350 atoms per system."
+  "one_liner": {
+    "zh": "机器学习势能：在上亿次量化计算上复现能量与受力的常设榜单",
+    "en": "Machine-learning potentials: a standing board for reproducing energies and forces over a hundred million quantum calculations"
   },
-  "items": [
-   {
-    "label": {
-     "zh": "量化计算条数",
-     "en": "Quantum-chemistry calculations"
+  "first_release": {
+    "date": "2025-05-13",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "数据集与基线模型论文预印本 v1",
+      "en": "Preprint v1 of the dataset and baseline-model paper"
     },
-    "value": "100,000,000+",
-    "unit": null,
-    "version": "OMol25"
-   },
-   {
-    "label": {
-     "zh": "唯一分子体系数",
-     "en": "Unique molecular systems"
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2505.08762",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-05-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 2505.08762 v1",
+        "en": "arXiv 2505.08762 v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2505.08762",
+      "verification": "verified",
+      "note": null
     },
-    "value": "~83,000,000",
-    "unit": null,
-    "version": "OMol25"
-   },
-   {
-    "label": {
-     "zh": "验证集结构数（标签已公开）",
-     "en": "Validation structures, labels released"
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2025-08-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "公开提交榜单上线（最早一批提交同日）",
+        "en": "The public submission board went live, with its first entries the same day"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+      "verification": "verified",
+      "note": null
+    }
+  },
+  "latest_update": {
+    "date": "2026-11-16",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "公开榜单最新一条提交的日期",
+      "en": "Date of the newest submission on the public board"
     },
-    "value": "2,762,021",
-    "unit": null,
-    "version": "Validation"
-   },
-   {
-    "label": {
-     "zh": "测试集结构数（官方鼓励在此提交）",
-     "en": "Test structures, the split the organizers encourage"
+    "event_kind": "leaderboard-entry",
+    "timestamp_utc": null,
+    "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "榜单仍在接收外部提交，最新一条来自独立评测方；主榜首位自 2025 年 8 月以来未被超过。",
+      "en": "The board still takes outside submissions, the newest from an independent evaluator, while the main split's top entry has stood since August 2025."
+    }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "榜单常开，组织方未公告截止日或新一轮。",
+    "en": "The board is always open and the organizers announce no deadline or new round."
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "榜单持续接收提交，2026 年仍有新模型上榜",
+    "en": "The board keeps taking submissions and new models appeared in 2026"
+  },
+  "scale": {
+    "summary": {
+      "zh": "一亿次以上量化计算、约 8300 万个体系、83 种元素，单体系最多 350 个原子。",
+      "en": "More than a hundred million quantum calculations over about 83 million systems and 83 elements, with up to 350 atoms per system."
     },
-    "value": "2,805,046",
-    "unit": null,
-    "version": "Test"
-   },
-   {
-    "label": {
-     "zh": "除能量与受力外的化学任务数",
-     "en": "Chemistry tasks besides energy and forces"
+    "items": [
+      {
+        "label": {
+          "zh": "量化计算条数",
+          "en": "Quantum-chemistry calculations"
+        },
+        "value": "100,000,000+",
+        "unit": null,
+        "version": "OMol25"
+      },
+      {
+        "label": {
+          "zh": "唯一分子体系数",
+          "en": "Unique molecular systems"
+        },
+        "value": "~83,000,000",
+        "unit": null,
+        "version": "OMol25"
+      },
+      {
+        "label": {
+          "zh": "验证集结构数（标签已公开）",
+          "en": "Validation structures, labels released"
+        },
+        "value": "2,762,021",
+        "unit": null,
+        "version": "Validation"
+      },
+      {
+        "label": {
+          "zh": "测试集结构数（官方鼓励在此提交）",
+          "en": "Test structures, the split the organizers encourage"
+        },
+        "value": "2,805,046",
+        "unit": null,
+        "version": "Test"
+      },
+      {
+        "label": {
+          "zh": "除能量与受力外的化学任务数",
+          "en": "Chemistry tasks besides energy and forces"
+        },
+        "value": "7",
+        "unit": null,
+        "version": "Evaluations"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "无湿实验；标签可按同一理论水平重新计算。",
+    "en": "No wet lab; labels can be recomputed at the same level of theory."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "给定分子体系的原子坐标、电荷与自旋，预测总能量与每个原子的受力。",
+      "en": "Given a system's coordinates, charge and spin, predict the total energy and the force on each atom."
     },
-    "value": "7",
-    "unit": null,
-    "version": "Evaluations"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "无湿实验；标签可按同一理论水平重新计算。",
-  "en": "No wet lab; labels can be recomputed at the same level of theory."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "给定分子体系的原子坐标、电荷与自旋，预测总能量与每个原子的受力。",
-   "en": "Given a system's coordinates, charge and spin, predict the total energy and the force on each atom."
+    "truth": {
+      "zh": "统一泛函与基组下的量化计算结果，不是实验测量值。",
+      "en": "Quantum-chemistry results at one functional and basis set, not experimental measurements."
+    },
+    "metric_primary": {
+      "zh": "能量与受力的平均绝对误差",
+      "en": "Mean absolute error of energy and forces"
+    },
+    "metric_secondary": [
+      {
+        "zh": "七项化学任务的能量差误差",
+        "en": "Energy-difference errors on the seven chemistry tasks"
+      },
+      {
+        "zh": "配体应变与构象排序的结构误差",
+        "en": "Structural error on ligand strain and conformer ranking"
+      }
+    ],
+    "version_traps": {
+      "zh": "验证集标签已公开而测试集未公开，不少论文报的是验证集；部分模型只覆盖部分验证集，且有模型的能量基准线与其他模型不同，能量列不可直接横比。",
+      "en": "Validation labels are public while test labels are not, and many papers report validation numbers; some models cover only part of the validation set and one uses a different energy baseline, so the energy column is not directly comparable."
+    },
+    "version_traps_null_reason": null
   },
-  "truth": {
-   "zh": "统一泛函与基组下的量化计算结果，不是实验测量值。",
-   "en": "Quantum-chemistry results at one functional and basis set, not experimental measurements."
-  },
-  "metric_primary": {
-   "zh": "能量与受力的平均绝对误差",
-   "en": "Mean absolute error of energy and forces"
-  },
-  "metric_secondary": [
-   {
-    "zh": "七项化学任务的能量差误差",
-    "en": "Energy-difference errors on the seven chemistry tasks"
-   },
-   {
-    "zh": "配体应变与构象排序的结构误差",
-    "en": "Structural error on ligand strain and conformer ranking"
-   }
-  ],
-  "version_traps": {
-   "zh": "验证集标签已公开而测试集未公开，不少论文报的是验证集；部分模型只覆盖部分验证集，且有模型的能量基准线与其他模型不同，能量列不可直接横比。",
-   "en": "Validation labels are public while test labels are not, and many papers report validation numbers; some models cover only part of the validation set and one uses a different energy baseline, so the energy column is not directly comparable."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "测试集全集的能量 MAE（并列给出受力 MAE）",
-   "en": "Energy MAE on the full test split, with force MAE alongside"
-  },
-  "eval_set": "OMol25 S2EF, Test split, All subsplit",
-  "snapshot_date": {
-   "date": "2026-11-18",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "GemNet-OC-r12",
-    "model_id": null,
-    "site_model": false,
-    "score": "Energy MAE 34.540621169848905 meV; Forces MAE 5.845353666486767 meV/A",
-    "score_unit": null,
+  "ranking": {
+    "status": "board",
     "metric": {
-     "zh": "测试集全集的能量 MAE 与受力 MAE",
-     "en": "Energy MAE and force MAE on the full test split"
+      "zh": "测试集全集的能量 MAE（并列给出受力 MAE）",
+      "en": "Energy MAE on the full test split, with force MAE alongside"
     },
-    "eval_set": "OMol25 S2EF, Test, All",
-    "source_type": "board",
-    "date": {
-     "date": "2025-08-20",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-     "verification": "verified",
-     "note": null
+    "eval_set": "OMol25 S2EF, Test split, All subsplit",
+    "snapshot_date": {
+      "date": "2026-11-18",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-    "note": {
-     "zh": "非本站模型；榜单第一，训练集为一亿条规模的那一档",
-     "en": "Not a site model; board top-1, trained on the hundred-million-scale split"
+    "board_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "GemNet-OC-r12",
+        "model_id": null,
+        "site_model": false,
+        "score": "Energy MAE 34.540621169848905 meV; Forces MAE 5.845353666486767 meV/A",
+        "score_unit": null,
+        "metric": {
+          "zh": "测试集全集的能量 MAE 与受力 MAE",
+          "en": "Energy MAE and force MAE on the full test split"
+        },
+        "eval_set": "OMol25 S2EF, Test, All",
+        "source_type": "board",
+        "date": {
+          "date": "2025-08-20",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+        "note": {
+          "zh": "非本站模型；榜单第一，训练集为一亿条规模的那一档",
+          "en": "Not a site model; board top-1, trained on the hundred-million-scale split"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "AllScAIP-md-d.",
+        "model_id": null,
+        "site_model": false,
+        "score": "Energy MAE 35.878016511730124 meV; Forces MAE 4.661010170145387 meV/A",
+        "score_unit": null,
+        "metric": {
+          "zh": "测试集全集的能量 MAE 与受力 MAE",
+          "en": "Energy MAE and force MAE on the full test split"
+        },
+        "eval_set": "OMol25 S2EF, Test, All",
+        "source_type": "board",
+        "date": {
+          "date": "2025-09-24",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+        "note": {
+          "zh": "非本站模型；受力 MAE 优于榜首",
+          "en": "Not a site model; its force MAE beats the top entry"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "UMA-S-1p2",
+        "model_id": null,
+        "site_model": false,
+        "score": "Energy MAE 46.543380202946246 meV; Forces MAE 6.613787962517054 meV/A",
+        "score_unit": null,
+        "metric": {
+          "zh": "测试集全集的能量 MAE 与受力 MAE",
+          "en": "Energy MAE and force MAE on the full test split"
+        },
+        "eval_set": "OMol25 S2EF, Test, All",
+        "source_type": "board",
+        "date": {
+          "date": "2026-03-04",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+        "note": {
+          "zh": "非本站模型；组织方自家通用势的最新上榜版本",
+          "en": "Not a site model; the latest board entry of the organizers' own general-purpose potential"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": null,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "榜单按自行上报的预测文件排名，不复跑推理；能量列因基准线与覆盖率不同不完全可比。",
+      "en": "The board ranks uploaded prediction files without rerunning inference, and the energy column is not fully comparable because baselines and coverage differ."
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "AllScAIP-md-d.",
-    "model_id": null,
-    "site_model": false,
-    "score": "Energy MAE 35.878016511730124 meV; Forces MAE 4.661010170145387 meV/A",
-    "score_unit": null,
-    "metric": {
-     "zh": "测试集全集的能量 MAE 与受力 MAE",
-     "en": "Energy MAE and force MAE on the full test split"
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-uma-esen",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arxiv.org/html/2505.08762v2",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "论文表格含 UMA 与 eSEN 基线；数值此处不转引",
+        "en": "The paper's tables include UMA and eSEN baselines; values are not quoted here"
+      },
+      "resolution": {
+        "zh": "榜单组织方与模型开发方同属一个团队",
+        "en": "The board organizer and the model developer are the same team"
+      }
     },
-    "eval_set": "OMol25 S2EF, Test, All",
-    "source_type": "board",
-    "date": {
-     "date": "2025-09-24",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-     "verification": "verified",
-     "note": null
+    {
+      "model_id": "model-mace",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arxiv.org/html/2505.08762v2",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "结果表列出 MACE-OMOL-L-0；正文未说明训练方与模型规模；数值此处不转引",
+        "en": "The results tables list MACE-OMOL-L-0; the text names neither the trainer nor the model size; values are not quoted here"
+      },
+      "resolution": {
+        "zh": "榜单由 FAIR Chemistry 团队运行，MACE 不是该团队的模型",
+        "en": "The board is run by the FAIR Chemistry team and MACE is not that team's model"
+      }
     },
-    "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-    "note": {
-     "zh": "非本站模型；受力 MAE 优于榜首",
-     "en": "Not a site model; its force MAE beats the top entry"
+    {
+      "model_id": "model-orbmol",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "条目为 OrbMol-v4，不是可下载的 v1 或 v2",
+        "en": "The entry is OrbMol-v4, not the downloadable v1 or v2"
+      },
+      "resolution": {
+        "zh": "协议页写作 Orb-OMol；FAIR Chemistry 榜单上的条目名是 OrbMol-v4，官方基准脚本里的条目名是 OrbMol-v2；榜单条目由开发方提交",
+        "en": "The protocol page writes Orb-OMol; the FAIR Chemistry board entry is named OrbMol-v4, the official benchmark script uses OrbMol-v2, and the board entry was submitted by the developers"
+      }
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "UMA-S-1p2",
-    "model_id": null,
-    "site_model": false,
-    "score": "Energy MAE 46.543380202946246 meV; Forces MAE 6.613787962517054 meV/A",
-    "score_unit": null,
-    "metric": {
-     "zh": "测试集全集的能量 MAE 与受力 MAE",
-     "en": "Energy MAE and force MAE on the full test split"
-    },
-    "eval_set": "OMol25 S2EF, Test, All",
-    "source_type": "board",
-    "date": {
-     "date": "2026-03-04",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-    "note": {
-     "zh": "非本站模型；组织方自家通用势的最新上榜版本",
-     "en": "Not a site model; the latest board entry of the organizers' own general-purpose potential"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "model_id": "model-dpa4",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/facebookresearch/fairchem/tree/main/packages/fairchem-core/scripts/benchmarks/omol",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "结果只以散点图给出，不转引读图数值；旧路径 benchmarks/omol 已迁移",
+        "en": "Results are given only as a scatter plot and no plot-read values are quoted; the old path benchmarks/omol has moved"
+      },
+      "resolution": {
+        "zh": "fairchem 官方 OMol 基准以官方检查点名列入 DPA4 五个规模；开发方论文另报同一验证集的误差，两处口径不同",
+        "en": "The fairchem official OMol benchmark lists five DPA4 sizes by their official checkpoint names; the developer paper also reports errors on the validation split, under a different set definition"
+      }
+    }
   ],
-  "headline": 0,
-  "best_site_model": null,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "榜单按自行上报的预测文件排名，不复跑推理；能量列因基准线与覆盖率不同不完全可比。",
-   "en": "The board ranks uploaded prediction files without rerunning inference, and the energy column is not fully comparable because baselines and coverage differ."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 4,
+    "by_relation": {
+      "official-participation": 4,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-uma-esen",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arxiv.org/html/2505.08762v2",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "论文表格含 UMA 与 eSEN 基线；数值此处不转引",
-    "en": "The paper's tables include UMA and eSEN baselines; values are not quoted here"
-   },
-   "resolution": {
-    "zh": "榜单组织方与模型开发方同属一个团队",
-    "en": "The board organizer and the model developer are the same team"
-   }
+  "how_to_use": {
+    "zh": "下载数据集，在训练集上训练势能模型，按官方格式导出测试集的能量与受力预测文件并提交；化学任务另有对应脚本。报告须写明用的是测试集还是标签已公开的验证集、覆盖了多少体系、能量基准线怎么定义，以及是否跑了七项化学任务——只报能量与受力会高估下游可用性。可搭配 [[b:bench-03-moleculenet|MoleculeNet]]。",
+    "en": "Download the dataset, train a potential on the training split, export energy and force predictions for the test split in the official format and submit; the chemistry tasks have their own scripts. State whether the numbers are on the test split or the label-public validation split, how many systems were covered, how the energy baseline is defined, and whether the seven chemistry tasks were run; energy and forces alone overstate downstream usefulness. Pair with [[b:bench-03-moleculenet|MoleculeNet]]."
   },
-  {
-   "model_id": "model-mace",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arxiv.org/html/2505.08762v2",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "结果表列出 MACE-OMOL-L-0；正文未说明训练方与模型规模；数值此处不转引",
-    "en": "The results tables list MACE-OMOL-L-0; the text names neither the trainer nor the model size; values are not quoted here"
-   },
-   "resolution": {
-    "zh": "榜单由 FAIR Chemistry 团队运行，MACE 不是该团队的模型",
-    "en": "The board is run by the FAIR Chemistry team and MACE is not that team's model"
-   }
-  },
-  {
-   "model_id": "model-orbmol",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "条目为 OrbMol-v4，不是可下载的 v1 或 v2",
-    "en": "The entry is OrbMol-v4, not the downloadable v1 or v2"
-   },
-   "resolution": {
-    "zh": "协议页写作 Orb-OMol；FAIR Chemistry 榜单上的条目名是 OrbMol-v4，官方基准脚本里的条目名是 OrbMol-v2；榜单条目由开发方提交",
-    "en": "The protocol page writes Orb-OMol; the FAIR Chemistry board entry is named OrbMol-v4, the official benchmark script uses OrbMol-v2, and the board entry was submitted by the developers"
-   }
-  },
-  {
-   "model_id": "model-dpa4",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/facebookresearch/fairchem/tree/main/packages/fairchem-core/scripts/benchmarks/omol",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "结果只以散点图给出，不转引读图数值；旧路径 benchmarks/omol 已迁移",
-    "en": "Results are given only as a scatter plot and no plot-read values are quoted; the old path benchmarks/omol has moved"
-   },
-   "resolution": {
-    "zh": "fairchem 官方 OMol 基准以官方检查点名列入 DPA4 五个规模；开发方论文另报同一验证集的误差，两处口径不同",
-    "en": "The fairchem official OMol benchmark lists five DPA4 sizes by their official checkpoint names; the developer paper also reports errors on the validation split, under a different set definition"
-   }
+  "pairs_with": [
+    "bench-03-moleculenet",
+    "bench-06-casf",
+    "bench-46-fep"
+  ],
+  "caveats": [
+    {
+      "zh": "标签是计算结果而非实验值：榜单第一意味着最会复现那一套量化计算。",
+      "en": "The labels are computed, not measured, so being first on the board means reproducing that one set of calculations best."
+    },
+    {
+      "zh": "能量与受力误差与下游化学任务脱节，同一模型在电离能与自旋间隙上误差大一个量级。",
+      "en": "Energy and force errors decouple from the downstream chemistry tasks, where the same model is an order of magnitude worse."
+    },
+    {
+      "zh": "有模型的能量基准线与其他模型不同，且只覆盖部分验证集，精度点不是同一口径。",
+      "en": "One model uses a different energy baseline and covers only part of the validation set, so its accuracy points are not the same protocol."
+    },
+    {
+      "zh": "榜单只核对上传的预测文件，不复跑推理，也不限制训练数据来源。",
+      "en": "The board only checks uploaded prediction files; it does not rerun inference or restrict training data."
+    },
+    {
+      "zh": "原文未设经典力场或描述符回归这类非神经网络基线。",
+      "en": "The paper sets no non-neural baseline such as a classical force field or descriptor regression."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2505.08762",
+      "title": {
+        "zh": "数据集与基线模型论文",
+        "en": "Dataset and baseline-model paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+      "title": {
+        "zh": "官方提交榜单",
+        "en": "Official submission board"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/facebookresearch/fairchem/HEAD/docs/leaderboard/omol.md",
+      "title": {
+        "zh": "榜单提交说明（切分与任务定义）",
+        "en": "Board submission instructions with the split and task definitions"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/fairchem",
+      "title": {
+        "zh": "官方代码库（评测脚本与模型条目）",
+        "en": "Official code library with the evaluation scripts and model entries"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/omol25/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 4,
-  "by_relation": {
-   "official-participation": 4,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "下载数据集，在训练集上训练势能模型，按官方格式导出测试集的能量与受力预测文件并提交；化学任务另有对应脚本。报告须写明用的是测试集还是标签已公开的验证集、覆盖了多少体系、能量基准线怎么定义，以及是否跑了七项化学任务——只报能量与受力会高估下游可用性。可搭配 [[b:bench-03-moleculenet|MoleculeNet]]。",
-  "en": "Download the dataset, train a potential on the training split, export energy and force predictions for the test split in the official format and submit; the chemistry tasks have their own scripts. State whether the numbers are on the test split or the label-public validation split, how many systems were covered, how the energy baseline is defined, and whether the seven chemistry tasks were run; energy and forces alone overstate downstream usefulness. Pair with [[b:bench-03-moleculenet|MoleculeNet]]."
- },
- "pairs_with": [
-  "bench-03-moleculenet",
-  "bench-06-casf",
-  "bench-46-fep"
- ],
- "caveats": [
-  {
-   "zh": "标签是计算结果而非实验值：榜单第一意味着最会复现那一套量化计算。",
-   "en": "The labels are computed, not measured, so being first on the board means reproducing that one set of calculations best."
-  },
-  {
-   "zh": "能量与受力误差与下游化学任务脱节，同一模型在电离能与自旋间隙上误差大一个量级。",
-   "en": "Energy and force errors decouple from the downstream chemistry tasks, where the same model is an order of magnitude worse."
-  },
-  {
-   "zh": "有模型的能量基准线与其他模型不同，且只覆盖部分验证集，精度点不是同一口径。",
-   "en": "One model uses a different energy baseline and covers only part of the validation set, so its accuracy points are not the same protocol."
-  },
-  {
-   "zh": "榜单只核对上传的预测文件，不复跑推理，也不限制训练数据来源。",
-   "en": "The board only checks uploaded prediction files; it does not rerun inference or restrict training data."
-  },
-  {
-   "zh": "原文未设经典力场或描述符回归这类非神经网络基线。",
-   "en": "The paper sets no non-neural baseline such as a classical force field or descriptor regression."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2505.08762",
-   "title": {
-    "zh": "数据集与基线模型论文",
-    "en": "Dataset and baseline-model paper"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-   "title": {
-    "zh": "官方提交榜单",
-    "en": "Official submission board"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://raw.githubusercontent.com/facebookresearch/fairchem/HEAD/docs/leaderboard/omol.md",
-   "title": {
-    "zh": "榜单提交说明（切分与任务定义）",
-    "en": "Board submission instructions with the split and task definitions"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://github.com/facebookresearch/fairchem",
-   "title": {
-    "zh": "官方代码库（评测脚本与模型条目）",
-    "en": "Official code library with the evaluation scripts and model entries"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-54-omol25/",
-  "en": "/bio/benchmark/benchmarks/omol25/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

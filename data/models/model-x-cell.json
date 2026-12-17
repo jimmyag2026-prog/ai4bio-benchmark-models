@@ -1,415 +1,409 @@
 {
- "id": "model-x-cell",
- "kind": "model",
- "short_slug": "x-cell",
- "names": {
-  "display": {
-   "zh": "X-Cell",
-   "en": "X-Cell"
+  "id": "model-x-cell",
+  "kind": "model",
+  "short_slug": "x-cell",
+  "names": {
+    "display": {
+      "zh": "X-Cell",
+      "en": "X-Cell"
+    },
+    "full": null,
+    "aliases": [
+      "X-Cell",
+      "X-Cell-Ultra",
+      "X-Cell Mini"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "aliases": [
-   "X-Cell",
-   "X-Cell-Ultra",
-   "X-Cell Mini"
-  ],
-  "ambiguous_aliases": []
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "X-Cell-Ultra",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-03-17",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "开发方发布稿",
-      "en": "Developer press release"
-     },
-     "event_kind": "product-update",
-     "timestamp_utc": null,
-     "source_url": "https://xaira-therapeutics.github.io/X-Cell",
-     "verification": "partial",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "X-Cell-Ultra",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-03-17",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "开发方发布稿",
+            "en": "Developer press release"
+          },
+          "event_kind": "product-update",
+          "timestamp_utc": null,
+          "source_url": "https://xaira-therapeutics.github.io/X-Cell",
+          "verification": "partial",
+          "note": null
+        }
+      },
+      {
+        "name": "X-Cell Mini",
+        "id_or_null": null,
+        "first_release": {
+          "date": null,
+          "precision": null,
+          "year_hint": null,
+          "basis": {
+            "zh": "规划中，尚未放出",
+            "en": "Planned, not yet released"
+          },
+          "event_kind": "none-since-release",
+          "timestamp_utc": null,
+          "source_url": "https://xaira-therapeutics.github.io/X-Cell",
+          "verification": "unverified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "同一发布内的两个规模，最大版约 49 亿参数，小版由一个公开单细胞模型初始化且未放出",
+      "en": "Two sizes from one release: the largest at about 4.9 billion parameters and a small version initialised from a public single-cell model and not yet released"
     }
-   },
-   {
-    "name": "X-Cell Mini",
-    "id_or_null": null,
-    "first_release": {
-     "date": null,
-     "precision": null,
-     "year_hint": null,
-     "basis": {
-      "zh": "规划中，尚未放出",
-      "en": "Planned, not yet released"
-     },
-     "event_kind": "none-since-release",
-     "timestamp_utc": null,
-     "source_url": "https://xaira-therapeutics.github.io/X-Cell",
-     "verification": "unverified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "single-cell",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "虚拟细胞模型，预测基因扰动后的表达变化",
+    "en": "Virtual-cell model predicting expression change after genetic perturbation"
+  },
+  "org": {
+    "names": [
+      "Xaira Therapeutics"
+    ]
+  },
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "US"
+  ],
+  "model_class": {
+    "zh": "单细胞扰动预测（扩散式语言模型）",
+    "en": "Single-cell perturbation prediction (diffusion language model)"
+  },
+  "open_status": {
+    "code": "closed",
+    "weights": "closed",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "权重与推理代码标为「即将提供」，计划采用非商用署名共享许可；测试扰动集已公开",
+      "en": "Weights and inference code are marked as coming soon under a planned non-commercial share-alike licence; the test perturbation set is already public"
     }
-   }
+  },
+  "first_release": {
+    "date": "2026-03-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "开发方发布稿（仓库前一日公开）",
+      "en": "Developer press release, with the repository public a day earlier"
+    },
+    "event_kind": "product-update",
+    "timestamp_utc": null,
+    "source_url": "https://xaira-therapeutics.github.io/X-Cell",
+    "verification": "partial",
+    "note": {
+      "zh": "两个日期都只靠公司稿与仓库，未有第三方佐证",
+      "en": "Both dates rest on a company release and the repository, with no third-party corroboration"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2026-03-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "代码仓库公开（仅两次提交）",
+        "en": "Code repository made public (two commits only)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/Xaira-Therapeutics/X-Cell",
+      "verification": "partial",
+      "note": {
+        "zh": "仓库日期只作记录，不作首发依据",
+        "en": "The repository date is recorded only and is not used as first-release evidence"
+      }
+    },
+    "paper_v1": {
+      "date": "2026-03-18",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本",
+        "en": "Preprint"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807",
+      "verification": "unverified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-03-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "仓库公开",
+        "en": "Repository made public"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/Xaira-Therapeutics/X-Cell",
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2026-03-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "公司发布稿",
+        "en": "Company press release"
+      },
+      "event_kind": "product-update",
+      "timestamp_utc": null,
+      "source_url": "https://www.biospace.com/press-releases/xaira-therapeutics-launches-x-cell-its-first-virtual-cell-model-trained-on-the-largest-ever-genome-wide-perturbation-dataset-x-atlas-pisces",
+      "verification": "partial",
+      "note": null
+    }
+  },
+  "latest_update": {
+    "date": "2026-03-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "首发事件本身",
+      "en": "The release event itself"
+    },
+    "event_kind": "none-since-release",
+    "timestamp_utc": null,
+    "source_url": "https://xaira-therapeutics.github.io/X-Cell",
+    "verification": "partial",
+    "description": {
+      "zh": "截至 2026-11-16 未检出发布后的实质事件；项目页仍把权重与推理代码写作「即将提供」。",
+      "en": "No substantive event after the release was found as of 2026-11-16; the project page still lists weights and inference code as coming soon."
+    },
+    "note": {
+      "zh": "同日即最近更新，只表示未检出更晚事件",
+      "en": "Same-day latest update means only that no later event was found"
+    }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内发布，但发布后未检出事件",
+    "en": "Released within 12 months, with no event found since"
+  },
+  "what_it_does": {
+    "zh": "用扩散式语言模型把对照表达值迭代替换为扰动后的值，并通过交叉注意力引入基因与蛋白互作先验，预印本称扰动预测随规模呈幂律并零样本泛化到两类新细胞（二手来源）。与 [[m:model-state|State]]、[[m:model-tahoe-x1|Tahoe-x1]] 的差别在架构，以及训练数据由开发方自产。",
+    "en": "Iteratively replaces control expression values with post-perturbation values using a diffusion language model, bringing in gene and protein interaction priors through cross-attention; the preprint reports a power law in perturbation prediction with scale and zero-shot transfer to two new cell types (second-hand). It differs from [[m:model-state|State]] and [[m:model-tahoe-x1|Tahoe-x1]] in architecture and in training on data the developer produced itself."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "项目页只列自产扰动集；小版本由一个公开单细胞模型初始化，间接继承其公开数据，其余公开数据使用情况未披露",
+        "en": "The project page lists only the in-house perturbation set; the small version is initialised from a public single-cell model and so inherits its public data indirectly, with other public data use undisclosed"
+      },
+      "source_url": "https://xaira-therapeutics.github.io/X-Cell"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "yes",
+      "detail": {
+        "zh": "自产 CRISPRi 扰动单细胞集 2,560 万个细胞；上下文数口径冲突：项目页与发布稿记 7 个筛选（每筛 9,735–18,924 个扰动），多数报道记 16 个生物学上下文",
+        "en": "An in-house CRISPRi perturbation set of 25.6 million cells; the context count conflicts, with the project page and press release giving seven screens (9,735-18,924 perturbations each) and most reports giving 16 biological contexts"
+      },
+      "source_url": "https://xaira-therapeutics.github.io/X-Cell"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-24-vcc",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://xaira-therapeutics.github.io/X-Cell",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "自建的留出 iPSC 扰动集，不是该挑战赛的盲测；项目页称比次优方法高数倍但未写明对手名称，预印本摘要的口径是「最多」若干倍",
+        "en": "A self-built held-out iPSC perturbation set rather than the challenge's blind test; the project page claims a multiple over the runner-up without naming it, while the preprint abstract frames the multiple as a maximum"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "同一发布内的两个规模，最大版约 49 亿参数，小版由一个公开单细胞模型初始化且未放出",
-   "en": "Two sizes from one release: the largest at about 4.9 billion parameters and a small version initialised from a public single-cell model and not yet released"
-  }
- },
- "family_null_reason": null,
- "domain": "single-cell",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "虚拟细胞模型，预测基因扰动后的表达变化",
-  "en": "Virtual-cell model predicting expression change after genetic perturbation"
- },
- "org": {
-  "names": [
-   "Xaira Therapeutics"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "留出 iPSC 扰动集",
+        "en": "Held-out iPSC perturbation set"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "开发方自建的留出扰动集，训练与评测同源",
+        "en": "A held-out perturbation set built by the developer, with training and evaluation from the same source"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "零样本迁移到新细胞类型",
+        "en": "Zero-shot transfer to new cell types"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "据二手来源在两类未见细胞上做零样本评估",
+        "en": "Zero-shot evaluation on two unseen cell types, per second-hand reports"
+      },
+      "source_type": "third"
+    }
   ],
-  "global_entity_ids": [
-   "xaira-therapeutics"
-  ]
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "单细胞扰动预测（扩散式语言模型）",
-  "en": "Single-cell perturbation prediction (diffusion language model)"
- },
- "open_status": {
-  "code": "closed",
-  "weights": "closed",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "权重与推理代码标为「即将提供」，计划采用非商用署名共享许可；测试扰动集已公开",
-   "en": "Weights and inference code are marked as coming soon under a planned non-commercial share-alike licence; the test perturbation set is already public"
-  }
- },
- "first_release": {
-  "date": "2026-03-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "开发方发布稿（仓库前一日公开）",
-   "en": "Developer press release, with the repository public a day earlier"
+  "claimed_advantage": {
+    "zh": "开发方称：以自产的大规模全基因组扰动数据训练，扰动预测随模型规模呈幂律，并在留出扰动集上显著优于未点名的次优方法。",
+    "en": "Developers report: training on an in-house genome-wide perturbation dataset, a power law in perturbation prediction with model size, and a large margin over an unnamed runner-up on a held-out perturbation set."
   },
-  "event_kind": "product-update",
-  "timestamp_utc": null,
-  "source_url": "https://xaira-therapeutics.github.io/X-Cell",
-  "verification": "partial",
-  "note": {
-   "zh": "两个日期都只靠公司稿与仓库，未有第三方佐证",
-   "en": "Both dates rest on a company release and the repository, with no third-party corroboration"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2026-03-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "代码仓库公开（仅两次提交）",
-    "en": "Code repository made public (two commits only)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/Xaira-Therapeutics/X-Cell",
-   "verification": "partial",
-   "note": {
-    "zh": "仓库日期只作记录，不作首发依据",
-    "en": "The repository date is recorded only and is not used as first-release evidence"
-   }
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "权重未公开，未检出第三方评测；公开盲测挑战上无成绩",
+    "en": "Weights are not public, no third-party evaluation was found, and it has no result on the public blind-test challenge"
   },
-  "paper_v1": {
-   "date": "2026-03-18",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本",
-    "en": "Preprint"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807",
-   "verification": "unverified",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "开发方 Xaira Therapeutics 于 2024-04-23 出场，是总部在加州 South San Francisco 的 AI 药物发现公司，做蛋白与抗体药；联合创始团队与部分研究人员来自华盛顿大学 Institute for Protein Design。员工数无官方披露，第三方数据商 2026-03 估计约 193 人。",
+      "en": "Xaira Therapeutics, the developer, launched on 2024-04-23 and is an AI drug discovery company headquartered in South San Francisco, California, working on protein and antibody drugs; co-founders and some researchers come from the University of Washington's Institute for Protein Design. Headcount is not officially disclosed; a third-party data provider estimated about 193 in 2026-03."
+    },
+    "funding": {
+      "zh": "出场时称获逾 10 亿美元承诺资本（新闻稿未用 A 轮一词），由 ARCH Venture Partners 与 Foresite Capital 领投，Sequoia Capital、NEA 等参与；此后未见新一轮融资公告，估值未披露。",
+      "en": "At launch it cited more than USD 1 billion of committed capital (the release does not say Series A), led by ARCH Venture Partners and Foresite Capital with Sequoia Capital, NEA and others participating; no later round has been announced and the valuation is undisclosed."
+    },
+    "products_partnerships": {
+      "zh": "数据产品为两代扰动图谱 X-Atlas/Orion（2025-06 发布，约 800 万细胞）与 X-Atlas/Pisces（2,560 万细胞、七个筛选、16 种生物学情境）；模型为最大约 49 亿参数的本模型（2026-03 发布）与规划中的小版本；扰动方向与 [[m:model-state|State]]、[[m:model-tahoe-x1|Tahoe-x1]] 竞争。",
+      "en": "Its data products are two perturbation atlases, X-Atlas/Orion (released 2025-06, about 8 million cells) and X-Atlas/Pisces (25.6 million cells across seven screens and 16 biological contexts); its models are this one (released 2026-03, up to about 4.9 billion parameters) and a planned small version; it competes in perturbation prediction with [[m:model-state|State]] and [[m:model-tahoe-x1|Tahoe-x1]]."
+    },
+    "related_models": [
+      "model-state",
+      "model-tahoe-x1",
+      "model-scgpt-geneformer"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-03-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "仓库公开",
-    "en": "Repository made public"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/Xaira-Therapeutics/X-Cell",
-   "verification": "partial",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2026-03-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "公司发布稿",
-    "en": "Company press release"
-   },
-   "event_kind": "product-update",
-   "timestamp_utc": null,
-   "source_url": "https://www.biospace.com/press-releases/xaira-therapeutics-launches-x-cell-its-first-virtual-cell-model-trained-on-the-largest-ever-genome-wide-perturbation-dataset-x-atlas-pisces",
-   "verification": "partial",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-03-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "首发事件本身",
-   "en": "The release event itself"
-  },
-  "event_kind": "none-since-release",
-  "timestamp_utc": null,
-  "source_url": "https://xaira-therapeutics.github.io/X-Cell",
-  "verification": "partial",
-  "description": {
-   "zh": "截至 2026-11-16 未检出发布后的实质事件；项目页仍把权重与推理代码写作「即将提供」。",
-   "en": "No substantive event after the release was found as of 2026-11-16; the project page still lists weights and inference code as coming soon."
-  },
-  "note": {
-   "zh": "同日即最近更新，只表示未检出更晚事件",
-   "en": "Same-day latest update means only that no later event was found"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内发布，但发布后未检出事件",
-  "en": "Released within 12 months, with no event found since"
- },
- "what_it_does": {
-  "zh": "用扩散式语言模型把对照表达值迭代替换为扰动后的值，并通过交叉注意力引入基因与蛋白互作先验，预印本称扰动预测随规模呈幂律并零样本泛化到两类新细胞（二手来源）。与 [[m:model-state|State]]、[[m:model-tahoe-x1|Tahoe-x1]] 的差别在架构，以及训练数据由开发方自产。",
-  "en": "Iteratively replaces control expression values with post-perturbation values using a diffusion language model, bringing in gene and protein interaction priors through cross-attention; the preprint reports a power law in perturbation prediction with scale and zero-shot transfer to two new cell types (second-hand). It differs from [[m:model-state|State]] and [[m:model-tahoe-x1|Tahoe-x1]] in architecture and in training on data the developer produced itself."
- },
- "training_data": {
-  "a_public": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "项目页只列自产扰动集；小版本由一个公开单细胞模型初始化，间接继承其公开数据，其余公开数据使用情况未披露",
-    "en": "The project page lists only the in-house perturbation set; the small version is initialised from a public single-cell model and so inherits its public data indirectly, with other public data use undisclosed"
-   },
-   "source_url": "https://xaira-therapeutics.github.io/X-Cell"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "yes",
-   "detail": {
-    "zh": "自产 CRISPRi 扰动单细胞集 2,560 万个细胞；上下文数口径冲突：项目页与发布稿记 7 个筛选（每筛 9,735–18,924 个扰动），多数报道记 16 个生物学上下文",
-    "en": "An in-house CRISPRi perturbation set of 25.6 million cells; the context count conflicts, with the project page and press release giving seven screens (9,735-18,924 perturbations each) and most reports giving 16 biological contexts"
-   },
-   "source_url": "https://xaira-therapeutics.github.io/X-Cell"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-24-vcc",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://xaira-therapeutics.github.io/X-Cell",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "自建的留出 iPSC 扰动集，不是该挑战赛的盲测；项目页称比次优方法高数倍但未写明对手名称，预印本摘要的口径是「最多」若干倍",
-    "en": "A self-built held-out iPSC perturbation set rather than the challenge's blind test; the project page claims a multiple over the runner-up without naming it, while the preprint abstract frames the multiple as a maximum"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "留出 iPSC 扰动集",
-    "en": "Held-out iPSC perturbation set"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "开发方自建的留出扰动集，训练与评测同源",
-    "en": "A held-out perturbation set built by the developer, with training and evaluation from the same source"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "零样本迁移到新细胞类型",
-    "en": "Zero-shot transfer to new cell types"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "据二手来源在两类未见细胞上做零样本评估",
-    "en": "Zero-shot evaluation on two unseen cell types, per second-hand reports"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：以自产的大规模全基因组扰动数据训练，扰动预测随模型规模呈幂律，并在留出扰动集上显著优于未点名的次优方法。",
-  "en": "Developers report: training on an in-house genome-wide perturbation dataset, a power law in perturbation prediction with model size, and a large margin over an unnamed runner-up on a held-out perturbation set."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "权重未公开，未检出第三方评测；公开盲测挑战上无成绩",
-  "en": "Weights are not public, no third-party evaluation was found, and it has no result on the public blind-test challenge"
- },
- "background": {
-  "org_profile": {
-   "zh": "开发方 Xaira Therapeutics 于 2024-04-23 出场，是总部在加州 South San Francisco 的 AI 药物发现公司，做蛋白与抗体药；联合创始团队与部分研究人员来自华盛顿大学 Institute for Protein Design。员工数无官方披露，第三方数据商 2026-03 估计约 193 人。",
-   "en": "Xaira Therapeutics, the developer, launched on 2024-04-23 and is an AI drug discovery company headquartered in South San Francisco, California, working on protein and antibody drugs; co-founders and some researchers come from the University of Washington's Institute for Protein Design. Headcount is not officially disclosed; a third-party data provider estimated about 193 in 2026-03."
-  },
-  "funding": {
-   "zh": "出场时称获逾 10 亿美元承诺资本（新闻稿未用 A 轮一词），由 ARCH Venture Partners 与 Foresite Capital 领投，Sequoia Capital、NEA 等参与；此后未见新一轮融资公告，估值未披露。",
-   "en": "At launch it cited more than USD 1 billion of committed capital (the release does not say Series A), led by ARCH Venture Partners and Foresite Capital with Sequoia Capital, NEA and others participating; no later round has been announced and the valuation is undisclosed."
-  },
-  "products_partnerships": {
-   "zh": "数据产品为两代扰动图谱 X-Atlas/Orion（2025-06 发布，约 800 万细胞）与 X-Atlas/Pisces（2,560 万细胞、七个筛选、16 种生物学情境）；模型为最大约 49 亿参数的本模型（2026-03 发布）与规划中的小版本；扰动方向与 [[m:model-state|State]]、[[m:model-tahoe-x1|Tahoe-x1]] 竞争。",
-   "en": "Its data products are two perturbation atlases, X-Atlas/Orion (released 2025-06, about 8 million cells) and X-Atlas/Pisces (25.6 million cells across seven screens and 16 biological contexts); its models are this one (released 2026-03, up to about 4.9 billion parameters) and a planned small version; it competes in perturbation prediction with [[m:model-state|State]] and [[m:model-tahoe-x1|Tahoe-x1]]."
-  },
-  "related_models": [
-   "model-state",
-   "model-tahoe-x1",
-   "model-scgpt-geneformer"
+  "reading_notes": [
+    {
+      "zh": "留出集成绩为开发方自报，项目页不写对手名称，不能当作领先证据。",
+      "en": "The held-out result is self-reported and the project page names no competitor, so it is not evidence of a lead."
+    },
+    {
+      "zh": "自产大数据是壁垒，但训练与评测同源，跨细胞类型的泛化尚无独立复现。",
+      "en": "The in-house dataset is a moat, but training and evaluation share a source and cross-cell-type generalisation has no independent reproduction."
+    },
+    {
+      "zh": "无公开盲测成绩，无法与同方向模型在同一条件下对照。",
+      "en": "With no public blind-test result it cannot be compared with peers under one protocol."
+    },
+    {
+      "zh": "上下文数有 7 与 16 两种口径，引用时须注明按哪一种计。",
+      "en": "The context count appears as both seven and 16, so any citation must state which basis it uses."
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "留出集成绩为开发方自报，项目页不写对手名称，不能当作领先证据。",
-   "en": "The held-out result is self-reported and the project page names no competitor, so it is not evidence of a lead."
+  "caveats": [
+    {
+      "zh": "权重与推理代码未发布，结论不可复核。",
+      "en": "Weights and inference code are unreleased, so nothing can be rechecked."
+    },
+    {
+      "zh": "首发与最近更新都只靠公司稿与仓库。",
+      "en": "Both first release and latest update rest on a company release and the repository."
+    },
+    {
+      "zh": "训练集上下文数在不同来源间不一致。",
+      "en": "Sources disagree on the number of contexts in the training set."
+    },
+    {
+      "zh": "站内唯一配对是自建留出集，不是挑战赛成绩。",
+      "en": "Its only pairing here is a self-built held-out set, not a challenge result."
+    },
+    {
+      "zh": "发布后未检出事件，不等于项目停滞。",
+      "en": "No event found since release is not the same as the project having stalled."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://xaira-therapeutics.github.io/X-Cell",
+      "title": {
+        "zh": "项目页",
+        "en": "Project page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://www.biospace.com/press-releases/xaira-therapeutics-launches-x-cell-its-first-virtual-cell-model-trained-on-the-largest-ever-genome-wide-perturbation-dataset-x-atlas-pisces",
+      "title": {
+        "zh": "公司发布稿",
+        "en": "Company press release"
+      },
+      "kind": "press",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807",
+      "title": {
+        "zh": "预印本 2026",
+        "en": "Preprint 2026"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Xaira-Therapeutics/X-Cell",
+      "title": {
+        "zh": "代码仓库",
+        "en": "Code repository"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.paper_v1",
+    "release_milestones.code_release",
+    "latest_update",
+    "training_data.a_public",
+    "training_data.c_own_wetlab_for_training",
+    "other_evaluations"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/x-cell/"
   },
-  {
-   "zh": "自产大数据是壁垒，但训练与评测同源，跨细胞类型的泛化尚无独立复现。",
-   "en": "The in-house dataset is a moat, but training and evaluation share a source and cross-cell-type generalisation has no independent reproduction."
+  "names_full_null_reason": {
+    "zh": "产品名，无展开全名",
+    "en": "A product name with no expanded form"
   },
-  {
-   "zh": "无公开盲测成绩，无法与同方向模型在同一条件下对照。",
-   "en": "With no public blind-test result it cannot be compared with peers under one protocol."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-modified-protocol": 1
+    }
   },
-  {
-   "zh": "上下文数有 7 与 16 两种口径，引用时须注明按哪一种计。",
-   "en": "The context count appears as both seven and 16, so any citation must state which basis it uses."
-  }
- ],
- "caveats": [
-  {
-   "zh": "权重与推理代码未发布，结论不可复核。",
-   "en": "Weights and inference code are unreleased, so nothing can be rechecked."
-  },
-  {
-   "zh": "首发与最近更新都只靠公司稿与仓库。",
-   "en": "Both first release and latest update rest on a company release and the repository."
-  },
-  {
-   "zh": "训练集上下文数在不同来源间不一致。",
-   "en": "Sources disagree on the number of contexts in the training set."
-  },
-  {
-   "zh": "站内唯一配对是自建留出集，不是挑战赛成绩。",
-   "en": "Its only pairing here is a self-built held-out set, not a challenge result."
-  },
-  {
-   "zh": "发布后未检出事件，不等于项目停滞。",
-   "en": "No event found since release is not the same as the project having stalled."
-  }
- ],
- "sources": [
-  {
-   "url": "https://xaira-therapeutics.github.io/X-Cell",
-   "title": {
-    "zh": "项目页",
-    "en": "Project page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://www.biospace.com/press-releases/xaira-therapeutics-launches-x-cell-its-first-virtual-cell-model-trained-on-the-largest-ever-genome-wide-perturbation-dataset-x-atlas-pisces",
-   "title": {
-    "zh": "公司发布稿",
-    "en": "Company press release"
-   },
-   "kind": "press",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807",
-   "title": {
-    "zh": "预印本 2026",
-    "en": "Preprint 2026"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Xaira-Therapeutics/X-Cell",
-   "title": {
-    "zh": "代码仓库",
-    "en": "Code repository"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.paper_v1",
-  "release_milestones.code_release",
-  "latest_update",
-  "training_data.a_public",
-  "training_data.c_own_wetlab_for_training",
-  "other_evaluations"
- ],
- "as_of": "2026-12-09",
- "global_entity": "xaira-therapeutics",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-x-cell/",
-  "en": "/bio/benchmark/models/x-cell/"
- },
- "names_full_null_reason": {
-  "zh": "产品名，无展开全名",
-  "en": "A product name with no expanded form"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-modified-protocol": 1
-  }
- },
- "global_entity_null_reason": null,
- "status_head": null
+  "status_head": null
 }

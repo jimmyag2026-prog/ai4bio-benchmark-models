@@ -1,396 +1,389 @@
 {
- "id": "model-gems",
- "kind": "model",
- "short_slug": "gems",
- "names": {
-  "display": {
-   "zh": "GEMS",
-   "en": "GEMS"
+  "id": "model-gems",
+  "kind": "model",
+  "short_slug": "gems",
+  "names": {
+    "display": {
+      "zh": "GEMS",
+      "en": "GEMS"
+    },
+    "full": {
+      "zh": "高效分子打分图神经网络（GNN for Efficient Molecular Scoring）",
+      "en": "GNN for Efficient Molecular Scoring"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "GEMS",
+      "GEMS18d",
+      "GEMS18e"
+    ],
+    "ambiguous_aliases": [
+      "GEMS platform",
+      "GEMS-ATOMICA"
+    ]
   },
-  "full": {
-   "zh": "高效分子打分图神经网络（GNN for Efficient Molecular Scoring）",
-   "en": "GNN for Efficient Molecular Scoring"
+  "family": null,
+  "family_null_reason": {
+    "zh": "GEMS18d 与 GEMS18e 是同一模型的架构变体；GEMS-ATOMICA 是第三方论文的扩展，均不单列成员",
+    "en": "GEMS18d and GEMS18e are architecture variants of one model; GEMS-ATOMICA is an extension in a third-party paper; none are split out as members"
   },
-  "full_null_reason": null,
-  "aliases": [
-   "GEMS",
-   "GEMS18d",
-   "GEMS18e"
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "GEMS platform",
-   "GEMS-ATOMICA"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "GEMS18d 与 GEMS18e 是同一模型的架构变体；GEMS-ATOMICA 是第三方论文的扩展，均不单列成员",
-  "en": "GEMS18d and GEMS18e are architecture variants of one model; GEMS-ATOMICA is an extension in a third-party paper; none are split out as members"
- },
- "domain": "small-molecule",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "用去泄漏的 PDBbind CleanSplit 训练、融合语言模型嵌入的蛋白-配体亲和力图神经网络",
-  "en": "Protein-ligand binding-affinity graph neural network trained on the leakage-filtered PDBbind CleanSplit with language-model embeddings"
- },
- "org": {
-  "names": [
-   "ETH Zurich (Seminar for Applied Mathematics; ETH AI Center)",
-   "Zurich University of Applied Sciences (Competence Center for Biocatalysis; Institute for Computational Life Sciences)",
-   "University of Bern (Department of Chemistry, Biochemistry and Pharmaceutical Sciences)",
-   "Yale School of Medicine (Department for Bioinformatics and Data Science)"
+  "one_liner": {
+    "zh": "用去泄漏的 PDBbind CleanSplit 训练、融合语言模型嵌入的蛋白-配体亲和力图神经网络",
+    "en": "Protein-ligand binding-affinity graph neural network trained on the leakage-filtered PDBbind CleanSplit with language-model embeddings"
+  },
+  "org": {
+    "names": [
+      "ETH Zurich (Seminar for Applied Mathematics; ETH AI Center)",
+      "Zurich University of Applied Sciences (Competence Center for Biocatalysis; Institute for Computational Life Sciences)",
+      "University of Bern (Department of Chemistry, Biochemistry and Pharmaceutical Sciences)",
+      "Yale School of Medicine (Department for Bioinformatics and Data Science)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CH",
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CH",
-  "US"
- ],
- "model_class": {
-  "zh": "亲和力预测图神经网络",
-  "en": "Binding-affinity graph neural network"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT (repository licence; the checkpoints are files in the repository)",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与 30 个检查点同在仓库，MIT；README 称学术与商用均可",
-   "en": "Code and 30 checkpoints sit in one repository under MIT; the README says academic and commercial use are free"
-  }
- },
- "first_release": {
-  "date": "2024-12-11",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv v1",
-   "en": "bioRxiv v1"
+  "model_class": {
+    "zh": "亲和力预测图神经网络",
+    "en": "Binding-affinity graph neural network"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2024.12.09.627482",
-  "verification": "verified",
-  "note": {
-   "zh": "取自 bioRxiv 接口 v1 日期；v2 为 2025-06-10 且标题已改",
-   "en": "v1 date from the bioRxiv API; v2 is 2025-06-10 with a changed title"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-12-11",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv v1",
-    "en": "bioRxiv v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2024.12.09.627482",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT (repository licence; the checkpoints are files in the repository)",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与 30 个检查点同在仓库，MIT；README 称学术与商用均可",
+      "en": "Code and 30 checkpoints sit in one repository under MIT; the README says academic and commercial use are free"
+    }
   },
-  "journal_online": {
-   "date": "2025-10-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Machine Intelligence 在线发表",
-    "en": "Nature Machine Intelligence online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s42256-025-01124-5",
-   "verification": "verified",
-   "note": {
-    "zh": "Crossref 与 PMC 页一致",
-    "en": "Crossref and the PMC page agree"
-   }
+  "first_release": {
+    "date": "2024-12-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv v1",
+      "en": "bioRxiv v1"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1101/2024.12.09.627482",
+    "verification": "verified",
+    "note": {
+      "zh": "取自 bioRxiv 接口 v1 日期；v2 为 2025-06-10 且标题已改",
+      "en": "v1 date from the bioRxiv API; v2 is 2025-06-10 with a changed title"
+    }
   },
-  "code_release": {
-   "date": "2025-07-15",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 发布 v1.0（Zenodo 同日存档）",
-    "en": "GitHub release v1.0 (Zenodo archive the same day)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2025-07-15T12:27:31Z",
-   "source_url": "https://github.com/camlab-ethz/GEMS/releases/tag/v1.0",
-   "verification": "verified",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-12-11",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv v1",
+        "en": "bioRxiv v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2024.12.09.627482",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-10-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Machine Intelligence 在线发表",
+        "en": "Nature Machine Intelligence online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s42256-025-01124-5",
+      "verification": "verified",
+      "note": {
+        "zh": "Crossref 与 PMC 页一致",
+        "en": "Crossref and the PMC page agree"
+      }
+    },
+    "code_release": {
+      "date": "2025-07-15",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 发布 v1.0（Zenodo 同日存档）",
+        "en": "GitHub release v1.0 (Zenodo archive the same day)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2025-07-15T12:27:31Z",
+      "source_url": "https://github.com/camlab-ethz/GEMS/releases/tag/v1.0",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2025-07-15",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "v1.0 标签下的 model/ 目录含检查点",
+        "en": "The model/ directory under tag v1.0 holds the checkpoints"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": "2025-07-15T12:27:31Z",
+      "source_url": "https://github.com/camlab-ethz/GEMS/releases/tag/v1.0",
+      "verification": "partial",
+      "note": {
+        "zh": "以 v1.0 标签的目录内容与存档体积推定；更早提交可能已含权重",
+        "en": "Inferred from the v1.0 tag contents and archive size; earlier commits may already hold weights"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "weights_release": {
-   "date": "2025-07-15",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "v1.0 标签下的 model/ 目录含检查点",
-    "en": "The model/ directory under tag v1.0 holds the checkpoints"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": "2025-07-15T12:27:31Z",
-   "source_url": "https://github.com/camlab-ethz/GEMS/releases/tag/v1.0",
-   "verification": "partial",
-   "note": {
-    "zh": "以 v1.0 标签的目录内容与存档体积推定；更早提交可能已含权重",
-    "en": "Inferred from the v1.0 tag contents and archive size; earlier commits may already hold weights"
-   }
+  "latest_update": {
+    "date": "2026-04-14",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 提交：图构建脚本修补",
+      "en": "GitHub commit: graph-construction script fix"
+    },
+    "event_kind": "patch",
+    "timestamp_utc": "2026-04-14T11:31:21Z",
+    "source_url": "https://github.com/camlab-ethz/GEMS/commits/main",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "图构建脚本一行修补；2026-07 的两次提交只改 README 标题与引用；最近发布仍是 2025-07 的 v1.0",
+      "en": "A one-line fix to the graph-construction script; the two 2026-07 commits only edit the README title and citation; the latest release is still v1.0 from 2025-07"
+    }
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-04-14",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 提交：图构建脚本修补",
-   "en": "GitHub commit: graph-construction script fix"
+  "status": "maintained",
+  "status_note": {
+    "zh": "最近发布 v1.0（2025-07）；此后为修补与 README 提交，最近修补 2026-04",
+    "en": "Latest release v1.0 (2025-07); later commits are fixes and README edits, the last fix in 2026-04"
   },
-  "event_kind": "patch",
-  "timestamp_utc": "2026-04-14T11:31:21Z",
-  "source_url": "https://github.com/camlab-ethz/GEMS/commits/main",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "图构建脚本一行修补；2026-07 的两次提交只改 README 标题与引用；最近发布仍是 2025-07 的 v1.0",
-   "en": "A one-line fix to the graph-construction script; the two 2026-07 commits only edit the README title and citation; the latest release is still v1.0 from 2025-07"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "最近发布 v1.0（2025-07）；此后为修补与 README 提交，最近修补 2026-04",
-  "en": "Latest release v1.0 (2025-07); later commits are fixes and README edits, the last fix in 2026-04"
- },
- "what_it_does": {
-  "zh": "把蛋白-配体复合物结构建成稀疏相互作用图，经 GATConv 与 EdgeConv 图卷积回归结合亲和力；节点特征拼入 ESM2、Ankh 的残基嵌入与 ChemBERTa 的配体全局特征。训练用 PDBbind CleanSplit，即剔除与 CASF 测试集相似及冗余样本的训练集。",
-  "en": "Builds the protein-ligand complex structure into a sparse interaction graph and regresses binding affinity through GATConv and EdgeConv layers; node features carry ESM2 and Ankh residue embeddings and a ChemBERTa global ligand feature. Training uses PDBbind CleanSplit, a training set with samples similar to the CASF test sets and redundant ones removed."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PDBbind v2020（通用集与精选集合并，预处理后 18,623 个复合物），再按 CleanSplit 过滤",
-    "en": "PDBbind v2020 (general and refined sets merged, 18,623 complexes after preprocessing), then filtered into CleanSplit"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/"
+  "what_it_does": {
+    "zh": "把蛋白-配体复合物结构建成稀疏相互作用图，经 GATConv 与 EdgeConv 图卷积回归结合亲和力；节点特征拼入 ESM2、Ankh 的残基嵌入与 ChemBERTa 的配体全局特征。训练用 PDBbind CleanSplit，即剔除与 CASF 测试集相似及冗余样本的训练集。",
+    "en": "Builds the protein-ligand complex structure into a sparse interaction graph and regresses binding affinity through GATConv and EdgeConv layers; node features carry ESM2 and Ankh residue embeddings and a ChemBERTa global ligand feature. Training uses PDBbind CleanSplit, a training set with samples similar to the CASF test sets and redundant ones removed."
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PDBbind v2020（通用集与精选集合并，预处理后 18,623 个复合物），再按 CleanSplit 过滤",
+        "en": "PDBbind v2020 (general and refined sets merged, 18,623 complexes after preprocessing), then filtered into CleanSplit"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "评测用 CASF-2016、CASF-2013 等公开集，无自产湿实验",
+        "en": "Evaluation uses public sets such as CASF-2016 and CASF-2013; no wet lab of its own"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/"
+    }
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-55-pdbbind-cleansplit",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "Trained on PDBbind CleanSplit, CASF-2016 (285 complexes) scoring power (55a): GEMS paper text Pearson 0.803, RMSE 1.308; third-party retraining (arXiv 2512.05386 Table 1) Pearson 0.815, RMSE 1.274, CASF independent subset Pearson 0.828, RMSE 1.347; third-party new-target OOD splits mean Pearson 0.470 (minimum 0.236), 0.537 after fine-tuning on 25 in-target complexes",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "论文正文 0.803/1.308 与第三方重训表 0.815/1.274 不同，须分开引用；论文未说明前者是单模型还是五折集成；第三方论文的合著者包括 GEMS 论文第一作者",
+        "en": "The paper's 0.803/1.308 and the third party's retrained 0.815/1.274 differ and must be cited separately; the paper does not say whether the former is a single model or the five-fold ensemble; the third-party paper's co-authors include the GEMS paper's first author"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "原论文：CASF-2013 与外推基准",
+        "en": "Original paper: CASF-2013 and an extrapolation benchmark"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "另在 CASF-2013（195 个复合物）与 Valsson 等的外推基准上评测（页面读取，数值未转引）",
+        "en": "Also evaluated on CASF-2013 (195 complexes) and an out-of-distribution benchmark from Valsson et al. (page read; values not quoted)"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：以 CleanSplit 训练时 CASF-2016 的 Pearson 为 0.803，高于同条件的 Pafnucy（0.746）与 GenScore（0.780）。",
+    "en": "Developers report: trained on CleanSplit, CASF-2016 Pearson is 0.803, above Pafnucy (0.746) and GenScore (0.780) under the same condition."
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "评测用 CASF-2016、CASF-2013 等公开集，无自产湿实验",
-    "en": "Evaluation uses public sets such as CASF-2016 and CASF-2013; no wet lab of its own"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-55-pdbbind-cleansplit",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "Trained on PDBbind CleanSplit, CASF-2016 (285 complexes) scoring power (55a): GEMS paper text Pearson 0.803, RMSE 1.308; third-party retraining (arXiv 2512.05386 Table 1) Pearson 0.815, RMSE 1.274, CASF independent subset Pearson 0.828, RMSE 1.347; third-party new-target OOD splits mean Pearson 0.470 (minimum 0.236), 0.537 after fine-tuning on 25 in-target complexes",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "论文正文 0.803/1.308 与第三方重训表 0.815/1.274 不同，须分开引用；论文未说明前者是单模型还是五折集成；第三方论文的合著者包括 GEMS 论文第一作者",
-    "en": "The paper's 0.803/1.308 and the third party's retrained 0.815/1.274 differ and must be cited separately; the paper does not say whether the former is a single model or the five-fold ensemble; the third-party paper's co-authors include the GEMS paper's first author"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "原论文：CASF-2013 与外推基准",
-    "en": "Original paper: CASF-2013 and an extrapolation benchmark"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "另在 CASF-2013（195 个复合物）与 Valsson 等的外推基准上评测（页面读取，数值未转引）",
-    "en": "Also evaluated on CASF-2013 (195 complexes) and an out-of-distribution benchmark from Valsson et al. (page read; values not quoted)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：以 CleanSplit 训练时 CASF-2016 的 Pearson 为 0.803，高于同条件的 Pafnucy（0.746）与 GenScore（0.780）。",
-  "en": "Developers report: trained on CleanSplit, CASF-2016 Pearson is 0.803, above Pafnucy (0.746) and GenScore (0.780) under the same condition."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "第三方评测论文（合著者包括本模型论文第一作者）重训：CASF-2016 Pearson 0.815；新靶标外推切分平均 0.470。",
-  "en": "A third-party evaluation paper (its co-authors include this model's first author) retrained it: CASF-2016 Pearson 0.815, mean 0.470 on new-target extrapolation splits."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "学术团队：作者来自苏黎世联邦理工学院（应用数学研讨班、ETH AI 中心）、苏黎世应用科学大学（生物催化能力中心）、伯尔尼大学与耶鲁大学医学院。",
-   "en": "An academic team with authors at ETH Zurich (Seminar for Applied Mathematics, ETH AI Center), the Zurich University of Applied Sciences (Competence Center for Biocatalysis), the University of Bern and Yale School of Medicine."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "第三方评测论文（合著者包括本模型论文第一作者）重训：CASF-2016 Pearson 0.815；新靶标外推切分平均 0.470。",
+    "en": "A third-party evaluation paper (its co-authors include this model's first author) retrained it: CASF-2016 Pearson 0.815, mean 0.470 on new-target extrapolation splits."
   },
-  "funding": {
-   "zh": "论文致谢：ZHAW DIZH 研究员计划（2022 年度）、瑞士国家科学基金会 NCCR Catalysis（编号 225147）与美国能源部 SEA-CROGS 项目（DE-SC-0023191）。",
-   "en": "The paper acknowledges a ZHAW DIZH Fellowship (2022 call), NCCR Catalysis of the Swiss National Science Foundation (grant 225147) and the US Department of Energy SEA-CROGS project (DE-SC-0023191)."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "学术团队：作者来自苏黎世联邦理工学院（应用数学研讨班、ETH AI 中心）、苏黎世应用科学大学（生物催化能力中心）、伯尔尼大学与耶鲁大学医学院。",
+      "en": "An academic team with authors at ETH Zurich (Seminar for Applied Mathematics, ETH AI Center), the Zurich University of Applied Sciences (Competence Center for Biocatalysis), the University of Bern and Yale School of Medicine."
+    },
+    "funding": {
+      "zh": "论文致谢：ZHAW DIZH 研究员计划（2022 年度）、瑞士国家科学基金会 NCCR Catalysis（编号 225147）与美国能源部 SEA-CROGS 项目（DE-SC-0023191）。",
+      "en": "The paper acknowledges a ZHAW DIZH Fellowship (2022 call), NCCR Catalysis of the Swiss National Science Foundation (grant 225147) and the US Department of Energy SEA-CROGS project (DE-SC-0023191)."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "仓库同时发布 PDBbind CleanSplit 的划分文件、过滤算法与 Docker 环境；预处理数据集与相似度矩阵另存 Zenodo。",
+      "en": "The repository also releases the PDBbind CleanSplit split files, the filtering algorithm and a Docker environment; precomputed datasets and similarity matrices are on Zenodo."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "仓库同时发布 PDBbind CleanSplit 的划分文件、过滤算法与 Docker 环境；预处理数据集与相似度矩阵另存 Zenodo。",
-   "en": "The repository also releases the PDBbind CleanSplit split files, the filtering algorithm and a Docker environment; precomputed datasets and similarity matrices are on Zenodo."
+  "reading_notes": [
+    {
+      "zh": "自报 0.803 与第三方重训 0.815 并列时须注明来源；两者训练设置不同，不可当作同一数值。",
+      "en": "When citing the self-reported 0.803 beside the third-party 0.815, name the source; the training setups differ and they are not one number."
+    },
+    {
+      "zh": "CleanSplit 与本模型同出一篇论文；55a 的数值按去泄漏切分读，不能与其他 PDBbind 切分并列。",
+      "en": "CleanSplit and this model come from one paper; read 55a values as leakage-filtered and do not set them beside other PDBbind splits."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "同名：站上 Pearl 页提到的 GEMS 平台是另一产品，公开材料未见与本模型有关，按同名不同物处理。",
+      "en": "Name clash: the GEMS platform named on the site's Pearl page is another product with no link to this model in public material; treated as a different thing."
+    },
+    {
+      "zh": "论文正文未说明 0.803 对应单个模型还是五折集成；第三方重训表的 0.815 与之不同。",
+      "en": "The paper does not say whether 0.803 is a single model or the five-fold ensemble; the third party's retrained 0.815 differs."
+    },
+    {
+      "zh": "第三方评测论文的合著者包括 GEMS 论文第一作者，独立性有限。",
+      "en": "The third-party evaluation paper's co-authors include the GEMS paper's first author, so independence is limited."
+    },
+    {
+      "zh": "CASF-2016 的 285 个复合物中仅 144 个与 PDBbind 无相似项，其余仍有重叠。",
+      "en": "Only 144 of the 285 CASF-2016 complexes have no similar entry in PDBbind; the rest still overlap."
+    },
+    {
+      "zh": "首发取 bioRxiv v1（2024-12-11）；v2 于 2025-06-10，标题已改。",
+      "en": "First release uses bioRxiv v1 (2024-12-11); v2 followed on 2025-06-10 with a changed title."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s42256-025-01124-5",
+      "title": {
+        "zh": "GEMS 论文（Nature Machine Intelligence，DOI）",
+        "en": "GEMS paper (Nature Machine Intelligence, DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+      "title": {
+        "zh": "GEMS 论文全文（PMC）",
+        "en": "GEMS paper full text (PMC)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2024.12.09.627482",
+      "title": {
+        "zh": "bioRxiv 预印本（v1 日期）",
+        "en": "bioRxiv preprint (v1 date)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/camlab-ethz/GEMS",
+      "title": {
+        "zh": "官方仓库（README、MIT 许可、检查点目录）",
+        "en": "Official repository (README, MIT licence, checkpoint directory)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/camlab-ethz/GEMS/releases/tag/v1.0",
+      "title": {
+        "zh": "GitHub 发布 v1.0",
+        "en": "GitHub release v1.0"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://zenodo.org/records/15919357",
+      "title": {
+        "zh": "Zenodo 代码存档（v1.0）",
+        "en": "Zenodo code archive (v1.0)"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.15482796",
+      "title": {
+        "zh": "Zenodo 预处理数据集",
+        "en": "Zenodo precomputed datasets"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2512.05386v1",
+      "title": {
+        "zh": "第三方评测论文（arXiv v1，Table 1–3）",
+        "en": "Third-party evaluation paper (arXiv v1, Tables 1-3)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "benchmarks_reported[0] (the paper's Table 1 is an image; 0.803 not tied to one model or the ensemble)",
+    "other_evaluations[0] (read through a page-level summary; values not quoted)",
+    "training_data.a_public (complex counts read through a page-level summary)",
+    "background.funding (read through a page-level summary)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/gems/"
   },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "自报 0.803 与第三方重训 0.815 并列时须注明来源；两者训练设置不同，不可当作同一数值。",
-   "en": "When citing the self-reported 0.803 beside the third-party 0.815, name the source; the training setups differ and they are not one number."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-official-protocol": 1
+    }
   },
-  {
-   "zh": "CleanSplit 与本模型同出一篇论文；55a 的数值按去泄漏切分读，不能与其他 PDBbind 切分并列。",
-   "en": "CleanSplit and this model come from one paper; read 55a values as leakage-filtered and do not set them beside other PDBbind splits."
-  }
- ],
- "caveats": [
-  {
-   "zh": "同名：站上 Pearl 页提到的 GEMS 平台是另一产品，公开材料未见与本模型有关，按同名不同物处理。",
-   "en": "Name clash: the GEMS platform named on the site's Pearl page is another product with no link to this model in public material; treated as a different thing."
-  },
-  {
-   "zh": "论文正文未说明 0.803 对应单个模型还是五折集成；第三方重训表的 0.815 与之不同。",
-   "en": "The paper does not say whether 0.803 is a single model or the five-fold ensemble; the third party's retrained 0.815 differs."
-  },
-  {
-   "zh": "第三方评测论文的合著者包括 GEMS 论文第一作者，独立性有限。",
-   "en": "The third-party evaluation paper's co-authors include the GEMS paper's first author, so independence is limited."
-  },
-  {
-   "zh": "CASF-2016 的 285 个复合物中仅 144 个与 PDBbind 无相似项，其余仍有重叠。",
-   "en": "Only 144 of the 285 CASF-2016 complexes have no similar entry in PDBbind; the rest still overlap."
-  },
-  {
-   "zh": "首发取 bioRxiv v1（2024-12-11）；v2 于 2025-06-10，标题已改。",
-   "en": "First release uses bioRxiv v1 (2024-12-11); v2 followed on 2025-06-10 with a changed title."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s42256-025-01124-5",
-   "title": {
-    "zh": "GEMS 论文（Nature Machine Intelligence，DOI）",
-    "en": "GEMS paper (Nature Machine Intelligence, DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
-   "title": {
-    "zh": "GEMS 论文全文（PMC）",
-    "en": "GEMS paper full text (PMC)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2024.12.09.627482",
-   "title": {
-    "zh": "bioRxiv 预印本（v1 日期）",
-    "en": "bioRxiv preprint (v1 date)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/camlab-ethz/GEMS",
-   "title": {
-    "zh": "官方仓库（README、MIT 许可、检查点目录）",
-    "en": "Official repository (README, MIT licence, checkpoint directory)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/camlab-ethz/GEMS/releases/tag/v1.0",
-   "title": {
-    "zh": "GitHub 发布 v1.0",
-    "en": "GitHub release v1.0"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://zenodo.org/records/15919357",
-   "title": {
-    "zh": "Zenodo 代码存档（v1.0）",
-    "en": "Zenodo code archive (v1.0)"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.5281/zenodo.15482796",
-   "title": {
-    "zh": "Zenodo 预处理数据集",
-    "en": "Zenodo precomputed datasets"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2512.05386v1",
-   "title": {
-    "zh": "第三方评测论文（arXiv v1，Table 1–3）",
-    "en": "Third-party evaluation paper (arXiv v1, Tables 1-3)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "benchmarks_reported[0] (the paper's Table 1 is an image; 0.803 not tied to one model or the ensemble)",
-  "other_evaluations[0] (read through a page-level summary; values not quoted)",
-  "training_data.a_public (complex counts read through a page-level summary)",
-  "background.funding (read through a page-level summary)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-gems/",
-  "en": "/bio/benchmark/models/gems/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-official-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

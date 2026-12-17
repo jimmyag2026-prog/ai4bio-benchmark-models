@@ -1,369 +1,360 @@
 {
- "id": "model-transcriptformer",
- "kind": "model",
- "short_slug": "transcriptformer",
- "names": {
-  "display": {
-   "zh": "TranscriptFormer",
-   "en": "TranscriptFormer"
+  "id": "model-transcriptformer",
+  "kind": "model",
+  "short_slug": "transcriptformer",
+  "names": {
+    "display": {
+      "zh": "TranscriptFormer",
+      "en": "TranscriptFormer"
+    },
+    "full": null,
+    "aliases": [
+      "TranscriptFormer",
+      "TF-Metazoa",
+      "TF-Exemplar",
+      "TF-Sapiens"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "aliases": [
-   "TranscriptFormer",
-   "TF-Metazoa",
-   "TF-Exemplar",
-   "TF-Sapiens"
+  "family": null,
+  "family_null_reason": {
+    "zh": "多个变体作为同一记录内的版本处理",
+    "en": "Variants are treated as versions within one record"
+  },
+  "domain": "single-cell",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "CZI/Biohub 的跨物种生成式单细胞模型，训练于 12 个物种约 1.1 亿个细胞",
+    "en": "CZI/Biohub cross-species generative single-cell model trained on about 110M cells from 12 species"
+  },
+  "org": {
+    "names": [
+      "Chan Zuckerberg Initiative",
+      "Biohub"
+    ]
+  },
+  "org_type": "nonprofit-institute",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "多个变体作为同一记录内的版本处理",
-  "en": "Variants are treated as versions within one record"
- },
- "domain": "single-cell",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "CZI/Biohub 的跨物种生成式单细胞模型，训练于 12 个物种约 1.1 亿个细胞",
-  "en": "CZI/Biohub cross-species generative single-cell model trained on about 110M cells from 12 species"
- },
- "org": {
-  "names": [
-   "Chan Zuckerberg Initiative",
-   "Biohub"
+  "model_class": {
+    "zh": "单细胞基础模型（生成式）",
+    "en": "Single-cell FM (generative)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与权重经 PyPI 与公开数据仓发布，MIT 许可（来自数据仓页面与二手来源）",
+      "en": "Code and weights released via PyPI and a public data registry under MIT (from the registry page and a second-hand source)"
+    }
+  },
+  "first_release": {
+    "date": "2025-04-29",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 posted（登记机构记录）",
+      "en": "bioRxiv preprint posted (registry record)"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://api.crossref.org/works/10.1101/2025.04.25.650731",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-04-29",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 posted",
+        "en": "bioRxiv preprint posted"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.1101/2025.04.25.650731",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-04-29",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.1101/2025.04.25.650731",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2026-07-02",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Science 发表（登记机构记录）",
+        "en": "Science publication (registry record)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.1126/science.aec8514",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-07-02",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "Science 正式发表",
+      "en": "Science publication"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://api.crossref.org/works/10.1126/science.aec8514",
+    "verification": "verified",
+    "description": {
+      "zh": "期刊版发表于 Science；此前 GitHub v0.6.1 于 2025-11-06 发布",
+      "en": "Journal version published in Science; GitHub v0.6.1 had been released on 2025-11-06"
+    },
+    "note": null
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有期刊发表与代码发布",
+    "en": "Journal paper and code release within 12 months"
+  },
+  "what_it_does": {
+    "zh": "把每个细胞的转录组当作\"细胞句子\"自回归建模，跨 12 个物种训练，可做跨物种细胞类型迁移、零样本疾病状态识别，并能生成细胞表达；没有扰动评测。与 [[m:model-c2s-scale|C2S-Scale]] 把表达转成文本再微调通用 LLM 不同，它是专用的单细胞自回归模型。",
+    "en": "Models each cell's transcriptome autoregressively as a \"cell sentence\", trained across 12 species; it supports cross-species cell-type transfer, zero-shot disease-state detection and generation of cell expression, with no perturbation evaluation. Unlike [[m:model-c2s-scale|C2S-Scale]], which turns expression into text and fine-tunes a general LLM, it is a dedicated single-cell autoregressive model."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "主要为 CELLxGENE，约 1.12 亿个细胞、12 个物种",
+        "en": "Mainly CELLxGENE, about 112M cells across 12 species"
+      },
+      "source_url": "https://doi.org/10.1101/2025.04.25.650731"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://doi.org/10.1101/2025.04.25.650731"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://doi.org/10.1101/2025.04.25.650731"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "跨物种细胞类型分类",
+        "en": "Cross-species cell-type classification"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "在 5 个分布外物种上做线性探针，与 UCE、ESM2-CE、scGPT、Geneformer 对比，作者自报",
+        "en": "Linear probes on 5 out-of-distribution species against UCE, ESM2-CE, scGPT and Geneformer; author-reported"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "精子发生跨物种映射",
+        "en": "Spermatogenesis cross-species mapping"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "在 9 个脊椎动物物种间做标签迁移，作者自报",
+        "en": "Label transfer across 9 vertebrate species; author-reported"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "人类细胞类型与疾病状态",
+        "en": "Human cell type and disease state"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "Tabula Sapiens 2.0 覆盖 26 个组织；另做感染与未感染肺细胞区分，作者自报",
+        "en": "Tabula Sapiens 2.0 across 26 tissues plus infected vs uninfected lung cells; author-reported"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "[[b:bench-09-scib|scIB]]",
+        "en": "[[b:bench-09-scib|scIB]]"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "配对不成立：用到 scIB 系数据，但未按 scIB 指标报分",
+        "en": "Not a pairing: scIB-family data are used but no scIB metrics are reported"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "基因互作与转录因子分析",
+        "en": "Gene-gene and TF analyses"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "定性对照 STRING 恢复已知互作并预测细胞类型转录因子",
+        "en": "Qualitative recovery of known interactions against STRING and cell-type TF prediction"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": [
-   "cz-biohub"
-  ]
- },
- "org_type": "nonprofit-institute",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "单细胞基础模型（生成式）",
-  "en": "Single-cell FM (generative)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与权重经 PyPI 与公开数据仓发布，MIT 许可（来自数据仓页面与二手来源）",
-   "en": "Code and weights released via PyPI and a public data registry under MIT (from the registry page and a second-hand source)"
-  }
- },
- "first_release": {
-  "date": "2025-04-29",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 posted（登记机构记录）",
-   "en": "bioRxiv preprint posted (registry record)"
+  "claimed_advantage": {
+    "zh": "开发方称：在 12 个物种约 1.12 亿细胞上预训练的生成模型，可在相隔约 6.85 亿年的物种间迁移细胞类型标签，并零样本识别疾病状态，优于 UCE 等基线。",
+    "en": "Developers report: a generative model pretrained on about 112M cells from 12 species transfers cell-type labels across roughly 685 million years of divergence and detects disease states zero-shot, beating UCE and other baselines."
   },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://api.crossref.org/works/10.1101/2025.04.25.650731",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-04-29",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 posted",
-    "en": "bioRxiv preprint posted"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.1101/2025.04.25.650731",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方对其跨物种结果的独立评测",
+    "en": "No independent third-party evaluation of its cross-species results was found"
   },
-  "paper_v1": {
-   "date": "2025-04-29",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.1101/2025.04.25.650731",
-   "verification": "verified",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "陈-扎克伯格倡议（CZI）是慈善组织；Biohub（原名 Chan Zuckerberg Biohub）是 2016 年成立、由 CZI 支持的 501(c)(3) 非营利研究机构，2025-11 起成为 CZI 生物学与 AI 工作的核心，EvolutionaryScale 团队同期并入。Biohub 站点在旧金山、纽约与芝加哥。",
+      "en": "The Chan Zuckerberg Initiative (CZI) is a philanthropy; Biohub (formerly Chan Zuckerberg Biohub) is a 501(c)(3) non-profit research organisation founded in 2016 and supported by CZI, which since 2025-11 has been the centre of CZI's biology and AI work, when the EvolutionaryScale team also joined it. Biohub has sites in San Francisco, New York and Chicago."
+    },
+    "funding": {
+      "zh": "资金来自创始人个人慈善捐赠，经 CZI 支持 Biohub；Biohub 2025-11-06 称计划到 2028 年把算力扩大十倍至 10,000 块 GPU，AI 方向具体金额未公开。",
+      "en": "Funded by the founders' personal philanthropy, with CZI supporting Biohub; on 2025-11-06 Biohub said it plans to expand compute tenfold to 10,000 GPUs by 2028, with no AI-specific amount published."
+    },
+    "products_partnerships": {
+      "zh": "TranscriptFormer 是 CZI 虚拟细胞战略的第一步；其训练数据源 CELLxGENE 也是 STATE、Stack 与 Tahoe-x1 的共同数据源。",
+      "en": "TranscriptFormer is the first step of CZI's virtual-cell strategy; its data source CELLxGENE is shared with STATE, Stack and Tahoe-x1."
+    },
+    "related_models": [
+      "model-c2s-scale",
+      "model-state",
+      "model-stack",
+      "model-tahoe-x1",
+      "model-scgpt-geneformer"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  "journal_online": {
-   "date": "2026-07-02",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Science 发表（登记机构记录）",
-    "en": "Science publication (registry record)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.1126/science.aec8514",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-07-02",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "Science 正式发表",
-   "en": "Science publication"
-  },
-  "event_kind": "journal-publication",
-  "timestamp_utc": null,
-  "source_url": "https://api.crossref.org/works/10.1126/science.aec8514",
-  "verification": "verified",
-  "description": {
-   "zh": "期刊版发表于 Science；此前 GitHub v0.6.1 于 2025-11-06 发布",
-   "en": "Journal version published in Science; GitHub v0.6.1 had been released on 2025-11-06"
-  },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有期刊发表与代码发布",
-  "en": "Journal paper and code release within 12 months"
- },
- "what_it_does": {
-  "zh": "把每个细胞的转录组当作\"细胞句子\"自回归建模，跨 12 个物种训练，可做跨物种细胞类型迁移、零样本疾病状态识别，并能生成细胞表达；没有扰动评测。与 [[m:model-c2s-scale|C2S-Scale]] 把表达转成文本再微调通用 LLM 不同，它是专用的单细胞自回归模型。",
-  "en": "Models each cell's transcriptome autoregressively as a \"cell sentence\", trained across 12 species; it supports cross-species cell-type transfer, zero-shot disease-state detection and generation of cell expression, with no perturbation evaluation. Unlike [[m:model-c2s-scale|C2S-Scale]], which turns expression into text and fine-tunes a general LLM, it is a dedicated single-cell autoregressive model."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "主要为 CELLxGENE，约 1.12 亿个细胞、12 个物种",
-    "en": "Mainly CELLxGENE, about 112M cells across 12 species"
-   },
-   "source_url": "https://doi.org/10.1101/2025.04.25.650731"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://doi.org/10.1101/2025.04.25.650731"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://doi.org/10.1101/2025.04.25.650731"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "跨物种细胞类型分类",
-    "en": "Cross-species cell-type classification"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "在 5 个分布外物种上做线性探针，与 UCE、ESM2-CE、scGPT、Geneformer 对比，作者自报",
-    "en": "Linear probes on 5 out-of-distribution species against UCE, ESM2-CE, scGPT and Geneformer; author-reported"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "精子发生跨物种映射",
-    "en": "Spermatogenesis cross-species mapping"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "在 9 个脊椎动物物种间做标签迁移，作者自报",
-    "en": "Label transfer across 9 vertebrate species; author-reported"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "人类细胞类型与疾病状态",
-    "en": "Human cell type and disease state"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "Tabula Sapiens 2.0 覆盖 26 个组织；另做感染与未感染肺细胞区分，作者自报",
-    "en": "Tabula Sapiens 2.0 across 26 tissues plus infected vs uninfected lung cells; author-reported"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "[[b:bench-09-scib|scIB]]",
-    "en": "[[b:bench-09-scib|scIB]]"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "配对不成立：用到 scIB 系数据，但未按 scIB 指标报分",
-    "en": "Not a pairing: scIB-family data are used but no scIB metrics are reported"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "基因互作与转录因子分析",
-    "en": "Gene-gene and TF analyses"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "定性对照 STRING 恢复已知互作并预测细胞类型转录因子",
-    "en": "Qualitative recovery of known interactions against STRING and cell-type TF prediction"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在 12 个物种约 1.12 亿细胞上预训练的生成模型，可在相隔约 6.85 亿年的物种间迁移细胞类型标签，并零样本识别疾病状态，优于 UCE 等基线。",
-  "en": "Developers report: a generative model pretrained on about 112M cells from 12 species transfers cell-type labels across roughly 685 million years of divergence and detects disease states zero-shot, beating UCE and other baselines."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方对其跨物种结果的独立评测",
-  "en": "No independent third-party evaluation of its cross-species results was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "陈-扎克伯格倡议（CZI）是慈善组织；Biohub（原名 Chan Zuckerberg Biohub）是 2016 年成立、由 CZI 支持的 501(c)(3) 非营利研究机构，2025-11 起成为 CZI 生物学与 AI 工作的核心，EvolutionaryScale 团队同期并入。Biohub 站点在旧金山、纽约与芝加哥。",
-   "en": "The Chan Zuckerberg Initiative (CZI) is a philanthropy; Biohub (formerly Chan Zuckerberg Biohub) is a 501(c)(3) non-profit research organisation founded in 2016 and supported by CZI, which since 2025-11 has been the centre of CZI's biology and AI work, when the EvolutionaryScale team also joined it. Biohub has sites in San Francisco, New York and Chicago."
-  },
-  "funding": {
-   "zh": "资金来自创始人个人慈善捐赠，经 CZI 支持 Biohub；Biohub 2025-11-06 称计划到 2028 年把算力扩大十倍至 10,000 块 GPU，AI 方向具体金额未公开。",
-   "en": "Funded by the founders' personal philanthropy, with CZI supporting Biohub; on 2025-11-06 Biohub said it plans to expand compute tenfold to 10,000 GPUs by 2028, with no AI-specific amount published."
-  },
-  "products_partnerships": {
-   "zh": "TranscriptFormer 是 CZI 虚拟细胞战略的第一步；其训练数据源 CELLxGENE 也是 STATE、Stack 与 Tahoe-x1 的共同数据源。",
-   "en": "TranscriptFormer is the first step of CZI's virtual-cell strategy; its data source CELLxGENE is shared with STATE, Stack and Tahoe-x1."
-  },
-  "related_models": [
-   "model-c2s-scale",
-   "model-state",
-   "model-stack",
-   "model-tahoe-x1",
-   "model-scgpt-geneformer"
+  "reading_notes": [
+    {
+      "zh": "没有 scIB 与扰动评测分数，无法与 Geneformer、scGPT、STATE 等直接比较。",
+      "en": "With no scIB or perturbation scores, it cannot be compared directly with Geneformer, scGPT or STATE."
+    },
+    {
+      "zh": "优势在跨物种迁移，而这类任务缺少统一的第三方榜。",
+      "en": "Its strength is cross-species transfer, a task without a shared third-party board."
+    },
+    {
+      "zh": "训练全是公开数据，对药物研发的实际价值尚未经湿实验检验。",
+      "en": "Training is all public data, and its value for drug discovery is untested in the wet lab."
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "没有 scIB 与扰动评测分数，无法与 Geneformer、scGPT、STATE 等直接比较。",
-   "en": "With no scIB or perturbation scores, it cannot be compared directly with Geneformer, scGPT or STATE."
+  "caveats": [
+    {
+      "zh": "全部评测为作者自建任务集，无第三方复现。",
+      "en": "All evaluations are the authors' own task sets with no third-party reproduction."
+    },
+    {
+      "zh": "站上数值取自 bioRxiv 全文，Science 正式版需订阅，应以正式版为准。",
+      "en": "Site figures come from the bioRxiv text; the Science version is paywalled and takes precedence."
+    },
+    {
+      "zh": "许可证信息部分来自二手来源。",
+      "en": "Licence information partly comes from a second-hand source."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1126/science.aec8514",
+      "title": {
+        "zh": "Science 论文",
+        "en": "Science paper"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2025.04.25.650731",
+      "title": {
+        "zh": "bioRxiv 预印本",
+        "en": "bioRxiv preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/czi-ai/transcriptformer/releases",
+      "title": {
+        "zh": "代码发布列表",
+        "en": "Release list"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/transcriptformer/",
+      "title": {
+        "zh": "包登记页",
+        "en": "Package registry page"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://registry.opendata.aws/biohub-transcriptomics-mit/",
+      "title": {
+        "zh": "公开数据仓页面",
+        "en": "Public data registry page"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "open_status.weights_license",
+    "open_status.code_license"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/transcriptformer/"
   },
-  {
-   "zh": "优势在跨物种迁移，而这类任务缺少统一的第三方榜。",
-   "en": "Its strength is cross-species transfer, a task without a shared third-party board."
+  "names_full_null_reason": {
+    "zh": "名称本身即全名",
+    "en": "The name is itself the full name"
   },
-  {
-   "zh": "训练全是公开数据，对药物研发的实际价值尚未经湿实验检验。",
-   "en": "Training is all public data, and its value for drug discovery is untested in the wet lab."
-  }
- ],
- "caveats": [
-  {
-   "zh": "全部评测为作者自建任务集，无第三方复现。",
-   "en": "All evaluations are the authors' own task sets with no third-party reproduction."
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {}
   },
-  {
-   "zh": "站上数值取自 bioRxiv 全文，Science 正式版需订阅，应以正式版为准。",
-   "en": "Site figures come from the bioRxiv text; the Science version is paywalled and takes precedence."
-  },
-  {
-   "zh": "许可证信息部分来自二手来源。",
-   "en": "Licence information partly comes from a second-hand source."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1126/science.aec8514",
-   "title": {
-    "zh": "Science 论文",
-    "en": "Science paper"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2025.04.25.650731",
-   "title": {
-    "zh": "bioRxiv 预印本",
-    "en": "bioRxiv preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/czi-ai/transcriptformer/releases",
-   "title": {
-    "zh": "代码发布列表",
-    "en": "Release list"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/transcriptformer/",
-   "title": {
-    "zh": "包登记页",
-    "en": "Package registry page"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://registry.opendata.aws/biohub-transcriptomics-mit/",
-   "title": {
-    "zh": "公开数据仓页面",
-    "en": "Public data registry page"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "open_status.weights_license",
-  "open_status.code_license"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-transcriptformer/",
-  "en": "/bio/benchmark/models/transcriptformer/"
- },
- "names_full_null_reason": {
-  "zh": "名称本身即全名",
-  "en": "The name is itself the full name"
- },
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {}
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库有开发机构页，但无该模型自身的实体页",
-  "en": "The site-wide entity library has a page for the developing institute but none for the model itself"
- },
- "status_head": null
+  "status_head": null
 }

@@ -1,384 +1,377 @@
 {
- "id": "model-genie3",
- "kind": "model",
- "short_slug": "genie3",
- "names": {
-  "display": {
-   "zh": "Genie3",
-   "en": "Genie3"
+  "id": "model-genie3",
+  "kind": "model",
+  "short_slug": "genie3",
+  "names": {
+    "display": {
+      "zh": "Genie3",
+      "en": "Genie3"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文题名写作 Genie 3；无展开全名",
+      "en": "The paper writes Genie 3; there is no expanded name"
+    },
+    "aliases": [
+      "Genie3",
+      "Genie 3"
+    ],
+    "ambiguous_aliases": [
+      "Genie",
+      "Genie2",
+      "GENIE3"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文题名写作 Genie 3；无展开全名",
-   "en": "The paper writes Genie 3; there is no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖 Genie3（全原子蛋白扩散模型）；Genie2 是前代，GENIE3 是基因调控网络方法",
+    "en": "Covers Genie3 (the all-atom protein diffusion model) only; Genie2 is its predecessor and GENIE3 is a gene-regulatory-network method"
   },
-  "aliases": [
-   "Genie3",
-   "Genie 3"
+  "domain": "protein",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "Genie",
-   "Genie2",
-   "GENIE3"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖 Genie3（全原子蛋白扩散模型）；Genie2 是前代，GENIE3 是基因调控网络方法",
-  "en": "Covers Genie3 (the all-atom protein diffusion model) only; Genie2 is its predecessor and GENIE3 is a gene-regulatory-network method"
- },
- "domain": "protein",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "哥伦比亚大学的全原子 SE(3) 等变蛋白扩散模型，覆盖无条件、基序与结合体设计",
-  "en": "Columbia University's all-atom SE(3)-equivariant protein diffusion model covering unconditional, motif and binder design"
- },
- "org": {
-  "names": [
-   "Columbia University"
+  "one_liner": {
+    "zh": "哥伦比亚大学的全原子 SE(3) 等变蛋白扩散模型，覆盖无条件、基序与结合体设计",
+    "en": "Columbia University's all-atom SE(3)-equivariant protein diffusion model covering unconditional, motif and binder design"
+  },
+  "org": {
+    "names": [
+      "Columbia University"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "全原子蛋白扩散（SE(3) 等变）",
-  "en": "All-atom protein diffusion (SE(3)-equivariant)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0 (Hugging Face model card tag)",
-  "code_license": "Apache-2.0 (repository licence)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0；预训练权重与训练数据清单在 Hugging Face，标注 Apache-2.0",
-   "en": "Code is Apache-2.0; pretrained weights and training-data manifests are on Hugging Face under an Apache-2.0 tag"
-  }
- },
- "first_release": {
-  "date": "2026-05-05",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1 发布",
-   "en": "bioRxiv preprint v1 posted"
+  "model_class": {
+    "zh": "全原子蛋白扩散（SE(3) 等变）",
+    "en": "All-atom protein diffusion (SE(3)-equivariant)"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2026-05-05",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1 发布",
-    "en": "bioRxiv preprint v1 posted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0 (Hugging Face model card tag)",
+    "code_license": "Apache-2.0 (repository licence)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0；预训练权重与训练数据清单在 Hugging Face，标注 Apache-2.0",
+      "en": "Code is Apache-2.0; pretrained weights and training-data manifests are on Hugging Face under an Apache-2.0 tag"
+    }
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-05-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 仓库首次提交（含代码）",
-    "en": "First GitHub commit of the code"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/aqlaboratory/genie3/commits",
-   "verification": "partial",
-   "note": {
-    "zh": "无版本标签；Hugging Face 权重库创建于 2026-05-01，不作依据",
-    "en": "No version tag; the Hugging Face weights repository was created on 2026-05-01, which is not used"
-   }
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-05-06",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 仓库首次提交（含代码）",
-   "en": "First GitHub commit of the code"
-  },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/aqlaboratory/genie3/commits",
-  "verification": "partial",
-  "description": {
-   "zh": "此后仅有安装脚本修复与 README 更新（至 2026-05-10）；未见新版本或期刊版",
-   "en": "Only setup-script fixes and README updates followed (to 2026-05-10); no new version or journal version found"
-  },
-  "note": {
-   "zh": "无版本标签；Hugging Face 权重库创建于 2026-05-01，不作依据",
-   "en": "No version tag; the Hugging Face weights repository was created on 2026-05-01, which is not used"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-05 首发，12 个月内；预印本未经同行评审",
-  "en": "Released 2026-05, within 12 months; the preprint is not peer reviewed"
- },
- "what_it_does": {
-  "zh": "全原子、SE(3) 等变的蛋白扩散模型，用分支聚合物方式处理蛋白结构；单一命令行覆盖无条件生成、基序支架与结合体设计（含束搜索与迭代设计），并可加载 Genie2 检查点。",
-  "en": "An all-atom SE(3)-equivariant protein diffusion model that treats protein structure as a branched polymer; one command-line tool covers unconditional generation, motif scaffolding and binder design (with beam search and iterative design) and it can load Genie2 checkpoints."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "AFDB 代表结构（长度不超过 512、pLDDT 不低于 70）与 PINDER 2024-02",
-    "en": "AFDB representatives (length at most 512, pLDDT at least 70) and PINDER 2024-02"
-   },
-   "source_url": "https://github.com/aqlaboratory/genie3"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "仓库只列公开数据集",
-    "en": "The repository lists public datasets only"
-   },
-   "source_url": "https://github.com/aqlaboratory/genie3"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://github.com/aqlaboratory/genie3"
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "摘要称在 Adaptyv 举办的一次结合体设计竞赛中做了实验验证",
-    "en": "The abstract reports experimental validation in a binder-design competition run by Adaptyv"
-   },
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "Adaptyv 举办的结合体设计竞赛",
-    "en": "A binder-design competition run by Adaptyv"
-   },
-   "modality": "protein binder",
-   "targets": 1,
-   "designs_tested": null,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "摘要只给 12.5% 的成功率，未给分子分母；预印本全文未能打开",
-    "en": "The abstract gives only a 12.5% success rate with no numerator or denominator, and the preprint full text could not be opened"
-   },
-   "success_rate": "12.5% (abstract; numerator and denominator not verified)",
-   "affinity_best": null,
-   "version": "preprint v1",
-   "source_type": "self",
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168",
-   "date": {
+  "first_release": {
     "date": "2026-05-05",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "bioRxiv 预印本 v1 发布",
-     "en": "bioRxiv preprint v1 posted"
+      "zh": "bioRxiv 预印本 v1 发布",
+      "en": "bioRxiv preprint v1 posted"
     },
     "event_kind": "preprint-posted",
     "timestamp_utc": null,
     "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168",
     "verification": "verified",
     "note": null
-   },
-   "verification": "unverified",
-   "note": {
-    "zh": "摘要称在该竞赛中得到一个纳摩尔级结合体",
-    "en": "The abstract says a nanomolar-level binder was obtained in this competition"
-   }
-  }
- ],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-40-motifbench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "MotifBench 30 problems, leaderboard entry \"Genie3\" (40a)",
-   "source_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单分数 31.14（± 0.70，2026-07）；三次独立生成，解出 22 至 26 题",
-    "en": "Board score 31.14 (+/- 0.70, 2026-07); three independent runs solving 22 to 26 problems"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "无条件生成与结合体设计基准",
-    "en": "Unconditional generation and binder-design benchmarks"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "预印本在无条件生成、基序支架与结合体设计上与多种方法比较；本记录不转引数值",
-    "en": "The preprint compares against several methods on unconditional generation, motif scaffolding and binder design; values are not quoted here"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在结合体设计、基序支架与无条件生成上达到当前最优，且明显快于现有最佳方法。",
-  "en": "Developers report: state-of-the-art binder design, motif scaffolding and unconditional generation, and markedly faster than the best existing methods."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "MotifBench 榜上条目由开发方自行提交评测；未检出第三方独立复测。",
-  "en": "The MotifBench entry was submitted by the developers themselves; no independent third-party evaluation found."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "美国哥伦比亚大学（bioRxiv 通讯单位）；仓库在 aqlaboratory 组织下，同组织还维护前代 Genie2。",
-   "en": "Columbia University, USA (the bioRxiv corresponding institution); the repository sits under the aqlaboratory organisation, which also maintains the earlier Genie2."
   },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "预印本全文页无法打开（403），资助信息未核到",
-   "en": "The preprint full text could not be opened (403), so no funding information was found"
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2026-05-05",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1 发布",
+        "en": "bioRxiv preprint v1 posted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-05-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 仓库首次提交（含代码）",
+        "en": "First GitHub commit of the code"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/aqlaboratory/genie3/commits",
+      "verification": "partial",
+      "note": {
+        "zh": "无版本标签；Hugging Face 权重库创建于 2026-05-01，不作依据",
+        "en": "No version tag; the Hugging Face weights repository was created on 2026-05-01, which is not used"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "products_partnerships": {
-   "zh": "结合体设计曾参加 Adaptyv 举办的竞赛；Tamarind 等第三方平台提供在线调用。",
-   "en": "Its binder design took part in a competition run by Adaptyv; third-party platforms such as Tamarind offer hosted access."
+  "latest_update": {
+    "date": "2026-05-06",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 仓库首次提交（含代码）",
+      "en": "First GitHub commit of the code"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/aqlaboratory/genie3/commits",
+    "verification": "partial",
+    "description": {
+      "zh": "此后仅有安装脚本修复与 README 更新（至 2026-05-10）；未见新版本或期刊版",
+      "en": "Only setup-script fixes and README updates followed (to 2026-05-10); no new version or journal version found"
+    },
+    "note": {
+      "zh": "无版本标签；Hugging Face 权重库创建于 2026-05-01，不作依据",
+      "en": "No version tag; the Hugging Face weights repository was created on 2026-05-01, which is not used"
+    }
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-genie2"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "预印本未经同行评审，数值均为开发方自报；MotifBench 条目也由开发方提交。",
-   "en": "The preprint is not peer reviewed and all values are self-reported; the MotifBench entry was also submitted by the developers."
+  "status": "active",
+  "status_note": {
+    "zh": "2026-05 首发，12 个月内；预印本未经同行评审",
+    "en": "Released 2026-05, within 12 months; the preprint is not peer reviewed"
   },
-  {
-   "zh": "竞赛成功率 12.5% 缺少分子分母，不当作可比的命中率。",
-   "en": "The 12.5% competition success rate has no numerator or denominator and should not be read as a comparable hit rate."
+  "what_it_does": {
+    "zh": "全原子、SE(3) 等变的蛋白扩散模型，用分支聚合物方式处理蛋白结构；单一命令行覆盖无条件生成、基序支架与结合体设计（含束搜索与迭代设计），并可加载 Genie2 检查点。",
+    "en": "An all-atom SE(3)-equivariant protein diffusion model that treats protein structure as a branched polymer; one command-line tool covers unconditional generation, motif scaffolding and binder design (with beam search and iterative design) and it can load Genie2 checkpoints."
   },
-  {
-   "zh": "名称相近的 GENIE3 是 2010 年发表的基因调控网络推断算法，与本模型无关。",
-   "en": "The similarly named GENIE3 is a gene-regulatory-network inference algorithm published in 2010 and is unrelated to this model."
-  }
- ],
- "caveats": [
-  {
-   "zh": "Genie3 是蛋白设计模型，不是基因调控网络方法 GENIE3，也不是前代 Genie2。",
-   "en": "Genie3 is a protein-design model, not the gene-regulatory-network method GENIE3 and not the earlier Genie2."
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "AFDB 代表结构（长度不超过 512、pLDDT 不低于 70）与 PINDER 2024-02",
+        "en": "AFDB representatives (length at most 512, pLDDT at least 70) and PINDER 2024-02"
+      },
+      "source_url": "https://github.com/aqlaboratory/genie3"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "仓库只列公开数据集",
+        "en": "The repository lists public datasets only"
+      },
+      "source_url": "https://github.com/aqlaboratory/genie3"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://github.com/aqlaboratory/genie3"
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "摘要称在 Adaptyv 举办的一次结合体设计竞赛中做了实验验证",
+        "en": "The abstract reports experimental validation in a binder-design competition run by Adaptyv"
+      },
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168"
+    }
   },
-  {
-   "zh": "预印本全文未能打开，训练数据与能力描述取自仓库说明和摘要。",
-   "en": "The preprint full text could not be opened; training data and capabilities come from the repository README and the abstract."
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "Adaptyv 举办的结合体设计竞赛",
+        "en": "A binder-design competition run by Adaptyv"
+      },
+      "modality": "protein binder",
+      "targets": 1,
+      "designs_tested": null,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "摘要只给 12.5% 的成功率，未给分子分母；预印本全文未能打开",
+        "en": "The abstract gives only a 12.5% success rate with no numerator or denominator, and the preprint full text could not be opened"
+      },
+      "success_rate": "12.5% (abstract; numerator and denominator not verified)",
+      "affinity_best": null,
+      "version": "preprint v1",
+      "source_type": "self",
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168",
+      "date": {
+        "date": "2026-05-05",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "bioRxiv 预印本 v1 发布",
+          "en": "bioRxiv preprint v1 posted"
+        },
+        "event_kind": "preprint-posted",
+        "timestamp_utc": null,
+        "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168",
+        "verification": "verified",
+        "note": null
+      },
+      "verification": "unverified",
+      "note": {
+        "zh": "摘要称在该竞赛中得到一个纳摩尔级结合体",
+        "en": "The abstract says a nanomolar-level binder was obtained in this competition"
+      }
+    }
+  ],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-40-motifbench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "MotifBench 30 problems, leaderboard entry \"Genie3\" (40a)",
+      "source_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单分数 31.14（± 0.70，2026-07）；三次独立生成，解出 22 至 26 题",
+        "en": "Board score 31.14 (+/- 0.70, 2026-07); three independent runs solving 22 to 26 problems"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "无条件生成与结合体设计基准",
+        "en": "Unconditional generation and binder-design benchmarks"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "预印本在无条件生成、基序支架与结合体设计上与多种方法比较；本记录不转引数值",
+        "en": "The preprint compares against several methods on unconditional generation, motif scaffolding and binder design; values are not quoted here"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在结合体设计、基序支架与无条件生成上达到当前最优，且明显快于现有最佳方法。",
+    "en": "Developers report: state-of-the-art binder design, motif scaffolding and unconditional generation, and markedly faster than the best existing methods."
   },
-  {
-   "zh": "GitHub 仓库的 pushed_at 为 2026-10-12，但默认分支最近提交为 2026-05-10，差异原因未核。",
-   "en": "The repository API shows a push on 2026-10-12 while the default branch's latest commit is 2026-05-10; the cause was not checked."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.biorxiv.org/content/10.64898/2026.05.01.722168v1",
-   "title": {
-    "zh": "Genie 3 预印本",
-    "en": "Genie 3 preprint"
-   },
-   "kind": "preprint",
-   "date": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "MotifBench 榜上条目由开发方自行提交评测；未检出第三方独立复测。",
+    "en": "The MotifBench entry was submitted by the developers themselves; no independent third-party evaluation found."
   },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168",
-   "title": {
-    "zh": "预印本版本记录（API）",
-    "en": "Preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "美国哥伦比亚大学（bioRxiv 通讯单位）；仓库在 aqlaboratory 组织下，同组织还维护前代 Genie2。",
+      "en": "Columbia University, USA (the bioRxiv corresponding institution); the repository sits under the aqlaboratory organisation, which also maintains the earlier Genie2."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "预印本全文页无法打开（403），资助信息未核到",
+      "en": "The preprint full text could not be opened (403), so no funding information was found"
+    },
+    "products_partnerships": {
+      "zh": "结合体设计曾参加 Adaptyv 举办的竞赛；Tamarind 等第三方平台提供在线调用。",
+      "en": "Its binder design took part in a competition run by Adaptyv; third-party platforms such as Tamarind offer hosted access."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-genie2"
+    ]
   },
-  {
-   "url": "https://github.com/aqlaboratory/genie3",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
+  "reading_notes": [
+    {
+      "zh": "预印本未经同行评审，数值均为开发方自报；MotifBench 条目也由开发方提交。",
+      "en": "The preprint is not peer reviewed and all values are self-reported; the MotifBench entry was also submitted by the developers."
+    },
+    {
+      "zh": "竞赛成功率 12.5% 缺少分子分母，不当作可比的命中率。",
+      "en": "The 12.5% competition success rate has no numerator or denominator and should not be read as a comparable hit rate."
+    },
+    {
+      "zh": "名称相近的 GENIE3 是 2010 年发表的基因调控网络推断算法，与本模型无关。",
+      "en": "The similarly named GENIE3 is a gene-regulatory-network inference algorithm published in 2010 and is unrelated to this model."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "Genie3 是蛋白设计模型，不是基因调控网络方法 GENIE3，也不是前代 Genie2。",
+      "en": "Genie3 is a protein-design model, not the gene-regulatory-network method GENIE3 and not the earlier Genie2."
+    },
+    {
+      "zh": "预印本全文未能打开，训练数据与能力描述取自仓库说明和摘要。",
+      "en": "The preprint full text could not be opened; training data and capabilities come from the repository README and the abstract."
+    },
+    {
+      "zh": "GitHub 仓库的 pushed_at 为 2026-10-12，但默认分支最近提交为 2026-05-10，差异原因未核。",
+      "en": "The repository API shows a push on 2026-10-12 while the default branch's latest commit is 2026-05-10; the cause was not checked."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.05.01.722168v1",
+      "title": {
+        "zh": "Genie 3 预印本",
+        "en": "Genie 3 preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.01.722168",
+      "title": {
+        "zh": "预印本版本记录（API）",
+        "en": "Preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/aqlaboratory/genie3",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/yeqinglin/genie3",
+      "title": {
+        "zh": "权重与训练数据清单（Hugging Face）",
+        "en": "Weights and training-data manifests (Hugging Face)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://github.com/blt2114/MotifBench",
+      "title": {
+        "zh": "MotifBench 官方榜单",
+        "en": "MotifBench official leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://www.tamarind.bio/tools/genie-3",
+      "title": {
+        "zh": "Tamarind 上的 Genie 3 页面（第三方托管）",
+        "en": "Genie 3 page on Tamarind (third-party hosting)"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "background.funding",
+    "wetlab_validation[0] numerator, denominator and affinity",
+    "open_status.weights_license (model-card tag only)"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/genie3/"
   },
-  {
-   "url": "https://huggingface.co/yeqinglin/genie3",
-   "title": {
-    "zh": "权重与训练数据清单（Hugging Face）",
-    "en": "Weights and training-data manifests (Hugging Face)"
-   },
-   "kind": "model-hub",
-   "date": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "url": "https://github.com/blt2114/MotifBench",
-   "title": {
-    "zh": "MotifBench 官方榜单",
-    "en": "MotifBench official leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://www.tamarind.bio/tools/genie-3",
-   "title": {
-    "zh": "Tamarind 上的 Genie 3 页面（第三方托管）",
-    "en": "Genie 3 page on Tamarind (third-party hosting)"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "background.funding",
-  "wetlab_validation[0] numerator, denominator and affinity",
-  "open_status.weights_license (model-card tag only)"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-genie3/",
-  "en": "/bio/benchmark/models/genie3/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

@@ -1,453 +1,446 @@
 {
- "id": "model-mosaic",
- "kind": "model",
- "short_slug": "mosaic",
- "names": {
-  "display": {
-   "zh": "Mosaic",
-   "en": "Mosaic"
+  "id": "model-mosaic",
+  "kind": "model",
+  "short_slug": "mosaic",
+  "names": {
+    "display": {
+      "zh": "Mosaic",
+      "en": "Mosaic"
+    },
+    "full": null,
+    "aliases": [],
+    "ambiguous_aliases": [
+      "Mosaic"
+    ]
   },
-  "full": null,
-  "aliases": [],
-  "ambiguous_aliases": [
-   "Mosaic"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一开源库，无家族成员",
-  "en": "A single open-source library with no family members"
- },
- "domain": "protein",
- "domains_secondary": [
-  "generation"
- ],
- "one_liner": {
-  "zh": "开源多目标蛋白设计库，把多个打分器组成可微损失做 binder 优化",
-  "en": "Open multi-objective protein design library optimising binders through combined scorers"
- },
- "org": {
-  "names": [
-   "Escalante Bio"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一开源库，无家族成员",
+    "en": "A single open-source library with no family members"
+  },
+  "domain": "protein",
+  "domains_secondary": [
+    "generation"
   ],
-  "global_entity_ids": []
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "设计（多目标可微优化库）",
-  "en": "Design (multi-objective differentiable optimisation library)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "本体无权重，依赖所调用的第三方打分器权重与其各自条款",
-   "en": "The library has no weights of its own and depends on third-party scorer weights under their own terms"
-  }
- },
- "first_release": {
-  "date": "2025-01-12",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "仓库创建与首次提交（本轮未检出更早的公开公告或论文）",
-   "en": "Repository creation and first commit (no earlier public announcement or paper found this round)"
+  "one_liner": {
+    "zh": "开源多目标蛋白设计库，把多个打分器组成可微损失做 binder 优化",
+    "en": "Open multi-objective protein design library optimising binders through combined scorers"
   },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/escalante-bio/mosaic",
-  "verification": "unverified",
-  "note": {
-   "zh": "按口径仓库创建日不得作首发，故该日期必须显示为未核实；唯一打 tag 的版本为 v0.1.0（2026-10-06）",
-   "en": "Policy forbids repository creation as a first release, so this date must display as unverified; the only tagged version is v0.1.0 (2026-10-06)"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-01-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "仓库首次提交（不得作首发证据）",
-    "en": "First repository commit (not admissible as first-release evidence)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/escalante-bio/mosaic",
-   "verification": "unverified",
-   "note": null
+  "org": {
+    "names": [
+      "Escalante Bio"
+    ]
   },
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-10-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "首个打 tag 的版本 v0.1.0（为归档库存档）",
-    "en": "First tagged version v0.1.0 (for an archive deposit)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://api.github.com/repos/escalante-bio/mosaic/releases",
-   "verification": "verified",
-   "note": null
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "US"
+  ],
+  "model_class": {
+    "zh": "设计（多目标可微优化库）",
+    "en": "Design (multi-objective differentiable optimisation library)"
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-11-05",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "仓库提交：结构模型接口约定与采样器选项",
-   "en": "Repository commits: structure-model contract and sampler options"
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "本体无权重，依赖所调用的第三方打分器权重与其各自条款",
+      "en": "The library has no weights of its own and depends on third-party scorer weights under their own terms"
+    }
   },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://api.github.com/repos/escalante-bio/mosaic/commits",
-  "verification": "verified",
-  "description": {
-   "zh": "加入结构模型接口约定与指数/几何采样器选项；近期提交新增两个结构后端与一个酶设计后端、移除一个旧后端；v0.1.0 于 2026-10-06 打 tag",
-   "en": "Adds a structure-model contract and exponential/geometric sampler options; recent commits added two structure backends and an enzyme-design backend and removed an older one; v0.1.0 tagged 2026-10-06"
-  },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有打 tag 版本与持续提交",
-  "en": "Tagged release and ongoing commits within 12 months"
- },
- "what_it_does": {
-  "zh": "不是单个模型，而是把共折叠预测器与其他打分项组合成一个可微分的多目标损失，再对序列做梯度优化来设计 binder，打分器可替换、可随新模型更新。与 [[m:model-bindcraft|BindCraft]] 同属打分器反传路线，但后端可换；与 [[m:model-boltzgen|BoltzGen]] 的训练式生成路线不同；常用后端来自 [[m:model-boltz-2|Boltz-2]] 一类模型。",
-  "en": "Not a single model but a library that combines co-folding predictors and other scoring terms into one differentiable multi-objective loss, then optimises sequences by gradient to design binders, with swappable scorers that track newer models. Like [[m:model-bindcraft|BindCraft]] it backpropagates through scorers, but its backends are interchangeable; it differs from the trained generative route of [[m:model-boltzgen|BoltzGen]], and typical backends come from models such as [[m:model-boltz-2|Boltz-2]]."
- },
- "training_data": {
-  "a_public": {
-   "value": "no",
-   "detail": {
-    "zh": "无自有训练，依赖所调用模型的权重",
-    "en": "No training of its own; relies on the weights of the models it calls"
-   },
-   "source_url": "https://github.com/escalante-bio/mosaic"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "设计经一家蛋白测量服务商检测，仅用于验证",
-    "en": "Designs assayed by a protein measurement service provider, for validation only"
-   },
-   "source_url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "公开竞赛投稿（de novo 赛道）",
-    "en": "Competition entry (de novo track)"
-   },
-   "targets": 1,
-   "designs_tested": 10,
-   "hits": 9,
-   "denominator_basis": {
-    "zh": "10 条设计、单一靶点，开发方自报",
-    "en": "Ten designs, one target, self-reported"
-   },
-   "success_rate": "9/10",
-   "affinity_best": null,
-   "version": "developer blog",
-   "source_type": "self",
-   "source_url": "https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/",
-   "date": {
-    "date": "2026-01-29",
+  "first_release": {
+    "date": "2025-01-12",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "开发方博客发布",
-     "en": "Developer blog post"
+      "zh": "仓库创建与首次提交（本轮未检出更早的公开公告或论文）",
+      "en": "Repository creation and first commit (no earlier public announcement or paper found this round)"
     },
-    "event_kind": "product-update",
+    "event_kind": "code-release",
     "timestamp_utc": null,
-    "source_url": "https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/",
-    "verification": "partial",
-    "note": null
-   },
-   "verification": "verified",
-   "executor": {
-    "zh": "组织方与其测量服务商执行，命中数为开发方自报",
-    "en": "Executed by the organiser and its measurement provider; hit counts self-reported"
-   },
-   "unverified_marker": null,
-   "note": {
-    "zh": "「第一至第四」指它的四条设计在 de novo 中按亲和力排前四，不是参赛者名次，组织方的参赛者排名不同；保留 n=10、单靶点的限定",
-    "en": "The \"1st-4th\" framing means four of its designs ranked top-four de novo by affinity, not participant placings; the organiser's participant ranking differs. Keep the n=10 single-target caveat"
-   }
+    "source_url": "https://github.com/escalante-bio/mosaic",
+    "verification": "unverified",
+    "note": {
+      "zh": "按口径仓库创建日不得作首发，故该日期必须显示为未核实；唯一打 tag 的版本为 v0.1.0（2026-10-06）",
+      "en": "Policy forbids repository creation as a first release, so this date must display as unverified; the only tagged version is v0.1.0 (2026-10-06)"
+    }
   },
-  {
-   "campaign": {
-    "zh": "自测最小 binder（两个靶点）",
-    "en": "Own minibinder tests (two targets)"
-   },
-   "targets": 2,
-   "designs_tested": 60,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "每方法每靶点 10 条设计，三种方法跨两个靶点共送测 60 条",
-    "en": "Ten designs per method per target, three methods across two targets, 60 sent in total"
-   },
-   "success_rate": "8/10 与 7/10（三个设计臂中的最优臂） | 8/10 and 7/10 (best of three design arms)",
-   "affinity_best": null,
-   "version": "developer blog",
-   "source_type": "self",
-   "source_url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/",
-   "date": {
-    "date": "2026",
-    "precision": "year",
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-01-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "仓库首次提交（不得作首发证据）",
+        "en": "First repository commit (not admissible as first-release evidence)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/escalante-bio/mosaic",
+      "verification": "unverified",
+      "note": null
+    },
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-10-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "首个打 tag 的版本 v0.1.0（为归档库存档）",
+        "en": "First tagged version v0.1.0 (for an archive deposit)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://api.github.com/repos/escalante-bio/mosaic/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-11-05",
+    "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "开发方博客，页面未给可证日期",
-     "en": "Developer blog; the page gives no sourced date"
+      "zh": "仓库提交：结构模型接口约定与采样器选项",
+      "en": "Repository commits: structure-model contract and sampler options"
     },
-    "event_kind": "product-update",
+    "event_kind": "code-release",
     "timestamp_utc": null,
-    "source_url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/",
-    "verification": "unverified",
+    "source_url": "https://api.github.com/repos/escalante-bio/mosaic/commits",
+    "verification": "verified",
+    "description": {
+      "zh": "加入结构模型接口约定与指数/几何采样器选项；近期提交新增两个结构后端与一个酶设计后端、移除一个旧后端；v0.1.0 于 2026-10-06 打 tag",
+      "en": "Adds a structure-model contract and exponential/geometric sampler options; recent commits added two structure backends and an enzyme-design backend and removed an older one; v0.1.0 tagged 2026-10-06"
+    },
     "note": null
-   },
-   "verification": "verified",
-   "executor": {
-    "zh": "由一家蛋白测量服务商执行",
-    "en": "Executed by a protein measurement service provider"
-   },
-   "unverified_marker": null,
-   "note": {
-    "zh": "两个比率是逐靶点挑出的最优方法臂，必须写明是三臂中选优",
-    "en": "Both rates are the best method arm per target and must be stated as selected across three arms"
-   }
-  }
- ],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-28-adaptyv",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://proteinbase.com/collections/nipah-binder-competition-results",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "参加该赛事的 de novo 赛道，结果页按设计列出、不按工具统计命中率；命中数为开发方自报",
-    "en": "Entered the competition's de novo track; the results page lists designs rather than per-tool hit rates, and hit counts are self-reported"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "自测两靶点最小 binder",
-    "en": "Own two-target minibinder test"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "三个设计臂、两个靶点，报告最优臂的逐靶点命中率",
-    "en": "Three design arms across two targets, reporting the best arm's per-target hit rate"
-   },
-   "source_type": "self"
   },
-  {
-   "label": {
-    "zh": "打分器可替换性演示",
-    "en": "Scorer interchangeability demonstration"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "仓库演示把不同结构与酶设计后端接入同一优化流程",
-    "en": "The repository demonstrates plugging different structure and enzyme-design backends into the same optimisation loop"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：把现成打分器组成可微目标即可设计出高比例结合的最小 binder，并在公开竞赛 de novo 赛道取得前列设计。",
-  "en": "Developers report: assembling off-the-shelf scorers into a differentiable objective already yields minibinders that bind at a high rate, with top-ranked designs in a public competition's de novo track."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "组织方结果页收录该赛事的设计级结果，可对照投稿，但未按工具统计命中率，不构成对本库的独立评测。",
-  "en": "The organiser's results page records design-level outcomes for that competition and can be checked against the entry, but it gives no per-tool hit rate and so is not an independent evaluation of the library."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "Escalante Bio（法人 Escalante Bioscience, Inc.）是旧金山的小型蛋白设计公司，SEC 文件显示其 2024 年在特拉华注册；主打最小 binder 的计算设计与开源工具，员工数未公开。",
-   "en": "Escalante Bio (Escalante Bioscience, Inc.) is a small San Francisco protein-design company incorporated in Delaware in 2024 according to SEC filings; it focuses on computational minibinder design and open-source tooling, with no public headcount."
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有打 tag 版本与持续提交",
+    "en": "Tagged release and ongoing commits within 12 months"
   },
-  "funding": {
-   "zh": "SEC Form D（2024-05-17 归档）显示其股权发行约 675 万美元已全部售出，17 名投资人未列名；公司未发布融资公告，'种子轮'名称只见第三方数据库。",
-   "en": "An SEC Form D filed on 2024-05-17 shows an equity offering of about US$6.75M, fully sold to 17 unnamed investors; the company has not announced the raise, and the 'seed' label appears only in third-party databases."
+  "what_it_does": {
+    "zh": "不是单个模型，而是把共折叠预测器与其他打分项组合成一个可微分的多目标损失，再对序列做梯度优化来设计 binder，打分器可替换、可随新模型更新。与 [[m:model-bindcraft|BindCraft]] 同属打分器反传路线，但后端可换；与 [[m:model-boltzgen|BoltzGen]] 的训练式生成路线不同；常用后端来自 [[m:model-boltz-2|Boltz-2]] 一类模型。",
+    "en": "Not a single model but a library that combines co-folding predictors and other scoring terms into one differentiable multi-objective loss, then optimises sequences by gradient to design binders, with swappable scorers that track newer models. Like [[m:model-bindcraft|BindCraft]] it backpropagates through scorers, but its backends are interchangeable; it differs from the trained generative route of [[m:model-boltzgen|BoltzGen]], and typical backends come from models such as [[m:model-boltz-2|Boltz-2]]."
   },
-  "products_partnerships": {
-   "zh": "产品即开源库 mosaic；GitHub 组织另有 BoltzGen、OpenFold-3、Protenix、ESMFold2 等模型的 JAX 移植版（如 joltzgen）；未披露药企合作。",
-   "en": "The product is the open mosaic library; its GitHub organization also hosts JAX ports of BoltzGen, OpenFold-3, Protenix, ESMFold2 and other models (e.g. joltzgen). No pharma partnerships are disclosed."
+  "training_data": {
+    "a_public": {
+      "value": "no",
+      "detail": {
+        "zh": "无自有训练，依赖所调用模型的权重",
+        "en": "No training of its own; relies on the weights of the models it calls"
+      },
+      "source_url": "https://github.com/escalante-bio/mosaic"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "设计经一家蛋白测量服务商检测，仅用于验证",
+        "en": "Designs assayed by a protein measurement service provider, for validation only"
+      },
+      "source_url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/"
+    }
   },
-  "related_models": [
-   "model-bindcraft",
-   "model-boltz-2",
-   "model-boltzgen"
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "公开竞赛投稿（de novo 赛道）",
+        "en": "Competition entry (de novo track)"
+      },
+      "targets": 1,
+      "designs_tested": 10,
+      "hits": 9,
+      "denominator_basis": {
+        "zh": "10 条设计、单一靶点，开发方自报",
+        "en": "Ten designs, one target, self-reported"
+      },
+      "success_rate": "9/10",
+      "affinity_best": null,
+      "version": "developer blog",
+      "source_type": "self",
+      "source_url": "https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/",
+      "date": {
+        "date": "2026-01-29",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "开发方博客发布",
+          "en": "Developer blog post"
+        },
+        "event_kind": "product-update",
+        "timestamp_utc": null,
+        "source_url": "https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/",
+        "verification": "partial",
+        "note": null
+      },
+      "verification": "verified",
+      "executor": {
+        "zh": "组织方与其测量服务商执行，命中数为开发方自报",
+        "en": "Executed by the organiser and its measurement provider; hit counts self-reported"
+      },
+      "unverified_marker": null,
+      "note": {
+        "zh": "「第一至第四」指它的四条设计在 de novo 中按亲和力排前四，不是参赛者名次，组织方的参赛者排名不同；保留 n=10、单靶点的限定",
+        "en": "The \"1st-4th\" framing means four of its designs ranked top-four de novo by affinity, not participant placings; the organiser's participant ranking differs. Keep the n=10 single-target caveat"
+      }
+    },
+    {
+      "campaign": {
+        "zh": "自测最小 binder（两个靶点）",
+        "en": "Own minibinder tests (two targets)"
+      },
+      "targets": 2,
+      "designs_tested": 60,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "每方法每靶点 10 条设计，三种方法跨两个靶点共送测 60 条",
+        "en": "Ten designs per method per target, three methods across two targets, 60 sent in total"
+      },
+      "success_rate": "8/10 与 7/10（三个设计臂中的最优臂） | 8/10 and 7/10 (best of three design arms)",
+      "affinity_best": null,
+      "version": "developer blog",
+      "source_type": "self",
+      "source_url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/",
+      "date": {
+        "date": "2026",
+        "precision": "year",
+        "year_hint": null,
+        "basis": {
+          "zh": "开发方博客，页面未给可证日期",
+          "en": "Developer blog; the page gives no sourced date"
+        },
+        "event_kind": "product-update",
+        "timestamp_utc": null,
+        "source_url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/",
+        "verification": "unverified",
+        "note": null
+      },
+      "verification": "verified",
+      "executor": {
+        "zh": "由一家蛋白测量服务商执行",
+        "en": "Executed by a protein measurement service provider"
+      },
+      "unverified_marker": null,
+      "note": {
+        "zh": "两个比率是逐靶点挑出的最优方法臂，必须写明是三臂中选优",
+        "en": "Both rates are the best method arm per target and must be stated as selected across three arms"
+      }
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "9/10 只有 10 条设计、单一靶点，置信区间很宽。",
-   "en": "The 9/10 figure rests on ten designs against one target, so the confidence interval is wide."
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-28-adaptyv",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://proteinbase.com/collections/nipah-binder-competition-results",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "参加该赛事的 de novo 赛道，结果页按设计列出、不按工具统计命中率；命中数为开发方自报",
+        "en": "Entered the competition's de novo track; the results page lists designs rather than per-tool hit rates, and hit counts are self-reported"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "自测两靶点最小 binder",
+        "en": "Own two-target minibinder test"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "三个设计臂、两个靶点，报告最优臂的逐靶点命中率",
+        "en": "Three design arms across two targets, reporting the best arm's per-target hit rate"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "打分器可替换性演示",
+        "en": "Scorer interchangeability demonstration"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "仓库演示把不同结构与酶设计后端接入同一优化流程",
+        "en": "The repository demonstrates plugging different structure and enzyme-design backends into the same optimisation loop"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：把现成打分器组成可微目标即可设计出高比例结合的最小 binder，并在公开竞赛 de novo 赛道取得前列设计。",
+    "en": "Developers report: assembling off-the-shelf scorers into a differentiable objective already yields minibinders that bind at a high rate, with top-ranked designs in a public competition's de novo track."
   },
-  {
-   "zh": "名次口径要分清：排前四的是它的设计，不是参赛者名次。",
-   "en": "Distinguish the ranking: four of its designs placed top-four, which is not a participant placing."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "组织方结果页收录该赛事的设计级结果，可对照投稿，但未按工具统计命中率，不构成对本库的独立评测。",
+    "en": "The organiser's results page records design-level outcomes for that competition and can be checked against the entry, but it gives no per-tool hit rate and so is not an independent evaluation of the library."
   },
-  {
-   "zh": "8/10 与 7/10 是三臂中选优的结果，不能当作单一方法的命中率。",
-   "en": "The 8/10 and 7/10 figures are best-of-three arms and must not be read as one method's hit rate."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "Escalante Bio（法人 Escalante Bioscience, Inc.）是旧金山的小型蛋白设计公司，SEC 文件显示其 2024 年在特拉华注册；主打最小 binder 的计算设计与开源工具，员工数未公开。",
+      "en": "Escalante Bio (Escalante Bioscience, Inc.) is a small San Francisco protein-design company incorporated in Delaware in 2024 according to SEC filings; it focuses on computational minibinder design and open-source tooling, with no public headcount."
+    },
+    "funding": {
+      "zh": "SEC Form D（2024-05-17 归档）显示其股权发行约 675 万美元已全部售出，17 名投资人未列名；公司未发布融资公告，'种子轮'名称只见第三方数据库。",
+      "en": "An SEC Form D filed on 2024-05-17 shows an equity offering of about US$6.75M, fully sold to 17 unnamed investors; the company has not announced the raise, and the 'seed' label appears only in third-party databases."
+    },
+    "products_partnerships": {
+      "zh": "产品即开源库 mosaic；GitHub 组织另有 BoltzGen、OpenFold-3、Protenix、ESMFold2 等模型的 JAX 移植版（如 joltzgen）；未披露药企合作。",
+      "en": "The product is the open mosaic library; its GitHub organization also hosts JAX ports of BoltzGen, OpenFold-3, Protenix, ESMFold2 and other models (e.g. joltzgen). No pharma partnerships are disclosed."
+    },
+    "related_models": [
+      "model-bindcraft",
+      "model-boltz-2",
+      "model-boltzgen"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "它是库不是模型，表现随所选打分器变化；首发日期按口径不可用，显示为未核实。",
-   "en": "It is a library, not a model, so performance tracks the chosen scorers; its first-release date is inadmissible under policy and displays as unverified."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发依据为仓库创建/首次提交，按口径不可用，必须标未核实。",
-   "en": "The first-release basis is repository creation or first commit, which policy disallows; it must show as unverified."
+  "reading_notes": [
+    {
+      "zh": "9/10 只有 10 条设计、单一靶点，置信区间很宽。",
+      "en": "The 9/10 figure rests on ten designs against one target, so the confidence interval is wide."
+    },
+    {
+      "zh": "名次口径要分清：排前四的是它的设计，不是参赛者名次。",
+      "en": "Distinguish the ranking: four of its designs placed top-four, which is not a participant placing."
+    },
+    {
+      "zh": "8/10 与 7/10 是三臂中选优的结果，不能当作单一方法的命中率。",
+      "en": "The 8/10 and 7/10 figures are best-of-three arms and must not be read as one method's hit rate."
+    },
+    {
+      "zh": "它是库不是模型，表现随所选打分器变化；首发日期按口径不可用，显示为未核实。",
+      "en": "It is a library, not a model, so performance tracks the chosen scorers; its first-release date is inadmissible under policy and displays as unverified."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发依据为仓库创建/首次提交，按口径不可用，必须标未核实。",
+      "en": "The first-release basis is repository creation or first commit, which policy disallows; it must show as unverified."
+    },
+    {
+      "zh": "命中率与名次均出自开发方博客，赛事按亲和力排名。",
+      "en": "Hit rates and placings come from the developer blog, and the competition ranks by affinity."
+    },
+    {
+      "zh": "本体无训练与权重，表现不可独立归因于该库。",
+      "en": "The library has no training or weights of its own, so performance cannot be attributed to it alone."
+    },
+    {
+      "zh": "自测博客页无可证日期。",
+      "en": "The self-test blog page carries no sourced date."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/escalante-bio/mosaic",
+      "title": {
+        "zh": "代码仓库",
+        "en": "Code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://api.github.com/repos/escalante-bio/mosaic/releases",
+      "title": {
+        "zh": "版本列表接口",
+        "en": "Releases API"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/",
+      "title": {
+        "zh": "开发方竞赛博客",
+        "en": "Developer competition blog post"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/",
+      "title": {
+        "zh": "开发方最小 binder 博客",
+        "en": "Developer minibinder blog post"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://proteinbase.com/collections/nipah-binder-competition-results",
+      "title": {
+        "zh": "赛事结果页",
+        "en": "Competition results page"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "wetlab_validation",
+      "was": "拿下 de novo 第一至第四名（参赛者名次）",
+      "now": "它的四条设计按亲和力排前四，组织方的参赛者排名不同",
+      "source_url": "https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "wetlab_validation",
+      "was": "两靶点命中率 8/10、7/10",
+      "now": "同上数字，但须注明为三个设计臂中的最优臂",
+      "source_url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2025（无依据）",
+      "now": "2025-01-12，依据为仓库创建/首次提交，按口径不可用，显示未核实",
+      "source_url": "https://github.com/escalante-bio/mosaic",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.first_public_evidence",
+    "wetlab_validation[1].date",
+    "background.products_partnerships",
+    "open_status.weights"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/mosaic/"
   },
-  {
-   "zh": "命中率与名次均出自开发方博客，赛事按亲和力排名。",
-   "en": "Hit rates and placings come from the developer blog, and the competition ranks by affinity."
+  "names_full_null_reason": {
+    "zh": "仓库只用工具名，无展开全名",
+    "en": "The repository uses the tool name only; no expanded name"
   },
-  {
-   "zh": "本体无训练与权重，表现不可独立归因于该库。",
-   "en": "The library has no training or weights of its own, so performance cannot be attributed to it alone."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "自测博客页无可证日期。",
-   "en": "The self-test blog page carries no sourced date."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/escalante-bio/mosaic",
-   "title": {
-    "zh": "代码仓库",
-    "en": "Code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://api.github.com/repos/escalante-bio/mosaic/releases",
-   "title": {
-    "zh": "版本列表接口",
-    "en": "Releases API"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/",
-   "title": {
-    "zh": "开发方竞赛博客",
-    "en": "Developer competition blog post"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/",
-   "title": {
-    "zh": "开发方最小 binder 博客",
-    "en": "Developer minibinder blog post"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://proteinbase.com/collections/nipah-binder-competition-results",
-   "title": {
-    "zh": "赛事结果页",
-    "en": "Competition results page"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "wetlab_validation",
-   "was": "拿下 de novo 第一至第四名（参赛者名次）",
-   "now": "它的四条设计按亲和力排前四，组织方的参赛者排名不同",
-   "source_url": "https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "wetlab_validation",
-   "was": "两靶点命中率 8/10、7/10",
-   "now": "同上数字，但须注明为三个设计臂中的最优臂",
-   "source_url": "https://blog.escalante.bio/minibinder-design-is-just-not-that-hard/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2025（无依据）",
-   "now": "2025-01-12，依据为仓库创建/首次提交，按口径不可用，显示未核实",
-   "source_url": "https://github.com/escalante-bio/mosaic",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.first_public_evidence",
-  "wetlab_validation[1].date",
-  "background.products_partnerships",
-  "open_status.weights"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-mosaic/",
-  "en": "/bio/benchmark/models/mosaic/"
- },
- "names_full_null_reason": {
-  "zh": "仓库只用工具名，无展开全名",
-  "en": "The repository uses the tool name only; no expanded name"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

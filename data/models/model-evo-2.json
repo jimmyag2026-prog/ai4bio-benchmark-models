@@ -1,560 +1,551 @@
 {
- "id": "model-evo-2",
- "kind": "model",
- "short_slug": "evo-2",
- "names": {
-  "display": {
-   "zh": "Evo 2",
-   "en": "Evo 2"
+  "id": "model-evo-2",
+  "kind": "model",
+  "short_slug": "evo-2",
+  "names": {
+    "display": {
+      "zh": "Evo 2",
+      "en": "Evo 2"
+    },
+    "full": null,
+    "aliases": [
+      "Evo 2",
+      "Evo2",
+      "Evo2-7B",
+      "Evo2-40B"
+    ],
+    "ambiguous_aliases": [
+      "Evo"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "Evo 2",
-   "Evo2",
-   "Evo2-7B",
-   "Evo2-40B"
+  "family": null,
+  "family_null_reason": {
+    "zh": "7B/40B 为同一模型的规格，不是家族成员；前作 Evo 无独立记录",
+    "en": "7B and 40B are sizes of one model, not family members; the predecessor Evo has no record"
+  },
+  "domain": "genomics-rna",
+  "domains_secondary": [
+    "generation"
   ],
-  "ambiguous_aliases": [
-   "Evo"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "7B/40B 为同一模型的规格，不是家族成员；前作 Evo 无独立记录",
-  "en": "7B and 40B are sizes of one model, not family members; the predecessor Evo has no record"
- },
- "domain": "genomics-rna",
- "domains_secondary": [
-  "generation"
- ],
- "one_liner": {
-  "zh": "开源 DNA 语言模型，百万级上下文，零样本变异打分与序列生成",
-  "en": "Open DNA language model with million-token context for zero-shot variant scoring and sequence generation"
- },
- "org": {
-  "names": [
-   "Arc Institute",
-   "NVIDIA",
-   "Stanford University",
-   "University of California, Berkeley",
-   "University of California, San Francisco"
+  "one_liner": {
+    "zh": "开源 DNA 语言模型，百万级上下文，零样本变异打分与序列生成",
+    "en": "Open DNA language model with million-token context for zero-shot variant scoring and sequence generation"
+  },
+  "org": {
+    "names": [
+      "Arc Institute",
+      "NVIDIA",
+      "Stanford University",
+      "University of California, Berkeley",
+      "University of California, San Francisco"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "非营利研究所主导，上市芯片公司 NVIDIA 与三所大学合作。",
+    "en": "Led by a non-profit institute, with the listed chipmaker NVIDIA and three universities as partners."
+  },
+  "country": [
+    "US"
   ],
-  "global_entity_ids": [
-   "arc-institute"
-  ]
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "非营利研究所主导，上市芯片公司 NVIDIA 与三所大学合作。",
-  "en": "Led by a non-profit institute, with the listed chipmaker NVIDIA and three universities as partners."
- },
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "基因组语言模型（序列生成 + 变异效应）",
-  "en": "Genome language model (sequence generation + variant effects)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "权重、训练与推理代码、预训练数据集均公开，并接入一家芯片厂商的生物框架；本轮未取许可证文本",
-   "en": "Weights, training and inference code and the pretraining dataset are all public and integrated into a chip vendor's bio framework; licence text not retrieved this round"
-  }
- },
- "first_release": {
-  "date": "2025-02-19",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "研究所与芯片厂商联合发布（同月预印本）",
-   "en": "Joint launch by the institute and a chip vendor (preprint the same month)"
+  "model_class": {
+    "zh": "基因组语言模型（序列生成 + 变异效应）",
+    "en": "Genome language model (sequence generation + variant effects)"
   },
-  "event_kind": "official-announcement",
-  "timestamp_utc": null,
-  "source_url": "https://blogs.nvidia.com/blog/evo-2-biomolecular-ai/",
-  "verification": "partial",
-  "note": {
-   "zh": "发布日来自报道，未直接取到一手页面；代码与权重仓库创建更早，按口径不作首发",
-   "en": "The launch date comes from coverage rather than a primary page; the code and weights repositories were created earlier and repository creation is not used as first release"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-02-19",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "发布报道与权重上线",
-    "en": "Launch coverage with weights available"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://blogs.nvidia.com/blog/evo-2-biomolecular-ai/",
-   "verification": "partial",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "权重、训练与推理代码、预训练数据集均公开，并接入一家芯片厂商的生物框架；本轮未取许可证文本",
+      "en": "Weights, training and inference code and the pretraining dataset are all public and integrated into a chip vendor's bio framework; licence text not retrieved this round"
+    }
   },
-  "paper_v1": {
-   "date": "2025-02",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本（只有月级证据）",
-    "en": "Preprint (month-level evidence only)"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
-   "verification": "partial",
-   "note": {
-    "zh": "不补日期",
-    "en": "Not padded to a day"
-   }
+  "first_release": {
+    "date": "2025-02-19",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "研究所与芯片厂商联合发布（同月预印本）",
+      "en": "Joint launch by the institute and a chip vendor (preprint the same month)"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://blogs.nvidia.com/blog/evo-2-biomolecular-ai/",
+    "verification": "partial",
+    "note": {
+      "zh": "发布日来自报道，未直接取到一手页面；代码与权重仓库创建更早，按口径不作首发",
+      "en": "The launch date comes from coverage rather than a primary page; the code and weights repositories were created earlier and repository creation is not used as first release"
+    }
   },
-  "journal_online": {
-   "date": "2026-03-04",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "期刊在线发表（收稿 2025-02-18、接收 2026-01-22）",
-    "en": "Journal online (received 2025-02-18, accepted 2026-01-22)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.1038/s41586-026-10176-5",
-   "verification": "verified",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-02-19",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "发布报道与权重上线",
+        "en": "Launch coverage with weights available"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://blogs.nvidia.com/blog/evo-2-biomolecular-ai/",
+      "verification": "partial",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-02",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本（只有月级证据）",
+        "en": "Preprint (month-level evidence only)"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
+      "verification": "partial",
+      "note": {
+        "zh": "不补日期",
+        "en": "Not padded to a day"
+      }
+    },
+    "journal_online": {
+      "date": "2026-03-04",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "期刊在线发表（收稿 2025-02-18、接收 2026-01-22）",
+        "en": "Journal online (received 2025-02-18, accepted 2026-01-22)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.1038/s41586-026-10176-5",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2026-02-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub v0.5.0",
+        "en": "GitHub v0.5.0"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/ArcInstitute/evo2/releases",
+      "verification": "verified",
+      "note": {
+        "zh": "首个公开代码早于此，v0.5.0 为本轮取到的版本锚点",
+        "en": "Public code predates this; v0.5.0 is the version anchor retrieved this round"
+      }
+    },
+    "weights_release": {
+      "date": "2025-02-19",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "权重公开（与发布同期）",
+        "en": "Weights public at launch"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/arcinstitute/evo2_40b",
+      "verification": "partial",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2025-02-19",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "联合发布博客",
+        "en": "Joint launch blog"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://blogs.nvidia.com/blog/evo-2-biomolecular-ai/",
+      "verification": "partial",
+      "note": null
+    }
   },
-  "code_release": {
-   "date": "2026-02-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub v0.5.0",
-    "en": "GitHub v0.5.0"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/ArcInstitute/evo2/releases",
-   "verification": "verified",
-   "note": {
-    "zh": "首个公开代码早于此，v0.5.0 为本轮取到的版本锚点",
-    "en": "Public code predates this; v0.5.0 is the version anchor retrieved this round"
-   }
-  },
-  "weights_release": {
-   "date": "2025-02-19",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "权重公开（与发布同期）",
-    "en": "Weights public at launch"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/arcinstitute/evo2_40b",
-   "verification": "partial",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2025-02-19",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "联合发布博客",
-    "en": "Joint launch blog"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://blogs.nvidia.com/blog/evo-2-biomolecular-ai/",
-   "verification": "partial",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-03-04",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "期刊正式发表",
-   "en": "Journal publication"
-  },
-  "event_kind": "journal-publication",
-  "timestamp_utc": null,
-  "source_url": "https://api.crossref.org/works/10.1038/s41586-026-10176-5",
-  "verification": "verified",
-  "description": {
-   "zh": "期刊在线发表；此前 GitHub v0.5.0（2026-02-28），之后的提交（2026-06-19 内核优化）为小改。截至 as_of 未检出新一代模型的官方来源",
-   "en": "Journal online publication; GitHub v0.5.0 came just before (2026-02-28) and later commits (kernel work, 2026-06-19) are minor. No official source for a next-generation model was found as of the as_of date"
-  },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有期刊发表与版本发布",
-  "en": "Journal publication and a version release within 12 months"
- },
- "what_it_does": {
-  "zh": "自回归预训练 DNA 序列，上下文达百万核苷酸，覆盖细菌、古菌、真核与噬菌体；不依赖功能标签即可对变异零样本打分，也能生成新序列做设计。训练时排除了感染人类与复杂真核生物的病毒序列。与 [[m:model-alphagenome|AlphaGenome]] 的区别是自监督而非在功能轨迹上有监督；与 [[m:model-ntv3|NTv3]] 同属长上下文基因组模型，物种覆盖更广。",
-  "en": "Autoregressively pretrained on DNA with context up to a million nucleotides across bacteria, archaea, eukaryotes and phages; scores variants zero-shot without functional labels and generates new sequences for design. Viruses infecting humans and complex eukaryotes were excluded from training. Unlike [[m:model-alphagenome|AlphaGenome]] it is self-supervised rather than supervised on functional tracks; like [[m:model-ntv3|NTv3]] it is a long-context genome model, with broader species coverage."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "公开泛基因组数据集（含原核、真核与噬菌体序列）；token 数与核苷酸数两个口径按原文分开写",
-    "en": "A public pan-genome dataset (prokaryotic, eukaryotic and phage sequences); token counts and nucleotide counts are kept as two separate framings per the paper"
-   },
-   "source_url": "https://huggingface.co/datasets/arcinstitute/opengenome2"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "设计序列整合进细胞后用染色质可及性测序检验，仅作验证",
-    "en": "Designed sequences integrated into cells and checked by chromatin-accessibility sequencing, for validation only"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "生成 DNA 的染色质可及性验证",
-    "en": "Generated-DNA accessibility validation"
-   },
-   "targets": null,
-   "designs_tested": 36,
-   "hits": 33,
-   "denominator_basis": {
-    "zh": "36 个构建体（一个细胞系 5 个、另一个 31 个），据图注",
-    "en": "36 constructs (5 in one cell line, 31 in another), per the figure legend"
-   },
-   "success_rate": "33/36；要求两细胞系差异可及性的 24 个设计中 4/24 达两倍以上、1/24 达三倍 | 33/36; of 24 designs requiring differential accessibility, 4/24 exceeded twofold and 1/24 threefold",
-   "affinity_best": null,
-   "version": "journal paper",
-   "source_type": "self",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
-   "date": {
+  "latest_update": {
     "date": "2026-03-04",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "期刊在线发表",
-     "en": "Journal online publication"
+      "zh": "期刊正式发表",
+      "en": "Journal publication"
     },
     "event_kind": "journal-publication",
     "timestamp_utc": null,
     "source_url": "https://api.crossref.org/works/10.1038/s41586-026-10176-5",
     "verification": "verified",
+    "description": {
+      "zh": "期刊在线发表；此前 GitHub v0.5.0（2026-02-28），之后的提交（2026-06-19 内核优化）为小改。截至 as_of 未检出新一代模型的官方来源",
+      "en": "Journal online publication; GitHub v0.5.0 came just before (2026-02-28) and later commits (kernel work, 2026-06-19) are minor. No official source for a next-generation model was found as of the as_of date"
+    },
     "note": null
-   },
-   "verification": "verified",
-   "executor": {
-    "zh": "开发机构自做的新实验，方法论文同时是湿实验论文",
-    "en": "New experiments by the developing institute; the method paper is also the wet-lab paper"
-   },
-   "unverified_marker": null,
-   "note": {
-    "zh": "成功判据是设计图案的可及性拟合，不是功能表型",
-    "en": "Success is defined by accessibility matching the designed pattern, not a functional phenotype"
-   }
-  }
- ],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-11-clinvar",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "开发方自划的编码与非编码子集，数值只在图中；正文结论为名次性描述",
-    "en": "Developer-defined coding and non-coding subsets with values only in figures; the text gives rank-style statements"
-   }
   },
-  {
-   "benchmark_id": "bench-37-traitgym",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "由该 benchmark 作者按自己协议跑的评测，本模型论文未报告",
-    "en": "Run by the benchmark's own authors under their protocol; not reported in this model's paper"
-   }
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有期刊发表与版本发布",
+    "en": "Journal publication and a version release within 12 months"
   },
-  {
-   "benchmark_id": "bench-39-rnagym",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/pdf/2608.22849",
-   "confidence": "medium",
-   "second_hand": true,
-   "note": {
-    "zh": "矩阵标为榜单，但只有另一模型论文转引的数值，模型页无对应行，榜单条目未核实（列入待处理内部不一致）",
-    "en": "The matrix marks this as a board entry, but only a figure quoted in another model's paper exists; no row on the model page and the board entry is unverified (kept as an open inconsistency)"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "单基因饱和突变分类",
-    "en": "Single-gene saturation mutagenesis classification"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "在模型表示上训练的有监督分类器优于同模型零样本，属自建口径",
-    "en": "A supervised classifier on the model's representations beats its own zero-shot scores; a developer-defined setup"
-   },
-   "source_type": "self"
+  "what_it_does": {
+    "zh": "自回归预训练 DNA 序列，上下文达百万核苷酸，覆盖细菌、古菌、真核与噬菌体；不依赖功能标签即可对变异零样本打分，也能生成新序列做设计。训练时排除了感染人类与复杂真核生物的病毒序列。与 [[m:model-alphagenome|AlphaGenome]] 的区别是自监督而非在功能轨迹上有监督；与 [[m:model-ntv3|NTv3]] 同属长上下文基因组模型，物种覆盖更广。",
+    "en": "Autoregressively pretrained on DNA with context up to a million nucleotides across bacteria, archaea, eukaryotes and phages; scores variants zero-shot without functional labels and generates new sequences for design. Viruses infecting humans and complex eukaryotes were excluded from training. Unlike [[m:model-alphagenome|AlphaGenome]] it is self-supervised rather than supervised on functional tracks; like [[m:model-ntv3|NTv3]] it is a long-context genome model, with broader species coverage."
   },
-  {
-   "label": {
-    "zh": "线粒体与核基因变异的第三方受控评测",
-    "en": "Third-party controlled mitochondrial and nuclear variant study"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "第三方预印本称模型把仅改侧翼序列的致病变异判为良性，认为序列规律性驱动预测；摘要无指标值。此前站上引用的对比数值找不到出处，已删",
-    "en": "A third-party preprint says the model calls pathogenic variants benign when only flanking sequence changes, arguing sequence regularity drives predictions; the abstract gives no metric. A comparison figure once cited on the site had no locatable source and is removed"
-   },
-   "source_type": "third"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "公开泛基因组数据集（含原核、真核与噬菌体序列）；token 数与核苷酸数两个口径按原文分开写",
+        "en": "A public pan-genome dataset (prokaryotic, eukaryotic and phage sequences); token counts and nucleotide counts are kept as two separate framings per the paper"
+      },
+      "source_url": "https://huggingface.co/datasets/arcinstitute/opengenome2"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "设计序列整合进细胞后用染色质可及性测序检验，仅作验证",
+        "en": "Designed sequences integrated into cells and checked by chromatin-accessibility sequencing, for validation only"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/"
+    }
   },
-  {
-   "label": {
-    "zh": "冻结嵌入上的第三方探针",
-    "en": "Third-party probes on frozen embeddings"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "第三方在冻结嵌入上训练协方差探针，称与专用预测器相当或更好；是有监督探针，不是零样本，不可与上表混读；旧转述的对手名单摘要未列，已删",
-    "en": "A third party trained covariance probes on frozen embeddings and claims parity or better with dedicated predictors; these are supervised probes, not zero-shot, and must not be read with the table above. The competitor list once paraphrased is not in the abstract and is removed"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "[[b:bench-38-bend|BEND]]",
-    "en": "[[b:bench-38-bend|BEND]]"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "原始论文未报告该 benchmark",
-    "en": "The original paper does not report this benchmark"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：一个开放的全生命域序列模型即可零样本打分并生成设计序列，在对手无法打分的插入缺失类变异上尤其有优势。",
-  "en": "Developers report: one open all-domains sequence model both scores variants zero-shot and generates designed sequences, with a particular edge on indel-type variants competitors cannot score."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "第三方在 [[b:bench-37-traitgym|TraitGym]] 协议下跑过本模型；另有两项第三方工作分别指出其对侧翼序列变化的误判，以及嵌入探针的高分不等于零样本能力。",
-  "en": "A third party ran the model under the [[b:bench-37-traitgym|TraitGym]] protocol, and two further third-party studies note misclassification when only flanking sequence changes and that high probe scores do not equal zero-shot ability."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "主导方 Arc Institute 是总部在加州 Palo Alto 的独立非营利研究机构，2021-12-15 启动，核心研究员可与大学教职并任；合作方为 NVIDIA（纳斯达克上市）及 Arc 的三所创始合作大学 Stanford、UC Berkeley 与 UCSF。机构员工数无可引用官方口径。",
-   "en": "Led by Arc Institute, an independent non-profit research organisation headquartered in Palo Alto, California, launched on 2021-12-15, whose core investigators can hold university appointments; partners are NVIDIA (Nasdaq-listed) and Arc's three founding university partners, Stanford, UC Berkeley and UCSF. No citable official headcount exists."
-  },
-  "funding": {
-   "zh": "非营利，由创始捐赠人长期资助；UC Berkeley 新闻稿称 Arc 启动时已从创始捐赠人处募得逾 6.5 亿美元。算力由 NVIDIA 提供：Arc 官方博客称经 AWS 上的 NVIDIA DGX Cloud 用逾 2,000 块 H100 GPU 训练数月。",
-   "en": "Non-profit and funded long-term by founding donors; UC Berkeley's announcement says Arc had raised more than USD 650 million from them at launch. NVIDIA supplied compute: Arc's blog says training ran for several months on over 2,000 H100 GPUs via NVIDIA DGX Cloud on AWS."
-  },
-  "products_partnerships": {
-   "zh": "前作为 Arc 的原核与噬菌体基因组模型；同机构单细胞线有 [[m:model-state|STATE]] 与 [[m:model-stack|Stack]]；对照模型为 [[m:model-alphagenome|AlphaGenome]] 与 [[m:model-ntv3|NTv3]]；Goodfire 参与其可解释性研究并构建可视化工具。",
-   "en": "Builds on Arc's earlier prokaryote and phage genome model; Arc's single-cell line includes [[m:model-state|STATE]] and [[m:model-stack|Stack]]; comparators are [[m:model-alphagenome|AlphaGenome]] and [[m:model-ntv3|NTv3]]; Goodfire worked on its interpretability and built a visualiser."
-  },
-  "related_models": [
-   "model-alphagenome",
-   "model-ntv3",
-   "model-state",
-   "model-stack"
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "生成 DNA 的染色质可及性验证",
+        "en": "Generated-DNA accessibility validation"
+      },
+      "targets": null,
+      "designs_tested": 36,
+      "hits": 33,
+      "denominator_basis": {
+        "zh": "36 个构建体（一个细胞系 5 个、另一个 31 个），据图注",
+        "en": "36 constructs (5 in one cell line, 31 in another), per the figure legend"
+      },
+      "success_rate": "33/36；要求两细胞系差异可及性的 24 个设计中 4/24 达两倍以上、1/24 达三倍 | 33/36; of 24 designs requiring differential accessibility, 4/24 exceeded twofold and 1/24 threefold",
+      "affinity_best": null,
+      "version": "journal paper",
+      "source_type": "self",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
+      "date": {
+        "date": "2026-03-04",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "期刊在线发表",
+          "en": "Journal online publication"
+        },
+        "event_kind": "journal-publication",
+        "timestamp_utc": null,
+        "source_url": "https://api.crossref.org/works/10.1038/s41586-026-10176-5",
+        "verification": "verified",
+        "note": null
+      },
+      "verification": "verified",
+      "executor": {
+        "zh": "开发机构自做的新实验，方法论文同时是湿实验论文",
+        "en": "New experiments by the developing institute; the method paper is also the wet-lab paper"
+      },
+      "unverified_marker": null,
+      "note": {
+        "zh": "成功判据是设计图案的可及性拟合，不是功能表型",
+        "en": "Success is defined by accessibility matching the designed pattern, not a functional phenotype"
+      }
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "[[b:bench-11-clinvar|ClinVar]] 侧的优势集中在对手无法打分的插入缺失类；编码区 SNV 并非第一，「全面超越」的转述不成立，且数值只在图中。",
-   "en": "On [[b:bench-11-clinvar|ClinVar]] the edge is on indel-type variants competitors cannot score; it is not first on coding SNVs, so \"beats everything\" paraphrases do not hold, and values appear only in figures."
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-11-clinvar",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "开发方自划的编码与非编码子集，数值只在图中；正文结论为名次性描述",
+        "en": "Developer-defined coding and non-coding subsets with values only in figures; the text gives rank-style statements"
+      }
+    },
+    {
+      "benchmark_id": "bench-37-traitgym",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "由该 benchmark 作者按自己协议跑的评测，本模型论文未报告",
+        "en": "Run by the benchmark's own authors under their protocol; not reported in this model's paper"
+      }
+    },
+    {
+      "benchmark_id": "bench-39-rnagym",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/pdf/2608.22849",
+      "confidence": "medium",
+      "second_hand": true,
+      "note": {
+        "zh": "矩阵标为榜单，但只有另一模型论文转引的数值，模型页无对应行，榜单条目未核实（列入待处理内部不一致）",
+        "en": "The matrix marks this as a board entry, but only a figure quoted in another model's paper exists; no row on the model page and the board entry is unverified (kept as an open inconsistency)"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "单基因饱和突变分类",
+        "en": "Single-gene saturation mutagenesis classification"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "在模型表示上训练的有监督分类器优于同模型零样本，属自建口径",
+        "en": "A supervised classifier on the model's representations beats its own zero-shot scores; a developer-defined setup"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "线粒体与核基因变异的第三方受控评测",
+        "en": "Third-party controlled mitochondrial and nuclear variant study"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "第三方预印本称模型把仅改侧翼序列的致病变异判为良性，认为序列规律性驱动预测；摘要无指标值。此前站上引用的对比数值找不到出处，已删",
+        "en": "A third-party preprint says the model calls pathogenic variants benign when only flanking sequence changes, arguing sequence regularity drives predictions; the abstract gives no metric. A comparison figure once cited on the site had no locatable source and is removed"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "冻结嵌入上的第三方探针",
+        "en": "Third-party probes on frozen embeddings"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "第三方在冻结嵌入上训练协方差探针，称与专用预测器相当或更好；是有监督探针，不是零样本，不可与上表混读；旧转述的对手名单摘要未列，已删",
+        "en": "A third party trained covariance probes on frozen embeddings and claims parity or better with dedicated predictors; these are supervised probes, not zero-shot, and must not be read with the table above. The competitor list once paraphrased is not in the abstract and is removed"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "[[b:bench-38-bend|BEND]]",
+        "en": "[[b:bench-38-bend|BEND]]"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "原始论文未报告该 benchmark",
+        "en": "The original paper does not report this benchmark"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：一个开放的全生命域序列模型即可零样本打分并生成设计序列，在对手无法打分的插入缺失类变异上尤其有优势。",
+    "en": "Developers report: one open all-domains sequence model both scores variants zero-shot and generates designed sequences, with a particular edge on indel-type variants competitors cannot score."
   },
-  {
-   "zh": "嵌入探针的高分不等于零样本能力，两者必须分开读。",
-   "en": "High probe scores on embeddings are not zero-shot ability and must be read separately."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "第三方在 [[b:bench-37-traitgym|TraitGym]] 协议下跑过本模型；另有两项第三方工作分别指出其对侧翼序列变化的误判，以及嵌入探针的高分不等于零样本能力。",
+    "en": "A third party ran the model under the [[b:bench-37-traitgym|TraitGym]] protocol, and two further third-party studies note misclassification when only flanking sequence changes and that high probe scores do not equal zero-shot ability."
   },
-  {
-   "zh": "第三方在线粒体与错义变异上看到专用方法更强，说明全生命域覆盖与单任务精度之间有取舍。",
-   "en": "Third parties find dedicated methods stronger on mitochondrial and missense variants, showing a trade-off between all-domains coverage and single-task accuracy."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "主导方 Arc Institute 是总部在加州 Palo Alto 的独立非营利研究机构，2021-12-15 启动，核心研究员可与大学教职并任；合作方为 NVIDIA（纳斯达克上市）及 Arc 的三所创始合作大学 Stanford、UC Berkeley 与 UCSF。机构员工数无可引用官方口径。",
+      "en": "Led by Arc Institute, an independent non-profit research organisation headquartered in Palo Alto, California, launched on 2021-12-15, whose core investigators can hold university appointments; partners are NVIDIA (Nasdaq-listed) and Arc's three founding university partners, Stanford, UC Berkeley and UCSF. No citable official headcount exists."
+    },
+    "funding": {
+      "zh": "非营利，由创始捐赠人长期资助；UC Berkeley 新闻稿称 Arc 启动时已从创始捐赠人处募得逾 6.5 亿美元。算力由 NVIDIA 提供：Arc 官方博客称经 AWS 上的 NVIDIA DGX Cloud 用逾 2,000 块 H100 GPU 训练数月。",
+      "en": "Non-profit and funded long-term by founding donors; UC Berkeley's announcement says Arc had raised more than USD 650 million from them at launch. NVIDIA supplied compute: Arc's blog says training ran for several months on over 2,000 H100 GPUs via NVIDIA DGX Cloud on AWS."
+    },
+    "products_partnerships": {
+      "zh": "前作为 Arc 的原核与噬菌体基因组模型；同机构单细胞线有 [[m:model-state|STATE]] 与 [[m:model-stack|Stack]]；对照模型为 [[m:model-alphagenome|AlphaGenome]] 与 [[m:model-ntv3|NTv3]]；Goodfire 参与其可解释性研究并构建可视化工具。",
+      "en": "Builds on Arc's earlier prokaryote and phage genome model; Arc's single-cell line includes [[m:model-state|STATE]] and [[m:model-stack|Stack]]; comparators are [[m:model-alphagenome|AlphaGenome]] and [[m:model-ntv3|NTv3]]; Goodfire worked on its interpretability and built a visualiser."
+    },
+    "related_models": [
+      "model-alphagenome",
+      "model-ntv3",
+      "model-state",
+      "model-stack"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "[[b:bench-39-rnagym|RNAGym]] 的「榜单」条目只是被另一篇论文转引，待核实。",
-   "en": "The [[b:bench-39-rnagym|RNAGym]] \"board\" entry is only a figure quoted by another paper and awaits verification."
-  }
- ],
- "caveats": [
-  {
-   "zh": "站内 benchmark 的数值均在图中或由第三方运行，正文无可引数值。",
-   "en": "Site benchmark values sit in figures or come from third parties; the text gives no citable numbers."
+  "reading_notes": [
+    {
+      "zh": "[[b:bench-11-clinvar|ClinVar]] 侧的优势集中在对手无法打分的插入缺失类；编码区 SNV 并非第一，「全面超越」的转述不成立，且数值只在图中。",
+      "en": "On [[b:bench-11-clinvar|ClinVar]] the edge is on indel-type variants competitors cannot score; it is not first on coding SNVs, so \"beats everything\" paraphrases do not hold, and values appear only in figures."
+    },
+    {
+      "zh": "嵌入探针的高分不等于零样本能力，两者必须分开读。",
+      "en": "High probe scores on embeddings are not zero-shot ability and must be read separately."
+    },
+    {
+      "zh": "第三方在线粒体与错义变异上看到专用方法更强，说明全生命域覆盖与单任务精度之间有取舍。",
+      "en": "Third parties find dedicated methods stronger on mitochondrial and missense variants, showing a trade-off between all-domains coverage and single-task accuracy."
+    },
+    {
+      "zh": "[[b:bench-39-rnagym|RNAGym]] 的「榜单」条目只是被另一篇论文转引，待核实。",
+      "en": "The [[b:bench-39-rnagym|RNAGym]] \"board\" entry is only a figure quoted by another paper and awaits verification."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "站内 benchmark 的数值均在图中或由第三方运行，正文无可引数值。",
+      "en": "Site benchmark values sit in figures or come from third parties; the text gives no citable numbers."
+    },
+    {
+      "zh": "[[b:bench-39-rnagym|RNAGym]] 配对未证实，矩阵标注与 benchmark 页不一致。",
+      "en": "The [[b:bench-39-rnagym|RNAGym]] pairing is unconfirmed and the matrix label disagrees with the benchmark page."
+    },
+    {
+      "zh": "湿实验成功判据是可及性图案拟合，不是功能表型。",
+      "en": "Wet-lab success means the accessibility pattern matched, not a functional phenotype."
+    },
+    {
+      "zh": "发布日与预印本日期为报道与月级证据，标部分核实。",
+      "en": "The launch date and preprint date rest on coverage and month-level evidence; partly verified."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41586-026-10176-5",
+      "title": {
+        "zh": "期刊论文",
+        "en": "Journal paper"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
+      "title": {
+        "zh": "期刊全文（公开库）",
+        "en": "Journal full text (public archive)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ArcInstitute/evo2/releases",
+      "title": {
+        "zh": "代码仓库 releases",
+        "en": "Code repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/arcinstitute/opengenome2",
+      "title": {
+        "zh": "预训练数据集卡",
+        "en": "Pretraining dataset card"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758",
+      "title": {
+        "zh": "第三方 benchmark 预印本",
+        "en": "Third-party benchmark preprint"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.64898/2026.03.10.710786",
+      "title": {
+        "zh": "第三方受控评测预印本",
+        "en": "Third-party controlled-study preprint"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.64898/2026.04.10.717844",
+      "title": {
+        "zh": "第三方探针预印本",
+        "en": "Third-party probing preprint"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "other_evaluations",
+      "was": "第三方线粒体评测的两个对比数值",
+      "now": "删除：公开页面检索不到出处",
+      "source_url": "https://doi.org/10.64898/2026.03.10.710786",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "other_evaluations",
+      "was": "探针研究「胜过四个具名模型」",
+      "now": "删除：摘要未列对手名单",
+      "source_url": "https://doi.org/10.64898/2026.04.10.717844",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "training_data.a_public",
+      "was": "逾 12.8 万个基因组与宏基因组数据集",
+      "now": "删除：正文与数据集卡均无此口径",
+      "source_url": "https://huggingface.co/datasets/arcinstitute/opengenome2",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background.funding",
+      "was": "逾 2,000 块加速卡",
+      "now": "2,000 块加速卡",
+      "source_url": "https://blogs.nvidia.com/blog/evo-2-biomolecular-ai/",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.paper_v1",
+    "release_milestones.weights_release",
+    "benchmarks_reported[2]",
+    "open_status.code_license",
+    "open_status.weights_license"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/evo-2/"
   },
-  {
-   "zh": "[[b:bench-39-rnagym|RNAGym]] 配对未证实，矩阵标注与 benchmark 页不一致。",
-   "en": "The [[b:bench-39-rnagym|RNAGym]] pairing is unconfirmed and the matrix label disagrees with the benchmark page."
+  "names_full_null_reason": {
+    "zh": "论文只用模型名与规格",
+    "en": "The paper uses the model name and sizes only"
   },
-  {
-   "zh": "湿实验成功判据是可及性图案拟合，不是功能表型。",
-   "en": "Wet-lab success means the accessibility pattern matched, not a functional phenotype."
+  "n_benchmarks_reported": {
+    "counted": 2,
+    "by_relation": {
+      "self-reported-modified-protocol": 1,
+      "retrospective-dataset-use": 1,
+      "disputed-or-unconfirmed": 1
+    }
   },
-  {
-   "zh": "发布日与预印本日期为报道与月级证据，标部分核实。",
-   "en": "The launch date and preprint date rest on coverage and month-level evidence; partly verified."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41586-026-10176-5",
-   "title": {
-    "zh": "期刊论文",
-    "en": "Journal paper"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
-   "title": {
-    "zh": "期刊全文（公开库）",
-    "en": "Journal full text (public archive)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ArcInstitute/evo2/releases",
-   "title": {
-    "zh": "代码仓库 releases",
-    "en": "Code repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/arcinstitute/opengenome2",
-   "title": {
-    "zh": "预训练数据集卡",
-    "en": "Pretraining dataset card"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758",
-   "title": {
-    "zh": "第三方 benchmark 预印本",
-    "en": "Third-party benchmark preprint"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.64898/2026.03.10.710786",
-   "title": {
-    "zh": "第三方受控评测预印本",
-    "en": "Third-party controlled-study preprint"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.64898/2026.04.10.717844",
-   "title": {
-    "zh": "第三方探针预印本",
-    "en": "Third-party probing preprint"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "other_evaluations",
-   "was": "第三方线粒体评测的两个对比数值",
-   "now": "删除：公开页面检索不到出处",
-   "source_url": "https://doi.org/10.64898/2026.03.10.710786",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "other_evaluations",
-   "was": "探针研究「胜过四个具名模型」",
-   "now": "删除：摘要未列对手名单",
-   "source_url": "https://doi.org/10.64898/2026.04.10.717844",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "training_data.a_public",
-   "was": "逾 12.8 万个基因组与宏基因组数据集",
-   "now": "删除：正文与数据集卡均无此口径",
-   "source_url": "https://huggingface.co/datasets/arcinstitute/opengenome2",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background.funding",
-   "was": "逾 2,000 块加速卡",
-   "now": "2,000 块加速卡",
-   "source_url": "https://blogs.nvidia.com/blog/evo-2-biomolecular-ai/",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.paper_v1",
-  "release_milestones.weights_release",
-  "benchmarks_reported[2]",
-  "open_status.code_license",
-  "open_status.weights_license"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-evo-2/",
-  "en": "/bio/benchmark/models/evo-2/"
- },
- "names_full_null_reason": {
-  "zh": "论文只用模型名与规格",
-  "en": "The paper uses the model name and sizes only"
- },
- "n_benchmarks_reported": {
-  "counted": 2,
-  "by_relation": {
-   "self-reported-modified-protocol": 1,
-   "retrospective-dataset-use": 1,
-   "disputed-or-unconfirmed": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库有开发机构页，但无该模型自身的实体页",
-  "en": "The site-wide entity library has a page for the developing institute but none for the model itself"
- },
- "status_head": null
+  "status_head": null
 }

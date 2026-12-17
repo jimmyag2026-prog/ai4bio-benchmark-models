@@ -1,388 +1,381 @@
 {
- "id": "model-igfold",
- "kind": "model",
- "short_slug": "igfold",
- "names": {
-  "display": {
-   "zh": "IgFold",
-   "en": "IgFold"
+  "id": "model-igfold",
+  "kind": "model",
+  "short_slug": "igfold",
+  "names": {
+    "display": {
+      "zh": "IgFold",
+      "en": "IgFold"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "模型名，无展开全名",
+      "en": "Model name with no expanded form"
+    },
+    "aliases": [
+      "IgFold"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "模型名，无展开全名",
-   "en": "Model name with no expanded form"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖 IgFold；其序列嵌入来自 AntiBERTy，另有记录",
+    "en": "Covers IgFold only; its sequence embeddings come from AntiBERTy, which has its own record"
   },
-  "aliases": [
-   "IgFold"
+  "domain": "antibody",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖 IgFold；其序列嵌入来自 AntiBERTy，另有记录",
-  "en": "Covers IgFold only; its sequence embeddings come from AntiBERTy, which has its own record"
- },
- "domain": "antibody",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "用 AntiBERTy 嵌入加图网络直接预测抗体骨架坐标的快速结构预测模型",
-  "en": "Fast antibody structure predictor that feeds AntiBERTy embeddings to graph networks to predict backbone coordinates directly"
- },
- "org": {
-  "names": [
-   "Johns Hopkins University"
+  "one_liner": {
+    "zh": "用 AntiBERTy 嵌入加图网络直接预测抗体骨架坐标的快速结构预测模型",
+    "en": "Fast antibody structure predictor that feeds AntiBERTy embeddings to graph networks to predict backbone coordinates directly"
+  },
+  "org": {
+    "names": [
+      "Johns Hopkins University"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "抗体结构预测（语言模型加图网络）",
-  "en": "Antibody structure prediction"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "JHU Academic Software License Agreement (non-commercial)",
-  "code_license": "JHU Academic Software License Agreement (non-commercial)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与预训练模型仅限非商业使用（含商业机构的研究用途）；商业使用须另行向约翰斯·霍普金斯大学取得许可",
-   "en": "Code and pretrained models are for non-commercial use (including at commercial entities); commercial use needs a separate licence from Johns Hopkins University"
-  }
- },
- "first_release": {
-  "date": "2022-04-21",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1 发布",
-   "en": "bioRxiv preprint v1 posted"
+  "model_class": {
+    "zh": "抗体结构预测（语言模型加图网络）",
+    "en": "Antibody structure prediction"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.04.20.488972",
-  "verification": "verified",
-  "note": {
-   "zh": "同日另有 v2",
-   "en": "A v2 was posted the same day"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2022-02",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "同题会议摘要刊于 Biophysical Journal",
-    "en": "A same-title conference abstract appeared in Biophysical Journal"
-   },
-   "event_kind": "conference-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1016/j.bpj.2021.11.1942",
-   "verification": "partial",
-   "note": {
-    "zh": "依据 Crossref 题名与月份；摘要内容未读",
-    "en": "Based on the Crossref title and month; abstract content not read"
-   }
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "JHU Academic Software License Agreement (non-commercial)",
+    "code_license": "JHU Academic Software License Agreement (non-commercial)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与预训练模型仅限非商业使用（含商业机构的研究用途）；商业使用须另行向约翰斯·霍普金斯大学取得许可",
+      "en": "Code and pretrained models are for non-commercial use (including at commercial entities); commercial use needs a separate licence from Johns Hopkins University"
+    }
   },
-  "paper_v1": {
-   "date": "2022-04-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1 发布",
-    "en": "bioRxiv preprint v1 posted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.04.20.488972",
-   "verification": "verified",
-   "note": {
-    "zh": "同日另有 v2",
-    "en": "A v2 was posted the same day"
-   }
+  "first_release": {
+    "date": "2022-04-21",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv 预印本 v1 发布",
+      "en": "bioRxiv preprint v1 posted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.04.20.488972",
+    "verification": "verified",
+    "note": {
+      "zh": "同日另有 v2",
+      "en": "A v2 was posted the same day"
+    }
   },
-  "journal_online": {
-   "date": "2023-04-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Communications 在线发表",
-    "en": "Nature Communications online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41467-023-38063-x",
-   "verification": "verified",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2022-02",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "同题会议摘要刊于 Biophysical Journal",
+        "en": "A same-title conference abstract appeared in Biophysical Journal"
+      },
+      "event_kind": "conference-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1016/j.bpj.2021.11.1942",
+      "verification": "partial",
+      "note": {
+        "zh": "依据 Crossref 题名与月份；摘要内容未读",
+        "en": "Based on the Crossref title and month; abstract content not read"
+      }
+    },
+    "paper_v1": {
+      "date": "2022-04-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1 发布",
+        "en": "bioRxiv preprint v1 posted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.04.20.488972",
+      "verification": "verified",
+      "note": {
+        "zh": "同日另有 v2",
+        "en": "A v2 was posted the same day"
+      }
+    },
+    "journal_online": {
+      "date": "2023-04-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Communications 在线发表",
+        "en": "Nature Communications online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41467-023-38063-x",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2022-04-24",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "PyPI 发布 igfold 0.0.4（最早的包）",
+        "en": "PyPI release igfold 0.0.4, the earliest package"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://pypi.org/project/igfold/",
+      "verification": "verified",
+      "note": {
+        "zh": "同日仓库有首次提交",
+        "en": "The repository has its first commit the same day"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "code_release": {
-   "date": "2022-04-24",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "PyPI 发布 igfold 0.0.4（最早的包）",
-    "en": "PyPI release igfold 0.0.4, the earliest package"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://pypi.org/project/igfold/",
-   "verification": "verified",
-   "note": {
-    "zh": "同日仓库有首次提交",
-    "en": "The repository has its first commit the same day"
-   }
+  "latest_update": {
+    "date": "2026-09-09",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "PyPI 与 GitHub 发布 IgFold 1.0.0 与 1.0.1",
+      "en": "PyPI and GitHub releases IgFold 1.0.0 and 1.0.1"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/Graylab/IgFold/releases",
+    "verification": "verified",
+    "description": {
+      "zh": "新增命令行与批量预测，改用 safetensors 权重与 ANARCII 重编号，修复精修缺陷；1.0.1 把权重打进包；未见重训",
+      "en": "Adds a CLI and batch prediction, safetensors weights and ANARCII renumbering, fixes refinement bugs; 1.0.1 bundles weights; no retraining found"
+    },
+    "note": null
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-09-09",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "PyPI 与 GitHub 发布 IgFold 1.0.0 与 1.0.1",
-   "en": "PyPI and GitHub releases IgFold 1.0.0 and 1.0.1"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有功能性新版本（2026-09-09）",
+    "en": "A functional new version within 12 months (2026-09-09)"
   },
-  "event_kind": "new-version",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/Graylab/IgFold/releases",
-  "verification": "verified",
-  "description": {
-   "zh": "新增命令行与批量预测，改用 safetensors 权重与 ANARCII 重编号，修复精修缺陷；1.0.1 把权重打进包；未见重训",
-   "en": "Adds a CLI and batch prediction, safetensors weights and ANARCII renumbering, fixes refinement bugs; 1.0.1 bundles weights; no retraining found"
+  "what_it_does": {
+    "zh": "用预训练抗体语言模型 AntiBERTy 的嵌入加图网络，直接预测抗体（含纳米抗体）的骨架原子坐标，并给出逐残基精度估计；可选 PyRosetta 或 OpenMM 精修。",
+    "en": "Feeds embeddings of the pretrained antibody language model AntiBERTy into graph networks to predict backbone atom coordinates of antibodies (including nanobodies) directly, with per-residue accuracy estimates; PyRosetta or OpenMM refinement is optional."
   },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有功能性新版本（2026-09-09）",
-  "en": "A functional new version within 12 months (2026-09-09)"
- },
- "what_it_does": {
-  "zh": "用预训练抗体语言模型 AntiBERTy 的嵌入加图网络，直接预测抗体（含纳米抗体）的骨架原子坐标，并给出逐残基精度估计；可选 PyRosetta 或 OpenMM 精修。",
-  "en": "Feeds embeddings of the pretrained antibody language model AntiBERTy into graph networks to predict backbone atom coordinates of antibodies (including nanobodies) directly, with per-residue accuracy estimates; PyRosetta or OpenMM refinement is optional."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "SAbDab 4,275 个实验结构，另有 22,132 个预测结构增强；语言模型用 5.58 亿序列",
-    "en": "4,275 experimental SAbDab structures plus 22,132 predicted structures; the language model saw 558M sequences"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "SAbDab 4,275 个实验结构，另有 22,132 个预测结构增强；语言模型用 5.58 亿序列",
+        "en": "4,275 experimental SAbDab structures plus 22,132 predicted structures; the language model saw 558M sequences"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文未提及私有或授权训练数据",
+        "en": "The paper mentions no private or licensed training data"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "无湿实验，评测均为计算",
+        "en": "No wet-lab work; evaluation is computational"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/"
+    }
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文未提及私有或授权训练数据",
-    "en": "The paper mentions no private or licensed training data"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-35-flab",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "FLAb2 zero-shot correlation, structure-based scoring (35a)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+      "confidence": "medium",
+      "verification": "verified",
+      "note": {
+        "zh": "基准论文报告总体 ρ=0.12；论文与 IgFold 出自同一课题组，非独立评测，无榜单",
+        "en": "The benchmark paper reports overall rho 0.12; it is from the same lab as IgFold, so not independent, and there is no leaderboard"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "结构预测精度与速度对比",
+        "en": "Structure accuracy and speed comparison"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "论文称精度与 AlphaFold 系模型相当、约 25 秒内出结果（开发方自报）",
+        "en": "The paper states accuracy comparable to AlphaFold models in under 25 seconds (self-reported)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "140 万条配对抗体序列的结构预测",
+        "en": "Structures for 1.4M paired antibody sequences"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "论文演示对超过 140 万条配对序列预测结构",
+        "en": "The paper demonstrates structure prediction for over 1.4 million paired sequences"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：精度与近期 AlphaFold 系模型相当而快得多（约 25 秒内），并给出逐残基精度估计。",
+    "en": "Developers report: accuracy matching recent AlphaFold models at far greater speed (under about 25 seconds), with per-residue accuracy estimates."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出与 IgFold 无关课题组的独立评测；FLAb2 来自同一课题组",
+    "en": "No evaluation by a group unrelated to IgFold found; FLAb2 comes from the same lab"
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "无湿实验，评测均为计算",
-    "en": "No wet-lab work; evaluation is computational"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-35-flab",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "FLAb2 zero-shot correlation, structure-based scoring (35a)",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
-   "confidence": "medium",
-   "verification": "verified",
-   "note": {
-    "zh": "基准论文报告总体 ρ=0.12；论文与 IgFold 出自同一课题组，非独立评测，无榜单",
-    "en": "The benchmark paper reports overall rho 0.12; it is from the same lab as IgFold, so not independent, and there is no leaderboard"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "结构预测精度与速度对比",
-    "en": "Structure accuracy and speed comparison"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "论文称精度与 AlphaFold 系模型相当、约 25 秒内出结果（开发方自报）",
-    "en": "The paper states accuracy comparable to AlphaFold models in under 25 seconds (self-reported)"
-   },
-   "source_type": "self"
+  "background": {
+    "org_profile": {
+      "zh": "美国约翰斯·霍普金斯大学分子生物物理项目与化学和生物分子工程系的研究团队。",
+      "en": "A team in the Program in Molecular Biophysics and the Department of Chemical and Biomolecular Engineering at Johns Hopkins University, USA."
+    },
+    "funding": {
+      "zh": "论文致谢列 NIH 的 R01、R35 资助与阿斯利康。",
+      "en": "The acknowledgments list NIH R01 and R35 grants and AstraZeneca."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "论文披露作者与约翰斯·霍普金斯大学可能从商业许可中获益；商业许可经该校技术转移办公室办理。",
+      "en": "The paper discloses that the authors and Johns Hopkins University may share in commercial licensing revenue, handled through the university's technology-transfer office."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-antiberty"
+    ]
   },
-  {
-   "label": {
-    "zh": "140 万条配对抗体序列的结构预测",
-    "en": "Structures for 1.4M paired antibody sequences"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "论文演示对超过 140 万条配对序列预测结构",
-    "en": "The paper demonstrates structure prediction for over 1.4 million paired sequences"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：精度与近期 AlphaFold 系模型相当而快得多（约 25 秒内），并给出逐残基精度估计。",
-  "en": "Developers report: accuracy matching recent AlphaFold models at far greater speed (under about 25 seconds), with per-residue accuracy estimates."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出与 IgFold 无关课题组的独立评测；FLAb2 来自同一课题组",
-  "en": "No evaluation by a group unrelated to IgFold found; FLAb2 comes from the same lab"
- },
- "background": {
-  "org_profile": {
-   "zh": "美国约翰斯·霍普金斯大学分子生物物理项目与化学和生物分子工程系的研究团队。",
-   "en": "A team in the Program in Molecular Biophysics and the Department of Chemical and Biomolecular Engineering at Johns Hopkins University, USA."
+  "reading_notes": [
+    {
+      "zh": "FLAb2 的 ρ=0.12 是跨数据集总体值，绝对水平低；论文结论是多数数据集上相关不显著。",
+      "en": "The FLAb2 rho of 0.12 is an overall value at a low absolute level; the paper concludes correlations are not significant on most datasets."
+    },
+    {
+      "zh": "基准论文与模型同出一个课题组，应视作自评。",
+      "en": "The benchmark paper and the model come from the same lab, so treat it as self-evaluation."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "1.0.0 的权重由旧版 .ckpt 转为 safetensors，未见重新训练；仍记为活跃是因为有功能性代码变更。",
+      "en": "1.0.0 converts the old .ckpt weights to safetensors with no retraining seen; it is still marked active because of functional code changes."
+    },
+    {
+      "zh": "LICENSE.md 在 1.0.0 提交中只少了一行，条款未见实质变化。",
+      "en": "LICENSE.md lost a single line in the 1.0.0 commit and shows no substantive change in terms."
+    },
+    {
+      "zh": "first_public_evidence 为同题会议摘要，只核了题名与月份。",
+      "en": "first_public_evidence is a same-title conference abstract, checked only by title and month."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/",
+      "title": {
+        "zh": "IgFold 论文全文（Nature Communications，公共存档）",
+        "en": "IgFold paper full text (Nature Communications, public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-023-38063-x",
+      "title": {
+        "zh": "IgFold 论文（DOI）",
+        "en": "IgFold paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.04.20.488972",
+      "title": {
+        "zh": "预印本版本记录（API）",
+        "en": "Preprint version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Graylab/IgFold",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Graylab/IgFold/blob/main/LICENSE.md",
+      "title": {
+        "zh": "许可文本",
+        "en": "Licence text"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/igfold/",
+      "title": {
+        "zh": "PyPI 包页面",
+        "en": "PyPI package page"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+      "title": {
+        "zh": "FLAb2 基准论文",
+        "en": "FLAb2 benchmark paper"
+      },
+      "kind": "paper",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "release_milestones.weights_release",
+    "release_milestones.first_public_evidence (abstract content)"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/igfold/"
   },
-  "funding": {
-   "zh": "论文致谢列 NIH 的 R01、R35 资助与阿斯利康。",
-   "en": "The acknowledgments list NIH R01 and R35 grants and AstraZeneca."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "论文披露作者与约翰斯·霍普金斯大学可能从商业许可中获益；商业许可经该校技术转移办公室办理。",
-   "en": "The paper discloses that the authors and Johns Hopkins University may share in commercial licensing revenue, handled through the university's technology-transfer office."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-antiberty"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "FLAb2 的 ρ=0.12 是跨数据集总体值，绝对水平低；论文结论是多数数据集上相关不显著。",
-   "en": "The FLAb2 rho of 0.12 is an overall value at a low absolute level; the paper concludes correlations are not significant on most datasets."
-  },
-  {
-   "zh": "基准论文与模型同出一个课题组，应视作自评。",
-   "en": "The benchmark paper and the model come from the same lab, so treat it as self-evaluation."
-  }
- ],
- "caveats": [
-  {
-   "zh": "1.0.0 的权重由旧版 .ckpt 转为 safetensors，未见重新训练；仍记为活跃是因为有功能性代码变更。",
-   "en": "1.0.0 converts the old .ckpt weights to safetensors with no retraining seen; it is still marked active because of functional code changes."
-  },
-  {
-   "zh": "LICENSE.md 在 1.0.0 提交中只少了一行，条款未见实质变化。",
-   "en": "LICENSE.md lost a single line in the 1.0.0 commit and shows no substantive change in terms."
-  },
-  {
-   "zh": "first_public_evidence 为同题会议摘要，只核了题名与月份。",
-   "en": "first_public_evidence is a same-title conference abstract, checked only by title and month."
-  }
- ],
- "sources": [
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129313/",
-   "title": {
-    "zh": "IgFold 论文全文（Nature Communications，公共存档）",
-    "en": "IgFold paper full text (Nature Communications, public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41467-023-38063-x",
-   "title": {
-    "zh": "IgFold 论文（DOI）",
-    "en": "IgFold paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2022.04.20.488972",
-   "title": {
-    "zh": "预印本版本记录（API）",
-    "en": "Preprint version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Graylab/IgFold",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Graylab/IgFold/blob/main/LICENSE.md",
-   "title": {
-    "zh": "许可文本",
-    "en": "Licence text"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/igfold/",
-   "title": {
-    "zh": "PyPI 包页面",
-    "en": "PyPI package page"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
-   "title": {
-    "zh": "FLAb2 基准论文",
-    "en": "FLAb2 benchmark paper"
-   },
-   "kind": "paper",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "release_milestones.weights_release",
-  "release_milestones.first_public_evidence (abstract content)"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-igfold/",
-  "en": "/bio/benchmark/models/igfold/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

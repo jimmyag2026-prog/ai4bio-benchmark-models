@@ -1,375 +1,368 @@
 {
- "id": "model-saturn",
- "kind": "model",
- "short_slug": "saturn",
- "names": {
-  "display": {
-   "zh": "Saturn",
-   "en": "Saturn"
+  "id": "model-saturn",
+  "kind": "model",
+  "short_slug": "saturn",
+  "names": {
+    "display": {
+      "zh": "Saturn",
+      "en": "Saturn"
+    },
+    "full": null,
+    "aliases": [
+      "Saturn"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "aliases": [
-   "Saturn"
+  "family": null,
+  "family_null_reason": {
+    "zh": "前作 Augmented Memory 与下游可合成性约束工作均无独立实体记录",
+    "en": "The predecessor algorithm and downstream synthesizability work have no entity records of their own"
+  },
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "generation"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "前作 Augmented Memory 与下游可合成性约束工作均无独立实体记录",
-  "en": "The predecessor algorithm and downstream synthesizability work have no entity records of their own"
- },
- "domain": "small-molecule",
- "domains_secondary": [
-  "generation"
- ],
- "one_liner": {
-  "zh": "分子生成与优化模型，主打有限 oracle 预算下的样本高效搜索",
-  "en": "Generative molecular design model aimed at sample-efficient search under a limited oracle budget"
- },
- "org": {
-  "names": [
-   "EPFL (Laboratory of Artificial Chemical Intelligence)"
+  "one_liner": {
+    "zh": "分子生成与优化模型，主打有限 oracle 预算下的样本高效搜索",
+    "en": "Generative molecular design model aimed at sample-efficient search under a limited oracle budget"
+  },
+  "org": {
+    "names": [
+      "EPFL (Laboratory of Artificial Chemical Intelligence)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CH"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CH"
- ],
- "model_class": {
-  "zh": "分子生成与强化学习优化",
-  "en": "Molecular generation with reinforcement-learning optimisation"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0 (repository licence; prior checkpoints are bundled in the repository and not separately licensed)",
-  "code_license": "Apache-2.0 (the LICENSE file holds only the standard licence notice; GitHub reports NOASSERTION)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与仓库内置的 prior 检查点按 Apache-2.0；LICENSE 文件只有许可声明段而无全文",
-   "en": "Code and the prior checkpoints bundled in the repository are Apache-2.0; the LICENSE file holds only the licence notice, not the full text"
-  }
- },
- "first_release": {
-  "date": "2024-05-27",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 2405.17066 v1 提交日",
-   "en": "arXiv 2405.17066 v1 submission date"
+  "model_class": {
+    "zh": "分子生成与强化学习优化",
+    "en": "Molecular generation with reinforcement-learning optimisation"
   },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2405.17066",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-05-27",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2405.17066",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0 (repository licence; prior checkpoints are bundled in the repository and not separately licensed)",
+    "code_license": "Apache-2.0 (the LICENSE file holds only the standard licence notice; GitHub reports NOASSERTION)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与仓库内置的 prior 检查点按 Apache-2.0；LICENSE 文件只有许可声明段而无全文",
+      "en": "Code and the prior checkpoints bundled in the repository are Apache-2.0; the LICENSE file holds only the licence notice, not the full text"
+    }
   },
-  "paper_v1": {
-   "date": "2024-05-27",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2405.17066",
-   "verification": "verified",
-   "note": null
+  "first_release": {
+    "date": "2024-05-27",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 2405.17066 v1 提交日",
+      "en": "arXiv 2405.17066 v1 submission date"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2405.17066",
+    "verification": "verified",
+    "note": null
   },
-  "journal_online": {
-   "date": "2026-03-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "期刊版上线（登记机构记录的创建／出版日）",
-    "en": "Journal version online (registry-recorded created/issued date)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01200-4",
-   "verification": "verified",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-05-27",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2405.17066",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2024-05-27",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2405.17066",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2026-03-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "期刊版上线（登记机构记录的创建／出版日）",
+        "en": "Journal version online (registry-recorded created/issued date)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01200-4",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2026-05-29",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "所属大学 AI 中心的报道",
+        "en": "News item from the university AI centre"
+      },
+      "event_kind": "documentation-update",
+      "timestamp_utc": null,
+      "source_url": "https://ai.epfl.ch/two-ai-platforms-transform-molecular-design/",
+      "verification": "partial",
+      "note": null
+    }
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2026-05-29",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "所属大学 AI 中心的报道",
-    "en": "News item from the university AI centre"
-   },
-   "event_kind": "documentation-update",
-   "timestamp_utc": null,
-   "source_url": "https://ai.epfl.ch/two-ai-platforms-transform-molecular-design/",
-   "verification": "partial",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-03-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "期刊正式发表",
-   "en": "Journal publication"
+  "latest_update": {
+    "date": "2026-03-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "期刊正式发表",
+      "en": "Journal publication"
+    },
+    "event_kind": "journal-publication",
+    "timestamp_utc": null,
+    "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01200-4",
+    "verification": "verified",
+    "description": {
+      "zh": "期刊版发表（DOI 10.1038/s42256-026-01200-4）；此后仓库另有反应条件约束合入（2026-06-17）与文档类提交（2026-10-26），属次级代码活动",
+      "en": "Journal version published (DOI 10.1038/s42256-026-01200-4); afterwards the repository merged reaction-condition constraints (2026-06-17) and documentation commits (2026-10-26), counted as secondary code activity"
+    },
+    "note": null
   },
-  "event_kind": "journal-publication",
-  "timestamp_utc": null,
-  "source_url": "https://api.crossref.org/works/10.1038/s42256-026-01200-4",
-  "verification": "verified",
-  "description": {
-   "zh": "期刊版发表（DOI 10.1038/s42256-026-01200-4）；此后仓库另有反应条件约束合入（2026-06-17）与文档类提交（2026-10-26），属次级代码活动",
-   "en": "Journal version published (DOI 10.1038/s42256-026-01200-4); afterwards the repository merged reaction-condition constraints (2026-06-17) and documentation commits (2026-10-26), counted as secondary code activity"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有期刊发表与仓库提交",
+    "en": "Journal publication and repository commits within 12 months"
   },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有期刊发表与仓库提交",
-  "en": "Journal publication and repository commits within 12 months"
- },
- "what_it_does": {
-  "zh": "把状态空间（Mamba）序列模型与经验回放加数据增强的强化学习算法结合，在昂贵 oracle（对接、量化计算一类）调用预算有限时做分子优化，目标是用更少调用拿到满足多目标约束的分子。与 [[m:model-reinvent-4|REINVENT 4]] 同属强化学习型优化器并以其为对照，但更强调样本效率。",
-  "en": "Combines a state-space (Mamba) sequence model with a replay-plus-augmentation reinforcement-learning algorithm to optimise molecules when calls to an expensive oracle (docking, quantum calculations) are budget-limited, aiming to satisfy multi-objective constraints with fewer calls. Like [[m:model-reinvent-4|REINVENT 4]] it is a reinforcement-learning optimiser and uses it as the comparison, but it emphasises sample efficiency."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "公开化合物库（ChEMBL 33）预训练",
-    "en": "Pretrained on a public compound library (ChEMBL 33)"
-   },
-   "source_url": "https://arxiv.org/abs/2405.17066"
+  "what_it_does": {
+    "zh": "把状态空间（Mamba）序列模型与经验回放加数据增强的强化学习算法结合，在昂贵 oracle（对接、量化计算一类）调用预算有限时做分子优化，目标是用更少调用拿到满足多目标约束的分子。与 [[m:model-reinvent-4|REINVENT 4]] 同属强化学习型优化器并以其为对照，但更强调样本效率。",
+    "en": "Combines a state-space (Mamba) sequence model with a replay-plus-augmentation reinforcement-learning algorithm to optimise molecules when calls to an expensive oracle (docking, quantum calculations) are budget-limited, aiming to satisfy multi-objective constraints with fewer calls. Like [[m:model-reinvent-4|REINVENT 4]] it is a reinforcement-learning optimiser and uses it as the comparison, but it emphasises sample efficiency."
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/abs/2405.17066"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "公开化合物库（ChEMBL 33）预训练",
+        "en": "Pretrained on a public compound library (ChEMBL 33)"
+      },
+      "source_url": "https://arxiv.org/abs/2405.17066"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/abs/2405.17066"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "未报告任何湿实验",
+        "en": "No wet-lab work reported"
+      },
+      "source_url": "https://arxiv.org/abs/2405.17066"
+    }
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "未报告任何湿实验",
-    "en": "No wet-lab work reported"
-   },
-   "source_url": "https://arxiv.org/abs/2405.17066"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "自建对接多目标优化与命中率任务",
-    "en": "Own docking multi-objective and hit-ratio tasks"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "三个受体的对接多目标任务与五个靶点的命中率任务，oracle 预算 1,000 次、多随机种子；摘要称胜过 22 个模型，基线取自他人论文表格",
-    "en": "Docking multi-objective tasks on three receptors and hit-ratio tasks on five targets, 1,000-call oracle budget with multiple seeds; the abstract claims it beats 22 models, with baselines taken from another paper's table"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "样本效率背景引用",
-    "en": "Sample-efficiency context citation"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "[[b:bench-19-pmo|PMO]] 只作为样本效率问题的背景被引用，未报该套件成绩",
-    "en": "[[b:bench-19-pmo|PMO]] is cited only as context for the sample-efficiency problem; no scores on that suite are reported"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：状态空间模型加记忆操作的算法，在有限 oracle 预算下的药物相关多目标优化上优于既有方法。",
-  "en": "Developers report: a state-space model plus memory-manipulation algorithm beats prior methods on drug-relevant multi-objective optimisation under limited oracle budgets."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方在站内 benchmark 上对该模型的独立评测",
-  "en": "No third-party evaluation of this model on a site benchmark was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "洛桑联邦理工学院（EPFL）化学科学与工程研究所下的人工化学智能实验室（LIAC），方向为 AI 加速的分子与材料发现与合成。",
-   "en": "The Laboratory of Artificial Chemical Intelligence (LIAC) in the Institute of Chemical Sciences and Engineering at EPFL (École Polytechnique Fédérale de Lausanne), working on AI-accelerated molecular and materials discovery and synthesis."
-  },
-  "funding": {
-   "zh": "EPFL 2026-05-29 报道该组两个分子设计平台（含 Saturn）时列出的资助方为加拿大自然科学与工程研究理事会（NSERC）与瑞士国家科学基金会（NCCR Catalysis）；2025-10-28 实验室负责人获 Novartis Early Career Award in Chemistry（10 万美元研究经费，两年）。",
-   "en": "An EPFL article of 2026-05-29 on the group's two molecular-design platforms, including Saturn, lists funding from the Natural Sciences and Engineering Research Council of Canada (NSERC) and the Swiss National Science Foundation (NCCR Catalysis). On 2025-10-28 the lab head received the Novartis Early Career Award in Chemistry ($100,000 of research funding over two years)."
-  },
-  "products_partnerships": {
-   "zh": "前作为同组的记忆增强强化学习算法；本模型是把状态空间架构用于生成式分子设计的早期工作，代码开源，并衍生出可合成性约束的后续工作。",
-   "en": "Builds on the group's earlier memory-augmented reinforcement-learning algorithm; this model is an early use of a state-space architecture in generative molecular design, released as open code, with follow-up work on synthesizability constraints."
-  },
-  "related_models": [
-   "model-reinvent-4"
+  "wetlab_validation": [],
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "自建对接多目标优化与命中率任务",
+        "en": "Own docking multi-objective and hit-ratio tasks"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "三个受体的对接多目标任务与五个靶点的命中率任务，oracle 预算 1,000 次、多随机种子；摘要称胜过 22 个模型，基线取自他人论文表格",
+        "en": "Docking multi-objective tasks on three receptors and hit-ratio tasks on five targets, 1,000-call oracle budget with multiple seeds; the abstract claims it beats 22 models, with baselines taken from another paper's table"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "样本效率背景引用",
+        "en": "Sample-efficiency context citation"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "[[b:bench-19-pmo|PMO]] 只作为样本效率问题的背景被引用，未报该套件成绩",
+        "en": "[[b:bench-19-pmo|PMO]] is cited only as context for the sample-efficiency problem; no scores on that suite are reported"
+      },
+      "source_type": "self"
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "样本效率的口径比绝对成绩更重要：论文用 1,000 次 oracle 预算，[[b:bench-19-pmo|PMO]] 的标准预算是 10,000 次，两者不可直接比。",
-   "en": "The budget framing matters more than absolute results: the paper uses a 1,000-call oracle budget while [[b:bench-19-pmo|PMO]]'s standard budget is 10,000, so the two are not comparable."
+  "claimed_advantage": {
+    "zh": "开发方称：状态空间模型加记忆操作的算法，在有限 oracle 预算下的药物相关多目标优化上优于既有方法。",
+    "en": "Developers report: a state-space model plus memory-manipulation algorithm beats prior methods on drug-relevant multi-objective optimisation under limited oracle budgets."
   },
-  {
-   "zh": "对照成绩多直接引自他人论文表格，只有部分模型由作者重跑，版本与调参程度不一致。",
-   "en": "Most comparison numbers are taken from another paper's table and only some models were re-run by the authors, so versions and tuning differ."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方在站内 benchmark 上对该模型的独立评测",
+    "en": "No third-party evaluation of this model on a site benchmark was found"
   },
-  {
-   "zh": "无湿实验：可合成性与真实活性未被验证。",
-   "en": "No wet lab: synthesizability and real activity are unverified."
+  "background": {
+    "org_profile": {
+      "zh": "洛桑联邦理工学院（EPFL）化学科学与工程研究所下的人工化学智能实验室（LIAC），方向为 AI 加速的分子与材料发现与合成。",
+      "en": "The Laboratory of Artificial Chemical Intelligence (LIAC) in the Institute of Chemical Sciences and Engineering at EPFL (École Polytechnique Fédérale de Lausanne), working on AI-accelerated molecular and materials discovery and synthesis."
+    },
+    "funding": {
+      "zh": "EPFL 2026-05-29 报道该组两个分子设计平台（含 Saturn）时列出的资助方为加拿大自然科学与工程研究理事会（NSERC）与瑞士国家科学基金会（NCCR Catalysis）；2025-10-28 实验室负责人获 Novartis Early Career Award in Chemistry（10 万美元研究经费，两年）。",
+      "en": "An EPFL article of 2026-05-29 on the group's two molecular-design platforms, including Saturn, lists funding from the Natural Sciences and Engineering Research Council of Canada (NSERC) and the Swiss National Science Foundation (NCCR Catalysis). On 2025-10-28 the lab head received the Novartis Early Career Award in Chemistry ($100,000 of research funding over two years)."
+    },
+    "products_partnerships": {
+      "zh": "前作为同组的记忆增强强化学习算法；本模型是把状态空间架构用于生成式分子设计的早期工作，代码开源，并衍生出可合成性约束的后续工作。",
+      "en": "Builds on the group's earlier memory-augmented reinforcement-learning algorithm; this model is an early use of a state-space architecture in generative molecular design, released as open code, with follow-up work on synthesizability constraints."
+    },
+    "related_models": [
+      "model-reinvent-4"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "预印本（2024-05）与期刊版（2026-03）相隔近两年，对照对象可能已过时。",
-   "en": "Nearly two years separate the preprint (2024-05) from the journal version (2026-03), so the comparison set may be dated."
-  }
- ],
- "caveats": [
-  {
-   "zh": "零配对：未在任何站内 benchmark 上报告成绩。",
-   "en": "Zero pairings: no scores reported on any site benchmark."
+  "reading_notes": [
+    {
+      "zh": "样本效率的口径比绝对成绩更重要：论文用 1,000 次 oracle 预算，[[b:bench-19-pmo|PMO]] 的标准预算是 10,000 次，两者不可直接比。",
+      "en": "The budget framing matters more than absolute results: the paper uses a 1,000-call oracle budget while [[b:bench-19-pmo|PMO]]'s standard budget is 10,000, so the two are not comparable."
+    },
+    {
+      "zh": "对照成绩多直接引自他人论文表格，只有部分模型由作者重跑，版本与调参程度不一致。",
+      "en": "Most comparison numbers are taken from another paper's table and only some models were re-run by the authors, so versions and tuning differ."
+    },
+    {
+      "zh": "无湿实验：可合成性与真实活性未被验证。",
+      "en": "No wet lab: synthesizability and real activity are unverified."
+    },
+    {
+      "zh": "预印本（2024-05）与期刊版（2026-03）相隔近两年，对照对象可能已过时。",
+      "en": "Nearly two years separate the preprint (2024-05) from the journal version (2026-03), so the comparison set may be dated."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "零配对：未在任何站内 benchmark 上报告成绩。",
+      "en": "Zero pairings: no scores reported on any site benchmark."
+    },
+    {
+      "zh": "[[b:bench-19-pmo|PMO]] 配对不成立，原始论文只把它当背景引用。",
+      "en": "The [[b:bench-19-pmo|PMO]] pairing does not hold; the paper cites it only as background."
+    },
+    {
+      "zh": "「胜过 22 个模型」指作者自建任务组，不是公开榜单位次。",
+      "en": "\"Beats 22 models\" refers to the authors' own task set, not a public leaderboard position."
+    },
+    {
+      "zh": "模型名是常用词，站内自动链接须走常用词守卫。",
+      "en": "The model name is an ordinary word, so site auto-linking must use the common-word guard."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2405.17066",
+      "title": {
+        "zh": "预印本 arXiv 2405.17066",
+        "en": "Preprint arXiv 2405.17066"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s42256-026-01200-4",
+      "title": {
+        "zh": "期刊版论文",
+        "en": "Journal version"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/schwallergroup/saturn",
+      "title": {
+        "zh": "代码仓库",
+        "en": "Code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://ai.epfl.ch/two-ai-platforms-transform-molecular-design/",
+      "title": {
+        "zh": "大学 AI 中心报道",
+        "en": "University AI centre news"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "benchmarks_reported",
+      "was": "候选配对 PMO（#19）",
+      "now": "非配对：原始论文未在该套件上报分，只作背景引用",
+      "source_url": "https://arxiv.org/abs/2405.17066",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://ai.epfl.ch/two-ai-platforms-transform-molecular-design/",
+      "date_found": "2026-12-09"
+    },
+    {
+      "field": "open_status.weights",
+      "was": {
+        "zh": "许可证文本与权重发布情况本轮未取到（weights 记为 unclear）",
+        "en": "Licence text and weights release not retrieved (weights recorded as unclear)"
+      },
+      "now": {
+        "zh": "仓库内置 6 个 prior 检查点（各约 21 MB），许可 Apache-2.0",
+        "en": "Six prior checkpoints (about 21 MB each) are bundled in the repository under Apache-2.0"
+      },
+      "source_url": "https://github.com/schwallergroup/saturn/tree/master/experimental_reproduction/checkpoint_models",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "open_status.weights",
+    "open_status.code_license",
+    "release_milestones.official_announcement"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/saturn/"
   },
-  {
-   "zh": "[[b:bench-19-pmo|PMO]] 配对不成立，原始论文只把它当背景引用。",
-   "en": "The [[b:bench-19-pmo|PMO]] pairing does not hold; the paper cites it only as background."
+  "names_full_null_reason": {
+    "zh": "论文只用模型名，无展开全名",
+    "en": "The paper uses the model name only; no expanded name"
   },
-  {
-   "zh": "「胜过 22 个模型」指作者自建任务组，不是公开榜单位次。",
-   "en": "\"Beats 22 models\" refers to the authors' own task set, not a public leaderboard position."
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {}
   },
-  {
-   "zh": "模型名是常用词，站内自动链接须走常用词守卫。",
-   "en": "The model name is an ordinary word, so site auto-linking must use the common-word guard."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2405.17066",
-   "title": {
-    "zh": "预印本 arXiv 2405.17066",
-    "en": "Preprint arXiv 2405.17066"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s42256-026-01200-4",
-   "title": {
-    "zh": "期刊版论文",
-    "en": "Journal version"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/schwallergroup/saturn",
-   "title": {
-    "zh": "代码仓库",
-    "en": "Code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://ai.epfl.ch/two-ai-platforms-transform-molecular-design/",
-   "title": {
-    "zh": "大学 AI 中心报道",
-    "en": "University AI centre news"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "benchmarks_reported",
-   "was": "候选配对 PMO（#19）",
-   "now": "非配对：原始论文未在该套件上报分，只作背景引用",
-   "source_url": "https://arxiv.org/abs/2405.17066",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://ai.epfl.ch/two-ai-platforms-transform-molecular-design/",
-   "date_found": "2026-12-09"
-  },
-  {
-   "field": "open_status.weights",
-   "was": {
-    "zh": "许可证文本与权重发布情况本轮未取到（weights 记为 unclear）",
-    "en": "Licence text and weights release not retrieved (weights recorded as unclear)"
-   },
-   "now": {
-    "zh": "仓库内置 6 个 prior 检查点（各约 21 MB），许可 Apache-2.0",
-    "en": "Six prior checkpoints (about 21 MB each) are bundled in the repository under Apache-2.0"
-   },
-   "source_url": "https://github.com/schwallergroup/saturn/tree/master/experimental_reproduction/checkpoint_models",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "open_status.weights",
-  "open_status.code_license",
-  "release_milestones.official_announcement"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-saturn/",
-  "en": "/bio/benchmark/models/saturn/"
- },
- "names_full_null_reason": {
-  "zh": "论文只用模型名，无展开全名",
-  "en": "The paper uses the model name only; no expanded name"
- },
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {}
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

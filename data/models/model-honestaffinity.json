@@ -1,320 +1,313 @@
 {
- "id": "model-honestaffinity",
- "kind": "model",
- "short_slug": "honestaffinity",
- "names": {
-  "display": {
-   "zh": "HonestAffinity",
-   "en": "HonestAffinity"
+  "id": "model-honestaffinity",
+  "kind": "model",
+  "short_slug": "honestaffinity",
+  "names": {
+    "display": {
+      "zh": "HonestAffinity",
+      "en": "HonestAffinity"
+    },
+    "full": null,
+    "aliases": [
+      "HonestAffinity",
+      "HonestAffinity-Pocket",
+      "HonestAffinity-NoPocket",
+      "HonestAffinity-Pocket-NoESM"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "aliases": [
-   "HonestAffinity",
-   "HonestAffinity-Pocket",
-   "HonestAffinity-NoPocket",
-   "HonestAffinity-Pocket-NoESM"
+  "family": null,
+  "family_null_reason": {
+    "zh": "三个变体是同一模板上的开关（是否用 ESM-2、是否用口袋标记），论文称不是独立的模型家族",
+    "en": "The three variants are switches on one template (ESM-2 input, pocket marker); the paper says they are not separate model families"
+  },
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "三个变体是同一模板上的开关（是否用 ESM-2、是否用口袋标记），论文称不是独立的模型家族",
-  "en": "The three variants are switches on one template (ESM-2 input, pocket marker); the paper says they are not separate model families"
- },
- "domain": "small-molecule",
- "domains_secondary": [
-  "protein"
- ],
- "one_liner": {
-  "zh": "只用一维输入、检验蛋白与口袋先验在无泄漏划分下作用的亲和力预测器",
-  "en": "Compact 1D-input affinity predictor for testing protein and pocket priors under leak-aware splits"
- },
- "org": {
-  "names": [
-   "Macao Polytechnic University",
-   "Zhongkai University of Agriculture and Engineering",
-   "South China Agricultural University"
+  "one_liner": {
+    "zh": "只用一维输入、检验蛋白与口袋先验在无泄漏划分下作用的亲和力预测器",
+    "en": "Compact 1D-input affinity predictor for testing protein and pocket priors under leak-aware splits"
+  },
+  "org": {
+    "names": [
+      "Macao Polytechnic University",
+      "Zhongkai University of Agriculture and Engineering",
+      "South China Agricultural University"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "MO",
+    "CN"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "MO",
-  "CN"
- ],
- "model_class": {
-  "zh": "序列输入的亲和力预测（卷积加 Transformer）",
-  "en": "Sequence-input affinity predictor (CNN + Transformer)"
- },
- "open_status": {
-  "code": "unclear",
-  "weights": "closed",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "论文称首页脚注附匿名代码快照，检查点待录用后发布；未检出公开仓库与许可",
-   "en": "The paper says an anonymous code snapshot is linked in a footnote and checkpoints follow acceptance; no public repository or licence found"
-  }
- },
- "first_release": {
-  "date": "2026-06-02",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1 提交",
-   "en": "arXiv preprint v1 submitted"
+  "model_class": {
+    "zh": "序列输入的亲和力预测（卷积加 Transformer）",
+    "en": "Sequence-input affinity predictor (CNN + Transformer)"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": "2026-06-02T10:08:22Z",
-  "source_url": "https://arxiv.org/abs/2606.03422",
-  "verification": "verified",
-  "note": {
-   "zh": "arXiv 接口只返回 v1",
-   "en": "The arXiv API returns v1 only"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2026-06-02",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1 提交",
-    "en": "arXiv preprint v1 submitted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": "2026-06-02T10:08:22Z",
-   "source_url": "https://arxiv.org/abs/2606.03422",
-   "verification": "verified",
-   "note": {
-    "zh": "arXiv 接口只返回 v1",
-    "en": "The arXiv API returns v1 only"
-   }
+  "open_status": {
+    "code": "unclear",
+    "weights": "closed",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "论文称首页脚注附匿名代码快照，检查点待录用后发布；未检出公开仓库与许可",
+      "en": "The paper says an anonymous code snapshot is linked in a footnote and checkpoints follow acceptance; no public repository or licence found"
+    }
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-06-02",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1 提交",
-   "en": "arXiv preprint v1 submitted"
+  "first_release": {
+    "date": "2026-06-02",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1 提交",
+      "en": "arXiv preprint v1 submitted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": "2026-06-02T10:08:22Z",
+    "source_url": "https://arxiv.org/abs/2606.03422",
+    "verification": "verified",
+    "note": {
+      "zh": "arXiv 接口只返回 v1",
+      "en": "The arXiv API returns v1 only"
+    }
   },
-  "event_kind": "none-since-release",
-  "timestamp_utc": "2026-06-02T10:08:22Z",
-  "source_url": "https://arxiv.org/abs/2606.03422",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "未检出发布后更新：arXiv 接口只有 v1，代码许可与检查点均未见发布",
-   "en": "No later event found: the arXiv API has v1 only, and no code licence or checkpoint release was seen"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-06 预印本；检查点称待录用后发布",
-  "en": "June 2026 preprint; checkpoints said to follow acceptance"
- },
- "what_it_does": {
-  "zh": "只用一维输入（FASTA、口袋残基列表、SMILES）预测蛋白-配体亲和力：蛋白用冻结的 ESM-2 650M 逐残基嵌入，可加二值口袋位置标记，配多尺度卷积与单层 Transformer。三个变体分别切换这两项先验，在 11,513 条 LP-PDBBind 复合物上训练，约 3 个 V100 GPU 小时。",
-  "en": "Predicts protein-ligand affinity from 1D inputs only (FASTA, a pocket-residue list and SMILES): frozen ESM-2 650M per-residue protein embeddings, an optional binary pocket-position marker, and a multi-scale convolution plus single-layer Transformer. Three variants switch these two priors; each trains on 11,513 LP-PDBBind complexes in about 3 V100 GPU-hours."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "11,513 条 LP-PDBBind 复合物（PDBbind 派生）；蛋白嵌入来自公开的 ESM-2 650M",
-    "en": "11,513 LP-PDBBind complexes (PDBbind-derived); protein embeddings from the public ESM-2 650M"
-   },
-   "source_url": "https://arxiv.org/html/2606.03422"
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2026-06-02",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1 提交",
+        "en": "arXiv preprint v1 submitted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": "2026-06-02T10:08:22Z",
+      "source_url": "https://arxiv.org/abs/2606.03422",
+      "verification": "verified",
+      "note": {
+        "zh": "arXiv 接口只返回 v1",
+        "en": "The arXiv API returns v1 only"
+      }
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文未提及私有或专有训练数据",
-    "en": "The paper mentions no private or proprietary training data"
-   },
-   "source_url": "https://arxiv.org/html/2606.03422"
+  "latest_update": {
+    "date": "2026-06-02",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1 提交",
+      "en": "arXiv preprint v1 submitted"
+    },
+    "event_kind": "none-since-release",
+    "timestamp_utc": "2026-06-02T10:08:22Z",
+    "source_url": "https://arxiv.org/abs/2606.03422",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "未检出发布后更新：arXiv 接口只有 v1，代码许可与检查点均未见发布",
+      "en": "No later event found: the arXiv API has v1 only, and no code licence or checkpoint release was seen"
+    }
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2606.03422"
+  "status": "active",
+  "status_note": {
+    "zh": "2026-06 预印本；检查点称待录用后发布",
+    "en": "June 2026 preprint; checkpoints said to follow acceptance"
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "无新实验；标签取自 PDBbind",
-    "en": "No new experiments; labels come from PDBbind"
-   },
-   "source_url": "https://arxiv.org/html/2606.03422"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-55-pdbbind-cleansplit",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "LP-PDBBind 3-tier no-leak hold-out (test_cl1-cl3), validation, CASF-2016 and a 161-complex CASF-2016 non-train subset (55a); Pearson R, mean +/- SD over three seeds, Pocket / NoPocket / Pocket-NoESM: test_cl1 0.507 +/- 0.014 / 0.525 +/- 0.027 / 0.531 +/- 0.033; test_cl2 0.496 +/- 0.021 / 0.503 +/- 0.031 / 0.538 +/- 0.059; test_cl3 0.433 +/- 0.023 / 0.455 +/- 0.033 / 0.497 +/- 0.076; CASF-2016 0.747 +/- 0.031 / 0.685 +/- 0.043 / 0.713 +/- 0.039. A third-party paper re-ran it as a baseline: LP-PDBBind test (N=1320) 0.472 +/- 0.040, CL3-filtered (N=733) 0.466 +/- 0.030",
-   "source_url": "https://arxiv.org/html/2606.03422;https://arxiv.org/html/2610.14862",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "只用 LP-PDBBind，未用 PDBbind-CleanSplit；第三方复跑的训练划分与作者不同，数值不可直接并列",
-    "en": "Uses LP-PDBBind only, not PDBbind-CleanSplit; the third-party re-run uses a different training split, so values are not directly comparable"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "CASF-2016 非训练子集（161 个）",
-    "en": "CASF-2016 non-train subset (161 complexes)"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "作者自定义子集；Pocket 0.646、NoPocket 0.567、Pocket-NoESM 0.632（Pearson R，三次种子均值）",
-    "en": "Authors' own subset; Pearson R 0.646 Pocket, 0.567 NoPocket, 0.632 Pocket-NoESM (three-seed means)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：Pocket 变体在验证集与 CASF-2016 上平均 Pearson R 最高，Pocket-NoESM 在三档严格无泄漏集上全部最高。",
-  "en": "Developers report: the Pocket variant has the best mean Pearson R on validation and CASF-2016, and Pocket-NoESM the best on all three strict no-leak tiers."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "第三方论文 arXiv 2610.14862 把它作为基线复跑：LP-PDBBind 测试集 Pearson 0.472，CL3 过滤后 0.466",
-  "en": "A third-party paper, arXiv 2610.14862, re-ran it as a baseline: Pearson 0.472 on the LP-PDBBind test set and 0.466 on the CL3-filtered subset"
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "澳门理工大学应用科学学院牵头；另有仲恺农业工程学院动物科技学院与华南农业大学动物科学学院的作者。",
-   "en": "Led from the Faculty of Applied Sciences at Macao Polytechnic University, with authors also at the College of Animal Science and Technology of Zhongkai University of Agriculture and Engineering and the College of Animal Science of South China Agricultural University."
+  "what_it_does": {
+    "zh": "只用一维输入（FASTA、口袋残基列表、SMILES）预测蛋白-配体亲和力：蛋白用冻结的 ESM-2 650M 逐残基嵌入，可加二值口袋位置标记，配多尺度卷积与单层 Transformer。三个变体分别切换这两项先验，在 11,513 条 LP-PDBBind 复合物上训练，约 3 个 V100 GPU 小时。",
+    "en": "Predicts protein-ligand affinity from 1D inputs only (FASTA, a pocket-residue list and SMILES): frozen ESM-2 650M per-residue protein embeddings, an optional binary pocket-position marker, and a multi-scale convolution plus single-layer Transformer. Three variants switch these two priors; each trains on 11,513 LP-PDBBind complexes in about 3 V100 GPU-hours."
   },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "已读论文 HTML 未见致谢或资助声明",
-   "en": "The paper HTML read shows no acknowledgments or funding statement"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "11,513 条 LP-PDBBind 复合物（PDBbind 派生）；蛋白嵌入来自公开的 ESM-2 650M",
+        "en": "11,513 LP-PDBBind complexes (PDBbind-derived); protein embeddings from the public ESM-2 650M"
+      },
+      "source_url": "https://arxiv.org/html/2606.03422"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文未提及私有或专有训练数据",
+        "en": "The paper mentions no private or proprietary training data"
+      },
+      "source_url": "https://arxiv.org/html/2606.03422"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2606.03422"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "无新实验；标签取自 PDBbind",
+        "en": "No new experiments; labels come from PDBbind"
+      },
+      "source_url": "https://arxiv.org/html/2606.03422"
+    }
   },
-  "products_partnerships": null,
-  "products_partnerships_null_reason": {
-   "zh": "已读页面未提商业产品或合作",
-   "en": "The pages read mention no product or partnership"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-55-pdbbind-cleansplit",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "LP-PDBBind 3-tier no-leak hold-out (test_cl1-cl3), validation, CASF-2016 and a 161-complex CASF-2016 non-train subset (55a); Pearson R, mean +/- SD over three seeds, Pocket / NoPocket / Pocket-NoESM: test_cl1 0.507 +/- 0.014 / 0.525 +/- 0.027 / 0.531 +/- 0.033; test_cl2 0.496 +/- 0.021 / 0.503 +/- 0.031 / 0.538 +/- 0.059; test_cl3 0.433 +/- 0.023 / 0.455 +/- 0.033 / 0.497 +/- 0.076; CASF-2016 0.747 +/- 0.031 / 0.685 +/- 0.043 / 0.713 +/- 0.039. A third-party paper re-ran it as a baseline: LP-PDBBind test (N=1320) 0.472 +/- 0.040, CL3-filtered (N=733) 0.466 +/- 0.030",
+      "source_url": "https://arxiv.org/html/2606.03422;https://arxiv.org/html/2610.14862",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "只用 LP-PDBBind，未用 PDBbind-CleanSplit；第三方复跑的训练划分与作者不同，数值不可直接并列",
+        "en": "Uses LP-PDBBind only, not PDBbind-CleanSplit; the third-party re-run uses a different training split, so values are not directly comparable"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "CASF-2016 非训练子集（161 个）",
+        "en": "CASF-2016 non-train subset (161 complexes)"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "作者自定义子集；Pocket 0.646、NoPocket 0.567、Pocket-NoESM 0.632（Pearson R，三次种子均值）",
+        "en": "Authors' own subset; Pearson R 0.646 Pocket, 0.567 NoPocket, 0.632 Pocket-NoESM (three-seed means)"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：Pocket 变体在验证集与 CASF-2016 上平均 Pearson R 最高，Pocket-NoESM 在三档严格无泄漏集上全部最高。",
+    "en": "Developers report: the Pocket variant has the best mean Pearson R on validation and CASF-2016, and Pocket-NoESM the best on all three strict no-leak tiers."
   },
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "论文核心是\"按划分反转\"：口袋标记与 ESM-2 在常规划分有利，在严格无泄漏三档反而降低 Pearson R。",
-   "en": "The paper's core finding is a split-conditioned reversal: the pocket marker and ESM-2 help on familiar splits but lower Pearson R on the strict no-leak tiers."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "第三方论文 arXiv 2610.14862 把它作为基线复跑：LP-PDBBind 测试集 Pearson 0.472，CL3 过滤后 0.466",
+    "en": "A third-party paper, arXiv 2610.14862, re-ran it as a baseline: Pearson 0.472 on the LP-PDBBind test set and 0.466 on the CL3-filtered subset"
   },
-  {
-   "zh": "三个变体的名次随划分而变，引用成绩时要同时写明变体与划分。",
-   "en": "The ranking of the three variants changes with the split, so cite the variant and the split together."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "澳门理工大学应用科学学院牵头；另有仲恺农业工程学院动物科技学院与华南农业大学动物科学学院的作者。",
+      "en": "Led from the Faculty of Applied Sciences at Macao Polytechnic University, with authors also at the College of Animal Science and Technology of Zhongkai University of Agriculture and Engineering and the College of Animal Science of South China Agricultural University."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "已读论文 HTML 未见致谢或资助声明",
+      "en": "The paper HTML read shows no acknowledgments or funding statement"
+    },
+    "products_partnerships": null,
+    "products_partnerships_null_reason": {
+      "zh": "已读页面未提商业产品或合作",
+      "en": "The pages read mention no product or partnership"
+    },
+    "related_models": []
   },
-  {
-   "zh": "第三方复跑的 Pearson 约 0.47，低于作者表中的 Pocket 变体，训练划分也不同，不宜并列。",
-   "en": "The third-party re-run gives Pearson about 0.47, below the authors' Pocket variant, on a different training split, so the two should not be set side by side."
-  }
- ],
- "caveats": [
-  {
-   "zh": "预印本，未经同行评审；检查点称待录用后发布。",
-   "en": "A preprint without peer review; checkpoints are said to follow acceptance."
+  "reading_notes": [
+    {
+      "zh": "论文核心是\"按划分反转\"：口袋标记与 ESM-2 在常规划分有利，在严格无泄漏三档反而降低 Pearson R。",
+      "en": "The paper's core finding is a split-conditioned reversal: the pocket marker and ESM-2 help on familiar splits but lower Pearson R on the strict no-leak tiers."
+    },
+    {
+      "zh": "三个变体的名次随划分而变，引用成绩时要同时写明变体与划分。",
+      "en": "The ranking of the three variants changes with the split, so cite the variant and the split together."
+    },
+    {
+      "zh": "第三方复跑的 Pearson 约 0.47，低于作者表中的 Pocket 变体，训练划分也不同，不宜并列。",
+      "en": "The third-party re-run gives Pearson about 0.47, below the authors' Pocket variant, on a different training split, so the two should not be set side by side."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "预印本，未经同行评审；检查点称待录用后发布。",
+      "en": "A preprint without peer review; checkpoints are said to follow acceptance."
+    },
+    {
+      "zh": "论文称首页脚注附匿名代码快照；已读 HTML 未显示链接，也未检出公开仓库与许可。",
+      "en": "The paper says an anonymous code snapshot is in a first-page footnote; the HTML read shows no link, and no public repository or licence was found."
+    },
+    {
+      "zh": "PDBbind 衍生数据不随论文分发，需从原授权来源重建。",
+      "en": "PDBbind-derived data is not redistributed and must be rebuilt from the original licensed sources."
+    },
+    {
+      "zh": "只用 LP-PDBBind 切分，未用 PDBbind-CleanSplit；两套切分对\"无泄漏\"的定义不同。",
+      "en": "Uses the LP-PDBBind split only, not PDBbind-CleanSplit; the two splits define leakage differently."
+    },
+    {
+      "zh": "第三方复跑未点名所用变体，按其描述推断为 Pocket 变体。",
+      "en": "The third-party re-run does not name the variant; its description matches the Pocket variant."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2606.03422",
+      "title": {
+        "zh": "论文（arXiv 摘要页）",
+        "en": "Paper (arXiv abstract page)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2606.03422",
+      "title": {
+        "zh": "论文全文（arXiv HTML）",
+        "en": "Paper full text (arXiv HTML)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://export.arxiv.org/api/query?id_list=2606.03422",
+      "title": {
+        "zh": "arXiv 版本记录（API）",
+        "en": "arXiv version record (API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2610.14862",
+      "title": {
+        "zh": "第三方论文（arXiv 2610.14862，表 1 与表 7）",
+        "en": "Third-party paper (arXiv 2610.14862, Tables 1 and 7)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "open_status.code (anonymous code snapshot link not visible in the HTML; no public repository found)",
+    "background.funding (no acknowledgments or funding statement seen)",
+    "benchmarks_reported[0] third-party evidence (variant inferred from description; table number for the CASF-2016 row not recorded)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/honestaffinity/"
   },
-  {
-   "zh": "论文称首页脚注附匿名代码快照；已读 HTML 未显示链接，也未检出公开仓库与许可。",
-   "en": "The paper says an anonymous code snapshot is in a first-page footnote; the HTML read shows no link, and no public repository or licence was found."
+  "names_full_null_reason": {
+    "zh": "论文只用 HonestAffinity 这一名称，题名见来源",
+    "en": "The paper uses only the name HonestAffinity; the title is under sources"
   },
-  {
-   "zh": "PDBbind 衍生数据不随论文分发，需从原授权来源重建。",
-   "en": "PDBbind-derived data is not redistributed and must be rebuilt from the original licensed sources."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-official-protocol": 1
+    }
   },
-  {
-   "zh": "只用 LP-PDBBind 切分，未用 PDBbind-CleanSplit；两套切分对\"无泄漏\"的定义不同。",
-   "en": "Uses the LP-PDBBind split only, not PDBbind-CleanSplit; the two splits define leakage differently."
-  },
-  {
-   "zh": "第三方复跑未点名所用变体，按其描述推断为 Pocket 变体。",
-   "en": "The third-party re-run does not name the variant; its description matches the Pocket variant."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2606.03422",
-   "title": {
-    "zh": "论文（arXiv 摘要页）",
-    "en": "Paper (arXiv abstract page)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2606.03422",
-   "title": {
-    "zh": "论文全文（arXiv HTML）",
-    "en": "Paper full text (arXiv HTML)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://export.arxiv.org/api/query?id_list=2606.03422",
-   "title": {
-    "zh": "arXiv 版本记录（API）",
-    "en": "arXiv version record (API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2610.14862",
-   "title": {
-    "zh": "第三方论文（arXiv 2610.14862，表 1 与表 7）",
-    "en": "Third-party paper (arXiv 2610.14862, Tables 1 and 7)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "open_status.code (anonymous code snapshot link not visible in the HTML; no public repository found)",
-  "background.funding (no acknowledgments or funding statement seen)",
-  "benchmarks_reported[0] third-party evidence (variant inferred from description; table number for the CASF-2016 row not recorded)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-honestaffinity/",
-  "en": "/bio/benchmark/models/honestaffinity/"
- },
- "names_full_null_reason": {
-  "zh": "论文只用 HonestAffinity 这一名称，题名见来源",
-  "en": "The paper uses only the name HonestAffinity; the title is under sources"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-official-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

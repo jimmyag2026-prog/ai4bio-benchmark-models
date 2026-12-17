@@ -1,539 +1,533 @@
 {
- "id": "bench-17-cafa",
- "kind": "benchmark",
- "nn": "17",
- "short_slug": "cafa",
- "names": {
-  "display": {
-   "zh": "CAFA",
-   "en": "CAFA"
-  },
-  "full": {
-   "zh": "蛋白功能注释关键评估",
-   "en": "Critical Assessment of Functional Annotation"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "CAFA",
-   "CAFA1",
-   "CAFA2",
-   "CAFA3",
-   "CAFA4",
-   "CAFA5",
-   "CAFA6",
-   "Critical Assessment of Functional Annotation"
-  ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一周期性挑战；CAFA1–6 是同一挑战的各届，不是家族成员。",
-  "en": "Single recurring challenge; CAFA1–6 are editions of one challenge, not family members."
- },
- "domain": "protein",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "A",
- "type_note": {
-  "zh": "时间延迟的周期盲测挑战",
-  "en": "Time-delayed recurring blind challenge"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L4",
-  "range": [
-   "L4",
-   "L5"
-  ],
-  "qualifier": {
-   "zh": "CAFA3 附专设实验筛选，近 L5",
-   "en": "CAFA3 added dedicated screens (L5)"
-  }
- },
- "publisher": {
-  "orgs": [
-   "CAFA organisers (ISCB Automated Function Prediction SIG)"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "蛋白功能（GO）预测的时间延迟前瞻盲测，真值为提交后新增的实验注释",
-  "en": "Time-delayed blind test of protein function (GO) prediction against experimental annotations added after submission."
- },
- "first_release": {
-  "date": "2010-09",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "开赛：CAFA1 目标于 2010-09-15 发布（组织方论文第 9 页）。2010-07-15 开放报名另列，不作首发。",
-   "en": "challenge_open: CAFA1 targets released 2010-09-15 (organisers' paper, p. 9). Registration opened 2010-07-15, stored separately and not used as first release."
-  },
-  "event_kind": "challenge-open",
-  "timestamp_utc": null,
-  "source_url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
-  "verification": "partial",
-  "note": {
-   "zh": "日级 2010-09-15 来自组织方论文，按月保留",
-   "en": "Day 2010-09-15 from the organisers' paper; kept at month"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2010-07-15",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "开放报名（2010 年公告的二手引述）",
-    "en": "Registration opened (second-hand quote of a 2010 announcement)"
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://www.biofunctionprediction.org/cafa/",
-   "verification": "unverified",
-   "note": {
-    "zh": "报名日，不作首发",
-    "en": "Registration date; not used as first release"
-   }
-  },
-  "paper_v1": null,
-  "journal_online": {
-   "date": "2013-01-27",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "CAFA1 结果论文 Nature Methods 在线（二手引述）",
-    "en": "CAFA1 results paper online in Nature Methods (second-hand quote)"
-   },
-   "event_kind": "journal-online",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/nmeth.2340",
-   "verification": "partial",
-   "note": null
-  },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": {
-   "date": "2010-09",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "开赛：CAFA1 目标于 2010-09-15 发布（组织方论文第 9 页）。2010-07-15 开放报名另列，不作首发。",
-    "en": "challenge_open: CAFA1 targets released 2010-09-15 (organisers' paper, p. 9). Registration opened 2010-07-15, stored separately and not used as first release."
-   },
-   "event_kind": "challenge-open",
-   "timestamp_utc": null,
-   "source_url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
-   "verification": "partial",
-   "note": {
-    "zh": "日级 2010-09-15 来自组织方论文，按月保留",
-    "en": "Day 2010-09-15 from the organisers' paper; kept at month"
-   }
-  },
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-10-16",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "组织方邮件列表公告",
-   "en": "Organisers' mailing-list announcement"
-  },
-  "event_kind": "new-round",
-  "timestamp_utc": null,
-  "source_url": "https://groups.google.com/a/iscb.org/g/mlcsb.cosi/c/Cvc_Vn8e4Jc",
-  "verification": "unverified",
-  "note": {
-   "zh": "无官方带日期记录，显示为未核实",
-   "en": "No official dated record; shown as unverified"
-  },
-  "description": {
-   "zh": "CAFA6 在 Kaggle 开赛（奖金 5 万美元，据组织方邮件列表）；最终结果未检出",
-   "en": "CAFA6 launched on Kaggle ($50k prizes) per the organisers' mailing-list post; final results not found."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "CAFA6 终评时间仅见聚合站（约 2026-05），组织方未公告。",
-  "en": "CAFA6 final evaluation timing (about 2026-05) appears only on aggregator sites; nothing announced by the organisers."
- },
- "status": "active",
- "status_note": {
-  "zh": "CAFA6 于 2025-10-16 在 Kaggle 开赛；截至 2026-11-16 官方结果未公布",
-  "en": "CAFA6 opened on Kaggle 2025-10-16; no official results as of 2026-11-16"
- },
- "scale": {
-  "summary": {
-   "zh": "CAFA2：126 个方法、3,681 个蛋白；CAFA5：1,600 余队；CAFA6 评估集规模未公布",
-   "en": "CAFA2: 126 methods, 3,681 proteins; CAFA5: 1,600+ teams; CAFA6 evaluation-set size not published."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "方法数",
-     "en": "Methods"
+  "id": "bench-17-cafa",
+  "kind": "benchmark",
+  "nn": "17",
+  "short_slug": "cafa",
+  "names": {
+    "display": {
+      "zh": "CAFA",
+      "en": "CAFA"
     },
-    "value": "126",
-    "unit": null,
-    "version": "CAFA2"
-   },
-   {
-    "label": {
-     "zh": "评估蛋白",
-     "en": "Proteins evaluated"
+    "full": {
+      "zh": "蛋白功能注释关键评估",
+      "en": "Critical Assessment of Functional Annotation"
     },
-    "value": "3,681",
-    "unit": null,
-    "version": "CAFA2"
-   },
-   {
-    "label": {
-     "zh": "参赛队",
-     "en": "Teams"
+    "full_null_reason": null,
+    "aliases": [
+      "CAFA",
+      "CAFA1",
+      "CAFA2",
+      "CAFA3",
+      "CAFA4",
+      "CAFA5",
+      "CAFA6",
+      "Critical Assessment of Functional Annotation"
+    ],
+    "ambiguous_aliases": []
+  },
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一周期性挑战；CAFA1–6 是同一挑战的各届，不是家族成员。",
+    "en": "Single recurring challenge; CAFA1–6 are editions of one challenge, not family members."
+  },
+  "domain": "protein",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "A",
+  "type_note": {
+    "zh": "时间延迟的周期盲测挑战",
+    "en": "Time-delayed recurring blind challenge"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L4",
+    "range": [
+      "L4",
+      "L5"
+    ],
+    "qualifier": {
+      "zh": "CAFA3 附专设实验筛选，近 L5",
+      "en": "CAFA3 added dedicated screens (L5)"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "CAFA organisers (ISCB Automated Function Prediction SIG)"
+    ],
+    "org_type": "academic-lab"
+  },
+  "one_liner": {
+    "zh": "蛋白功能（GO）预测的时间延迟前瞻盲测，真值为提交后新增的实验注释",
+    "en": "Time-delayed blind test of protein function (GO) prediction against experimental annotations added after submission."
+  },
+  "first_release": {
+    "date": "2010-09",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+      "zh": "开赛：CAFA1 目标于 2010-09-15 发布（组织方论文第 9 页）。2010-07-15 开放报名另列，不作首发。",
+      "en": "challenge_open: CAFA1 targets released 2010-09-15 (organisers' paper, p. 9). Registration opened 2010-07-15, stored separately and not used as first release."
     },
-    "value": "1,600+",
-    "unit": null,
-    "version": "CAFA5"
-   },
-   {
-    "label": {
-     "zh": "提交数",
-     "en": "Submissions"
+    "event_kind": "challenge-open",
+    "timestamp_utc": null,
+    "source_url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
+    "verification": "partial",
+    "note": {
+      "zh": "日级 2010-09-15 来自组织方论文，按月保留",
+      "en": "Day 2010-09-15 from the organisers' paper; kept at month"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2010-07-15",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "开放报名（2010 年公告的二手引述）",
+        "en": "Registration opened (second-hand quote of a 2010 announcement)"
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://www.biofunctionprediction.org/cafa/",
+      "verification": "unverified",
+      "note": {
+        "zh": "报名日，不作首发",
+        "en": "Registration date; not used as first release"
+      }
     },
-    "value": "2,850",
-    "unit": null,
-    "version": "CAFA5"
-   },
-   {
-    "label": {
-     "zh": "评估集规模",
-     "en": "Evaluation-set size"
+    "paper_v1": null,
+    "journal_online": {
+      "date": "2013-01-27",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "CAFA1 结果论文 Nature Methods 在线（二手引述）",
+        "en": "CAFA1 results paper online in Nature Methods (second-hand quote)"
+      },
+      "event_kind": "journal-online",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/nmeth.2340",
+      "verification": "partial",
+      "note": null
     },
-    "value": "not published",
-    "unit": null,
-    "version": "CAFA6"
-   }
-  ]
- },
- "wetlab_refresh": "accumulating",
- "wetlab_note": {
-  "zh": "每 2–3 年一届；新真值是数据库积累的实验 GO 注释，非新实验，只能通过参加下一届获得",
-  "en": "Every 2–3 years; new truth is experimental GO annotation accumulated in databases, not new experiments, and comes only by entering the next edition."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "时间延迟的蛋白功能预测：给定序列预测 GO 术语，按提交后新增的实验注释评分",
-   "en": "Time-delayed prediction of protein function as Gene Ontology terms, scored against experimental annotations added after submission."
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": {
+      "date": "2010-09",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "开赛：CAFA1 目标于 2010-09-15 发布（组织方论文第 9 页）。2010-07-15 开放报名另列，不作首发。",
+        "en": "challenge_open: CAFA1 targets released 2010-09-15 (organisers' paper, p. 9). Registration opened 2010-07-15, stored separately and not used as first release."
+      },
+      "event_kind": "challenge-open",
+      "timestamp_utc": null,
+      "source_url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
+      "verification": "partial",
+      "note": {
+        "zh": "日级 2010-09-15 来自组织方论文，按月保留",
+        "en": "Day 2010-09-15 from the organisers' paper; kept at month"
+      }
+    },
+    "official_announcement": null
   },
-  "truth": {
-   "zh": "t0 至 t1 之间新入 UniProt/GOA 的实验证据 GO 注释，沿 GO 层级传播",
-   "en": "Experimental-evidence GO annotations added to UniProt/GOA between t0 and t1, propagated up the GO hierarchy."
+  "latest_update": {
+    "date": "2025-10-16",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "组织方邮件列表公告",
+      "en": "Organisers' mailing-list announcement"
+    },
+    "event_kind": "new-round",
+    "timestamp_utc": null,
+    "source_url": "https://groups.google.com/a/iscb.org/g/mlcsb.cosi/c/Cvc_Vn8e4Jc",
+    "verification": "unverified",
+    "note": {
+      "zh": "无官方带日期记录，显示为未核实",
+      "en": "No official dated record; shown as unverified"
+    },
+    "description": {
+      "zh": "CAFA6 在 Kaggle 开赛（奖金 5 万美元，据组织方邮件列表）；最终结果未检出",
+      "en": "CAFA6 launched on Kaggle ($50k prizes) per the organisers' mailing-list post; final results not found."
+    }
   },
-  "metric_primary": {
-   "zh": "Fmax",
-   "en": "Fmax"
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "CAFA6 终评时间仅见聚合站（约 2026-05），组织方未公告。",
+    "en": "CAFA6 final evaluation timing (about 2026-05) appears only on aggregator sites; nothing announced by the organisers."
   },
-  "metric_secondary": [
-   {
-    "zh": "Smin（IA 加权）",
-    "en": "Smin (IA-weighted)"
-   },
-   {
-    "zh": "IA 加权 F-measure（CAFA5/6 Kaggle）",
-    "en": "IA-weighted F-measure (CAFA5/6 Kaggle)"
-   }
-  ],
-  "version_traps": {
-   "zh": "CAFA1–4 为学术提交加独立评估，CAFA5/6 为 Kaggle 竞赛，指标与榜单不同，分数不可跨届比较；须区分 no-knowledge 与 limited-knowledge",
-   "en": "CAFA1–4 used academic submissions with independent assessment, CAFA5/6 are Kaggle contests with different metrics, so scores are not comparable across editions; separate no-knowledge and limited-knowledge."
+  "status": "active",
+  "status_note": {
+    "zh": "CAFA6 于 2025-10-16 在 Kaggle 开赛；截至 2026-11-16 官方结果未公布",
+    "en": "CAFA6 opened on Kaggle 2025-10-16; no official results as of 2026-11-16"
   },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "no-ranking",
-  "metric": {
-   "zh": "IA 加权 F-measure（CAFA-evaluator，Kaggle）",
-   "en": "IA-weighted F-measure (CAFA-evaluator, Kaggle)"
+  "scale": {
+    "summary": {
+      "zh": "CAFA2：126 个方法、3,681 个蛋白；CAFA5：1,600 余队；CAFA6 评估集规模未公布",
+      "en": "CAFA2: 126 methods, 3,681 proteins; CAFA5: 1,600+ teams; CAFA6 evaluation-set size not published."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "方法数",
+          "en": "Methods"
+        },
+        "value": "126",
+        "unit": null,
+        "version": "CAFA2"
+      },
+      {
+        "label": {
+          "zh": "评估蛋白",
+          "en": "Proteins evaluated"
+        },
+        "value": "3,681",
+        "unit": null,
+        "version": "CAFA2"
+      },
+      {
+        "label": {
+          "zh": "参赛队",
+          "en": "Teams"
+        },
+        "value": "1,600+",
+        "unit": null,
+        "version": "CAFA5"
+      },
+      {
+        "label": {
+          "zh": "提交数",
+          "en": "Submissions"
+        },
+        "value": "2,850",
+        "unit": null,
+        "version": "CAFA5"
+      },
+      {
+        "label": {
+          "zh": "评估集规模",
+          "en": "Evaluation-set size"
+        },
+        "value": "not published",
+        "unit": null,
+        "version": "CAFA6"
+      }
+    ]
   },
-  "eval_set": "CAFA6 (Kaggle, launched 2025-10-16)",
-  "snapshot_date": {
-   "date": "2026-02-02",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://www.kaggle.com/competitions/cafa-6-protein-function-prediction/leaderboard",
-   "verification": "verified",
-   "note": null
+  "wetlab_refresh": "accumulating",
+  "wetlab_note": {
+    "zh": "每 2–3 年一届；新真值是数据库积累的实验 GO 注释，非新实验，只能通过参加下一届获得",
+    "en": "Every 2–3 years; new truth is experimental GO annotation accumulated in databases, not new experiments, and comes only by entering the next edition."
   },
-  "board_url": "https://www.kaggle.com/competitions/cafa-6-protein-function-prediction/leaderboard",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "(individual Kaggle participant; interim)",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.36",
-    "score_unit": null,
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "时间延迟的蛋白功能预测：给定序列预测 GO 术语，按提交后新增的实验注释评分",
+      "en": "Time-delayed prediction of protein function as Gene Ontology terms, scored against experimental annotations added after submission."
+    },
+    "truth": {
+      "zh": "t0 至 t1 之间新入 UniProt/GOA 的实验证据 GO 注释，沿 GO 层级传播",
+      "en": "Experimental-evidence GO annotations added to UniProt/GOA between t0 and t1, propagated up the GO hierarchy."
+    },
+    "metric_primary": {
+      "zh": "Fmax",
+      "en": "Fmax"
+    },
+    "metric_secondary": [
+      {
+        "zh": "Smin（IA 加权）",
+        "en": "Smin (IA-weighted)"
+      },
+      {
+        "zh": "IA 加权 F-measure（CAFA5/6 Kaggle）",
+        "en": "IA-weighted F-measure (CAFA5/6 Kaggle)"
+      }
+    ],
+    "version_traps": {
+      "zh": "CAFA1–4 为学术提交加独立评估，CAFA5/6 为 Kaggle 竞赛，指标与榜单不同，分数不可跨届比较；须区分 no-knowledge 与 limited-knowledge",
+      "en": "CAFA1–4 used academic submissions with independent assessment, CAFA5/6 are Kaggle contests with different metrics, so scores are not comparable across editions; separate no-knowledge and limited-knowledge."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "no-ranking",
     "metric": {
-     "zh": "IA 加权 F-measure（CAFA-evaluator，Kaggle）",
-     "en": "IA-weighted F-measure (CAFA-evaluator, Kaggle)"
+      "zh": "IA 加权 F-measure（CAFA-evaluator，Kaggle）",
+      "en": "IA-weighted F-measure (CAFA-evaluator, Kaggle)"
     },
     "eval_set": "CAFA6 (Kaggle, launched 2025-10-16)",
-    "source_type": "board",
-    "date": {
-     "date": "2026-02-02",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://clist.by/standings/cafa-6-protein-function-prediction-healthcare-biology-tabular-custom-metric-62574283/",
-     "verification": "verified",
-     "note": null
+    "snapshot_date": {
+      "date": "2026-02-02",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://www.kaggle.com/competitions/cafa-6-protein-function-prediction/leaderboard",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://clist.by/standings/cafa-6-protein-function-prediction-healthcare-biology-tabular-custom-metric-62574283/",
-    "note": {
-     "zh": "非本站模型；剩余 57 天时经第三方聚合站抓取的临时公开榜快照，非最终；参赛者名省略",
-     "en": "Not a site model; interim public-board snapshot via a third-party aggregator with 57 days left, not final; participant name omitted."
+    "board_url": "https://www.kaggle.com/competitions/cafa-6-protein-function-prediction/leaderboard",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "(individual Kaggle participant; interim)",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.36",
+        "score_unit": null,
+        "metric": {
+          "zh": "IA 加权 F-measure（CAFA-evaluator，Kaggle）",
+          "en": "IA-weighted F-measure (CAFA-evaluator, Kaggle)"
+        },
+        "eval_set": "CAFA6 (Kaggle, launched 2025-10-16)",
+        "source_type": "board",
+        "date": {
+          "date": "2026-02-02",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://clist.by/standings/cafa-6-protein-function-prediction-healthcare-biology-tabular-custom-metric-62574283/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://clist.by/standings/cafa-6-protein-function-prediction-healthcare-biology-tabular-custom-metric-62574283/",
+        "note": {
+          "zh": "非本站模型；剩余 57 天时经第三方聚合站抓取的临时公开榜快照，非最终；参赛者名省略",
+          "en": "Not a site model; interim public-board snapshot via a third-party aggregator with 57 days left, not final; participant name omitted."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "CAFA6 最终榜单与获胜名单未检出，现有条目只是临时快照，故不给头条数字。",
+      "en": "CAFA6 final board and winners were not found; the only entry is an interim snapshot, so there is no headline number."
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    "caveat": {
+      "zh": "CAFA6 最终榜单与获胜者无法获取；本站模型均未报 CAFA（[[m:model-scireasoner|SciReasoner]] 配对未证实）；CAFA5 分数不可比",
+      "en": "CAFA6 final board and winners not retrievable; no site model reports CAFA ([[m:model-scireasoner|SciReasoner]] pairing unconfirmed); CAFA5 scores are not comparable."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-scireasoner",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/html/2607.07708",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "disputed",
+      "note": {
+        "zh": "在 DeepFRI-GO 上自报；CAFA-3 只见于图注，若保留应属改协议；仅见 2026 版论文",
+        "en": "Self-reports on DeepFRI-GO; CAFA-3 only in a figure caption, a modified protocol if kept; only in the 2026 paper."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-starfunc",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://seq2fun.dcmb.med.umich.edu/StarFunc",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "服务器页称该团队名列 CAFA5 前列；名次数值只见于预印本，其 bioRxiv 全文页本轮返回 403，未核，不录入",
+        "en": "The server page says the team ranked among the top teams in CAFA5; rank figures appear only in the preprint, whose full-text page returned 403, so none are recorded"
+      },
+      "resolution": {
+        "zh": "按开发方自报参赛处理；提交的是否为期刊版同一版本未核",
+        "en": "Treated as developer-reported participation; whether the submitted version matches the journal version is unchecked"
+      }
+    }
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "CAFA6 最终榜单与获胜名单未检出，现有条目只是临时快照，故不给头条数字。",
-   "en": "CAFA6 final board and winners were not found; the only entry is an interim snapshot, so there is no headline number."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 1,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 1
+    }
   },
-  "caveat": {
-   "zh": "CAFA6 最终榜单与获胜者无法获取；本站模型均未报 CAFA（[[m:model-scireasoner|SciReasoner]] 配对未证实）；CAFA5 分数不可比",
-   "en": "CAFA6 final board and winners not retrievable; no site model reports CAFA ([[m:model-scireasoner|SciReasoner]] pairing unconfirmed); CAFA5 scores are not comparable."
+  "how_to_use": {
+    "zh": "只能参加下一届，或自建'旧快照训练、新快照评估'的时间切分，用 CAFA-evaluator 计算 Fmax 与 Smin，与 Naive、BLAST 基线同表，分别报告 no-knowledge 与 limited-knowledge 及 IA 加权版本。无需自补湿实验，但分数只反映已文献化的功能。",
+    "en": "Enter the next edition, or build a time split (train on an old snapshot, evaluate on a newer one) and compute Fmax and Smin with CAFA-evaluator, next to Naive and BLAST baselines, reporting no-knowledge and limited-knowledge and IA-weighted versions. No own wet lab needed, but scores reflect only documented function."
   },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-scireasoner",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/html/2607.07708",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "disputed",
-   "note": {
-    "zh": "在 DeepFRI-GO 上自报；CAFA-3 只见于图注，若保留应属改协议；仅见 2026 版论文",
-    "en": "Self-reports on DeepFRI-GO; CAFA-3 only in a figure caption, a modified protocol if kept; only in the 2026 paper."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-starfunc",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://seq2fun.dcmb.med.umich.edu/StarFunc",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "服务器页称该团队名列 CAFA5 前列；名次数值只见于预印本，其 bioRxiv 全文页本轮返回 403，未核，不录入",
-    "en": "The server page says the team ranked among the top teams in CAFA5; rank figures appear only in the preprint, whose full-text page returned 403, so none are recorded"
-   },
-   "resolution": {
-    "zh": "按开发方自报参赛处理；提交的是否为期刊版同一版本未核",
-    "en": "Treated as developer-reported participation; whether the submitted version matches the journal version is unchecked"
-   }
+  "pairs_with": [
+    "bench-01-casp",
+    "bench-13-cagi",
+    "bench-02-proteingym"
+  ],
+  "caveats": [
+    {
+      "zh": "未注释的术语被当作负例（开放世界问题）；CAFA5/6 改为 Kaggle 竞赛，分数不能跨届比较；允许文本挖掘类参赛",
+      "en": "Unannotated terms count as negatives (open-world problem); CAFA5/6 moved to Kaggle, so scores are not comparable across editions; text-mining entries are allowed."
+    },
+    {
+      "zh": "Fmax 偏向浅层高频术语，排名随指标变化大",
+      "en": "Fmax favours shallow, frequent terms, and rankings shift substantially with the metric."
+    },
+    {
+      "zh": "CAFA5 头部队伍用文本挖掘把新论文当特征，时间上合法，但改变了任务含义",
+      "en": "Top CAFA5 teams used text mining of new papers as features, which is legal in time but changes what the task measures."
+    },
+    {
+      "zh": "CAFA2 到 CAFA3 头部改进小于前一届，CCO 无进步，瓶颈在标注而非模型",
+      "en": "Top-method gains from CAFA2 to CAFA3 were smaller than the previous step and CCO did not improve; the bottleneck is annotation, not models."
+    },
+    {
+      "zh": "CAFA3 有前瞻实验验证，但实验命中率与 Fmax 的对应关系未量化",
+      "en": "CAFA3 included prospective experiments, but the mapping from experimental hit rate to Fmax is not quantified."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.kaggle.com/competitions/cafa-6-protein-function-prediction",
+      "title": {
+        "zh": "CAFA6 Kaggle 赛页",
+        "en": "CAFA6 on Kaggle"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://groups.google.com/a/iscb.org/g/mlcsb.cosi/c/Cvc_Vn8e4Jc",
+      "title": {
+        "zh": "CAFA6 组织方邮件列表公告",
+        "en": "CAFA6 organisers' mailing-list announcement"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://www.biofunctionprediction.org/cafa/",
+      "title": {
+        "zh": "CAFA 官网",
+        "en": "CAFA official site"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/nmeth.2340",
+      "title": {
+        "zh": "CAFA1 结果论文（Nature Methods 2013）",
+        "en": "CAFA1 results paper (Nature Methods 2013)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27604469/",
+      "title": {
+        "zh": "CAFA2 论文（PubMed）",
+        "en": "CAFA2 paper (PubMed)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s13059-019-1835-8",
+      "title": {
+        "zh": "CAFA3 论文（Genome Biology 2019）",
+        "en": "CAFA3 paper (Genome Biology 2019)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
+      "title": {
+        "zh": "组织方论文存档（含 CAFA1 日期）",
+        "en": "Archived organisers' paper (CAFA1 dates)"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.04529",
+      "title": {
+        "zh": "ProtBoost（CAFA5 参赛队论文）",
+        "en": "ProtBoost (CAFA5 team paper)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://clist.by/standings/cafa-6-protein-function-prediction-healthcare-biology-tabular-custom-metric-62574283/",
+      "title": {
+        "zh": "CAFA6 临时榜聚合页（二手）",
+        "en": "CAFA6 interim standings aggregator (second-hand)"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": "2010-09 (challenge began 2010-09-15; registration 2010-07-15)",
+      "now": "2010-09",
+      "reason": {
+        "zh": "组织方存档论文（第 9 页）支持目标发布日 2010-09-15；7 月是报名，不是开赛。",
+        "en": "The organisers' archived paper (p. 9) supports target release 2010-09-15; July 2010 is registration, not the challenge opening."
+      },
+      "source_url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release_basis",
+      "was": "CAFA1 organized fall 2010 to spring 2012 per secondary summaries; month not found",
+      "now": "challenge_open: CAFA1 targets released 2010-09-15 (organisers' paper, p. 9). Registration opened 2010-07-15, stored separately and not used as first release.",
+      "reason": {
+        "zh": "basis 写明实际采用的里程碑。",
+        "en": "Basis now names the milestone actually used."
+      },
+      "source_url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2010-fall",
+      "now": "2010-09 (challenge began 2010-09-15; registration 2010-07-15)",
+      "reason": {
+        "zh": "旧值'2010 秋'不是规范日期；按组织方资料细化到月份。",
+        "en": "'2010-fall' is not a valid date; refined to the month from organiser material."
+      },
+      "source_url": "https://www.biofunctionprediction.org/cafa/",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.challenge_open",
+    "release_milestones.first_public_evidence",
+    "release_milestones.journal_online",
+    "latest_update",
+    "ranking.entries[0]",
+    "models_reported[0]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/cafa/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 1,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 1
-  }
- },
- "how_to_use": {
-  "zh": "只能参加下一届，或自建'旧快照训练、新快照评估'的时间切分，用 CAFA-evaluator 计算 Fmax 与 Smin，与 Naive、BLAST 基线同表，分别报告 no-knowledge 与 limited-knowledge 及 IA 加权版本。无需自补湿实验，但分数只反映已文献化的功能。",
-  "en": "Enter the next edition, or build a time split (train on an old snapshot, evaluate on a newer one) and compute Fmax and Smin with CAFA-evaluator, next to Naive and BLAST baselines, reporting no-knowledge and limited-knowledge and IA-weighted versions. No own wet lab needed, but scores reflect only documented function."
- },
- "pairs_with": [
-  "bench-01-casp",
-  "bench-13-cagi",
-  "bench-02-proteingym"
- ],
- "caveats": [
-  {
-   "zh": "未注释的术语被当作负例（开放世界问题）；CAFA5/6 改为 Kaggle 竞赛，分数不能跨届比较；允许文本挖掘类参赛",
-   "en": "Unannotated terms count as negatives (open-world problem); CAFA5/6 moved to Kaggle, so scores are not comparable across editions; text-mining entries are allowed."
-  },
-  {
-   "zh": "Fmax 偏向浅层高频术语，排名随指标变化大",
-   "en": "Fmax favours shallow, frequent terms, and rankings shift substantially with the metric."
-  },
-  {
-   "zh": "CAFA5 头部队伍用文本挖掘把新论文当特征，时间上合法，但改变了任务含义",
-   "en": "Top CAFA5 teams used text mining of new papers as features, which is legal in time but changes what the task measures."
-  },
-  {
-   "zh": "CAFA2 到 CAFA3 头部改进小于前一届，CCO 无进步，瓶颈在标注而非模型",
-   "en": "Top-method gains from CAFA2 to CAFA3 were smaller than the previous step and CCO did not improve; the bottleneck is annotation, not models."
-  },
-  {
-   "zh": "CAFA3 有前瞻实验验证，但实验命中率与 Fmax 的对应关系未量化",
-   "en": "CAFA3 included prospective experiments, but the mapping from experimental hit rate to Fmax is not quantified."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.kaggle.com/competitions/cafa-6-protein-function-prediction",
-   "title": {
-    "zh": "CAFA6 Kaggle 赛页",
-    "en": "CAFA6 on Kaggle"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://groups.google.com/a/iscb.org/g/mlcsb.cosi/c/Cvc_Vn8e4Jc",
-   "title": {
-    "zh": "CAFA6 组织方邮件列表公告",
-    "en": "CAFA6 organisers' mailing-list announcement"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://www.biofunctionprediction.org/cafa/",
-   "title": {
-    "zh": "CAFA 官网",
-    "en": "CAFA official site"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/nmeth.2340",
-   "title": {
-    "zh": "CAFA1 结果论文（Nature Methods 2013）",
-    "en": "CAFA1 results paper (Nature Methods 2013)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27604469/",
-   "title": {
-    "zh": "CAFA2 论文（PubMed）",
-    "en": "CAFA2 paper (PubMed)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://link.springer.com/article/10.1186/s13059-019-1835-8",
-   "title": {
-    "zh": "CAFA3 论文（Genome Biology 2019）",
-    "en": "CAFA3 paper (Genome Biology 2019)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
-   "title": {
-    "zh": "组织方论文存档（含 CAFA1 日期）",
-    "en": "Archived organisers' paper (CAFA1 dates)"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2412.04529",
-   "title": {
-    "zh": "ProtBoost（CAFA5 参赛队论文）",
-    "en": "ProtBoost (CAFA5 team paper)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://clist.by/standings/cafa-6-protein-function-prediction-healthcare-biology-tabular-custom-metric-62574283/",
-   "title": {
-    "zh": "CAFA6 临时榜聚合页（二手）",
-    "en": "CAFA6 interim standings aggregator (second-hand)"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": "2010-09 (challenge began 2010-09-15; registration 2010-07-15)",
-   "now": "2010-09",
-   "reason": {
-    "zh": "组织方存档论文（第 9 页）支持目标发布日 2010-09-15；7 月是报名，不是开赛。",
-    "en": "The organisers' archived paper (p. 9) supports target release 2010-09-15; July 2010 is registration, not the challenge opening."
-   },
-   "source_url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release_basis",
-   "was": "CAFA1 organized fall 2010 to spring 2012 per secondary summaries; month not found",
-   "now": "challenge_open: CAFA1 targets released 2010-09-15 (organisers' paper, p. 9). Registration opened 2010-07-15, stored separately and not used as first release.",
-   "reason": {
-    "zh": "basis 写明实际采用的里程碑。",
-    "en": "Basis now names the milestone actually used."
-   },
-   "source_url": "https://access.archive-ouverte.unige.ch/access/metadata/05c000b5-6e95-49fa-8c64-22e83ebd7758/download",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2010-fall",
-   "now": "2010-09 (challenge began 2010-09-15; registration 2010-07-15)",
-   "reason": {
-    "zh": "旧值'2010 秋'不是规范日期；按组织方资料细化到月份。",
-    "en": "'2010-fall' is not a valid date; refined to the month from organiser material."
-   },
-   "source_url": "https://www.biofunctionprediction.org/cafa/",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.challenge_open",
-  "release_milestones.first_public_evidence",
-  "release_milestones.journal_online",
-  "latest_update",
-  "ranking.entries[0]",
-  "models_reported[0]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-17-cafa/",
-  "en": "/bio/benchmark/benchmarks/cafa/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

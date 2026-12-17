@@ -1,474 +1,467 @@
 {
- "id": "model-alphaflow",
- "kind": "model",
- "short_slug": "alphaflow",
- "names": {
-  "display": {
-   "zh": "AlphaFlow",
-   "en": "AlphaFlow"
+  "id": "model-alphaflow",
+  "kind": "model",
+  "short_slug": "alphaflow",
+  "names": {
+    "display": {
+      "zh": "AlphaFlow",
+      "en": "AlphaFlow"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文与仓库只用 AlphaFlow、ESMFlow 这两个名称，未给展开",
+      "en": "The paper and repository use only the names AlphaFlow and ESMFlow and give no expansion"
+    },
+    "aliases": [
+      "AlphaFlow",
+      "ESMFlow",
+      "AlphaFlow-PDB",
+      "AlphaFlow-MD",
+      "AlphaFlow-MD+Templates",
+      "ESMFlow-PDB",
+      "ESMFlow-MD"
+    ],
+    "ambiguous_aliases": [
+      "AlphaFlow-Lit"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文与仓库只用 AlphaFlow、ESMFlow 这两个名称，未给展开",
-   "en": "The paper and repository use only the names AlphaFlow and ESMFlow and give no expansion"
-  },
-  "aliases": [
-   "AlphaFlow",
-   "ESMFlow",
-   "AlphaFlow-PDB",
-   "AlphaFlow-MD",
-   "AlphaFlow-MD+Templates",
-   "ESMFlow-PDB",
-   "ESMFlow-MD"
-  ],
-  "ambiguous_aliases": [
-   "AlphaFlow-Lit"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "AlphaFlow",
-    "id_or_null": "model-alphaflow",
-    "first_release": {
-     "date": "2024-02-07",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "同一篇论文的 arXiv v1",
-      "en": "arXiv v1 of the same paper"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": "2024-02-07T13:44:47Z",
-     "source_url": "https://arxiv.org/abs/2402.04845",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "AlphaFlow",
+        "id_or_null": "model-alphaflow",
+        "first_release": {
+          "date": "2024-02-07",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "同一篇论文的 arXiv v1",
+            "en": "arXiv v1 of the same paper"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": "2024-02-07T13:44:47Z",
+          "source_url": "https://arxiv.org/abs/2402.04845",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "ESMFlow",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2024-02-07",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "同一篇论文的 arXiv v1",
+            "en": "arXiv v1 of the same paper"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": "2024-02-07T13:44:47Z",
+          "source_url": "https://arxiv.org/abs/2402.04845",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "同一篇论文的两个骨干变体：AlphaFlow 基于 AlphaFold，ESMFlow 基于 ESMFold；合写一条",
+      "en": "Two backbone variants from one paper: AlphaFlow on AlphaFold and ESMFlow on ESMFold; covered in one record"
     }
-   },
-   {
-    "name": "ESMFlow",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2024-02-07",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "同一篇论文的 arXiv v1",
-      "en": "arXiv v1 of the same paper"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": "2024-02-07T13:44:47Z",
-     "source_url": "https://arxiv.org/abs/2402.04845",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "structure",
+  "domains_secondary": [
+    "protein"
+  ],
+  "one_liner": {
+    "zh": "用流匹配微调 AlphaFold 与 ESMFold，由序列采样蛋白构象系综",
+    "en": "Flow-matching fine-tunes of AlphaFold and ESMFold that sample protein conformational ensembles from sequence"
+  },
+  "org": {
+    "names": [
+      "Massachusetts Institute of Technology (Computer Science and Artificial Intelligence Laboratory; Department of Mathematics)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
+  ],
+  "model_class": {
+    "zh": "蛋白构象系综生成模型",
+    "en": "Protein ensemble generative model"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT (Hugging Face model card metadata; the repository README licence section also says MIT)",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码与权重均标 MIT，权重无需申请；源码头部另有第三方许可",
+      "en": "Code and weights are both marked MIT and need no application; some source files carry third-party licences"
     }
-   }
+  },
+  "first_release": {
+    "date": "2024-02-07",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1",
+      "en": "arXiv preprint v1"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": "2024-02-07T13:44:47Z",
+    "source_url": "https://arxiv.org/abs/2402.04845",
+    "verification": "verified",
+    "note": {
+      "zh": "v2 于 2024-09-02 修订",
+      "en": "v2 revised on 2024-09-02"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-02-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 公开历史中的最早提交（README 已列权重下载表）",
+        "en": "Earliest commit in the public GitHub history (the README already lists the weights table)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2024-02-06T13:26:50Z",
+      "source_url": "https://github.com/bjing2016/alphaflow/commits/master",
+      "verification": "partial",
+      "note": {
+        "zh": "仓库何时转为公开未核，不作首发依据",
+        "en": "When the repository became public is unchecked; not used as first release"
+      }
+    },
+    "paper_v1": {
+      "date": "2024-02-07",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1",
+        "en": "arXiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": "2024-02-07T13:44:47Z",
+      "source_url": "https://arxiv.org/abs/2402.04845",
+      "verification": "verified",
+      "note": {
+        "zh": "v2 于 2024-09-02 修订",
+        "en": "v2 revised on 2024-09-02"
+      }
+    },
+    "journal_online": {
+      "date": "2024-07-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "ICML 2024 会议论文集（PMLR）",
+        "en": "ICML 2024 proceedings (PMLR)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://proceedings.mlr.press/v235/jing24a.html",
+      "verification": "verified",
+      "note": {
+        "zh": "取自 PMLR 页面的发表日期元数据",
+        "en": "Publication-date metadata of the PMLR page"
+      }
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2025-10-21",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "合并 PR #57（修改模型加载以兼容新版 PyTorch）",
+      "en": "Merged PR #57 (model loading changed for newer PyTorch)"
+    },
+    "event_kind": "patch",
+    "timestamp_utc": "2025-10-21T02:05:17Z",
+    "source_url": "https://github.com/bjing2016/alphaflow/commits/master",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "最后一次权重是 2024-06 的 12 层版；其后只有代码兼容修复，2026-03 仅改 README 下载链接",
+      "en": "The last weights were the 12-layer versions of June 2024; later changes are compatibility fixes, and 2026-03 only changed README download links"
+    }
+  },
+  "status": "maintained",
+  "status_note": {
+    "zh": "最近的代码改动是 2025-10 的兼容修复",
+    "en": "The latest code change is a compatibility fix in 2025-10"
+  },
+  "what_it_does": {
+    "zh": "把 AlphaFold（AlphaFlow）或 ESMFold（ESMFlow）的结构模块在流匹配目标下微调，成为以序列（AlphaFlow 另需 MSA）为条件的生成模型，采样一组构象，而非单一结构。公开 PDB 版、MD 版和以模板为条件的 MD 版，以及蒸馏的快速版。",
+    "en": "Fine-tunes the structure module of AlphaFold (AlphaFlow) or ESMFold (ESMFlow) under a flow-matching objective, so a sequence (plus an MSA for AlphaFlow) yields a sampled set of conformations rather than one structure. Released as PDB-trained, MD-trained and template-conditioned MD versions, each with a faster distilled variant."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PDB 2023-01 快照与 OpenProteinSet 的 MSA；MD 版用 ATLAS 分子动力学数据集；初始化自 AlphaFold2 与 ESMFold 预训练参数",
+        "en": "PDB January 2023 snapshot with OpenProteinSet MSAs; the MD versions use the ATLAS molecular-dynamics dataset; initialised from pretrained AlphaFold2 and ESMFold parameters"
+      },
+      "source_url": "https://arxiv.org/pdf/2402.04845"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文只列公开数据来源",
+        "en": "The paper lists only public data sources"
+      },
+      "source_url": "https://arxiv.org/pdf/2402.04845"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/pdf/2402.04845"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "论文为纯计算评估，无新实验",
+        "en": "The paper is computational evaluation only, with no new experiments"
+      },
+      "source_url": "https://arxiv.org/pdf/2402.04845"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-53-unicorne",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "Recall@0.9 27.9 +/- 26.1 %; FRR 2.4 % (20 of 829); TM-bar 0.797 +/- 0.108; EMD 0.355 +/- 0.178; N = 829 [alphaflow]; Recall@0.9 23.3 +/- 27.1 %; FRR 3.4 % (28 of 829); TM-bar 0.775 +/- 0.121; EMD 0.382 +/- 0.192; N = 829 [esmflow] — UNICORNE-BENCH-1, 829 evaluated ensembles (839 kept by the filters minus 10 fold-quality exclusions), 1,000 samples per ensemble; organizer-run; run through the tool's own dataset script with the af_pdb_distilled weights (results folder alphaflow_pdb)",
+      "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/alphaflow_pdb/results.csv;https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmflow_pdb/results.csv",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。结果文件夹名为 alphaflow_pdb，官方配置用 af_pdb_distilled（PDB 蒸馏权重）。",
+        "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The results folder is alphaflow_pdb and the organizers' config uses af_pdb_distilled (PDB-distilled weights)."
+      }
+    }
   ],
-  "boundary": {
-   "zh": "同一篇论文的两个骨干变体：AlphaFlow 基于 AlphaFold，ESMFlow 基于 ESMFold；合写一条",
-   "en": "Two backbone variants from one paper: AlphaFlow on AlphaFold and ESMFlow on ESMFold; covered in one record"
-  }
- },
- "family_null_reason": null,
- "domain": "structure",
- "domains_secondary": [
-  "protein"
- ],
- "one_liner": {
-  "zh": "用流匹配微调 AlphaFold 与 ESMFold，由序列采样蛋白构象系综",
-  "en": "Flow-matching fine-tunes of AlphaFold and ESMFold that sample protein conformational ensembles from sequence"
- },
- "org": {
-  "names": [
-   "Massachusetts Institute of Technology (Computer Science and Artificial Intelligence Laboratory; Department of Mathematics)"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "ICML 论文：PDB 构象系综",
+        "en": "ICML paper: PDB ensembles"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "100 个 PDB 测试靶点，精度-多样性曲线对比 MSA 子采样的 AlphaFold（图 3、表 3）",
+        "en": "100 PDB test targets; precision-diversity curves versus MSA-subsampled AlphaFold (Figure 3, Table 3)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "ICML 论文：ATLAS 分子动力学",
+        "en": "ICML paper: ATLAS molecular dynamics"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "82 个 ATLAS 测试蛋白；靶内 RMSF 皮尔逊相关系数中位数 0.85（正文）",
+        "en": "82 ATLAS test proteins; median within-target RMSF Pearson correlation 0.85 (main text)"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "蛋白构象系综生成模型",
-  "en": "Protein ensemble generative model"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT (Hugging Face model card metadata; the repository README licence section also says MIT)",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码与权重均标 MIT，权重无需申请；源码头部另有第三方许可",
-   "en": "Code and weights are both marked MIT and need no application; some source files carry third-party licences"
-  }
- },
- "first_release": {
-  "date": "2024-02-07",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1",
-   "en": "arXiv preprint v1"
+  "claimed_advantage": {
+    "zh": "开发方称：PDB 集上精度与多样性的组合优于 MSA 子采样的 AlphaFold；ATLAS 上靶内 RMSF 相关性中位数 0.85。",
+    "en": "Developers report: a better precision-diversity combination than MSA-subsampled AlphaFold on PDB ensembles, and a median within-target RMSF correlation of 0.85 on ATLAS."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": "2024-02-07T13:44:47Z",
-  "source_url": "https://arxiv.org/abs/2402.04845",
-  "verification": "verified",
-  "note": {
-   "zh": "v2 于 2024-09-02 修订",
-   "en": "v2 revised on 2024-09-02"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-02-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 公开历史中的最早提交（README 已列权重下载表）",
-    "en": "Earliest commit in the public GitHub history (the README already lists the weights table)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2024-02-06T13:26:50Z",
-   "source_url": "https://github.com/bjing2016/alphaflow/commits/master",
-   "verification": "partial",
-   "note": {
-    "zh": "仓库何时转为公开未核，不作首发依据",
-    "en": "When the repository became public is unchecked; not used as first release"
-   }
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "UNICORNE-BENCH 榜单收有 alphaflow_pdb、esmflow_pdb 两个条目，逐蛋白得分公开，由基准方运行。",
+    "en": "The UNICORNE-BENCH board lists alphaflow_pdb and esmflow_pdb with per-protein scores, run by the benchmark team."
   },
-  "paper_v1": {
-   "date": "2024-02-07",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1",
-    "en": "arXiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": "2024-02-07T13:44:47Z",
-   "source_url": "https://arxiv.org/abs/2402.04845",
-   "verification": "verified",
-   "note": {
-    "zh": "v2 于 2024-09-02 修订",
-    "en": "v2 revised on 2024-09-02"
-   }
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "麻省理工学院计算机科学与人工智能实验室（CSAIL）的学术团队，一位作者同属 MIT 数学系；代码在作者个人 GitHub 账号下维护。",
+      "en": "An academic team at MIT's Computer Science and Artificial Intelligence Laboratory (CSAIL), with one author also in MIT's Department of Mathematics; the code lives under an author's personal GitHub account."
+    },
+    "funding": {
+      "zh": "论文致谢：NIH 的 NIGMS 资助、美国能源部研究生奖学金、NSF Expeditions、MLPDS 联盟、MIT Jameel 诊所、DTRA 与 DARPA 项目，并使用 NERSC 算力。",
+      "en": "The paper acknowledges NIH NIGMS, a US Department of Energy graduate fellowship, NSF Expeditions, the MLPDS consortium, the MIT Jameel Clinic, DTRA and DARPA programs, and NERSC computing."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "无商业产品；公开代码、全部权重与论文所用采样系综（Hugging Face）；2024-06 追加 12 层 MD+模板版。",
+      "en": "No commercial product; code, all weights and the paper's sampled ensembles are public on Hugging Face; 12-layer MD+Templates versions were added in 2024-06."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-bioemu-2"
+    ]
   },
-  "journal_online": {
-   "date": "2024-07-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "ICML 2024 会议论文集（PMLR）",
-    "en": "ICML 2024 proceedings (PMLR)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://proceedings.mlr.press/v235/jing24a.html",
-   "verification": "verified",
-   "note": {
-    "zh": "取自 PMLR 页面的发表日期元数据",
-    "en": "Publication-date metadata of the PMLR page"
-   }
+  "reading_notes": [
+    {
+      "zh": "榜单里的 AlphaFlow、ESMFlow 是 PDB 训练版（条目名 alphaflow_pdb、esmflow_pdb），不是 MD 版。",
+      "en": "On the board, AlphaFlow and ESMFlow are the PDB-trained versions (alphaflow_pdb, esmflow_pdb), not the MD versions."
+    },
+    {
+      "zh": "UNICORNE 数值是对官方结果文件按官方汇总口径计算的逐系综均值（N=829），README 与榜站页面未直接印出。",
+      "en": "The UNICORNE numbers are per-ensemble means computed from the official results files with the official summary method (N = 829); the README and the leaderboard page do not print them."
+    },
+    {
+      "zh": "ESMFlow 建在 ESMFold 上，与同名前缀的 ESMFold2 等模型无关。",
+      "en": "ESMFlow is built on ESMFold and is unrelated to models with similar prefixes such as ESMFold2."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发取 arXiv v1；GitHub 初始提交早一天，但仓库何时公开未核。",
+      "en": "First release uses arXiv v1; the first GitHub commit is a day earlier, but when the repository went public is unchecked."
+    },
+    {
+      "zh": "权重微调自 AlphaFold2 与 ESMFold 参数；上游条款与仓库 MIT 声明的关系未写明。",
+      "en": "Weights are fine-tuned from AlphaFold2 and ESMFold parameters; how upstream terms relate to the MIT declaration is not stated."
+    },
+    {
+      "zh": "权重托管先后在 S3、Google Cloud Storage，2026-03 起改为 Hugging Face，旧链接可能失效。",
+      "en": "Weights were hosted on S3, then Google Cloud Storage, and since 2026-03 on Hugging Face; old links may be dead."
+    },
+    {
+      "zh": "UNICORNE 数值按官方汇总口径计算，不是 README 或榜站页面逐字印出的数。",
+      "en": "The UNICORNE values are computed with the official summary method and are not printed verbatim in the README or on the leaderboard page."
+    },
+    {
+      "zh": "AlphaFlow-Lit 是后续的另一项工作，不并入本条。",
+      "en": "AlphaFlow-Lit is a separate later work and is not folded into this record."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2402.04845",
+      "title": {
+        "zh": "论文：AlphaFold Meets Flow Matching for Generating Protein Ensembles（arXiv）",
+        "en": "Paper: AlphaFold Meets Flow Matching for Generating Protein Ensembles (arXiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.04845",
+      "title": {
+        "zh": "论文全文（v2）",
+        "en": "Paper full text (v2)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://proceedings.mlr.press/v235/jing24a.html",
+      "title": {
+        "zh": "ICML 2024 会议论文集页面",
+        "en": "ICML 2024 proceedings page"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/bjing2016/alphaflow",
+      "title": {
+        "zh": "官方仓库（README 含权重表与许可）",
+        "en": "Official repository (README with weights table and licence)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/bjing-mit/alphaflow",
+      "title": {
+        "zh": "权重与采样系综（Hugging Face）",
+        "en": "Weights and sampled ensembles (Hugging Face)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://unicornedb.org/leaderboard",
+      "title": {
+        "zh": "UNICORNE 榜单页",
+        "en": "UNICORNE leaderboard page"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://zenodo.org/records/24026394",
+      "title": {
+        "zh": "UNICORNE-BENCH-1 数据记录（Zenodo）",
+        "en": "UNICORNE-BENCH-1 data record (Zenodo)"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/alphaflow_pdb/results.csv",
+      "title": {
+        "zh": "UNICORNE-BENCH-1 中 AlphaFlow（alphaflow_pdb）的逐系综结果",
+        "en": "Per-ensemble results for AlphaFlow (alphaflow_pdb) in UNICORNE-BENCH-1"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmflow_pdb/results.csv",
+      "title": {
+        "zh": "UNICORNE-BENCH-1 中 ESMFlow（esmflow_pdb）的逐系综结果",
+        "en": "Per-ensemble results for ESMFlow (esmflow_pdb) in UNICORNE-BENCH-1"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "benchmarks_reported.0.note.zh",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "UNICORNE 成绩的说明改为官方汇总口径计算值，删去旧的 854 行未加权均值说法，来源改为官方仓库结果文件。",
+        "en": "The UNICORNE result is now described as computed with the official summary method, the old 854-row unweighted-mean wording is removed, and the source points to the official results files."
+      },
+      "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/pipeline/03_compute_results/summarize_tools.py",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "benchmarks_reported[0] (computed from the official results file with the official summary method; not printed in the README or on the leaderboard page)",
+    "open_status.weights_license (upstream AlphaFold2 / ESMFold parameter terms)",
+    "release_milestones.first_public_evidence (date the repository became public)",
+    "parameter count",
+    "third-party hosting"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/alphaflow/"
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-10-21",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "合并 PR #57（修改模型加载以兼容新版 PyTorch）",
-   "en": "Merged PR #57 (model loading changed for newer PyTorch)"
+  "names_full_null_reason": {
+    "zh": "论文与仓库只用 AlphaFlow、ESMFlow 这两个名称，未给展开",
+    "en": "The paper and repository use only the names AlphaFlow and ESMFlow and give no expansion"
   },
-  "event_kind": "patch",
-  "timestamp_utc": "2025-10-21T02:05:17Z",
-  "source_url": "https://github.com/bjing2016/alphaflow/commits/master",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "最后一次权重是 2024-06 的 12 层版；其后只有代码兼容修复，2026-03 仅改 README 下载链接",
-   "en": "The last weights were the 12-layer versions of June 2024; later changes are compatibility fixes, and 2026-03 only changed README download links"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "最近的代码改动是 2025-10 的兼容修复",
-  "en": "The latest code change is a compatibility fix in 2025-10"
- },
- "what_it_does": {
-  "zh": "把 AlphaFold（AlphaFlow）或 ESMFold（ESMFlow）的结构模块在流匹配目标下微调，成为以序列（AlphaFlow 另需 MSA）为条件的生成模型，采样一组构象，而非单一结构。公开 PDB 版、MD 版和以模板为条件的 MD 版，以及蒸馏的快速版。",
-  "en": "Fine-tunes the structure module of AlphaFold (AlphaFlow) or ESMFold (ESMFlow) under a flow-matching objective, so a sequence (plus an MSA for AlphaFlow) yields a sampled set of conformations rather than one structure. Released as PDB-trained, MD-trained and template-conditioned MD versions, each with a faster distilled variant."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PDB 2023-01 快照与 OpenProteinSet 的 MSA；MD 版用 ATLAS 分子动力学数据集；初始化自 AlphaFold2 与 ESMFold 预训练参数",
-    "en": "PDB January 2023 snapshot with OpenProteinSet MSAs; the MD versions use the ATLAS molecular-dynamics dataset; initialised from pretrained AlphaFold2 and ESMFold parameters"
-   },
-   "source_url": "https://arxiv.org/pdf/2402.04845"
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文只列公开数据来源",
-    "en": "The paper lists only public data sources"
-   },
-   "source_url": "https://arxiv.org/pdf/2402.04845"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/pdf/2402.04845"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "论文为纯计算评估，无新实验",
-    "en": "The paper is computational evaluation only, with no new experiments"
-   },
-   "source_url": "https://arxiv.org/pdf/2402.04845"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-53-unicorne",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "Recall@0.9 27.9 +/- 26.1 %; FRR 2.4 % (20 of 829); TM-bar 0.797 +/- 0.108; EMD 0.355 +/- 0.178; N = 829 [alphaflow]; Recall@0.9 23.3 +/- 27.1 %; FRR 3.4 % (28 of 829); TM-bar 0.775 +/- 0.121; EMD 0.382 +/- 0.192; N = 829 [esmflow] — UNICORNE-BENCH-1, 829 evaluated ensembles (839 kept by the filters minus 10 fold-quality exclusions), 1,000 samples per ensemble; organizer-run; run through the tool's own dataset script with the af_pdb_distilled weights (results folder alphaflow_pdb)",
-   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/alphaflow_pdb/results.csv;https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmflow_pdb/results.csv",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。结果文件夹名为 alphaflow_pdb，官方配置用 af_pdb_distilled（PDB 蒸馏权重）。",
-    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The results folder is alphaflow_pdb and the organizers' config uses af_pdb_distilled (PDB-distilled weights)."
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "ICML 论文：PDB 构象系综",
-    "en": "ICML paper: PDB ensembles"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "100 个 PDB 测试靶点，精度-多样性曲线对比 MSA 子采样的 AlphaFold（图 3、表 3）",
-    "en": "100 PDB test targets; precision-diversity curves versus MSA-subsampled AlphaFold (Figure 3, Table 3)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "ICML 论文：ATLAS 分子动力学",
-    "en": "ICML paper: ATLAS molecular dynamics"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "82 个 ATLAS 测试蛋白；靶内 RMSF 皮尔逊相关系数中位数 0.85（正文）",
-    "en": "82 ATLAS test proteins; median within-target RMSF Pearson correlation 0.85 (main text)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：PDB 集上精度与多样性的组合优于 MSA 子采样的 AlphaFold；ATLAS 上靶内 RMSF 相关性中位数 0.85。",
-  "en": "Developers report: a better precision-diversity combination than MSA-subsampled AlphaFold on PDB ensembles, and a median within-target RMSF correlation of 0.85 on ATLAS."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "UNICORNE-BENCH 榜单收有 alphaflow_pdb、esmflow_pdb 两个条目，逐蛋白得分公开，由基准方运行。",
-  "en": "The UNICORNE-BENCH board lists alphaflow_pdb and esmflow_pdb with per-protein scores, run by the benchmark team."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "麻省理工学院计算机科学与人工智能实验室（CSAIL）的学术团队，一位作者同属 MIT 数学系；代码在作者个人 GitHub 账号下维护。",
-   "en": "An academic team at MIT's Computer Science and Artificial Intelligence Laboratory (CSAIL), with one author also in MIT's Department of Mathematics; the code lives under an author's personal GitHub account."
-  },
-  "funding": {
-   "zh": "论文致谢：NIH 的 NIGMS 资助、美国能源部研究生奖学金、NSF Expeditions、MLPDS 联盟、MIT Jameel 诊所、DTRA 与 DARPA 项目，并使用 NERSC 算力。",
-   "en": "The paper acknowledges NIH NIGMS, a US Department of Energy graduate fellowship, NSF Expeditions, the MLPDS consortium, the MIT Jameel Clinic, DTRA and DARPA programs, and NERSC computing."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "无商业产品；公开代码、全部权重与论文所用采样系综（Hugging Face）；2024-06 追加 12 层 MD+模板版。",
-   "en": "No commercial product; code, all weights and the paper's sampled ensembles are public on Hugging Face; 12-layer MD+Templates versions were added in 2024-06."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-bioemu-2"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "榜单里的 AlphaFlow、ESMFlow 是 PDB 训练版（条目名 alphaflow_pdb、esmflow_pdb），不是 MD 版。",
-   "en": "On the board, AlphaFlow and ESMFlow are the PDB-trained versions (alphaflow_pdb, esmflow_pdb), not the MD versions."
-  },
-  {
-   "zh": "UNICORNE 数值是对官方结果文件按官方汇总口径计算的逐系综均值（N=829），README 与榜站页面未直接印出。",
-   "en": "The UNICORNE numbers are per-ensemble means computed from the official results files with the official summary method (N = 829); the README and the leaderboard page do not print them."
-  },
-  {
-   "zh": "ESMFlow 建在 ESMFold 上，与同名前缀的 ESMFold2 等模型无关。",
-   "en": "ESMFlow is built on ESMFold and is unrelated to models with similar prefixes such as ESMFold2."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发取 arXiv v1；GitHub 初始提交早一天，但仓库何时公开未核。",
-   "en": "First release uses arXiv v1; the first GitHub commit is a day earlier, but when the repository went public is unchecked."
-  },
-  {
-   "zh": "权重微调自 AlphaFold2 与 ESMFold 参数；上游条款与仓库 MIT 声明的关系未写明。",
-   "en": "Weights are fine-tuned from AlphaFold2 and ESMFold parameters; how upstream terms relate to the MIT declaration is not stated."
-  },
-  {
-   "zh": "权重托管先后在 S3、Google Cloud Storage，2026-03 起改为 Hugging Face，旧链接可能失效。",
-   "en": "Weights were hosted on S3, then Google Cloud Storage, and since 2026-03 on Hugging Face; old links may be dead."
-  },
-  {
-   "zh": "UNICORNE 数值按官方汇总口径计算，不是 README 或榜站页面逐字印出的数。",
-   "en": "The UNICORNE values are computed with the official summary method and are not printed verbatim in the README or on the leaderboard page."
-  },
-  {
-   "zh": "AlphaFlow-Lit 是后续的另一项工作，不并入本条。",
-   "en": "AlphaFlow-Lit is a separate later work and is not folded into this record."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2402.04845",
-   "title": {
-    "zh": "论文：AlphaFold Meets Flow Matching for Generating Protein Ensembles（arXiv）",
-    "en": "Paper: AlphaFold Meets Flow Matching for Generating Protein Ensembles (arXiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/pdf/2402.04845",
-   "title": {
-    "zh": "论文全文（v2）",
-    "en": "Paper full text (v2)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://proceedings.mlr.press/v235/jing24a.html",
-   "title": {
-    "zh": "ICML 2024 会议论文集页面",
-    "en": "ICML 2024 proceedings page"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/bjing2016/alphaflow",
-   "title": {
-    "zh": "官方仓库（README 含权重表与许可）",
-    "en": "Official repository (README with weights table and licence)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/bjing-mit/alphaflow",
-   "title": {
-    "zh": "权重与采样系综（Hugging Face）",
-    "en": "Weights and sampled ensembles (Hugging Face)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://unicornedb.org/leaderboard",
-   "title": {
-    "zh": "UNICORNE 榜单页",
-    "en": "UNICORNE leaderboard page"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://zenodo.org/records/24026394",
-   "title": {
-    "zh": "UNICORNE-BENCH-1 数据记录（Zenodo）",
-    "en": "UNICORNE-BENCH-1 data record (Zenodo)"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/alphaflow_pdb/results.csv",
-   "title": {
-    "zh": "UNICORNE-BENCH-1 中 AlphaFlow（alphaflow_pdb）的逐系综结果",
-    "en": "Per-ensemble results for AlphaFlow (alphaflow_pdb) in UNICORNE-BENCH-1"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmflow_pdb/results.csv",
-   "title": {
-    "zh": "UNICORNE-BENCH-1 中 ESMFlow（esmflow_pdb）的逐系综结果",
-    "en": "Per-ensemble results for ESMFlow (esmflow_pdb) in UNICORNE-BENCH-1"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "benchmarks_reported.0.note.zh",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "UNICORNE 成绩的说明改为官方汇总口径计算值，删去旧的 854 行未加权均值说法，来源改为官方仓库结果文件。",
-    "en": "The UNICORNE result is now described as computed with the official summary method, the old 854-row unweighted-mean wording is removed, and the source points to the official results files."
-   },
-   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/pipeline/03_compute_results/summarize_tools.py",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "benchmarks_reported[0] (computed from the official results file with the official summary method; not printed in the README or on the leaderboard page)",
-  "open_status.weights_license (upstream AlphaFold2 / ESMFold parameter terms)",
-  "release_milestones.first_public_evidence (date the repository became public)",
-  "parameter count",
-  "third-party hosting"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-alphaflow/",
-  "en": "/bio/benchmark/models/alphaflow/"
- },
- "names_full_null_reason": {
-  "zh": "论文与仓库只用 AlphaFlow、ESMFlow 这两个名称，未给展开",
-  "en": "The paper and repository use only the names AlphaFlow and ESMFlow and give no expansion"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

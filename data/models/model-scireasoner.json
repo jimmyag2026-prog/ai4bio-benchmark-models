@@ -1,481 +1,474 @@
 {
- "id": "model-scireasoner",
- "kind": "model",
- "short_slug": "scireasoner",
- "names": {
-  "display": {
-   "zh": "SciReasoner",
-   "en": "SciReasoner"
+  "id": "model-scireasoner",
+  "kind": "model",
+  "short_slug": "scireasoner",
+  "names": {
+    "display": {
+      "zh": "SciReasoner",
+      "en": "SciReasoner"
+    },
+    "full": null,
+    "aliases": [
+      "SciReasoner-8B"
+    ],
+    "ambiguous_aliases": [
+      "SciReasoner"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "SciReasoner-8B"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "SciReasoner (2025 technical-report version, 8B)",
+        "id_or_null": "model-scireasoner",
+        "first_release": {
+          "date": "2025-09-25",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "2025 版技术报告预印本 v1",
+            "en": "Preprint v1 of the 2025 technical report"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2509.21320",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "SciReasoner (2026 structure-reasoning version)",
+        "id_or_null": "model-scireasoner",
+        "first_release": {
+          "date": "2026-07-08",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "预印本 v1",
+            "en": "Preprint v1"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2607.07708",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "同一团队（上海人工智能实验室）先后发布的两代同名模型：2025-09 的技术报告版（序列与文本对齐，8B 权重已公开）和 2026-07 的原生结构推理版。两篇论文共享约一半作者，但模型、训练数据与评测都不同；本页每条成绩都注明出自哪一篇。另有一个同名的物理推理项目，与本页无关。",
+      "en": "Two same-named generations from the same team at Shanghai Artificial Intelligence Laboratory: the 2025-09 technical-report version (sequence-text alignment, 8B weights public) and the 2026-07 native structural-reasoning version. The two papers share about half their authors but differ in model, training data and evaluation; each result on this page names the paper it comes from. A same-named physics-reasoning project is unrelated to this page."
+    }
+  },
+  "family_null_reason": null,
+  "domain": "text-agents",
+  "domains_secondary": [
+    "protein",
+    "small-molecule"
   ],
-  "ambiguous_aliases": [
-   "SciReasoner"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "SciReasoner (2025 technical-report version, 8B)",
-    "id_or_null": "model-scireasoner",
-    "first_release": {
-     "date": "2025-09-25",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "one_liner": {
+    "zh": "同一团队的两代同名科学推理模型：2025 版对齐科学序列与文本，2026 版把 3D 结构编码为统一 token",
+    "en": "Two same-named generations of a science reasoning model from one team: the 2025 version aligns scientific sequences with text, and the 2026 version encodes 3D structure as shared tokens"
+  },
+  "org": {
+    "names": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "The Chinese University of Hong Kong",
+      "Shanghai Institute of Materia Medica, Chinese Academy of Sciences",
+      "Stanford University",
+      "University of Oxford"
+    ]
+  },
+  "org_type": "nonprofit-institute",
+  "org_type_note": null,
+  "country": [
+    "CN",
+    "US",
+    "GB"
+  ],
+  "model_class": {
+    "zh": "科学推理大模型系列（2026 版为多模态结构推理）",
+    "en": "Science reasoning LLM series (the 2026 version adds multimodal structure reasoning)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0 (2025 version; stated in the model-card metadata, with no licence file in the weights repository)",
+    "code_license": "Apache-2.0 (2025 version evaluation code)",
+    "license_changed": null,
+    "note": {
+      "zh": "只有 2025 版开放：评测代码仓库附 Apache-2.0 许可文件（基于 OpenCompass 的评测框架）；8B 权重的模型卡元数据标 Apache-2.0，权重仓库内无单独许可文件。2026 版的代码仓库只有说明文件与配图，没有许可文件，权重与演示标为“即将提供”。",
+      "en": "Only the 2025 version is open: its evaluation-code repository carries an Apache-2.0 licence file (an evaluation framework based on OpenCompass), and the 8B weights' model-card metadata says Apache-2.0 with no separate licence file in the weights repository. The 2026 version's repository holds only a README and figures, with no licence file, and marks weights and demo as coming soon."
+    }
+  },
+  "first_release": {
+    "date": "2025-09-25",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "2025 版技术报告预印本 v1",
       "en": "Preprint v1 of the 2025 technical report"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2509.21320",
-     "verification": "verified",
-     "note": null
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": "2025-09-25T17:52:06Z",
+    "source_url": "https://arxiv.org/abs/2509.21320",
+    "verification": "verified",
+    "note": {
+      "zh": "第二代（结构推理版）预印本 v1 为 2026-07-08",
+      "en": "Preprint v1 of the second generation (structure-reasoning version) is dated 2026-07-08"
     }
-   },
-   {
-    "name": "SciReasoner (2026 structure-reasoning version)",
-    "id_or_null": "model-scireasoner",
-    "first_release": {
-     "date": "2026-07-08",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "预印本 v1",
-      "en": "Preprint v1"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2607.07708",
-     "verification": "verified",
-     "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-09-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "2025 版技术报告预印本 v1",
+        "en": "Preprint v1 of the 2025 technical report"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": "2025-09-25T17:52:06Z",
+      "source_url": "https://arxiv.org/abs/2509.21320",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-09-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "2025 版技术报告预印本 v1（v3 为 2025-12-14）；2026 版预印本 v1 为 2026-07-08",
+        "en": "Preprint v1 of the 2025 technical report (v3 on 2025-12-14); the 2026 version's preprint v1 is dated 2026-07-08"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": "2025-09-25T17:52:06Z",
+      "source_url": "https://arxiv.org/abs/2509.21320",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": {
+      "date": "2025-09-22",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "2025 版 8B 权重仓库在模型托管站建立",
+        "en": "The 2025 version's 8B weights repository was created on the model hub"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/SciReason/SciReasoner-8B",
+      "verification": "partial",
+      "note": {
+        "zh": "取托管站的建库日期，正式公开日未见官方说明",
+        "en": "Uses the hub's repository creation date; no official public-release date was found"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-07-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "2026 版（第二代）预印本 v1",
+      "en": "Preprint v1 of the 2026 (second-generation) version"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/SpectrAI-Initiative/SciReasoner",
+    "verification": "verified",
+    "description": {
+      "zh": "2026 版发布；其仓库只有两次提交、无发布；权重与演示都标为「即将提供」，评测脚本称随代码公开一并加入。截至 2026-11-16 未检出更晚的实质事件。",
+      "en": "The 2026 version was released; its repository holds two commits and no releases; weights and demo are marked as coming soon and the evaluation scripts are said to arrive with the code. No later substantive event was found as of 2026-11-16."
+    },
+    "note": {
+      "zh": "提交日在抓取中不可见，所记日期与仓库日期可能相差一两天",
+      "en": "Commit dates were not visible when fetched, so the recorded date may differ from the repository's by a day or two"
     }
-   }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "第二代于 2026-07 发布，此后未检出新事件",
+    "en": "The second generation was released in 2026-07 with no event found since"
+  },
+  "what_it_does": {
+    "zh": "同名两代。2025 版（8B 权重公开）在约 2,060 亿 token 的科学文本、纯序列与序列-文本配对语料上预训练，再经约 4,000 万条指令微调、长链思维冷启动与强化学习，覆盖最多 103 项任务，包括文本与科学格式互译、性质预测与序列生成。2026 版以一个开源 140 亿参数通用模型为骨架，把蛋白、小分子与无机晶体的三维结构分别编码为统一的结构 token，让推理链可以引用结构证据，覆盖蛋白、小分子、晶体与核酸四类对象；训练流程为对齐与持续预训练、监督微调冷启动，再接强化学习。与同机构的 [[m:model-intern-s|Intern-S]] 同属科学模型线，差别在于 2026 版是中等规模的专用结构推理模型而非通用科学基座；可对照的化学专用模型有 [[m:model-ether0|ether0]] 与 [[m:model-txgemma|TxGemma]]。",
+    "en": "Two generations share the name. The 2025 version (8B weights public) was pretrained on about 206 billion tokens of scientific text, pure sequences and sequence-text pairs, then aligned with about 40 million instructions, a long chain-of-thought cold start and reinforcement learning, covering up to 103 tasks including translation between text and scientific formats, property prediction and sequence generation. The 2026 version, built on an open 14-billion-parameter general model, encodes the three-dimensional structure of proteins, small molecules and inorganic crystals as shared structural tokens so that reasoning chains can cite structural evidence, covering proteins, small molecules, crystals and nucleic acids; training runs through alignment and continued pretraining, a supervised cold start and then reinforcement learning. It belongs to the same institute's science-model line as [[m:model-intern-s|Intern-S]] but the 2026 version is a mid-size specialist rather than a general science base model, with [[m:model-ether0|ether0]] and [[m:model-txgemma|TxGemma]] as chemistry-specialist comparisons."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "2026 版用数十个公开库，涵盖蛋白序列与结构、文献、化学与生物活性、反应、材料与核酸数据；与测试集同源的蛋白及与反应测试集重合的反应已从预训练中剔除；2025 版的指令微调数据集随模型公开",
+        "en": "The 2026 version uses dozens of public archives spanning protein sequences and structures, literature, chemistry and bioactivity, reactions, materials and nucleic acids, with proteins homologous to the test set and reactions overlapping the reaction test set removed from pretraining; the 2025 version's instruction-tuning datasets were released with the model"
+      },
+      "source_url": "https://arxiv.org/html/2607.07708"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-07-uspto",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2607.07708",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "两代都在该专利反应数据集的 5 万条单步逆合成划分上自报精确匹配：2026 版称把此前最好的无模板方法的 0.63 提到 0.72；2025 版在技术报告的任务表中也列出该项",
+        "en": "Both generations self-report exact match on that patent reaction dataset's 50,000-reaction single-step split: the 2026 version reports raising the previous best template-free result from 0.63 to 0.72, and the 2025 version lists the task in its technical report's results table"
+      }
+    },
+    {
+      "benchmark_id": "bench-17-cafa",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2607.07708",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "仅见 2026 版论文。基因本体预测的主测试集是一个第三方整理的集合，不是该赛事的官方盲测；赛事名称只出现在一处图注且无独立分数，若保留应按改动协议计",
+        "en": "Only in the 2026 paper. The main gene-ontology test set is a third-party collection rather than that competition's official blind test; the competition name appears in one figure caption with no separate score, and if kept the pairing counts as a modified protocol"
+      }
+    },
+    {
+      "benchmark_id": "bench-65-scireasoner",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2509.21320",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "2025 版在与之同一份报告发布的评测套件上逐任务自报（无总分）；套件、训练数据与模型同出一个团队",
+        "en": "The 2025 version self-reports per task, with no overall score, on the evaluation suite released in the same report; suite, training data and model come from one team"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "同一团队（上海人工智能实验室）先后发布的两代同名模型：2025-09 的技术报告版（序列与文本对齐，8B 权重已公开）和 2026-07 的原生结构推理版。两篇论文共享约一半作者，但模型、训练数据与评测都不同；本页每条成绩都注明出自哪一篇。另有一个同名的物理推理项目，与本页无关。",
-   "en": "Two same-named generations from the same team at Shanghai Artificial Intelligence Laboratory: the 2025-09 technical-report version (sequence-text alignment, 8B weights public) and the 2026-07 native structural-reasoning version. The two papers share about half their authors but differ in model, training data and evaluation; each result on this page names the paper it comes from. A same-named physics-reasoning project is unrelated to this page."
-  }
- },
- "family_null_reason": null,
- "domain": "text-agents",
- "domains_secondary": [
-  "protein",
-  "small-molecule"
- ],
- "one_liner": {
-  "zh": "同一团队的两代同名科学推理模型：2025 版对齐科学序列与文本，2026 版把 3D 结构编码为统一 token",
-  "en": "Two same-named generations of a science reasoning model from one team: the 2025 version aligns scientific sequences with text, and the 2026 version encodes 3D structure as shared tokens"
- },
- "org": {
-  "names": [
-   "Shanghai Artificial Intelligence Laboratory",
-   "The Chinese University of Hong Kong",
-   "Shanghai Institute of Materia Medica, Chinese Academy of Sciences",
-   "Stanford University",
-   "University of Oxford"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "作者自选的大规模任务集",
+        "en": "A large self-selected task set"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "2026 版论文称覆盖 86 个评测、其中 67 项取得最佳，基线由作者自跑",
+        "en": "The 2026 paper reports 86 evaluations with best results on 67, with baselines run by the authors"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "虚拟筛选与定位等公开任务",
+        "en": "Public tasks such as virtual screening and localisation"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "2026 版在一个百余靶点的虚筛集、亚细胞定位、RNA 相关任务与材料性质上与既有方法对照",
+        "en": "The 2026 version is compared with existing methods on a virtual-screening set of over a hundred targets, subcellular localisation, RNA tasks and materials properties"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "双盲专家评估",
+        "en": "Double-blind expert assessment"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "2026 版作者称专家在绝大多数情形下认为其推理链优于或可比于一个前沿通用模型",
+        "en": "The 2026 authors report experts judging its reasoning chains better than or comparable to a frontier general model in the great majority of cases"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "nonprofit-institute",
- "org_type_note": null,
- "country": [
-  "CN",
-  "US",
-  "GB"
- ],
- "model_class": {
-  "zh": "科学推理大模型系列（2026 版为多模态结构推理）",
-  "en": "Science reasoning LLM series (the 2026 version adds multimodal structure reasoning)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0 (2025 version; stated in the model-card metadata, with no licence file in the weights repository)",
-  "code_license": "Apache-2.0 (2025 version evaluation code)",
-  "license_changed": null,
-  "note": {
-   "zh": "只有 2025 版开放：评测代码仓库附 Apache-2.0 许可文件（基于 OpenCompass 的评测框架）；8B 权重的模型卡元数据标 Apache-2.0，权重仓库内无单独许可文件。2026 版的代码仓库只有说明文件与配图，没有许可文件，权重与演示标为“即将提供”。",
-   "en": "Only the 2025 version is open: its evaluation-code repository carries an Apache-2.0 licence file (an evaluation framework based on OpenCompass), and the 8B weights' model-card metadata says Apache-2.0 with no separate licence file in the weights repository. The 2026 version's repository holds only a README and figures, with no licence file, and marks weights and demo as coming soon."
-  }
- },
- "first_release": {
-  "date": "2025-09-25",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "2025 版技术报告预印本 v1",
-   "en": "Preprint v1 of the 2025 technical report"
+  "claimed_advantage": {
+    "zh": "开发方称（2026 版）：把三维结构编码为统一 token 后，推理可引用结构证据，在自选的大规模任务集上多数取得最佳，且推理链在双盲专家评估中优于或可比于一个前沿通用模型。",
+    "en": "Developers report for the 2026 version: encoding three-dimensional structure as shared tokens lets reasoning cite structural evidence, yielding best results on most of a large self-selected task set, with reasoning chains judged better than or comparable to a frontier general model in a double-blind expert assessment."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": "2025-09-25T17:52:06Z",
-  "source_url": "https://arxiv.org/abs/2509.21320",
-  "verification": "verified",
-  "note": {
-   "zh": "第二代（结构推理版）预印本 v1 为 2026-07-08",
-   "en": "Preprint v1 of the second generation (structure-reasoning version) is dated 2026-07-08"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-09-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "2025 版技术报告预印本 v1",
-    "en": "Preprint v1 of the 2025 technical report"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": "2025-09-25T17:52:06Z",
-   "source_url": "https://arxiv.org/abs/2509.21320",
-   "verification": "verified",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "两代都未检出第三方评测，也无官方盲测参赛记录；2026 版权重未发布",
+    "en": "No third-party evaluation or official blind-test participation was found for either generation, and the 2026 version's weights are unreleased"
   },
-  "paper_v1": {
-   "date": "2025-09-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "2025 版技术报告预印本 v1（v3 为 2025-12-14）；2026 版预印本 v1 为 2026-07-08",
-    "en": "Preprint v1 of the 2025 technical report (v3 on 2025-12-14); the 2026 version's preprint v1 is dated 2026-07-08"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": "2025-09-25T17:52:06Z",
-   "source_url": "https://arxiv.org/abs/2509.21320",
-   "verification": "verified",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "主体是上海人工智能实验室，第一作者及多数作者来自该实验室；论文作者单位另含香港中文大学、中国科学院上海药物研究所、中国科学院大学、上海交通大学、复旦大学、中国科学技术大学、南京大学、Stanford University、University of Oxford 与 University of Sydney。",
+      "en": "The lead organisation is Shanghai Artificial Intelligence Laboratory, home of the first author and most authors; other affiliations in the paper are The Chinese University of Hong Kong, the Shanghai Institute of Materia Medica (Chinese Academy of Sciences), the University of Chinese Academy of Sciences, Shanghai Jiao Tong University, Fudan University, the University of Science and Technology of China, Nanjing University, Stanford University, the University of Oxford and the University of Sydney."
+    },
+    "funding": {
+      "zh": "由财政与地方政府支持，无商业融资。",
+      "en": "Supported by public and municipal funding with no commercial financing."
+    },
+    "products_partnerships": {
+      "zh": "同机构另有通用科学基座模型线，站内记录为 [[m:model-intern-s|Intern-S]]；本模型的对照模型含化学专用的 [[m:model-ether0|ether0]] 与 [[m:model-txgemma|TxGemma]]。",
+      "en": "The same institute runs a general science base model line recorded here as [[m:model-intern-s|Intern-S]]; comparisons for this model include the chemistry specialists [[m:model-ether0|ether0]] and [[m:model-txgemma|TxGemma]]."
+    },
+    "related_models": [
+      "model-intern-s",
+      "model-ether0",
+      "model-txgemma"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": {
-   "date": "2025-09-22",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "2025 版 8B 权重仓库在模型托管站建立",
-    "en": "The 2025 version's 8B weights repository was created on the model hub"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/SciReason/SciReasoner-8B",
-   "verification": "partial",
-   "note": {
-    "zh": "取托管站的建库日期，正式公开日未见官方说明",
-    "en": "Uses the hub's repository creation date; no official public-release date was found"
-   }
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-07-08",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "2026 版（第二代）预印本 v1",
-   "en": "Preprint v1 of the 2026 (second-generation) version"
-  },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/SpectrAI-Initiative/SciReasoner",
-  "verification": "verified",
-  "description": {
-   "zh": "2026 版发布；其仓库只有两次提交、无发布；权重与演示都标为「即将提供」，评测脚本称随代码公开一并加入。截至 2026-11-16 未检出更晚的实质事件。",
-   "en": "The 2026 version was released; its repository holds two commits and no releases; weights and demo are marked as coming soon and the evaluation scripts are said to arrive with the code. No later substantive event was found as of 2026-11-16."
-  },
-  "note": {
-   "zh": "提交日在抓取中不可见，所记日期与仓库日期可能相差一两天",
-   "en": "Commit dates were not visible when fetched, so the recorded date may differ from the repository's by a day or two"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "第二代于 2026-07 发布，此后未检出新事件",
-  "en": "The second generation was released in 2026-07 with no event found since"
- },
- "what_it_does": {
-  "zh": "同名两代。2025 版（8B 权重公开）在约 2,060 亿 token 的科学文本、纯序列与序列-文本配对语料上预训练，再经约 4,000 万条指令微调、长链思维冷启动与强化学习，覆盖最多 103 项任务，包括文本与科学格式互译、性质预测与序列生成。2026 版以一个开源 140 亿参数通用模型为骨架，把蛋白、小分子与无机晶体的三维结构分别编码为统一的结构 token，让推理链可以引用结构证据，覆盖蛋白、小分子、晶体与核酸四类对象；训练流程为对齐与持续预训练、监督微调冷启动，再接强化学习。与同机构的 [[m:model-intern-s|Intern-S]] 同属科学模型线，差别在于 2026 版是中等规模的专用结构推理模型而非通用科学基座；可对照的化学专用模型有 [[m:model-ether0|ether0]] 与 [[m:model-txgemma|TxGemma]]。",
-  "en": "Two generations share the name. The 2025 version (8B weights public) was pretrained on about 206 billion tokens of scientific text, pure sequences and sequence-text pairs, then aligned with about 40 million instructions, a long chain-of-thought cold start and reinforcement learning, covering up to 103 tasks including translation between text and scientific formats, property prediction and sequence generation. The 2026 version, built on an open 14-billion-parameter general model, encodes the three-dimensional structure of proteins, small molecules and inorganic crystals as shared structural tokens so that reasoning chains can cite structural evidence, covering proteins, small molecules, crystals and nucleic acids; training runs through alignment and continued pretraining, a supervised cold start and then reinforcement learning. It belongs to the same institute's science-model line as [[m:model-intern-s|Intern-S]] but the 2026 version is a mid-size specialist rather than a general science base model, with [[m:model-ether0|ether0]] and [[m:model-txgemma|TxGemma]] as chemistry-specialist comparisons."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "2026 版用数十个公开库，涵盖蛋白序列与结构、文献、化学与生物活性、反应、材料与核酸数据；与测试集同源的蛋白及与反应测试集重合的反应已从预训练中剔除；2025 版的指令微调数据集随模型公开",
-    "en": "The 2026 version uses dozens of public archives spanning protein sequences and structures, literature, chemistry and bioactivity, reactions, materials and nucleic acids, with proteins homologous to the test set and reactions overlapping the reaction test set removed from pretraining; the 2025 version's instruction-tuning datasets were released with the model"
-   },
-   "source_url": "https://arxiv.org/html/2607.07708"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-07-uspto",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2607.07708",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "两代都在该专利反应数据集的 5 万条单步逆合成划分上自报精确匹配：2026 版称把此前最好的无模板方法的 0.63 提到 0.72；2025 版在技术报告的任务表中也列出该项",
-    "en": "Both generations self-report exact match on that patent reaction dataset's 50,000-reaction single-step split: the 2026 version reports raising the previous best template-free result from 0.63 to 0.72, and the 2025 version lists the task in its technical report's results table"
-   }
-  },
-  {
-   "benchmark_id": "bench-17-cafa",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2607.07708",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "仅见 2026 版论文。基因本体预测的主测试集是一个第三方整理的集合，不是该赛事的官方盲测；赛事名称只出现在一处图注且无独立分数，若保留应按改动协议计",
-    "en": "Only in the 2026 paper. The main gene-ontology test set is a third-party collection rather than that competition's official blind test; the competition name appears in one figure caption with no separate score, and if kept the pairing counts as a modified protocol"
-   }
-  },
-  {
-   "benchmark_id": "bench-65-scireasoner",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2509.21320",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "2025 版在与之同一份报告发布的评测套件上逐任务自报（无总分）；套件、训练数据与模型同出一个团队",
-    "en": "The 2025 version self-reports per task, with no overall score, on the evaluation suite released in the same report; suite, training data and model come from one team"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "作者自选的大规模任务集",
-    "en": "A large self-selected task set"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "2026 版论文称覆盖 86 个评测、其中 67 项取得最佳，基线由作者自跑",
-    "en": "The 2026 paper reports 86 evaluations with best results on 67, with baselines run by the authors"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "虚拟筛选与定位等公开任务",
-    "en": "Public tasks such as virtual screening and localisation"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "2026 版在一个百余靶点的虚筛集、亚细胞定位、RNA 相关任务与材料性质上与既有方法对照",
-    "en": "The 2026 version is compared with existing methods on a virtual-screening set of over a hundred targets, subcellular localisation, RNA tasks and materials properties"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "双盲专家评估",
-    "en": "Double-blind expert assessment"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "2026 版作者称专家在绝大多数情形下认为其推理链优于或可比于一个前沿通用模型",
-    "en": "The 2026 authors report experts judging its reasoning chains better than or comparable to a frontier general model in the great majority of cases"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称（2026 版）：把三维结构编码为统一 token 后，推理可引用结构证据，在自选的大规模任务集上多数取得最佳，且推理链在双盲专家评估中优于或可比于一个前沿通用模型。",
-  "en": "Developers report for the 2026 version: encoding three-dimensional structure as shared tokens lets reasoning cite structural evidence, yielding best results on most of a large self-selected task set, with reasoning chains judged better than or comparable to a frontier general model in a double-blind expert assessment."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "两代都未检出第三方评测，也无官方盲测参赛记录；2026 版权重未发布",
-  "en": "No third-party evaluation or official blind-test participation was found for either generation, and the 2026 version's weights are unreleased"
- },
- "background": {
-  "org_profile": {
-   "zh": "主体是上海人工智能实验室，第一作者及多数作者来自该实验室；论文作者单位另含香港中文大学、中国科学院上海药物研究所、中国科学院大学、上海交通大学、复旦大学、中国科学技术大学、南京大学、Stanford University、University of Oxford 与 University of Sydney。",
-   "en": "The lead organisation is Shanghai Artificial Intelligence Laboratory, home of the first author and most authors; other affiliations in the paper are The Chinese University of Hong Kong, the Shanghai Institute of Materia Medica (Chinese Academy of Sciences), the University of Chinese Academy of Sciences, Shanghai Jiao Tong University, Fudan University, the University of Science and Technology of China, Nanjing University, Stanford University, the University of Oxford and the University of Sydney."
-  },
-  "funding": {
-   "zh": "由财政与地方政府支持，无商业融资。",
-   "en": "Supported by public and municipal funding with no commercial financing."
-  },
-  "products_partnerships": {
-   "zh": "同机构另有通用科学基座模型线，站内记录为 [[m:model-intern-s|Intern-S]]；本模型的对照模型含化学专用的 [[m:model-ether0|ether0]] 与 [[m:model-txgemma|TxGemma]]。",
-   "en": "The same institute runs a general science base model line recorded here as [[m:model-intern-s|Intern-S]]; comparisons for this model include the chemistry specialists [[m:model-ether0|ether0]] and [[m:model-txgemma|TxGemma]]."
-  },
-  "related_models": [
-   "model-intern-s",
-   "model-ether0",
-   "model-txgemma"
+  "reading_notes": [
+    {
+      "zh": "「多数任务最佳」的口径是作者自选任务集与自跑基线，不等同于第三方榜单名次。",
+      "en": "The claim of best on most tasks rests on a self-selected task set with baselines the authors ran, which is not a standing on third-party boards."
+    },
+    {
+      "zh": "基因本体预测用的是第三方整理的测试集，不是官方盲测；盲测需向赛事赛道提交。",
+      "en": "Gene-ontology prediction uses a third-party test collection rather than the official blind test, which requires submitting to the competition track."
+    },
+    {
+      "zh": "与通用大模型的对比说明不带结构 token 时做不好这类任务，并不说明它在对话式生物问答上更强。",
+      "en": "The comparison with general large models shows such tasks go badly without structural tokens; it does not show strength in conversational biomedical question answering."
+    },
+    {
+      "zh": "两代模型、训练数据与评测都不同，引用成绩时要写明出自哪一版。",
+      "en": "The two generations differ in model, training data and evaluation, so cite which version a result comes from."
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "「多数任务最佳」的口径是作者自选任务集与自跑基线，不等同于第三方榜单名次。",
-   "en": "The claim of best on most tasks rests on a self-selected task set with baselines the authors ran, which is not a standing on third-party boards."
+  "caveats": [
+    {
+      "zh": "同名两代：2025-09 技术报告版与 2026-07 结构推理版；另有一个无关的同名物理推理项目。成绩须注明版本。",
+      "en": "Two same-named generations, the 2025-09 technical-report version and the 2026-07 structure-reasoning version, plus an unrelated same-named physics-reasoning project; results must name the version."
+    },
+    {
+      "zh": "2026 版权重与许可未见，结论不可第三方复核。",
+      "en": "No weights or licence were visible for the 2026 version, so nothing can be rechecked externally."
+    },
+    {
+      "zh": "SciReasoner 评测套件与 2025 版出自同一份报告，2025 版的微调数据与套件测试集同源，其自报分数主要反映是否见过同分布数据。",
+      "en": "The SciReasoner evaluation suite comes from the same report as the 2025 version, whose fine-tuning data share sources with the suite's test sets, so its self-reported scores mainly reflect exposure to same-distribution data."
+    },
+    {
+      "zh": "基因本体一项不是官方盲测参赛。",
+      "en": "The gene-ontology work is not official blind-test participation."
+    },
+    {
+      "zh": "两篇论文都没有湿实验验证。",
+      "en": "Neither paper contains wet-lab validation."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2607.07708",
+      "title": {
+        "zh": "2026 版预印本",
+        "en": "2026 version preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2607.07708",
+      "title": {
+        "zh": "2026 版预印本全文",
+        "en": "2026 version preprint full text"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.21320",
+      "title": {
+        "zh": "2025 版技术报告预印本",
+        "en": "2025 version technical report preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/SpectrAI-Initiative/SciReasoner",
+      "title": {
+        "zh": "2026 版代码仓库",
+        "en": "2026 version code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://scireasoner.github.io/",
+      "title": {
+        "zh": "项目站",
+        "en": "Project site"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/SciReason/SciReasoner-8B",
+      "title": {
+        "zh": "2025 版 8B 权重",
+        "en": "2025 version 8B weights"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/open-sciencelab/SciReason",
+      "title": {
+        "zh": "2025 版评测代码仓库（Apache-2.0）",
+        "en": "2025 version evaluation-code repository (Apache-2.0)"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "one_liner",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "页面改为同一团队两代同名模型的系列页：首发改为 2025 版技术报告，许可按 2025 版的许可文件写；删除两篇论文都未出现的 6 条配对，新增 2025 版在 SciReasoner 评测套件上的自报",
+        "en": "The page now covers both same-named generations from one team: first release moves to the 2025 technical report and licensing follows the 2025 version's licence file; six pairings absent from both papers are removed, and the 2025 version's self-report on the SciReasoner suite is added"
+      },
+      "source_url": "https://arxiv.org/abs/2509.21320",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "training_data.b_private_licensed"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/scireasoner/"
   },
-  {
-   "zh": "基因本体预测用的是第三方整理的测试集，不是官方盲测；盲测需向赛事赛道提交。",
-   "en": "Gene-ontology prediction uses a third-party test collection rather than the official blind test, which requires submitting to the competition track."
+  "names_full_null_reason": {
+    "zh": "论文标题未给缩写展开，名称即代号",
+    "en": "The paper gives no expansion; the name is the code name"
   },
-  {
-   "zh": "与通用大模型的对比说明不带结构 token 时做不好这类任务，并不说明它在对话式生物问答上更强。",
-   "en": "The comparison with general large models shows such tasks go badly without structural tokens; it does not show strength in conversational biomedical question answering."
+  "n_benchmarks_reported": {
+    "counted": 2,
+    "by_relation": {
+      "self-reported-official-protocol": 2,
+      "disputed-or-unconfirmed": 1
+    }
   },
-  {
-   "zh": "两代模型、训练数据与评测都不同，引用成绩时要写明出自哪一版。",
-   "en": "The two generations differ in model, training data and evaluation, so cite which version a result comes from."
-  }
- ],
- "caveats": [
-  {
-   "zh": "同名两代：2025-09 技术报告版与 2026-07 结构推理版；另有一个无关的同名物理推理项目。成绩须注明版本。",
-   "en": "Two same-named generations, the 2025-09 technical-report version and the 2026-07 structure-reasoning version, plus an unrelated same-named physics-reasoning project; results must name the version."
-  },
-  {
-   "zh": "2026 版权重与许可未见，结论不可第三方复核。",
-   "en": "No weights or licence were visible for the 2026 version, so nothing can be rechecked externally."
-  },
-  {
-   "zh": "SciReasoner 评测套件与 2025 版出自同一份报告，2025 版的微调数据与套件测试集同源，其自报分数主要反映是否见过同分布数据。",
-   "en": "The SciReasoner evaluation suite comes from the same report as the 2025 version, whose fine-tuning data share sources with the suite's test sets, so its self-reported scores mainly reflect exposure to same-distribution data."
-  },
-  {
-   "zh": "基因本体一项不是官方盲测参赛。",
-   "en": "The gene-ontology work is not official blind-test participation."
-  },
-  {
-   "zh": "两篇论文都没有湿实验验证。",
-   "en": "Neither paper contains wet-lab validation."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2607.07708",
-   "title": {
-    "zh": "2026 版预印本",
-    "en": "2026 version preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2607.07708",
-   "title": {
-    "zh": "2026 版预印本全文",
-    "en": "2026 version preprint full text"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2509.21320",
-   "title": {
-    "zh": "2025 版技术报告预印本",
-    "en": "2025 version technical report preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/SpectrAI-Initiative/SciReasoner",
-   "title": {
-    "zh": "2026 版代码仓库",
-    "en": "2026 version code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://scireasoner.github.io/",
-   "title": {
-    "zh": "项目站",
-    "en": "Project site"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/SciReason/SciReasoner-8B",
-   "title": {
-    "zh": "2025 版 8B 权重",
-    "en": "2025 version 8B weights"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/open-sciencelab/SciReason",
-   "title": {
-    "zh": "2025 版评测代码仓库（Apache-2.0）",
-    "en": "2025 version evaluation-code repository (Apache-2.0)"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "one_liner",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "页面改为同一团队两代同名模型的系列页：首发改为 2025 版技术报告，许可按 2025 版的许可文件写；删除两篇论文都未出现的 6 条配对，新增 2025 版在 SciReasoner 评测套件上的自报",
-    "en": "The page now covers both same-named generations from one team: first release moves to the 2025 technical report and licensing follows the 2025 version's licence file; six pairings absent from both papers are removed, and the 2025 version's self-report on the SciReasoner suite is added"
-   },
-   "source_url": "https://arxiv.org/abs/2509.21320",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "training_data.b_private_licensed"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-scireasoner/",
-  "en": "/bio/benchmark/models/scireasoner/"
- },
- "names_full_null_reason": {
-  "zh": "论文标题未给缩写展开，名称即代号",
-  "en": "The paper gives no expansion; the name is the code name"
- },
- "n_benchmarks_reported": {
-  "counted": 2,
-  "by_relation": {
-   "self-reported-official-protocol": 2,
-   "disputed-or-unconfirmed": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

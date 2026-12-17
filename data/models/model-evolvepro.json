@@ -1,469 +1,465 @@
 {
- "id": "model-evolvepro",
- "kind": "model",
- "short_slug": "evolvepro",
- "names": {
-  "display": {
-   "zh": "EVOLVEpro",
-   "en": "EVOLVEpro"
+  "id": "model-evolvepro",
+  "kind": "model",
+  "short_slug": "evolvepro",
+  "names": {
+    "display": {
+      "zh": "EVOLVEpro",
+      "en": "EVOLVEpro"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "来源只用 EVOLVEpro，无展开全名",
+      "en": "Sources use EVOLVEpro only; no expanded name"
+    },
+    "aliases": [
+      "EVOLVEpro",
+      "EvolvePro"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "来源只用 EVOLVEpro，无展开全名",
-   "en": "Sources use EVOLVEpro only; no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一方法，无需家族边界",
+    "en": "A single method; no family boundary needed"
   },
-  "aliases": [
-   "EVOLVEpro",
-   "EvolvePro"
+  "domain": "protein",
+  "domains_secondary": [
+    "antibody"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一方法，无需家族边界",
-  "en": "A single method; no family boundary needed"
- },
- "domain": "protein",
- "domains_secondary": [
-  "antibody"
- ],
- "one_liner": {
-  "zh": "少样本主动学习的蛋白工程外壳，每轮只测十余个突变体",
-  "en": "Few-shot active-learning wrapper for protein engineering, about a dozen variants per round"
- },
- "org": {
-  "names": [
-   "Brigham and Women's Hospital / Harvard Medical School",
-   "Mass General Brigham Gene and Cell Therapy Institute",
-   "Beth Israel Deaconess Medical Center",
-   "MIT"
+  "one_liner": {
+    "zh": "少样本主动学习的蛋白工程外壳，每轮只测十余个突变体",
+    "en": "Few-shot active-learning wrapper for protein engineering, about a dozen variants per round"
+  },
+  "org": {
+    "names": [
+      "Brigham and Women's Hospital / Harvard Medical School",
+      "Mass General Brigham Gene and Cell Therapy Institute",
+      "Beth Israel Deaconess Medical Center",
+      "MIT"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "设计（主动学习 + pLM 嵌入）",
-  "en": "Design (active learning on pLM embeddings)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "MIT TLO Internal Research End User Agreement (mat10d/EvolvePro); EVOLVEpro Community License Agreement (idmjky/EvolvePro); both non-commercial, not OSI open source",
-  "license_changed": null,
-  "note": {
-   "zh": "源码公开但非开源许可：仅限学术或非营利研究、禁止商用；无自有权重，依赖第三方 pLM",
-   "en": "Source is public but not open source: academic or non-profit research only, no commercial use; no weights of its own, relies on third-party pLMs"
-  }
- },
- "first_release": {
-  "date": "2024-07-18",
-  "precision": "day",
-  "event_kind": "preprint-posted",
-  "basis": {
-   "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
-   "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
+  "model_class": {
+    "zh": "设计（主动学习 + pLM 嵌入）",
+    "en": "Design (active learning on pLM embeddings)"
   },
-  "timestamp_utc": null,
-  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
-  "verification": "partial",
-  "note": {
-   "zh": "预印本首次上线日本轮未直接核对",
-   "en": "The preprint's first posting date was not re-verified this round"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-07-18",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
-    "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
-   "verification": "partial",
-   "note": {
-    "zh": "预印本首次上线日本轮未直接核对",
-    "en": "The preprint's first posting date was not re-verified this round"
-   }
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "MIT TLO Internal Research End User Agreement (mat10d/EvolvePro); EVOLVEpro Community License Agreement (idmjky/EvolvePro); both non-commercial, not OSI open source",
+    "license_changed": null,
+    "note": {
+      "zh": "源码公开但非开源许可：仅限学术或非营利研究、禁止商用；无自有权重，依赖第三方 pLM",
+      "en": "Source is public but not open source: academic or non-profit research only, no commercial use; no weights of its own, relies on third-party pLMs"
+    }
   },
-  "paper_v1": {
-   "date": "2024-07-18",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
-    "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
-   "verification": "partial",
-   "note": {
-    "zh": "预印本首次上线日本轮未直接核对",
-    "en": "The preprint's first posting date was not re-verified this round"
-   }
-  },
-  "journal_online": {
-   "date": "2025-01-24",
-   "precision": "day",
-   "event_kind": "journal-publication",
-   "basis": {
-    "zh": "Science 期刊发表（Crossref issued 日期）",
-    "en": "Science journal publication (Crossref issued date)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1126/science.adr6006",
-   "verification": "verified",
-   "note": null
-  },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-01-24",
-  "precision": "day",
-  "event_kind": "journal-publication",
-  "basis": {
-   "zh": "Science 期刊发表（DOI 10.1126/science.adr6006）",
-   "en": "Science journal publication (DOI 10.1126/science.adr6006)"
-  },
-  "description": {
-   "zh": "期刊版上线；其后至 2025-06-11 的仓库提交为维护性改动。",
-   "en": "Journal version online; repository commits through 2025-06-11 are maintenance."
-  },
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1126/science.adr6006",
-  "verification": "verified",
-  "note": null
- },
- "status": "maintained",
- "status_note": {
-  "zh": "最近实质事件为 2025-01 期刊发表，其后只有维护性提交",
-  "en": "Latest substantive event is the 2025-01 journal paper; later commits are maintenance"
- },
- "what_it_does": {
-  "zh": "把冻结的大规模蛋白语言模型嵌入当特征，用轻量回归器拟合每轮实测活性，迭代挑选下一批突变体，自身不做预训练。与 [[m:model-esm3|ESM3]] 等零样本模型不同，它依赖每个目标蛋白自己的实验数据，适合已有活性检测的工程场景。",
-  "en": "Uses frozen large protein-language-model embeddings as features and fits a light regressor to each round of measured activity, then picks the next batch of mutants; it pretrains nothing itself. Unlike zero-shot models such as [[m:model-esm3|ESM3]], it depends on experimental data for each target protein, so it fits settings that already have an activity assay."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "冻结使用的 ESM-2 15B 预训练权重，数据为公开序列库；12 套 DMS 只用于计算机网格搜索",
-    "en": "Frozen ESM-2 15B weights pretrained on public sequence data; 12 DMS sets only for in silico grid search"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文未提及私有或授权数据",
-    "en": "The paper names no private or licensed data"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "yes",
-   "detail": {
-    "zh": "每个蛋白数轮主动学习，每轮约 11–16 个变体的实测活性训练顶层回归器",
-    "en": "Per-protein active-learning rounds of about 11-16 measured variants train the top regressor"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "同一批实验既是训练输入也是应用结果，不是单纯验证",
-    "en": "The same experiments are training input and application result, not validation only"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "抗体 REGN10987 工程（自报）",
-    "en": "REGN10987 antibody engineering (self-reported)"
-   },
-   "modality": "antibody",
-   "targets": 1,
-   "designs_tested": null,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "5 轮主动学习，每轮约 11–16 个变体；论文只给百分比，未给逐轮分子分母",
-    "en": "Five active-learning rounds of about 11-16 variants each; the paper gives percentages, not numerators and denominators"
-   },
-   "success_rate": "命中率由 9.1% 升至 54.5%（5 轮）；ELISA 结合改善 63% | hit rate rose from 9.1% to 54.5% over five rounds; ELISA binding improved 63%",
-   "affinity_best": "IC50 11.9 nM",
-   "version": "PMC 预印本版 / PMC preprint version",
-   "source_type": "self",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
-   "date": {
+  "first_release": {
     "date": "2024-07-18",
     "precision": "day",
     "event_kind": "preprint-posted",
     "basis": {
-     "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
-     "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
+      "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
+      "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
     },
     "timestamp_utc": null,
     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
     "verification": "partial",
     "note": {
-     "zh": "预印本首次上线日本轮未直接核对",
-     "en": "The preprint's first posting date was not re-verified this round"
+      "zh": "预印本首次上线日本轮未直接核对",
+      "en": "The preprint's first posting date was not re-verified this round"
     }
-   },
-   "verification": "verified",
-   "note": {
-    "zh": "开发方自报，无独立复现；终点必须分清（降低免疫原性的副产物不是蛋白活性），数字取自早期版本",
-    "en": "Self-reported with no independent replication; endpoints must be named precisely (a reduced-immunogenicity by-product is not protein activity) and the figures come from an early version"
-   }
   },
-  {
-   "campaign": {
-    "zh": "酶与蛋白工程集（未核实）",
-    "en": "Enzyme and protein engineering set (unverified)"
-   },
-   "modality": "protein",
-   "targets": null,
-   "designs_tested": null,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "4–8 轮、每轮约 12–16 个单点突变；摘要与讨论的提升倍数口径不一致，故不给数字（未核实）",
-    "en": "4-8 rounds of about 12-16 single mutants each; the abstract and the discussion disagree on the fold-improvement range, so no figures are given (unverified)"
-   },
-   "success_rate": null,
-   "affinity_best": null,
-   "version": "PMC 预印本版 / PMC preprint version",
-   "source_type": "self",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
-   "date": {
-    "date": "2024-07-18",
-    "precision": "day",
-    "event_kind": "preprint-posted",
-    "basis": {
-     "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
-     "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-07-18",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
+        "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
+      "verification": "partial",
+      "note": {
+        "zh": "预印本首次上线日本轮未直接核对",
+        "en": "The preprint's first posting date was not re-verified this round"
+      }
     },
-    "timestamp_utc": null,
-    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
-    "verification": "partial",
-    "note": {
-     "zh": "预印本首次上线日本轮未直接核对",
-     "en": "The preprint's first posting date was not re-verified this round"
-    }
-   },
-   "verification": "partial",
-   "note": {
-    "zh": "未核实：必须按端点分列，不得给单一倍数区间；无独立复现",
-    "en": "Unverified: figures must be shown per endpoint and never as one fold-change range; no independent replication"
-   }
-  }
- ],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "DMS 计算机主动学习对比",
-    "en": "In silico DMS active-learning comparison"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "12 套 DMS 数据集上比较 8 种表示，冻结 pLM 嵌入最佳，并与零样本预测对比（自报）",
-    "en": "Compares eight representations on 12 DMS datasets; frozen pLM embeddings rank best and beat zero-shot prediction (self-reported)"
-   },
-   "source_type": "self"
+    "paper_v1": {
+      "date": "2024-07-18",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
+        "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
+      "verification": "partial",
+      "note": {
+        "zh": "预印本首次上线日本轮未直接核对",
+        "en": "The preprint's first posting date was not re-verified this round"
+      }
+    },
+    "journal_online": {
+      "date": "2025-01-24",
+      "precision": "day",
+      "event_kind": "journal-publication",
+      "basis": {
+        "zh": "Science 期刊发表（Crossref issued 日期）",
+        "en": "Science journal publication (Crossref issued date)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1126/science.adr6006",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  {
-   "label": {
-    "zh": "REGN10987 抗体工程",
-    "en": "REGN10987 antibody engineering"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "5 轮主动学习，命中率上升，终产物亲和力进入纳摩尔级（自报）",
-    "en": "Five active-learning rounds; the hit rate rose and the final product reached nanomolar affinity (self-reported)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "Cas12f、PE2、Bxb1、T7 RNAP 工程",
-    "en": "PsaCas12f, PE2, Bxb1 and T7 RNAP engineering"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "4–8 轮、每轮十余个单点突变；提升倍数口径不一致，未核实",
-    "en": "4-8 rounds of about a dozen single mutants each; the reported fold gains are inconsistent and unverified"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在 4–8 轮、每轮约十余个突变体的预算内，用 pLM 嵌入上的少样本主动学习改良了五个不同蛋白（自报）。",
-  "en": "Developers report that few-shot active learning on pLM embeddings improved five different proteins within 4-8 rounds of about a dozen mutants each (self-reported)."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方复现；作者方已申报专利并披露公司身份",
-  "en": "No third-party replication found; the authors disclose patents and company roles"
- },
- "background": {
-  "org_profile": {
-   "zh": "学术团队，无公司实体：主体为 Brigham and Women's Hospital/哈佛医学院工程医学部、Mass General Brigham 基因与细胞治疗研究所、Beth Israel Deaconess Medical Center 病毒与疫苗研究中心与 MIT（生物工程系、Koch 研究所），另有东京大学、Inamori Research Institute for Science 与瑞士 St. Gallen 州立医院合作者；论文发表于 Science。",
-   "en": "An academic team with no company: Brigham and Women's Hospital/Harvard Medical School (Division of Engineering in Medicine), the Mass General Brigham Gene and Cell Therapy Institute, the BIDMC Center for Virology and Vaccine Research and MIT (Bioengineering, Koch Institute), with collaborators at the University of Tokyo, the Inamori Research Institute for Science and Kantonsspital St. Gallen. Published in Science."
-  },
-  "funding": {
-   "zh": "论文致谢列出 NIH 多项基金、Impetus Grants、Cystic Fibrosis Foundation、Google Ventures、Pivotal Life Sciences、Yosemite Fund 与 Mass General Brigham 基因与细胞治疗研究所等资助；日方作者由 AMED、JSPS 与 JST 等支持。",
-   "en": "The acknowledgements list several NIH grants, Impetus Grants, the Cystic Fibrosis Foundation, Google Ventures, Pivotal Life Sciences, the Yosemite Fund and the Mass General Brigham Gene and Cell Therapy Institute; the Japanese co-authors are supported by AMED, JSPS and JST."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "无产品与药企合作；通讯作者为 Sherlock Biosciences、Tome Biosciences、Doppler Biosciences、Circle Labs 的联合创始人，部分作者已就该方法申请专利（利益披露，未给专利号）。方法建立在 Meta AI 团队发布的开源蛋白语言模型 ESM-2 之上，与 Meta 无隶属关系。",
-   "en": "No product and no pharma partnership; the corresponding authors co-founded Sherlock Biosciences, Tome Biosciences, Doppler Biosciences and Circle Labs, and several authors have filed patents on the method (disclosed as competing interests, no numbers given). It builds on ESM-2, the open protein language model released by Meta AI, with no affiliation to Meta."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-esm3"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "这是「每个蛋白一套实验」的结果，不能与零样本模型的分数并列比较。",
-   "en": "These are per-protein experimental results and cannot be lined up against zero-shot model scores."
-  },
-  {
-   "zh": "倍数改进的起点各异，不能跨蛋白汇总成一个区间。",
-   "en": "Each fold improvement starts from a different baseline, so they cannot be pooled into one range."
-  },
-  {
-   "zh": "与 [[b:bench-02-proteingym|ProteinGym]] 没有分数关联：12 套 DMS 只作数据来源。",
-   "en": "There is no score relation to [[b:bench-02-proteingym|ProteinGym]]: its 12 DMS sets are only a data source."
-  },
-  {
-   "zh": "每轮样本极小，说明已有活性检测时主动学习比零样本更实用。",
-   "en": "The tiny per-round budget is the point: with an assay in hand, active learning is more practical than zero-shot."
-  }
- ],
- "caveats": [
-  {
-   "zh": "零配对：无任何站内 benchmark 条目。",
-   "en": "Zero pairings: no site benchmark entry exists."
-  },
-  {
-   "zh": "酶与蛋白工程集的提升倍数口径不一致，已标未核实。",
-   "en": "The enzyme and protein engineering set's fold gains are inconsistent and marked unverified."
-  },
-  {
-   "zh": "全部结果为开发方自报，未检出独立复现。",
-   "en": "All results are developer-reported; no independent replication was found."
-  },
-  {
-   "zh": "自产 wet lab 数据进入训练循环，与纯验证型模型不可直接比较。",
-   "en": "Its own wet-lab data feeds the training loop, so it is not comparable to validation-only models."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1126/science.adr6006",
-   "title": {
-    "zh": "Science 期刊论文",
-    "en": "Science journal paper"
-   },
-   "kind": "journal",
-   "date": {
+  "latest_update": {
     "date": "2025-01-24",
     "precision": "day",
     "event_kind": "journal-publication",
     "basis": {
-     "zh": "Crossref issued",
-     "en": "Crossref issued"
+      "zh": "Science 期刊发表（DOI 10.1126/science.adr6006）",
+      "en": "Science journal publication (DOI 10.1126/science.adr6006)"
+    },
+    "description": {
+      "zh": "期刊版上线；其后至 2025-06-11 的仓库提交为维护性改动。",
+      "en": "Journal version online; repository commits through 2025-06-11 are maintenance."
     },
     "timestamp_utc": null,
     "source_url": "https://doi.org/10.1126/science.adr6006",
     "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
-   "title": {
-    "zh": "预印本全文（PMC）",
-    "en": "Preprint full text (PMC)"
-   },
-   "kind": "preprint",
-   "date": null
+  "status": "maintained",
+  "status_note": {
+    "zh": "最近实质事件为 2025-01 期刊发表，其后只有维护性提交",
+    "en": "Latest substantive event is the 2025-01 journal paper; later commits are maintenance"
   },
-  {
-   "url": "https://github.com/mat10d/EvolvePro",
-   "title": {
-    "zh": "官方仓库（全量数据）",
-    "en": "Official repository (full data)"
-   },
-   "kind": "repository",
-   "date": null
+  "what_it_does": {
+    "zh": "把冻结的大规模蛋白语言模型嵌入当特征，用轻量回归器拟合每轮实测活性，迭代挑选下一批突变体，自身不做预训练。与 [[m:model-esm3|ESM3]] 等零样本模型不同，它依赖每个目标蛋白自己的实验数据，适合已有活性检测的工程场景。",
+    "en": "Uses frozen large protein-language-model embeddings as features and fits a light regressor to each round of measured activity, then picks the next batch of mutants; it pretrains nothing itself. Unlike zero-shot models such as [[m:model-esm3|ESM3]], it depends on experimental data for each target protein, so it fits settings that already have an activity assay."
   },
-  {
-   "url": "https://github.com/idmjky/EvolvePro",
-   "title": {
-    "zh": "官方仓库（可部署模型）",
-    "en": "Official repository (deployable model)"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "wetlab_validation",
-   "was": {
-    "zh": "用单一倍数区间概括全部工程案例的提升",
-    "en": "A single fold-change range summarised the gains across all engineering cases"
-   },
-   "now": {
-    "zh": "摘要与讨论的区间不一致，按端点分列且不给单一区间（未核实）",
-    "en": "The abstract and discussion ranges disagree, so figures are shown per endpoint and no single range is given (unverified)"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
-   "date_found": "2026-11-16"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "冻结使用的 ESM-2 15B 预训练权重，数据为公开序列库；12 套 DMS 只用于计算机网格搜索",
+        "en": "Frozen ESM-2 15B weights pretrained on public sequence data; 12 DMS sets only for in silico grid search"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文未提及私有或授权数据",
+        "en": "The paper names no private or licensed data"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "yes",
+      "detail": {
+        "zh": "每个蛋白数轮主动学习，每轮约 11–16 个变体的实测活性训练顶层回归器",
+        "en": "Per-protein active-learning rounds of about 11-16 measured variants train the top regressor"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "同一批实验既是训练输入也是应用结果，不是单纯验证",
+        "en": "The same experiments are training input and application result, not validation only"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
+    }
   },
-  {
-   "field": "open_status.code_license",
-   "was": {
-    "zh": "代码记为开放，代码许可留空，未写任何使用限制",
-    "en": "Code was listed as open with a blank licence and no usage restrictions"
-   },
-   "now": {
-    "zh": "两个仓库的许可均仅限学术或非营利用途并禁止商用，全量数据版还禁止再分发与修改",
-    "en": "Both repositories' licences limit use to academic or non-profit purposes and bar commercial use; the full-data repository also bars redistribution and modification"
-   },
-   "source_url": "https://github.com/mat10d/EvolvePro/blob/main/LICENSE.txt",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "wetlab_validation[1]",
-  "first_release",
-  "open_status.weights"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-evolvepro/",
-  "en": "/bio/benchmark/models/evolvepro/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "抗体 REGN10987 工程（自报）",
+        "en": "REGN10987 antibody engineering (self-reported)"
+      },
+      "modality": "antibody",
+      "targets": 1,
+      "designs_tested": null,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "5 轮主动学习，每轮约 11–16 个变体；论文只给百分比，未给逐轮分子分母",
+        "en": "Five active-learning rounds of about 11-16 variants each; the paper gives percentages, not numerators and denominators"
+      },
+      "success_rate": "命中率由 9.1% 升至 54.5%（5 轮）；ELISA 结合改善 63% | hit rate rose from 9.1% to 54.5% over five rounds; ELISA binding improved 63%",
+      "affinity_best": "IC50 11.9 nM",
+      "version": "PMC 预印本版 / PMC preprint version",
+      "source_type": "self",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
+      "date": {
+        "date": "2024-07-18",
+        "precision": "day",
+        "event_kind": "preprint-posted",
+        "basis": {
+          "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
+          "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
+        "verification": "partial",
+        "note": {
+          "zh": "预印本首次上线日本轮未直接核对",
+          "en": "The preprint's first posting date was not re-verified this round"
+        }
+      },
+      "verification": "verified",
+      "note": {
+        "zh": "开发方自报，无独立复现；终点必须分清（降低免疫原性的副产物不是蛋白活性），数字取自早期版本",
+        "en": "Self-reported with no independent replication; endpoints must be named precisely (a reduced-immunogenicity by-product is not protein activity) and the figures come from an early version"
+      }
+    },
+    {
+      "campaign": {
+        "zh": "酶与蛋白工程集（未核实）",
+        "en": "Enzyme and protein engineering set (unverified)"
+      },
+      "modality": "protein",
+      "targets": null,
+      "designs_tested": null,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "4–8 轮、每轮约 12–16 个单点突变；摘要与讨论的提升倍数口径不一致，故不给数字（未核实）",
+        "en": "4-8 rounds of about 12-16 single mutants each; the abstract and the discussion disagree on the fold-improvement range, so no figures are given (unverified)"
+      },
+      "success_rate": null,
+      "affinity_best": null,
+      "version": "PMC 预印本版 / PMC preprint version",
+      "source_type": "self",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
+      "date": {
+        "date": "2024-07-18",
+        "precision": "day",
+        "event_kind": "preprint-posted",
+        "basis": {
+          "zh": "bioRxiv 预印本（日期沿用既有记录，本轮未重新抓取）",
+          "en": "bioRxiv preprint (date carried from the existing note, not re-fetched this round)"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
+        "verification": "partial",
+        "note": {
+          "zh": "预印本首次上线日本轮未直接核对",
+          "en": "The preprint's first posting date was not re-verified this round"
+        }
+      },
+      "verification": "partial",
+      "note": {
+        "zh": "未核实：必须按端点分列，不得给单一倍数区间；无独立复现",
+        "en": "Unverified: figures must be shown per endpoint and never as one fold-change range; no independent replication"
+      }
+    }
+  ],
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "DMS 计算机主动学习对比",
+        "en": "In silico DMS active-learning comparison"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "12 套 DMS 数据集上比较 8 种表示，冻结 pLM 嵌入最佳，并与零样本预测对比（自报）",
+        "en": "Compares eight representations on 12 DMS datasets; frozen pLM embeddings rank best and beat zero-shot prediction (self-reported)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "REGN10987 抗体工程",
+        "en": "REGN10987 antibody engineering"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "5 轮主动学习，命中率上升，终产物亲和力进入纳摩尔级（自报）",
+        "en": "Five active-learning rounds; the hit rate rose and the final product reached nanomolar affinity (self-reported)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "Cas12f、PE2、Bxb1、T7 RNAP 工程",
+        "en": "PsaCas12f, PE2, Bxb1 and T7 RNAP engineering"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "4–8 轮、每轮十余个单点突变；提升倍数口径不一致，未核实",
+        "en": "4-8 rounds of about a dozen single mutants each; the reported fold gains are inconsistent and unverified"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在 4–8 轮、每轮约十余个突变体的预算内，用 pLM 嵌入上的少样本主动学习改良了五个不同蛋白（自报）。",
+    "en": "Developers report that few-shot active learning on pLM embeddings improved five different proteins within 4-8 rounds of about a dozen mutants each (self-reported)."
+  },
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方复现；作者方已申报专利并披露公司身份",
+    "en": "No third-party replication found; the authors disclose patents and company roles"
+  },
+  "background": {
+    "org_profile": {
+      "zh": "学术团队，无公司实体：主体为 Brigham and Women's Hospital/哈佛医学院工程医学部、Mass General Brigham 基因与细胞治疗研究所、Beth Israel Deaconess Medical Center 病毒与疫苗研究中心与 MIT（生物工程系、Koch 研究所），另有东京大学、Inamori Research Institute for Science 与瑞士 St. Gallen 州立医院合作者；论文发表于 Science。",
+      "en": "An academic team with no company: Brigham and Women's Hospital/Harvard Medical School (Division of Engineering in Medicine), the Mass General Brigham Gene and Cell Therapy Institute, the BIDMC Center for Virology and Vaccine Research and MIT (Bioengineering, Koch Institute), with collaborators at the University of Tokyo, the Inamori Research Institute for Science and Kantonsspital St. Gallen. Published in Science."
+    },
+    "funding": {
+      "zh": "论文致谢列出 NIH 多项基金、Impetus Grants、Cystic Fibrosis Foundation、Google Ventures、Pivotal Life Sciences、Yosemite Fund 与 Mass General Brigham 基因与细胞治疗研究所等资助；日方作者由 AMED、JSPS 与 JST 等支持。",
+      "en": "The acknowledgements list several NIH grants, Impetus Grants, the Cystic Fibrosis Foundation, Google Ventures, Pivotal Life Sciences, the Yosemite Fund and the Mass General Brigham Gene and Cell Therapy Institute; the Japanese co-authors are supported by AMED, JSPS and JST."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "无产品与药企合作；通讯作者为 Sherlock Biosciences、Tome Biosciences、Doppler Biosciences、Circle Labs 的联合创始人，部分作者已就该方法申请专利（利益披露，未给专利号）。方法建立在 Meta AI 团队发布的开源蛋白语言模型 ESM-2 之上，与 Meta 无隶属关系。",
+      "en": "No product and no pharma partnership; the corresponding authors co-founded Sherlock Biosciences, Tome Biosciences, Doppler Biosciences and Circle Labs, and several authors have filed patents on the method (disclosed as competing interests, no numbers given). It builds on ESM-2, the open protein language model released by Meta AI, with no affiliation to Meta."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-esm3"
+    ]
+  },
+  "reading_notes": [
+    {
+      "zh": "这是「每个蛋白一套实验」的结果，不能与零样本模型的分数并列比较。",
+      "en": "These are per-protein experimental results and cannot be lined up against zero-shot model scores."
+    },
+    {
+      "zh": "倍数改进的起点各异，不能跨蛋白汇总成一个区间。",
+      "en": "Each fold improvement starts from a different baseline, so they cannot be pooled into one range."
+    },
+    {
+      "zh": "与 [[b:bench-02-proteingym|ProteinGym]] 没有分数关联：12 套 DMS 只作数据来源。",
+      "en": "There is no score relation to [[b:bench-02-proteingym|ProteinGym]]: its 12 DMS sets are only a data source."
+    },
+    {
+      "zh": "每轮样本极小，说明已有活性检测时主动学习比零样本更实用。",
+      "en": "The tiny per-round budget is the point: with an assay in hand, active learning is more practical than zero-shot."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "零配对：无任何站内 benchmark 条目。",
+      "en": "Zero pairings: no site benchmark entry exists."
+    },
+    {
+      "zh": "酶与蛋白工程集的提升倍数口径不一致，已标未核实。",
+      "en": "The enzyme and protein engineering set's fold gains are inconsistent and marked unverified."
+    },
+    {
+      "zh": "全部结果为开发方自报，未检出独立复现。",
+      "en": "All results are developer-reported; no independent replication was found."
+    },
+    {
+      "zh": "自产 wet lab 数据进入训练循环，与纯验证型模型不可直接比较。",
+      "en": "Its own wet-lab data feeds the training loop, so it is not comparable to validation-only models."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1126/science.adr6006",
+      "title": {
+        "zh": "Science 期刊论文",
+        "en": "Science journal paper"
+      },
+      "kind": "journal",
+      "date": {
+        "date": "2025-01-24",
+        "precision": "day",
+        "event_kind": "journal-publication",
+        "basis": {
+          "zh": "Crossref issued",
+          "en": "Crossref issued"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.1126/science.adr6006",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
+      "title": {
+        "zh": "预印本全文（PMC）",
+        "en": "Preprint full text (PMC)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/mat10d/EvolvePro",
+      "title": {
+        "zh": "官方仓库（全量数据）",
+        "en": "Official repository (full data)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/idmjky/EvolvePro",
+      "title": {
+        "zh": "官方仓库（可部署模型）",
+        "en": "Official repository (deployable model)"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "wetlab_validation",
+      "was": {
+        "zh": "用单一倍数区间概括全部工程案例的提升",
+        "en": "A single fold-change range summarised the gains across all engineering cases"
+      },
+      "now": {
+        "zh": "摘要与讨论的区间不一致，按端点分列且不给单一区间（未核实）",
+        "en": "The abstract and discussion ranges disagree, so figures are shown per endpoint and no single range is given (unverified)"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.code_license",
+      "was": {
+        "zh": "代码记为开放，代码许可留空，未写任何使用限制",
+        "en": "Code was listed as open with a blank licence and no usage restrictions"
+      },
+      "now": {
+        "zh": "两个仓库的许可均仅限学术或非营利用途并禁止商用，全量数据版还禁止再分发与修改",
+        "en": "Both repositories' licences limit use to academic or non-profit purposes and bar commercial use; the full-data repository also bars redistribution and modification"
+      },
+      "source_url": "https://github.com/mat10d/EvolvePro/blob/main/LICENSE.txt",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "wetlab_validation[1]",
+    "first_release",
+    "open_status.weights"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/evolvepro/"
+  },
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

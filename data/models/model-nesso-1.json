@@ -1,473 +1,464 @@
 {
- "id": "model-nesso-1",
- "kind": "model",
- "short_slug": "nesso-1",
- "names": {
-  "display": {
-   "zh": "Nesso-1",
-   "en": "Nesso-1"
+  "id": "model-nesso-1",
+  "kind": "model",
+  "short_slug": "nesso-1",
+  "names": {
+    "display": {
+      "zh": "Nesso-1",
+      "en": "Nesso-1"
+    },
+    "full": null,
+    "aliases": [
+      "Nesso-1"
+    ],
+    "ambiguous_aliases": [
+      "Nesso"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "Nesso-1"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一版本，无家族成员",
+    "en": "A single version with no family members"
+  },
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "Nesso"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一版本，无家族成员",
-  "en": "A single version with no family members"
- },
- "domain": "small-molecule",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "开源蛋白-配体亲和力模型，主打以粗粒度结构换取推理速度",
-  "en": "Open protein-ligand affinity model trading coarse-grained structure for inference speed"
- },
- "org": {
-  "names": [
-   "Valence Labs",
-   "Recursion Pharmaceuticals"
+  "one_liner": {
+    "zh": "开源蛋白-配体亲和力模型，主打以粗粒度结构换取推理速度",
+    "en": "Open protein-ligand affinity model trading coarse-grained structure for inference speed"
+  },
+  "org": {
+    "names": [
+      "Valence Labs",
+      "Recursion Pharmaceuticals"
+    ]
+  },
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "US",
+    "CA"
   ],
-  "global_entity_ids": [
-   "recursion-pharmaceuticals"
-  ]
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "US",
-  "CA"
- ],
- "model_class": {
-  "zh": "结构到亲和力（粗粒度共折叠亲和力）",
-  "en": "Structure-to-affinity (coarse-grained co-folding affinity)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "GitHub 代码仓库与 Hugging Face 权重均为 Apache-2.0",
-   "en": "The GitHub code repository and the Hugging Face weights are both Apache-2.0"
-  }
- },
- "first_release": {
-  "date": "2026-07-11",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "权重托管站上的「发布 v1.0.0」提交；同月另有技术报告 PDF，确切日期未取到",
-   "en": "The \"Publish v1.0.0\" commit on the weights host; a technical report PDF appeared the same month with no exact date found"
+  "model_class": {
+    "zh": "结构到亲和力（粗粒度共折叠亲和力）",
+    "en": "Structure-to-affinity (coarse-grained co-folding affinity)"
   },
-  "event_kind": "new-weights",
-  "timestamp_utc": null,
-  "source_url": "https://huggingface.co/api/models/recursionpharma/nesso/commits/main",
-  "verification": "partial",
-  "note": {
-   "zh": "仓库创建日按口径不得作首发；此处取同日的权重发布提交，技术报告确切日仍缺",
-   "en": "Repository creation is inadmissible as a first release; the weights-publication commit of the same day is used instead, and the report's exact date is still missing"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2026-07-11",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "权重发布提交",
-    "en": "Weights publication commit"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/api/models/recursionpharma/nesso/commits/main",
-   "verification": "partial",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "GitHub 代码仓库与 Hugging Face 权重均为 Apache-2.0",
+      "en": "The GitHub code repository and the Hugging Face weights are both Apache-2.0"
+    }
   },
-  "paper_v1": {
-   "date": "2026-08-03",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本 posted 日（登记机构记录；DOI 字符串中的 08-01 不作日期使用）",
-    "en": "Preprint posted date (registry record; the 08-01 in the DOI string is not used as a date)"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
-   "verification": "verified",
-   "note": null
+  "first_release": {
+    "date": "2026-07-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "权重托管站上的「发布 v1.0.0」提交；同月另有技术报告 PDF，确切日期未取到",
+      "en": "The \"Publish v1.0.0\" commit on the weights host; a technical report PDF appeared the same month with no exact date found"
+    },
+    "event_kind": "new-weights",
+    "timestamp_utc": null,
+    "source_url": "https://huggingface.co/api/models/recursionpharma/nesso/commits/main",
+    "verification": "partial",
+    "note": {
+      "zh": "仓库创建日按口径不得作首发；此处取同日的权重发布提交，技术报告确切日仍缺",
+      "en": "Repository creation is inadmissible as a first release; the weights-publication commit of the same day is used instead, and the report's exact date is still missing"
+    }
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": {
-   "date": "2026-07-11",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "权重托管站发布提交",
-    "en": "Weights host publication commit"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/recursionpharma/nesso",
-   "verification": "partial",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2026-07-11",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "权重发布提交",
+        "en": "Weights publication commit"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/api/models/recursionpharma/nesso/commits/main",
+      "verification": "partial",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2026-08-03",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本 posted 日（登记机构记录；DOI 字符串中的 08-01 不作日期使用）",
+        "en": "Preprint posted date (registry record; the 08-01 in the DOI string is not used as a date)"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": {
+      "date": "2026-07-11",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "权重托管站发布提交",
+        "en": "Weights host publication commit"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/recursionpharma/nesso",
+      "verification": "partial",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-08-03",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "预印本上线（登记机构 posted 日）",
-   "en": "Preprint posted (registry posted date)"
+  "latest_update": {
+    "date": "2026-08-03",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "预印本上线（登记机构 posted 日）",
+      "en": "Preprint posted (registry posted date)"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
+    "verification": "verified",
+    "description": {
+      "zh": "预印本于 2026-08-03 上线；此后权重托管站只有模型卡与图片资源编辑（配置 2026-07-28、图 2026-08-06）",
+      "en": "The preprint went up on 2026-08-03; later activity on the weights host is model-card and asset edits only (config 2026-07-28, figures 2026-08-06)"
+    },
+    "note": {
+      "zh": "原 kind 记为「未检出发布后更新」，与说明直接矛盾，已改为预印本上线",
+      "en": "The kind previously read \"no update since release\", which contradicted the description; corrected to preprint posted"
+    }
   },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
-  "verification": "verified",
-  "description": {
-   "zh": "预印本于 2026-08-03 上线；此后权重托管站只有模型卡与图片资源编辑（配置 2026-07-28、图 2026-08-06）",
-   "en": "The preprint went up on 2026-08-03; later activity on the weights host is model-card and asset edits only (config 2026-07-28, figures 2026-08-06)"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有权重发布与预印本",
+    "en": "Weights release and preprint within 12 months"
   },
-  "note": {
-   "zh": "原 kind 记为「未检出发布后更新」，与说明直接矛盾，已改为预印本上线",
-   "en": "The kind previously read \"no update since release\", which contradicted the description; corrected to preprint posted"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有权重发布与预印本",
-  "en": "Weights release and preprint within 12 months"
- },
- "what_it_does": {
-  "zh": "沿用 [[m:model-boltz-2|Boltz-2]] 的公开训练数据与优化框架，去掉其中的原子级扩散模块，用粗粒度姿态换推理速度，思路与 [[m:model-terrabind|TerraBind]] 一致；输出蛋白-配体结合亲和力预测，定位是大规模虚拟筛选的前置过滤。",
-  "en": "Reuses the public training data and optimisation framework of [[m:model-boltz-2|Boltz-2]] but drops its atom-level diffusion module, trading coarse-grained poses for inference speed in the same spirit as [[m:model-terrabind|TerraBind]]; it outputs protein-ligand binding affinity and is positioned as a prefilter for large virtual screens."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "沿用 [[m:model-boltz-2|Boltz-2]] 的公开训练数据与优化流程",
-    "en": "Reuses the public training data and optimisation procedure of [[m:model-boltz-2|Boltz-2]]"
-   },
-   "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf"
+  "what_it_does": {
+    "zh": "沿用 [[m:model-boltz-2|Boltz-2]] 的公开训练数据与优化框架，去掉其中的原子级扩散模块，用粗粒度姿态换推理速度，思路与 [[m:model-terrabind|TerraBind]] 一致；输出蛋白-配体结合亲和力预测，定位是大规模虚拟筛选的前置过滤。",
+    "en": "Reuses the public training data and optimisation framework of [[m:model-boltz-2|Boltz-2]] but drops its atom-level diffusion module, trading coarse-grained poses for inference speed in the same spirit as [[m:model-terrabind|TerraBind]]; it outputs protein-ligand binding affinity and is positioned as a prefilter for large virtual screens."
   },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "沿用 [[m:model-boltz-2|Boltz-2]] 的公开训练数据与优化流程",
+        "en": "Reuses the public training data and optimisation procedure of [[m:model-boltz-2|Boltz-2]]"
+      },
+      "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "无自产湿实验训练数据",
+        "en": "No own wet-lab training data"
+      },
+      "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "内部生化 assay 是已有数据上的留出评测，不是新做的湿实验；使用规模未公开",
+        "en": "Internal biochemical assays are held-out evaluation on existing data rather than new wet-lab work; the scale in internal projects is not disclosed"
+      },
+      "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf"
+    }
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "无自产湿实验训练数据",
-    "en": "No own wet-lab training data"
-   },
-   "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "内部生化 assay 是已有数据上的留出评测，不是新做的湿实验；使用规模未公开",
-    "en": "Internal biochemical assays are held-out evaluation on existing data rather than new wet-lab work; the scale in internal projects is not disclosed"
-   },
-   "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-31-foldbench",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "技术报告点名该 benchmark，但基线数字转引他文并自承过滤条件不同，属改协议自报",
-    "en": "The report names the benchmark while copying baselines from another paper and conceding different filtering, so it is self-reported on a modified protocol"
-   }
-  },
-  {
-   "benchmark_id": "bench-05-posebusters",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "同句点名；姿态为粗粒度，物理有效性检查未按全原子方式执行",
-    "en": "Named in the same sentence; poses are coarse-grained so the physical-validity checks are not run as on all-atom predictions"
-   }
-  },
-  {
-   "benchmark_id": "bench-30-plinder",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "同句点名的第三个结构 benchmark，指标与基线来源、过滤限定相同",
-    "en": "The third structural benchmark named in the same sentence, with the same metrics, baseline sourcing and filtering caveat"
-   }
-  },
-  {
-   "benchmark_id": "bench-01-casp",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "对已发布赛季亲和力集（140 个复合物、2 个靶点）的赛后复用，非参赛",
-    "en": "Post-hoc use of a released round's affinity set (140 complexes, two targets), not participation in the blind round"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "公开亲和力基准（站外）",
-    "en": "Public affinity benchmarks (off-site)"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "一个病毒蛋白酶化合物集与多个自由能计算对照集上报告相关性，基线多转引他文",
-    "en": "Correlation reported on a viral-protease compound set and several free-energy comparison sets, with baselines largely copied from other papers"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "虚筛类分子活性基准（站外）",
-    "en": "Virtual-screening activity benchmark (off-site)"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "报告平均精度与富集指标，基线取自被对照模型的论文",
-    "en": "Average precision and enrichment reported, with baselines taken from the comparison model's paper"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "25 个内部生化 assay",
-    "en": "25 internal biochemical assays"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "化合物加权相关性对比；报告自承部分 assay 上提升有限",
-    "en": "Compound-weighted correlation comparison; the report concedes limited gains on some assays"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "推理速度对比",
-    "en": "Inference speed comparison"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "三个内部靶点各 10 个化合物、单卡设置下与对照模型比吞吐；公司口径另有更高倍数（二手）",
-    "en": "Throughput compared with the baseline on three internal targets of ten compounds each on a single accelerator; a higher multiple circulates in company remarks (second-hand)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：这是一个开源粗粒度共折叠亲和力模型，推理比对照模型快一个量级以上，在其所选的公开亲和力与结构 benchmark 上持平或更好，同时自承多为分布内、零样本泛化有限。",
-  "en": "Developers report: an open coarse-grained co-folding affinity model more than an order of magnitude faster than the baseline, matching or beating it on their chosen public affinity and structure benchmarks, while cautioning that these are largely in-distribution with limited zero-shot generalisation."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方评测；所有数字出自技术报告，基线多为转引",
-  "en": "No third-party evaluation found; all figures come from the technical report and most baselines are copied"
- },
- "background": {
-  "org_profile": {
-   "zh": "技术报告署名 Valence Labs 与 Recursion：Valence Labs 是 Recursion Pharmaceuticals（纳斯达克 RXRX，总部盐湖城）旗下设在蒙特利尔的 AI 研究部门。Recursion 2024-11 完成对英国 Exscientia 的收购；2026-01-01 起由新任首席执行官领导，原首席执行官转任董事长后于 2026-06 卸任、改任战略顾问。",
-   "en": "The technical report is signed by Valence Labs and Recursion: Valence Labs is the Montreal-based AI research unit of Recursion Pharmaceuticals (Nasdaq: RXRX, Salt Lake City). Recursion completed its acquisition of the UK's Exscientia in 2024-11; a new chief executive has led it since 2026-01-01, and the former chief executive became chair, then left the board in 2026-06 to serve as strategic adviser."
-  },
-  "funding": null,
-  "products_partnerships": {
-   "zh": "Recursion 与麻省理工学院团队于 2025-06 共同发布前代共折叠亲和力模型 [[m:model-boltz-2|Boltz-2]]，该团队其后独立成公益公司（见 [[m:model-boltzgen|BoltzGen]] 记录）；本模型是前代的精简提速版，并明确参考 [[m:model-terrabind|TerraBind]]。",
-   "en": "Recursion co-released the predecessor co-folding affinity model [[m:model-boltz-2|Boltz-2]] with an MIT team in 2025-06; that team later spun out as a public benefit corporation (see the [[m:model-boltzgen|BoltzGen]] record). This model is a slimmed, faster version of that predecessor and explicitly draws on [[m:model-terrabind|TerraBind]]."
-  },
-  "related_models": [
-   "model-boltz-2",
-   "model-terrabind",
-   "model-boltzgen",
-   "model-aqaffinity"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-31-foldbench",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "技术报告点名该 benchmark，但基线数字转引他文并自承过滤条件不同，属改协议自报",
+        "en": "The report names the benchmark while copying baselines from another paper and conceding different filtering, so it is self-reported on a modified protocol"
+      }
+    },
+    {
+      "benchmark_id": "bench-05-posebusters",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "同句点名；姿态为粗粒度，物理有效性检查未按全原子方式执行",
+        "en": "Named in the same sentence; poses are coarse-grained so the physical-validity checks are not run as on all-atom predictions"
+      }
+    },
+    {
+      "benchmark_id": "bench-30-plinder",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "同句点名的第三个结构 benchmark，指标与基线来源、过滤限定相同",
+        "en": "The third structural benchmark named in the same sentence, with the same metrics, baseline sourcing and filtering caveat"
+      }
+    },
+    {
+      "benchmark_id": "bench-01-casp",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "对已发布赛季亲和力集（140 个复合物、2 个靶点）的赛后复用，非参赛",
+        "en": "Post-hoc use of a released round's affinity set (140 complexes, two targets), not participation in the blind round"
+      }
+    }
   ],
-  "funding_null_reason": {
-   "zh": "Valence Labs 是 Recursion 内部部门，无独立融资；母公司为上市公司，融资见 [[m:model-mole|MolE]] 记录。",
-   "en": "Valence Labs is an internal unit of Recursion with no separate financing; the listed parent's financing is covered in the [[m:model-mole|MolE]] record."
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "公开亲和力基准（站外）",
+        "en": "Public affinity benchmarks (off-site)"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "一个病毒蛋白酶化合物集与多个自由能计算对照集上报告相关性，基线多转引他文",
+        "en": "Correlation reported on a viral-protease compound set and several free-energy comparison sets, with baselines largely copied from other papers"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "虚筛类分子活性基准（站外）",
+        "en": "Virtual-screening activity benchmark (off-site)"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "报告平均精度与富集指标，基线取自被对照模型的论文",
+        "en": "Average precision and enrichment reported, with baselines taken from the comparison model's paper"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "25 个内部生化 assay",
+        "en": "25 internal biochemical assays"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "化合物加权相关性对比；报告自承部分 assay 上提升有限",
+        "en": "Compound-weighted correlation comparison; the report concedes limited gains on some assays"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "推理速度对比",
+        "en": "Inference speed comparison"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "三个内部靶点各 10 个化合物、单卡设置下与对照模型比吞吐；公司口径另有更高倍数（二手）",
+        "en": "Throughput compared with the baseline on three internal targets of ten compounds each on a single accelerator; a higher multiple circulates in company remarks (second-hand)"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：这是一个开源粗粒度共折叠亲和力模型，推理比对照模型快一个量级以上，在其所选的公开亲和力与结构 benchmark 上持平或更好，同时自承多为分布内、零样本泛化有限。",
+    "en": "Developers report: an open coarse-grained co-folding affinity model more than an order of magnitude faster than the baseline, matching or beating it on their chosen public affinity and structure benchmarks, while cautioning that these are largely in-distribution with limited zero-shot generalisation."
   },
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "亮点是速度而非精度突破，适合做虚筛前置过滤。",
-   "en": "The headline is speed rather than an accuracy breakthrough, which suits prefiltering in virtual screens."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方评测；所有数字出自技术报告，基线多为转引",
+    "en": "No third-party evaluation found; all figures come from the technical report and most baselines are copied"
   },
-  {
-   "zh": "三个结构 benchmark 的条目都是改协议自报：过滤条件自承与被引论文不同，姿态为粗粒度。",
-   "en": "All three structural benchmark entries are self-reported on a modified protocol: filtering admittedly differs from the cited paper and the poses are coarse-grained."
+  "background": {
+    "org_profile": {
+      "zh": "技术报告署名 Valence Labs 与 Recursion：Valence Labs 是 Recursion Pharmaceuticals（纳斯达克 RXRX，总部盐湖城）旗下设在蒙特利尔的 AI 研究部门。Recursion 2024-11 完成对英国 Exscientia 的收购；2026-01-01 起由新任首席执行官领导，原首席执行官转任董事长后于 2026-06 卸任、改任战略顾问。",
+      "en": "The technical report is signed by Valence Labs and Recursion: Valence Labs is the Montreal-based AI research unit of Recursion Pharmaceuticals (Nasdaq: RXRX, Salt Lake City). Recursion completed its acquisition of the UK's Exscientia in 2024-11; a new chief executive has led it since 2026-01-01, and the former chief executive became chair, then left the board in 2026-06 to serve as strategic adviser."
+    },
+    "funding": null,
+    "products_partnerships": {
+      "zh": "Recursion 与麻省理工学院团队于 2025-06 共同发布前代共折叠亲和力模型 [[m:model-boltz-2|Boltz-2]]，该团队其后独立成公益公司（见 [[m:model-boltzgen|BoltzGen]] 记录）；本模型是前代的精简提速版，并明确参考 [[m:model-terrabind|TerraBind]]。",
+      "en": "Recursion co-released the predecessor co-folding affinity model [[m:model-boltz-2|Boltz-2]] with an MIT team in 2025-06; that team later spun out as a public benefit corporation (see the [[m:model-boltzgen|BoltzGen]] record). This model is a slimmed, faster version of that predecessor and explicitly draws on [[m:model-terrabind|TerraBind]]."
+    },
+    "related_models": [
+      "model-boltz-2",
+      "model-terrabind",
+      "model-boltzgen",
+      "model-aqaffinity"
+    ],
+    "funding_null_reason": {
+      "zh": "Valence Labs 是 Recursion 内部部门，无独立融资；母公司为上市公司，融资见 [[m:model-mole|MolE]] 记录。",
+      "en": "Valence Labs is an internal unit of Recursion with no separate financing; the listed parent's financing is covered in the [[m:model-mole|MolE]] record."
+    },
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "[[b:bench-01-casp|CASP]] 条目是赛后复用已发布亲和力集，不是参赛，不计入报告数。",
-   "en": "The [[b:bench-01-casp|CASP]] entry is post-hoc reuse of a released affinity set, not participation, and does not count toward reported benchmarks."
+  "reading_notes": [
+    {
+      "zh": "亮点是速度而非精度突破，适合做虚筛前置过滤。",
+      "en": "The headline is speed rather than an accuracy breakthrough, which suits prefiltering in virtual screens."
+    },
+    {
+      "zh": "三个结构 benchmark 的条目都是改协议自报：过滤条件自承与被引论文不同，姿态为粗粒度。",
+      "en": "All three structural benchmark entries are self-reported on a modified protocol: filtering admittedly differs from the cited paper and the poses are coarse-grained."
+    },
+    {
+      "zh": "[[b:bench-01-casp|CASP]] 条目是赛后复用已发布亲和力集，不是参赛，不计入报告数。",
+      "en": "The [[b:bench-01-casp|CASP]] entry is post-hoc reuse of a released affinity set, not participation, and does not count toward reported benchmarks."
+    },
+    {
+      "zh": "报告自承泛化有限，且在一个基准上分子量这类朴素基线几乎同样好，不宜外推到新靶点。",
+      "en": "The report concedes limited generalisation and notes that on one benchmark a naive molecular-weight baseline is almost as good, so results should not be extrapolated to new targets."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "所有数字为开发方自报，基线多转引他文，无第三方复算。",
+      "en": "All figures are self-reported with baselines mostly copied from other papers and no third-party recomputation."
+    },
+    {
+      "zh": "首发依据含仓库创建成分，技术报告确切日期未取到，标部分核实。",
+      "en": "The first-release basis partly rests on repository creation and the report's exact date is missing; partly verified."
+    },
+    {
+      "zh": "速度倍数有两个口径（技术报告与公司公开发言），后者仅二手。",
+      "en": "The speed multiple has two framings (technical report and company remarks), the latter second-hand only."
+    },
+    {
+      "zh": "内部 assay 的使用规模未公开。",
+      "en": "The scale of internal assay use is not disclosed."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "title": {
+        "zh": "技术报告 PDF",
+        "en": "Technical report PDF"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/recursionpharma/nesso",
+      "title": {
+        "zh": "权重与模型卡",
+        "en": "Weights and model card"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
+      "title": {
+        "zh": "预印本登记记录",
+        "en": "Preprint registry record"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/api/models/recursionpharma/nesso/commits/main",
+      "title": {
+        "zh": "权重托管站提交历史",
+        "en": "Weights host commit history"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update_kind",
+      "was": "未检出发布后更新",
+      "now": "预印本上线（2026-08-03）",
+      "source_url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "benchmarks_reported",
+      "was": "零配对（无 Top30 配对）",
+      "now": "三项结构 benchmark 为改协议自报、一项为赛后数据复用；模型离开零配对名单",
+      "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "release_milestones.paper_v1",
+      "was": "预印本 2026-08-01（DOI 字符串）",
+      "now": "2026-08-03（登记机构 posted 日）",
+      "source_url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://finviz.com/news/349662/recursion-announces-board-transition",
+      "date_found": "2026-12-09"
+    },
+    {
+      "field": "open_status.code",
+      "was": {
+        "zh": "未检出独立代码仓库（code 记为 unclear）",
+        "en": "No separate code repository found (code recorded as unclear)"
+      },
+      "now": {
+        "zh": "代码在 GitHub recursionpharma/nesso，Apache-2.0（code 记为 open）",
+        "en": "Code is on GitHub at recursionpharma/nesso under Apache-2.0 (code recorded as open)"
+      },
+      "source_url": "https://github.com/recursionpharma/nesso/blob/main/LICENSE",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.first_public_evidence",
+    "release_milestones.weights_release",
+    "training_data.b_private_licensed",
+    "open_status.code",
+    "other_evaluations[3]"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/nesso-1/"
   },
-  {
-   "zh": "报告自承泛化有限，且在一个基准上分子量这类朴素基线几乎同样好，不宜外推到新靶点。",
-   "en": "The report concedes limited generalisation and notes that on one benchmark a naive molecular-weight baseline is almost as good, so results should not be extrapolated to new targets."
-  }
- ],
- "caveats": [
-  {
-   "zh": "所有数字为开发方自报，基线多转引他文，无第三方复算。",
-   "en": "All figures are self-reported with baselines mostly copied from other papers and no third-party recomputation."
+  "names_full_null_reason": {
+    "zh": "技术报告未给展开全名",
+    "en": "The technical report gives no expanded name"
   },
-  {
-   "zh": "首发依据含仓库创建成分，技术报告确切日期未取到，标部分核实。",
-   "en": "The first-release basis partly rests on repository creation and the report's exact date is missing; partly verified."
+  "n_benchmarks_reported": {
+    "counted": 3,
+    "by_relation": {
+      "self-reported-modified-protocol": 3,
+      "retrospective-dataset-use": 1
+    }
   },
-  {
-   "zh": "速度倍数有两个口径（技术报告与公司公开发言），后者仅二手。",
-   "en": "The speed multiple has two framings (technical report and company remarks), the latter second-hand only."
-  },
-  {
-   "zh": "内部 assay 的使用规模未公开。",
-   "en": "The scale of internal assay use is not disclosed."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "title": {
-    "zh": "技术报告 PDF",
-    "en": "Technical report PDF"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/recursionpharma/nesso",
-   "title": {
-    "zh": "权重与模型卡",
-    "en": "Weights and model card"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
-   "title": {
-    "zh": "预印本登记记录",
-    "en": "Preprint registry record"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/api/models/recursionpharma/nesso/commits/main",
-   "title": {
-    "zh": "权重托管站提交历史",
-    "en": "Weights host commit history"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update_kind",
-   "was": "未检出发布后更新",
-   "now": "预印本上线（2026-08-03）",
-   "source_url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "benchmarks_reported",
-   "was": "零配对（无 Top30 配对）",
-   "now": "三项结构 benchmark 为改协议自报、一项为赛后数据复用；模型离开零配对名单",
-   "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "release_milestones.paper_v1",
-   "was": "预印本 2026-08-01（DOI 字符串）",
-   "now": "2026-08-03（登记机构 posted 日）",
-   "source_url": "https://api.crossref.org/works/10.64898/2026.08.01.742196",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://finviz.com/news/349662/recursion-announces-board-transition",
-   "date_found": "2026-12-09"
-  },
-  {
-   "field": "open_status.code",
-   "was": {
-    "zh": "未检出独立代码仓库（code 记为 unclear）",
-    "en": "No separate code repository found (code recorded as unclear)"
-   },
-   "now": {
-    "zh": "代码在 GitHub recursionpharma/nesso，Apache-2.0（code 记为 open）",
-    "en": "Code is on GitHub at recursionpharma/nesso under Apache-2.0 (code recorded as open)"
-   },
-   "source_url": "https://github.com/recursionpharma/nesso/blob/main/LICENSE",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.first_public_evidence",
-  "release_milestones.weights_release",
-  "training_data.b_private_licensed",
-  "open_status.code",
-  "other_evaluations[3]"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-nesso-1/",
-  "en": "/bio/benchmark/models/nesso-1/"
- },
- "names_full_null_reason": {
-  "zh": "技术报告未给展开全名",
-  "en": "The technical report gives no expanded name"
- },
- "n_benchmarks_reported": {
-  "counted": 3,
-  "by_relation": {
-   "self-reported-modified-protocol": 3,
-   "retrospective-dataset-use": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库有开发公司页，但无该模型页",
-  "en": "The site-wide entity library has a page for the company but not for the model"
- },
- "status_head": null
+  "status_head": null
 }

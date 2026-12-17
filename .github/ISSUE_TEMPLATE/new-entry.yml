@@ -1,0 +1,28 @@
+name: New model or benchmark
+description: Propose a model or benchmark that is missing
+labels: [new-entry]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Model, Benchmark]
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Paper, repository, leaderboard, official page
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Why it belongs here

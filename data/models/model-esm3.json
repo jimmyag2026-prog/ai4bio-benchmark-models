@@ -1,589 +1,583 @@
 {
- "id": "model-esm3",
- "kind": "model",
- "short_slug": "esm3",
- "names": {
-  "display": {
-   "zh": "ESM3",
-   "en": "ESM3"
-  },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 ESM3，无展开全名",
-   "en": "Official materials use ESM3 only, with no expanded name"
-  },
-  "aliases": [
-   "ESM3",
-   "esm3-sm-open-v1",
-   "ESM-3"
-  ],
-  "ambiguous_aliases": [
-   "ESM",
-   "ESM2"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "开放小模型与更大的 API 版本属同一模型的规格差异，不按家族拆分",
-  "en": "The open small model and the larger API version are size variants of one model, not a family"
- },
- "domain": "protein",
- "domains_secondary": [
-  "generation",
-  "structure"
- ],
- "one_liner": {
-  "zh": "多模态生成式蛋白语言模型，序列、结构、功能可互为 prompt",
-  "en": "Multimodal generative protein language model; sequence, structure and function prompt each other"
- },
- "org": {
-  "names": [
-   "EvolutionaryScale",
-   "Biohub"
-  ],
-  "global_entity_ids": [
-   "evolutionary-scale"
-  ]
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "pLM / 设计（多模态生成）",
-  "en": "pLM / design (multimodal generation)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT (esm3-sm-open-v1, per the Hugging Face model card and repository LICENSE.md; Hugging Face metadata carries no licence tag); larger ESM3 models only via the Biohub platform API",
-  "code_license": "MIT (LICENSE.md is the standard MIT text; GitHub shows NOASSERTION because of a non-standard header)",
-  "license_changed": {
-   "date": "2026-05-27",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "代码仓库 LICENSE.md 由非商业许可表改为 MIT 全文",
-    "en": "Repository LICENSE.md changed from a non-commercial licence table to the full MIT text"
-   },
-   "event_kind": "documentation-update",
-   "timestamp_utc": "2026-05-27T11:41:49Z",
-   "source_url": "https://github.com/Biohub/esm/commits/main/LICENSE.md",
-   "verification": "verified",
-   "note": {
-    "zh": "HF 模型卡 2026-05-28 改写为 MIT，2026-06-04 撤除同意门槛",
-    "en": "The model card switched to MIT on 2026-05-28 and the consent gate was removed on 2026-06-04"
-   }
-  },
-  "note": {
-   "zh": "开放小模型与代码自 2026-05 起改为 MIT，HF 无门槛；大模型只经平台 API；须遵守可接受使用政策",
-   "en": "Since May 2026 the open small model and code are MIT with no gate on Hugging Face; larger models are API-only; an acceptable use policy applies"
-  }
- },
- "first_release": {
-  "date": "2024-06-25",
-  "precision": "day",
-  "event_kind": "new-weights",
-  "basis": {
-   "zh": "开发方 ESM3 发布博客，同日在模型托管平台放出 esm3-sm-open-v1 权重",
-   "en": "Developer ESM3 release blog, with esm3-sm-open-v1 weights posted on a model host the same day"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://www.evolutionaryscale.ai/blog/esm3-release",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-06-25",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "发布博客与开放权重，最早可证公开证据",
-    "en": "Release blog and open weights, the earliest provable public evidence"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://www.evolutionaryscale.ai/blog/esm3-release",
-   "verification": "verified",
-   "note": null
-  },
-  "paper_v1": {
-   "date": "2024-07-02",
-   "precision": "day",
-   "event_kind": "paper-revision",
-   "basis": {
-    "zh": "bioRxiv 预印本（2024.07.01.600583）",
-    "en": "bioRxiv preprint (2024.07.01.600583)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": {
-   "date": "2025-01-16",
-   "precision": "day",
-   "event_kind": "journal-publication",
-   "basis": {
-    "zh": "Science 在线（刊期 2025-02-21）",
-    "en": "Science online (issue 2025-02-21)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1126/science.ads0018",
-   "verification": "unverified",
-   "note": {
-    "zh": "日级在线日期未核实：登记来源无「published-online」字段，只有创建日与刊期",
-    "en": "Day-level online date unverified: the registry source has no published-online field, only a created date and the print issue"
-   }
-  },
-  "code_release": null,
-  "weights_release": {
-   "date": "2024-06-25",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "开放小模型权重随发布博客上线",
-    "en": "Open small-model weights posted with the release blog"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://www.evolutionaryscale.ai/blog/esm3-release",
-   "verification": "verified",
-   "note": null
-  },
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2024-06-25",
-   "precision": "day",
-   "event_kind": "product-update",
-   "basis": {
-    "zh": "开发方发布博客",
-    "en": "Developer release blog"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://www.evolutionaryscale.ai/blog/esm3",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2025-01-16",
-  "precision": "day",
-  "event_kind": "journal-publication",
-  "basis": {
-   "zh": "Science 正式发表（在线 2025-01，刊期 2025-02-21）与 API 公测",
-   "en": "Science publication (online 2025-01, issue 2025-02-21) plus the API public beta"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1126/science.ads0018",
-  "verification": "partial",
-  "note": {
-   "zh": "日级日期未核实，见 journal_online 注",
-   "en": "Day-level date unverified; see the journal_online note"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "SDK 持续更新至 v3.4.x，但未见 ESM3 新权重",
-  "en": "The SDK is updated through v3.4.x, with no new ESM3 weights"
- },
- "what_it_does": {
-  "zh": "把序列、三维结构与功能注释都 token 化，在同一个 Transformer 里做掩码生成，任意模态都能作 prompt 生成其他模态，定位是可编程的蛋白设计。这与只做序列表征的同门 [[m:model-esm-c|ESM C]] 分工不同。",
-  "en": "Tokenizes sequence, three-dimensional structure and function annotations and runs masked generation in one transformer, so any modality can prompt any other; the pitch is programmable protein design. That is a different job from its representation-only sibling [[m:model-esm-c|ESM C]]."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "UniRef、MGnify、JGI、OAS、PDB、AFDB 等；最大模型用 2.78B 条天然蛋白，含预测结构与合成数据后合计 3.15B 条序列、2.36 亿个结构、5.39 亿条带功能注释蛋白",
-    "en": "UniRef, MGnify, JGI, OAS, PDB, AFDB and others; 2.78B natural proteins for the largest model, or 3.15B sequences, 236M structures and 539M function-annotated proteins once predicted and synthetic data are included"
-   },
-   "source_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": {
-    "zh": "论文所列数据源均为公开库，未披露私有授权数据",
-    "en": "All listed sources are public databases; no licensed private data disclosed"
-   },
-   "source_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "esmGFP 设计经湿实验测试，未见回灌训练的说法",
-    "en": "The esmGFP designs were wet-lab tested, with no claim of feeding results back into training"
-   },
-   "source_url": "https://www.evolutionaryscale.ai/blog/esm3"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "esmGFP 荧光蛋白设计",
-    "en": "esmGFP fluorescent-protein design"
-   },
-   "modality": "fluorescent protein",
-   "targets": null,
-   "designs_tested": 96,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "两轮各 96 条生成设计送测；博客未给命中数，故不给命中率",
-    "en": "Two rounds of 96 generated designs each were tested; the blog gives no hit count, so no hit rate is stated"
-   },
-   "success_rate": null,
-   "affinity_best": null,
-   "version": "developer blog",
-   "source_type": "self",
-   "source_url": "https://www.evolutionaryscale.ai/blog/esm3",
-   "date": {
-    "date": "2024-06-25",
-    "precision": "day",
-    "event_kind": "product-update",
-    "basis": {
-     "zh": "发布博客同日公布",
-     "en": "Published with the release blog"
+  "id": "model-esm3",
+  "kind": "model",
+  "short_slug": "esm3",
+  "names": {
+    "display": {
+      "zh": "ESM3",
+      "en": "ESM3"
     },
-    "timestamp_utc": null,
-    "source_url": "https://www.evolutionaryscale.ai/blog/esm3",
-    "verification": "verified",
-    "note": null
-   },
-   "verification": "verified",
-   "note": {
-    "zh": "站上原写「合成」，应为「测试」；第二轮有设计亮度与天然蛋白相当。开发方自做，非独立复现。",
-    "en": "The site said 'synthesized' where it should say 'tested'; round two produced designs as bright as the natural protein. Developer-run, not an independent replication."
-   }
-  }
- ],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-02-proteingym",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "DMS substitutions zero-shot, maintainer-run summary table (updated 2025-06-13); open 1.4B entry",
-   "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "条目由 benchmark 维护者运行，对应开放小模型，不代表更大的 API 版本",
-    "en": "The entry was run by the benchmark maintainers on the open small model and does not stand for the larger API version"
-   }
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 ESM3，无展开全名",
+      "en": "Official materials use ESM3 only, with no expanded name"
+    },
+    "aliases": [
+      "ESM3",
+      "esm3-sm-open-v1",
+      "ESM-3"
+    ],
+    "ambiguous_aliases": [
+      "ESM",
+      "ESM2"
+    ]
   },
-  {
-   "benchmark_id": "bench-40-motifbench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "MotifBench submission leaderboard (2025-05 submission)",
-   "source_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high",
-   "verification": "verified",
-   "note": null
+  "family": null,
+  "family_null_reason": {
+    "zh": "开放小模型与更大的 API 版本属同一模型的规格差异，不按家族拆分",
+    "en": "The open small model and the larger API version are size variants of one model, not a family"
   },
-  {
-   "benchmark_id": "bench-34-abbibench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "benchmark-registered entry",
-   "source_url": null,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "出处只是本站自己的页面，未打开原始文档，按未核实显示",
-    "en": "The basis is the site's own page with no primary document opened, so it displays as unverified"
-   }
+  "domain": "protein",
+  "domains_secondary": [
+    "generation",
+    "structure"
+  ],
+  "one_liner": {
+    "zh": "多模态生成式蛋白语言模型，序列、结构、功能可互为 prompt",
+    "en": "Multimodal generative protein language model; sequence, structure and function prompt each other"
   },
-  {
-   "benchmark_id": "bench-01-casp",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "self",
-   "counted": false,
-   "eval_set": "CASP14 (71 targets) and CASP15 (70 targets) time-held-out structure and contact prediction",
-   "source_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "赛后时间留出复用，不是参赛；论文未报 CASP16",
-    "en": "Post-hoc reuse of a time split, not participation; the paper does not report CASP16"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "esmGFP 设计验证",
-    "en": "esmGFP design validation"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "两轮各 96 条设计的湿实验测试，是开发方的主打案例，不在站内 44 项之列",
-    "en": "Wet-lab testing of two rounds of 96 designs; the developers' flagship case, outside the site's 44 benchmarks"
-   },
-   "source_type": "self"
+  "org": {
+    "names": [
+      "EvolutionaryScale",
+      "Biohub"
+    ]
   },
-  {
-   "label": {
-    "zh": "病毒蛋白掉点观察",
-    "en": "Viral-protein weakness noted by maintainers"
-   },
-   "category": "third-party-commentary",
-   "detail": {
-    "zh": "benchmark 维护者观察到 ESM 系在病毒蛋白上明显变差，且零样本能力在约 1B–4B 参数后进入平台",
-    "en": "Benchmark maintainers note that the ESM line degrades markedly on viral proteins and that zero-shot ability plateaus beyond roughly 1B-4B parameters"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：三模态可互为 prompt 的生成能力能做出全新功能蛋白，并据此生成了与最近已知荧光蛋白序列一致性约 58% 的 esmGFP（自报）。",
-  "en": "Developers report: prompting across all three modalities yields genuinely new functional proteins, demonstrated by esmGFP at about 58% sequence identity to the nearest known fluorescent protein (self-reported)."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "[[b:bench-02-proteingym|ProteinGym]] 与 [[b:bench-40-motifbench|MotifBench]] 的条目由组织方运行；湿实验未检出独立复现。",
-  "en": "The [[b:bench-02-proteingym|ProteinGym]] and [[b:bench-40-motifbench|MotifBench]] entries were run by the organizers; no independent replication of the wet lab was found."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "EvolutionaryScale 是公益公司，由 Meta 于 2023 年解散的蛋白 AI 团队成员创立（成立月份各来源不一）；2025-11-06 团队并入非营利医学研究机构 Biohub（原称 Chan Zuckerberg Biohub，由 Chan Zuckerberg Initiative 支持），条款未披露，官网现称其已是 Biohub 的一部分。",
-   "en": "EvolutionaryScale, a public benefit company, was founded by members of the protein AI team Meta disbanded in 2023 (sources differ on the month). On 2025-11-06 the team joined Biohub (formerly Chan Zuckerberg Biohub), a nonprofit medical research organization supported by the Chan Zuckerberg Initiative, on undisclosed terms; its website now says it is part of Biohub."
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "US"
+  ],
+  "model_class": {
+    "zh": "pLM / 设计（多模态生成）",
+    "en": "pLM / design (multimodal generation)"
   },
-  "funding": {
-   "zh": "2024-06-25 据媒体报道完成超过 1.42 亿美元种子轮，由 Lux Capital 与两位个人投资者领投，Amazon 与 NVentures（NVIDIA 风投）参投，公司博客未写融资数字，估值未披露；并入 Biohub 的交易条款未披露。",
-   "en": "On 2024-06-25 media reported a seed round of over US$142M led by Lux Capital and two individual investors, joined by Amazon and NVentures (NVIDIA's venture arm); the company blog gave no figure and no valuation was disclosed. Terms of the Biohub transaction were not disclosed."
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT (esm3-sm-open-v1, per the Hugging Face model card and repository LICENSE.md; Hugging Face metadata carries no licence tag); larger ESM3 models only via the Biohub platform API",
+    "code_license": "MIT (LICENSE.md is the standard MIT text; GitHub shows NOASSERTION because of a non-standard header)",
+    "license_changed": {
+      "date": "2026-05-27",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "代码仓库 LICENSE.md 由非商业许可表改为 MIT 全文",
+        "en": "Repository LICENSE.md changed from a non-commercial licence table to the full MIT text"
+      },
+      "event_kind": "documentation-update",
+      "timestamp_utc": "2026-05-27T11:41:49Z",
+      "source_url": "https://github.com/Biohub/esm/commits/main/LICENSE.md",
+      "verification": "verified",
+      "note": {
+        "zh": "HF 模型卡 2026-05-28 改写为 MIT，2026-06-04 撤除同意门槛",
+        "en": "The model card switched to MIT on 2026-05-28 and the consent gate was removed on 2026-06-04"
+      }
+    },
+    "note": {
+      "zh": "开放小模型与代码自 2026-05 起改为 MIT，HF 无门槛；大模型只经平台 API；须遵守可接受使用政策",
+      "en": "Since May 2026 the open small model and code are MIT with no gate on Hugging Face; larger models are API-only; an acceptable use policy applies"
+    }
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "ESM 模型与 API 现由 Biohub 在 biohub.ai 提供，ESM3 源代码在 GitHub 的 Biohub/esm 仓库；同门有 [[m:model-esm-c|ESM C]] 与 [[m:model-esmfold2|ESMFold2]]。Biohub 称到 2028 年把算力扩到 10,000 GPU。竞争方向含 [[m:model-progen3|ProGen3]] 与 [[m:model-profluent-e1|Profluent-E1]]。",
-   "en": "ESM models and the API are now served by Biohub at biohub.ai, and ESM3 source code sits in the Biohub/esm GitHub repository. Siblings are [[m:model-esm-c|ESM C]] and [[m:model-esmfold2|ESMFold2]]. Biohub says it will scale to 10,000 GPUs by 2028. Competing lines include [[m:model-progen3|ProGen3]] and [[m:model-profluent-e1|Profluent-E1]]."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-esm-c",
-   "model-esmfold2",
-   "model-progen3",
-   "model-profluent-e1"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "榜上的条目是维护者跑的开放 1.4B 版本，不代表更大的 API 模型，引用须注明汇总表日期。",
-   "en": "The board entry is the maintainer-run open 1.4B model, not the larger API model; cite the summary table's date."
-  },
-  {
-   "zh": "esmGFP 证明能生成有功能的蛋白，但单个案例不等于设计命中率——博客没给命中数。",
-   "en": "esmGFP shows a functional protein can be generated, but one case is not a hit rate, and the blog gives no hit count."
-  },
-  {
-   "zh": "论文只报 CASP14/15 的赛后时间留出；「CASP16 表现更好」找不到原始出处，勿引用。",
-   "en": "The paper reports only post-hoc CASP14/15 time splits; the claim of better CASP16 results has no primary source and should not be cited."
-  },
-  {
-   "zh": "[[b:bench-34-abbibench|AbBiBench]] 这条的出处只是本站页面，按未核实读。",
-   "en": "The [[b:bench-34-abbibench|AbBiBench]] row rests on the site's own page and should be read as unverified."
-  }
- ],
- "caveats": [
-  {
-   "zh": "Science 在线日期为日级但未核实，只有创建日与刊期可查。",
-   "en": "The Science online date is day-level but unverified; only a created date and the print issue are checkable."
-  },
-  {
-   "zh": "esmGFP 两轮各 96 条只有分母，没有命中数，任何命中率都是外推。",
-   "en": "The two rounds of 96 esmGFP designs give a denominator but no hit count, so any hit rate is extrapolation."
-  },
-  {
-   "zh": "开放小模型与 API 大模型的权重条款不同，不能互相代表。",
-   "en": "The open small model and the API-only large model differ in licence and do not stand in for each other."
-  },
-  {
-   "zh": "「ESM2」不得链到本记录，版本守卫按本轮口径执行。",
-   "en": "Per this round's version guard, 'ESM2' must not link to this record."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.evolutionaryscale.ai/blog/esm3",
-   "title": {
-    "zh": "ESM3 发布博客",
-    "en": "ESM3 release blog"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://www.evolutionaryscale.ai/blog/esm3-release",
-   "title": {
-    "zh": "ESM3 发布说明（权重上线）",
-    "en": "ESM3 release note (weights posted)"
-   },
-   "kind": "company-blog",
-   "date": {
+  "first_release": {
     "date": "2024-06-25",
     "precision": "day",
     "event_kind": "new-weights",
     "basis": {
-     "zh": "发布日",
-     "en": "release day"
+      "zh": "开发方 ESM3 发布博客，同日在模型托管平台放出 esm3-sm-open-v1 权重",
+      "en": "Developer ESM3 release blog, with esm3-sm-open-v1 weights posted on a model host the same day"
     },
     "timestamp_utc": null,
     "source_url": "https://www.evolutionaryscale.ai/blog/esm3-release",
     "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://doi.org/10.1126/science.ads0018",
-   "title": {
-    "zh": "ESM3 期刊论文",
-    "en": "ESM3 journal paper"
-   },
-   "kind": "journal",
-   "date": {
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-06-25",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "发布博客与开放权重，最早可证公开证据",
+        "en": "Release blog and open weights, the earliest provable public evidence"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://www.evolutionaryscale.ai/blog/esm3-release",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2024-07-02",
+      "precision": "day",
+      "event_kind": "paper-revision",
+      "basis": {
+        "zh": "bioRxiv 预印本（2024.07.01.600583）",
+        "en": "bioRxiv preprint (2024.07.01.600583)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-01-16",
+      "precision": "day",
+      "event_kind": "journal-publication",
+      "basis": {
+        "zh": "Science 在线（刊期 2025-02-21）",
+        "en": "Science online (issue 2025-02-21)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1126/science.ads0018",
+      "verification": "unverified",
+      "note": {
+        "zh": "日级在线日期未核实：登记来源无「published-online」字段，只有创建日与刊期",
+        "en": "Day-level online date unverified: the registry source has no published-online field, only a created date and the print issue"
+      }
+    },
+    "code_release": null,
+    "weights_release": {
+      "date": "2024-06-25",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "开放小模型权重随发布博客上线",
+        "en": "Open small-model weights posted with the release blog"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://www.evolutionaryscale.ai/blog/esm3-release",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2024-06-25",
+      "precision": "day",
+      "event_kind": "product-update",
+      "basis": {
+        "zh": "开发方发布博客",
+        "en": "Developer release blog"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://www.evolutionaryscale.ai/blog/esm3",
+      "verification": "verified",
+      "note": null
+    }
+  },
+  "latest_update": {
     "date": "2025-01-16",
     "precision": "day",
     "event_kind": "journal-publication",
     "basis": {
-     "zh": "在线日期未核实",
-     "en": "online date unverified"
+      "zh": "Science 正式发表（在线 2025-01，刊期 2025-02-21）与 API 公测",
+      "en": "Science publication (online 2025-01, issue 2025-02-21) plus the API public beta"
     },
     "timestamp_utc": null,
     "source_url": "https://doi.org/10.1126/science.ads0018",
-    "verification": "unverified",
-    "note": null
-   }
+    "verification": "partial",
+    "note": {
+      "zh": "日级日期未核实，见 journal_online 注",
+      "en": "Day-level date unverified; see the journal_online note"
+    }
   },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
-   "title": {
-    "zh": "ESM3 预印本全文",
-    "en": "ESM3 preprint full text"
-   },
-   "kind": "preprint",
-   "date": null
+  "status": "maintained",
+  "status_note": {
+    "zh": "SDK 持续更新至 v3.4.x，但未见 ESM3 新权重",
+    "en": "The SDK is updated through v3.4.x, with no new ESM3 weights"
   },
-  {
-   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "title": {
-    "zh": "ProteinGym 官方汇总表",
-    "en": "ProteinGym official summary table"
-   },
-   "kind": "leaderboard",
-   "date": null
+  "what_it_does": {
+    "zh": "把序列、三维结构与功能注释都 token 化，在同一个 Transformer 里做掩码生成，任意模态都能作 prompt 生成其他模态，定位是可编程的蛋白设计。这与只做序列表征的同门 [[m:model-esm-c|ESM C]] 分工不同。",
+    "en": "Tokenizes sequence, three-dimensional structure and function annotations and runs masked generation in one transformer, so any modality can prompt any other; the pitch is programmable protein design. That is a different job from its representation-only sibling [[m:model-esm-c|ESM C]]."
   },
-  {
-   "url": "https://github.com/blt2114/MotifBench",
-   "title": {
-    "zh": "MotifBench 仓库与榜单",
-    "en": "MotifBench repository and leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": null
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "UniRef、MGnify、JGI、OAS、PDB、AFDB 等；最大模型用 2.78B 条天然蛋白，含预测结构与合成数据后合计 3.15B 条序列、2.36 亿个结构、5.39 亿条带功能注释蛋白",
+        "en": "UniRef, MGnify, JGI, OAS, PDB, AFDB and others; 2.78B natural proteins for the largest model, or 3.15B sequences, 236M structures and 539M function-annotated proteins once predicted and synthetic data are included"
+      },
+      "source_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": {
+        "zh": "论文所列数据源均为公开库，未披露私有授权数据",
+        "en": "All listed sources are public databases; no licensed private data disclosed"
+      },
+      "source_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "esmGFP 设计经湿实验测试，未见回灌训练的说法",
+        "en": "The esmGFP designs were wet-lab tested, with no claim of feeding results back into training"
+      },
+      "source_url": "https://www.evolutionaryscale.ai/blog/esm3"
+    }
   },
-  {
-   "url": "https://github.com/evolutionaryscale/esm/releases",
-   "title": {
-    "zh": "esm SDK release 列表",
-    "en": "esm SDK releases"
-   },
-   "kind": "repository",
-   "date": null
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "esmGFP 荧光蛋白设计",
+        "en": "esmGFP fluorescent-protein design"
+      },
+      "modality": "fluorescent protein",
+      "targets": null,
+      "designs_tested": 96,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "两轮各 96 条生成设计送测；博客未给命中数，故不给命中率",
+        "en": "Two rounds of 96 generated designs each were tested; the blog gives no hit count, so no hit rate is stated"
+      },
+      "success_rate": null,
+      "affinity_best": null,
+      "version": "developer blog",
+      "source_type": "self",
+      "source_url": "https://www.evolutionaryscale.ai/blog/esm3",
+      "date": {
+        "date": "2024-06-25",
+        "precision": "day",
+        "event_kind": "product-update",
+        "basis": {
+          "zh": "发布博客同日公布",
+          "en": "Published with the release blog"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://www.evolutionaryscale.ai/blog/esm3",
+        "verification": "verified",
+        "note": null
+      },
+      "verification": "verified",
+      "note": {
+        "zh": "站上原写「合成」，应为「测试」；第二轮有设计亮度与天然蛋白相当。开发方自做，非独立复现。",
+        "en": "The site said 'synthesized' where it should say 'tested'; round two produced designs as bright as the natural protein. Developer-run, not an independent replication."
+      }
+    }
+  ],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-02-proteingym",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "DMS substitutions zero-shot, maintainer-run summary table (updated 2025-06-13); open 1.4B entry",
+      "source_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "条目由 benchmark 维护者运行，对应开放小模型，不代表更大的 API 版本",
+        "en": "The entry was run by the benchmark maintainers on the open small model and does not stand for the larger API version"
+      }
+    },
+    {
+      "benchmark_id": "bench-40-motifbench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "MotifBench submission leaderboard (2025-05 submission)",
+      "source_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high",
+      "verification": "verified",
+      "note": null
+    },
+    {
+      "benchmark_id": "bench-34-abbibench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "benchmark-registered entry",
+      "source_url": null,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "出处只是本站自己的页面，未打开原始文档，按未核实显示",
+        "en": "The basis is the site's own page with no primary document opened, so it displays as unverified"
+      }
+    },
+    {
+      "benchmark_id": "bench-01-casp",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "self",
+      "counted": false,
+      "eval_set": "CASP14 (71 targets) and CASP15 (70 targets) time-held-out structure and contact prediction",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "赛后时间留出复用，不是参赛；论文未报 CASP16",
+        "en": "Post-hoc reuse of a time split, not participation; the paper does not report CASP16"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "esmGFP 设计验证",
+        "en": "esmGFP design validation"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "两轮各 96 条设计的湿实验测试，是开发方的主打案例，不在站内 44 项之列",
+        "en": "Wet-lab testing of two rounds of 96 designs; the developers' flagship case, outside the site's 44 benchmarks"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "病毒蛋白掉点观察",
+        "en": "Viral-protein weakness noted by maintainers"
+      },
+      "category": "third-party-commentary",
+      "detail": {
+        "zh": "benchmark 维护者观察到 ESM 系在病毒蛋白上明显变差，且零样本能力在约 1B–4B 参数后进入平台",
+        "en": "Benchmark maintainers note that the ESM line degrades markedly on viral proteins and that zero-shot ability plateaus beyond roughly 1B-4B parameters"
+      },
+      "source_type": "third"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：三模态可互为 prompt 的生成能力能做出全新功能蛋白，并据此生成了与最近已知荧光蛋白序列一致性约 58% 的 esmGFP（自报）。",
+    "en": "Developers report: prompting across all three modalities yields genuinely new functional proteins, demonstrated by esmGFP at about 58% sequence identity to the nearest known fluorescent protein (self-reported)."
   },
-  {
-   "url": "https://techcrunch.com/2024/06/25/evolutionaryscale-backed-by-amazon-and-nvidia-raises-142m-for-protein-generating-ai",
-   "title": {
-    "zh": "种子轮报道",
-    "en": "Seed-round report"
-   },
-   "kind": "press",
-   "date": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "[[b:bench-02-proteingym|ProteinGym]] 与 [[b:bench-40-motifbench|MotifBench]] 的条目由组织方运行；湿实验未检出独立复现。",
+    "en": "The [[b:bench-02-proteingym|ProteinGym]] and [[b:bench-40-motifbench|MotifBench]] entries were run by the organizers; no independent replication of the wet lab was found."
   },
-  {
-   "url": "https://www.gunder.com/en/news-insights/client-news/gunderson-client-evolutionaryscale-team-joins-biohub-in-strategic-transaction-with-chan-zuckerberg-initiative",
-   "title": {
-    "zh": "团队并入 Biohub 的交易公告",
-    "en": "Announcement of the team joining Biohub"
-   },
-   "kind": "press",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "wetlab_validation[0]",
-   "was": {
-    "zh": "两轮各「合成」96 个设计",
-    "en": "Two rounds of 96 designs each 'synthesized'"
-   },
-   "now": {
-    "zh": "两轮各「测试」96 条设计；博客未给命中数，不给命中率",
-    "en": "Two rounds of 96 designs each 'tested'; the blog gives no hit count, so no hit rate"
-   },
-   "source_url": "https://www.evolutionaryscale.ai/blog/esm3",
-   "date_found": "2026-11-16"
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "EvolutionaryScale 是公益公司，由 Meta 于 2023 年解散的蛋白 AI 团队成员创立（成立月份各来源不一）；2025-11-06 团队并入非营利医学研究机构 Biohub（原称 Chan Zuckerberg Biohub，由 Chan Zuckerberg Initiative 支持），条款未披露，官网现称其已是 Biohub 的一部分。",
+      "en": "EvolutionaryScale, a public benefit company, was founded by members of the protein AI team Meta disbanded in 2023 (sources differ on the month). On 2025-11-06 the team joined Biohub (formerly Chan Zuckerberg Biohub), a nonprofit medical research organization supported by the Chan Zuckerberg Initiative, on undisclosed terms; its website now says it is part of Biohub."
+    },
+    "funding": {
+      "zh": "2024-06-25 据媒体报道完成超过 1.42 亿美元种子轮，由 Lux Capital 与两位个人投资者领投，Amazon 与 NVentures（NVIDIA 风投）参投，公司博客未写融资数字，估值未披露；并入 Biohub 的交易条款未披露。",
+      "en": "On 2024-06-25 media reported a seed round of over US$142M led by Lux Capital and two individual investors, joined by Amazon and NVentures (NVIDIA's venture arm); the company blog gave no figure and no valuation was disclosed. Terms of the Biohub transaction were not disclosed."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "ESM 模型与 API 现由 Biohub 在 biohub.ai 提供，ESM3 源代码在 GitHub 的 Biohub/esm 仓库；同门有 [[m:model-esm-c|ESM C]] 与 [[m:model-esmfold2|ESMFold2]]。Biohub 称到 2028 年把算力扩到 10,000 GPU。竞争方向含 [[m:model-progen3|ProGen3]] 与 [[m:model-profluent-e1|Profluent-E1]]。",
+      "en": "ESM models and the API are now served by Biohub at biohub.ai, and ESM3 source code sits in the Biohub/esm GitHub repository. Siblings are [[m:model-esm-c|ESM C]] and [[m:model-esmfold2|ESMFold2]]. Biohub says it will scale to 10,000 GPUs by 2028. Competing lines include [[m:model-progen3|ProGen3]] and [[m:model-profluent-e1|Profluent-E1]]."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-esm-c",
+      "model-esmfold2",
+      "model-progen3",
+      "model-profluent-e1"
+    ]
   },
-  {
-   "field": "latest_update",
-   "was": {
-    "zh": "Science 在线日期按确证处理",
-    "en": "The Science online date was treated as confirmed"
-   },
-   "now": {
-    "zh": "日级在线日期标未核实，只有创建日与刊期可查",
-    "en": "The day-level online date is marked unverified; only a created date and the print issue are checkable"
-   },
-   "source_url": "https://doi.org/10.1126/science.ads0018",
-   "date_found": "2026-11-16"
+  "reading_notes": [
+    {
+      "zh": "榜上的条目是维护者跑的开放 1.4B 版本，不代表更大的 API 模型，引用须注明汇总表日期。",
+      "en": "The board entry is the maintainer-run open 1.4B model, not the larger API model; cite the summary table's date."
+    },
+    {
+      "zh": "esmGFP 证明能生成有功能的蛋白，但单个案例不等于设计命中率——博客没给命中数。",
+      "en": "esmGFP shows a functional protein can be generated, but one case is not a hit rate, and the blog gives no hit count."
+    },
+    {
+      "zh": "论文只报 CASP14/15 的赛后时间留出；「CASP16 表现更好」找不到原始出处，勿引用。",
+      "en": "The paper reports only post-hoc CASP14/15 time splits; the claim of better CASP16 results has no primary source and should not be cited."
+    },
+    {
+      "zh": "[[b:bench-34-abbibench|AbBiBench]] 这条的出处只是本站页面，按未核实读。",
+      "en": "The [[b:bench-34-abbibench|AbBiBench]] row rests on the site's own page and should be read as unverified."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "Science 在线日期为日级但未核实，只有创建日与刊期可查。",
+      "en": "The Science online date is day-level but unverified; only a created date and the print issue are checkable."
+    },
+    {
+      "zh": "esmGFP 两轮各 96 条只有分母，没有命中数，任何命中率都是外推。",
+      "en": "The two rounds of 96 esmGFP designs give a denominator but no hit count, so any hit rate is extrapolation."
+    },
+    {
+      "zh": "开放小模型与 API 大模型的权重条款不同，不能互相代表。",
+      "en": "The open small model and the API-only large model differ in licence and do not stand in for each other."
+    },
+    {
+      "zh": "「ESM2」不得链到本记录，版本守卫按本轮口径执行。",
+      "en": "Per this round's version guard, 'ESM2' must not link to this record."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.evolutionaryscale.ai/blog/esm3",
+      "title": {
+        "zh": "ESM3 发布博客",
+        "en": "ESM3 release blog"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://www.evolutionaryscale.ai/blog/esm3-release",
+      "title": {
+        "zh": "ESM3 发布说明（权重上线）",
+        "en": "ESM3 release note (weights posted)"
+      },
+      "kind": "company-blog",
+      "date": {
+        "date": "2024-06-25",
+        "precision": "day",
+        "event_kind": "new-weights",
+        "basis": {
+          "zh": "发布日",
+          "en": "release day"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://www.evolutionaryscale.ai/blog/esm3-release",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://doi.org/10.1126/science.ads0018",
+      "title": {
+        "zh": "ESM3 期刊论文",
+        "en": "ESM3 journal paper"
+      },
+      "kind": "journal",
+      "date": {
+        "date": "2025-01-16",
+        "precision": "day",
+        "event_kind": "journal-publication",
+        "basis": {
+          "zh": "在线日期未核实",
+          "en": "online date unverified"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.1126/science.ads0018",
+        "verification": "unverified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
+      "title": {
+        "zh": "ESM3 预印本全文",
+        "en": "ESM3 preprint full text"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "title": {
+        "zh": "ProteinGym 官方汇总表",
+        "en": "ProteinGym official summary table"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://github.com/blt2114/MotifBench",
+      "title": {
+        "zh": "MotifBench 仓库与榜单",
+        "en": "MotifBench repository and leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://github.com/evolutionaryscale/esm/releases",
+      "title": {
+        "zh": "esm SDK release 列表",
+        "en": "esm SDK releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://techcrunch.com/2024/06/25/evolutionaryscale-backed-by-amazon-and-nvidia-raises-142m-for-protein-generating-ai",
+      "title": {
+        "zh": "种子轮报道",
+        "en": "Seed-round report"
+      },
+      "kind": "press",
+      "date": null
+    },
+    {
+      "url": "https://www.gunder.com/en/news-insights/client-news/gunderson-client-evolutionaryscale-team-joins-biohub-in-strategic-transaction-with-chan-zuckerberg-initiative",
+      "title": {
+        "zh": "团队并入 Biohub 的交易公告",
+        "en": "Announcement of the team joining Biohub"
+      },
+      "kind": "press",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "wetlab_validation[0]",
+      "was": {
+        "zh": "两轮各「合成」96 个设计",
+        "en": "Two rounds of 96 designs each 'synthesized'"
+      },
+      "now": {
+        "zh": "两轮各「测试」96 条设计；博客未给命中数，不给命中率",
+        "en": "Two rounds of 96 designs each 'tested'; the blog gives no hit count, so no hit rate"
+      },
+      "source_url": "https://www.evolutionaryscale.ai/blog/esm3",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update",
+      "was": {
+        "zh": "Science 在线日期按确证处理",
+        "en": "The Science online date was treated as confirmed"
+      },
+      "now": {
+        "zh": "日级在线日期标未核实，只有创建日与刊期可查",
+        "en": "The day-level online date is marked unverified; only a created date and the print issue are checkable"
+      },
+      "source_url": "https://doi.org/10.1126/science.ads0018",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://fortune.com/2024/06/25/meta-ai-mafia-evolutionaryscale-llm-biology-seed-round-142-million/",
+      "date_found": "2026-12-09"
+    },
+    {
+      "field": "open_status.weights_license",
+      "was": {
+        "zh": "开放小模型 esm3-sm-open-v1 按非商业条款提供，权重记为仅限研究",
+        "en": "The open small model esm3-sm-open-v1 was listed under non-commercial terms, with weights marked research-only"
+      },
+      "now": {
+        "zh": "开放小模型与代码自 2026-05-27 起改为 MIT 许可，Hugging Face 下载无需同意条款",
+        "en": "Since 2026-05-27 the open small model and code are under the MIT licence, and the Hugging Face download needs no licence acceptance"
+      },
+      "source_url": "https://github.com/Biohub/esm/blob/main/LICENSE.md",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update.date",
+    "release_milestones.journal_online.date",
+    "benchmarks_reported[2]"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/esm3/"
   },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://fortune.com/2024/06/25/meta-ai-mafia-evolutionaryscale-llm-biology-seed-round-142-million/",
-   "date_found": "2026-12-09"
-  },
-  {
-   "field": "open_status.weights_license",
-   "was": {
-    "zh": "开放小模型 esm3-sm-open-v1 按非商业条款提供，权重记为仅限研究",
-    "en": "The open small model esm3-sm-open-v1 was listed under non-commercial terms, with weights marked research-only"
-   },
-   "now": {
-    "zh": "开放小模型与代码自 2026-05-27 起改为 MIT 许可，Hugging Face 下载无需同意条款",
-    "en": "Since 2026-05-27 the open small model and code are under the MIT licence, and the Hugging Face download needs no licence acceptance"
-   },
-   "source_url": "https://github.com/Biohub/esm/blob/main/LICENSE.md",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "latest_update.date",
-  "release_milestones.journal_online.date",
-  "benchmarks_reported[2]"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-esm3/",
-  "en": "/bio/benchmark/models/esm3/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

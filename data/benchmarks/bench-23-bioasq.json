@@ -1,777 +1,771 @@
 {
- "id": "bench-23-bioasq",
- "kind": "benchmark",
- "nn": "23",
- "short_slug": "bioasq",
- "names": {
-  "display": {
-   "zh": "BioASQ",
-   "en": "BioASQ"
+  "id": "bench-23-bioasq",
+  "kind": "benchmark",
+  "nn": "23",
+  "short_slug": "bioasq",
+  "names": {
+    "display": {
+      "zh": "BioASQ",
+      "en": "BioASQ"
+    },
+    "full": {
+      "zh": "BioASQ 生物医学语义索引与问答挑战",
+      "en": "BioASQ challenge on biomedical semantic indexing and question answering"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "BioASQ",
+      "BioASQ 14",
+      "BioASQ 13",
+      "Task 14b",
+      "BioASQ-QA",
+      "Synergy task"
+    ],
+    "ambiguous_aliases": [
+      "Task a",
+      "Task b"
+    ]
   },
-  "full": {
-   "zh": "BioASQ 生物医学语义索引与问答挑战",
-   "en": "BioASQ challenge on biomedical semantic indexing and question answering"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一年度挑战的历届赛季，不是家族条目；历年题库另以静态数据集发布。",
+    "en": "Successive yearly editions of one challenge rather than a family entry; past questions are released separately as static datasets."
   },
-  "full_null_reason": null,
-  "aliases": [
-   "BioASQ",
-   "BioASQ 14",
-   "BioASQ 13",
-   "Task 14b",
-   "BioASQ-QA",
-   "Synergy task"
-  ],
-  "ambiguous_aliases": [
-   "Task a",
-   "Task b"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一年度挑战的历届赛季，不是家族条目；历年题库另以静态数据集发布。",
-  "en": "Successive yearly editions of one challenge rather than a family entry; past questions are released separately as static datasets."
- },
- "domain": "text-agents",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "A+B",
- "type_note": {
-  "zh": "年度挑战，历年题库公开为静态集",
-  "en": "Yearly challenge whose past questions are public static sets"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L1",
-  "range": [
-   "L1",
-   "L4"
-  ],
-  "qualifier": {
-   "zh": "文献知识复现；每批新题近似盲测",
-   "en": "Reproduces literature knowledge, while each new batch approximates a blind test"
-  }
- },
- "publisher": {
-  "orgs": [
-   "BioASQ consortium",
-   "National Centre for Scientific Research Demokritos",
-   "Athens University of Economics and Business"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "唯一年度滚动、专家出新题并人工评分的生物医学检索与问答挑战",
-  "en": "The only yearly biomedical retrieval and QA challenge with new expert-written questions and expert grading"
- },
- "first_release": {
-  "date": "2013",
-  "precision": "year",
-  "year_hint": null,
-  "basis": {
-   "zh": "首届 BioASQ 挑战（CLEF 2013 lab；欧盟项目 2012 年 10 月启动），月份无一手出处",
-   "en": "First BioASQ challenge at the CLEF 2013 lab, with the EU project starting in October 2012; the month has no primary source"
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "A+B",
+  "type_note": {
+    "zh": "年度挑战，历年题库公开为静态集",
+    "en": "Yearly challenge whose past questions are public static sets"
   },
-  "event_kind": "challenge-open",
-  "timestamp_utc": null,
-  "source_url": "https://bioasq.org/",
-  "verification": "partial",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": null,
-  "journal_online": {
-   "date": "2015",
-   "precision": "year",
-   "year_hint": null,
-   "basis": {
-    "zh": "首届挑战的结果论文（仅年份）",
-    "en": "Results paper for the first challenge; year only"
-   },
-   "event_kind": "journal-online",
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4450488",
-   "verification": "partial",
-   "note": null
-  },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": {
-   "date": "2013",
-   "precision": "year",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方站 workshop 列表中最早的一届",
-    "en": "Earliest edition listed on the official workshop page"
-   },
-   "event_kind": "challenge-open",
-   "timestamp_utc": null,
-   "source_url": "https://bioasq.org/",
-   "verification": "partial",
-   "note": null
-  },
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-09",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "BioASQ 14 综述论文（CEUR-WS Vol-4283）发表，含 Task 14b 预备结果",
-   "en": "Publication of the BioASQ 14 overview paper in CEUR-WS Vol-4283 with preliminary Task 14b results"
-  },
-  "event_kind": "results-published",
-  "timestamp_utc": null,
-  "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-  "verification": "verified",
-  "note": {
-   "zh": "CLEF 会议日期（2026-09-21 至 24）是会议事件，不是 benchmark 事件。",
-   "en": "The CLEF meeting dates of 2026-09-21 to 24 are a conference event, not a benchmark event."
-  },
-  "description": {
-   "zh": "BioASQ 14（CLEF 2026）综述论文发表于 CEUR Vol-4283，含 Task 14b 预备结果；各任务在 2026 年春季运行。",
-   "en": "The BioASQ 14 overview paper appeared in CEUR Vol-4283 with preliminary Task 14b results; the tasks ran in spring 2026."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "未检出 BioASQ 15 的公告，官方站仅有一个占位页。",
-  "en": "No BioASQ 15 announcement was found; the official site has only a placeholder page."
- },
- "status": "active",
- "status_note": {
-  "zh": "活跃：第 14 届于 2026-09 公布综述与预备结果",
-  "en": "Active: the 14th edition published its overview and preliminary results in 2026-09"
- },
- "scale": {
-  "summary": {
-   "zh": "14b：训练 5,729 题、测试 280 题（4 批）、151 个系统、821 次提交。",
-   "en": "Task 14b: 5,729 training questions, 280 test questions in 4 batches, 151 systems and 821 submissions."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "训练题数",
-     "en": "Training questions"
-    },
-    "value": "5729",
-    "unit": null,
-    "version": "14b"
-   },
-   {
-    "label": {
-     "zh": "测试题数（4 批：80/80/60/60）",
-     "en": "Test questions in 4 batches of 80/80/60/60"
-    },
-    "value": "280",
-    "unit": null,
-    "version": "14b"
-   },
-   {
-    "label": {
-     "zh": "参赛系统",
-     "en": "Systems"
-    },
-    "value": "151",
-    "unit": null,
-    "version": "14b"
-   },
-   {
-    "label": {
-     "zh": "提交次数",
-     "en": "Submissions"
-    },
-    "value": "821",
-    "unit": null,
-    "version": "14b"
-   },
-   {
-    "label": {
-     "zh": "参赛队（问答部分 48 队）",
-     "en": "Teams, of which 48 in the QA part"
-    },
-    "value": "87",
-    "unit": null,
-    "version": "BioASQ 14"
-   }
-  ]
- },
- "wetlab_refresh": "accumulating",
- "wetlab_note": {
-  "zh": "否：每年新增约 280 道专家出题，真值是专家标注的文献，不是湿实验数据。",
-  "en": "No: about 280 new expert-written questions a year, with expert-annotated literature as truth rather than wet-lab data."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "Task b 分阶段：检索 PubMed 文档与片段，或在给定金标材料下作答；题型为 yes/no、factoid、list、summary。",
-   "en": "Task b runs in phases: retrieve PubMed documents and snippets, or answer given gold material; question types are yes/no, factoid, list and summary."
-  },
-  "truth": {
-   "zh": "生物医学专家撰写的问题及其金标文档、片段与答案，评测后由专家补充遗漏项再定稿。",
-   "en": "Expert-written questions with gold documents, snippets and answers, finalized after experts add missed items post-evaluation."
-  },
-  "metric_primary": {
-   "zh": "yes/no macro-F1；检索 MAP/F1",
-   "en": "Yes/no macro-F1 and retrieval MAP/F1"
-  },
-  "metric_secondary": [
-   {
-    "zh": "factoid MRR",
-    "en": "Factoid MRR"
-   },
-   {
-    "zh": "list F1",
-    "en": "List F1"
-   },
-   {
-    "zh": "summary 的人工评分与 ROUGE",
-    "en": "Manual scores and ROUGE for summaries"
-   }
-  ],
-  "version_traps": {
-   "zh": "分数对出题专家敏感，跨年不可直接比；必须写明届次、批次与阶段（A、A+、B），并区分 BLURB 的 yes/no 切片。",
-   "en": "Scores depend on which experts wrote the questions, so years do not compare; state the edition, batch and phase (A, A+, B) and distinguish the BLURB yes/no slice."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
-   "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
-  },
-  "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
-  "snapshot_date": {
-   "date": "2026-09",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期；自报或第三方排名取最新条目日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "verification": "partial",
-   "note": {
-    "zh": "综述论文给出月份，未提取确切发表日。",
-    "en": "The overview paper gives a month; the exact publication day was not extracted."
-   }
-  },
-  "board_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "mckpt2",
-    "model_id": null,
-    "site_model": false,
-    "score": "Yes/No F1 0.9481, Acc. 0.9524; Factoid MRR 0.2000; List F1 0.1537",
-    "score_unit": null,
-    "metric": {
-     "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
-     "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
-    },
-    "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
-    "source_type": "board",
-    "date": {
-     "date": "2026-09",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "综述论文的发表月份",
-      "en": "Month the overview paper was published"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-    "note": {
-     "zh": "非本站模型；表 7（阶段 A+，第 2 批）首位，yes/no F1 与另一系统并列。",
-     "en": "Not a site model; top of Table 7 for phase A+ batch 2, tied on yes/no F1 with another system."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "MedQA-1 (university team; phase B uses a frontier-LLM ensemble)",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "Yes/No F1 0.9443, Acc. 0.9524; Factoid MRR 0.4000; List F1 0.3551",
-    "score_unit": null,
-    "metric": {
-     "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
-     "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
-    },
-    "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
-    "source_type": "board",
-    "date": {
-     "date": "2026-09",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "综述论文的发表月份",
-      "en": "Month the overview paper was published"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-    "note": {
-     "zh": "表 7 阶段 A+ 第 2 批第 3 行；0.9443 为多系统并列，名次只是列表位置。榜单排的是提交系统，模型归属取自系统描述。",
-     "en": "Third row of Table 7, phase A+ batch 2; 0.9443 is tied across many systems so the rank is only a listing position. The board ranks submitted systems and the model attribution comes from the system description."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 1,
-    "model_label": "dictycite-baseline",
-    "model_id": null,
-    "site_model": false,
-    "score": "Yes/No F1 1.0000, Acc. 1.0000; Factoid MRR 0.3000; List F1 0.4301",
-    "score_unit": null,
-    "metric": {
-     "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
-     "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
-    },
-    "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
-    "source_type": "board",
-    "date": {
-     "date": "2026-09",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "综述论文的发表月份",
-      "en": "Month the overview paper was published"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-    "note": {
-     "zh": "非本站模型；表 8（阶段 B，第 2 批）首位。",
-     "en": "Not a site model; top of Table 8 for phase B batch 2."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "MedQA-1",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "Yes/No F1 0.9443, Acc. 0.9524; Factoid MRR 0.4000; List F1 0.4433",
-    "score_unit": null,
-    "metric": {
-     "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
-     "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
-    },
-    "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
-    "source_type": "board",
-    "date": {
-     "date": "2026-09",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "综述论文的发表月份",
-      "en": "Month the overview paper was published"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-    "note": {
-     "zh": "表 8 阶段 B 第 2 批；yes/no F1 0.9443 为多系统并列，无唯一名次。",
-     "en": "Table 8, phase B batch 2; the yes/no F1 of 0.9443 is tied across many systems, so there is no unique rank."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "MedGemma-27B-IT as a component of participant systems",
-    "model_id": "model-medgemma-med-gemini",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
-     "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
-    },
-    "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
-    "source_type": "third",
-    "date": {
-     "date": "2026-09",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "综述论文的发表月份",
-      "en": "Month the overview paper was published"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-    "note": {
-     "zh": "无单模型成绩：官方榜给整套系统计分，所读的第 2 批指示性表格里也没有相关行。",
-     "en": "No standalone model score exists: the official board scores whole systems and the batch-2 indicative tables read here contain no such row."
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "无单模型数值可引，不显示分数。",
-     "en": "No standalone model figure can be cited, so no score is shown."
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L1",
+    "range": [
+      "L1",
+      "L4"
+    ],
+    "qualifier": {
+      "zh": "文献知识复现；每批新题近似盲测",
+      "en": "Reproduces literature knowledge, while each new batch approximates a blind test"
     }
-   }
-  ],
-  "headline": 0,
-  "best_site_model": 1,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "官方榜按批次排提交的系统而非底层模型，14b 结果为预备值（专家复评后才定稿）；跨年分数不可比。",
-   "en": "The official board ranks submitted systems per batch rather than underlying models, and 14b results are preliminary until expert re-assessment; scores do not compare across years."
   },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-co-scientist",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/2502.18864",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "官方材料中未检出其报告。",
-    "en": "No report by it was found in the official material."
-   },
-   "resolution": null
+  "publisher": {
+    "orgs": [
+      "BioASQ consortium",
+      "National Centre for Scientific Research Demokritos",
+      "Athens University of Economics and Business"
+    ],
+    "org_type": "academic-lab"
   },
-  {
-   "model_id": "model-frontier-llms",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "综述排的是提交系统，不是底层 LLM。",
-    "en": "The overview ranks submitted systems, not the underlying LLMs."
-   },
-   "resolution": null
+  "one_liner": {
+    "zh": "唯一年度滚动、专家出新题并人工评分的生物医学检索与问答挑战",
+    "en": "The only yearly biomedical retrieval and QA challenge with new expert-written questions and expert grading"
   },
-  {
-   "model_id": "model-gpt-rosalind",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "未检出任何报告。",
-    "en": "No report was found."
-   },
-   "resolution": null
+  "first_release": {
+    "date": "2013",
+    "precision": "year",
+    "year_hint": null,
+    "basis": {
+      "zh": "首届 BioASQ 挑战（CLEF 2013 lab；欧盟项目 2012 年 10 月启动），月份无一手出处",
+      "en": "First BioASQ challenge at the CLEF 2013 lab, with the EU project starting in October 2012; the month has no primary source"
+    },
+    "event_kind": "challenge-open",
+    "timestamp_utc": null,
+    "source_url": "https://bioasq.org/",
+    "verification": "partial",
+    "note": null
   },
-  {
-   "model_id": "model-intern-s",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "官方材料中未检出其报告。",
-    "en": "No report by it was found in the official material."
-   },
-   "resolution": null
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": null,
+    "journal_online": {
+      "date": "2015",
+      "precision": "year",
+      "year_hint": null,
+      "basis": {
+        "zh": "首届挑战的结果论文（仅年份）",
+        "en": "Results paper for the first challenge; year only"
+      },
+      "event_kind": "journal-online",
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4450488",
+      "verification": "partial",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": {
+      "date": "2013",
+      "precision": "year",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方站 workshop 列表中最早的一届",
+        "en": "Earliest edition listed on the official workshop page"
+      },
+      "event_kind": "challenge-open",
+      "timestamp_utc": null,
+      "source_url": "https://bioasq.org/",
+      "verification": "partial",
+      "note": null
+    },
+    "official_announcement": null
   },
-  {
-   "model_id": "model-medgemma-med-gemini",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "综述给整套系统计分，不含其单模型成绩；矩阵中的榜单标记无出处支撑。",
-    "en": "The overview scores whole systems and contains no standalone figure for it, so the board marking in the matrix is unsupported."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-quine",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "官方材料中未检出其报告。",
-    "en": "No report by it was found in the official material."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-verid",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "high",
-   "verification": "disputed",
-   "note": {
-    "zh": "官方材料中未检出其报告。",
-    "en": "No report by it was found in the official material."
-   },
-   "resolution": null
-  }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 0,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 7
-  }
- },
- "how_to_use": {
-  "zh": "不需湿实验。严格比较要等官方提交窗口；离线评估可把最新一批当未污染保留集，但该保留集对 LLM 只在当届有效。必须同时报阶段 A、A+ 与 B，只看 B 看不到检索错误的累积；注册免费，批内提交限时。",
-  "en": "No wet lab needed. A strict comparison means submitting in the official window; offline, the newest batch can serve as an uncontaminated hold-out, but only for the current edition. Report phases A, A+ and B together, since phase B alone hides accumulated retrieval errors; registration is free and in-batch submission is time-limited."
- },
- "pairs_with": [
-  "bench-14-pubmedqa",
-  "bench-18-labbench",
-  "bench-42-biomysterybench"
- ],
- "caveats": [
-  {
-   "zh": "分数对出题专家敏感：14b 中 64% 的题来自新专家，list/factoid 最高均值低于上一届，跨年不可比。",
-   "en": "Scores depend on the question writers: 64% of 14b questions came from new experts and the top list and factoid means fell below the previous edition, so years do not compare."
-  },
-  {
-   "zh": "yes/no 每批仅 11–21 题，一题相当于 5–9 个百分点，官方不给置信区间或显著性检验。",
-   "en": "Yes/no has only 11-21 questions per batch, so one question is worth 5-9 points, and the organizers give no confidence intervals or significance tests."
-  },
-  {
-   "zh": "历年题库公开，LLM 训练语料极可能含往届题与答案，污染量无人量化。",
-   "en": "Past questions are public and LLM training corpora very likely contain them, with the contamination unquantified."
-  },
-  {
-   "zh": "榜单排的是整套系统（含检索、重排、集成），读不出单个模型的成绩。",
-   "en": "The board ranks whole systems including retrieval, reranking and ensembling, so single-model performance cannot be read off it."
-  },
-  {
-   "zh": "语料限于 PubMed 摘要而非全文；无湿实验转化证据，只是文献能力的代理。",
-   "en": "The corpus is PubMed abstracts rather than full texts, and with no wet-lab translation it only proxies literature skill."
-  }
- ],
- "sources": [
-  {
-   "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "title": {
-    "zh": "BioASQ 14 综述论文（CEUR Vol-4283）",
-    "en": "BioASQ 14 overview paper, CEUR Vol-4283"
-   },
-   "kind": "paper",
-   "date": {
+  "latest_update": {
     "date": "2026-09",
     "precision": "month",
     "year_hint": null,
     "basis": {
-     "zh": "综述论文发表月份",
-     "en": "Month the overview paper was published"
+      "zh": "BioASQ 14 综述论文（CEUR-WS Vol-4283）发表，含 Task 14b 预备结果",
+      "en": "Publication of the BioASQ 14 overview paper in CEUR-WS Vol-4283 with preliminary Task 14b results"
     },
     "event_kind": "results-published",
     "timestamp_utc": null,
     "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-    "verification": "partial",
-    "note": null
-   }
+    "verification": "verified",
+    "note": {
+      "zh": "CLEF 会议日期（2026-09-21 至 24）是会议事件，不是 benchmark 事件。",
+      "en": "The CLEF meeting dates of 2026-09-21 to 24 are a conference event, not a benchmark event."
+    },
+    "description": {
+      "zh": "BioASQ 14（CLEF 2026）综述论文发表于 CEUR Vol-4283，含 Task 14b 预备结果；各任务在 2026 年春季运行。",
+      "en": "The BioASQ 14 overview paper appeared in CEUR Vol-4283 with preliminary Task 14b results; the tasks ran in spring 2026."
+    }
   },
-  {
-   "url": "https://arxiv.org/abs/2508.20554",
-   "title": {
-    "zh": "BioASQ 13 综述论文",
-    "en": "BioASQ 13 overview paper"
-   },
-   "kind": "preprint",
-   "date": null
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "未检出 BioASQ 15 的公告，官方站仅有一个占位页。",
+    "en": "No BioASQ 15 announcement was found; the official site has only a placeholder page."
   },
-  {
-   "url": "https://bioasq.org/",
-   "title": {
-    "zh": "BioASQ 官方站",
-    "en": "BioASQ official site"
-   },
-   "kind": "official-site",
-   "date": null
+  "status": "active",
+  "status_note": {
+    "zh": "活跃：第 14 届于 2026-09 公布综述与预备结果",
+    "en": "Active: the 14th edition published its overview and preliminary results in 2026-09"
   },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4450488",
-   "title": {
-    "zh": "首届挑战结果论文",
-    "en": "Results paper for the first challenge"
-   },
-   "kind": "journal",
-   "date": null
+  "scale": {
+    "summary": {
+      "zh": "14b：训练 5,729 题、测试 280 题（4 批）、151 个系统、821 次提交。",
+      "en": "Task 14b: 5,729 training questions, 280 test questions in 4 batches, 151 systems and 821 submissions."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "训练题数",
+          "en": "Training questions"
+        },
+        "value": "5729",
+        "unit": null,
+        "version": "14b"
+      },
+      {
+        "label": {
+          "zh": "测试题数（4 批：80/80/60/60）",
+          "en": "Test questions in 4 batches of 80/80/60/60"
+        },
+        "value": "280",
+        "unit": null,
+        "version": "14b"
+      },
+      {
+        "label": {
+          "zh": "参赛系统",
+          "en": "Systems"
+        },
+        "value": "151",
+        "unit": null,
+        "version": "14b"
+      },
+      {
+        "label": {
+          "zh": "提交次数",
+          "en": "Submissions"
+        },
+        "value": "821",
+        "unit": null,
+        "version": "14b"
+      },
+      {
+        "label": {
+          "zh": "参赛队（问答部分 48 队）",
+          "en": "Teams, of which 48 in the QA part"
+        },
+        "value": "87",
+        "unit": null,
+        "version": "BioASQ 14"
+      }
+    ]
   },
-  {
-   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10042099/",
-   "title": {
-    "zh": "BioASQ-QA 数据集论文",
-    "en": "BioASQ-QA dataset paper"
-   },
-   "kind": "journal",
-   "date": null
+  "wetlab_refresh": "accumulating",
+  "wetlab_note": {
+    "zh": "否：每年新增约 280 道专家出题，真值是专家标注的文献，不是湿实验数据。",
+    "en": "No: about 280 new expert-written questions a year, with expert-annotated literature as truth rather than wet-lab data."
   },
-  {
-   "url": "https://arxiv.org/pdf/2210.06852",
-   "title": {
-    "zh": "Task a 终止说明",
-    "en": "Statement on the discontinuation of Task a"
-   },
-   "kind": "preprint",
-   "date": null
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "Task b 分阶段：检索 PubMed 文档与片段，或在给定金标材料下作答；题型为 yes/no、factoid、list、summary。",
+      "en": "Task b runs in phases: retrieve PubMed documents and snippets, or answer given gold material; question types are yes/no, factoid, list and summary."
+    },
+    "truth": {
+      "zh": "生物医学专家撰写的问题及其金标文档、片段与答案，评测后由专家补充遗漏项再定稿。",
+      "en": "Expert-written questions with gold documents, snippets and answers, finalized after experts add missed items post-evaluation."
+    },
+    "metric_primary": {
+      "zh": "yes/no macro-F1；检索 MAP/F1",
+      "en": "Yes/no macro-F1 and retrieval MAP/F1"
+    },
+    "metric_secondary": [
+      {
+        "zh": "factoid MRR",
+        "en": "Factoid MRR"
+      },
+      {
+        "zh": "list F1",
+        "en": "List F1"
+      },
+      {
+        "zh": "summary 的人工评分与 ROUGE",
+        "en": "Manual scores and ROUGE for summaries"
+      }
+    ],
+    "version_traps": {
+      "zh": "分数对出题专家敏感，跨年不可直接比；必须写明届次、批次与阶段（A、A+、B），并区分 BLURB 的 yes/no 切片。",
+      "en": "Scores depend on which experts wrote the questions, so years do not compare; state the edition, batch and phase (A, A+, B) and distinguish the BLURB yes/no slice."
+    },
+    "version_traps_null_reason": null
   },
-  {
-   "url": "https://arxiv.org/pdf/2509.18843",
-   "title": {
-    "zh": "LLM 在 BioASQ 上的第三方评测",
-    "en": "Third-party LLM evaluation on BioASQ"
-   },
-   "kind": "third-party-paper",
-   "date": null
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
+      "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
+    },
+    "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
+    "snapshot_date": {
+      "date": "2026-09",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期；自报或第三方排名取最新条目日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "verification": "partial",
+      "note": {
+        "zh": "综述论文给出月份，未提取确切发表日。",
+        "en": "The overview paper gives a month; the exact publication day was not extracted."
+      }
+    },
+    "board_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "mckpt2",
+        "model_id": null,
+        "site_model": false,
+        "score": "Yes/No F1 0.9481, Acc. 0.9524; Factoid MRR 0.2000; List F1 0.1537",
+        "score_unit": null,
+        "metric": {
+          "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
+          "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
+        },
+        "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
+        "source_type": "board",
+        "date": {
+          "date": "2026-09",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "综述论文的发表月份",
+            "en": "Month the overview paper was published"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+        "note": {
+          "zh": "非本站模型；表 7（阶段 A+，第 2 批）首位，yes/no F1 与另一系统并列。",
+          "en": "Not a site model; top of Table 7 for phase A+ batch 2, tied on yes/no F1 with another system."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "MedQA-1 (university team; phase B uses a frontier-LLM ensemble)",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "Yes/No F1 0.9443, Acc. 0.9524; Factoid MRR 0.4000; List F1 0.3551",
+        "score_unit": null,
+        "metric": {
+          "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
+          "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
+        },
+        "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
+        "source_type": "board",
+        "date": {
+          "date": "2026-09",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "综述论文的发表月份",
+            "en": "Month the overview paper was published"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+        "note": {
+          "zh": "表 7 阶段 A+ 第 2 批第 3 行；0.9443 为多系统并列，名次只是列表位置。榜单排的是提交系统，模型归属取自系统描述。",
+          "en": "Third row of Table 7, phase A+ batch 2; 0.9443 is tied across many systems so the rank is only a listing position. The board ranks submitted systems and the model attribution comes from the system description."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 1,
+        "model_label": "dictycite-baseline",
+        "model_id": null,
+        "site_model": false,
+        "score": "Yes/No F1 1.0000, Acc. 1.0000; Factoid MRR 0.3000; List F1 0.4301",
+        "score_unit": null,
+        "metric": {
+          "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
+          "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
+        },
+        "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
+        "source_type": "board",
+        "date": {
+          "date": "2026-09",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "综述论文的发表月份",
+            "en": "Month the overview paper was published"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+        "note": {
+          "zh": "非本站模型；表 8（阶段 B，第 2 批）首位。",
+          "en": "Not a site model; top of Table 8 for phase B batch 2."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "MedQA-1",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "Yes/No F1 0.9443, Acc. 0.9524; Factoid MRR 0.4000; List F1 0.4433",
+        "score_unit": null,
+        "metric": {
+          "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
+          "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
+        },
+        "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
+        "source_type": "board",
+        "date": {
+          "date": "2026-09",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "综述论文的发表月份",
+            "en": "Month the overview paper was published"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+        "note": {
+          "zh": "表 8 阶段 B 第 2 批；yes/no F1 0.9443 为多系统并列，无唯一名次。",
+          "en": "Table 8, phase B batch 2; the yes/no F1 of 0.9443 is tied across many systems, so there is no unique rank."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "MedGemma-27B-IT as a component of participant systems",
+        "model_id": "model-medgemma-med-gemini",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "yes/no macro-F1（表 7、8 的排序依据），另含 factoid MRR 与 list F1",
+          "en": "Yes/no macro-F1 as the ranking key of Tables 7 and 8, plus factoid MRR and list F1"
+        },
+        "eval_set": "BioASQ Task 14b batch 2 exact answers, phase A+ (Table 7) and phase B (Table 8); preliminary results",
+        "source_type": "third",
+        "date": {
+          "date": "2026-09",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "综述论文的发表月份",
+            "en": "Month the overview paper was published"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+        "note": {
+          "zh": "无单模型成绩：官方榜给整套系统计分，所读的第 2 批指示性表格里也没有相关行。",
+          "en": "No standalone model score exists: the official board scores whole systems and the batch-2 indicative tables read here contain no such row."
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "无单模型数值可引，不显示分数。",
+          "en": "No standalone model figure can be cited, so no score is shown."
+        }
+      }
+    ],
+    "headline": 0,
+    "best_site_model": 1,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "官方榜按批次排提交的系统而非底层模型，14b 结果为预备值（专家复评后才定稿）；跨年分数不可比。",
+      "en": "The official board ranks submitted systems per batch rather than underlying models, and 14b results are preliminary until expert re-assessment; scores do not compare across years."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-co-scientist",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/2502.18864",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "官方材料中未检出其报告。",
+        "en": "No report by it was found in the official material."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-frontier-llms",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "综述排的是提交系统，不是底层 LLM。",
+        "en": "The overview ranks submitted systems, not the underlying LLMs."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-gpt-rosalind",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "未检出任何报告。",
+        "en": "No report was found."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-intern-s",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "官方材料中未检出其报告。",
+        "en": "No report by it was found in the official material."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-medgemma-med-gemini",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "综述给整套系统计分，不含其单模型成绩；矩阵中的榜单标记无出处支撑。",
+        "en": "The overview scores whole systems and contains no standalone figure for it, so the board marking in the matrix is unsupported."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-quine",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "官方材料中未检出其报告。",
+        "en": "No report by it was found in the official material."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-verid",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "high",
+      "verification": "disputed",
+      "note": {
+        "zh": "官方材料中未检出其报告。",
+        "en": "No report by it was found in the official material."
+      },
+      "resolution": null
+    }
+  ],
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 0,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 7
+    }
+  },
+  "how_to_use": {
+    "zh": "不需湿实验。严格比较要等官方提交窗口；离线评估可把最新一批当未污染保留集，但该保留集对 LLM 只在当届有效。必须同时报阶段 A、A+ 与 B，只看 B 看不到检索错误的累积；注册免费，批内提交限时。",
+    "en": "No wet lab needed. A strict comparison means submitting in the official window; offline, the newest batch can serve as an uncontaminated hold-out, but only for the current edition. Report phases A, A+ and B together, since phase B alone hides accumulated retrieval errors; registration is free and in-batch submission is time-limited."
+  },
+  "pairs_with": [
+    "bench-14-pubmedqa",
+    "bench-18-labbench",
+    "bench-42-biomysterybench"
+  ],
+  "caveats": [
+    {
+      "zh": "分数对出题专家敏感：14b 中 64% 的题来自新专家，list/factoid 最高均值低于上一届，跨年不可比。",
+      "en": "Scores depend on the question writers: 64% of 14b questions came from new experts and the top list and factoid means fell below the previous edition, so years do not compare."
+    },
+    {
+      "zh": "yes/no 每批仅 11–21 题，一题相当于 5–9 个百分点，官方不给置信区间或显著性检验。",
+      "en": "Yes/no has only 11-21 questions per batch, so one question is worth 5-9 points, and the organizers give no confidence intervals or significance tests."
+    },
+    {
+      "zh": "历年题库公开，LLM 训练语料极可能含往届题与答案，污染量无人量化。",
+      "en": "Past questions are public and LLM training corpora very likely contain them, with the contamination unquantified."
+    },
+    {
+      "zh": "榜单排的是整套系统（含检索、重排、集成），读不出单个模型的成绩。",
+      "en": "The board ranks whole systems including retrieval, reranking and ensembling, so single-model performance cannot be read off it."
+    },
+    {
+      "zh": "语料限于 PubMed 摘要而非全文；无湿实验转化证据，只是文献能力的代理。",
+      "en": "The corpus is PubMed abstracts rather than full texts, and with no wet-lab translation it only proxies literature skill."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "title": {
+        "zh": "BioASQ 14 综述论文（CEUR Vol-4283）",
+        "en": "BioASQ 14 overview paper, CEUR Vol-4283"
+      },
+      "kind": "paper",
+      "date": {
+        "date": "2026-09",
+        "precision": "month",
+        "year_hint": null,
+        "basis": {
+          "zh": "综述论文发表月份",
+          "en": "Month the overview paper was published"
+        },
+        "event_kind": "results-published",
+        "timestamp_utc": null,
+        "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+        "verification": "partial",
+        "note": null
+      }
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.20554",
+      "title": {
+        "zh": "BioASQ 13 综述论文",
+        "en": "BioASQ 13 overview paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://bioasq.org/",
+      "title": {
+        "zh": "BioASQ 官方站",
+        "en": "BioASQ official site"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4450488",
+      "title": {
+        "zh": "首届挑战结果论文",
+        "en": "Results paper for the first challenge"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10042099/",
+      "title": {
+        "zh": "BioASQ-QA 数据集论文",
+        "en": "BioASQ-QA dataset paper"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.06852",
+      "title": {
+        "zh": "Task a 终止说明",
+        "en": "Statement on the discontinuation of Task a"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2509.18843",
+      "title": {
+        "zh": "LLM 在 BioASQ 上的第三方评测",
+        "en": "Third-party LLM evaluation on BioASQ"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": "2026-09-21",
+      "now": "2026-09",
+      "reason": {
+        "zh": "2026-09-21 是 CLEF 会议开幕日，不是数据或 benchmark 事件；可证事件是综述论文，精度为月。",
+        "en": "2026-09-21 was the CLEF meeting's opening day rather than a data or benchmark event; the sourced event is the overview paper, at month precision."
+      },
+      "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update_desc",
+      "was": "BioASQ 14 (CLEF 2026, Jena, 21-24 Sep) concluded; overview paper in CEUR-WS Vol-4283; six tasks incl. new MultiClinSum-2, BioNNE-R, ELCardioCC, GutBrainIE.",
+      "now": "BioASQ 14 (CLEF 2026) overview paper published in CEUR Vol-4283 with preliminary Task 14b results; tasks ran spring 2026. CLEF meeting (Jena, 2026-09-21..24) is a conference date, not a benchmark event.",
+      "reason": {
+        "zh": "说明随日期改写，明确会议日期不是 benchmark 事件。",
+        "en": "The description was rewritten with the date, making clear that a conference date is not a benchmark event."
+      },
+      "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update_kind",
+      "was": "new-round",
+      "now": "results-published",
+      "reason": {
+        "zh": "事件性质是公布轮次结果，故 kind 改为结果发布。",
+        "en": "The event is the publication of round results, so the kind becomes results-published."
+      },
+      "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "ranking.entries",
+      "was": "MedQA-1 list F1 0.325",
+      "now": "0.3551 (Table 7, phase A+, batch 2)",
+      "reason": {
+        "zh": "站上数值与综述表 7 不符，按一手表格取值。",
+        "en": "The site figure disagrees with Table 7 of the overview, so the primary table's value is used."
+      },
+      "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "models_reported",
+      "was": "MedGemma / Med-Gemini marked as a board pairing in the matrix",
+      "now": "disputed-or-unconfirmed: the overview scores whole systems and reports no standalone figure",
+      "reason": {
+        "zh": "官方榜不给单模型成绩，矩阵中的榜单标记无出处支撑（R7 待处理项）。",
+        "en": "The official board gives no standalone model score, leaving the matrix's board marking unsupported, an item left open in R7."
+      },
+      "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "models_reported",
+      "was": "frontier LLMs marked as a board pairing",
+      "now": "disputed-or-unconfirmed: systems are ranked, not base LLMs",
+      "reason": {
+        "zh": "参赛系统包含检索与集成，不能读作单个 LLM 的榜单成绩。",
+        "en": "Participant systems include retrieval and ensembling, so they cannot be read as a single LLM's board result."
+      },
+      "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "models_reported.6",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "删除 SciReasoner 配对：该模型两代论文的正文都没有在本基准上报分",
+        "en": "SciReasoner pairing removed: neither generation's paper reports a result on this benchmark"
+      },
+      "source_url": "https://arxiv.org/abs/2607.07708",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.challenge_open",
+    "release_milestones.journal_online",
+    "ranking.snapshot_date",
+    "ranking.entries[4]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/bioasq/"
   }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": "2026-09-21",
-   "now": "2026-09",
-   "reason": {
-    "zh": "2026-09-21 是 CLEF 会议开幕日，不是数据或 benchmark 事件；可证事件是综述论文，精度为月。",
-    "en": "2026-09-21 was the CLEF meeting's opening day rather than a data or benchmark event; the sourced event is the overview paper, at month precision."
-   },
-   "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update_desc",
-   "was": "BioASQ 14 (CLEF 2026, Jena, 21-24 Sep) concluded; overview paper in CEUR-WS Vol-4283; six tasks incl. new MultiClinSum-2, BioNNE-R, ELCardioCC, GutBrainIE.",
-   "now": "BioASQ 14 (CLEF 2026) overview paper published in CEUR Vol-4283 with preliminary Task 14b results; tasks ran spring 2026. CLEF meeting (Jena, 2026-09-21..24) is a conference date, not a benchmark event.",
-   "reason": {
-    "zh": "说明随日期改写，明确会议日期不是 benchmark 事件。",
-    "en": "The description was rewritten with the date, making clear that a conference date is not a benchmark event."
-   },
-   "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update_kind",
-   "was": "new-round",
-   "now": "results-published",
-   "reason": {
-    "zh": "事件性质是公布轮次结果，故 kind 改为结果发布。",
-    "en": "The event is the publication of round results, so the kind becomes results-published."
-   },
-   "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "ranking.entries",
-   "was": "MedQA-1 list F1 0.325",
-   "now": "0.3551 (Table 7, phase A+, batch 2)",
-   "reason": {
-    "zh": "站上数值与综述表 7 不符，按一手表格取值。",
-    "en": "The site figure disagrees with Table 7 of the overview, so the primary table's value is used."
-   },
-   "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "models_reported",
-   "was": "MedGemma / Med-Gemini marked as a board pairing in the matrix",
-   "now": "disputed-or-unconfirmed: the overview scores whole systems and reports no standalone figure",
-   "reason": {
-    "zh": "官方榜不给单模型成绩，矩阵中的榜单标记无出处支撑（R7 待处理项）。",
-    "en": "The official board gives no standalone model score, leaving the matrix's board marking unsupported, an item left open in R7."
-   },
-   "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "models_reported",
-   "was": "frontier LLMs marked as a board pairing",
-   "now": "disputed-or-unconfirmed: systems are ranked, not base LLMs",
-   "reason": {
-    "zh": "参赛系统包含检索与集成，不能读作单个 LLM 的榜单成绩。",
-    "en": "Participant systems include retrieval and ensembling, so they cannot be read as a single LLM's board result."
-   },
-   "source_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "models_reported.6",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "删除 SciReasoner 配对：该模型两代论文的正文都没有在本基准上报分",
-    "en": "SciReasoner pairing removed: neither generation's paper reports a result on this benchmark"
-   },
-   "source_url": "https://arxiv.org/abs/2607.07708",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.challenge_open",
-  "release_milestones.journal_online",
-  "ranking.snapshot_date",
-  "ranking.entries[4]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-23-bioasq/",
-  "en": "/bio/benchmark/benchmarks/bioasq/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

@@ -1,2605 +1,2605 @@
 {
- "as_of": "2026-12-09",
- "source": "r9/v2/pairs_v2.json (trimmed: notes dropped; per-pair prose comes from the bilingual records)",
- "established_definition": "relation type other than disputed-or-unconfirmed and cited-as-comparison-only (not-a-pairing records are decisions, not pairings).",
- "counts": {
-  "pairings_before": 183,
-  "pairings_after": 313,
-  "added": 13,
-  "resolved": 9,
-  "by_relation": {
-   "retrospective-dataset-use": 35,
-   "self-reported-official-protocol": 55,
-   "disputed-or-unconfirmed": 49,
-   "official-participation": 90,
-   "cited-as-comparison-only": 11,
-   "self-reported-modified-protocol": 47,
-   "third-party-evaluation": 26
-  },
-  "established": 253,
-  "not_established": 60,
-  "low_confidence": 13,
-  "evidence_from_site_pages_only": 25
- },
- "zero_pairing_after": [
-  "model-aido-cell",
-  "model-aizynthfinder",
-  "model-alphaproteo",
-  "model-amplify",
-  "model-beacon",
-  "model-bioemu-2",
-  "model-boltzgen",
-  "model-bulkformer",
-  "model-chai-2",
-  "model-chai-3",
-  "model-chemprop-v2",
-  "model-co-scientist",
-  "model-dyno-psi",
-  "model-enchant-v1-v2",
-  "model-evolvepro",
-  "model-flashzoi",
-  "model-germinal",
-  "model-hcablm",
-  "model-helixfold-s1",
-  "model-jam-2",
-  "model-latent-x2",
-  "model-lucaone",
-  "model-meds3",
-  "model-openadmet-models",
-  "model-origin-1",
-  "model-p2rank",
-  "model-paperqa2",
-  "model-pinal",
-  "model-quine",
-  "model-reinvent-4",
-  "model-rfantibody",
-  "model-robin",
-  "model-rsgpt",
-  "model-saturn",
-  "model-scprint-2",
-  "model-seedproteo",
-  "model-stella",
-  "model-tfold",
-  "model-transcriptformer",
-  "model-txagent",
-  "model-verid"
- ],
- "pairings": [
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-05-posebusters",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-12-dude",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-alphafold3.md",
-   "confidence": "low"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-15-cameo",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750032/",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-22-capri",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-25-rnapuzzles",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2412.10743",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-30-plinder",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2510.24670",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-31-foldbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-33-posex",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-34-abbibench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "local:public/models/model-alphafold3.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-boltz-1-1x",
-   "benchmark": "bench-05-posebusters",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2510.24670",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-boltz-1-1x",
-   "benchmark": "bench-30-plinder",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "local:public/models/model-boltz-1-1x.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-boltz-1-1x",
-   "benchmark": "bench-31-foldbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-boltz-2",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-boltz-2",
-   "benchmark": "bench-12-dude",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://pubs.rsc.org/en/content/articlelanding/2026/sc/d5sc06481c",
-   "confidence": "low"
-  },
-  {
-   "model": "model-boltz-2",
-   "benchmark": "bench-30-plinder",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "local:public/models/model-boltz-2.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-boltz-2",
-   "benchmark": "bench-31-foldbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-boltz-2",
-   "benchmark": "bench-34-abbibench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "local:public/models/model-boltz-2.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-chai-1",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "local:public/models/model-chai-1.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-chai-1",
-   "benchmark": "bench-05-posebusters",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1101/2024.10.10.615955",
-   "confidence": "high"
-  },
-  {
-   "model": "model-chai-1",
-   "benchmark": "bench-30-plinder",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "local:public/models/model-chai-1.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-chai-1",
-   "benchmark": "bench-31-foldbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-chai-1",
-   "benchmark": "bench-35-flab",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-protenix",
-   "benchmark": "bench-05-posebusters",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2507.11839v1",
-   "confidence": "low"
-  },
-  {
-   "model": "model-protenix",
-   "benchmark": "bench-12-dude",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-protenix.md",
-   "confidence": "low"
-  },
-  {
-   "model": "model-protenix",
-   "benchmark": "bench-30-plinder",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2510.24670",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-protenix",
-   "benchmark": "bench-31-foldbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-protenix",
-   "benchmark": "bench-33-posex",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-openfold3",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://github.com/aqlaboratory/openfold-3",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-openfold3",
-   "benchmark": "bench-30-plinder",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://portal.openfold.omsf.io/reports/of3p2_technical_report.pdf",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-openfold3",
-   "benchmark": "bench-31-foldbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-rf3",
-   "benchmark": "bench-31-foldbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-pearl",
-   "benchmark": "bench-05-posebusters",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2510.24670v2",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-pearl",
-   "benchmark": "bench-30-plinder",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2510.24670v2",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-neuralplexer3",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2412.10743v2",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-neuralplexer3",
-   "benchmark": "bench-05-posebusters",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2412.10743",
-   "confidence": "high"
-  },
-  {
-   "model": "model-neuralplexer3",
-   "benchmark": "bench-25-rnapuzzles",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2412.10743v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-seedfold",
-   "benchmark": "bench-31-foldbench",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2512.24354",
-   "confidence": "high"
-  },
-  {
-   "model": "model-isodde",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://zenodo.org/records/18606681",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-isodde",
-   "benchmark": "bench-30-plinder",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://zenodo.org/records/18606681",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-intellifold-2",
-   "benchmark": "bench-05-posebusters",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://github.com/IntelliGen-AI/IntelliFold",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-intellifold-2",
-   "benchmark": "bench-31-foldbench",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.64898/2026.02.09.704787",
-   "confidence": "high"
-  },
-  {
-   "model": "model-esmfold2",
-   "benchmark": "bench-31-foldbench",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://biohub.org/news/world-model-of-protein-biology/",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-esmfold2",
-   "benchmark": "bench-34-abbibench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "local:public/models/model-esmfold2.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-opendde",
-   "benchmark": "bench-31-foldbench",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2607.03787",
-   "confidence": "high"
-  },
-  {
-   "model": "model-opendde",
-   "benchmark": "bench-36-aintibody",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.thailand-business-news.com/pr-news/nature-biotechnology-aureka-wins-the-global-blinded-ai-antibody-benchmark-ai-design-surpasses-the-best-experimental-result",
-   "confidence": "high"
-  },
-  {
-   "model": "model-rna-structure-models",
-   "benchmark": "bench-01-casp",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://www.nature.com/articles/s41592-024-02487-0",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-rna-structure-models",
-   "benchmark": "bench-25-rnapuzzles",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.nature.com/articles/s41592-024-02487-0",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-massivefold",
-   "benchmark": "bench-01-casp",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "local:public/models/model-massivefold.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-massivefold",
-   "benchmark": "bench-22-capri",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://doi.org/10.1101/2025.05.26.653955",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-diffdock",
-   "benchmark": "bench-05-posebusters",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2412.10743",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-diffdock",
-   "benchmark": "bench-12-dude",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2605.01681",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-vina",
-   "benchmark": "bench-05-posebusters",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2412.10743",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-vina",
-   "benchmark": "bench-12-dude",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2605.01681",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-rnapro",
-   "benchmark": "bench-25-rnapuzzles",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696949.full.pdf",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-opencomplex2",
-   "benchmark": "bench-01-casp",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://predictioncenter.org/casp16/doc/presentations/Day-4/Day4-10-Discussion-QiweiYe-OpenComplex2(WithoutVideo",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-esm3",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
-   "confidence": "high"
-  },
-  {
-   "model": "model-esm3",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-esm3",
-   "benchmark": "bench-34-abbibench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "local:public/models/model-esm3.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-esm3",
-   "benchmark": "bench-40-motifbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-esm-c",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-progen3",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-profluent-e1",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.11.12.688125v1.full",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-profluent-e1",
-   "benchmark": "bench-02-proteingym",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-profluent-e1",
-   "benchmark": "bench-15-cameo",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-xtrimopglm",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2401.06199",
-   "confidence": "high"
-  },
-  {
-   "model": "model-xtrimopglm",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-xtrimopglm",
-   "benchmark": "bench-15-cameo",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2401.06199",
-   "confidence": "high"
-  },
-  {
-   "model": "model-xtrimopglm",
-   "benchmark": "bench-26-flip",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2401.06199",
-   "confidence": "high"
-  },
-  {
-   "model": "model-saprot",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym",
-   "confidence": "high"
-  },
-  {
-   "model": "model-saprot",
-   "benchmark": "bench-26-flip",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1c42513b8895ab11fbbb5b7e8e6b6b02-Paper-Conference.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-saprot",
-   "benchmark": "bench-34-abbibench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "local:public/models/model-saprot.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-prosst",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-prosst",
-   "benchmark": "bench-34-abbibench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "local:public/models/model-prosst.md",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-venusrem",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-poet-2",
-   "benchmark": "bench-02-proteingym",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2508.04724v1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-bindcraft",
-   "benchmark": "bench-28-adaptyv",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://adaptyvbio.substack.com/p/protein-design-competition-results",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-rfdiffusion2-3",
-   "benchmark": "bench-40-motifbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-popeve",
-   "benchmark": "bench-11-clinvar",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-alphamissense",
-   "benchmark": "bench-11-clinvar",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1126/science.adg7492",
-   "confidence": "high"
-  },
-  {
-   "model": "model-alphamissense",
-   "benchmark": "bench-13-cagi",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://link.springer.com/article/10.1007/s00439-025-02732-2",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-mosaic",
-   "benchmark": "bench-28-adaptyv",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://proteinbase.com/collections/nipah-binder-competition-results",
-   "confidence": "high"
-  },
-  {
-   "model": "model-claude-protein-design",
-   "benchmark": "bench-28-adaptyv",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
-   "confidence": "high"
-  },
-  {
-   "model": "model-la-proteina",
-   "benchmark": "bench-40-motifbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-iggm",
-   "benchmark": "bench-36-aintibody",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/TencentAI4S/IgGM",
-   "confidence": "low"
-  },
-  {
-   "model": "model-terrabind",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2602.07735",
-   "confidence": "high"
-  },
-  {
-   "model": "model-terrabind",
-   "benchmark": "bench-05-posebusters",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2602.07735",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-aqaffinity",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-enchant-v1-v2",
-   "benchmark": "bench-04-tdc",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.iambic.ai/post/enchant",
-   "confidence": "high"
-  },
-  {
-   "model": "model-beacon",
-   "benchmark": "bench-27-polaris",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://openadmet.ghost.io/lessons-learned-from-the-openadmet-expansionrx-blind-challenge/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-txgemma",
-   "benchmark": "bench-04-tdc",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2504.06196",
-   "confidence": "high"
-  },
-  {
-   "model": "model-ether0",
-   "benchmark": "bench-07-uspto",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2506.17238",
-   "confidence": "high"
-  },
-  {
-   "model": "model-genmol",
-   "benchmark": "bench-19-pmo",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://github.com/NVIDIA-Digital-Bio/genmol",
-   "confidence": "high"
-  },
-  {
-   "model": "model-reinvent-4",
-   "benchmark": "bench-19-pmo",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2206.12411",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-tamgen",
-   "benchmark": "bench-32-crossdocked",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-chemprop-v2",
-   "benchmark": "bench-03-moleculenet",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/1904.01561",
-   "confidence": "high"
-  },
-  {
-   "model": "model-chemprop-v2",
-   "benchmark": "bench-04-tdc",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
-   "confidence": "low"
-  },
-  {
-   "model": "model-chemprop-v2",
-   "benchmark": "bench-27-polaris",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "https://chemrxiv.org/engage/chemrxiv/article-details/6841f19f",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-admet-ai",
-   "benchmark": "bench-04-tdc",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-minimol",
-   "benchmark": "bench-04-tdc",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arxiv.org/abs/2404.14986",
-   "confidence": "high"
-  },
-  {
-   "model": "model-uni-mol2",
-   "benchmark": "bench-03-moleculenet",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2406.14969v2",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-uni-mol3",
-   "benchmark": "bench-07-uspto",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2508.00920v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-retrodfm-r",
-   "benchmark": "bench-07-uspto",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2507.17448v1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-mole",
-   "benchmark": "bench-04-tdc",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://doi.org/10.1038/s41467-024-53751-y",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-molformer-xl",
-   "benchmark": "bench-03-moleculenet",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2106.09553",
-   "confidence": "high"
-  },
-  {
-   "model": "model-chemformer",
-   "benchmark": "bench-07-uspto",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1088/2632-2153/ac3ffb",
-   "confidence": "high"
-  },
-  {
-   "model": "model-reasyn-v2",
-   "benchmark": "bench-19-pmo",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2509.16084v2",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-alphagenome",
-   "benchmark": "bench-08-enformer",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "confidence": "high"
-  },
-  {
-   "model": "model-alphagenome",
-   "benchmark": "bench-11-clinvar",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-alphagenome",
-   "benchmark": "bench-37-traitgym",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-evo-2",
-   "benchmark": "bench-11-clinvar",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-evo-2",
-   "benchmark": "bench-37-traitgym",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758",
-   "confidence": "high"
-  },
-  {
-   "model": "model-evo-2",
-   "benchmark": "bench-39-rnagym",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/pdf/2608.22849",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-ntv3",
-   "benchmark": "bench-08-enformer",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-state",
-   "benchmark": "bench-24-vcc",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arcinstitute.org/news/virtual-cell-model-state",
-   "confidence": "high"
-  },
-  {
-   "model": "model-stack",
-   "benchmark": "bench-24-vcc",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.64898/2026.01.09.698608",
-   "confidence": "high"
-  },
-  {
-   "model": "model-tahoe-x1",
-   "benchmark": "bench-24-vcc",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1101/2025.10.23.683759",
-   "confidence": "high"
-  },
-  {
-   "model": "model-x-cell",
-   "benchmark": "bench-24-vcc",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://xaira-therapeutics.github.io/X-Cell",
-   "confidence": "high"
-  },
-  {
-   "model": "model-c2s-scale",
-   "benchmark": "bench-24-vcc",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v1.full",
-   "confidence": "high"
-  },
-  {
-   "model": "model-cellfm",
-   "benchmark": "bench-24-vcc",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.nature.com/articles/s41467-025-59926-5",
-   "confidence": "high"
-  },
-  {
-   "model": "model-xtrimoscperturb-scfoundation",
-   "benchmark": "bench-24-vcc",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-   "confidence": "high"
-  },
-  {
-   "model": "model-biomni",
-   "benchmark": "bench-18-labbench",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1101/2025.05.30.656746",
-   "confidence": "low"
-  },
-  {
-   "model": "model-biomni",
-   "benchmark": "bench-29-bixbench",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-biomni",
-   "benchmark": "bench-41-bioml-bench",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-kosmos",
-   "benchmark": "bench-29-bixbench",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://edisonscientific.com/news/introducing-edison-analysis",
-   "confidence": "low"
-  },
-  {
-   "model": "model-bioreason",
-   "benchmark": "bench-11-clinvar",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2505.23579v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-medgemma-med-gemini",
-   "benchmark": "bench-14-pubmedqa",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2507.05201",
-   "confidence": "high"
-  },
-  {
-   "model": "model-medgemma-med-gemini",
-   "benchmark": "bench-23-bioasq",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-14-pubmedqa",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2604.05081",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-18-labbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://futurehouse.org/articles/lab-bench-measuring-capabilities-of-language-models-for-biology-research",
-   "confidence": "high"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-23-bioasq",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-29-bixbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arxiv.org/html/2503.00096v3",
-   "confidence": "high"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-42-biomysterybench",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-borzoi",
-   "benchmark": "bench-08-enformer",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1038/s41588-024-02053-6",
-   "confidence": "high"
-  },
-  {
-   "model": "model-borzoi",
-   "benchmark": "bench-37-traitgym",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://doi.org/10.1101/2025.02.11.637758",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-scgpt-geneformer",
-   "benchmark": "bench-09-scib",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2023.04.30.538439v2.full",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-scgpt-geneformer",
-   "benchmark": "bench-21-dream5",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/2602.17532",
-   "confidence": "low"
-  },
-  {
-   "model": "model-scgpt-geneformer",
-   "benchmark": "bench-24-vcc",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://doi.org/10.1038/s41592-025-02772-6",
-   "confidence": "high"
-  },
-  {
-   "model": "model-lingshu-cell",
-   "benchmark": "bench-24-vcc",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2603.25240",
-   "confidence": "high"
-  },
-  {
-   "model": "model-aido-cell",
-   "benchmark": "bench-09-scib",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://huggingface.co/genbio-ai/GB.Cell-100M",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-scprint-2",
-   "benchmark": "bench-09-scib",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-scprint-2",
-   "benchmark": "bench-21-dream5",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-ribospan",
-   "benchmark": "bench-39-rnagym",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/pdf/2608.22849",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gpt-rosalind",
-   "benchmark": "bench-14-pubmedqa",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-gpt-rosalind.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gpt-rosalind",
-   "benchmark": "bench-18-labbench",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://openai.com/index/introducing-gpt-rosalind/",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-gpt-rosalind",
-   "benchmark": "bench-23-bioasq",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-gpt-rosalind.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gpt-rosalind",
-   "benchmark": "bench-29-bixbench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://the-decoder.com/openai-launches-gpt-rosalind-a-reasoning-model-built-for-life-sciences-research/",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-gpt-rosalind",
-   "benchmark": "bench-41-bioml-bench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-gpt-rosalind.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gpt-rosalind",
-   "benchmark": "bench-42-biomysterybench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-gpt-rosalind.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-co-scientist",
-   "benchmark": "bench-14-pubmedqa",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/2502.18864",
-   "confidence": "high"
-  },
-  {
-   "model": "model-co-scientist",
-   "benchmark": "bench-18-labbench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/2502.18864",
-   "confidence": "high"
-  },
-  {
-   "model": "model-co-scientist",
-   "benchmark": "bench-23-bioasq",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/2502.18864",
-   "confidence": "high"
-  },
-  {
-   "model": "model-co-scientist",
-   "benchmark": "bench-29-bixbench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/2502.18864",
-   "confidence": "high"
-  },
-  {
-   "model": "model-co-scientist",
-   "benchmark": "bench-41-bioml-bench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/2502.18864",
-   "confidence": "high"
-  },
-  {
-   "model": "model-co-scientist",
-   "benchmark": "bench-42-biomysterybench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/abs/2502.18864",
-   "confidence": "high"
-  },
-  {
-   "model": "model-verid",
-   "benchmark": "bench-14-pubmedqa",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-verid.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-verid",
-   "benchmark": "bench-18-labbench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-verid.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-verid",
-   "benchmark": "bench-23-bioasq",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-verid.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-verid",
-   "benchmark": "bench-29-bixbench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-verid.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-verid",
-   "benchmark": "bench-41-bioml-bench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-verid.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-verid",
-   "benchmark": "bench-42-biomysterybench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-verid.md",
-   "confidence": "high"
-  },
-  {
-   "model": "model-scireasoner",
-   "benchmark": "bench-17-cafa",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/html/2607.07708",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-quine",
-   "benchmark": "bench-14-pubmedqa",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-quine",
-   "benchmark": "bench-18-labbench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-quine",
-   "benchmark": "bench-23-bioasq",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-quine",
-   "benchmark": "bench-29-bixbench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-quine",
-   "benchmark": "bench-41-bioml-bench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-quine",
-   "benchmark": "bench-42-biomysterybench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-intern-s",
-   "benchmark": "bench-14-pubmedqa",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-intern-s",
-   "benchmark": "bench-18-labbench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-intern-s",
-   "benchmark": "bench-23-bioasq",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-intern-s",
-   "benchmark": "bench-29-bixbench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-intern-s",
-   "benchmark": "bench-41-bioml-bench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-intern-s",
-   "benchmark": "bench-42-biomysterybench",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-02-proteingym",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "local:public/models/model-frontier-llms.md",
-   "confidence": "low"
-  },
-  {
-   "model": "model-scireasoner",
-   "benchmark": "bench-07-uspto",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2607.07708",
-   "confidence": "high"
-  },
-  {
-   "model": "model-boltz-2",
-   "benchmark": "bench-27-polaris",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "local:public/models/model-boltz-2.md",
-   "confidence": "low"
-  },
-  {
-   "model": "model-proteina-complexa",
-   "benchmark": "bench-28-adaptyv",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-nesso-1",
-   "benchmark": "bench-31-foldbench",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-nesso-1",
-   "benchmark": "bench-05-posebusters",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-nesso-1",
-   "benchmark": "bench-30-plinder",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-nesso-1",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-af2-multimer",
-   "benchmark": "bench-22-capri",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-boltz-1-1x",
-   "benchmark": "bench-33-posex",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-chai-1",
-   "benchmark": "bench-33-posex",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-diffdock",
-   "benchmark": "bench-33-posex",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-vina",
-   "benchmark": "bench-33-posex",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-dplm-2",
-   "benchmark": "bench-15-cameo",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2410.13782v1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-enchant-v1-v2",
-   "benchmark": "bench-01-casp",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.iambic.ai/news/enchant-3",
-   "confidence": "low"
-  },
-  {
-   "model": "model-enchant-v1-v2",
-   "benchmark": "bench-15-cameo",
-   "relation": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.iambic.ai/news/enchant-3",
-   "confidence": "low"
-  },
-  {
-   "model": "model-boltz-2",
-   "benchmark": "bench-46-fep",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "http://jeremywohlwend.com/assets/boltz2.pdf",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-alphafold3",
-   "benchmark": "bench-47-posebench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-chai-1",
-   "benchmark": "bench-47-posebench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-boltz-1-1x",
-   "benchmark": "bench-47-posebench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-vina",
-   "benchmark": "bench-47-posebench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-diffdock",
-   "benchmark": "bench-47-posebench",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2402.18396v1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-dplm-2",
-   "benchmark": "bench-50-motif-scaffolding",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2410.13782",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-saprot",
-   "benchmark": "bench-67-venusx",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.11812v1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-evo-2",
-   "benchmark": "bench-45-dart-eval",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.nature.com/articles/s41586-026-10176-5",
-   "confidence": "high"
-  },
-  {
-   "model": "model-ntv3",
-   "benchmark": "bench-49-ntv3-bench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "confidence": "high"
-  },
-  {
-   "model": "model-alphagenome",
-   "benchmark": "bench-49-ntv3-bench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "confidence": "high"
-  },
-  {
-   "model": "model-borzoi",
-   "benchmark": "bench-49-ntv3-bench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "confidence": "high"
-  },
-  {
-   "model": "model-evo-2",
-   "benchmark": "bench-49-ntv3-bench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-kermt",
-   "benchmark": "bench-52-biogen-adme",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2510.12719",
-   "confidence": "high"
-  },
-  {
-   "model": "model-chemprop-v2",
-   "benchmark": "bench-52-biogen-adme",
-   "relation": "cited-as-comparison-only",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2510.12719",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-58-chembench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gpt-rosalind",
-   "benchmark": "bench-59-lifescibench",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-59-lifescibench",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-60-terminal-bench-science",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://www.terminal-bench-science.ai/announcement",
-   "confidence": "high"
-  },
-  {
-   "model": "model-biomni",
-   "benchmark": "bench-61-biomnibench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/omicverse/BiomniBench-AI4S",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-61-biomnibench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.64898/2026.05.12.724604v2.full",
-   "confidence": "high"
-  },
-  {
-   "model": "model-biomni",
-   "benchmark": "bench-62-heurekabench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2601.01678v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-62-heurekabench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2601.01678v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-medgemma-med-gemini",
-   "benchmark": "bench-62-heurekabench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2601.01678v2",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-63-scbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://benchmarks.bio/benchmarks/scbench/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-64-scienceagentbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://hal.cs.princeton.edu/scienceagentbench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-intern-s",
-   "benchmark": "bench-65-scireasoner",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2608.13505",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-65-scireasoner",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2608.13505",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-frontier-llms",
-   "benchmark": "bench-68-biodesignbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
-   "confidence": "high"
-  },
-  {
-   "model": "model-rfaa",
-   "benchmark": "bench-01-casp",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-rfaa",
-   "benchmark": "bench-47-posebench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2405.14108v7",
-   "confidence": "high"
-  },
-  {
-   "model": "model-cluspro",
-   "benchmark": "bench-01-casp",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-af2dock",
-   "benchmark": "bench-30-plinder",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-planet",
-   "benchmark": "bench-06-casf",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/pdf/2601.07415",
-   "confidence": "high"
-  },
-  {
-   "model": "model-planet",
-   "benchmark": "bench-46-fep",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2601.07415",
-   "confidence": "high"
-  },
-  {
-   "model": "model-ligunity",
-   "benchmark": "bench-46-fep",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-rfdiffusion-v1",
-   "benchmark": "bench-50-motif-scaffolding",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-starfunc",
-   "benchmark": "bench-17-cafa",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://seq2fun.dcmb.med.umich.edu/StarFunc",
-   "confidence": "high"
-  },
-  {
-   "model": "model-crossabsense",
-   "benchmark": "bench-43-gdpa1",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2604.09369v1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-chemberta-2",
-   "benchmark": "bench-03-moleculenet",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2209.01712v1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-molgps",
-   "benchmark": "bench-03-moleculenet",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2404.11568v4",
-   "confidence": "high"
-  },
-  {
-   "model": "model-molgps",
-   "benchmark": "bench-27-polaris",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2404.11568v4",
-   "confidence": "high"
-  },
-  {
-   "model": "model-molgps",
-   "benchmark": "bench-52-biogen-adme",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-chemeleon",
-   "benchmark": "bench-27-polaris",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2506.15792v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-chemeleon",
-   "benchmark": "bench-51-openadmet",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
-   "confidence": "high"
-  },
-  {
-   "model": "model-nucleotide-transformer-v1-v2",
-   "benchmark": "bench-16-nt_gue",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-nucleotide-transformer-v1-v2",
-   "benchmark": "bench-38-bend",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2311.12570v4",
-   "confidence": "high"
-  },
-  {
-   "model": "model-nucleotide-transformer-v1-v2",
-   "benchmark": "bench-45-dart-eval",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2412.05430",
-   "confidence": "high"
-  },
-  {
-   "model": "model-nucleotide-transformer-v1-v2",
-   "benchmark": "bench-49-ntv3-bench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gena-lm",
-   "benchmark": "bench-38-bend",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2311.12570v4",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gena-lm",
-   "benchmark": "bench-45-dart-eval",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2412.05430",
-   "confidence": "high"
-  },
-  {
-   "model": "model-altos-flow-matching",
-   "benchmark": "bench-24-vcc",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
-   "confidence": "high"
-  },
-  {
-   "model": "model-openscience",
-   "benchmark": "bench-60-terminal-bench-science",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.openscience.sh/benchmark",
-   "confidence": "high"
-  },
-  {
-   "model": "model-openscience",
-   "benchmark": "bench-61-biomnibench",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.openscience.sh/benchmark",
-   "confidence": "high"
-  },
-  {
-   "model": "model-uma-esen",
-   "benchmark": "bench-54-omol25",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arxiv.org/html/2505.08762v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-mace",
-   "benchmark": "bench-54-omol25",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arxiv.org/html/2505.08762v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-multicom4",
-   "benchmark": "bench-01-casp",
-   "relation": "official-participation",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gemme",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-escott",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-rsalor",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-aido-protein",
-   "benchmark": "bench-02-proteingym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-evoif",
-   "benchmark": "bench-02-proteingym",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-proust",
-   "benchmark": "bench-02-proteingym",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2602.01845",
-   "confidence": "high"
-  },
-  {
-   "model": "model-maplight-gnn",
-   "benchmark": "bench-04-tdc",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gnina",
-   "benchmark": "bench-05-posebusters",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874439",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gnina",
-   "benchmark": "bench-33-posex",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.01700v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-scimilarity",
-   "benchmark": "bench-09-scib",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/foundation_models/v0.1.0/results.json",
-   "confidence": "high"
-  },
-  {
-   "model": "model-scanvi",
-   "benchmark": "bench-09-scib",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gpn-msa",
-   "benchmark": "bench-11-clinvar",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.zoology.ubc.ca/~otto/veg/Readings/Benegas2025.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-gpn-msa",
-   "benchmark": "bench-37-traitgym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-   "confidence": "high"
-  },
-  {
-   "model": "model-meditron",
-   "benchmark": "bench-14-pubmedqa",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://pubmedqa.github.io",
-   "confidence": "high"
-  },
-  {
-   "model": "model-med-palm-2",
-   "benchmark": "bench-14-pubmedqa",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://pubmedqa.github.io",
-   "confidence": "high"
-  },
-  {
-   "model": "model-sclambda",
-   "benchmark": "bench-24-vcc",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-k-dense",
-   "benchmark": "bench-29-bixbench",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2508.07043",
-   "confidence": "high"
-  },
-  {
-   "model": "model-antiberty",
-   "benchmark": "bench-34-abbibench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-antifold",
-   "benchmark": "bench-34-abbibench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/MSBMI-SAFE/AbBiBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-igfold",
-   "benchmark": "bench-35-flab",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-proteina",
-   "benchmark": "bench-40-motifbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-genie2",
-   "benchmark": "bench-40-motifbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-protpardelle-1c",
-   "benchmark": "bench-40-motifbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-odesign",
-   "benchmark": "bench-40-motifbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-rfd4-proteina",
-   "benchmark": "bench-40-motifbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-genie3",
-   "benchmark": "bench-40-motifbench",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high"
-  },
-  {
-   "model": "model-diffdock-pocket",
-   "benchmark": "bench-05-posebusters",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531412",
-   "confidence": "high"
-  },
-  {
-   "model": "model-diffdock-pocket",
-   "benchmark": "bench-33-posex",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "high"
-  },
-  {
-   "model": "model-uce",
-   "benchmark": "bench-09-scib",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "confidence": "high"
-  },
-  {
-   "model": "model-foldseek",
-   "benchmark": "bench-67-venusx",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.11812v1",
-   "confidence": "high"
-  },
-  {
-   "model": "model-autoscientists",
-   "benchmark": "bench-02-proteingym",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/pdf/2605.28655",
-   "confidence": "high"
-  },
-  {
-   "model": "model-clamp",
-   "benchmark": "bench-03-moleculenet",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/pdf/2303.03363",
-   "confidence": "high"
-  },
-  {
-   "model": "model-drugclip",
-   "benchmark": "bench-46-fep",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2602.15236",
-   "confidence": "high"
-  },
-  {
-   "model": "model-harmony",
-   "benchmark": "bench-09-scib",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "confidence": "high"
-  },
-  {
-   "model": "model-scvi",
-   "benchmark": "bench-09-scib",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "confidence": "high"
-  },
-  {
-   "model": "model-ism",
-   "benchmark": "bench-15-cameo",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea0b5818ae9255ee1fb1e3b4442d2ffe-Paper-Conference.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-admet-evo",
-   "benchmark": "bench-04-tdc",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2609.10121v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-dayhoff",
-   "benchmark": "bench-02-proteingym",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v1.full.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-dayhoff",
-   "benchmark": "bench-40-motifbench",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-dayhoff",
-   "benchmark": "bench-50-motif-scaffolding",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
-   "confidence": "high"
-  },
-  {
-   "model": "model-tabpfn",
-   "benchmark": "bench-02-proteingym",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2606.31126",
-   "confidence": "high"
-  },
-  {
-   "model": "model-tabpfn",
-   "benchmark": "bench-27-polaris",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2604.16123",
-   "confidence": "high"
-  },
-  {
-   "model": "model-tabpfn",
-   "benchmark": "bench-04-tdc",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2606.31126",
-   "confidence": "high"
-  },
-  {
-   "model": "model-spliceai",
-   "benchmark": "bench-38-bend",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://arxiv.org/abs/2611.03806",
-   "confidence": "high"
-  },
-  {
-   "model": "model-spliceai",
-   "benchmark": "bench-13-cagi",
-   "relation": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976748/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-colabfold",
-   "benchmark": "bench-01-casp",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://predictioncenter.org/casp16/zscores_final.cgi",
-   "confidence": "high"
-  },
-  {
-   "model": "model-genos",
-   "benchmark": "bench-16-nt_gue",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-genos",
-   "benchmark": "bench-11-clinvar",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-vfold",
-   "benchmark": "bench-01-casp",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://predictioncenter.org/casp16/zscores_rna.cgi",
-   "confidence": "high"
-  },
-  {
-   "model": "model-alphaflow",
-   "benchmark": "bench-53-unicorne",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/alphaflow_pdb/results.csv",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-cf-random",
-   "benchmark": "bench-53-unicorne",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/cfrandom/results.csv",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-orbmol",
-   "benchmark": "bench-54-omol25",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
-   "confidence": "high"
-  },
-  {
-   "model": "model-catpred",
-   "benchmark": "bench-57-catpred-db",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-cellvoyager",
-   "benchmark": "bench-62-heurekabench",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2601.01678v2",
-   "confidence": "high"
-  },
-  {
-   "model": "model-mist",
-   "benchmark": "bench-66-massspecgym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/retrieval.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-esmdiff",
-   "benchmark": "bench-53-unicorne",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmdiff/results.csv",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-speach-af",
-   "benchmark": "bench-53-unicorne",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/speach_af/results.csv",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-gems",
-   "benchmark": "bench-55-pdbbind-cleansplit",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-diffms",
-   "benchmark": "bench-66-massspecgym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/pluskal-lab/MassSpecGym/blob/main/results/de_novo_bonus.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-unikp",
-   "benchmark": "bench-57-catpred-db",
-   "relation": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
-   "confidence": "high"
-  },
-  {
-   "model": "model-afsample2",
-   "benchmark": "bench-53-unicorne",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/afsample2/results.csv",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-dpa4",
-   "benchmark": "bench-54-omol25",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/facebookresearch/fairchem/tree/main/packages/fairchem-core/scripts/benchmarks/omol",
-   "confidence": "high"
-  },
-  {
-   "model": "model-honestaffinity",
-   "benchmark": "bench-55-pdbbind-cleansplit",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2606.03422",
-   "confidence": "high"
-  },
-  {
-   "model": "model-enzyclip",
-   "benchmark": "bench-57-catpred-db",
-   "relation": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2512.00379",
-   "confidence": "medium"
-  },
-  {
-   "model": "model-madgen",
-   "benchmark": "bench-66-massspecgym",
-   "relation": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/de_novo_bonus.csv",
-   "confidence": "high"
-  },
-  {
-   "model": "model-scireasoner",
-   "benchmark": "bench-65-scireasoner",
-   "relation": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2509.21320",
-   "confidence": "high"
-  }
- ],
- "non_pairings": [
-  {
-   "model": "model-proteina-complexa",
-   "nn": "40",
-   "relation": "not-a-pairing",
-   "evidence_url": "https://arxiv.org/abs/2603.27950"
-  },
-  {
-   "model": "model-proteina-complexa",
-   "nn": "30",
-   "relation": "not-a-pairing",
-   "evidence_url": "https://arxiv.org/abs/2603.27950"
-  },
-  {
-   "model": "model-evolvepro",
-   "nn": "02",
-   "relation": "not-a-pairing",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
-  },
-  {
-   "model": "model-boltzgen",
-   "nn": "-",
-   "relation": "not-a-pairing",
-   "evidence_url": "https://hannes-stark.com/assets/boltzgen.pdf"
-  },
-  {
-   "model": "model-lucaone",
-   "nn": "-",
-   "relation": "not-a-pairing",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2024.05.10.592927v2.full"
-  }
- ]
+  "as_of": "2026-12-09",
+  "source": "r9/v2/pairs_v2.json (trimmed: notes dropped; per-pair prose comes from the bilingual records)",
+  "established_definition": "relation type other than disputed-or-unconfirmed and cited-as-comparison-only (not-a-pairing records are decisions, not pairings).",
+  "counts": {
+    "pairings_before": 183,
+    "pairings_after": 313,
+    "added": 13,
+    "resolved": 9,
+    "by_relation": {
+      "retrospective-dataset-use": 35,
+      "self-reported-official-protocol": 55,
+      "disputed-or-unconfirmed": 49,
+      "official-participation": 90,
+      "cited-as-comparison-only": 11,
+      "self-reported-modified-protocol": 47,
+      "third-party-evaluation": 26
+    },
+    "established": 253,
+    "not_established": 60,
+    "low_confidence": 13,
+    "evidence_from_site_pages_only": 25
+  },
+  "zero_pairing_after": [
+    "model-aido-cell",
+    "model-aizynthfinder",
+    "model-alphaproteo",
+    "model-amplify",
+    "model-beacon",
+    "model-bioemu-2",
+    "model-boltzgen",
+    "model-bulkformer",
+    "model-chai-2",
+    "model-chai-3",
+    "model-chemprop-v2",
+    "model-co-scientist",
+    "model-dyno-psi",
+    "model-enchant-v1-v2",
+    "model-evolvepro",
+    "model-flashzoi",
+    "model-germinal",
+    "model-hcablm",
+    "model-helixfold-s1",
+    "model-jam-2",
+    "model-latent-x2",
+    "model-lucaone",
+    "model-meds3",
+    "model-openadmet-models",
+    "model-origin-1",
+    "model-p2rank",
+    "model-paperqa2",
+    "model-pinal",
+    "model-quine",
+    "model-reinvent-4",
+    "model-rfantibody",
+    "model-robin",
+    "model-rsgpt",
+    "model-saturn",
+    "model-scprint-2",
+    "model-seedproteo",
+    "model-stella",
+    "model-tfold",
+    "model-transcriptformer",
+    "model-txagent",
+    "model-verid"
+  ],
+  "pairings": [
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-05-posebusters",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-12-dude",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-alphafold3.md",
+      "confidence": "low"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-15-cameo",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750032/",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-22-capri",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-25-rnapuzzles",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2412.10743",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-30-plinder",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2510.24670",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-31-foldbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-33-posex",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-34-abbibench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "local:public/models/model-alphafold3.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-boltz-1-1x",
+      "benchmark": "bench-05-posebusters",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2510.24670",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-boltz-1-1x",
+      "benchmark": "bench-30-plinder",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "local:public/models/model-boltz-1-1x.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-boltz-1-1x",
+      "benchmark": "bench-31-foldbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-boltz-2",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-boltz-2",
+      "benchmark": "bench-12-dude",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://pubs.rsc.org/en/content/articlelanding/2026/sc/d5sc06481c",
+      "confidence": "low"
+    },
+    {
+      "model": "model-boltz-2",
+      "benchmark": "bench-30-plinder",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "local:public/models/model-boltz-2.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-boltz-2",
+      "benchmark": "bench-31-foldbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-boltz-2",
+      "benchmark": "bench-34-abbibench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "local:public/models/model-boltz-2.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-chai-1",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "local:public/models/model-chai-1.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-chai-1",
+      "benchmark": "bench-05-posebusters",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1101/2024.10.10.615955",
+      "confidence": "high"
+    },
+    {
+      "model": "model-chai-1",
+      "benchmark": "bench-30-plinder",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "local:public/models/model-chai-1.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-chai-1",
+      "benchmark": "bench-31-foldbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-chai-1",
+      "benchmark": "bench-35-flab",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-protenix",
+      "benchmark": "bench-05-posebusters",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2507.11839v1",
+      "confidence": "low"
+    },
+    {
+      "model": "model-protenix",
+      "benchmark": "bench-12-dude",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-protenix.md",
+      "confidence": "low"
+    },
+    {
+      "model": "model-protenix",
+      "benchmark": "bench-30-plinder",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2510.24670",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-protenix",
+      "benchmark": "bench-31-foldbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-protenix",
+      "benchmark": "bench-33-posex",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-openfold3",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://github.com/aqlaboratory/openfold-3",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-openfold3",
+      "benchmark": "bench-30-plinder",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://portal.openfold.omsf.io/reports/of3p2_technical_report.pdf",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-openfold3",
+      "benchmark": "bench-31-foldbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-rf3",
+      "benchmark": "bench-31-foldbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-pearl",
+      "benchmark": "bench-05-posebusters",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2510.24670v2",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-pearl",
+      "benchmark": "bench-30-plinder",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2510.24670v2",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-neuralplexer3",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2412.10743v2",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-neuralplexer3",
+      "benchmark": "bench-05-posebusters",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2412.10743",
+      "confidence": "high"
+    },
+    {
+      "model": "model-neuralplexer3",
+      "benchmark": "bench-25-rnapuzzles",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2412.10743v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-seedfold",
+      "benchmark": "bench-31-foldbench",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2512.24354",
+      "confidence": "high"
+    },
+    {
+      "model": "model-isodde",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://zenodo.org/records/18606681",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-isodde",
+      "benchmark": "bench-30-plinder",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://zenodo.org/records/18606681",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-intellifold-2",
+      "benchmark": "bench-05-posebusters",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://github.com/IntelliGen-AI/IntelliFold",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-intellifold-2",
+      "benchmark": "bench-31-foldbench",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.64898/2026.02.09.704787",
+      "confidence": "high"
+    },
+    {
+      "model": "model-esmfold2",
+      "benchmark": "bench-31-foldbench",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://biohub.org/news/world-model-of-protein-biology/",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-esmfold2",
+      "benchmark": "bench-34-abbibench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "local:public/models/model-esmfold2.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-opendde",
+      "benchmark": "bench-31-foldbench",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2607.03787",
+      "confidence": "high"
+    },
+    {
+      "model": "model-opendde",
+      "benchmark": "bench-36-aintibody",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.thailand-business-news.com/pr-news/nature-biotechnology-aureka-wins-the-global-blinded-ai-antibody-benchmark-ai-design-surpasses-the-best-experimental-result",
+      "confidence": "high"
+    },
+    {
+      "model": "model-rna-structure-models",
+      "benchmark": "bench-01-casp",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://www.nature.com/articles/s41592-024-02487-0",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-rna-structure-models",
+      "benchmark": "bench-25-rnapuzzles",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.nature.com/articles/s41592-024-02487-0",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-massivefold",
+      "benchmark": "bench-01-casp",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "local:public/models/model-massivefold.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-massivefold",
+      "benchmark": "bench-22-capri",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://doi.org/10.1101/2025.05.26.653955",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-diffdock",
+      "benchmark": "bench-05-posebusters",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2412.10743",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-diffdock",
+      "benchmark": "bench-12-dude",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2605.01681",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-vina",
+      "benchmark": "bench-05-posebusters",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2412.10743",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-vina",
+      "benchmark": "bench-12-dude",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2605.01681",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-rnapro",
+      "benchmark": "bench-25-rnapuzzles",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696949.full.pdf",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-opencomplex2",
+      "benchmark": "bench-01-casp",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://predictioncenter.org/casp16/doc/presentations/Day-4/Day4-10-Discussion-QiweiYe-OpenComplex2(WithoutVideo",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-esm3",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
+      "confidence": "high"
+    },
+    {
+      "model": "model-esm3",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-esm3",
+      "benchmark": "bench-34-abbibench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "local:public/models/model-esm3.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-esm3",
+      "benchmark": "bench-40-motifbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-esm-c",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-progen3",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-profluent-e1",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.11.12.688125v1.full",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-profluent-e1",
+      "benchmark": "bench-02-proteingym",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-profluent-e1",
+      "benchmark": "bench-15-cameo",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-xtrimopglm",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2401.06199",
+      "confidence": "high"
+    },
+    {
+      "model": "model-xtrimopglm",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-xtrimopglm",
+      "benchmark": "bench-15-cameo",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2401.06199",
+      "confidence": "high"
+    },
+    {
+      "model": "model-xtrimopglm",
+      "benchmark": "bench-26-flip",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2401.06199",
+      "confidence": "high"
+    },
+    {
+      "model": "model-saprot",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym",
+      "confidence": "high"
+    },
+    {
+      "model": "model-saprot",
+      "benchmark": "bench-26-flip",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1c42513b8895ab11fbbb5b7e8e6b6b02-Paper-Conference.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-saprot",
+      "benchmark": "bench-34-abbibench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "local:public/models/model-saprot.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-prosst",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-prosst",
+      "benchmark": "bench-34-abbibench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "local:public/models/model-prosst.md",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-venusrem",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-poet-2",
+      "benchmark": "bench-02-proteingym",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2508.04724v1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-bindcraft",
+      "benchmark": "bench-28-adaptyv",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://adaptyvbio.substack.com/p/protein-design-competition-results",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-rfdiffusion2-3",
+      "benchmark": "bench-40-motifbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-popeve",
+      "benchmark": "bench-11-clinvar",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-alphamissense",
+      "benchmark": "bench-11-clinvar",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1126/science.adg7492",
+      "confidence": "high"
+    },
+    {
+      "model": "model-alphamissense",
+      "benchmark": "bench-13-cagi",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00439-025-02732-2",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-mosaic",
+      "benchmark": "bench-28-adaptyv",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://proteinbase.com/collections/nipah-binder-competition-results",
+      "confidence": "high"
+    },
+    {
+      "model": "model-claude-protein-design",
+      "benchmark": "bench-28-adaptyv",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://adaptyvbio.substack.com/p/case-study-benchmarking-claudes-protein",
+      "confidence": "high"
+    },
+    {
+      "model": "model-la-proteina",
+      "benchmark": "bench-40-motifbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-iggm",
+      "benchmark": "bench-36-aintibody",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/TencentAI4S/IgGM",
+      "confidence": "low"
+    },
+    {
+      "model": "model-terrabind",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2602.07735",
+      "confidence": "high"
+    },
+    {
+      "model": "model-terrabind",
+      "benchmark": "bench-05-posebusters",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2602.07735",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-aqaffinity",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-enchant-v1-v2",
+      "benchmark": "bench-04-tdc",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.iambic.ai/post/enchant",
+      "confidence": "high"
+    },
+    {
+      "model": "model-beacon",
+      "benchmark": "bench-27-polaris",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://openadmet.ghost.io/lessons-learned-from-the-openadmet-expansionrx-blind-challenge/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-txgemma",
+      "benchmark": "bench-04-tdc",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2504.06196",
+      "confidence": "high"
+    },
+    {
+      "model": "model-ether0",
+      "benchmark": "bench-07-uspto",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2506.17238",
+      "confidence": "high"
+    },
+    {
+      "model": "model-genmol",
+      "benchmark": "bench-19-pmo",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://github.com/NVIDIA-Digital-Bio/genmol",
+      "confidence": "high"
+    },
+    {
+      "model": "model-reinvent-4",
+      "benchmark": "bench-19-pmo",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2206.12411",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-tamgen",
+      "benchmark": "bench-32-crossdocked",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522292/",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-chemprop-v2",
+      "benchmark": "bench-03-moleculenet",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/1904.01561",
+      "confidence": "high"
+    },
+    {
+      "model": "model-chemprop-v2",
+      "benchmark": "bench-04-tdc",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+      "confidence": "low"
+    },
+    {
+      "model": "model-chemprop-v2",
+      "benchmark": "bench-27-polaris",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "https://chemrxiv.org/engage/chemrxiv/article-details/6841f19f",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-admet-ai",
+      "benchmark": "bench-04-tdc",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11226862/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-minimol",
+      "benchmark": "bench-04-tdc",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arxiv.org/abs/2404.14986",
+      "confidence": "high"
+    },
+    {
+      "model": "model-uni-mol2",
+      "benchmark": "bench-03-moleculenet",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2406.14969v2",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-uni-mol3",
+      "benchmark": "bench-07-uspto",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2508.00920v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-retrodfm-r",
+      "benchmark": "bench-07-uspto",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2507.17448v1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-mole",
+      "benchmark": "bench-04-tdc",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://doi.org/10.1038/s41467-024-53751-y",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-molformer-xl",
+      "benchmark": "bench-03-moleculenet",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2106.09553",
+      "confidence": "high"
+    },
+    {
+      "model": "model-chemformer",
+      "benchmark": "bench-07-uspto",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1088/2632-2153/ac3ffb",
+      "confidence": "high"
+    },
+    {
+      "model": "model-reasyn-v2",
+      "benchmark": "bench-19-pmo",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2509.16084v2",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-alphagenome",
+      "benchmark": "bench-08-enformer",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "confidence": "high"
+    },
+    {
+      "model": "model-alphagenome",
+      "benchmark": "bench-11-clinvar",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-alphagenome",
+      "benchmark": "bench-37-traitgym",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-evo-2",
+      "benchmark": "bench-11-clinvar",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-evo-2",
+      "benchmark": "bench-37-traitgym",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.02.11.637758",
+      "confidence": "high"
+    },
+    {
+      "model": "model-evo-2",
+      "benchmark": "bench-39-rnagym",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/pdf/2608.22849",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-ntv3",
+      "benchmark": "bench-08-enformer",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-state",
+      "benchmark": "bench-24-vcc",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arcinstitute.org/news/virtual-cell-model-state",
+      "confidence": "high"
+    },
+    {
+      "model": "model-stack",
+      "benchmark": "bench-24-vcc",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.64898/2026.01.09.698608",
+      "confidence": "high"
+    },
+    {
+      "model": "model-tahoe-x1",
+      "benchmark": "bench-24-vcc",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1101/2025.10.23.683759",
+      "confidence": "high"
+    },
+    {
+      "model": "model-x-cell",
+      "benchmark": "bench-24-vcc",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://xaira-therapeutics.github.io/X-Cell",
+      "confidence": "high"
+    },
+    {
+      "model": "model-c2s-scale",
+      "benchmark": "bench-24-vcc",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v1.full",
+      "confidence": "high"
+    },
+    {
+      "model": "model-cellfm",
+      "benchmark": "bench-24-vcc",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.nature.com/articles/s41467-025-59926-5",
+      "confidence": "high"
+    },
+    {
+      "model": "model-xtrimoscperturb-scfoundation",
+      "benchmark": "bench-24-vcc",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+      "confidence": "high"
+    },
+    {
+      "model": "model-biomni",
+      "benchmark": "bench-18-labbench",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1101/2025.05.30.656746",
+      "confidence": "low"
+    },
+    {
+      "model": "model-biomni",
+      "benchmark": "bench-29-bixbench",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://phylo.bio/blog/evaluating-ai-agents-in-biology",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-biomni",
+      "benchmark": "bench-41-bioml-bench",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.09.01.673319",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-kosmos",
+      "benchmark": "bench-29-bixbench",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://edisonscientific.com/news/introducing-edison-analysis",
+      "confidence": "low"
+    },
+    {
+      "model": "model-bioreason",
+      "benchmark": "bench-11-clinvar",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2505.23579v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-medgemma-med-gemini",
+      "benchmark": "bench-14-pubmedqa",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2507.05201",
+      "confidence": "high"
+    },
+    {
+      "model": "model-medgemma-med-gemini",
+      "benchmark": "bench-23-bioasq",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-14-pubmedqa",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2604.05081",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-18-labbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://futurehouse.org/articles/lab-bench-measuring-capabilities-of-language-models-for-biology-research",
+      "confidence": "high"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-23-bioasq",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://ceur-ws.org/Vol-4283/paper1.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-29-bixbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arxiv.org/html/2503.00096v3",
+      "confidence": "high"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-42-biomysterybench",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-borzoi",
+      "benchmark": "bench-08-enformer",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1038/s41588-024-02053-6",
+      "confidence": "high"
+    },
+    {
+      "model": "model-borzoi",
+      "benchmark": "bench-37-traitgym",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://doi.org/10.1101/2025.02.11.637758",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-scgpt-geneformer",
+      "benchmark": "bench-09-scib",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2023.04.30.538439v2.full",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-scgpt-geneformer",
+      "benchmark": "bench-21-dream5",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/2602.17532",
+      "confidence": "low"
+    },
+    {
+      "model": "model-scgpt-geneformer",
+      "benchmark": "bench-24-vcc",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://doi.org/10.1038/s41592-025-02772-6",
+      "confidence": "high"
+    },
+    {
+      "model": "model-lingshu-cell",
+      "benchmark": "bench-24-vcc",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2603.25240",
+      "confidence": "high"
+    },
+    {
+      "model": "model-aido-cell",
+      "benchmark": "bench-09-scib",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://huggingface.co/genbio-ai/GB.Cell-100M",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-scprint-2",
+      "benchmark": "bench-09-scib",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-scprint-2",
+      "benchmark": "bench-21-dream5",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v1",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-ribospan",
+      "benchmark": "bench-39-rnagym",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/pdf/2608.22849",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gpt-rosalind",
+      "benchmark": "bench-14-pubmedqa",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-gpt-rosalind.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gpt-rosalind",
+      "benchmark": "bench-18-labbench",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://openai.com/index/introducing-gpt-rosalind/",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-gpt-rosalind",
+      "benchmark": "bench-23-bioasq",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-gpt-rosalind.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gpt-rosalind",
+      "benchmark": "bench-29-bixbench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://the-decoder.com/openai-launches-gpt-rosalind-a-reasoning-model-built-for-life-sciences-research/",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-gpt-rosalind",
+      "benchmark": "bench-41-bioml-bench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-gpt-rosalind.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gpt-rosalind",
+      "benchmark": "bench-42-biomysterybench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-gpt-rosalind.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-co-scientist",
+      "benchmark": "bench-14-pubmedqa",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/2502.18864",
+      "confidence": "high"
+    },
+    {
+      "model": "model-co-scientist",
+      "benchmark": "bench-18-labbench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/2502.18864",
+      "confidence": "high"
+    },
+    {
+      "model": "model-co-scientist",
+      "benchmark": "bench-23-bioasq",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/2502.18864",
+      "confidence": "high"
+    },
+    {
+      "model": "model-co-scientist",
+      "benchmark": "bench-29-bixbench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/2502.18864",
+      "confidence": "high"
+    },
+    {
+      "model": "model-co-scientist",
+      "benchmark": "bench-41-bioml-bench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/2502.18864",
+      "confidence": "high"
+    },
+    {
+      "model": "model-co-scientist",
+      "benchmark": "bench-42-biomysterybench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/abs/2502.18864",
+      "confidence": "high"
+    },
+    {
+      "model": "model-verid",
+      "benchmark": "bench-14-pubmedqa",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-verid.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-verid",
+      "benchmark": "bench-18-labbench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-verid.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-verid",
+      "benchmark": "bench-23-bioasq",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-verid.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-verid",
+      "benchmark": "bench-29-bixbench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-verid.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-verid",
+      "benchmark": "bench-41-bioml-bench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-verid.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-verid",
+      "benchmark": "bench-42-biomysterybench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-verid.md",
+      "confidence": "high"
+    },
+    {
+      "model": "model-scireasoner",
+      "benchmark": "bench-17-cafa",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/html/2607.07708",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-quine",
+      "benchmark": "bench-14-pubmedqa",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-quine",
+      "benchmark": "bench-18-labbench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-quine",
+      "benchmark": "bench-23-bioasq",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-quine",
+      "benchmark": "bench-29-bixbench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-quine",
+      "benchmark": "bench-41-bioml-bench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-quine",
+      "benchmark": "bench-42-biomysterybench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-intern-s",
+      "benchmark": "bench-14-pubmedqa",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-intern-s",
+      "benchmark": "bench-18-labbench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-intern-s",
+      "benchmark": "bench-23-bioasq",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-intern-s",
+      "benchmark": "bench-29-bixbench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-intern-s",
+      "benchmark": "bench-41-bioml-bench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-intern-s",
+      "benchmark": "bench-42-biomysterybench",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-02-proteingym",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "local:public/models/model-frontier-llms.md",
+      "confidence": "low"
+    },
+    {
+      "model": "model-scireasoner",
+      "benchmark": "bench-07-uspto",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2607.07708",
+      "confidence": "high"
+    },
+    {
+      "model": "model-boltz-2",
+      "benchmark": "bench-27-polaris",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "local:public/models/model-boltz-2.md",
+      "confidence": "low"
+    },
+    {
+      "model": "model-proteina-complexa",
+      "benchmark": "bench-28-adaptyv",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-nesso-1",
+      "benchmark": "bench-31-foldbench",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-nesso-1",
+      "benchmark": "bench-05-posebusters",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-nesso-1",
+      "benchmark": "bench-30-plinder",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-nesso-1",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-af2-multimer",
+      "benchmark": "bench-22-capri",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-boltz-1-1x",
+      "benchmark": "bench-33-posex",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-chai-1",
+      "benchmark": "bench-33-posex",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-diffdock",
+      "benchmark": "bench-33-posex",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-vina",
+      "benchmark": "bench-33-posex",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-dplm-2",
+      "benchmark": "bench-15-cameo",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2410.13782v1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-enchant-v1-v2",
+      "benchmark": "bench-01-casp",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.iambic.ai/news/enchant-3",
+      "confidence": "low"
+    },
+    {
+      "model": "model-enchant-v1-v2",
+      "benchmark": "bench-15-cameo",
+      "relation": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.iambic.ai/news/enchant-3",
+      "confidence": "low"
+    },
+    {
+      "model": "model-boltz-2",
+      "benchmark": "bench-46-fep",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "http://jeremywohlwend.com/assets/boltz2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-alphafold3",
+      "benchmark": "bench-47-posebench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-chai-1",
+      "benchmark": "bench-47-posebench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-boltz-1-1x",
+      "benchmark": "bench-47-posebench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-vina",
+      "benchmark": "bench-47-posebench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/BioinfoMachineLearning/PoseBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-diffdock",
+      "benchmark": "bench-47-posebench",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2402.18396v1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-dplm-2",
+      "benchmark": "bench-50-motif-scaffolding",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2410.13782",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-saprot",
+      "benchmark": "bench-67-venusx",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.11812v1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-evo-2",
+      "benchmark": "bench-45-dart-eval",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.nature.com/articles/s41586-026-10176-5",
+      "confidence": "high"
+    },
+    {
+      "model": "model-ntv3",
+      "benchmark": "bench-49-ntv3-bench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "confidence": "high"
+    },
+    {
+      "model": "model-alphagenome",
+      "benchmark": "bench-49-ntv3-bench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "confidence": "high"
+    },
+    {
+      "model": "model-borzoi",
+      "benchmark": "bench-49-ntv3-bench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "confidence": "high"
+    },
+    {
+      "model": "model-evo-2",
+      "benchmark": "bench-49-ntv3-bench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-kermt",
+      "benchmark": "bench-52-biogen-adme",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2510.12719",
+      "confidence": "high"
+    },
+    {
+      "model": "model-chemprop-v2",
+      "benchmark": "bench-52-biogen-adme",
+      "relation": "cited-as-comparison-only",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2510.12719",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-58-chembench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/datasets/jablonkagroup/ChemBench-Results",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gpt-rosalind",
+      "benchmark": "bench-59-lifescibench",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-59-lifescibench",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-60-terminal-bench-science",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://www.terminal-bench-science.ai/announcement",
+      "confidence": "high"
+    },
+    {
+      "model": "model-biomni",
+      "benchmark": "bench-61-biomnibench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/omicverse/BiomniBench-AI4S",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-61-biomnibench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.64898/2026.05.12.724604v2.full",
+      "confidence": "high"
+    },
+    {
+      "model": "model-biomni",
+      "benchmark": "bench-62-heurekabench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2601.01678v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-62-heurekabench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2601.01678v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-medgemma-med-gemini",
+      "benchmark": "bench-62-heurekabench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2601.01678v2",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-63-scbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://benchmarks.bio/benchmarks/scbench/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-64-scienceagentbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://hal.cs.princeton.edu/scienceagentbench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-intern-s",
+      "benchmark": "bench-65-scireasoner",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2608.13505",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-65-scireasoner",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2608.13505",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-frontier-llms",
+      "benchmark": "bench-68-biodesignbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/RomeroLab-Duke/BioDesignBench-Leaderboard/raw/main/leaderboard_data.json",
+      "confidence": "high"
+    },
+    {
+      "model": "model-rfaa",
+      "benchmark": "bench-01-casp",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-rfaa",
+      "benchmark": "bench-47-posebench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2405.14108v7",
+      "confidence": "high"
+    },
+    {
+      "model": "model-cluspro",
+      "benchmark": "bench-01-casp",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-af2dock",
+      "benchmark": "bench-30-plinder",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687781/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-planet",
+      "benchmark": "bench-06-casf",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/pdf/2601.07415",
+      "confidence": "high"
+    },
+    {
+      "model": "model-planet",
+      "benchmark": "bench-46-fep",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2601.07415",
+      "confidence": "high"
+    },
+    {
+      "model": "model-ligunity",
+      "benchmark": "bench-46-fep",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546767/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-rfdiffusion-v1",
+      "benchmark": "bench-50-motif-scaffolding",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-starfunc",
+      "benchmark": "bench-17-cafa",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://seq2fun.dcmb.med.umich.edu/StarFunc",
+      "confidence": "high"
+    },
+    {
+      "model": "model-crossabsense",
+      "benchmark": "bench-43-gdpa1",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2604.09369v1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-chemberta-2",
+      "benchmark": "bench-03-moleculenet",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2209.01712v1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-molgps",
+      "benchmark": "bench-03-moleculenet",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2404.11568v4",
+      "confidence": "high"
+    },
+    {
+      "model": "model-molgps",
+      "benchmark": "bench-27-polaris",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2404.11568v4",
+      "confidence": "high"
+    },
+    {
+      "model": "model-molgps",
+      "benchmark": "bench-52-biogen-adme",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://polarishub.io/benchmarks/biogen/adme-fang-solu-reg-v1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-chemeleon",
+      "benchmark": "bench-27-polaris",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2506.15792v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-chemeleon",
+      "benchmark": "bench-51-openadmet",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/openadmet/cyp-challenge",
+      "confidence": "high"
+    },
+    {
+      "model": "model-nucleotide-transformer-v1-v2",
+      "benchmark": "bench-16-nt_gue",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11810778/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-nucleotide-transformer-v1-v2",
+      "benchmark": "bench-38-bend",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2311.12570v4",
+      "confidence": "high"
+    },
+    {
+      "model": "model-nucleotide-transformer-v1-v2",
+      "benchmark": "bench-45-dart-eval",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2412.05430",
+      "confidence": "high"
+    },
+    {
+      "model": "model-nucleotide-transformer-v1-v2",
+      "benchmark": "bench-49-ntv3-bench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/InstaDeepAI/ntv3_benchmark",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gena-lm",
+      "benchmark": "bench-38-bend",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2311.12570v4",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gena-lm",
+      "benchmark": "bench-45-dart-eval",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2412.05430",
+      "confidence": "high"
+    },
+    {
+      "model": "model-altos-flow-matching",
+      "benchmark": "bench-24-vcc",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
+      "confidence": "high"
+    },
+    {
+      "model": "model-openscience",
+      "benchmark": "bench-60-terminal-bench-science",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.openscience.sh/benchmark",
+      "confidence": "high"
+    },
+    {
+      "model": "model-openscience",
+      "benchmark": "bench-61-biomnibench",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.openscience.sh/benchmark",
+      "confidence": "high"
+    },
+    {
+      "model": "model-uma-esen",
+      "benchmark": "bench-54-omol25",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arxiv.org/html/2505.08762v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-mace",
+      "benchmark": "bench-54-omol25",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arxiv.org/html/2505.08762v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-multicom4",
+      "benchmark": "bench-01-casp",
+      "relation": "official-participation",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gemme",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-escott",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-rsalor",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-aido-protein",
+      "benchmark": "bench-02-proteingym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-evoif",
+      "benchmark": "bench-02-proteingym",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-proust",
+      "benchmark": "bench-02-proteingym",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2602.01845",
+      "confidence": "high"
+    },
+    {
+      "model": "model-maplight-gnn",
+      "benchmark": "bench-04-tdc",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gnina",
+      "benchmark": "bench-05-posebusters",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874439",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gnina",
+      "benchmark": "bench-33-posex",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.01700v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-scimilarity",
+      "benchmark": "bench-09-scib",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/foundation_models/v0.1.0/results.json",
+      "confidence": "high"
+    },
+    {
+      "model": "model-scanvi",
+      "benchmark": "bench-09-scib",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gpn-msa",
+      "benchmark": "bench-11-clinvar",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.zoology.ubc.ca/~otto/veg/Readings/Benegas2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-gpn-msa",
+      "benchmark": "bench-37-traitgym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+      "confidence": "high"
+    },
+    {
+      "model": "model-meditron",
+      "benchmark": "bench-14-pubmedqa",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://pubmedqa.github.io",
+      "confidence": "high"
+    },
+    {
+      "model": "model-med-palm-2",
+      "benchmark": "bench-14-pubmedqa",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://pubmedqa.github.io",
+      "confidence": "high"
+    },
+    {
+      "model": "model-sclambda",
+      "benchmark": "bench-24-vcc",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-k-dense",
+      "benchmark": "bench-29-bixbench",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2508.07043",
+      "confidence": "high"
+    },
+    {
+      "model": "model-antiberty",
+      "benchmark": "bench-34-abbibench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-antifold",
+      "benchmark": "bench-34-abbibench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/MSBMI-SAFE/AbBiBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-igfold",
+      "benchmark": "bench-35-flab",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767642/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-proteina",
+      "benchmark": "bench-40-motifbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-genie2",
+      "benchmark": "bench-40-motifbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-protpardelle-1c",
+      "benchmark": "bench-40-motifbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-odesign",
+      "benchmark": "bench-40-motifbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-rfd4-proteina",
+      "benchmark": "bench-40-motifbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-genie3",
+      "benchmark": "bench-40-motifbench",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high"
+    },
+    {
+      "model": "model-diffdock-pocket",
+      "benchmark": "bench-05-posebusters",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531412",
+      "confidence": "high"
+    },
+    {
+      "model": "model-diffdock-pocket",
+      "benchmark": "bench-33-posex",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "high"
+    },
+    {
+      "model": "model-uce",
+      "benchmark": "bench-09-scib",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "confidence": "high"
+    },
+    {
+      "model": "model-foldseek",
+      "benchmark": "bench-67-venusx",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.11812v1",
+      "confidence": "high"
+    },
+    {
+      "model": "model-autoscientists",
+      "benchmark": "bench-02-proteingym",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/pdf/2605.28655",
+      "confidence": "high"
+    },
+    {
+      "model": "model-clamp",
+      "benchmark": "bench-03-moleculenet",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/pdf/2303.03363",
+      "confidence": "high"
+    },
+    {
+      "model": "model-drugclip",
+      "benchmark": "bench-46-fep",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2602.15236",
+      "confidence": "high"
+    },
+    {
+      "model": "model-harmony",
+      "benchmark": "bench-09-scib",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "confidence": "high"
+    },
+    {
+      "model": "model-scvi",
+      "benchmark": "bench-09-scib",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "confidence": "high"
+    },
+    {
+      "model": "model-ism",
+      "benchmark": "bench-15-cameo",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea0b5818ae9255ee1fb1e3b4442d2ffe-Paper-Conference.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-admet-evo",
+      "benchmark": "bench-04-tdc",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2609.10121v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-dayhoff",
+      "benchmark": "bench-02-proteingym",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v1.full.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-dayhoff",
+      "benchmark": "bench-40-motifbench",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-dayhoff",
+      "benchmark": "bench-50-motif-scaffolding",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v2.full.pdf",
+      "confidence": "high"
+    },
+    {
+      "model": "model-tabpfn",
+      "benchmark": "bench-02-proteingym",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2606.31126",
+      "confidence": "high"
+    },
+    {
+      "model": "model-tabpfn",
+      "benchmark": "bench-27-polaris",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2604.16123",
+      "confidence": "high"
+    },
+    {
+      "model": "model-tabpfn",
+      "benchmark": "bench-04-tdc",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2606.31126",
+      "confidence": "high"
+    },
+    {
+      "model": "model-spliceai",
+      "benchmark": "bench-38-bend",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://arxiv.org/abs/2611.03806",
+      "confidence": "high"
+    },
+    {
+      "model": "model-spliceai",
+      "benchmark": "bench-13-cagi",
+      "relation": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976748/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-colabfold",
+      "benchmark": "bench-01-casp",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://predictioncenter.org/casp16/zscores_final.cgi",
+      "confidence": "high"
+    },
+    {
+      "model": "model-genos",
+      "benchmark": "bench-16-nt_gue",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-genos",
+      "benchmark": "bench-11-clinvar",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-vfold",
+      "benchmark": "bench-01-casp",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://predictioncenter.org/casp16/zscores_rna.cgi",
+      "confidence": "high"
+    },
+    {
+      "model": "model-alphaflow",
+      "benchmark": "bench-53-unicorne",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/alphaflow_pdb/results.csv",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-cf-random",
+      "benchmark": "bench-53-unicorne",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/cfrandom/results.csv",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-orbmol",
+      "benchmark": "bench-54-omol25",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://huggingface.co/spaces/facebook/fairchem_leaderboard",
+      "confidence": "high"
+    },
+    {
+      "model": "model-catpred",
+      "benchmark": "bench-57-catpred-db",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-cellvoyager",
+      "benchmark": "bench-62-heurekabench",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2601.01678v2",
+      "confidence": "high"
+    },
+    {
+      "model": "model-mist",
+      "benchmark": "bench-66-massspecgym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/retrieval.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-esmdiff",
+      "benchmark": "bench-53-unicorne",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmdiff/results.csv",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-speach-af",
+      "benchmark": "bench-53-unicorne",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/speach_af/results.csv",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-gems",
+      "benchmark": "bench-55-pdbbind-cleansplit",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-diffms",
+      "benchmark": "bench-66-massspecgym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/pluskal-lab/MassSpecGym/blob/main/results/de_novo_bonus.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-unikp",
+      "benchmark": "bench-57-catpred-db",
+      "relation": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871309/",
+      "confidence": "high"
+    },
+    {
+      "model": "model-afsample2",
+      "benchmark": "bench-53-unicorne",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/afsample2/results.csv",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-dpa4",
+      "benchmark": "bench-54-omol25",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/facebookresearch/fairchem/tree/main/packages/fairchem-core/scripts/benchmarks/omol",
+      "confidence": "high"
+    },
+    {
+      "model": "model-honestaffinity",
+      "benchmark": "bench-55-pdbbind-cleansplit",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2606.03422",
+      "confidence": "high"
+    },
+    {
+      "model": "model-enzyclip",
+      "benchmark": "bench-57-catpred-db",
+      "relation": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2512.00379",
+      "confidence": "medium"
+    },
+    {
+      "model": "model-madgen",
+      "benchmark": "bench-66-massspecgym",
+      "relation": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://raw.githubusercontent.com/pluskal-lab/MassSpecGym/main/results/de_novo_bonus.csv",
+      "confidence": "high"
+    },
+    {
+      "model": "model-scireasoner",
+      "benchmark": "bench-65-scireasoner",
+      "relation": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2509.21320",
+      "confidence": "high"
+    }
+  ],
+  "non_pairings": [
+    {
+      "model": "model-proteina-complexa",
+      "nn": "40",
+      "relation": "not-a-pairing",
+      "evidence_url": "https://arxiv.org/abs/2603.27950"
+    },
+    {
+      "model": "model-proteina-complexa",
+      "nn": "30",
+      "relation": "not-a-pairing",
+      "evidence_url": "https://arxiv.org/abs/2603.27950"
+    },
+    {
+      "model": "model-evolvepro",
+      "nn": "02",
+      "relation": "not-a-pairing",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
+    },
+    {
+      "model": "model-boltzgen",
+      "nn": "-",
+      "relation": "not-a-pairing",
+      "evidence_url": "https://hannes-stark.com/assets/boltzgen.pdf"
+    },
+    {
+      "model": "model-lucaone",
+      "nn": "-",
+      "relation": "not-a-pairing",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2024.05.10.592927v2.full"
+    }
+  ]
 }

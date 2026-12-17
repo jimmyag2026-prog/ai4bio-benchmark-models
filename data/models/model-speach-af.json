@@ -1,367 +1,360 @@
 {
- "id": "model-speach-af",
- "kind": "model",
- "short_slug": "speach-af",
- "names": {
-  "display": {
-   "zh": "SPEACH_AF",
-   "en": "SPEACH_AF"
+  "id": "model-speach-af",
+  "kind": "model",
+  "short_slug": "speach-af",
+  "names": {
+    "display": {
+      "zh": "SPEACH_AF",
+      "en": "SPEACH_AF"
+    },
+    "full": {
+      "zh": "用 AlphaFold2 采样蛋白系综与构象异质性（Sampling Protein Ensembles and Conformational Heterogeneity with AlphaFold2）",
+      "en": "Sampling Protein Ensembles and Conformational Heterogeneity with AlphaFold2"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "SPEACH_AF",
+      "SPEACH-AF"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": {
-   "zh": "用 AlphaFold2 采样蛋白系综与构象异质性（Sampling Protein Ensembles and Conformational Heterogeneity with AlphaFold2）",
-   "en": "Sampling Protein Ensembles and Conformational Heterogeneity with AlphaFold2"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一方法，论文与仓库未给出版本系列",
+    "en": "A single method; the paper and repository describe no version series"
   },
-  "full_null_reason": null,
-  "aliases": [
-   "SPEACH_AF",
-   "SPEACH-AF"
+  "domain": "structure",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一方法，论文与仓库未给出版本系列",
-  "en": "A single method; the paper and repository describe no version series"
- },
- "domain": "structure",
- "domains_secondary": [
-  "protein"
- ],
- "one_liner": {
-  "zh": "将多序列比对中滑动窗口及其接触残基替换为丙氨酸，借 AlphaFold2 采样蛋白备选构象的方法",
-  "en": "Method that replaces windows of the MSA and their contacting residues with alanine so AlphaFold2 samples alternative protein conformations"
- },
- "org": {
-  "names": [
-   "Vanderbilt University (Department of Molecular Physiology and Biophysics)"
+  "one_liner": {
+    "zh": "将多序列比对中滑动窗口及其接触残基替换为丙氨酸，借 AlphaFold2 采样蛋白备选构象的方法",
+    "en": "Method that replaces windows of the MSA and their contacting residues with alanine so AlphaFold2 samples alternative protein conformations"
+  },
+  "org": {
+    "names": [
+      "Vanderbilt University (Department of Molecular Physiology and Biophysics)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "MSA 扰动采样流程（无自有权重）",
-  "en": "MSA-perturbation sampling protocol (no own weights)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 MIT；方法本身不发布权重，沿用 ColabFold 内的 AlphaFold2 参数",
-   "en": "Code is MIT; the method itself publishes no weights and relies on the AlphaFold2 parameters inside ColabFold"
-  }
- },
- "first_release": {
-  "date": "2021-11-29",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv v1（标题与期刊版不同）",
-   "en": "bioRxiv v1 (title differs from the journal version)"
+  "model_class": {
+    "zh": "MSA 扰动采样流程（无自有权重）",
+    "en": "MSA-perturbation sampling protocol (no own weights)"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2021.11.29.470469",
-  "verification": "verified",
-  "note": {
-   "zh": "取自 bioRxiv 接口的 v1 日期",
-   "en": "v1 date from the bioRxiv API"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2021-11-29",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv v1",
-    "en": "bioRxiv v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2021.11.29.470469",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 MIT；方法本身不发布权重，沿用 ColabFold 内的 AlphaFold2 参数",
+      "en": "Code is MIT; the method itself publishes no weights and relies on the AlphaFold2 parameters inside ColabFold"
+    }
   },
-  "journal_online": {
-   "date": "2022-08-22",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "PLOS Computational Biology 发表",
-    "en": "PLOS Computational Biology publication"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1371/journal.pcbi.1010483",
-   "verification": "verified",
-   "note": {
-    "zh": "Crossref 在线日，与论文页一致",
-    "en": "Crossref online date, matching the article page"
-   }
+  "first_release": {
+    "date": "2021-11-29",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "bioRxiv v1（标题与期刊版不同）",
+      "en": "bioRxiv v1 (title differs from the journal version)"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://doi.org/10.1101/2021.11.29.470469",
+    "verification": "verified",
+    "note": {
+      "zh": "取自 bioRxiv 接口的 v1 日期",
+      "en": "v1 date from the bioRxiv API"
+    }
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2024-01-11",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 提交：Jupyter 笔记本修补",
-   "en": "GitHub commit: Jupyter notebook patch"
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2021-11-29",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv v1",
+        "en": "bioRxiv v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2021.11.29.470469",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2022-08-22",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "PLOS Computational Biology 发表",
+        "en": "PLOS Computational Biology publication"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1010483",
+      "verification": "verified",
+      "note": {
+        "zh": "Crossref 在线日，与论文页一致",
+        "en": "Crossref online date, matching the article page"
+      }
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "event_kind": "patch",
-  "timestamp_utc": "2024-01-11T18:12:30Z",
-  "source_url": "https://github.com/RSvan/SPEACH_AF/commits/main",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "笔记本去掉重复输出参数并修复 numpy 弃用写法；功能上最后一次更新是 2022-08 适配 ColabFold 1.3",
-   "en": "Notebook drops a repeat-output setting and fixes a deprecated numpy call; the last functional update was the 2022-08 move to ColabFold 1.3"
-  }
- },
- "status": "maintained",
- "status_note": {
-  "zh": "最近一次提交 2024-01（笔记本修补），无发布标签，此后无更新",
-  "en": "Last commit 2024-01 (notebook patch); no release tags and nothing since"
- },
- "what_it_does": {
-  "zh": "不是独立权重模型，而是 AlphaFold2 之上的采样流程：把多序列比对中滑动窗口及其接触残基替换为丙氨酸，用 ColabFold（无模板）在不同种子下重复预测，再经 MolProbity 与 PCA 筛选，得到蛋白的备选构象集合。",
-  "en": "Not a standalone weights model but a sampling protocol on AlphaFold2: windows of the multiple sequence alignment and their contacting residues are replaced with alanine, ColabFold (no templates) is run repeatedly with different seeds, and MolProbity and PCA filtering yield a set of alternative conformations."
- },
- "training_data": {
-  "a_public": {
-   "value": "no",
-   "detail": {
-    "zh": "方法自身不训练；所用 AlphaFold2 参数（论文称 v2.1）的训练数据不在本记录范围",
-    "en": "The method trains nothing itself; the training data of the AlphaFold2 parameters it uses (the paper cites v2.1) are out of scope here"
-   },
-   "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483"
+  "latest_update": {
+    "date": "2024-01-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 提交：Jupyter 笔记本修补",
+      "en": "GitHub commit: Jupyter notebook patch"
+    },
+    "event_kind": "patch",
+    "timestamp_utc": "2024-01-11T18:12:30Z",
+    "source_url": "https://github.com/RSvan/SPEACH_AF/commits/main",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "笔记本去掉重复输出参数并修复 numpy 弃用写法；功能上最后一次更新是 2022-08 适配 ColabFold 1.3",
+      "en": "Notebook drops a repeat-output setting and fixes a deprecated numpy call; the last functional update was the 2022-08 move to ColabFold 1.3"
+    }
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483"
+  "status": "maintained",
+  "status_note": {
+    "zh": "最近一次提交 2024-01（笔记本修补），无发布标签，此后无更新",
+    "en": "Last commit 2024-01 (notebook patch); no release tags and nothing since"
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483"
+  "what_it_does": {
+    "zh": "不是独立权重模型，而是 AlphaFold2 之上的采样流程：把多序列比对中滑动窗口及其接触残基替换为丙氨酸，用 ColabFold（无模板）在不同种子下重复预测，再经 MolProbity 与 PCA 筛选，得到蛋白的备选构象集合。",
+    "en": "Not a standalone weights model but a sampling protocol on AlphaFold2: windows of the multiple sequence alignment and their contacting residues are replaced with alanine, ColabFold (no templates) is run repeatedly with different seeds, and MolProbity and PCA filtering yield a set of alternative conformations."
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "论文用已知多构象蛋白与膜蛋白做计算验证，无自产湿实验",
-    "en": "The paper validates computationally on known multi-conformation and membrane proteins; no wet lab of its own"
-   },
-   "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-53-unicorne",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "UNICORNE-BENCH-1, 823 of 829 evaluated ensembles scored, 1,000 samples per ensemble, run by the benchmark organizers with their port of the method (53a); computed from the organizers' per-ensemble results.csv with the official summary method: Recall@0.9 31.3 +/- 28.1 %, full-recovery rate 5.2 % (43 of 823), TM-bar 0.808 +/- 0.104, EMD 0.343 +/- 0.169",
-   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/speach_af/results.csv",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。官方仓库说明记载 2026-07 修正过其移植的遮盖实现，此结果文件对应修正前还是后未经核实。",
-    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The organizers' notes record a 2026-07 fix to their port's masking; whether this results file predates or follows the fix is unverified."
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "原论文：已知柔性蛋白与膜蛋白",
-    "en": "Original paper: known flexible and membrane proteins"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "腺苷酸激酶、核糖结合蛋白对比开闭晶体构象；12 个膜蛋白；泛素作阴性对照（页面读取，数值未转引）",
-    "en": "Adenylate kinase and ribose binding protein against open and closed crystals; 12 membrane proteins; ubiquitin as negative control (page read; values not quoted)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": null,
- "claimed_advantage_null_reason": {
-  "zh": "已读页面未见可原样引用的量化优势表述；论文只在同批膜蛋白上与此前的 MSA 子采样方法做了比较",
-  "en": "The pages read give no quotable quantified advantage; the paper only compares with an earlier MSA-subsampling method on the same membrane proteins"
- },
- "independent_evidence": {
-  "zh": "UNICORNE-BENCH-1 由基准作者运行（该基准数据集的创建者之一是本模型的通讯作者，非独立评测）：完全恢复率 5.2%（43/823）；同表 BioEmu 6.1%，最高 8.2%。",
-  "en": "In UNICORNE-BENCH-1, run by the benchmark authors (one of the benchmark dataset's creators is this model's corresponding author, so it is not independent): full-recovery rate 5.2% (43 of 823); on the same table BioEmu has 6.1% and the highest is 8.2%."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "美国 Vanderbilt University 分子生理学与生物物理学系的学术团队；论文两位作者同属该系。",
-   "en": "An academic team in the Department of Molecular Physiology and Biophysics at Vanderbilt University; both paper authors belong to that department."
+  "training_data": {
+    "a_public": {
+      "value": "no",
+      "detail": {
+        "zh": "方法自身不训练；所用 AlphaFold2 参数（论文称 v2.1）的训练数据不在本记录范围",
+        "en": "The method trains nothing itself; the training data of the AlphaFold2 parameters it uses (the paper cites v2.1) are out of scope here"
+      },
+      "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "论文用已知多构象蛋白与膜蛋白做计算验证，无自产湿实验",
+        "en": "The paper validates computationally on known multi-conformation and membrane proteins; no wet lab of its own"
+      },
+      "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483"
+    }
   },
-  "funding": {
-   "zh": "论文致谢：美国国立卫生研究院（NIH）GM128087 与 GM077659 两项资助；资助方未参与研究设计与论文撰写。",
-   "en": "The paper acknowledges NIH grants GM128087 and GM077659; the funders had no role in design or writing."
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-53-unicorne",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "UNICORNE-BENCH-1, 823 of 829 evaluated ensembles scored, 1,000 samples per ensemble, run by the benchmark organizers with their port of the method (53a); computed from the organizers' per-ensemble results.csv with the official summary method: Recall@0.9 31.3 +/- 28.1 %, full-recovery rate 5.2 % (43 of 823), TM-bar 0.808 +/- 0.104, EMD 0.343 +/- 0.169",
+      "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/speach_af/results.csv",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。官方仓库说明记载 2026-07 修正过其移植的遮盖实现，此结果文件对应修正前还是后未经核实。",
+        "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The organizers' notes record a 2026-07 fix to their port's masking; whether this results file predates or follows the fix is unverified."
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "原论文：已知柔性蛋白与膜蛋白",
+        "en": "Original paper: known flexible and membrane proteins"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "腺苷酸激酶、核糖结合蛋白对比开闭晶体构象；12 个膜蛋白；泛素作阴性对照（页面读取，数值未转引）",
+        "en": "Adenylate kinase and ribose binding protein against open and closed crystals; 12 membrane proteins; ubiquitin as negative control (page read; values not quoted)"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": null,
+  "claimed_advantage_null_reason": {
+    "zh": "已读页面未见可原样引用的量化优势表述；论文只在同批膜蛋白上与此前的 MSA 子采样方法做了比较",
+    "en": "The pages read give no quotable quantified advantage; the paper only compares with an earlier MSA-subsampling method on the same membrane proteins"
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "GitHub 仓库含丙氨酸遮盖的 Jupyter 笔记本与可按次换随机种子的 ColabFold batch.py；UNICORNE-BENCH 另有按该方法移植的运行脚本。",
-   "en": "The repository holds the alanine-masking Jupyter notebook and a ColabFold batch.py that can change the seed per run; UNICORNE-BENCH carries its own port of the method."
+  "independent_evidence": {
+    "zh": "UNICORNE-BENCH-1 由基准作者运行（该基准数据集的创建者之一是本模型的通讯作者，非独立评测）：完全恢复率 5.2%（43/823）；同表 BioEmu 6.1%，最高 8.2%。",
+    "en": "In UNICORNE-BENCH-1, run by the benchmark authors (one of the benchmark dataset's creators is this model's corresponding author, so it is not independent): full-recovery rate 5.2% (43 of 823); on the same table BioEmu has 6.1% and the highest is 8.2%."
   },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "UNICORNE 条目是基准作者按该方法移植的脚本跑出的，不是原作者提交的运行。",
-   "en": "The UNICORNE entry comes from the organizers' own port of the method, not a run submitted by its original authors."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "美国 Vanderbilt University 分子生理学与生物物理学系的学术团队；论文两位作者同属该系。",
+      "en": "An academic team in the Department of Molecular Physiology and Biophysics at Vanderbilt University; both paper authors belong to that department."
+    },
+    "funding": {
+      "zh": "论文致谢：美国国立卫生研究院（NIH）GM128087 与 GM077659 两项资助；资助方未参与研究设计与论文撰写。",
+      "en": "The paper acknowledges NIH grants GM128087 and GM077659; the funders had no role in design or writing."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "GitHub 仓库含丙氨酸遮盖的 Jupyter 笔记本与可按次换随机种子的 ColabFold batch.py；UNICORNE-BENCH 另有按该方法移植的运行脚本。",
+      "en": "The repository holds the alanine-masking Jupyter notebook and a ColabFold batch.py that can change the seed per run; UNICORNE-BENCH carries its own port of the method."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  {
-   "zh": "它是 AlphaFold2 之上的采样流程，没有自有权重；跨工具比较时应写明 AlphaFold2 与 ColabFold 版本及采样数。",
-   "en": "It is a sampling protocol on AlphaFold2 with no weights of its own; state the AlphaFold2 and ColabFold versions and sample counts when comparing."
-  }
- ],
- "caveats": [
-  {
-   "zh": "不是独立权重模型：AlphaFold2 参数不属本方法，权重许可与训练数据需另行追溯。",
-   "en": "Not a standalone weights model: the AlphaFold2 parameters are not part of the method, so their licence and training data must be traced separately."
+  "reading_notes": [
+    {
+      "zh": "UNICORNE 条目是基准作者按该方法移植的脚本跑出的，不是原作者提交的运行。",
+      "en": "The UNICORNE entry comes from the organizers' own port of the method, not a run submitted by its original authors."
+    },
+    {
+      "zh": "它是 AlphaFold2 之上的采样流程，没有自有权重；跨工具比较时应写明 AlphaFold2 与 ColabFold 版本及采样数。",
+      "en": "It is a sampling protocol on AlphaFold2 with no weights of its own; state the AlphaFold2 and ColabFold versions and sample counts when comparing."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "不是独立权重模型：AlphaFold2 参数不属本方法，权重许可与训练数据需另行追溯。",
+      "en": "Not a standalone weights model: the AlphaFold2 parameters are not part of the method, so their licence and training data must be traced separately."
+    },
+    {
+      "zh": "官方仓库说明记载 2026-07-06 修正了其移植的遮盖逻辑，旧输出作废；榜上 823 个系综对应哪一版未核。",
+      "en": "The organizers' notes record a masking fix to their port on 2026-07-06 and say old outputs are invalid; which version produced the 823 scored ensembles is unchecked."
+    },
+    {
+      "zh": "榜上数值按官方汇总口径计算，README 与榜站页面未直接印出此行。",
+      "en": "Board values are computed with the official summary method; the README and the leaderboard page do not print this row."
+    },
+    {
+      "zh": "首发取 bioRxiv v1（2021-11）；预印本标题与 2022-08 的期刊版不同。",
+      "en": "First release uses bioRxiv v1 (2021-11); the preprint title differs from the 2022-08 journal version."
+    },
+    {
+      "zh": "最近一次提交是笔记本兼容修补，不是新版本；仓库无发布标签。",
+      "en": "The latest commit is a notebook compatibility patch, not a new version; the repository has no release tags."
+    },
+    {
+      "zh": "该基准数据集的创建者之一是本模型的通讯作者，UNICORNE 成绩不是独立第三方评测。",
+      "en": "One of the benchmark dataset's creators is this model's corresponding author, so the UNICORNE result is not an independent third-party evaluation."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483",
+      "title": {
+        "zh": "SPEACH_AF 论文（PLOS Computational Biology）",
+        "en": "SPEACH_AF paper (PLOS Computational Biology)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1371/journal.pcbi.1010483",
+      "title": {
+        "zh": "SPEACH_AF 论文（DOI）",
+        "en": "SPEACH_AF paper (DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2021.11.29.470469",
+      "title": {
+        "zh": "bioRxiv 预印本（v1 日期）",
+        "en": "bioRxiv preprint (v1 date)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/RSvan/SPEACH_AF",
+      "title": {
+        "zh": "官方仓库（README、MIT 许可、提交记录）",
+        "en": "Official repository (README, MIT licence, commit history)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+      "title": {
+        "zh": "UNICORNE-BENCH 官方仓库",
+        "en": "UNICORNE-BENCH official repository"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/speach_af/results.csv",
+      "title": {
+        "zh": "UNICORNE-BENCH-1 中 SPEACH_AF 的逐系综结果",
+        "en": "Per-ensemble results for SPEACH_AF in UNICORNE-BENCH-1"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/pipeline/02_compute_predictions/SPEACH_AF_MASKING_FIX.md",
+      "title": {
+        "zh": "UNICORNE-BENCH 的 SPEACH_AF 遮盖修正说明",
+        "en": "UNICORNE-BENCH note on the SPEACH_AF masking fix"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "benchmarks_reported.0.note",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "补充说明 UNICORNE 基准数据集的创建者之一是本模型的通讯作者，该成绩不是独立评测；成绩说明改为官方汇总口径。",
+        "en": "Adds that one of the UNICORNE benchmark dataset's creators is this model's corresponding author, so the result is not independent; the result is described with the official summary method."
+      },
+      "source_url": "https://zenodo.org/records/24026394",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "benchmarks_reported[0] (computed with the official summary method, not printed in the README; masking-fix version unchecked)",
+    "other_evaluations[0] (read through a page-level summary; values not quoted)",
+    "open_status.weights (no own weights; AlphaFold2 parameter licence not traced)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/speach-af/"
   },
-  {
-   "zh": "官方仓库说明记载 2026-07-06 修正了其移植的遮盖逻辑，旧输出作废；榜上 823 个系综对应哪一版未核。",
-   "en": "The organizers' notes record a masking fix to their port on 2026-07-06 and say old outputs are invalid; which version produced the 823 scored ensembles is unchecked."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "zh": "榜上数值按官方汇总口径计算，README 与榜站页面未直接印出此行。",
-   "en": "Board values are computed with the official summary method; the README and the leaderboard page do not print this row."
-  },
-  {
-   "zh": "首发取 bioRxiv v1（2021-11）；预印本标题与 2022-08 的期刊版不同。",
-   "en": "First release uses bioRxiv v1 (2021-11); the preprint title differs from the 2022-08 journal version."
-  },
-  {
-   "zh": "最近一次提交是笔记本兼容修补，不是新版本；仓库无发布标签。",
-   "en": "The latest commit is a notebook compatibility patch, not a new version; the repository has no release tags."
-  },
-  {
-   "zh": "该基准数据集的创建者之一是本模型的通讯作者，UNICORNE 成绩不是独立第三方评测。",
-   "en": "One of the benchmark dataset's creators is this model's corresponding author, so the UNICORNE result is not an independent third-party evaluation."
-  }
- ],
- "sources": [
-  {
-   "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010483",
-   "title": {
-    "zh": "SPEACH_AF 论文（PLOS Computational Biology）",
-    "en": "SPEACH_AF paper (PLOS Computational Biology)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1371/journal.pcbi.1010483",
-   "title": {
-    "zh": "SPEACH_AF 论文（DOI）",
-    "en": "SPEACH_AF paper (DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2021.11.29.470469",
-   "title": {
-    "zh": "bioRxiv 预印本（v1 日期）",
-    "en": "bioRxiv preprint (v1 date)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/RSvan/SPEACH_AF",
-   "title": {
-    "zh": "官方仓库（README、MIT 许可、提交记录）",
-    "en": "Official repository (README, MIT licence, commit history)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-   "title": {
-    "zh": "UNICORNE-BENCH 官方仓库",
-    "en": "UNICORNE-BENCH official repository"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/speach_af/results.csv",
-   "title": {
-    "zh": "UNICORNE-BENCH-1 中 SPEACH_AF 的逐系综结果",
-    "en": "Per-ensemble results for SPEACH_AF in UNICORNE-BENCH-1"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/pipeline/02_compute_predictions/SPEACH_AF_MASKING_FIX.md",
-   "title": {
-    "zh": "UNICORNE-BENCH 的 SPEACH_AF 遮盖修正说明",
-    "en": "UNICORNE-BENCH note on the SPEACH_AF masking fix"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "benchmarks_reported.0.note",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "补充说明 UNICORNE 基准数据集的创建者之一是本模型的通讯作者，该成绩不是独立评测；成绩说明改为官方汇总口径。",
-    "en": "Adds that one of the UNICORNE benchmark dataset's creators is this model's corresponding author, so the result is not independent; the result is described with the official summary method."
-   },
-   "source_url": "https://zenodo.org/records/24026394",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "benchmarks_reported[0] (computed with the official summary method, not printed in the README; masking-fix version unchecked)",
-  "other_evaluations[0] (read through a page-level summary; values not quoted)",
-  "open_status.weights (no own weights; AlphaFold2 parameter licence not traced)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-speach-af/",
-  "en": "/bio/benchmark/models/speach-af/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

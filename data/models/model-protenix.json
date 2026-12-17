@@ -1,555 +1,551 @@
 {
- "id": "model-protenix",
- "kind": "model",
- "short_slug": "protenix",
- "names": {
-  "display": {
-   "zh": "Protenix",
-   "en": "Protenix"
+  "id": "model-protenix",
+  "kind": "model",
+  "short_slug": "protenix",
+  "names": {
+    "display": {
+      "zh": "Protenix",
+      "en": "Protenix"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 Protenix，配套工具另名 PXDesign、PXMeter",
+      "en": "Official materials use Protenix; the companion tools are named PXDesign and PXMeter"
+    },
+    "aliases": [
+      "Protenix",
+      "Protenix-v1",
+      "Protenix-v2"
+    ],
+    "ambiguous_aliases": [
+      "Protenix-Mini"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 Protenix，配套工具另名 PXDesign、PXMeter",
-   "en": "Official materials use Protenix; the companion tools are named PXDesign and PXMeter"
+  "family": null,
+  "family_null_reason": {
+    "zh": "同一代码线的 v0.5→v1→v2 合为一条；配套 PXDesign 与 PXMeter 是工具，[[m:model-seedfold|SeedFold]] 另有记录",
+    "en": "The v0.5 to v2 line is one record; PXDesign and PXMeter are companion tools and [[m:model-seedfold|SeedFold]] has its own record"
   },
-  "aliases": [
-   "Protenix",
-   "Protenix-v1",
-   "Protenix-v2"
+  "domain": "structure",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "开源共折叠系列，复现并试图超过同代闭源模型，v2 权重转为专有",
+    "en": "Open co-folding series reproducing and trying to exceed the contemporary closed model, with v2 weights turned proprietary"
+  },
+  "org": {
+    "names": [
+      "ByteDance Seed (AI for Science team)"
+    ]
+  },
+  "org_type": "big-tech-lab",
+  "org_type_note": null,
+  "country": [
+    "CN"
   ],
-  "ambiguous_aliases": [
-   "Protenix-Mini"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "同一代码线的 v0.5→v1→v2 合为一条；配套 PXDesign 与 PXMeter 是工具，[[m:model-seedfold|SeedFold]] 另有记录",
-  "en": "The v0.5 to v2 line is one record; PXDesign and PXMeter are companion tools and [[m:model-seedfold|SeedFold]] has its own record"
- },
- "domain": "structure",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "开源共折叠系列，复现并试图超过同代闭源模型，v2 权重转为专有",
-  "en": "Open co-folding series reproducing and trying to exceed the contemporary closed model, with v2 weights turned proprietary"
- },
- "org": {
-  "names": [
-   "ByteDance Seed (AI for Science team)"
-  ],
-  "global_entity_ids": []
- },
- "org_type": "big-tech-lab",
- "org_type_note": null,
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "共折叠（另有设计工具 PXDesign）",
-  "en": "Co-folding (plus the design tool PXDesign)"
- },
- "open_status": {
-  "code": "partial",
-  "weights": "closed",
-  "weights_license": "v1 weights open; v2 weights proprietary, not under an open licence",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0；v1 权重开放，v2 权重专有不以开源许可发布，第三方因此无法复核新版本",
-   "en": "Code is Apache-2.0; v1 weights are open while v2 weights are proprietary and not released under an open licence, so third parties cannot re-check the new version"
-  }
- },
- "first_release": {
-  "date": "2024-12-12",
-  "precision": "day",
-  "event_kind": "code-release",
-  "basis": {
-   "zh": "首个 GitHub release v0.1.0；预印本 2025-01-11；仓库创建日按口径排除",
-   "en": "First GitHub release v0.1.0; preprint 2025-01-11; the repository creation date is excluded by policy"
+  "model_class": {
+    "zh": "共折叠（另有设计工具 PXDesign）",
+    "en": "Co-folding (plus the design tool PXDesign)"
   },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/bytedance/Protenix/releases",
-  "verification": "partial",
-  "note": {
-   "zh": "可能存在 2024-11 的公告本轮未核查（部分核实）",
-   "en": "A possible 2024-11 announcement was not checked this round (partially verified)"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-01-11",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.1101/2025.01.08.631967",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "partial",
+    "weights": "closed",
+    "weights_license": "v1 weights open; v2 weights proprietary, not under an open licence",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0；v1 权重开放，v2 权重专有不以开源许可发布，第三方因此无法复核新版本",
+      "en": "Code is Apache-2.0; v1 weights are open while v2 weights are proprietary and not released under an open licence, so third parties cannot re-check the new version"
+    }
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2024-12-12",
-   "precision": "day",
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "首个 GitHub release v0.1.0（v0.3.2 为 2024-12-18）",
-    "en": "First GitHub release v0.1.0 (v0.3.2 on 2024-12-18)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/bytedance/Protenix/releases",
-   "verification": "verified",
-   "note": null
-  },
-  "weights_release": {
-   "date": "2024-12-12",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "v1 线权重随代码开放",
-    "en": "The v1-line weights were open with the code"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/bytedance/Protenix",
-   "verification": "partial",
-   "note": {
-    "zh": "v2 权重专有，不在此里程碑内",
-    "en": "The v2 weights are proprietary and outside this milestone"
-   }
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-04-07",
-  "precision": "day",
-  "event_kind": "new-version",
-  "basis": {
-   "zh": "GitHub release v2.0.0",
-   "en": "GitHub release v2.0.0"
-  },
-  "description": {
-   "zh": "v2 发布：抗体-抗原预测改进，权重转为专有、不以开源许可发布；此后的提交为文档与维护",
-   "en": "v2 released with improved antibody-antigen prediction and proprietary weights not under an open licence; later commits are docs and maintenance"
-  },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/bytedance/Protenix/releases",
-  "verification": "verified",
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-04 发新版本，此后有维护提交",
-  "en": "A new version in 2026-04 with maintenance commits since"
- },
- "what_it_does": {
-  "zh": "对 [[m:model-alphafold3|AlphaFold 3]] 的开源复现与改进，目标是在相同数据截止下追平或超过它，v1 约 3.68 亿参数、v2 约 4.64 亿，并加入模板与 RNA 比对特征。与 [[m:model-openfold3|OpenFold3]] 的差别是只用公开数据，与 [[m:model-boltz-2|Boltz-2]] 的差别是不含亲和力头。",
-  "en": "An open reproduction and extension of [[m:model-alphafold3|AlphaFold 3]] aiming to match or beat it under the same data cutoff, with about 368M parameters in v1 and 464M in v2 plus template and RNA alignment features. Unlike [[m:model-openfold3|OpenFold3]] it uses public data only, and unlike [[m:model-boltz-2|Boltz-2]] it has no affinity head."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "PDB（截至 2021-09-30，另有 2025-06-30 版）、比对与蒸馏数据；训练数据与比对管线已开源",
-    "en": "PDB (cutoff 2021-09-30, plus a 2025-06-30 version), alignments and distillation data; the training data and alignment pipeline are open"
-   },
-   "source_url": "https://github.com/bytedance/Protenix"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "仅配套设计工具 PXDesign 做湿实验验证，结构预测侧无湿实验",
-    "en": "Wet lab validates only the companion design tool PXDesign; the structure-prediction side has none"
-   },
-   "source_url": "https://protenix.github.io/pxdesign/"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "PXDesign binder 设计战役",
-    "en": "PXDesign binder campaign"
-   },
-   "modality": "protein binder",
-   "targets": 7,
-   "designs_tested": null,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "7 个靶点，其中 6 个拿到纳摩尔级命中；逐靶点分母未取到一手材料",
-    "en": "Seven targets, six of which yielded nanomolar hits; per-target denominators were not opened in primary material"
-   },
-   "success_rate": "nanomolar hits on 6/7 targets; hit rates 17-82%",
-   "affinity_best": null,
-   "version": "design preprint v3 (2025-12-17)",
-   "source_type": "self",
-   "source_url": "https://protenix.github.io/pxdesign/",
-   "date": {
-    "date": "2025-12-17",
+  "first_release": {
+    "date": "2024-12-12",
     "precision": "day",
-    "event_kind": "preprint-posted",
+    "event_kind": "code-release",
     "basis": {
-     "zh": "设计预印本 v3",
-     "en": "Design preprint v3"
+      "zh": "首个 GitHub release v0.1.0；预印本 2025-01-11；仓库创建日按口径排除",
+      "en": "First GitHub release v0.1.0; preprint 2025-01-11; the repository creation date is excluded by policy"
     },
     "timestamp_utc": null,
-    "source_url": "https://protenix.github.io/pxdesign/",
+    "source_url": "https://github.com/bytedance/Protenix/releases",
     "verification": "partial",
+    "note": {
+      "zh": "可能存在 2024-11 的公告本轮未核查（部分核实）",
+      "en": "A possible 2024-11 announcement was not checked this round (partially verified)"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-01-11",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.01.08.631967",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2024-12-12",
+      "precision": "day",
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "首个 GitHub release v0.1.0（v0.3.2 为 2024-12-18）",
+        "en": "First GitHub release v0.1.0 (v0.3.2 on 2024-12-18)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/bytedance/Protenix/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2024-12-12",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "v1 线权重随代码开放",
+        "en": "The v1-line weights were open with the code"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/bytedance/Protenix",
+      "verification": "partial",
+      "note": {
+        "zh": "v2 权重专有，不在此里程碑内",
+        "en": "The v2 weights are proprietary and outside this milestone"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-04-07",
+    "precision": "day",
+    "event_kind": "new-version",
+    "basis": {
+      "zh": "GitHub release v2.0.0",
+      "en": "GitHub release v2.0.0"
+    },
+    "description": {
+      "zh": "v2 发布：抗体-抗原预测改进，权重转为专有、不以开源许可发布；此后的提交为文档与维护",
+      "en": "v2 released with improved antibody-antigen prediction and proprietary weights not under an open licence; later commits are docs and maintenance"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/bytedance/Protenix/releases",
+    "verification": "verified",
     "note": null
-   },
-   "verification": "verified",
-   "note": {
-    "zh": "站上此前的区间来自过期仓库说明；按设计预印本订正，且引设计论文而非模型仓库；开发方自报，非独立复现",
-    "en": "The range published earlier came from a stale repository README; corrected to the design preprint and cited to the design paper rather than the model repository; developer-reported, not an independent replication"
-   }
-  }
- ],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-05-posebusters",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "official set, early version only (via the Mini paper)",
-   "source_url": "https://arxiv.org/html/2507.11839v1",
-   "confidence": "low",
-   "verification": "partial",
-   "note": {
-    "zh": "只对早期版本成立：v1 与 v2 技术报告都未在该测试集上报分，v1 只把它的有效性判据当指标，站内矩阵对当前版本高估",
-    "en": "Holds only for an early version: neither the v1 nor the v2 report scores on that test set, v1 uses only its validity criteria as metrics, and the site matrix overstates it for current versions"
-   }
   },
-  {
-   "benchmark_id": "bench-12-dude",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "counted": false,
-   "eval_set": null,
-   "source_url": null,
-   "confidence": "low",
-   "verification": "unverified",
-   "note": {
-    "zh": "依据只是本站自己的页面（未核实）：仅二手提及，无数值",
-    "en": "The basis is the site's own page (unverified): a second-hand mention only, with no values"
-   }
+  "status": "active",
+  "status_note": {
+    "zh": "2026-04 发新版本，此后有维护提交",
+    "en": "A new version in 2026-04 with maintenance commits since"
   },
-  {
-   "benchmark_id": "bench-30-plinder",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "v1 self-report on the subset where all compared models have results (figure only)",
-   "source_url": "https://arxiv.org/abs/2510.24670",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "v1 只给按训练相似度分桶的图、无汇总值；另有第三方论文给出汇总数字",
-    "en": "v1 gives only a figure binned by similarity to training with no summary value; a third-party paper supplies a summary figure"
-   }
+  "what_it_does": {
+    "zh": "对 [[m:model-alphafold3|AlphaFold 3]] 的开源复现与改进，目标是在相同数据截止下追平或超过它，v1 约 3.68 亿参数、v2 约 4.64 亿，并加入模板与 RNA 比对特征。与 [[m:model-openfold3|OpenFold3]] 的差别是只用公开数据，与 [[m:model-boltz-2|Boltz-2]] 的差别是不含亲和力头。",
+    "en": "An open reproduction and extension of [[m:model-alphafold3|AlphaFold 3]] aiming to match or beat it under the same data cutoff, with about 368M parameters in v1 and 464M in v2 plus template and RNA alignment features. Unlike [[m:model-openfold3|OpenFold3]] it uses public data only, and unlike [[m:model-boltz-2|Boltz-2]] it has no affinity head."
   },
-  {
-   "benchmark_id": "bench-31-foldbench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "maintainer leaderboard",
-   "source_url": "https://github.com/BEAM-Labs/FoldBench",
-   "confidence": "high",
-   "verification": "verified",
-   "note": null
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "PDB（截至 2021-09-30，另有 2025-06-30 版）、比对与蒸馏数据；训练数据与比对管线已开源",
+        "en": "PDB (cutoff 2021-09-30, plus a 2025-06-30 version), alignments and distillation data; the training data and alignment pipeline are open"
+      },
+      "source_url": "https://github.com/bytedance/Protenix"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "仅配套设计工具 PXDesign 做湿实验验证，结构预测侧无湿实验",
+        "en": "Wet lab validates only the companion design tool PXDesign; the structure-prediction side has none"
+      },
+      "source_url": "https://protenix.github.io/pxdesign/"
+    }
   },
-  {
-   "benchmark_id": "bench-33-posex",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "counted": true,
-   "eval_set": "self-docking set, benchmark authors' run",
-   "source_url": "https://arxiv.org/html/2505.01700v3",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由 benchmark 作者重跑",
-    "en": "Re-run by the benchmark's authors"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "自建配体评测集（配套评测工具）",
-    "en": "Own ligand evaluation set (companion tool)"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "623 个条目的自建集，用公开有效性判据打分，数据集经人工剔除实验伪影；分数不在此展示",
-    "en": "A 623-entry in-house set scored with public validity criteria after manual removal of experimental artefacts; scores are not shown here"
-   },
-   "source_type": "self"
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "PXDesign binder 设计战役",
+        "en": "PXDesign binder campaign"
+      },
+      "modality": "protein binder",
+      "targets": 7,
+      "designs_tested": null,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "7 个靶点，其中 6 个拿到纳摩尔级命中；逐靶点分母未取到一手材料",
+        "en": "Seven targets, six of which yielded nanomolar hits; per-target denominators were not opened in primary material"
+      },
+      "success_rate": "nanomolar hits on 6/7 targets; hit rates 17-82%",
+      "affinity_best": null,
+      "version": "design preprint v3 (2025-12-17)",
+      "source_type": "self",
+      "source_url": "https://protenix.github.io/pxdesign/",
+      "date": {
+        "date": "2025-12-17",
+        "precision": "day",
+        "event_kind": "preprint-posted",
+        "basis": {
+          "zh": "设计预印本 v3",
+          "en": "Design preprint v3"
+        },
+        "timestamp_utc": null,
+        "source_url": "https://protenix.github.io/pxdesign/",
+        "verification": "partial",
+        "note": null
+      },
+      "verification": "verified",
+      "note": {
+        "zh": "站上此前的区间来自过期仓库说明；按设计预印本订正，且引设计论文而非模型仓库；开发方自报，非独立复现",
+        "en": "The range published earlier came from a stale repository README; corrected to the design preprint and cited to the design paper rather than the model repository; developer-reported, not an independent replication"
+      }
+    }
+  ],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-05-posebusters",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "official set, early version only (via the Mini paper)",
+      "source_url": "https://arxiv.org/html/2507.11839v1",
+      "confidence": "low",
+      "verification": "partial",
+      "note": {
+        "zh": "只对早期版本成立：v1 与 v2 技术报告都未在该测试集上报分，v1 只把它的有效性判据当指标，站内矩阵对当前版本高估",
+        "en": "Holds only for an early version: neither the v1 nor the v2 report scores on that test set, v1 uses only its validity criteria as metrics, and the site matrix overstates it for current versions"
+      }
+    },
+    {
+      "benchmark_id": "bench-12-dude",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "counted": false,
+      "eval_set": null,
+      "source_url": null,
+      "confidence": "low",
+      "verification": "unverified",
+      "note": {
+        "zh": "依据只是本站自己的页面（未核实）：仅二手提及，无数值",
+        "en": "The basis is the site's own page (unverified): a second-hand mention only, with no values"
+      }
+    },
+    {
+      "benchmark_id": "bench-30-plinder",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "v1 self-report on the subset where all compared models have results (figure only)",
+      "source_url": "https://arxiv.org/abs/2510.24670",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "v1 只给按训练相似度分桶的图、无汇总值；另有第三方论文给出汇总数字",
+        "en": "v1 gives only a figure binned by similarity to training with no summary value; a third-party paper supplies a summary figure"
+      }
+    },
+    {
+      "benchmark_id": "bench-31-foldbench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "maintainer leaderboard",
+      "source_url": "https://github.com/BEAM-Labs/FoldBench",
+      "confidence": "high",
+      "verification": "verified",
+      "note": null
+    },
+    {
+      "benchmark_id": "bench-33-posex",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "counted": true,
+      "eval_set": "self-docking set, benchmark authors' run",
+      "source_url": "https://arxiv.org/html/2505.01700v3",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由 benchmark 作者重跑",
+        "en": "Re-run by the benchmark's authors"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "自建配体评测集（配套评测工具）",
+        "en": "Own ligand evaluation set (companion tool)"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "623 个条目的自建集，用公开有效性判据打分，数据集经人工剔除实验伪影；分数不在此展示",
+        "en": "A 623-entry in-house set scored with public validity criteria after manual removal of experimental artefacts; scores are not shown here"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "设计侧工具 PXDesign",
+        "en": "The design-side tool PXDesign"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "设计侧的湿实验验证属于配套工具，不能当作结构预测模型的成绩",
+        "en": "The wet-lab validation belongs to the companion design tool and is not a result of the structure-prediction model"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "第三方表格与二手转述",
+        "en": "Third-party tables and second-hand paraphrase"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "若干第三方表格把 v1 与同代闭源模型并列，部分经二手平台转述，口径未统一",
+        "en": "Several third-party tables list v1 alongside the contemporary closed model, partly relayed by second-hand platforms under inconsistent protocols"
+      },
+      "source_type": "third"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在相同数据截止下追平同代闭源模型，v2 明显改进抗体-抗原预测，并用 5 个随机种子达到 v1 需要上千种子的效果。",
+    "en": "Developers report: parity with the contemporary closed model under the same data cutoff, clearly improved antibody-antigen prediction in v2, and five seeds achieving what v1 needed a thousand seeds for."
   },
-  {
-   "label": {
-    "zh": "设计侧工具 PXDesign",
-    "en": "The design-side tool PXDesign"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "设计侧的湿实验验证属于配套工具，不能当作结构预测模型的成绩",
-    "en": "The wet-lab validation belongs to the companion design tool and is not a result of the structure-prediction model"
-   },
-   "source_type": "self"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "第三方重跑（benchmark 作者与一篇对比论文）把它排在同批开源对照之下；v2 权重专有，此后版本无法被第三方复核。",
+    "en": "Third-party re-runs (the benchmark's authors and one comparison paper) place it below the open controls it is compared with, and with v2 weights proprietary later versions cannot be re-checked by third parties."
   },
-  {
-   "label": {
-    "zh": "第三方表格与二手转述",
-    "en": "Third-party tables and second-hand paraphrase"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "若干第三方表格把 v1 与同代闭源模型并列，部分经二手平台转述，口径未统一",
-    "en": "Several third-party tables list v1 alongside the contemporary closed model, partly relayed by second-hand platforms under inconsistent protocols"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在相同数据截止下追平同代闭源模型，v2 明显改进抗体-抗原预测，并用 5 个随机种子达到 v1 需要上千种子的效果。",
-  "en": "Developers report: parity with the contemporary closed model under the same data cutoff, clearly improved antibody-antigen prediction in v2, and five seeds achieving what v1 needed a thousand seeds for."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "第三方重跑（benchmark 作者与一篇对比论文）把它排在同批开源对照之下；v2 权重专有，此后版本无法被第三方复核。",
-  "en": "Third-party re-runs (the benchmark's authors and one comparison paper) place it below the open controls it is compared with, and with v2 weights proprietary later versions cannot be re-checked by third parties."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "出自字节跳动（未上市）的 AI for Science 团队：2025 年预印本署名 ByteDance AML AI4Science Team，该团队 2025-04 并入基础模型研究部门 ByteDance Seed（据媒体），仓库在 GitHub bytedance 组织下。Reuters 称分拆公司 Anew Labs 主导了 Protenix 开发，官方未确认模型归属变更。",
-   "en": "It comes from ByteDance's (unlisted) AI for Science team: the 2025 preprint is signed ByteDance AML AI4Science Team, which joined the foundation-model division ByteDance Seed in 2025-04 (per media), and the repository sits in the bytedance GitHub organization. Reuters says the spin-off Anew Labs led Protenix's development; no official statement confirms a change of ownership."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "出自字节跳动（未上市）的 AI for Science 团队：2025 年预印本署名 ByteDance AML AI4Science Team，该团队 2025-04 并入基础模型研究部门 ByteDance Seed（据媒体），仓库在 GitHub bytedance 组织下。Reuters 称分拆公司 Anew Labs 主导了 Protenix 开发，官方未确认模型归属变更。",
+      "en": "It comes from ByteDance's (unlisted) AI for Science team: the 2025 preprint is signed ByteDance AML AI4Science Team, which joined the foundation-model division ByteDance Seed in 2025-04 (per media), and the repository sits in the bytedance GitHub organization. Reuters says the spin-off Anew Labs led Protenix's development; no official statement confirms a change of ownership."
+    },
+    "funding": {
+      "zh": "本系列由字节跳动内部预算支持。据 Reuters 2026-09-16 报道，字节的 AI 药物发现业务分拆为 Anew Labs，完成 2.9 亿美元首轮融资、估值约 15 亿美元，HSG、IDG Capital、Hillhouse 领投，字节保留 56%；公司与字节均未公告。",
+      "en": "The series is funded from ByteDance's internal budget. Reuters reported on 2026-09-16 that ByteDance's AI drug-discovery unit, spun out as Anew Labs, raised a $290M first round at about $1.5B, led by HSG, IDG Capital and Hillhouse, with ByteDance keeping 56%; neither company has announced it."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "本系列与配套设计（PXDesign）、评测工具开源，代码为 Apache 2.0；但 Protenix-v2（2026-04-08）权重为专有、不在开源许可下发布。同公司另有 [[m:model-seedfold|SeedFold]]。Anew Labs 官网产品名为 AnewFold、AnewDesign 等，未提 Protenix。",
+      "en": "The series and its companion design tool (PXDesign) and evaluation tools are open, with code under Apache 2.0, but the Protenix-v2 weights (2026-04-08) are proprietary and not under any open licence. The same company also has [[m:model-seedfold|SeedFold]]. Anew Labs' website lists products such as AnewFold and AnewDesign and does not mention Protenix."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-alphafold3",
+      "model-openfold3",
+      "model-rf3",
+      "model-boltz-2",
+      "model-seedfold"
+    ]
   },
-  "funding": {
-   "zh": "本系列由字节跳动内部预算支持。据 Reuters 2026-09-16 报道，字节的 AI 药物发现业务分拆为 Anew Labs，完成 2.9 亿美元首轮融资、估值约 15 亿美元，HSG、IDG Capital、Hillhouse 领投，字节保留 56%；公司与字节均未公告。",
-   "en": "The series is funded from ByteDance's internal budget. Reuters reported on 2026-09-16 that ByteDance's AI drug-discovery unit, spun out as Anew Labs, raised a $290M first round at about $1.5B, led by HSG, IDG Capital and Hillhouse, with ByteDance keeping 56%; neither company has announced it."
+  "reading_notes": [
+    {
+      "zh": "官方口径下 v1 与同代闭源模型在维护方榜单上同档，足以说追平、不足以说超过。",
+      "en": "On the maintainer board v1 sits in the same band as the contemporary closed model under official framing, which supports parity but not superiority."
+    },
+    {
+      "zh": "v2 权重不开放，意味着此后版本只能依赖官方数字，第三方无法复核。",
+      "en": "With v2 weights closed, later versions rest on official figures alone and cannot be re-checked by third parties."
+    },
+    {
+      "zh": "站内能引用的汇总数字只有第三方论文那一条，官方 v1 报告只给分桶图。",
+      "en": "The only summary figure available on the site comes from a third-party paper, as the official v1 report gives binned figures only."
+    },
+    {
+      "zh": "官方偏好站外的自建评测，它们更贴近抗体与 RNA 场景，不能与站内条目混排。",
+      "en": "The developers prefer their own off-site evaluations, which sit closer to antibody and RNA use cases and must not be mixed with site entries."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "v2 权重专有，开放程度按代码与权重分开读。",
+      "en": "The v2 weights are proprietary, so openness must be read separately for code and weights."
+    },
+    {
+      "zh": "公开姿态集那条配对只对早期版本成立，必须带版本限定。",
+      "en": "The public pose-set pairing holds only for an early version and must carry a version qualifier."
+    },
+    {
+      "zh": "湿实验数字属配套设计工具，不是结构预测模型的成绩。",
+      "en": "The wet-lab figures belong to the companion design tool, not to the structure-prediction model."
+    },
+    {
+      "zh": "一条配对的依据只是本站自己的页面（未核实）。",
+      "en": "One pairing rests only on the site's own page (unverified)."
+    },
+    {
+      "zh": "公司拆分业务的报道为二手，Protenix 是否随之转入未明说（未核实）。",
+      "en": "The report on the company's spin-out is second-hand and does not say whether Protenix moves with it (unverified)."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/bytedance/Protenix",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/bytedance/Protenix/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.01.08.631967",
+      "title": {
+        "zh": "模型预印本",
+        "en": "The model's preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://protenix.github.io/pxdesign/",
+      "title": {
+        "zh": "设计工具预印本与项目页",
+        "en": "Design tool preprint and project page"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2507.11839v1",
+      "title": {
+        "zh": "同团队的小型化版本论文",
+        "en": "The team's own compact-version paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.24670",
+      "title": {
+        "zh": "第三方复跑论文",
+        "en": "Third-party re-run paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2505.01700v3",
+      "title": {
+        "zh": "benchmark 作者的重跑论文",
+        "en": "Re-run paper by the benchmark's authors"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://kr-asia.com/bytedance-spins-out-drug-discovery-unit-to-test-ai4s-commercialization",
+      "title": {
+        "zh": "公司拆分业务报道（二手）",
+        "en": "Coverage of the company's spin-out (second-hand)"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": {
+        "zh": "首发按预印本日期 2025-01-11",
+        "en": "First release taken as the preprint date 2025-01-11"
+      },
+      "now": {
+        "zh": "改为 2024-12-12 的首个代码发布；仓库创建日按口径排除",
+        "en": "Changed to the first code release on 2024-12-12; the repository creation date is excluded by policy"
+      },
+      "source_url": "https://github.com/bytedance/Protenix/releases",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update",
+      "was": {
+        "zh": "v2 发布日写成 2026-04-08",
+        "en": "The v2 release was dated 2026-04-08"
+      },
+      "now": {
+        "zh": "改为 2026-04-07（发布页时间）；其后的提交是文档",
+        "en": "Changed to 2026-04-07 per the release page; later commits are documentation"
+      },
+      "source_url": "https://github.com/bytedance/Protenix/releases",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "wetlab_validation",
+      "was": {
+        "zh": "设计侧湿实验命中率区间为 20%–73%，引模型仓库",
+        "en": "The design-side wet-lab hit-rate range was 20-73%, cited to the model repository"
+      },
+      "now": {
+        "zh": "改为设计预印本 v3 的 17%–82%（6/7 靶点有纳摩尔级命中），并引设计论文而非模型仓库",
+        "en": "Changed to the design preprint v3 range of 17-82% with nanomolar hits on 6 of 7 targets, cited to the design paper rather than the model repository"
+      },
+      "source_url": "https://protenix.github.io/pxdesign/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "benchmarks_reported",
+      "was": {
+        "zh": "公开姿态集一栏按当前版本的自报展示",
+        "en": "The public pose-set cell was shown as a self-report for the current version"
+      },
+      "now": {
+        "zh": "加版本限定：只对早期版本成立，v1 与 v2 都未在该测试集报分",
+        "en": "Version-qualified: it holds only for an early version, as neither v1 nor v2 reports on that test set"
+      },
+      "source_url": "https://arxiv.org/html/2507.11839v1",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 2 处错误或过时",
+        "en": "2 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://thenextweb.com/news/bytedance-anew-labs-290m-ai-drug-discovery",
+      "date_found": "2026-12-09"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.weights_release",
+    "benchmarks_reported[1]",
+    "background.products_partnerships"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/protenix/"
   },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "本系列与配套设计（PXDesign）、评测工具开源，代码为 Apache 2.0；但 Protenix-v2（2026-04-08）权重为专有、不在开源许可下发布。同公司另有 [[m:model-seedfold|SeedFold]]。Anew Labs 官网产品名为 AnewFold、AnewDesign 等，未提 Protenix。",
-   "en": "The series and its companion design tool (PXDesign) and evaluation tools are open, with code under Apache 2.0, but the Protenix-v2 weights (2026-04-08) are proprietary and not under any open licence. The same company also has [[m:model-seedfold|SeedFold]]. Anew Labs' website lists products such as AnewFold and AnewDesign and does not mention Protenix."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-alphafold3",
-   "model-openfold3",
-   "model-rf3",
-   "model-boltz-2",
-   "model-seedfold"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "官方口径下 v1 与同代闭源模型在维护方榜单上同档，足以说追平、不足以说超过。",
-   "en": "On the maintainer board v1 sits in the same band as the contemporary closed model under official framing, which supports parity but not superiority."
-  },
-  {
-   "zh": "v2 权重不开放，意味着此后版本只能依赖官方数字，第三方无法复核。",
-   "en": "With v2 weights closed, later versions rest on official figures alone and cannot be re-checked by third parties."
-  },
-  {
-   "zh": "站内能引用的汇总数字只有第三方论文那一条，官方 v1 报告只给分桶图。",
-   "en": "The only summary figure available on the site comes from a third-party paper, as the official v1 report gives binned figures only."
-  },
-  {
-   "zh": "官方偏好站外的自建评测，它们更贴近抗体与 RNA 场景，不能与站内条目混排。",
-   "en": "The developers prefer their own off-site evaluations, which sit closer to antibody and RNA use cases and must not be mixed with site entries."
-  }
- ],
- "caveats": [
-  {
-   "zh": "v2 权重专有，开放程度按代码与权重分开读。",
-   "en": "The v2 weights are proprietary, so openness must be read separately for code and weights."
-  },
-  {
-   "zh": "公开姿态集那条配对只对早期版本成立，必须带版本限定。",
-   "en": "The public pose-set pairing holds only for an early version and must carry a version qualifier."
-  },
-  {
-   "zh": "湿实验数字属配套设计工具，不是结构预测模型的成绩。",
-   "en": "The wet-lab figures belong to the companion design tool, not to the structure-prediction model."
-  },
-  {
-   "zh": "一条配对的依据只是本站自己的页面（未核实）。",
-   "en": "One pairing rests only on the site's own page (unverified)."
-  },
-  {
-   "zh": "公司拆分业务的报道为二手，Protenix 是否随之转入未明说（未核实）。",
-   "en": "The report on the company's spin-out is second-hand and does not say whether Protenix moves with it (unverified)."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/bytedance/Protenix",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/bytedance/Protenix/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2025.01.08.631967",
-   "title": {
-    "zh": "模型预印本",
-    "en": "The model's preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://protenix.github.io/pxdesign/",
-   "title": {
-    "zh": "设计工具预印本与项目页",
-    "en": "Design tool preprint and project page"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2507.11839v1",
-   "title": {
-    "zh": "同团队的小型化版本论文",
-    "en": "The team's own compact-version paper"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2510.24670",
-   "title": {
-    "zh": "第三方复跑论文",
-    "en": "Third-party re-run paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2505.01700v3",
-   "title": {
-    "zh": "benchmark 作者的重跑论文",
-    "en": "Re-run paper by the benchmark's authors"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://kr-asia.com/bytedance-spins-out-drug-discovery-unit-to-test-ai4s-commercialization",
-   "title": {
-    "zh": "公司拆分业务报道（二手）",
-    "en": "Coverage of the company's spin-out (second-hand)"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": {
-    "zh": "首发按预印本日期 2025-01-11",
-    "en": "First release taken as the preprint date 2025-01-11"
-   },
-   "now": {
-    "zh": "改为 2024-12-12 的首个代码发布；仓库创建日按口径排除",
-    "en": "Changed to the first code release on 2024-12-12; the repository creation date is excluded by policy"
-   },
-   "source_url": "https://github.com/bytedance/Protenix/releases",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update",
-   "was": {
-    "zh": "v2 发布日写成 2026-04-08",
-    "en": "The v2 release was dated 2026-04-08"
-   },
-   "now": {
-    "zh": "改为 2026-04-07（发布页时间）；其后的提交是文档",
-    "en": "Changed to 2026-04-07 per the release page; later commits are documentation"
-   },
-   "source_url": "https://github.com/bytedance/Protenix/releases",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "wetlab_validation",
-   "was": {
-    "zh": "设计侧湿实验命中率区间为 20%–73%，引模型仓库",
-    "en": "The design-side wet-lab hit-rate range was 20-73%, cited to the model repository"
-   },
-   "now": {
-    "zh": "改为设计预印本 v3 的 17%–82%（6/7 靶点有纳摩尔级命中），并引设计论文而非模型仓库",
-    "en": "Changed to the design preprint v3 range of 17-82% with nanomolar hits on 6 of 7 targets, cited to the design paper rather than the model repository"
-   },
-   "source_url": "https://protenix.github.io/pxdesign/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "benchmarks_reported",
-   "was": {
-    "zh": "公开姿态集一栏按当前版本的自报展示",
-    "en": "The public pose-set cell was shown as a self-report for the current version"
-   },
-   "now": {
-    "zh": "加版本限定：只对早期版本成立，v1 与 v2 都未在该测试集报分",
-    "en": "Version-qualified: it holds only for an early version, as neither v1 nor v2 reports on that test set"
-   },
-   "source_url": "https://arxiv.org/html/2507.11839v1",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 2 处错误或过时",
-    "en": "2 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://thenextweb.com/news/bytedance-anew-labs-290m-ai-drug-discovery",
-   "date_found": "2026-12-09"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.weights_release",
-  "benchmarks_reported[1]",
-  "background.products_partnerships"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-protenix/",
-  "en": "/bio/benchmark/models/protenix/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

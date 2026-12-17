@@ -1,715 +1,709 @@
 {
- "id": "bench-11-clinvar",
- "kind": "benchmark",
- "nn": "11",
- "short_slug": "clinvar",
- "names": {
-  "display": {
-   "zh": "ClinVar hold-out protocol",
-   "en": "ClinVar hold-out protocol"
-  },
-  "full": {
-   "zh": "基于临床变异标签库的留出式评测协议",
-   "en": "Hold-out evaluation protocol built on the clinical variant-label database"
-  },
-  "full_null_reason": null,
-  "aliases": [
-   "ClinVar hold-out protocol",
-   "ClinVar benchmark",
-   "ClinVar evaluation"
-  ],
-  "ambiguous_aliases": [
-   "ClinVar"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "这是围绕一个数据库形成的评测惯例，没有成员关系明确的家族。",
-  "en": "This is an evaluation convention around one database, not a family with defined members."
- },
- "domain": "genomics-rna",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "B",
- "type_note": {
-  "zh": "无官方切分的回顾性评测协议族",
-  "en": "A family of retrospective protocols with no official split"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": [
-   "L2",
-   "L3"
-  ],
-  "qualifier": {
-   "zh": "按基因或时间切分可到 L3；无盲测",
-   "en": "Gene or time splits reach L3; no blind test"
-  }
- },
- "publisher": {
-  "orgs": [
-   "US National Center for Biotechnology Information"
-  ],
-  "org_type": "nonprofit-institute"
- },
- "one_liner": {
-  "zh": "用临床标签库的留出变异区分致病与良性，各论文自定快照与子集",
-  "en": "Separating pathogenic from benign on held-out clinical labels, with each paper choosing its own snapshot and subset."
- },
- "first_release": {
-  "date": "2013-04",
-  "precision": "month",
-  "year_hint": null,
-  "basis": {
-   "zh": "数据库的正式完整公开发布（官方手册）；2012-11 的原型单列，不作首发；四月的具体日期无出处。",
-   "en": "The official full public release of the database per the official handbook; the November 2012 prototype is listed separately and the exact April day is unsourced."
-  },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
-  "verification": "partial",
-  "note": {
-   "zh": "仅月份有据；评测协议本身无发布日",
-   "en": "Month only; the evaluation protocol itself has no release date"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2012-11",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "原型版本的公开记录",
-    "en": "Public record of the prototype version"
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3965032/",
-   "verification": "partial",
-   "note": {
-    "zh": "原型不作首发",
-    "en": "The prototype is not treated as first release"
-   }
-  },
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2013-04",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方手册记载的完整公开发布",
-    "en": "Full public release as recorded in the official handbook"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
-   "verification": "partial",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-11-08",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方 FTP 发布目录（2026-11-16 读取）",
-   "en": "Official FTP release directory, read 2026-11-16"
-  },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "按周发布的变异文件与按月发布的完整记录各更新一次；评测协议本身没有更新。",
-   "en": "A weekly variant file release and a monthly full-record release; the evaluation protocol itself did not change."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "发布节奏是观察到的，组织方未公告具体日期。",
-  "en": "The release cadence is observed, not announced with specific dates."
- },
- "status": "active",
- "status_note": {
-  "zh": "数据库月更；评测协议无维护方",
-  "en": "The database updates monthly; the evaluation protocol has no maintainer"
- },
- "scale": {
-  "summary": {
-   "zh": "无统一版本：各论文自建子集，规模从约一万到十余万变异不等。",
-   "en": "No unified version: each paper builds its own subset, from about ten thousand to over a hundred thousand variants."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "自建测试变异数（某错义模型）",
-     "en": "Test variants in one missense model's own set"
+  "id": "bench-11-clinvar",
+  "kind": "benchmark",
+  "nn": "11",
+  "short_slug": "clinvar",
+  "names": {
+    "display": {
+      "zh": "ClinVar hold-out protocol",
+      "en": "ClinVar hold-out protocol"
     },
-    "value": "18924",
-    "unit": null,
-    "version": "2023"
-   },
-   {
-    "label": {
-     "zh": "自建错义变异数（某蛋白语言模型）",
-     "en": "Missense variants in one protein language model's own set"
+    "full": {
+      "zh": "基于临床变异标签库的留出式评测协议",
+      "en": "Hold-out evaluation protocol built on the clinical variant-label database"
     },
-    "value": "约 15 万",
-    "unit": null,
-    "version": null
-   },
-   {
-    "label": {
-     "zh": "库内记录数（2026-11-16 查询）",
-     "en": "Records in the database, queried 2026-11-16"
+    "full_null_reason": null,
+    "aliases": [
+      "ClinVar hold-out protocol",
+      "ClinVar benchmark",
+      "ClinVar evaluation"
+    ],
+    "ambiguous_aliases": [
+      "ClinVar"
+    ]
+  },
+  "family": null,
+  "family_null_reason": {
+    "zh": "这是围绕一个数据库形成的评测惯例，没有成员关系明确的家族。",
+    "en": "This is an evaluation convention around one database, not a family with defined members."
+  },
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "B",
+  "type_note": {
+    "zh": "无官方切分的回顾性评测协议族",
+    "en": "A family of retrospective protocols with no official split"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": [
+      "L2",
+      "L3"
+    ],
+    "qualifier": {
+      "zh": "按基因或时间切分可到 L3；无盲测",
+      "en": "Gene or time splits reach L3; no blind test"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "US National Center for Biotechnology Information"
+    ],
+    "org_type": "nonprofit-institute"
+  },
+  "one_liner": {
+    "zh": "用临床标签库的留出变异区分致病与良性，各论文自定快照与子集",
+    "en": "Separating pathogenic from benign on held-out clinical labels, with each paper choosing its own snapshot and subset."
+  },
+  "first_release": {
+    "date": "2013-04",
+    "precision": "month",
+    "year_hint": null,
+    "basis": {
+      "zh": "数据库的正式完整公开发布（官方手册）；2012-11 的原型单列，不作首发；四月的具体日期无出处。",
+      "en": "The official full public release of the database per the official handbook; the November 2012 prototype is listed separately and the exact April day is unsourced."
     },
-    "value": "4713415",
-    "unit": null,
-    "version": "2026-11-16"
-   },
-   {
-    "label": {
-     "zh": "其中标注为致病的记录数",
-     "en": "Records flagged as pathogenic among them"
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
+    "verification": "partial",
+    "note": {
+      "zh": "仅月份有据；评测协议本身无发布日",
+      "en": "Month only; the evaluation protocol itself has no release date"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2012-11",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "原型版本的公开记录",
+        "en": "Public record of the prototype version"
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3965032/",
+      "verification": "partial",
+      "note": {
+        "zh": "原型不作首发",
+        "en": "The prototype is not treated as first release"
+      }
     },
-    "value": "266706",
-    "unit": null,
-    "version": "2026-11-16"
-   }
-  ]
- },
- "wetlab_refresh": "accumulating",
- "wetlab_note": {
-  "zh": "不做新实验；月度新增的是临床提交，不是新测量。",
-  "en": "No new experiments; the monthly additions are clinical submissions, not new measurements."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "二分类：在留出变异上区分致病与良性，主要是错义，也扩展到非编码与剪接。",
-   "en": "Binary classification of held-out variants as pathogenic or benign, mainly missense but also noncoding and splicing."
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2013-04",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方手册记载的完整公开发布",
+        "en": "Full public release as recorded in the official handbook"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
+      "verification": "partial",
+      "note": null
+    }
   },
-  "truth": {
-   "zh": "临床实验室与研究者提交的分类，带评审星级，不是实验测量。",
-   "en": "Classifications submitted by clinical laboratories and researchers, carrying review stars, not experimental measurements."
+  "latest_update": {
+    "date": "2026-11-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "官方 FTP 发布目录（2026-11-16 读取）",
+      "en": "Official FTP release directory, read 2026-11-16"
+    },
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "按周发布的变异文件与按月发布的完整记录各更新一次；评测协议本身没有更新。",
+      "en": "A weekly variant file release and a monthly full-record release; the evaluation protocol itself did not change."
+    }
   },
-  "metric_primary": {
-   "zh": "auROC",
-   "en": "auROC"
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "发布节奏是观察到的，组织方未公告具体日期。",
+    "en": "The release cadence is observed, not announced with specific dates."
   },
-  "metric_secondary": [
-   {
-    "zh": "auPRC 与基因内平均 auROC",
-    "en": "auPRC and per-gene mean auROC"
-   },
-   {
-    "zh": "校准后的计算证据强度",
-    "en": "Calibrated computational evidence strength"
-   }
-  ],
-  "version_traps": {
-   "zh": "必须写明快照日期、星级门槛、变异类别与负样本来源；换一套负样本，各方法分数都会变。",
-   "en": "State the snapshot date, star threshold, variant class and source of negatives: changing the negatives moves every method's score."
+  "status": "active",
+  "status_note": {
+    "zh": "数据库月更；评测协议无维护方",
+    "en": "The database updates monthly; the evaluation protocol has no maintainer"
   },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "not-comparable",
-  "metric": {
-   "zh": "auROC 或 auPRC（依论文而异）",
-   "en": "auROC or auPRC, varying by paper"
+  "scale": {
+    "summary": {
+      "zh": "无统一版本：各论文自建子集，规模从约一万到十余万变异不等。",
+      "en": "No unified version: each paper builds its own subset, from about ten thousand to over a hundred thousand variants."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "自建测试变异数（某错义模型）",
+          "en": "Test variants in one missense model's own set"
+        },
+        "value": "18924",
+        "unit": null,
+        "version": "2023"
+      },
+      {
+        "label": {
+          "zh": "自建错义变异数（某蛋白语言模型）",
+          "en": "Missense variants in one protein language model's own set"
+        },
+        "value": "约 15 万",
+        "unit": null,
+        "version": null
+      },
+      {
+        "label": {
+          "zh": "库内记录数（2026-11-16 查询）",
+          "en": "Records in the database, queried 2026-11-16"
+        },
+        "value": "4713415",
+        "unit": null,
+        "version": "2026-11-16"
+      },
+      {
+        "label": {
+          "zh": "其中标注为致病的记录数",
+          "en": "Records flagged as pathogenic among them"
+        },
+        "value": "266706",
+        "unit": null,
+        "version": "2026-11-16"
+      }
+    ]
   },
-  "eval_set": "Each paper builds its own ClinVar subset/snapshot",
-  "snapshot_date": {
-   "date": null,
-   "precision": null,
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": null,
-   "verification": "unverified",
-   "note": null
+  "wetlab_refresh": "accumulating",
+  "wetlab_note": {
+    "zh": "不做新实验；月度新增的是临床提交，不是新测量。",
+    "en": "No new experiments; the monthly additions are clinical submissions, not new measurements."
   },
-  "board_url": null,
-  "entries": [
-   {
-    "rank": null,
-    "model_label": "AlphaMissense",
-    "model_id": "model-alphamissense",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "二分类：在留出变异上区分致病与良性，主要是错义，也扩展到非编码与剪接。",
+      "en": "Binary classification of held-out variants as pathogenic or benign, mainly missense but also noncoding and splicing."
+    },
+    "truth": {
+      "zh": "临床实验室与研究者提交的分类，带评审星级，不是实验测量。",
+      "en": "Classifications submitted by clinical laboratories and researchers, carrying review stars, not experimental measurements."
+    },
+    "metric_primary": {
+      "zh": "auROC",
+      "en": "auROC"
+    },
+    "metric_secondary": [
+      {
+        "zh": "auPRC 与基因内平均 auROC",
+        "en": "auPRC and per-gene mean auROC"
+      },
+      {
+        "zh": "校准后的计算证据强度",
+        "en": "Calibrated computational evidence strength"
+      }
+    ],
+    "version_traps": {
+      "zh": "必须写明快照日期、星级门槛、变异类别与负样本来源；换一套负样本，各方法分数都会变。",
+      "en": "State the snapshot date, star threshold, variant class and source of negatives: changing the negatives moves every method's score."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "not-comparable",
     "metric": {
-     "zh": "auROC 或 auPRC（依论文而异）",
-     "en": "auROC or auPRC, varying by paper"
+      "zh": "auROC 或 auPRC（依论文而异）",
+      "en": "auROC or auPRC, varying by paper"
     },
     "eval_set": "Each paper builds its own ClinVar subset/snapshot",
-    "source_type": "self",
-    "date": {
-     "date": "2023-09-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://deepmind.google/research/projects/alphamissense/",
-     "verification": "verified",
-     "note": null
+    "snapshot_date": {
+      "date": null,
+      "precision": null,
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": null,
+      "verification": "unverified",
+      "note": null
     },
-    "url": "https://deepmind.google/research/projects/alphamissense/",
-    "note": {
-     "zh": "自建错义测试集；数值只经二手报道佐证，且以本库训练者有高估风险",
-     "en": "Own missense test set; the figure is corroborated only second-hand, and training on this database inflates it"
+    "board_url": null,
+    "entries": [
+      {
+        "rank": null,
+        "model_label": "AlphaMissense",
+        "model_id": "model-alphamissense",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "auROC 或 auPRC（依论文而异）",
+          "en": "auROC or auPRC, varying by paper"
+        },
+        "eval_set": "Each paper builds its own ClinVar subset/snapshot",
+        "source_type": "self",
+        "date": {
+          "date": "2023-09-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://deepmind.google/research/projects/alphamissense/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://deepmind.google/research/projects/alphamissense/",
+        "note": {
+          "zh": "自建错义测试集；数值只经二手报道佐证，且以本库训练者有高估风险",
+          "en": "Own missense test set; the figure is corroborated only second-hand, and training on this database inflates it"
+        },
+        "second_hand": true,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
+          "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "AlphaGenome",
+        "model_id": "model-alphagenome",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "auROC 或 auPRC（依论文而异）",
+          "en": "auROC or auPRC, varying by paper"
+        },
+        "eval_set": "Each paper builds its own ClinVar subset/snapshot",
+        "source_type": "self",
+        "date": {
+          "date": "2026",
+          "precision": "year",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1038/s41586-025-10014-0",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://doi.org/10.1038/s41586-025-10014-0",
+        "note": {
+          "zh": "剪接相关子集的自报，取自站内既有注记，未复核",
+          "en": "Self-report on a splicing-related subset, from an existing site note, not re-verified"
+        },
+        "second_hand": true,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
+          "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "Evo 2",
+        "model_id": "model-evo-2",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "auROC 或 auPRC（依论文而异）",
+          "en": "auROC or auPRC, varying by paper"
+        },
+        "eval_set": "Each paper builds its own ClinVar subset/snapshot",
+        "source_type": "self",
+        "date": {
+          "date": "2026",
+          "precision": "year",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1038/s41586-026-10176-5",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://doi.org/10.1038/s41586-026-10176-5",
+        "note": {
+          "zh": "自建子集的图示结果，无可引数值；各变异类别上强弱不一",
+          "en": "Figure-only results on its own subsets, with no quotable numbers and mixed standing by variant class"
+        },
+        "second_hand": true,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
+          "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "popEVE",
+        "model_id": "model-popeve",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "auROC 或 auPRC（依论文而异）",
+          "en": "auROC or auPRC, varying by paper"
+        },
+        "eval_set": "Each paper builds its own ClinVar subset/snapshot",
+        "source_type": "self",
+        "date": {
+          "date": "2025",
+          "precision": "year",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1038/s41588-025-02400-1",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://doi.org/10.1038/s41588-025-02400-1",
+        "note": {
+          "zh": "基因内 AUROC，仅见图表未转录；取自站内既有注记",
+          "en": "Within-gene AUROC in figures and tables, not transcribed; from an existing site note"
+        },
+        "second_hand": true,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
+          "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "BioReason (Evo2+Qwen3-4B)",
+        "model_id": "model-bioreason",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "auROC 或 auPRC（依论文而异）",
+          "en": "auROC or auPRC, varying by paper"
+        },
+        "eval_set": "Each paper builds its own ClinVar subset/snapshot",
+        "source_type": "self",
+        "date": {
+          "date": "2025-05",
+          "precision": "month",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2505.23579",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/abs/2505.23579",
+        "note": {
+          "zh": "自建的派生切分；取自站内既有注记，未复核",
+          "en": "Its own derived split; from an existing site note, not re-verified"
+        },
+        "second_hand": true,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
+          "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
+        }
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "口径不可比，且没有统一榜单，不给头条数字。",
+      "en": "The protocols are not comparable and there is no unified board, so no headline number is given."
     },
-    "second_hand": true,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
-     "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
+    "caveat": {
+      "zh": "这是数据库而非榜单：每篇论文自选快照、过滤与变异类别，用本库训练的预测器还有循环风险，无法跨模型排名。",
+      "en": "This is a database, not a leaderboard: every paper picks its own snapshot, filtering and variant class, predictors trained on it risk circularity, and no cross-model ranking is possible."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-alphagenome",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "自建变异效应套件，含本库的剪接类别",
+        "en": "Its own variant-effect suite, including splicing classes from this database"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-alphamissense",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://doi.org/10.1126/science.adg7492",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "自建的错义测试集",
+        "en": "Its own missense test set"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-bioreason",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/abs/2505.23579v2",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "自建通路问答任务，不是本协议",
+        "en": "Its own pathway question task, not this protocol"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-evo-2",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "自建子集，仅有图示",
+        "en": "Its own subsets, figure-only"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-popeve",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "经专家策展的较早年份子集",
+        "en": "An expert-curated subset from earlier years"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-gpn-msa",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.zoology.ubc.ca/~otto/veg/Readings/Benegas2025.pdf",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "数值读自出版版 PDF 图中文字，方法对应按图序推定",
+        "en": "Values read from the published PDF's figure text, with method mapping inferred from figure order"
+      },
+      "resolution": {
+        "zh": "作者自建 ClinVar 测试集（致病对 gnomAD 常见、致病对 ClinVar 良性），不是统一切分",
+        "en": "Developer-built ClinVar test sets (pathogenic vs gnomAD common, pathogenic vs ClinVar benign), not a fixed split"
+      }
+    },
+    {
+      "model_id": "model-genos",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "Genos-1.2B 为 0.6907；同表 Evo2-40b 0.9167、Evo2-7b 0.7308",
+        "en": "Genos-1.2B is 0.6907; in the same table Evo2-40b 0.9167 and Evo2-7b 0.7308"
+      },
+      "resolution": {
+        "zh": "长程基准自带的改编 ClinVar 任务（8,192 bp 序列），不是 ClinVar 官方切分",
+        "en": "An adapted ClinVar task from the long-range benchmark (8,192-bp sequences), not an official ClinVar split"
+      }
     }
-   },
-   {
-    "rank": null,
-    "model_label": "AlphaGenome",
-    "model_id": "model-alphagenome",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "auROC 或 auPRC（依论文而异）",
-     "en": "auROC or auPRC, varying by paper"
-    },
-    "eval_set": "Each paper builds its own ClinVar subset/snapshot",
-    "source_type": "self",
-    "date": {
-     "date": "2026",
-     "precision": "year",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1038/s41586-025-10014-0",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://doi.org/10.1038/s41586-025-10014-0",
-    "note": {
-     "zh": "剪接相关子集的自报，取自站内既有注记，未复核",
-     "en": "Self-report on a splicing-related subset, from an existing site note, not re-verified"
-    },
-    "second_hand": true,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
-     "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "Evo 2",
-    "model_id": "model-evo-2",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "auROC 或 auPRC（依论文而异）",
-     "en": "auROC or auPRC, varying by paper"
-    },
-    "eval_set": "Each paper builds its own ClinVar subset/snapshot",
-    "source_type": "self",
-    "date": {
-     "date": "2026",
-     "precision": "year",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1038/s41586-026-10176-5",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://doi.org/10.1038/s41586-026-10176-5",
-    "note": {
-     "zh": "自建子集的图示结果，无可引数值；各变异类别上强弱不一",
-     "en": "Figure-only results on its own subsets, with no quotable numbers and mixed standing by variant class"
-    },
-    "second_hand": true,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
-     "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "popEVE",
-    "model_id": "model-popeve",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "auROC 或 auPRC（依论文而异）",
-     "en": "auROC or auPRC, varying by paper"
-    },
-    "eval_set": "Each paper builds its own ClinVar subset/snapshot",
-    "source_type": "self",
-    "date": {
-     "date": "2025",
-     "precision": "year",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1038/s41588-025-02400-1",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://doi.org/10.1038/s41588-025-02400-1",
-    "note": {
-     "zh": "基因内 AUROC，仅见图表未转录；取自站内既有注记",
-     "en": "Within-gene AUROC in figures and tables, not transcribed; from an existing site note"
-    },
-    "second_hand": true,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
-     "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "BioReason (Evo2+Qwen3-4B)",
-    "model_id": "model-bioreason",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "auROC 或 auPRC（依论文而异）",
-     "en": "auROC or auPRC, varying by paper"
-    },
-    "eval_set": "Each paper builds its own ClinVar subset/snapshot",
-    "source_type": "self",
-    "date": {
-     "date": "2025-05",
-     "precision": "month",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2505.23579",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://arxiv.org/abs/2505.23579",
-    "note": {
-     "zh": "自建的派生切分；取自站内既有注记，未复核",
-     "en": "Its own derived split; from an existing site note, not re-verified"
-    },
-    "second_hand": true,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：快照与子集不同，排名行不显示分数。",
-     "en": "Not comparable: snapshots and subsets differ, so the ranking row shows no score."
-    }
-   }
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "口径不可比，且没有统一榜单，不给头条数字。",
-   "en": "The protocols are not comparable and there is no unified board, so no headline number is given."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 7,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 7,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "caveat": {
-   "zh": "这是数据库而非榜单：每篇论文自选快照、过滤与变异类别，用本库训练的预测器还有循环风险，无法跨模型排名。",
-   "en": "This is a database, not a leaderboard: every paper picks its own snapshot, filtering and variant class, predictors trained on it risk circularity, and no cross-model ranking is possible."
+  "how_to_use": {
+    "zh": "取一个明确日期的数据库快照，按星级与变异类别筛出留出集打分即可，不需自补湿实验。报告须写明快照日期、星级门槛、负样本来源与基因分布，并说明模型是否见过本库标签；要支持泛化结论，应改用时间切分或按基因留出，并同报校准后的证据强度。可搭配 [[b:bench-02-proteingym|ProteinGym]] 与 [[b:bench-13-cagi|CAGI]]。",
+    "en": "Take a dated snapshot, filter by star level and variant class and score the held-out set; no wet lab of your own is needed. Report the snapshot date, star threshold, source of negatives and gene distribution, and state whether the model has seen these labels. Generalization claims need a time split or held-out genes plus calibrated evidence strength. Pair with [[b:bench-02-proteingym|ProteinGym]] and [[b:bench-13-cagi|CAGI]]."
   },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-alphagenome",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1038/s41586-025-10014-0",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "自建变异效应套件，含本库的剪接类别",
-    "en": "Its own variant-effect suite, including splicing classes from this database"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-alphamissense",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://doi.org/10.1126/science.adg7492",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "自建的错义测试集",
-    "en": "Its own missense test set"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-bioreason",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/abs/2505.23579v2",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "自建通路问答任务，不是本协议",
-    "en": "Its own pathway question task, not this protocol"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-evo-2",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "自建子集，仅有图示",
-    "en": "Its own subsets, figure-only"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-popeve",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "经专家策展的较早年份子集",
-    "en": "An expert-curated subset from earlier years"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-gpn-msa",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.zoology.ubc.ca/~otto/veg/Readings/Benegas2025.pdf",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "数值读自出版版 PDF 图中文字，方法对应按图序推定",
-    "en": "Values read from the published PDF's figure text, with method mapping inferred from figure order"
-   },
-   "resolution": {
-    "zh": "作者自建 ClinVar 测试集（致病对 gnomAD 常见、致病对 ClinVar 良性），不是统一切分",
-    "en": "Developer-built ClinVar test sets (pathogenic vs gnomAD common, pathogenic vs ClinVar benign), not a fixed split"
-   }
-  },
-  {
-   "model_id": "model-genos",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755919/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "Genos-1.2B 为 0.6907；同表 Evo2-40b 0.9167、Evo2-7b 0.7308",
-    "en": "Genos-1.2B is 0.6907; in the same table Evo2-40b 0.9167 and Evo2-7b 0.7308"
-   },
-   "resolution": {
-    "zh": "长程基准自带的改编 ClinVar 任务（8,192 bp 序列），不是 ClinVar 官方切分",
-    "en": "An adapted ClinVar task from the long-range benchmark (8,192-bp sequences), not an official ClinVar split"
-   }
+  "pairs_with": [
+    "bench-02-proteingym",
+    "bench-13-cagi",
+    "bench-37-traitgym",
+    "bench-08-enformer"
+  ],
+  "caveats": [
+    {
+      "zh": "没有官方切分，预测器与标签相互污染，以本库训练者分数被高估。",
+      "en": "There is no official split, predictors and labels contaminate each other, and training on this database inflates scores."
+    },
+    {
+      "zh": "编码区错义的汇总 auROC 已在 0.9 以上，0.01–0.03 的差距没有区分意义。",
+      "en": "Pooled coding-missense auROC is already above 0.9, so gaps of 0.01 to 0.03 do not separate methods."
+    },
+    {
+      "zh": "基因分布严重偏斜，少数高频检测基因占据大部分变异。",
+      "en": "The gene distribution is heavily skewed, with a few frequently tested genes dominating."
+    },
+    {
+      "zh": "真值是提交的临床判读而非实验测量，不同提交者之间存在分类冲突。",
+      "en": "The truth is submitted clinical interpretation rather than measurement, and submitters sometimes conflict."
+    },
+    {
+      "zh": "高 auROC 不等于临床可用；临床端需要校准后的证据强度。",
+      "en": "High auROC does not mean clinical usability, which requires calibrated evidence strength."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
+      "title": {
+        "zh": "数据库官方站",
+        "en": "Official database site"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
+      "title": {
+        "zh": "官方手册中的数据库章节",
+        "en": "Database chapter of the official handbook"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/",
+      "title": {
+        "zh": "官方发布目录",
+        "en": "Official release directory"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/review_status/",
+      "title": {
+        "zh": "评审星级说明",
+        "en": "Documentation of review status stars"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3965032/",
+      "title": {
+        "zh": "数据库早期描述论文",
+        "en": "Early description paper of the database"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1126/science.adg7492",
+      "title": {
+        "zh": "以自建子集报告本协议的模型论文",
+        "en": "Model paper reporting this protocol on its own subset"
+      },
+      "kind": "journal",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release_basis",
+      "was": "ClinVar NAR database paper online (public launch reportedly Apr 2013, not verified)",
+      "now": "official full public release of ClinVar, April 2013 (NCBI Handbook); Nov 2012 prototype stored separately, not displayed as first release; exact April day not sourced.",
+      "reason": {
+        "zh": "复核确认 2013 年 4 月为完整公开发布，并要求把原型单独列出而非合并。",
+        "en": "The review confirms April 2013 as the full public release and asks that the prototype be listed separately rather than merged."
+      },
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2013-11-14",
+      "now": "2013-04 (official launch; prototype Nov 2012)",
+      "reason": {
+        "zh": "原记录的日期是期刊论文的在线日，不是数据库发布日。",
+        "en": "The previously recorded date is the journal paper's online date, not the database release date."
+      },
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "ranking.entries",
+      "was": "per-model scores shown in the ranking row",
+      "now": "scores withheld; each entry keeps its protocol description only",
+      "reason": {
+        "zh": "显示规则：口径不可比的条目不展示分数，逐协议数值只留在实体页。",
+        "en": "Display rule: entries that are not comparable show no score; per-protocol values stay on the entity page."
+      },
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.first_public_evidence",
+    "release_milestones.official_announcement",
+    "ranking.snapshot_date",
+    "ranking.entries[0]",
+    "ranking.entries[1]",
+    "ranking.entries[2]",
+    "scale.items[1]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/clinvar/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 7,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 7,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "取一个明确日期的数据库快照，按星级与变异类别筛出留出集打分即可，不需自补湿实验。报告须写明快照日期、星级门槛、负样本来源与基因分布，并说明模型是否见过本库标签；要支持泛化结论，应改用时间切分或按基因留出，并同报校准后的证据强度。可搭配 [[b:bench-02-proteingym|ProteinGym]] 与 [[b:bench-13-cagi|CAGI]]。",
-  "en": "Take a dated snapshot, filter by star level and variant class and score the held-out set; no wet lab of your own is needed. Report the snapshot date, star threshold, source of negatives and gene distribution, and state whether the model has seen these labels. Generalization claims need a time split or held-out genes plus calibrated evidence strength. Pair with [[b:bench-02-proteingym|ProteinGym]] and [[b:bench-13-cagi|CAGI]]."
- },
- "pairs_with": [
-  "bench-02-proteingym",
-  "bench-13-cagi",
-  "bench-37-traitgym",
-  "bench-08-enformer"
- ],
- "caveats": [
-  {
-   "zh": "没有官方切分，预测器与标签相互污染，以本库训练者分数被高估。",
-   "en": "There is no official split, predictors and labels contaminate each other, and training on this database inflates scores."
-  },
-  {
-   "zh": "编码区错义的汇总 auROC 已在 0.9 以上，0.01–0.03 的差距没有区分意义。",
-   "en": "Pooled coding-missense auROC is already above 0.9, so gaps of 0.01 to 0.03 do not separate methods."
-  },
-  {
-   "zh": "基因分布严重偏斜，少数高频检测基因占据大部分变异。",
-   "en": "The gene distribution is heavily skewed, with a few frequently tested genes dominating."
-  },
-  {
-   "zh": "真值是提交的临床判读而非实验测量，不同提交者之间存在分类冲突。",
-   "en": "The truth is submitted clinical interpretation rather than measurement, and submitters sometimes conflict."
-  },
-  {
-   "zh": "高 auROC 不等于临床可用；临床端需要校准后的证据强度。",
-   "en": "High auROC does not mean clinical usability, which requires calibrated evidence strength."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
-   "title": {
-    "zh": "数据库官方站",
-    "en": "Official database site"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
-   "title": {
-    "zh": "官方手册中的数据库章节",
-    "en": "Database chapter of the official handbook"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/",
-   "title": {
-    "zh": "官方发布目录",
-    "en": "Official release directory"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://www.ncbi.nlm.nih.gov/clinvar/docs/review_status/",
-   "title": {
-    "zh": "评审星级说明",
-    "en": "Documentation of review status stars"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3965032/",
-   "title": {
-    "zh": "数据库早期描述论文",
-    "en": "Early description paper of the database"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1126/science.adg7492",
-   "title": {
-    "zh": "以自建子集报告本协议的模型论文",
-    "en": "Model paper reporting this protocol on its own subset"
-   },
-   "kind": "journal",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "first_release_basis",
-   "was": "ClinVar NAR database paper online (public launch reportedly Apr 2013, not verified)",
-   "now": "official full public release of ClinVar, April 2013 (NCBI Handbook); Nov 2012 prototype stored separately, not displayed as first release; exact April day not sourced.",
-   "reason": {
-    "zh": "复核确认 2013 年 4 月为完整公开发布，并要求把原型单独列出而非合并。",
-    "en": "The review confirms April 2013 as the full public release and asks that the prototype be listed separately rather than merged."
-   },
-   "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2013-11-14",
-   "now": "2013-04 (official launch; prototype Nov 2012)",
-   "reason": {
-    "zh": "原记录的日期是期刊论文的在线日，不是数据库发布日。",
-    "en": "The previously recorded date is the journal paper's online date, not the database release date."
-   },
-   "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK174587/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "ranking.entries",
-   "was": "per-model scores shown in the ranking row",
-   "now": "scores withheld; each entry keeps its protocol description only",
-   "reason": {
-    "zh": "显示规则：口径不可比的条目不展示分数，逐协议数值只留在实体页。",
-    "en": "Display rule: entries that are not comparable show no score; per-protocol values stay on the entity page."
-   },
-   "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.first_public_evidence",
-  "release_milestones.official_announcement",
-  "ranking.snapshot_date",
-  "ranking.entries[0]",
-  "ranking.entries[1]",
-  "ranking.entries[2]",
-  "scale.items[1]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-11-clinvar/",
-  "en": "/bio/benchmark/benchmarks/clinvar/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

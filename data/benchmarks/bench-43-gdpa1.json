@@ -1,668 +1,662 @@
 {
- "id": "bench-43-gdpa1",
- "kind": "benchmark",
- "nn": "43",
- "short_slug": "gdpa1",
- "names": {
-  "display": {
-   "zh": "Ginkgo GDPa1",
-   "en": "Ginkgo GDPa1"
+  "id": "bench-43-gdpa1",
+  "kind": "benchmark",
+  "nn": "43",
+  "short_slug": "gdpa1",
+  "names": {
+    "display": {
+      "zh": "Ginkgo GDPa1",
+      "en": "Ginkgo GDPa1"
+    },
+    "full": {
+      "zh": "GDPa1 抗体可开发性数据集与 AbDev 竞赛",
+      "en": "GDPa1 antibody developability dataset and the AbDev competition"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "GDPa1",
+      "Ginkgo GDPa1",
+      "AbDev competition"
+    ],
+    "ambiguous_aliases": [
+      "AbDev"
+    ]
   },
-  "full": {
-   "zh": "GDPa1 抗体可开发性数据集与 AbDev 竞赛",
-   "en": "GDPa1 antibody developability dataset and the AbDev competition"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一数据集加一次性竞赛，无家族成员。",
+    "en": "One dataset plus a one-off competition; no family members."
   },
-  "full_null_reason": null,
-  "aliases": [
-   "GDPa1",
-   "Ginkgo GDPa1",
-   "AbDev competition"
+  "domain": "antibody",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": [
-   "AbDev"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一数据集加一次性竞赛，无家族成员。",
-  "en": "One dataset plus a one-off competition; no family members."
- },
- "domain": "antibody",
- "domains_secondary": [
-  "protein"
- ],
- "inclusion": "supplementary",
- "type": "A+B",
- "type_note": {
-  "zh": "公开数据集加私有留出盲测",
-  "en": "Public dataset plus a private held-out blind test"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L4",
-  "range": null,
-  "qualifier": {
-   "zh": "隐藏真值盲测，但留出抗体是既有临床抗体，非前瞻合成",
-   "en": "Blind test with hidden truth, but the held-out antibodies are existing clinical antibodies, not prospectively synthesised"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Ginkgo Datapoints",
-   "Ginkgo Bioworks",
-   "Hugging Face"
-  ],
-  "org_type": "platform-company"
- },
- "one_liner": {
-  "zh": "246 个临床抗体的统一 assay 可开发性数据，加 80 个私有留出抗体的一次性盲测。",
-  "en": "Uniform-assay developability data on 246 clinical antibodies plus a one-off blind test on 80 private held-out antibodies."
- },
- "first_release": {
-  "date": "2025-09-08",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "公开数据集与竞赛的官方公告（2025-09-08）；HF 数据集对象创建日 2025-06-13 为受限对象，不作首发",
-   "en": "Official announcement of the public dataset and the competition (2025-09-08); the 2025-06-13 dataset-object creation date is a gated object and is not used as a first release"
+  "inclusion": "supplementary",
+  "type": "A+B",
+  "type_note": {
+    "zh": "公开数据集加私有留出盲测",
+    "en": "Public dataset plus a private held-out blind test"
   },
-  "event_kind": "official-announcement",
-  "timestamp_utc": null,
-  "source_url": "https://huggingface.co/blog/ginkgo-datapoints/2025-abdev-competition",
-  "verification": "partial",
-  "note": {
-   "zh": "日级仍只依赖公告页，留未核实标记。",
-   "en": "Day precision still rests on the announcement page and stays flagged."
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-06-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "数据集对象创建日（受限访问），仅作注，不得显示为发布",
-    "en": "Dataset object creation date (gated); a note only, never displayed as a release"
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/api/datasets/ginkgo-datapoints/GDPa1",
-   "verification": "partial",
-   "note": null
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L4",
+    "range": null,
+    "qualifier": {
+      "zh": "隐藏真值盲测，但留出抗体是既有临床抗体，非前瞻合成",
+      "en": "Blind test with hidden truth, but the held-out antibodies are existing clinical antibodies, not prospectively synthesised"
+    }
   },
-  "paper_v1": null,
-  "journal_online": {
-   "date": "2026-02-22",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "结果论文期刊在线（mAbs 18(1)）",
-    "en": "Results paper online in a journal (mAbs 18(1))"
-   },
-   "event_kind": "journal-online",
-   "timestamp_utc": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-   "verification": "verified",
-   "note": null
+  "publisher": {
+    "orgs": [
+      "Ginkgo Datapoints",
+      "Ginkgo Bioworks",
+      "Hugging Face"
+    ],
+    "org_type": "platform-company"
   },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2025-09-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "竞赛与公开数据集公告",
-    "en": "Competition and public dataset announcement"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/blog/ginkgo-datapoints/2025-abdev-competition",
-   "verification": "partial",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-11-03",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "数据集卡片 changelog 与 HF 最近修改时间",
-   "en": "Dataset card changelog and the platform's last-modified time"
+  "one_liner": {
+    "zh": "246 个临床抗体的统一 assay 可开发性数据，加 80 个私有留出抗体的一次性盲测。",
+    "en": "Uniform-assay developability data on 246 clinical antibodies plus a one-off blind test on 80 private held-out antibodies."
   },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
-  "verification": "partial",
-  "note": {
-   "zh": "数据集受限，changelog 不可读，v1.4 标注沿用既有记录。",
-   "en": "The dataset is gated and the changelog unreadable, so the v1.4 label is carried from an existing record."
-  },
-  "description": {
-   "zh": "数据集卡片更新到 v1.4；此前：结果论文 2026-02-22，竞赛 2025-11-18 结束。",
-   "en": "Dataset card updated to v1.4; before that: results paper 2026-02-22, competition closed 2025-11-18."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "组织方未公告下一轮竞赛日期。",
-  "en": "The organizers have announced no date for a next round."
- },
- "status": "low-frequency",
- "status_note": {
-  "zh": "低频：竞赛已结束（2025-09-08 至 2025-11-18），公开榜单仍在运行，数据集 v1.4。",
-  "en": "Low frequency: the competition closed (2025-09-08 to 2025-11-18); the public leaderboard still runs and the dataset is at v1.4."
- },
- "scale": {
-  "summary": {
-   "zh": "公开 246 个临床抗体、10 项 assay；私有留出 80 个抗体；预测 5 个性质；113 支队伍。",
-   "en": "246 public clinical antibodies with 10 assays; 80 private held-out antibodies; 5 properties predicted; 113 teams."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "公开抗体数",
-     "en": "Public antibodies"
-    },
-    "value": "246",
-    "unit": null,
-    "version": "dataset card"
-   },
-   {
-    "label": {
-     "zh": "assay 项数",
-     "en": "Assays"
-    },
-    "value": "10",
-    "unit": null,
-    "version": "dataset card"
-   },
-   {
-    "label": {
-     "zh": "私有留出抗体数",
-     "en": "Private held-out antibodies"
-    },
-    "value": "80",
-    "unit": null,
-    "version": "results paper abstract"
-   },
-   {
-    "label": {
-     "zh": "竞赛预测性质数",
-     "en": "Properties predicted"
-    },
-    "value": "5",
-    "unit": null,
-    "version": "competition 2025"
-   },
-   {
-    "label": {
-     "zh": "参赛队伍数",
-     "en": "Teams"
-    },
-    "value": "113",
-    "unit": null,
-    "version": "results paper abstract"
-   }
-  ]
- },
- "wetlab_refresh": "new",
- "wetlab_note": {
-  "zh": "留出的 80 个抗体为竞赛专门测定，一次性；非常设轮次。",
-  "en": "The 80 held-out antibodies were measured specifically for the competition, once only; not a standing round."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "由序列预测五项可开发性性质，在 80 个私有留出抗体上评分。",
-   "en": "Predict five developability properties from sequence, scored on 80 private held-out antibodies."
-  },
-  "truth": {
-   "zh": "同一实验室统一 assay 的实验测量值（疏水性、多反应性、自聚集、热稳定性、表达量）。",
-   "en": "Experimental measurements from one laboratory under uniform assays: hydrophobicity, polyreactivity, self-association, thermostability and titer."
-  },
-  "metric_primary": {
-   "zh": "各性质的 Spearman 相关系数",
-   "en": "Spearman correlation per property"
-  },
-  "metric_secondary": [
-   {
-    "zh": "分性质奖项名次",
-    "en": "Per-property prize standings"
-   }
-  ],
-  "version_traps": {
-   "zh": "须区分 GDPa1 交叉验证与竞赛私有留出两种口径，论文已显示两者系统性不同。",
-   "en": "Distinguish GDPa1 cross-validation from the competition's private held-out protocol; the paper shows the two differ systematically."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "私有留出集上各性质的 Spearman 相关系数",
-   "en": "Spearman correlation per property on the private held-out set"
-  },
-  "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
-  "snapshot_date": {
-   "date": "2026-02-22",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/spaces/ginkgo-datapoints/abdev-leaderboard",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://huggingface.co/spaces/ginkgo-datapoints/abdev-leaderboard",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "Anonymous",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.708",
-    "score_unit": null,
-    "metric": {
-     "zh": "私有留出集上各性质的 Spearman 相关系数",
-     "en": "Spearman correlation per property on the private held-out set"
-    },
-    "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
-    "source_type": "board",
-    "date": {
-     "date": "2026-02-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "结果论文期刊在线日",
-      "en": "Journal-online date of the results paper"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-    "note": {
-     "zh": "非本站模型；疏水性（HIC）第一。",
-     "en": "Not a site model; top-1 on hydrophobicity (HIC)."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 1,
-    "model_label": "microcrisprtm2",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.392",
-    "score_unit": null,
-    "metric": {
-     "zh": "私有留出集上各性质的 Spearman 相关系数",
-     "en": "Spearman correlation per property on the private held-out set"
-    },
-    "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
-    "source_type": "board",
-    "date": {
-     "date": "2026-02-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "结果论文期刊在线日",
-      "en": "Journal-online date of the results paper"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-    "note": {
-     "zh": "非本站模型；热稳定性（Tm2）第一。",
-     "en": "Not a site model; top-1 on thermostability (Tm2)."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 1,
-    "model_label": "PR_CHO_NOV",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.356",
-    "score_unit": null,
-    "metric": {
-     "zh": "私有留出集上各性质的 Spearman 相关系数",
-     "en": "Spearman correlation per property on the private held-out set"
-    },
-    "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
-    "source_type": "board",
-    "date": {
-     "date": "2026-02-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "结果论文期刊在线日",
-      "en": "Journal-online date of the results paper"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-    "note": {
-     "zh": "非本站模型；多反应性第一（摘要 0.356，正文 0.337，两处与自聚集互换）。",
-     "en": "Not a site model; top-1 on polyreactivity (abstract 0.356, Results 0.337; swapped with self-association between the two)."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 1,
-    "model_label": "AbDevelop",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.337",
-    "score_unit": null,
-    "metric": {
-     "zh": "私有留出集上各性质的 Spearman 相关系数",
-     "en": "Spearman correlation per property on the private held-out set"
-    },
-    "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
-    "source_type": "board",
-    "date": {
-     "date": "2026-02-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "结果论文期刊在线日",
-      "en": "Journal-online date of the results paper"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-    "note": {
-     "zh": "非本站模型；自聚集第一（摘要 0.337，正文 0.356）。",
-     "en": "Not a site model; top-1 on self-association (abstract 0.337, Results 0.356)."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 1,
-    "model_label": "meta2",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.310",
-    "score_unit": null,
-    "metric": {
-     "zh": "私有留出集上各性质的 Spearman 相关系数",
-     "en": "Spearman correlation per property on the private held-out set"
-    },
-    "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
-    "source_type": "board",
-    "date": {
-     "date": "2026-02-22",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "结果论文期刊在线日",
-      "en": "Journal-online date of the results paper"
-     },
-     "event_kind": "results-published",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-    "note": {
-     "zh": "非本站模型；表达量第一。",
-     "en": "Not a site model; top-1 on titer."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
-  ],
-  "headline": 0,
-  "best_site_model": null,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "竞赛 2025-11-18 结束，名次取自结果论文；榜单 Space 2026-11-16 报错未加载；获奖者中无本站模型。",
-   "en": "The competition closed 2025-11-18 and standings come from the results paper; the leaderboard Space errored on 2026-11-16 and was not loaded; no site model appears among the winners."
-  },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-crossabsense",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2604.09369v1",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "论文称在五项测定中三项较既有基线提升 12–20%；逐项数值此处不转引",
-    "en": "The paper reports 12-20% gains over baselines on three of five assays; per-assay values are not quoted here"
-   },
-   "resolution": null
-  }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 1,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "从数据平台申请 GDPa1（需同意条款），按推荐的分层交叉验证切分，分五个性质分别报 Spearman。私有留出集已用于竞赛，不能再提交；要做真正盲测须自行在相同 assay 上测新抗体或加入相关联盟。引用须写明是交叉验证还是竞赛留出。",
-  "en": "Request GDPa1 from the data platform (terms must be accepted), use the recommended stratified cross-validation split, and report Spearman per property for all five. The private held-out set was consumed by the competition and cannot be submitted to again; a real blind test needs new antibodies measured under the same assays, or joining the related consortium. State whether a number is cross-validation or the competition held-out set."
- },
- "pairs_with": [
-  "bench-34-abbibench",
-  "bench-35-flab",
-  "bench-36-aintibody",
-  "bench-27-polaris"
- ],
- "caveats": [
-  {
-   "zh": "留出盲测的关键负面结论：交叉验证相关性系统性高于留出集相关性。",
-   "en": "The key negative result of the blind test: cross-validation correlations are systematically higher than held-out correlations."
-  },
-  {
-   "zh": "仅 246 个训练与 80 个测试抗体，且均为临床阶段，对早期或设计抗体的外推未经检验。",
-   "en": "Only 246 training and 80 test antibodies, all clinical-stage, so extrapolation to early-stage or designed antibodies is untested."
-  },
-  {
-   "zh": "一次性竞赛：留出集结束后即暴露，后续只能比较交叉验证分数。",
-   "en": "A one-off competition: the held-out set is exposed once it closes, so later work can only compare cross-validation scores."
-  },
-  {
-   "zh": "获胜方法按性质不同，没有通吃的架构。",
-   "en": "Winning methods differ by property; no single architecture wins across the board."
-  },
-  {
-   "zh": "非前瞻合成测试；留出抗体是既有临床抗体。",
-   "en": "Not a prospective synthesis test; the held-out antibodies are existing clinical antibodies."
-  }
- ],
- "sources": [
-  {
-   "url": "https://huggingface.co/blog/ginkgo-datapoints/2025-abdev-competition",
-   "title": {
-    "zh": "竞赛与数据集公告",
-    "en": "Competition and dataset announcement"
-   },
-   "kind": "official-site",
-   "date": {
+  "first_release": {
     "date": "2025-09-08",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "公告发布日",
-     "en": "Announcement date"
+      "zh": "公开数据集与竞赛的官方公告（2025-09-08）；HF 数据集对象创建日 2025-06-13 为受限对象，不作首发",
+      "en": "Official announcement of the public dataset and the competition (2025-09-08); the 2025-06-13 dataset-object creation date is a gated object and is not used as a first release"
     },
     "event_kind": "official-announcement",
     "timestamp_utc": null,
-    "source_url": null,
-    "verification": "verified",
-    "note": null
-   }
+    "source_url": "https://huggingface.co/blog/ginkgo-datapoints/2025-abdev-competition",
+    "verification": "partial",
+    "note": {
+      "zh": "日级仍只依赖公告页，留未核实标记。",
+      "en": "Day precision still rests on the announcement page and stays flagged."
+    }
   },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-   "title": {
-    "zh": "竞赛结果论文（mAbs 18(1)）",
-    "en": "Competition results paper (mAbs 18(1))"
-   },
-   "kind": "journal",
-   "date": {
-    "date": "2026-02-22",
-    "precision": "day",
-    "year_hint": null,
-    "basis": {
-     "zh": "期刊在线",
-     "en": "Journal online"
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-06-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "数据集对象创建日（受限访问），仅作注，不得显示为发布",
+        "en": "Dataset object creation date (gated); a note only, never displayed as a release"
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/api/datasets/ginkgo-datapoints/GDPa1",
+      "verification": "partial",
+      "note": null
     },
-    "event_kind": "journal-online",
-    "timestamp_utc": null,
-    "source_url": null,
-    "verification": "verified",
-    "note": null
-   }
+    "paper_v1": null,
+    "journal_online": {
+      "date": "2026-02-22",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "结果论文期刊在线（mAbs 18(1)）",
+        "en": "Results paper online in a journal (mAbs 18(1))"
+      },
+      "event_kind": "journal-online",
+      "timestamp_utc": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2025-09-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "竞赛与公开数据集公告",
+        "en": "Competition and public dataset announcement"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/blog/ginkgo-datapoints/2025-abdev-competition",
+      "verification": "partial",
+      "note": null
+    }
   },
-  {
-   "url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
-   "title": {
-    "zh": "GDPa1 数据集卡片（受限）",
-    "en": "GDPa1 dataset card (gated)"
-   },
-   "kind": "official-site",
-   "date": {
+  "latest_update": {
     "date": "2026-11-03",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "最近修改（卡片 changelog v1.4，未独立复核）",
-     "en": "Last modified (card changelog v1.4, not independently verified)"
+      "zh": "数据集卡片 changelog 与 HF 最近修改时间",
+      "en": "Dataset card changelog and the platform's last-modified time"
     },
     "event_kind": "data-release",
     "timestamp_utc": null,
-    "source_url": null,
-    "verification": "verified",
-    "note": null
-   }
+    "source_url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
+    "verification": "partial",
+    "note": {
+      "zh": "数据集受限，changelog 不可读，v1.4 标注沿用既有记录。",
+      "en": "The dataset is gated and the changelog unreadable, so the v1.4 label is carried from an existing record."
+    },
+    "description": {
+      "zh": "数据集卡片更新到 v1.4；此前：结果论文 2026-02-22，竞赛 2025-11-18 结束。",
+      "en": "Dataset card updated to v1.4; before that: results paper 2026-02-22, competition closed 2025-11-18."
+    }
   },
-  {
-   "url": "https://huggingface.co/spaces/ginkgo-datapoints/abdev-leaderboard",
-   "title": {
-    "zh": "公开排行榜",
-    "en": "Public leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": null
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "组织方未公告下一轮竞赛日期。",
+    "en": "The organizers have announced no date for a next round."
+  },
+  "status": "low-frequency",
+  "status_note": {
+    "zh": "低频：竞赛已结束（2025-09-08 至 2025-11-18），公开榜单仍在运行，数据集 v1.4。",
+    "en": "Low frequency: the competition closed (2025-09-08 to 2025-11-18); the public leaderboard still runs and the dataset is at v1.4."
+  },
+  "scale": {
+    "summary": {
+      "zh": "公开 246 个临床抗体、10 项 assay；私有留出 80 个抗体；预测 5 个性质；113 支队伍。",
+      "en": "246 public clinical antibodies with 10 assays; 80 private held-out antibodies; 5 properties predicted; 113 teams."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "公开抗体数",
+          "en": "Public antibodies"
+        },
+        "value": "246",
+        "unit": null,
+        "version": "dataset card"
+      },
+      {
+        "label": {
+          "zh": "assay 项数",
+          "en": "Assays"
+        },
+        "value": "10",
+        "unit": null,
+        "version": "dataset card"
+      },
+      {
+        "label": {
+          "zh": "私有留出抗体数",
+          "en": "Private held-out antibodies"
+        },
+        "value": "80",
+        "unit": null,
+        "version": "results paper abstract"
+      },
+      {
+        "label": {
+          "zh": "竞赛预测性质数",
+          "en": "Properties predicted"
+        },
+        "value": "5",
+        "unit": null,
+        "version": "competition 2025"
+      },
+      {
+        "label": {
+          "zh": "参赛队伍数",
+          "en": "Teams"
+        },
+        "value": "113",
+        "unit": null,
+        "version": "results paper abstract"
+      }
+    ]
+  },
+  "wetlab_refresh": "new",
+  "wetlab_note": {
+    "zh": "留出的 80 个抗体为竞赛专门测定，一次性；非常设轮次。",
+    "en": "The 80 held-out antibodies were measured specifically for the competition, once only; not a standing round."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "由序列预测五项可开发性性质，在 80 个私有留出抗体上评分。",
+      "en": "Predict five developability properties from sequence, scored on 80 private held-out antibodies."
+    },
+    "truth": {
+      "zh": "同一实验室统一 assay 的实验测量值（疏水性、多反应性、自聚集、热稳定性、表达量）。",
+      "en": "Experimental measurements from one laboratory under uniform assays: hydrophobicity, polyreactivity, self-association, thermostability and titer."
+    },
+    "metric_primary": {
+      "zh": "各性质的 Spearman 相关系数",
+      "en": "Spearman correlation per property"
+    },
+    "metric_secondary": [
+      {
+        "zh": "分性质奖项名次",
+        "en": "Per-property prize standings"
+      }
+    ],
+    "version_traps": {
+      "zh": "须区分 GDPa1 交叉验证与竞赛私有留出两种口径，论文已显示两者系统性不同。",
+      "en": "Distinguish GDPa1 cross-validation from the competition's private held-out protocol; the paper shows the two differ systematically."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "私有留出集上各性质的 Spearman 相关系数",
+      "en": "Spearman correlation per property on the private held-out set"
+    },
+    "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
+    "snapshot_date": {
+      "date": "2026-02-22",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/spaces/ginkgo-datapoints/abdev-leaderboard",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://huggingface.co/spaces/ginkgo-datapoints/abdev-leaderboard",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "Anonymous",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.708",
+        "score_unit": null,
+        "metric": {
+          "zh": "私有留出集上各性质的 Spearman 相关系数",
+          "en": "Spearman correlation per property on the private held-out set"
+        },
+        "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
+        "source_type": "board",
+        "date": {
+          "date": "2026-02-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "结果论文期刊在线日",
+            "en": "Journal-online date of the results paper"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+        "note": {
+          "zh": "非本站模型；疏水性（HIC）第一。",
+          "en": "Not a site model; top-1 on hydrophobicity (HIC)."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 1,
+        "model_label": "microcrisprtm2",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.392",
+        "score_unit": null,
+        "metric": {
+          "zh": "私有留出集上各性质的 Spearman 相关系数",
+          "en": "Spearman correlation per property on the private held-out set"
+        },
+        "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
+        "source_type": "board",
+        "date": {
+          "date": "2026-02-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "结果论文期刊在线日",
+            "en": "Journal-online date of the results paper"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+        "note": {
+          "zh": "非本站模型；热稳定性（Tm2）第一。",
+          "en": "Not a site model; top-1 on thermostability (Tm2)."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 1,
+        "model_label": "PR_CHO_NOV",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.356",
+        "score_unit": null,
+        "metric": {
+          "zh": "私有留出集上各性质的 Spearman 相关系数",
+          "en": "Spearman correlation per property on the private held-out set"
+        },
+        "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
+        "source_type": "board",
+        "date": {
+          "date": "2026-02-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "结果论文期刊在线日",
+            "en": "Journal-online date of the results paper"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+        "note": {
+          "zh": "非本站模型；多反应性第一（摘要 0.356，正文 0.337，两处与自聚集互换）。",
+          "en": "Not a site model; top-1 on polyreactivity (abstract 0.356, Results 0.337; swapped with self-association between the two)."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 1,
+        "model_label": "AbDevelop",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.337",
+        "score_unit": null,
+        "metric": {
+          "zh": "私有留出集上各性质的 Spearman 相关系数",
+          "en": "Spearman correlation per property on the private held-out set"
+        },
+        "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
+        "source_type": "board",
+        "date": {
+          "date": "2026-02-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "结果论文期刊在线日",
+            "en": "Journal-online date of the results paper"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+        "note": {
+          "zh": "非本站模型；自聚集第一（摘要 0.337，正文 0.356）。",
+          "en": "Not a site model; top-1 on self-association (abstract 0.337, Results 0.356)."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 1,
+        "model_label": "meta2",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.310",
+        "score_unit": null,
+        "metric": {
+          "zh": "私有留出集上各性质的 Spearman 相关系数",
+          "en": "Spearman correlation per property on the private held-out set"
+        },
+        "eval_set": "AbDev competition 2025, 80 private held-out antibodies, 5 properties",
+        "source_type": "board",
+        "date": {
+          "date": "2026-02-22",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "结果论文期刊在线日",
+            "en": "Journal-online date of the results paper"
+          },
+          "event_kind": "results-published",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+        "note": {
+          "zh": "非本站模型；表达量第一。",
+          "en": "Not a site model; top-1 on titer."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": null,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "竞赛 2025-11-18 结束，名次取自结果论文；榜单 Space 2026-11-16 报错未加载；获奖者中无本站模型。",
+      "en": "The competition closed 2025-11-18 and standings come from the results paper; the leaderboard Space errored on 2026-11-16 and was not loaded; no site model appears among the winners."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-crossabsense",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2604.09369v1",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "论文称在五项测定中三项较既有基线提升 12–20%；逐项数值此处不转引",
+        "en": "The paper reports 12-20% gains over baselines on three of five assays; per-assay values are not quoted here"
+      },
+      "resolution": null
+    }
+  ],
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 1,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
+  },
+  "how_to_use": {
+    "zh": "从数据平台申请 GDPa1（需同意条款），按推荐的分层交叉验证切分，分五个性质分别报 Spearman。私有留出集已用于竞赛，不能再提交；要做真正盲测须自行在相同 assay 上测新抗体或加入相关联盟。引用须写明是交叉验证还是竞赛留出。",
+    "en": "Request GDPa1 from the data platform (terms must be accepted), use the recommended stratified cross-validation split, and report Spearman per property for all five. The private held-out set was consumed by the competition and cannot be submitted to again; a real blind test needs new antibodies measured under the same assays, or joining the related consortium. State whether a number is cross-validation or the competition held-out set."
+  },
+  "pairs_with": [
+    "bench-34-abbibench",
+    "bench-35-flab",
+    "bench-36-aintibody",
+    "bench-27-polaris"
+  ],
+  "caveats": [
+    {
+      "zh": "留出盲测的关键负面结论：交叉验证相关性系统性高于留出集相关性。",
+      "en": "The key negative result of the blind test: cross-validation correlations are systematically higher than held-out correlations."
+    },
+    {
+      "zh": "仅 246 个训练与 80 个测试抗体，且均为临床阶段，对早期或设计抗体的外推未经检验。",
+      "en": "Only 246 training and 80 test antibodies, all clinical-stage, so extrapolation to early-stage or designed antibodies is untested."
+    },
+    {
+      "zh": "一次性竞赛：留出集结束后即暴露，后续只能比较交叉验证分数。",
+      "en": "A one-off competition: the held-out set is exposed once it closes, so later work can only compare cross-validation scores."
+    },
+    {
+      "zh": "获胜方法按性质不同，没有通吃的架构。",
+      "en": "Winning methods differ by property; no single architecture wins across the board."
+    },
+    {
+      "zh": "非前瞻合成测试；留出抗体是既有临床抗体。",
+      "en": "Not a prospective synthesis test; the held-out antibodies are existing clinical antibodies."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://huggingface.co/blog/ginkgo-datapoints/2025-abdev-competition",
+      "title": {
+        "zh": "竞赛与数据集公告",
+        "en": "Competition and dataset announcement"
+      },
+      "kind": "official-site",
+      "date": {
+        "date": "2025-09-08",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "公告发布日",
+          "en": "Announcement date"
+        },
+        "event_kind": "official-announcement",
+        "timestamp_utc": null,
+        "source_url": null,
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+      "title": {
+        "zh": "竞赛结果论文（mAbs 18(1)）",
+        "en": "Competition results paper (mAbs 18(1))"
+      },
+      "kind": "journal",
+      "date": {
+        "date": "2026-02-22",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "期刊在线",
+          "en": "Journal online"
+        },
+        "event_kind": "journal-online",
+        "timestamp_utc": null,
+        "source_url": null,
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
+      "title": {
+        "zh": "GDPa1 数据集卡片（受限）",
+        "en": "GDPa1 dataset card (gated)"
+      },
+      "kind": "official-site",
+      "date": {
+        "date": "2026-11-03",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "最近修改（卡片 changelog v1.4，未独立复核）",
+          "en": "Last modified (card changelog v1.4, not independently verified)"
+        },
+        "event_kind": "data-release",
+        "timestamp_utc": null,
+        "source_url": null,
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://huggingface.co/spaces/ginkgo-datapoints/abdev-leaderboard",
+      "title": {
+        "zh": "公开排行榜",
+        "en": "Public leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": "2025-06-13 (dataset on HF); competition announced 2025-09-08",
+      "now": "2025-09-08",
+      "reason": {
+        "zh": "2025-06-13 只是受限数据集对象的创建日，不能支撑公开发布的日级精度；可证的公开事件是竞赛与数据公告。",
+        "en": "2025-06-13 is only the creation date of a gated dataset object and cannot support day precision for a public release; the sourced public event is the competition and data announcement."
+      },
+      "source_url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release_basis",
+      "was": "HF blog/competition launch with public GDPa1 data (HF repo object created 2025-06-13, likely private/gated earlier)",
+      "now": "official announcement of the public GDPa1 dataset and AbDev competition, 2025-09-08. HF dataset object created 2025-06-13 (creation date, gated, not displayed as release).",
+      "reason": {
+        "zh": "依据重新对齐，仓库创建日降为注。",
+        "en": "Basis realigned; the repository creation date is demoted to a note."
+      },
+      "source_url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2025-09-08",
+      "now": "2025-06-13 (dataset on HF); competition announced 2025-09-08",
+      "reason": {
+        "zh": "这是上一轮的改动（把首发改到数据集对象创建日），本轮已推翻：创建日不得作首发。",
+        "en": "This was the previous round's change, moving the first release to the dataset object creation date; this round reverses it, as a creation date may not be a first release."
+      },
+      "source_url": "https://huggingface.co/api/datasets/ginkgo-datapoints/GDPa1",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "scale",
+      "was": "246 public antibodies, 10 assays; 80 private holdout; 113 teams (presented as fully verified)",
+      "now": "same figures, but 246/10 are verified on the dataset card while 80 and 113 come from the results paper abstract",
+      "reason": {
+        "zh": "湿实验核对结果为 partial，须标明各数字的出处。",
+        "en": "The wet-lab check returned partial, so each figure's source must be stated."
+      },
+      "source_url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "ranking.entries",
+      "was": "polyreactivity 0.337 and self-association 0.356",
+      "now": "polyreactivity 0.356 and self-association 0.337 per the abstract; the Results section swaps the two",
+      "reason": {
+        "zh": "论文摘要与正文互换了这两项，按摘要记录并注明不一致。",
+        "en": "The paper's abstract and Results section swap these two properties; the abstract is recorded and the discrepancy noted."
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "latest_update",
+    "release_milestones.first_public_evidence",
+    "scale.items[2]",
+    "scale.items[4]",
+    "ranking.entries[2]",
+    "ranking.entries[3]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/gdpa1/"
   }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": "2025-06-13 (dataset on HF); competition announced 2025-09-08",
-   "now": "2025-09-08",
-   "reason": {
-    "zh": "2025-06-13 只是受限数据集对象的创建日，不能支撑公开发布的日级精度；可证的公开事件是竞赛与数据公告。",
-    "en": "2025-06-13 is only the creation date of a gated dataset object and cannot support day precision for a public release; the sourced public event is the competition and data announcement."
-   },
-   "source_url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release_basis",
-   "was": "HF blog/competition launch with public GDPa1 data (HF repo object created 2025-06-13, likely private/gated earlier)",
-   "now": "official announcement of the public GDPa1 dataset and AbDev competition, 2025-09-08. HF dataset object created 2025-06-13 (creation date, gated, not displayed as release).",
-   "reason": {
-    "zh": "依据重新对齐，仓库创建日降为注。",
-    "en": "Basis realigned; the repository creation date is demoted to a note."
-   },
-   "source_url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2025-09-08",
-   "now": "2025-06-13 (dataset on HF); competition announced 2025-09-08",
-   "reason": {
-    "zh": "这是上一轮的改动（把首发改到数据集对象创建日），本轮已推翻：创建日不得作首发。",
-    "en": "This was the previous round's change, moving the first release to the dataset object creation date; this round reverses it, as a creation date may not be a first release."
-   },
-   "source_url": "https://huggingface.co/api/datasets/ginkgo-datapoints/GDPa1",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "scale",
-   "was": "246 public antibodies, 10 assays; 80 private holdout; 113 teams (presented as fully verified)",
-   "now": "same figures, but 246/10 are verified on the dataset card while 80 and 113 come from the results paper abstract",
-   "reason": {
-    "zh": "湿实验核对结果为 partial，须标明各数字的出处。",
-    "en": "The wet-lab check returned partial, so each figure's source must be stated."
-   },
-   "source_url": "https://huggingface.co/datasets/ginkgo-datapoints/GDPa1",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "ranking.entries",
-   "was": "polyreactivity 0.337 and self-association 0.356",
-   "now": "polyreactivity 0.356 and self-association 0.337 per the abstract; the Results section swaps the two",
-   "reason": {
-    "zh": "论文摘要与正文互换了这两项，按摘要记录并注明不一致。",
-    "en": "The paper's abstract and Results section swap these two properties; the abstract is recorded and the discrepancy noted."
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928636/",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "latest_update",
-  "release_milestones.first_public_evidence",
-  "scale.items[2]",
-  "scale.items[4]",
-  "ranking.entries[2]",
-  "ranking.entries[3]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-43-gdpa1/",
-  "en": "/bio/benchmark/benchmarks/gdpa1/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

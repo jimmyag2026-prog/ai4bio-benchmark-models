@@ -1,1047 +1,1041 @@
 {
- "id": "bench-02-proteingym",
- "kind": "benchmark",
- "nn": "02",
- "short_slug": "proteingym",
- "names": {
-  "display": {
-   "zh": "ProteinGym",
-   "en": "ProteinGym"
+  "id": "bench-02-proteingym",
+  "kind": "benchmark",
+  "nn": "02",
+  "short_slug": "proteingym",
+  "names": {
+    "display": {
+      "zh": "ProteinGym",
+      "en": "ProteinGym"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "名称本身不是缩写，没有需要展开的全称。",
+      "en": "The name is not an abbreviation, so there is no expanded form."
+    },
+    "aliases": [
+      "ProteinGym",
+      "ProteinGym v1",
+      "ProteinGym v1.3",
+      "PG_v1.3"
+    ],
+    "ambiguous_aliases": [
+      "ProteinGym v0"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "名称本身不是缩写，没有需要展开的全称。",
-   "en": "The name is not an abbreviation, so there is no expanded form."
-  },
-  "aliases": [
-   "ProteinGym",
-   "ProteinGym v1",
-   "ProteinGym v1.3",
-   "PG_v1.3"
-  ],
-  "ambiguous_aliases": [
-   "ProteinGym v0"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "ProteinGym v0 (inside the Tranception preprint)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2022-05-27",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "Tranception 预印本 arXiv v1",
-      "en": "Tranception preprint, arXiv v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2205.13760",
-     "verification": "verified",
-     "note": null
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "ProteinGym v0 (inside the Tranception preprint)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2022-05-27",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "Tranception 预印本 arXiv v1",
+            "en": "Tranception preprint, arXiv v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2205.13760",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "ProteinGym v1 (standalone benchmark, NeurIPS 2023 Datasets and Benchmarks)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2023-12-08",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "独立基准论文 bioRxiv v1",
+            "en": "Standalone benchmark paper, bioRxiv v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1101/2023.12.07.570727",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "v0 是 Tranception 预印本内的替换集；v1 起为独立基准，增加 indel 与临床子集。衍生的 ViroGym 与 R 客户端不计入。",
+      "en": "v0 is the substitution set inside the Tranception preprint; v1 onward is the standalone benchmark adding indels and a clinical subset. ViroGym and the R client are excluded."
     }
-   },
-   {
-    "name": "ProteinGym v1 (standalone benchmark, NeurIPS 2023 Datasets and Benchmarks)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2023-12-08",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "独立基准论文 bioRxiv v1",
-      "en": "Standalone benchmark paper, bioRxiv v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1101/2023.12.07.570727",
-     "verification": "verified",
-     "note": null
+  },
+  "family_null_reason": null,
+  "domain": "protein",
+  "domains_secondary": [],
+  "inclusion": "original-30",
+  "type": "B",
+  "type_note": {
+    "zh": "静态 DMS 套件，附维护方自跑的榜单",
+    "en": "Static DMS suite with a maintainer-run leaderboard"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": [
+      "L2",
+      "L3"
+    ],
+    "qualifier": {
+      "zh": "回顾性；监督设定的位置切分接近 L3",
+      "en": "Retrospective; supervised positional splits near L3"
     }
-   }
-  ],
-  "boundary": {
-   "zh": "v0 是 Tranception 预印本内的替换集；v1 起为独立基准，增加 indel 与临床子集。衍生的 ViroGym 与 R 客户端不计入。",
-   "en": "v0 is the substitution set inside the Tranception preprint; v1 onward is the standalone benchmark adding indels and a clinical subset. ViroGym and the R client are excluded."
-  }
- },
- "family_null_reason": null,
- "domain": "protein",
- "domains_secondary": [],
- "inclusion": "original-30",
- "type": "B",
- "type_note": {
-  "zh": "静态 DMS 套件，附维护方自跑的榜单",
-  "en": "Static DMS suite with a maintainer-run leaderboard"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": [
-   "L2",
-   "L3"
-  ],
-  "qualifier": {
-   "zh": "回顾性；监督设定的位置切分接近 L3",
-   "en": "Retrospective; supervised positional splits near L3"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Harvard Medical School, Department of Systems Biology",
-   "University of Oxford, OATML group"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "把两百余条公开深度突变扫描整理成统一套件，评测蛋白变异效应与适应度排序",
-  "en": "Unified suite of 200+ public deep mutational scans for protein variant-effect and fitness ranking."
- },
- "first_release": {
-  "date": "2022-05-27",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "家族最早成员：Tranception 预印本 arXiv v1 中的 ProteinGym v0；独立基准论文为 bioRxiv 2023-12-08。",
-   "en": "Earliest family member: ProteinGym v0 in the Tranception preprint (arXiv v1); the standalone benchmark paper is bioRxiv 2023-12-08."
   },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2205.13760",
-  "verification": "partial",
-  "note": {
-   "zh": "家族口径日期；独立基准首发为 2023-12-08",
-   "en": "Family-level date; the standalone benchmark first appeared 2023-12-08"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2022-05-27",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Tranception 预印本中首次出现该基准名",
-    "en": "First appearance of the benchmark name, in the Tranception preprint"
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2205.13760",
-   "verification": "verified",
-   "note": null
+  "publisher": {
+    "orgs": [
+      "Harvard Medical School, Department of Systems Biology",
+      "University of Oxford, OATML group"
+    ],
+    "org_type": "academic-lab"
   },
-  "paper_v1": {
-   "date": "2023-12-08",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "独立基准 bioRxiv v1",
-    "en": "Standalone benchmark, bioRxiv v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2023.12.07.570727",
-   "verification": "verified",
-   "note": null
+  "one_liner": {
+    "zh": "把两百余条公开深度突变扫描整理成统一套件，评测蛋白变异效应与适应度排序",
+    "en": "Unified suite of 200+ public deep mutational scans for protein variant-effect and fitness ranking."
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-04-28",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "仓库发布页标记的 PG_v1.3 数据版本（年份取自站内既有注记，页面只显示月日）",
-    "en": "PG_v1.3 data release on the repository releases page; the year comes from an existing site note, as the page shows only day and month"
-   },
-   "event_kind": "data-release",
-   "timestamp_utc": null,
-   "source_url": "https://pypi.org/project/proteingym/",
-   "verification": "partial",
-   "note": null
-  },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-03-25",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方仓库提交记录",
-   "en": "Official repository commit history"
-  },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://proteingym.org/",
-  "verification": "partial",
-  "note": null,
-  "description": {
-   "zh": "仓库提交补回缺失的基准文件；此前一次提交新增临床监督评测脚本，两者均未打新版本标签。",
-   "en": "A repository commit restored missing benchmark files; an earlier commit added a supervised clinical evaluation script. Neither carries a new release tag."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "维护方未公告 v1.4 或新一代基准。",
-  "en": "The maintainers have not announced v1.4 or a next generation."
- },
- "status": "low-frequency",
- "status_note": {
-  "zh": "活跃但低频，最近数据版本为 v1.3（2025 年）",
-  "en": "Active but low-frequency; latest data version v1.3 (2025)"
- },
- "scale": {
-  "summary": {
-   "zh": "v1.3：替换 217 条 assay、indel 74 条，临床子集 2,525 个蛋白。",
-   "en": "v1.3: 217 substitution assays, 74 indel assays, clinical subset of 2,525 proteins."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "替换型 DMS assay",
-     "en": "Substitution DMS assays"
+  "first_release": {
+    "date": "2022-05-27",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "家族最早成员：Tranception 预印本 arXiv v1 中的 ProteinGym v0；独立基准论文为 bioRxiv 2023-12-08。",
+      "en": "Earliest family member: ProteinGym v0 in the Tranception preprint (arXiv v1); the standalone benchmark paper is bioRxiv 2023-12-08."
     },
-    "value": "217",
-    "unit": null,
-    "version": "v1.3"
-   },
-   {
-    "label": {
-     "zh": "替换型突变数",
-     "en": "Substitution variants"
-    },
-    "value": "约 270 万",
-    "unit": null,
-    "version": "v1.3"
-   },
-   {
-    "label": {
-     "zh": "indel assay",
-     "en": "Indel assays"
-    },
-    "value": "74",
-    "unit": null,
-    "version": "v1.3"
-   },
-   {
-    "label": {
-     "zh": "indel 突变体数",
-     "en": "Indel variants"
-    },
-    "value": "约 30 万",
-    "unit": null,
-    "version": "v1.3"
-   },
-   {
-    "label": {
-     "zh": "临床子集蛋白数（数据卡另写 2,575）",
-     "en": "Proteins in the clinical subset; the data card also states 2,575"
-    },
-    "value": "2525",
-    "unit": null,
-    "version": "v1.3"
-   },
-   {
-    "label": {
-     "zh": "官方汇总表模型行数（含同一模型不同尺寸）",
-     "en": "Model rows on the official summary table, including sizes of one model"
-    },
-    "value": "97",
-    "unit": null,
-    "version": "2026-11-16"
-   }
-  ]
- },
- "wetlab_refresh": "accumulating",
- "wetlab_note": {
-  "zh": "不做新实验；已发表 DMS 不定期并入，近期版本主要新增基线。",
-  "en": "No new experiments; published DMS assays are added irregularly and recent releases mainly added baselines."
- },
- "needs_own_wetlab": "yes-for-real-generalization",
- "what_it_measures": {
-  "task": {
-   "zh": "在公开深度突变扫描上做零样本与监督的蛋白适应度、变异效应排序，另设临床子集。",
-   "en": "Zero-shot and supervised ranking of protein fitness and variant effects over public deep mutational scans, plus a clinical subset."
-  },
-  "truth": {
-   "zh": "已发表的 DMS 实验读数（生长、表达、结合、催化、热稳定等），临床子集用专家标注。",
-   "en": "Published DMS readouts (growth, expression, binding, catalysis, stability) and expert clinical labels for the clinical subset."
-  },
-  "metric_primary": {
-   "zh": "零样本平均 Spearman",
-   "en": "Average zero-shot Spearman"
-  },
-  "metric_secondary": [
-   {
-    "zh": "NDCG、AUC、MCC、Top-K recall",
-    "en": "NDCG, AUC, MCC, Top-K recall"
-   },
-   {
-    "zh": "监督 Spearman 与 MSE",
-    "en": "Supervised Spearman and MSE"
-   },
-   {
-    "zh": "临床子集 AUC",
-    "en": "AUC on the clinical subset"
-   }
-  ],
-  "version_traps": {
-   "zh": "须写明数据版本与赛道（零样本/监督/临床）；不同版本 assay 数与基线不同，分数不可跨版本比。",
-   "en": "State the data version and track (zero-shot, supervised, clinical): assay counts and baselines differ by version, so scores do not compare across versions."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "平均 Spearman（零样本，替换型 DMS）",
-   "en": "Average Spearman (zero-shot, DMS substitutions)"
-  },
-  "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
-  "snapshot_date": {
-   "date": "2025-06-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://proteingym.org/",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://proteingym.org/",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "AIDO Protein-RAG (16B)",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.518 (SE 0.0)",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均 Spearman（零样本，替换型 DMS）",
-     "en": "Average Spearman (zero-shot, DMS substitutions)"
-    },
-    "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
-    "source_type": "board",
-    "date": {
-     "date": "2025-06-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://proteingym.org/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://proteingym.org/",
+    "event_kind": "paper-v1",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2205.13760",
+    "verification": "partial",
     "note": {
-     "zh": "非本站模型；并列第一；汇总表最近变更 2025-06-13，读取于 2026-11-16",
-     "en": "Not a site model; tied first; summary table last changed 2025-06-13, read 2026-11-16"
+      "zh": "家族口径日期；独立基准首发为 2023-12-08",
+      "en": "Family-level date; the standalone benchmark first appeared 2023-12-08"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2022-05-27",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Tranception 预印本中首次出现该基准名",
+        "en": "First appearance of the benchmark name, in the Tranception preprint"
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2205.13760",
+      "verification": "verified",
+      "note": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "VenusREM",
-    "model_id": "model-venusrem",
-    "site_model": true,
-    "score": "0.518 (SE 0.005)",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均 Spearman（零样本，替换型 DMS）",
-     "en": "Average Spearman (zero-shot, DMS substitutions)"
+    "paper_v1": {
+      "date": "2023-12-08",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "独立基准 bioRxiv v1",
+        "en": "Standalone benchmark, bioRxiv v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2023.12.07.570727",
+      "verification": "verified",
+      "note": null
     },
-    "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
-    "source_type": "board",
-    "date": {
-     "date": "2025-06-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://proteingym.org/",
-     "verification": "verified",
-     "note": null
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-04-28",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "仓库发布页标记的 PG_v1.3 数据版本（年份取自站内既有注记，页面只显示月日）",
+        "en": "PG_v1.3 data release on the repository releases page; the year comes from an existing site note, as the page shows only day and month"
+      },
+      "event_kind": "data-release",
+      "timestamp_utc": null,
+      "source_url": "https://pypi.org/project/proteingym/",
+      "verification": "partial",
+      "note": null
     },
-    "url": "https://proteingym.org/",
-    "note": {
-     "zh": "与第 1 名分数并列，差距在自举标准误内",
-     "en": "Ties first on score; the gap is within bootstrap standard error"
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-03-25",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "官方仓库提交记录",
+      "en": "Official repository commit history"
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "ProSST (K=2048)",
-    "model_id": "model-prosst",
-    "site_model": true,
-    "score": "0.507 (SE 0.006)",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均 Spearman（零样本，替换型 DMS）",
-     "en": "Average Spearman (zero-shot, DMS substitutions)"
-    },
-    "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
-    "source_type": "board",
-    "date": {
-     "date": "2025-06-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://proteingym.org/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://proteingym.org/",
-    "note": {
-     "zh": "该模型的其他 K 值版本分列第 4、7、10、13、28",
-     "en": "Other K variants of this model rank 4th, 7th, 10th, 13th and 28th"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 14,
-    "model_label": "ESM3 open (1.4B)",
-    "model_id": "model-esm3",
-    "site_model": true,
-    "score": "0.466 (SE 0.006)",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均 Spearman（零样本，替换型 DMS）",
-     "en": "Average Spearman (zero-shot, DMS substitutions)"
-    },
-    "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
-    "source_type": "board",
-    "date": {
-     "date": "2025-06-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://proteingym.org/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://proteingym.org/",
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://proteingym.org/",
+    "verification": "partial",
     "note": null,
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 17,
-    "model_label": "SaProt (650M)",
-    "model_id": "model-saprot",
-    "site_model": true,
-    "score": "0.457 (SE 0.007)",
-    "score_unit": null,
+    "description": {
+      "zh": "仓库提交补回缺失的基准文件；此前一次提交新增临床监督评测脚本，两者均未打新版本标签。",
+      "en": "A repository commit restored missing benchmark files; an earlier commit added a supervised clinical evaluation script. Neither carries a new release tag."
+    }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "维护方未公告 v1.4 或新一代基准。",
+    "en": "The maintainers have not announced v1.4 or a next generation."
+  },
+  "status": "low-frequency",
+  "status_note": {
+    "zh": "活跃但低频，最近数据版本为 v1.3（2025 年）",
+    "en": "Active but low-frequency; latest data version v1.3 (2025)"
+  },
+  "scale": {
+    "summary": {
+      "zh": "v1.3：替换 217 条 assay、indel 74 条，临床子集 2,525 个蛋白。",
+      "en": "v1.3: 217 substitution assays, 74 indel assays, clinical subset of 2,525 proteins."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "替换型 DMS assay",
+          "en": "Substitution DMS assays"
+        },
+        "value": "217",
+        "unit": null,
+        "version": "v1.3"
+      },
+      {
+        "label": {
+          "zh": "替换型突变数",
+          "en": "Substitution variants"
+        },
+        "value": "约 270 万",
+        "unit": null,
+        "version": "v1.3"
+      },
+      {
+        "label": {
+          "zh": "indel assay",
+          "en": "Indel assays"
+        },
+        "value": "74",
+        "unit": null,
+        "version": "v1.3"
+      },
+      {
+        "label": {
+          "zh": "indel 突变体数",
+          "en": "Indel variants"
+        },
+        "value": "约 30 万",
+        "unit": null,
+        "version": "v1.3"
+      },
+      {
+        "label": {
+          "zh": "临床子集蛋白数（数据卡另写 2,575）",
+          "en": "Proteins in the clinical subset; the data card also states 2,575"
+        },
+        "value": "2525",
+        "unit": null,
+        "version": "v1.3"
+      },
+      {
+        "label": {
+          "zh": "官方汇总表模型行数（含同一模型不同尺寸）",
+          "en": "Model rows on the official summary table, including sizes of one model"
+        },
+        "value": "97",
+        "unit": null,
+        "version": "2026-11-16"
+      }
+    ]
+  },
+  "wetlab_refresh": "accumulating",
+  "wetlab_note": {
+    "zh": "不做新实验；已发表 DMS 不定期并入，近期版本主要新增基线。",
+    "en": "No new experiments; published DMS assays are added irregularly and recent releases mainly added baselines."
+  },
+  "needs_own_wetlab": "yes-for-real-generalization",
+  "what_it_measures": {
+    "task": {
+      "zh": "在公开深度突变扫描上做零样本与监督的蛋白适应度、变异效应排序，另设临床子集。",
+      "en": "Zero-shot and supervised ranking of protein fitness and variant effects over public deep mutational scans, plus a clinical subset."
+    },
+    "truth": {
+      "zh": "已发表的 DMS 实验读数（生长、表达、结合、催化、热稳定等），临床子集用专家标注。",
+      "en": "Published DMS readouts (growth, expression, binding, catalysis, stability) and expert clinical labels for the clinical subset."
+    },
+    "metric_primary": {
+      "zh": "零样本平均 Spearman",
+      "en": "Average zero-shot Spearman"
+    },
+    "metric_secondary": [
+      {
+        "zh": "NDCG、AUC、MCC、Top-K recall",
+        "en": "NDCG, AUC, MCC, Top-K recall"
+      },
+      {
+        "zh": "监督 Spearman 与 MSE",
+        "en": "Supervised Spearman and MSE"
+      },
+      {
+        "zh": "临床子集 AUC",
+        "en": "AUC on the clinical subset"
+      }
+    ],
+    "version_traps": {
+      "zh": "须写明数据版本与赛道（零样本/监督/临床）；不同版本 assay 数与基线不同，分数不可跨版本比。",
+      "en": "State the data version and track (zero-shot, supervised, clinical): assay counts and baselines differ by version, so scores do not compare across versions."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
     "metric": {
-     "zh": "平均 Spearman（零样本，替换型 DMS）",
-     "en": "Average Spearman (zero-shot, DMS substitutions)"
+      "zh": "平均 Spearman（零样本，替换型 DMS）",
+      "en": "Average Spearman (zero-shot, DMS substitutions)"
     },
     "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
-    "source_type": "board",
-    "date": {
-     "date": "2025-06-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://proteingym.org/",
-     "verification": "verified",
-     "note": null
+    "snapshot_date": {
+      "date": "2025-06-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://proteingym.org/",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://proteingym.org/",
-    "note": {
-     "zh": "同一模型的 35M 版本列第 48",
-     "en": "The 35M version of the same model ranks 48th"
+    "board_url": "https://proteingym.org/",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "AIDO Protein-RAG (16B)",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.518 (SE 0.0)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均 Spearman（零样本，替换型 DMS）",
+          "en": "Average Spearman (zero-shot, DMS substitutions)"
+        },
+        "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
+        "source_type": "board",
+        "date": {
+          "date": "2025-06-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://proteingym.org/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://proteingym.org/",
+        "note": {
+          "zh": "非本站模型；并列第一；汇总表最近变更 2025-06-13，读取于 2026-11-16",
+          "en": "Not a site model; tied first; summary table last changed 2025-06-13, read 2026-11-16"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "VenusREM",
+        "model_id": "model-venusrem",
+        "site_model": true,
+        "score": "0.518 (SE 0.005)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均 Spearman（零样本，替换型 DMS）",
+          "en": "Average Spearman (zero-shot, DMS substitutions)"
+        },
+        "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
+        "source_type": "board",
+        "date": {
+          "date": "2025-06-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://proteingym.org/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://proteingym.org/",
+        "note": {
+          "zh": "与第 1 名分数并列，差距在自举标准误内",
+          "en": "Ties first on score; the gap is within bootstrap standard error"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "ProSST (K=2048)",
+        "model_id": "model-prosst",
+        "site_model": true,
+        "score": "0.507 (SE 0.006)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均 Spearman（零样本，替换型 DMS）",
+          "en": "Average Spearman (zero-shot, DMS substitutions)"
+        },
+        "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
+        "source_type": "board",
+        "date": {
+          "date": "2025-06-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://proteingym.org/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://proteingym.org/",
+        "note": {
+          "zh": "该模型的其他 K 值版本分列第 4、7、10、13、28",
+          "en": "Other K variants of this model rank 4th, 7th, 10th, 13th and 28th"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 14,
+        "model_label": "ESM3 open (1.4B)",
+        "model_id": "model-esm3",
+        "site_model": true,
+        "score": "0.466 (SE 0.006)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均 Spearman（零样本，替换型 DMS）",
+          "en": "Average Spearman (zero-shot, DMS substitutions)"
+        },
+        "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
+        "source_type": "board",
+        "date": {
+          "date": "2025-06-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://proteingym.org/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://proteingym.org/",
+        "note": null,
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 17,
+        "model_label": "SaProt (650M)",
+        "model_id": "model-saprot",
+        "site_model": true,
+        "score": "0.457 (SE 0.007)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均 Spearman（零样本，替换型 DMS）",
+          "en": "Average Spearman (zero-shot, DMS substitutions)"
+        },
+        "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
+        "source_type": "board",
+        "date": {
+          "date": "2025-06-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://proteingym.org/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://proteingym.org/",
+        "note": {
+          "zh": "同一模型的 35M 版本列第 48",
+          "en": "The 35M version of the same model ranks 48th"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 49,
+        "model_label": "ESM-C (300M)",
+        "model_id": "model-esm-c",
+        "site_model": true,
+        "score": "0.406 (SE 0.013)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均 Spearman（零样本，替换型 DMS）",
+          "en": "Average Spearman (zero-shot, DMS substitutions)"
+        },
+        "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
+        "source_type": "board",
+        "date": {
+          "date": "2025-06-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://proteingym.org/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://proteingym.org/",
+        "note": {
+          "zh": "同一模型的 600M 版本列第 51",
+          "en": "The 600M version of the same model ranks 51st"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 54,
+        "model_label": "xTrimoPGLM-3B-MLM",
+        "model_id": "model-xtrimopglm",
+        "site_model": true,
+        "score": "0.399 (SE 0.012)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均 Spearman（零样本，替换型 DMS）",
+          "en": "Average Spearman (zero-shot, DMS substitutions)"
+        },
+        "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
+        "source_type": "board",
+        "date": {
+          "date": "2025-06-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://proteingym.org/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://proteingym.org/",
+        "note": {
+          "zh": "该模型表现最好的版本；100B-int4 列第 74",
+          "en": "Best-performing variant of this model; its 100B-int4 version ranks 74th"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 59,
+        "model_label": "Progen3 3B",
+        "model_id": "model-progen3",
+        "site_model": true,
+        "score": "0.392 (SE 0.008)",
+        "score_unit": null,
+        "metric": {
+          "zh": "平均 Spearman（零样本，替换型 DMS）",
+          "en": "Average Spearman (zero-shot, DMS substitutions)"
+        },
+        "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
+        "source_type": "board",
+        "date": {
+          "date": "2025-06-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://proteingym.org/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://proteingym.org/",
+        "note": {
+          "zh": "同一模型的 1B 版本列第 61",
+          "en": "The 1B version of the same model ranks 61st"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": 1,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "汇总表共 97 行；差距小于约 0.01 落在自举标准误内。部分模型只有作者自报或二手数值，不在官方表上。",
+      "en": "The summary table has 97 rows and gaps below about 0.01 fall within bootstrap standard error. Some models appear only in author or second-hand claims, not on the official table."
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 49,
-    "model_label": "ESM-C (300M)",
-    "model_id": "model-esm-c",
-    "site_model": true,
-    "score": "0.406 (SE 0.013)",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均 Spearman（零样本，替换型 DMS）",
-     "en": "Average Spearman (zero-shot, DMS substitutions)"
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-esm-c",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://proteingym.org/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方汇总表条目",
+        "en": "Entry on the official summary table"
+      },
+      "resolution": null
     },
-    "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
-    "source_type": "board",
-    "date": {
-     "date": "2025-06-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://proteingym.org/",
-     "verification": "verified",
-     "note": null
+    {
+      "model_id": "model-esm3",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://proteingym.org/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方汇总表条目",
+        "en": "Entry on the official summary table"
+      },
+      "resolution": null
     },
-    "url": "https://proteingym.org/",
-    "note": {
-     "zh": "同一模型的 600M 版本列第 51",
-     "en": "The 600M version of the same model ranks 51st"
+    {
+      "model_id": "model-progen3",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://proteingym.org/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方汇总表条目",
+        "en": "Entry on the official summary table"
+      },
+      "resolution": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 54,
-    "model_label": "xTrimoPGLM-3B-MLM",
-    "model_id": "model-xtrimopglm",
-    "site_model": true,
-    "score": "0.399 (SE 0.012)",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均 Spearman（零样本，替换型 DMS）",
-     "en": "Average Spearman (zero-shot, DMS substitutions)"
+    {
+      "model_id": "model-prosst",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://proteingym.org/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方汇总表条目",
+        "en": "Entry on the official summary table"
+      },
+      "resolution": null
     },
-    "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
-    "source_type": "board",
-    "date": {
-     "date": "2025-06-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://proteingym.org/",
-     "verification": "verified",
-     "note": null
+    {
+      "model_id": "model-saprot",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://proteingym.org/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方汇总表条目",
+        "en": "Entry on the official summary table"
+      },
+      "resolution": null
     },
-    "url": "https://proteingym.org/",
-    "note": {
-     "zh": "该模型表现最好的版本；100B-int4 列第 74",
-     "en": "Best-performing variant of this model; its 100B-int4 version ranks 74th"
+    {
+      "model_id": "model-venusrem",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://proteingym.org/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方汇总表条目",
+        "en": "Entry on the official summary table"
+      },
+      "resolution": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 59,
-    "model_label": "Progen3 3B",
-    "model_id": "model-progen3",
-    "site_model": true,
-    "score": "0.392 (SE 0.008)",
-    "score_unit": null,
-    "metric": {
-     "zh": "平均 Spearman（零样本，替换型 DMS）",
-     "en": "Average Spearman (zero-shot, DMS substitutions)"
+    {
+      "model_id": "model-xtrimopglm",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://proteingym.org/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "官方汇总表条目",
+        "en": "Entry on the official summary table"
+      },
+      "resolution": null
     },
-    "eval_set": "ProteinGym v1.3, 217 substitution DMS assays, zero-shot",
-    "source_type": "board",
-    "date": {
-     "date": "2025-06-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://proteingym.org/",
-     "verification": "verified",
-     "note": null
+    {
+      "model_id": "model-poet-2",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2508.04724v1",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "论文表格称按官方协议评测；官方表上未见该条目",
+        "en": "Paper table claims the official protocol; not found on the official table"
+      },
+      "resolution": null
     },
-    "url": "https://proteingym.org/",
-    "note": {
-     "zh": "同一模型的 1B 版本列第 61",
-     "en": "The 1B version of the same model ranks 61st"
+    {
+      "model_id": "model-profluent-e1",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "仅见官方仓库 README 的曲线，官方汇总表上没有该条目",
+        "en": "Only a curve in the project README; no row on the official summary table"
+      },
+      "resolution": null
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "model_id": "model-frontier-llms",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "low",
+      "verification": "unverified",
+      "note": {
+        "zh": "二手聚合站给出的分数；该条目是模型集合而非单一模型",
+        "en": "Scores from a second-hand aggregator; the entry is a family, not one model"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-gemme",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": null,
+      "resolution": null
+    },
+    {
+      "model_id": "model-escott",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": null,
+      "resolution": null
+    },
+    {
+      "model_id": "model-rsalor",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": null,
+      "resolution": null
+    },
+    {
+      "model_id": "model-aido-protein",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜上条目是 AIDO Protein-RAG (16B) 变体，没有纯 AIDO.Protein-16B 条目",
+        "en": "The board entry is the AIDO Protein-RAG (16B) variant; there is no plain AIDO.Protein-16B entry"
+      },
+      "resolution": {
+        "zh": "榜上条目是 AIDO Protein-RAG (16B) 变体，没有纯 AIDO.Protein-16B 条目",
+        "en": "The board entry is the AIDO Protein-RAG (16B) variant; there is no plain AIDO.Protein-16B entry"
+      }
+    },
+    {
+      "model_id": "model-evoif",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "同表的 VenusREM 与 AIDO Protein-RAG 均为 0.518，与官方榜一致",
+        "en": "The same table gives VenusREM and AIDO Protein-RAG as 0.518, consistent with the official board"
+      },
+      "resolution": {
+        "zh": "不在官方榜单 CSV 中；论文称用 ProteinGym 标准脚本，217 个 assay",
+        "en": "Not in the official board CSV; the paper says it uses the standard ProteinGym scripts on 217 assays"
+      }
+    },
+    {
+      "model_id": "model-proust",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2602.01845",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "论文未说明所用 ProteinGym 版本；插入缺失（02d）口径不符，未登记",
+        "en": "The paper does not state the ProteinGym version; the indel set (02d) differs in size and is not registered"
+      },
+      "resolution": {
+        "zh": "不在官方榜单 CSV 中；论文引用的 ESM2-650M 0.414 与官方 CSV 一致",
+        "en": "Not in the official board CSV; the paper's ESM2-650M value of 0.414 matches the official CSV"
+      }
+    },
+    {
+      "model_id": "model-autoscientists",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/pdf/2605.28655",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "不在官方榜单（官方监督榜 11 个条目，榜首 Kermut）",
+        "en": "Not on the official board (11 entries, Kermut first)"
+      },
+      "resolution": {
+        "zh": "开发方自报：冻结后的 AutoScientists-Kermut 方法按官方监督基准的三种交叉验证切分在 217 个 assay 上评测；评测对象是系统发现的方法，不是智能体系统本身",
+        "en": "Developer-reported: the frozen AutoScientists-Kermut method was evaluated on all 217 assays under the official supervised benchmark's three CV splits; the evaluated object is the method the system discovered, not the agent system itself"
+      }
+    },
+    {
+      "model_id": "model-dayhoff",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v1.full.pdf",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "partial",
+      "note": {
+        "zh": "v2 的 Table 1 数值相同；论文称除 VESPA、VespaG 外优于其他单序列模型",
+        "en": "Table 1 of v2 gives the same values; the paper says it beats every single-sequence model except VESPA and VespaG"
+      },
+      "resolution": {
+        "zh": "论文用 ProteinGym 软件与数据自行评测；官方榜单 CSV（2025-06-13 版）无 Dayhoff 条目，对照 PoET、VespaG、VESPA 的数值与该 CSV 一致",
+        "en": "The paper evaluates with the ProteinGym software and data itself; the official board CSV (2025-06-13 version) has no Dayhoff entry and the PoET, VespaG and VESPA values match it"
+      }
+    },
+    {
+      "model_id": "model-tabpfn",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/pdf/2606.31126",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "表 2 为分 assay 的算术均值，榜单为 ProteinGym 聚合，二者不必相等",
+        "en": "Table 2 gives plain assay means while the board uses ProteinGym aggregation, so they need not match"
+      },
+      "resolution": {
+        "zh": "CSIRO 团队用 ProteinGym 官方折与 217 个 assay 评测 TabPFN3，官方监督榜单无 TabPFN 条目；榜单对照行取自官方 CSV",
+        "en": "A CSIRO team evaluated TabPFN3 on the official ProteinGym folds and 217 assays; the official supervised board has no TabPFN entry and its comparator rows come from the official CSV"
+      }
+    }
   ],
-  "headline": 0,
-  "best_site_model": 1,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "汇总表共 97 行；差距小于约 0.01 落在自举标准误内。部分模型只有作者自报或二手数值，不在官方表上。",
-   "en": "The summary table has 97 rows and gaps below about 0.01 fall within bootstrap standard error. Some models appear only in author or second-hand claims, not on the official table."
+  "non_pairings": [
+    {
+      "model_id": "model-evolvepro",
+      "note": {
+        "zh": "仅把其中 12 条 DMS 数据作为数据来源使用，显式记为非配对以免日后误加。",
+        "en": "Twelve of its DMS sets are used only as a data source; recorded explicitly as a non-pair so it is not re-added later."
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
+    }
+  ],
+  "n_models_reported": {
+    "counted": 19,
+    "by_relation": {
+      "official-participation": 11,
+      "self-reported-official-protocol": 6,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 1,
+      "retrospective-dataset-use": 1,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-esm-c",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://proteingym.org/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方汇总表条目",
-    "en": "Entry on the official summary table"
-   },
-   "resolution": null
+  "how_to_use": {
+    "zh": "下载参考文件，对每条 assay 的突变出分并用官方脚本计分，经仓库 PR 提交；无需自补湿实验。报告须写明数据版本、赛道、是否用 MSA 或结构输入，并同报自举标准误与 NDCG，按 assay 类型与分类群分列。要支持设计命中率结论，需自做前瞻 assay。",
+    "en": "Download the reference files, score every assay's variants, run the official scripts and submit by repository pull request; no own wet lab is needed. Report the data version, track, whether MSA or structure inputs were used, bootstrap standard errors and NDCG, split by assay type and taxon. Claims about design hit rates need a prospective assay of your own."
   },
-  {
-   "model_id": "model-esm3",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://proteingym.org/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方汇总表条目",
-    "en": "Entry on the official summary table"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-progen3",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://proteingym.org/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方汇总表条目",
-    "en": "Entry on the official summary table"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-prosst",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://proteingym.org/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方汇总表条目",
-    "en": "Entry on the official summary table"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-saprot",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://proteingym.org/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方汇总表条目",
-    "en": "Entry on the official summary table"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-venusrem",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://proteingym.org/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方汇总表条目",
-    "en": "Entry on the official summary table"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-xtrimopglm",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://proteingym.org/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "官方汇总表条目",
-    "en": "Entry on the official summary table"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-poet-2",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2508.04724v1",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "论文表格称按官方协议评测；官方表上未见该条目",
-    "en": "Paper table claims the official protocol; not found on the official table"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-profluent-e1",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://github.com/Profluent-AI/E1#comparison-to-other-models",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "仅见官方仓库 README 的曲线，官方汇总表上没有该条目",
-    "en": "Only a curve in the project README; no row on the official summary table"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-frontier-llms",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "low",
-   "verification": "unverified",
-   "note": {
-    "zh": "二手聚合站给出的分数；该条目是模型集合而非单一模型",
-    "en": "Scores from a second-hand aggregator; the entry is a family, not one model"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-gemme",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": null,
-   "resolution": null
-  },
-  {
-   "model_id": "model-escott",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": null,
-   "resolution": null
-  },
-  {
-   "model_id": "model-rsalor",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": null,
-   "resolution": null
-  },
-  {
-   "model_id": "model-aido-protein",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜上条目是 AIDO Protein-RAG (16B) 变体，没有纯 AIDO.Protein-16B 条目",
-    "en": "The board entry is the AIDO Protein-RAG (16B) variant; there is no plain AIDO.Protein-16B entry"
-   },
-   "resolution": {
-    "zh": "榜上条目是 AIDO Protein-RAG (16B) 变体，没有纯 AIDO.Protein-16B 条目",
-    "en": "The board entry is the AIDO Protein-RAG (16B) variant; there is no plain AIDO.Protein-16B entry"
-   }
-  },
-  {
-   "model_id": "model-evoif",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430659/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "同表的 VenusREM 与 AIDO Protein-RAG 均为 0.518，与官方榜一致",
-    "en": "The same table gives VenusREM and AIDO Protein-RAG as 0.518, consistent with the official board"
-   },
-   "resolution": {
-    "zh": "不在官方榜单 CSV 中；论文称用 ProteinGym 标准脚本，217 个 assay",
-    "en": "Not in the official board CSV; the paper says it uses the standard ProteinGym scripts on 217 assays"
-   }
-  },
-  {
-   "model_id": "model-proust",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2602.01845",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "论文未说明所用 ProteinGym 版本；插入缺失（02d）口径不符，未登记",
-    "en": "The paper does not state the ProteinGym version; the indel set (02d) differs in size and is not registered"
-   },
-   "resolution": {
-    "zh": "不在官方榜单 CSV 中；论文引用的 ESM2-650M 0.414 与官方 CSV 一致",
-    "en": "Not in the official board CSV; the paper's ESM2-650M value of 0.414 matches the official CSV"
-   }
-  },
-  {
-   "model_id": "model-autoscientists",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/pdf/2605.28655",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "不在官方榜单（官方监督榜 11 个条目，榜首 Kermut）",
-    "en": "Not on the official board (11 entries, Kermut first)"
-   },
-   "resolution": {
-    "zh": "开发方自报：冻结后的 AutoScientists-Kermut 方法按官方监督基准的三种交叉验证切分在 217 个 assay 上评测；评测对象是系统发现的方法，不是智能体系统本身",
-    "en": "Developer-reported: the frozen AutoScientists-Kermut method was evaluated on all 217 assays under the official supervised benchmark's three CV splits; the evaluated object is the method the system discovered, not the agent system itself"
-   }
-  },
-  {
-   "model_id": "model-dayhoff",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.07.21.665991v1.full.pdf",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "partial",
-   "note": {
-    "zh": "v2 的 Table 1 数值相同；论文称除 VESPA、VespaG 外优于其他单序列模型",
-    "en": "Table 1 of v2 gives the same values; the paper says it beats every single-sequence model except VESPA and VespaG"
-   },
-   "resolution": {
-    "zh": "论文用 ProteinGym 软件与数据自行评测；官方榜单 CSV（2025-06-13 版）无 Dayhoff 条目，对照 PoET、VespaG、VESPA 的数值与该 CSV 一致",
-    "en": "The paper evaluates with the ProteinGym software and data itself; the official board CSV (2025-06-13 version) has no Dayhoff entry and the PoET, VespaG and VESPA values match it"
-   }
-  },
-  {
-   "model_id": "model-tabpfn",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/pdf/2606.31126",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "表 2 为分 assay 的算术均值，榜单为 ProteinGym 聚合，二者不必相等",
-    "en": "Table 2 gives plain assay means while the board uses ProteinGym aggregation, so they need not match"
-   },
-   "resolution": {
-    "zh": "CSIRO 团队用 ProteinGym 官方折与 217 个 assay 评测 TabPFN3，官方监督榜单无 TabPFN 条目；榜单对照行取自官方 CSV",
-    "en": "A CSIRO team evaluated TabPFN3 on the official ProteinGym folds and 217 assays; the official supervised board has no TabPFN entry and its comparator rows come from the official CSV"
-   }
+  "pairs_with": [
+    "bench-11-clinvar",
+    "bench-13-cagi",
+    "bench-26-flip",
+    "bench-39-rnagym",
+    "bench-37-traitgym"
+  ],
+  "caveats": [
+    {
+      "zh": "静态且可刷分：平均 Spearman 掩盖 assay 异质性，低于自举标准误（约 0.01）的差距没有意义。",
+      "en": "Static and tunable: mean Spearman hides assay heterogeneity and gaps below the bootstrap standard error (about 0.01) are not meaningful."
+    },
+    {
+      "zh": "分数与湿实验命中率之间没有直接证据；榜上名次不代表设计或选模能力。",
+      "en": "No direct evidence links scores to wet-lab hit rates, and board position does not establish design or selection ability."
+    },
+    {
+      "zh": "数据公开后可被针对性调参，且无时间冻结；临床子集与以同一临床库训练的预测器存在循环风险。",
+      "en": "Public data can be tuned against and there is no time freeze; the clinical subset risks circularity with predictors trained on the same clinical database."
+    },
+    {
+      "zh": "指标之间互相矛盾：Spearman 与 NDCG 在各 assay 类别选出的最优模型不同。",
+      "en": "Metrics disagree: Spearman and NDCG pick different best models within assay categories."
+    },
+    {
+      "zh": "覆盖面偏倚：病毒蛋白与含无序区的蛋白上多数方法系统性掉点。",
+      "en": "Coverage is skewed: most methods degrade systematically on viral proteins and proteins with disordered regions."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://proteingym.org/",
+      "title": {
+        "zh": "官方基准站",
+        "en": "Official benchmark site"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2023.12.07.570727",
+      "title": {
+        "zh": "独立基准论文 bioRxiv（NeurIPS 2023 Datasets and Benchmarks）",
+        "en": "Standalone benchmark paper on bioRxiv (NeurIPS 2023 Datasets and Benchmarks)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.13760",
+      "title": {
+        "zh": "Tranception 预印本，首次出现 v0 替换集",
+        "en": "Tranception preprint, first appearance of the v0 substitution set"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/proteingym/",
+      "title": {
+        "zh": "官方工具包（PyPI）",
+        "en": "Official toolkit on PyPI"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2504.16886",
+      "title": {
+        "zh": "结构输入影响的第三方分析",
+        "en": "Third-party analysis of structure-input effects"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": "2026-01-12",
+      "now": "2026-03-25",
+      "reason": {
+        "zh": "仓库最新提交为补回缺失基准文件，晚于此前记录的临床脚本提交。",
+        "en": "The newest repository commit restores missing benchmark files and postdates the previously recorded clinical-script commit."
+      },
+      "source_url": "https://proteingym.org/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "start year 2023",
+      "now": "2022-05-27 at family level (v0 in the Tranception preprint), with the standalone benchmark at 2023-12-08 and the family boundary stated",
+      "reason": {
+        "zh": "日期审计：家族条目须区分预印本内的 v0 与独立基准，仓库创建日不得作首发。",
+        "en": "Date audit: the family entry must separate v0 inside the preprint from the standalone benchmark, and a repository creation date cannot serve as first release."
+      },
+      "source_url": "https://arxiv.org/abs/2205.13760",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "n_models_reported",
+      "was": "9",
+      "now": "10 under the new relation taxonomy, counting established relations only",
+      "reason": {
+        "zh": "本轮重算报告模型数口径，与新的关系类型一致。",
+        "en": "The count was recomputed this round under the new relation taxonomy."
+      },
+      "source_url": "https://proteingym.org/",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.code_release",
+    "latest_update",
+    "scale.items[4]",
+    "models_reported[8]",
+    "models_reported[9]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/proteingym/"
   }
- ],
- "non_pairings": [
-  {
-   "model_id": "model-evolvepro",
-   "note": {
-    "zh": "仅把其中 12 条 DMS 数据作为数据来源使用，显式记为非配对以免日后误加。",
-    "en": "Twelve of its DMS sets are used only as a data source; recorded explicitly as a non-pair so it is not re-added later."
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275896/"
-  }
- ],
- "n_models_reported": {
-  "counted": 19,
-  "by_relation": {
-   "official-participation": 11,
-   "self-reported-official-protocol": 6,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 1,
-   "retrospective-dataset-use": 1,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "下载参考文件，对每条 assay 的突变出分并用官方脚本计分，经仓库 PR 提交；无需自补湿实验。报告须写明数据版本、赛道、是否用 MSA 或结构输入，并同报自举标准误与 NDCG，按 assay 类型与分类群分列。要支持设计命中率结论，需自做前瞻 assay。",
-  "en": "Download the reference files, score every assay's variants, run the official scripts and submit by repository pull request; no own wet lab is needed. Report the data version, track, whether MSA or structure inputs were used, bootstrap standard errors and NDCG, split by assay type and taxon. Claims about design hit rates need a prospective assay of your own."
- },
- "pairs_with": [
-  "bench-11-clinvar",
-  "bench-13-cagi",
-  "bench-26-flip",
-  "bench-39-rnagym",
-  "bench-37-traitgym"
- ],
- "caveats": [
-  {
-   "zh": "静态且可刷分：平均 Spearman 掩盖 assay 异质性，低于自举标准误（约 0.01）的差距没有意义。",
-   "en": "Static and tunable: mean Spearman hides assay heterogeneity and gaps below the bootstrap standard error (about 0.01) are not meaningful."
-  },
-  {
-   "zh": "分数与湿实验命中率之间没有直接证据；榜上名次不代表设计或选模能力。",
-   "en": "No direct evidence links scores to wet-lab hit rates, and board position does not establish design or selection ability."
-  },
-  {
-   "zh": "数据公开后可被针对性调参，且无时间冻结；临床子集与以同一临床库训练的预测器存在循环风险。",
-   "en": "Public data can be tuned against and there is no time freeze; the clinical subset risks circularity with predictors trained on the same clinical database."
-  },
-  {
-   "zh": "指标之间互相矛盾：Spearman 与 NDCG 在各 assay 类别选出的最优模型不同。",
-   "en": "Metrics disagree: Spearman and NDCG pick different best models within assay categories."
-  },
-  {
-   "zh": "覆盖面偏倚：病毒蛋白与含无序区的蛋白上多数方法系统性掉点。",
-   "en": "Coverage is skewed: most methods degrade systematically on viral proteins and proteins with disordered regions."
-  }
- ],
- "sources": [
-  {
-   "url": "https://proteingym.org/",
-   "title": {
-    "zh": "官方基准站",
-    "en": "Official benchmark site"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2023.12.07.570727",
-   "title": {
-    "zh": "独立基准论文 bioRxiv（NeurIPS 2023 Datasets and Benchmarks）",
-    "en": "Standalone benchmark paper on bioRxiv (NeurIPS 2023 Datasets and Benchmarks)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2205.13760",
-   "title": {
-    "zh": "Tranception 预印本，首次出现 v0 替换集",
-    "en": "Tranception preprint, first appearance of the v0 substitution set"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/proteingym/",
-   "title": {
-    "zh": "官方工具包（PyPI）",
-    "en": "Official toolkit on PyPI"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/pdf/2504.16886",
-   "title": {
-    "zh": "结构输入影响的第三方分析",
-    "en": "Third-party analysis of structure-input effects"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": "2026-01-12",
-   "now": "2026-03-25",
-   "reason": {
-    "zh": "仓库最新提交为补回缺失基准文件，晚于此前记录的临床脚本提交。",
-    "en": "The newest repository commit restores missing benchmark files and postdates the previously recorded clinical-script commit."
-   },
-   "source_url": "https://proteingym.org/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "start year 2023",
-   "now": "2022-05-27 at family level (v0 in the Tranception preprint), with the standalone benchmark at 2023-12-08 and the family boundary stated",
-   "reason": {
-    "zh": "日期审计：家族条目须区分预印本内的 v0 与独立基准，仓库创建日不得作首发。",
-    "en": "Date audit: the family entry must separate v0 inside the preprint from the standalone benchmark, and a repository creation date cannot serve as first release."
-   },
-   "source_url": "https://arxiv.org/abs/2205.13760",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "n_models_reported",
-   "was": "9",
-   "now": "10 under the new relation taxonomy, counting established relations only",
-   "reason": {
-    "zh": "本轮重算报告模型数口径，与新的关系类型一致。",
-    "en": "The count was recomputed this round under the new relation taxonomy."
-   },
-   "source_url": "https://proteingym.org/",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.code_release",
-  "latest_update",
-  "scale.items[4]",
-  "models_reported[8]",
-  "models_reported[9]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-02-proteingym/",
-  "en": "/bio/benchmark/benchmarks/proteingym/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

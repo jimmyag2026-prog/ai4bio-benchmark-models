@@ -1,460 +1,453 @@
 {
- "id": "model-intern-s",
- "kind": "model",
- "short_slug": "intern-s",
- "names": {
-  "display": {
-   "zh": "Intern-S",
-   "en": "Intern-S"
+  "id": "model-intern-s",
+  "kind": "model",
+  "short_slug": "intern-s",
+  "names": {
+    "display": {
+      "zh": "Intern-S",
+      "en": "Intern-S"
+    },
+    "full": null,
+    "aliases": [
+      "Intern-S1",
+      "Intern-S1-Pro",
+      "Intern-S2"
+    ],
+    "ambiguous_aliases": [
+      "Intern"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "Intern-S1",
-   "Intern-S1-Pro",
-   "Intern-S2"
+  "family": "Intern-S",
+  "family_null_reason": null,
+  "domain": "text-agents",
+  "domains_secondary": [
+    "small-molecule",
+    "protein"
   ],
-  "ambiguous_aliases": [
-   "Intern"
-  ]
- },
- "family": "Intern-S",
- "family_null_reason": null,
- "domain": "text-agents",
- "domains_secondary": [
-  "small-molecule",
-  "protein"
- ],
- "one_liner": {
-  "zh": "开源多模态科学基座系列：在通用 LLM 上叠加科学语料与专用分词，含万亿参数 MoE 版本",
-  "en": "Open multimodal scientific foundation series layering scientific corpora and specialised tokenisers on general LLMs, including a trillion-parameter mixture-of-experts version"
- },
- "org": {
-  "names": [
-   "Shanghai Artificial Intelligence Laboratory"
+  "one_liner": {
+    "zh": "开源多模态科学基座系列：在通用 LLM 上叠加科学语料与专用分词，含万亿参数 MoE 版本",
+    "en": "Open multimodal scientific foundation series layering scientific corpora and specialised tokenisers on general LLMs, including a trillion-parameter mixture-of-experts version"
+  },
+  "org": {
+    "names": [
+      "Shanghai Artificial Intelligence Laboratory"
+    ]
+  },
+  "org_type": "nonprofit-institute",
+  "org_type_note": null,
+  "country": [
+    "CN"
   ],
-  "global_entity_ids": []
- },
- "org_type": "nonprofit-institute",
- "org_type_note": null,
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "通用科学多模态 LLM",
-  "en": "General scientific multimodal LLM"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "各代权重在模型托管站公开，另有量化版本与国内镜像；代码仓库同为宽松许可",
-   "en": "Weights of each generation are public on the model hub with quantised variants and a domestic mirror; the code repository carries the same permissive licence"
-  }
- },
- "first_release": {
-  "date": "2025-08-21",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "第一代模型的论文 v1；仓库创建日按本轮口径不得作首发",
-   "en": "Paper v1 of the first generation; a repository creation date cannot serve as first release under this round's rule"
+  "model_class": {
+    "zh": "通用科学多模态 LLM",
+    "en": "General scientific multimodal LLM"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2508.15763",
-  "verification": "partial",
-  "note": {
-   "zh": "站上原记 2025-07-24，那是模型托管站仓库创建日；2025-07 的公开发布缺可证页面，故取论文 v1",
-   "en": "The site recorded 2025-07-24, a model hub repository creation date; a 2025-07 public launch has no verifiable page, so the paper v1 is used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-08-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "第一代论文 v1",
-    "en": "First-generation paper v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2508.15763",
-   "verification": "partial",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "各代权重在模型托管站公开，另有量化版本与国内镜像；代码仓库同为宽松许可",
+      "en": "Weights of each generation are public on the model hub with quantised variants and a domestic mirror; the code repository carries the same permissive licence"
+    }
   },
-  "paper_v1": {
-   "date": "2025-08-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "第一代论文 v1",
-    "en": "First-generation paper v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2508.15763",
-   "verification": "partial",
-   "note": null
+  "first_release": {
+    "date": "2025-08-21",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "第一代模型的论文 v1；仓库创建日按本轮口径不得作首发",
+      "en": "Paper v1 of the first generation; a repository creation date cannot serve as first release under this round's rule"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2508.15763",
+    "verification": "partial",
+    "note": {
+      "zh": "站上原记 2025-07-24，那是模型托管站仓库创建日；2025-07 的公开发布缺可证页面，故取论文 v1",
+      "en": "The site recorded 2025-07-24, a model hub repository creation date; a 2025-07 public launch has no verifiable page, so the paper v1 is used"
+    }
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-08-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方代码仓库",
-    "en": "Official code repository"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/InternLM/Intern-S1",
-   "verification": "partial",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-08-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "第一代论文 v1",
+        "en": "First-generation paper v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2508.15763",
+      "verification": "partial",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-08-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "第一代论文 v1",
+        "en": "First-generation paper v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2508.15763",
+      "verification": "partial",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-08-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方代码仓库",
+        "en": "Official code repository"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/InternLM/Intern-S1",
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2026-09-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "第二代正式版权重首次公开（量化版本早两日）",
+        "en": "First publication of the second generation's release weights, with a quantised variant two days earlier"
+      },
+      "event_kind": "weights-release",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/collections/internlm/intern-s2",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "weights_release": {
-   "date": "2026-09-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "第二代正式版权重首次公开（量化版本早两日）",
-    "en": "First publication of the second generation's release weights, with a quantised variant two days earlier"
-   },
-   "event_kind": "weights-release",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/collections/internlm/intern-s2",
-   "verification": "verified",
-   "note": null
+  "latest_update": {
+    "date": "2026-09-13",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "第二代正式版权重首次公开",
+      "en": "First publication of the second generation's release weights"
+    },
+    "event_kind": "new-weights",
+    "timestamp_utc": null,
+    "source_url": "https://huggingface.co/collections/internlm/intern-s2",
+    "verification": "verified",
+    "description": {
+      "zh": "该日期是权重首次公开；仓库 2026-09-24 的最后修改时间只是卡片编辑，不是权重事件。同机构 2026-10 与 2026-11 的另一条模型线是否属本系列，未能确认",
+      "en": "That date is the first publication of the weights; the repository's 2026-09-24 last-modified timestamp is only a card edit, not a weights event. Whether the same organisation's separate 2026-10 and 2026-11 model line belongs to this series could not be confirmed"
+    },
+    "note": null
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-09-13",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "第二代正式版权重首次公开",
-   "en": "First publication of the second generation's release weights"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有新一代权重发布",
+    "en": "A new generation's weights were released within 12 months"
   },
-  "event_kind": "new-weights",
-  "timestamp_utc": null,
-  "source_url": "https://huggingface.co/collections/internlm/intern-s2",
-  "verification": "verified",
-  "description": {
-   "zh": "该日期是权重首次公开；仓库 2026-09-24 的最后修改时间只是卡片编辑，不是权重事件。同机构 2026-10 与 2026-11 的另一条模型线是否属本系列，未能确认",
-   "en": "That date is the first publication of the weights; the repository's 2026-09-24 last-modified timestamp is only a card edit, not a weights event. Whether the same organisation's separate 2026-10 and 2026-11 model line belongs to this series could not be confirmed"
+  "what_it_does": {
+    "zh": "在通用大模型上继续预训练科学语料并加入专用分词与视觉编码，再以多任务与 agent 强化学习做后训练，覆盖分子、反应、材料与显微图像等任务；后续版本把专家数扩大到万亿参数规模，并引入不改骨架的领域特化模块。与同机构的 [[m:model-scireasoner|SciReasoner]] 分工：后者是较小的结构推理专用模型；与 [[m:model-evo-2|Evo 2]] 这类生物专用基座不同，它不在序列上从头预训练。",
+    "en": "Continues pretraining a general large model on scientific corpora with specialised tokenisers and a vision encoder, then post-trains with multi-task and agent reinforcement learning across molecules, reactions, materials and microscopy images; later versions scale the expert count to a trillion parameters and add a domain-specialisation module that leaves the backbone untouched. It divides work with the same organisation's [[m:model-scireasoner|SciReasoner]], a smaller model dedicated to structured reasoning, and unlike biology-specific bases such as [[m:model-evo-2|Evo 2]] it does not pretrain on sequences from scratch."
   },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有新一代权重发布",
-  "en": "A new generation's weights were released within 12 months"
- },
- "what_it_does": {
-  "zh": "在通用大模型上继续预训练科学语料并加入专用分词与视觉编码，再以多任务与 agent 强化学习做后训练，覆盖分子、反应、材料与显微图像等任务；后续版本把专家数扩大到万亿参数规模，并引入不改骨架的领域特化模块。与同机构的 [[m:model-scireasoner|SciReasoner]] 分工：后者是较小的结构推理专用模型；与 [[m:model-evo-2|Evo 2]] 这类生物专用基座不同，它不在序列上从头预训练。",
-  "en": "Continues pretraining a general large model on scientific corpora with specialised tokenisers and a vision encoder, then post-trains with multi-task and agent reinforcement learning across molecules, reactions, materials and microscopy images; later versions scale the expert count to a trillion parameters and add a domain-specialisation module that leaves the backbone untouched. It divides work with the same organisation's [[m:model-scireasoner|SciReasoner]], a smaller model dedicated to structured reasoning, and unlike biology-specific bases such as [[m:model-evo-2|Evo 2]] it does not pretrain on sequences from scratch."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "科学文档（以页面图像做视觉预训练）、图文交错数据与图像检索库；agent 训练用公开可执行任务集，论文列出各集的任务与环境数",
-    "en": "Scientific documents used as page images for visual pretraining, interleaved image-text data and an image retrieval corpus; agent training uses public executable task sets whose task and environment counts the paper lists"
-   },
-   "source_url": "https://arxiv.org/abs/2608.13505"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "科学文档（以页面图像做视觉预训练）、图文交错数据与图像检索库；agent 训练用公开可执行任务集，论文列出各集的任务与环境数",
+        "en": "Scientific documents used as page images for visual pretraining, interleaved image-text data and an image retrieval corpus; agent training uses public executable task sets whose task and environment counts the paper lists"
+      },
+      "source_url": "https://arxiv.org/abs/2608.13505"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": "https://arxiv.org/abs/2608.13505"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://github.com/InternLM/Intern-S1"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "三篇论文与官方仓库均未报告湿实验验证",
+        "en": "Neither the three papers nor the official repository reports wet-lab validation"
+      },
+      "source_url": "https://github.com/InternLM/Intern-S1"
+    }
   },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": "https://arxiv.org/abs/2608.13505"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://github.com/InternLM/Intern-S1"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "三篇论文与官方仓库均未报告湿实验验证",
-    "en": "Neither the three papers nor the official repository reports wet-lab validation"
-   },
-   "source_url": "https://github.com/InternLM/Intern-S1"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-14-pubmedqa",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
-    "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
-   }
-  },
-  {
-   "benchmark_id": "bench-18-labbench",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
-    "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
-   }
-  },
-  {
-   "benchmark_id": "bench-23-bioasq",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
-    "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
-   }
-  },
-  {
-   "benchmark_id": "bench-29-bixbench",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
-    "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
-   }
-  },
-  {
-   "benchmark_id": "bench-41-bioml-bench",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
-    "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
-   }
-  },
-  {
-   "benchmark_id": "bench-42-biomysterybench",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://github.com/InternLM/Intern-S1",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
-    "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "序列与分子的指令式评测",
-    "en": "Instruction-style sequence and molecule benchmarks"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "两个公开指令数据集上的任务，与若干前沿通用模型对比，均为作者自报",
-    "en": "Tasks on two public instruction datasets compared with several frontier general models, all self-reported"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "蛋白问答、显微图像与化学评测",
-    "en": "Protein QA, microscopy and chemistry benchmarks"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "若干不在站内 44 项之内的评测，结果有胜有负，部分项目仍被闭源前沿模型超过",
-    "en": "Several evaluations outside this site's 44 with mixed outcomes, some still topped by closed frontier models"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "作者自设的蛋白结合任务集",
-    "en": "An author-defined protein binder task set"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "第二代预览版论文中的自设任务集，对照为前沿通用模型",
-    "en": "A task set defined in the second generation's preview paper, compared with frontier general models"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：开源多模态科学模型，在科学序列类指令任务上优于前沿通用模型。",
-  "en": "Developers report open multimodal scientific models that beat frontier general models on scientific sequence instruction tasks."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出外部实验室的复现；评测用的是同一机构的评测工具链",
-  "en": "No outside-lab reproduction was found, and the evaluations use the same organisation's toolchain"
- },
- "background": {
-  "org_profile": {
-   "zh": "开发方上海人工智能实验室是上海的政府支持型新型研发机构，公开报道称成立于 2020 年 7 月；本系列起于 2021-11-17 该实验室与 SenseTime（商汤科技）、香港中文大学、上海交通大学联合发布的通用视觉模型 INTERN，后扩展到语言与科学方向。规模与经费未公开。",
-   "en": "The developer, Shanghai Artificial Intelligence Laboratory, is a government-backed new-type research institution in Shanghai, reported as founded in July 2020. The series began with the general vision model INTERN, released on 2021-11-17 with SenseTime, the Chinese University of Hong Kong and Shanghai Jiao Tong University, and later extended to language and science. Scale and budget are not public."
-  },
-  "funding": {
-   "zh": "政府财政支持，无商业融资。",
-   "en": "Government funding; no commercial investment."
-  },
-  "products_partnerships": {
-   "zh": "同机构另有 [[m:model-scireasoner|SciReasoner]] 与通用视觉、语言模型线；第二代预览版对多个开源与闭源的 agent 运行框架做强化学习。",
-   "en": "The same organisation also runs [[m:model-scireasoner|SciReasoner]] and general vision and language model lines; the second generation's preview does reinforcement learning against several open and closed agent harnesses."
-  },
-  "related_models": [
-   "model-scireasoner",
-   "model-frontier-llms",
-   "model-evo-2"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-14-pubmedqa",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
+        "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
+      }
+    },
+    {
+      "benchmark_id": "bench-18-labbench",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
+        "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
+      }
+    },
+    {
+      "benchmark_id": "bench-23-bioasq",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
+        "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
+      }
+    },
+    {
+      "benchmark_id": "bench-29-bixbench",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
+        "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
+      }
+    },
+    {
+      "benchmark_id": "bench-41-bioml-bench",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
+        "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
+      }
+    },
+    {
+      "benchmark_id": "bench-42-biomysterybench",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://github.com/InternLM/Intern-S1",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "官方仓库与三篇论文的可读正文均未出现该评测的报分",
+        "en": "Neither the official repository nor the readable text of the three papers reports a result on that evaluation"
+      }
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "生物侧自报集中在指令式任务，对比的通用模型在这类任务上得分极低，差距主要来自任务格式与是否专门训练。",
-   "en": "Self-reported biology results centre on instruction-style tasks where the general comparators score very low, so the gap mostly reflects task format and dedicated training."
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "序列与分子的指令式评测",
+        "en": "Instruction-style sequence and molecule benchmarks"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "两个公开指令数据集上的任务，与若干前沿通用模型对比，均为作者自报",
+        "en": "Tasks on two public instruction datasets compared with several frontier general models, all self-reported"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "蛋白问答、显微图像与化学评测",
+        "en": "Protein QA, microscopy and chemistry benchmarks"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "若干不在站内 44 项之内的评测，结果有胜有负，部分项目仍被闭源前沿模型超过",
+        "en": "Several evaluations outside this site's 44 with mixed outcomes, some still topped by closed frontier models"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "作者自设的蛋白结合任务集",
+        "en": "An author-defined protein binder task set"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "第二代预览版论文中的自设任务集，对照为前沿通用模型",
+        "en": "A task set defined in the second generation's preview paper, compared with frontier general models"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：开源多模态科学模型，在科学序列类指令任务上优于前沿通用模型。",
+    "en": "Developers report open multimodal scientific models that beat frontier general models on scientific sequence instruction tasks."
   },
-  {
-   "zh": "在显微图像与分子知识类评测上仍被闭源前沿模型超过，不应读作全面领先。",
-   "en": "Closed frontier models still beat it on microscopy and molecular knowledge evaluations, so it should not be read as leading across the board."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出外部实验室的复现；评测用的是同一机构的评测工具链",
+    "en": "No outside-lab reproduction was found, and the evaluations use the same organisation's toolchain"
   },
-  {
-   "zh": "评测使用同机构的评测工具链，第三方复现条件有限。",
-   "en": "Evaluations use the same organisation's toolchain, which limits third-party reproduction."
+  "background": {
+    "org_profile": {
+      "zh": "开发方上海人工智能实验室是上海的政府支持型新型研发机构，公开报道称成立于 2020 年 7 月；本系列起于 2021-11-17 该实验室与 SenseTime（商汤科技）、香港中文大学、上海交通大学联合发布的通用视觉模型 INTERN，后扩展到语言与科学方向。规模与经费未公开。",
+      "en": "The developer, Shanghai Artificial Intelligence Laboratory, is a government-backed new-type research institution in Shanghai, reported as founded in July 2020. The series began with the general vision model INTERN, released on 2021-11-17 with SenseTime, the Chinese University of Hong Kong and Shanghai Jiao Tong University, and later extended to language and science. Scale and budget are not public."
+    },
+    "funding": {
+      "zh": "政府财政支持，无商业融资。",
+      "en": "Government funding; no commercial investment."
+    },
+    "products_partnerships": {
+      "zh": "同机构另有 [[m:model-scireasoner|SciReasoner]] 与通用视觉、语言模型线；第二代预览版对多个开源与闭源的 agent 运行框架做强化学习。",
+      "en": "The same organisation also runs [[m:model-scireasoner|SciReasoner]] and general vision and language model lines; the second generation's preview does reinforcement learning against several open and closed agent harnesses."
+    },
+    "related_models": [
+      "model-scireasoner",
+      "model-frontier-llms",
+      "model-evo-2"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "与站内 benchmark 没有可计入的配对，不能用于站内排名比较。",
-   "en": "It has no countable pairing with the benchmarks on this site and cannot be used for ranking here."
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发日期不取模型托管站仓库创建日；2025-07 的公开发布缺可证页面，本记录以论文 v1 为准并标未核实。",
-   "en": "First release does not use the model hub repository creation date; a 2025-07 launch has no verifiable page, so this record uses the paper v1 and marks it unverified."
+  "reading_notes": [
+    {
+      "zh": "生物侧自报集中在指令式任务，对比的通用模型在这类任务上得分极低，差距主要来自任务格式与是否专门训练。",
+      "en": "Self-reported biology results centre on instruction-style tasks where the general comparators score very low, so the gap mostly reflects task format and dedicated training."
+    },
+    {
+      "zh": "在显微图像与分子知识类评测上仍被闭源前沿模型超过，不应读作全面领先。",
+      "en": "Closed frontier models still beat it on microscopy and molecular knowledge evaluations, so it should not be read as leading across the board."
+    },
+    {
+      "zh": "评测使用同机构的评测工具链，第三方复现条件有限。",
+      "en": "Evaluations use the same organisation's toolchain, which limits third-party reproduction."
+    },
+    {
+      "zh": "与站内 benchmark 没有可计入的配对，不能用于站内排名比较。",
+      "en": "It has no countable pairing with the benchmarks on this site and cannot be used for ranking here."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发日期不取模型托管站仓库创建日；2025-07 的公开发布缺可证页面，本记录以论文 v1 为准并标未核实。",
+      "en": "First release does not use the model hub repository creation date; a 2025-07 launch has no verifiable page, so this record uses the paper v1 and marks it unverified."
+    },
+    {
+      "zh": "2026-09-24 只是仓库最后修改时间，不得写成权重事件。",
+      "en": "2026-09-24 is only a repository last-modified timestamp and must not be presented as a weights event."
+    },
+    {
+      "zh": "参数口径在仓库与论文之间存在差异，不同版本的规模不可混用。",
+      "en": "Parameter counts differ between the repository and the papers, and sizes of different versions must not be mixed."
+    },
+    {
+      "zh": "同机构 2026 年下半年的另一条模型线是否属本系列未能确认，未并入本记录。",
+      "en": "Whether the same organisation's other model line from late 2026 belongs to this series is unconfirmed and it is not merged into this record."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/InternLM/Intern-S1",
+      "title": {
+        "zh": "官方代码仓库",
+        "en": "Official code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.15763",
+      "title": {
+        "zh": "第一代论文",
+        "en": "First-generation paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.25040",
+      "title": {
+        "zh": "万亿参数版本论文",
+        "en": "Trillion-parameter version paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.13505",
+      "title": {
+        "zh": "第二代预览版论文",
+        "en": "Second-generation preview paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/collections/internlm/intern-s2",
+      "title": {
+        "zh": "第二代模型合集",
+        "en": "Second-generation model collection"
+      },
+      "kind": "model-hub",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update",
+      "was": "2026-09-24",
+      "now": "2026-09-13（权重首次公开；09-24 只是仓库最后修改时间）",
+      "source_url": "https://huggingface.co/collections/internlm/intern-s2",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2025-07-24（模型托管站仓库创建日）",
+      "now": "2025-08-21（第一代论文 v1），并标未核实",
+      "source_url": "https://arxiv.org/abs/2508.15763",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.paper_v1",
+    "release_milestones.code_release",
+    "training_data.b_private_licensed"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/intern-s/"
   },
-  {
-   "zh": "2026-09-24 只是仓库最后修改时间，不得写成权重事件。",
-   "en": "2026-09-24 is only a repository last-modified timestamp and must not be presented as a weights event."
+  "names_full_null_reason": {
+    "zh": "系列名，官方未给统一展开全名",
+    "en": "A series name with no unified expanded form given officially"
   },
-  {
-   "zh": "参数口径在仓库与论文之间存在差异，不同版本的规模不可混用。",
-   "en": "Parameter counts differ between the repository and the papers, and sizes of different versions must not be mixed."
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {
+      "disputed-or-unconfirmed": 6
+    }
   },
-  {
-   "zh": "同机构 2026 年下半年的另一条模型线是否属本系列未能确认，未并入本记录。",
-   "en": "Whether the same organisation's other model line from late 2026 belongs to this series is unconfirmed and it is not merged into this record."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/InternLM/Intern-S1",
-   "title": {
-    "zh": "官方代码仓库",
-    "en": "Official code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2508.15763",
-   "title": {
-    "zh": "第一代论文",
-    "en": "First-generation paper"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2603.25040",
-   "title": {
-    "zh": "万亿参数版本论文",
-    "en": "Trillion-parameter version paper"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2608.13505",
-   "title": {
-    "zh": "第二代预览版论文",
-    "en": "Second-generation preview paper"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/collections/internlm/intern-s2",
-   "title": {
-    "zh": "第二代模型合集",
-    "en": "Second-generation model collection"
-   },
-   "kind": "model-hub",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update",
-   "was": "2026-09-24",
-   "now": "2026-09-13（权重首次公开；09-24 只是仓库最后修改时间）",
-   "source_url": "https://huggingface.co/collections/internlm/intern-s2",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2025-07-24（模型托管站仓库创建日）",
-   "now": "2025-08-21（第一代论文 v1），并标未核实",
-   "source_url": "https://arxiv.org/abs/2508.15763",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.paper_v1",
-  "release_milestones.code_release",
-  "training_data.b_private_licensed"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-intern-s/",
-  "en": "/bio/benchmark/models/intern-s/"
- },
- "names_full_null_reason": {
-  "zh": "系列名，官方未给统一展开全名",
-  "en": "A series name with no unified expanded form given officially"
- },
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {
-   "disputed-or-unconfirmed": 6
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

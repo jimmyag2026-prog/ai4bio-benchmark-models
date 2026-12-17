@@ -1,277 +1,271 @@
 {
- "id": "model-kosmos",
- "kind": "model",
- "short_slug": "kosmos",
- "names": {
-  "display": {
-   "zh": "Kosmos / Edison Analysis",
-   "en": "Kosmos / Edison Analysis"
+  "id": "model-kosmos",
+  "kind": "model",
+  "short_slug": "kosmos",
+  "names": {
+    "display": {
+      "zh": "Kosmos / Edison Analysis",
+      "en": "Kosmos / Edison Analysis"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "无单独全称",
+      "en": "No separate expanded name"
+    },
+    "aliases": [
+      "Kosmos",
+      "Edison Analysis"
+    ],
+    "ambiguous_aliases": [
+      "Finch"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "无单独全称",
-   "en": "No separate expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一模型条目，非家族",
+    "en": "Single-model entry, not a family"
   },
-  "aliases": [
-   "Kosmos",
-   "Edison Analysis"
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "Edison Scientific 的\"AI 科学家\"，循环检索文献与分析数据并输出带引用的报告",
+    "en": "Edison Scientific's \"AI scientist\" that loops literature search and data analysis into cited reports"
+  },
+  "org": {
+    "names": [
+      "Edison Scientific",
+      "FutureHouse"
+    ]
+  },
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": [
-   "Finch"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一模型条目，非家族",
-  "en": "Single-model entry, not a family"
- },
- "domain": "text-agents",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "Edison Scientific 的\"AI 科学家\"，循环检索文献与分析数据并输出带引用的报告",
-  "en": "Edison Scientific's \"AI scientist\" that loops literature search and data analysis into cited reports"
- },
- "org": {
-  "names": [
-   "Edison Scientific",
-   "FutureHouse"
+  "model_class": {
+    "zh": "AI 科学家 agent",
+    "en": "AI-scientist agent"
+  },
+  "open_status": {
+    "code": "closed",
+    "weights": "closed",
+    "weights_license": null,
+    "code_license": null,
+    "license_changed": null,
+    "note": {
+      "zh": "不开源，通过 Edison 平台与 API 使用",
+      "en": "Not open source; available through the Edison platform and API"
+    }
+  },
+  "first_release": {
+    "date": "2025-11-05",
+    "precision": "day",
+    "event_kind": "official-announcement",
+    "basis": {
+      "zh": "Edison Scientific 官方公告（同期 arXiv 2511.02824）",
+      "en": "Edison Scientific announcement (with arXiv 2511.02824)"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://edisonscientific.com/articles/announcing-kosmos",
+    "verification": "partial",
+    "note": {
+      "zh": "arXiv v1 或为 2025-11-04，早于此日，未核实",
+      "en": "arXiv v1 may be 2025-11-04, earlier than this date; unverified"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-11-04",
+      "precision": "day",
+      "event_kind": "preprint-posted",
+      "basis": {
+        "zh": "arXiv v1 提交日（复查结果，未核实）",
+        "en": "arXiv v1 submission date (recheck finding, unverified)"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2511.02824",
+      "verification": "unverified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2025-11-05",
+      "precision": "day",
+      "event_kind": "official-announcement",
+      "basis": {
+        "zh": "Edison Scientific 官方公告",
+        "en": "Edison Scientific announcement"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://edisonscientific.com/articles/announcing-kosmos",
+      "verification": "partial",
+      "note": null
+    }
+  },
+  "latest_update": {
+    "date": "2025-11-05",
+    "precision": "day",
+    "event_kind": "none-since-release",
+    "basis": {
+      "zh": "首发公告；其后为合作新闻，非新版本",
+      "en": "Initial announcement; later items are partnership news, not new versions"
+    },
+    "description": {
+      "zh": "未检出发布后更新（截至 2026-11-16）",
+      "en": "No later sourced event found (as of 2026-11-16)"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://edisonscientific.com/articles/announcing-kosmos",
+    "verification": "verified",
+    "note": {
+      "zh": "2026 年与 Incyte、Pfizer 的合作新闻不算模型更新",
+      "en": "2026 partnership news with Incyte and Pfizer is not a model update"
+    }
+  },
+  "status": "product-only",
+  "status_note": {
+    "zh": "仅以平台与 API 形式提供",
+    "en": "Available only as a platform and API"
+  },
+  "what_it_does": {
+    "zh": "Kosmos 被定位为\"AI 科学家\"：在文献检索与数据分析之间循环，产出带引用的研究报告。Edison Analysis（原名 Finch）是其数据分析 agent，作为单独产品提供。",
+    "en": "Kosmos is positioned as an \"AI scientist\" that cycles between literature search and data analysis to produce cited research reports. Edison Analysis (formerly Finch) is its data-analysis agent, offered as a separate product."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "基座语言模型加公开文献与数据；训练数据未披露",
+        "en": "Base LLM with public literature and data; training data not disclosed"
+      },
+      "source_url": null
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-29-bixbench",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "original BixBench",
+      "source_url": "https://edisonscientific.com/news/introducing-edison-analysis",
+      "confidence": "low",
+      "verification": "partial",
+      "note": {
+        "zh": "开发方自报，且该数字属 Edison Analysis，与 Kosmos 的产品对应关系不清；BixBench 由同一公司制作；未进 BixBench3 官方榜",
+        "en": "Developer-reported; the number belongs to Edison Analysis, whose identity vs Kosmos is unclear; same company made BixBench; not on the BixBench3 board"
+      }
+    }
   ],
-  "global_entity_ids": [
-   "futurehouse"
-  ]
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "AI 科学家 agent",
-  "en": "AI-scientist agent"
- },
- "open_status": {
-  "code": "closed",
-  "weights": "closed",
-  "weights_license": null,
-  "code_license": null,
-  "license_changed": null,
-  "note": {
-   "zh": "不开源，通过 Edison 平台与 API 使用",
-   "en": "Not open source; available through the Edison platform and API"
-  }
- },
- "first_release": {
-  "date": "2025-11-05",
-  "precision": "day",
-  "event_kind": "official-announcement",
-  "basis": {
-   "zh": "Edison Scientific 官方公告（同期 arXiv 2511.02824）",
-   "en": "Edison Scientific announcement (with arXiv 2511.02824)"
+  "other_evaluations": [],
+  "claimed_advantage": null,
+  "claimed_advantage_null_reason": {
+    "zh": "来源未给出开发方优势表述",
+    "en": "Source states no developer claim"
   },
-  "timestamp_utc": null,
-  "source_url": "https://edisonscientific.com/articles/announcing-kosmos",
-  "verification": "partial",
-  "note": {
-   "zh": "arXiv v1 或为 2025-11-04，早于此日，未核实",
-   "en": "arXiv v1 may be 2025-11-04, earlier than this date; unverified"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-11-04",
-   "precision": "day",
-   "event_kind": "preprint-posted",
-   "basis": {
-    "zh": "arXiv v1 提交日（复查结果，未核实）",
-    "en": "arXiv v1 submission date (recheck finding, unverified)"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2511.02824",
-   "verification": "unverified",
-   "note": null
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "仅有竞争方 Phylo 的重跑",
+    "en": "Only a re-run by competitor Phylo"
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2025-11-05",
-   "precision": "day",
-   "event_kind": "official-announcement",
-   "basis": {
-    "zh": "Edison Scientific 官方公告",
-    "en": "Edison Scientific announcement"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://edisonscientific.com/articles/announcing-kosmos",
-   "verification": "partial",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2025-11-05",
-  "precision": "day",
-  "event_kind": "none-since-release",
-  "basis": {
-   "zh": "首发公告；其后为合作新闻，非新版本",
-   "en": "Initial announcement; later items are partnership news, not new versions"
+  "background": {
+    "org_profile": {
+      "zh": "Edison Scientific 是非营利实验室 FutureHouse（官网称 2023 年成立，2023-11-01 公开宣布）的营利性分拆公司，分拆于 2025-11-05 公布；两者为独立组织、共用办公室，原以 FutureHouse 名义开发的 AI 系统转入 Edison 平台。Edison 也是 LAB-Bench 与 BixBench 的制作方。",
+      "en": "Edison Scientific is the for-profit spin-out of the nonprofit lab FutureHouse (founded in 2023 per its website, publicly announced on 2023-11-01); the spin-out was announced on 2025-11-05. The two are independent organizations sharing office space, and AI systems first built under FutureHouse moved to Edison's platform. Edison also makes LAB-Bench and BixBench."
+    },
+    "funding": {
+      "zh": "2025-12-18 宣布 7000 万美元种子轮，由 Triatomic Capital、Spark Capital 与公司未点名的美国机构生物技术投资者联合领投，Pillar VC、Susa Ventures 等参投；据媒体报道估值约 2.5 亿美元，公司未披露。",
+      "en": "On 2025-12-18 Edison announced a $70M seed round co-led by Triatomic Capital, Spark Capital and an unnamed major US institutional biotech investor, with Pillar VC, Susa Ventures and others participating; media reported a valuation of about $250M, which the company has not disclosed."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "2026 年宣布与 Incyte（05-19）、Population Health Partners（06-29，联合创建生物技术公司，条款未披露）、Pfizer（10-29）合作；创始订阅已结束，新套餐待定。",
+      "en": "In 2026 Edison announced collaborations with Incyte (05-19), Population Health Partners (06-29, to co-build biotech companies, terms undisclosed) and Pfizer (10-29); founding subscriptions have ended and new plans are pending."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-robin",
+      "model-biomni"
+    ]
   },
-  "description": {
-   "zh": "未检出发布后更新（截至 2026-11-16）",
-   "en": "No later sourced event found (as of 2026-11-16)"
+  "reading_notes": [
+    {
+      "zh": "评测它的 BixBench 出自同一公司，结果需看第三方重跑",
+      "en": "BixBench comes from the same company, so look for third-party re-runs"
+    },
+    {
+      "zh": "站上 BixBench 一格实际是 Edison Analysis 的数字，与 Kosmos 的身份待澄清",
+      "en": "The site BixBench cell is actually an Edison Analysis number; its identity vs Kosmos is still to be clarified"
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "首发日可能晚于 arXiv v1 一天，未复核",
+      "en": "First-release date may be one day after arXiv v1; not re-checked"
+    },
+    {
+      "zh": "闭源，外部无法复现",
+      "en": "Closed source; cannot be reproduced externally"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://edisonscientific.com/articles/announcing-kosmos",
+      "title": {
+        "zh": "官方页面 edisonscientific.com",
+        "en": "Official page edisonscientific.com"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.02824",
+      "title": {
+        "zh": "arXiv 预印本 2511.02824",
+        "en": "arXiv preprint 2511.02824"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://edisonscientific.com/news/introducing-edison-analysis",
+      "title": {
+        "zh": "官方页面 edisonscientific.com",
+        "en": "Official page edisonscientific.com"
+      },
+      "kind": "company-blog",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "first_release"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/kosmos/"
   },
-  "timestamp_utc": null,
-  "source_url": "https://edisonscientific.com/articles/announcing-kosmos",
-  "verification": "verified",
-  "note": {
-   "zh": "2026 年与 Incyte、Pfizer 的合作新闻不算模型更新",
-   "en": "2026 partnership news with Incyte and Pfizer is not a model update"
-  }
- },
- "status": "product-only",
- "status_note": {
-  "zh": "仅以平台与 API 形式提供",
-  "en": "Available only as a platform and API"
- },
- "what_it_does": {
-  "zh": "Kosmos 被定位为\"AI 科学家\"：在文献检索与数据分析之间循环，产出带引用的研究报告。Edison Analysis（原名 Finch）是其数据分析 agent，作为单独产品提供。",
-  "en": "Kosmos is positioned as an \"AI scientist\" that cycles between literature search and data analysis to produce cited research reports. Edison Analysis (formerly Finch) is its data-analysis agent, offered as a separate product."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "基座语言模型加公开文献与数据；训练数据未披露",
-    "en": "Base LLM with public literature and data; training data not disclosed"
-   },
-   "source_url": null
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-29-bixbench",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "original BixBench",
-   "source_url": "https://edisonscientific.com/news/introducing-edison-analysis",
-   "confidence": "low",
-   "verification": "partial",
-   "note": {
-    "zh": "开发方自报，且该数字属 Edison Analysis，与 Kosmos 的产品对应关系不清；BixBench 由同一公司制作；未进 BixBench3 官方榜",
-    "en": "Developer-reported; the number belongs to Edison Analysis, whose identity vs Kosmos is unclear; same company made BixBench; not on the BixBench3 board"
-   }
-  }
- ],
- "other_evaluations": [],
- "claimed_advantage": null,
- "claimed_advantage_null_reason": {
-  "zh": "来源未给出开发方优势表述",
-  "en": "Source states no developer claim"
- },
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "仅有竞争方 Phylo 的重跑",
-  "en": "Only a re-run by competitor Phylo"
- },
- "background": {
-  "org_profile": {
-   "zh": "Edison Scientific 是非营利实验室 FutureHouse（官网称 2023 年成立，2023-11-01 公开宣布）的营利性分拆公司，分拆于 2025-11-05 公布；两者为独立组织、共用办公室，原以 FutureHouse 名义开发的 AI 系统转入 Edison 平台。Edison 也是 LAB-Bench 与 BixBench 的制作方。",
-   "en": "Edison Scientific is the for-profit spin-out of the nonprofit lab FutureHouse (founded in 2023 per its website, publicly announced on 2023-11-01); the spin-out was announced on 2025-11-05. The two are independent organizations sharing office space, and AI systems first built under FutureHouse moved to Edison's platform. Edison also makes LAB-Bench and BixBench."
-  },
-  "funding": {
-   "zh": "2025-12-18 宣布 7000 万美元种子轮，由 Triatomic Capital、Spark Capital 与公司未点名的美国机构生物技术投资者联合领投，Pillar VC、Susa Ventures 等参投；据媒体报道估值约 2.5 亿美元，公司未披露。",
-   "en": "On 2025-12-18 Edison announced a $70M seed round co-led by Triatomic Capital, Spark Capital and an unnamed major US institutional biotech investor, with Pillar VC, Susa Ventures and others participating; media reported a valuation of about $250M, which the company has not disclosed."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "2026 年宣布与 Incyte（05-19）、Population Health Partners（06-29，联合创建生物技术公司，条款未披露）、Pfizer（10-29）合作；创始订阅已结束，新套餐待定。",
-   "en": "In 2026 Edison announced collaborations with Incyte (05-19), Population Health Partners (06-29, to co-build biotech companies, terms undisclosed) and Pfizer (10-29); founding subscriptions have ended and new plans are pending."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-robin",
-   "model-biomni"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "评测它的 BixBench 出自同一公司，结果需看第三方重跑",
-   "en": "BixBench comes from the same company, so look for third-party re-runs"
-  },
-  {
-   "zh": "站上 BixBench 一格实际是 Edison Analysis 的数字，与 Kosmos 的身份待澄清",
-   "en": "The site BixBench cell is actually an Edison Analysis number; its identity vs Kosmos is still to be clarified"
-  }
- ],
- "caveats": [
-  {
-   "zh": "首发日可能晚于 arXiv v1 一天，未复核",
-   "en": "First-release date may be one day after arXiv v1; not re-checked"
-  },
-  {
-   "zh": "闭源，外部无法复现",
-   "en": "Closed source; cannot be reproduced externally"
-  }
- ],
- "sources": [
-  {
-   "url": "https://edisonscientific.com/articles/announcing-kosmos",
-   "title": {
-    "zh": "官方页面 edisonscientific.com",
-    "en": "Official page edisonscientific.com"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2511.02824",
-   "title": {
-    "zh": "arXiv 预印本 2511.02824",
-    "en": "arXiv preprint 2511.02824"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://edisonscientific.com/news/introducing-edison-analysis",
-   "title": {
-    "zh": "官方页面 edisonscientific.com",
-    "en": "Official page edisonscientific.com"
-   },
-   "kind": "company-blog",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "first_release"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-kosmos/",
-  "en": "/bio/benchmark/models/kosmos/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }

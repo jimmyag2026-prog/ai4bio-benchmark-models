@@ -1,1011 +1,1005 @@
 {
- "id": "bench-01-casp",
- "kind": "benchmark",
- "nn": "01",
- "short_slug": "casp",
- "names": {
-  "display": {
-   "zh": "CASP",
-   "en": "CASP"
+  "id": "bench-01-casp",
+  "kind": "benchmark",
+  "nn": "01",
+  "short_slug": "casp",
+  "names": {
+    "display": {
+      "zh": "CASP",
+      "en": "CASP"
+    },
+    "full": {
+      "zh": "蛋白质结构预测关键评估（Critical Assessment of protein Structure Prediction）",
+      "en": "Critical Assessment of protein Structure Prediction"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "CASP",
+      "CASP14",
+      "CASP15",
+      "CASP16",
+      "CASP17"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": {
-   "zh": "蛋白质结构预测关键评估（Critical Assessment of protein Structure Prediction）",
-   "en": "Critical Assessment of protein Structure Prediction"
+  "family": null,
+  "family_null_reason": {
+    "zh": "CASP1 至 CASP17 是同一挑战的各届，不是家族条目。",
+    "en": "CASP1 to CASP17 are rounds of one challenge, not a family entry."
   },
-  "full_null_reason": null,
-  "aliases": [
-   "CASP",
-   "CASP14",
-   "CASP15",
-   "CASP16",
-   "CASP17"
+  "domain": "structure",
+  "domains_secondary": [
+    "small-molecule",
+    "genomics-rna"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "CASP1 至 CASP17 是同一挑战的各届，不是家族条目。",
-  "en": "CASP1 to CASP17 are rounds of one challenge, not a family entry."
- },
- "domain": "structure",
- "domains_secondary": [
-  "small-molecule",
-  "genomics-rna"
- ],
- "inclusion": "original-30",
- "type": "A",
- "type_note": {
-  "zh": "两年一届的盲测挑战",
-  "en": "Biennial blind prediction challenge"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L4",
-  "range": null,
-  "qualifier": {
-   "zh": "提交时真值未公开",
-   "en": "Truth unpublished at submission"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Protein Structure Prediction Center, University of California, Davis"
+  "inclusion": "original-30",
+  "type": "A",
+  "type_note": {
+    "zh": "两年一届的盲测挑战",
+    "en": "Biennial blind prediction challenge"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L4",
+    "range": null,
+    "qualifier": {
+      "zh": "提交时真值未公开",
+      "en": "Truth unpublished at submission"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "Protein Structure Prediction Center, University of California, Davis"
+    ],
+    "org_type": "academic-lab"
+  },
+  "one_liner": {
+    "zh": "两年一届的蛋白结构预测盲测；增量价值已转向复合物、RNA、配体与构象系综。",
+    "en": "Biennial blind test of protein structure prediction; remaining gains lie in complexes, RNA, ligands and ensembles."
+  },
+  "first_release": {
+    "date": "1994",
+    "precision": "year",
+    "year_hint": null,
+    "basis": {
+      "zh": "首届 CASP（CASP1）于 1994 年举行，仅有年份证据；会议月份无出处，会议结束日不作首发。",
+      "en": "First CASP round (CASP1), 1994; year-only evidence. The meeting month is not sourced and a conference end date is never used as first release."
+    },
+    "event_kind": "challenge-open",
+    "timestamp_utc": null,
+    "source_url": "https://predictioncenter.org/casp1-9/index.cgi",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": {
+      "date": "1994",
+      "precision": "year",
+      "year_hint": null,
+      "basis": {
+        "zh": "首届 CASP（CASP1）于 1994 年举行，仅有年份证据；会议月份无出处，会议结束日不作首发。",
+        "en": "First CASP round (CASP1), 1994; year-only evidence. The meeting month is not sourced and a conference end date is never used as first release."
+      },
+      "event_kind": "challenge-open",
+      "timestamp_utc": null,
+      "source_url": "https://predictioncenter.org/casp1-9/index.cgi",
+      "verification": "verified",
+      "note": null
+    },
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-09-11",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "CASP17 预测季结束（官方页）",
+      "en": "CASP17 prediction season ended (official page)"
+    },
+    "event_kind": "new-round",
+    "timestamp_utc": null,
+    "source_url": "https://predictioncenter.org/casp17/index.cgi",
+    "verification": "verified",
+    "note": {
+      "zh": "会议日期说法不一：官方页称结果 11-30 上线、会议 12-01 至 05",
+      "en": "Dates differ across sources: official page says results online 11-30, meeting 12-01 to 12-05"
+    },
+    "description": {
+      "zh": "CASP17 预测季于 2026-09-11 结束，评估进行中；结果预计 2026-11-30 上线，现场会议 2026-12-01 至 05（罗马）。",
+      "en": "CASP17 prediction season ended 2026-09-11; assessment under way; results due online 2026-11-30, meeting in Rome 2026-12-01 to 05."
+    }
+  },
+  "next_expected": {
+    "date": "2026-11-30",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "组织方公告：CASP17 结果上线日",
+      "en": "Organizer announcement: CASP17 results go online"
+    },
+    "event_kind": "results-published",
+    "timestamp_utc": null,
+    "source_url": "https://predictioncenter.org/casp17/index.cgi",
+    "verification": "partial",
+    "note": {
+      "zh": "CASP18 预计 2028 年，尚未公告",
+      "en": "CASP18 presumably 2028, not announced"
+    }
+  },
+  "next_expected_null_reason": null,
+  "status": "active",
+  "status_note": {
+    "zh": "活跃：CASP17 结果待公布；资金依赖少数资助方",
+    "en": "Active; CASP17 results pending; funding depends on few sponsors"
+  },
+  "scale": {
+    "summary": {
+      "zh": "CASP16：210 个注册组（162 专家 + 48 服务器）；药企配体赛道 233 个姿态靶、140 个亲和力靶。",
+      "en": "CASP16: 210 registered groups (162 expert + 48 server); pharma ligand track 233 pose and 140 affinity targets."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "注册组",
+          "en": "Registered groups"
+        },
+        "value": "210",
+        "unit": "groups",
+        "version": "CASP16"
+      },
+      {
+        "label": {
+          "zh": "专家组 / 服务器",
+          "en": "Expert / server groups"
+        },
+        "value": "162 / 48",
+        "unit": "groups",
+        "version": "CASP16"
+      },
+      {
+        "label": {
+          "zh": "蛋白三级结构靶",
+          "en": "Protein tertiary targets"
+        },
+        "value": "156",
+        "unit": "targets",
+        "version": "CASP16"
+      },
+      {
+        "label": {
+          "zh": "寡聚体靶",
+          "en": "Multimer targets"
+        },
+        "value": "108",
+        "unit": "targets",
+        "version": "CASP16"
+      },
+      {
+        "label": {
+          "zh": "RNA 靶",
+          "en": "RNA targets"
+        },
+        "value": "52",
+        "unit": "targets",
+        "version": "CASP16"
+      },
+      {
+        "label": {
+          "zh": "药企配体姿态靶",
+          "en": "Pharma ligand pose targets"
+        },
+        "value": "233",
+        "unit": "targets",
+        "version": "CASP16"
+      },
+      {
+        "label": {
+          "zh": "药企亲和力靶（第二阶段）",
+          "en": "Pharma affinity targets (stage 2)"
+        },
+        "value": "140 (110)",
+        "unit": "targets",
+        "version": "CASP16"
+      }
+    ]
+  },
+  "wetlab_refresh": "new",
+  "wetlab_note": {
+    "zh": "每两年一届，真值为结构生物学家提供的未公开实验结构；新真值只能通过参加下一届获得。",
+    "en": "Biennial; truth comes from unpublished experimental structures donated by structural biologists; new truth only by entering the next round."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "在实验结构公开前，从序列盲测预测蛋白、复合物、RNA、配体姿态与亲和力及构象系综。",
+      "en": "Blind prediction, before release, of protein, complex, RNA, ligand pose and affinity, and ensemble structures from sequence."
+    },
+    "truth": {
+      "zh": "X 射线、冷冻电镜、NMR 解出但评估前保密的实验结构。",
+      "en": "X-ray, cryo-EM and NMR structures held unpublished until assessment."
+    },
+    "metric_primary": {
+      "zh": "按类别的官方 z-score 累加排名",
+      "en": "Official per-category z-score ranking"
+    },
+    "metric_secondary": [
+      {
+        "zh": "单体 GDT_TS、lDDT",
+        "en": "Monomers: GDT_TS, lDDT"
+      },
+      {
+        "zh": "复合物 QS、DockQ、ICS",
+        "en": "Complexes: QS, DockQ, ICS"
+      },
+      {
+        "zh": "RNA TM-score、INF",
+        "en": "RNA: TM-score, INF"
+      },
+      {
+        "zh": "配体 LDDT-PLI 与亲和力排序",
+        "en": "Ligands: LDDT-PLI and affinity ranking"
+      }
+    ],
+    "version_traps": {
+      "zh": "赛道随届变化、assessor 每届更换，跨届不严格可比；训练截止晚于某届的模型对该届不再盲。",
+      "en": "Tracks change by round and assessors rotate, so rounds are not strictly comparable; models trained after a round are not blind to it."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "no-ranking",
+    "metric": {
+      "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
+      "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
+    },
+    "eval_set": "CASP16 (2024); CASP17 results pending",
+    "snapshot_date": {
+      "date": "2025-08-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日；自报或第三方排名取最新条目日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://predictioncenter.org/casp17/index.cgi",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://predictioncenter.org/casp17/index.cgi",
+    "entries": [
+      {
+        "rank": 13,
+        "model_label": "AF3-server",
+        "model_id": "model-alphafold3",
+        "site_model": true,
+        "score": "rank 13 of 110 (protein domains, all); avg GDT_TS 87.1 (top-ranked models)",
+        "score_unit": null,
+        "metric": {
+          "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
+          "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
+        },
+        "eval_set": "CASP16 (2024); CASP17 results pending",
+        "source_type": "third",
+        "date": {
+          "date": "2025-08-25",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+        "note": {
+          "zh": "CASP16 中 AF3 的评估论文（Proteins 2026）表 2；AF2 类方法约 85.5",
+          "en": "CASP16 AF3 assessment paper (Proteins 2026), Table 2; AF2-based methods about 85.5"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 10,
+        "model_label": "AF3-server",
+        "model_id": "model-alphafold3",
+        "site_model": true,
+        "score": "rank 10 of 81 (protein multimers, all); avg DockQ 0.53 (first-ranked models)",
+        "score_unit": null,
+        "metric": {
+          "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
+          "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
+        },
+        "eval_set": "CASP16 (2024); CASP17 results pending",
+        "source_type": "third",
+        "date": {
+          "date": "2025-08-25",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+        "note": {
+          "zh": "同一论文表 2；中等难度寡聚体排第 2",
+          "en": "Same paper, Table 2; ranks 2nd on medium-difficulty oligomers"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 8,
+        "model_label": "AF3-server",
+        "model_id": "model-alphafold3",
+        "site_model": true,
+        "score": "rank 8 of 32 (RNA/DNA multimers)",
+        "score_unit": null,
+        "metric": {
+          "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
+          "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
+        },
+        "eval_set": "CASP16 (2024); CASP17 results pending",
+        "source_type": "third",
+        "date": {
+          "date": "2025-08-25",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+        "note": {
+          "zh": "同一论文表 2；RNA 单体名次无法清晰提取",
+          "en": "Same paper, Table 2; RNA monomer rank not cleanly extractable"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 40,
+        "model_label": "MassiveFold",
+        "model_id": "model-massivefold",
+        "site_model": true,
+        "score": "rank 40 of 110 (domains); rank 30 of 81 (multimers)",
+        "score_unit": null,
+        "metric": {
+          "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
+          "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
+        },
+        "eval_set": "CASP16 (2024); CASP17 results pending",
+        "source_type": "third",
+        "date": {
+          "date": "2025-08-25",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+        "note": {
+          "zh": "同一论文表 2",
+          "en": "Same paper, Table 2"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 1,
+        "model_label": "trRosettaRNA-family server (academic group)",
+        "model_id": "model-rna-structure-models",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
+          "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
+        },
+        "eval_set": "CASP16 (2024); CASP17 results pending",
+        "source_type": "third",
+        "date": {
+          "date": "2025-08-25",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+        "note": {
+          "zh": "结构域类（GDT_TS）点名第一的组；据本站笔记为 trRosettaRNA 系服务器，属组非模型；RNA 与寡聚体类第一为其他学术组",
+          "en": "Named top group for domains (GDT_TS); a trRosettaRNA-family server per site note, a group not a model; RNA and oligomer tops are other academic groups"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "Yang-Multimer",
+        "model_id": null,
+        "site_model": false,
+        "score": "rank 2 of 86 (protein multimers, first-designated models), SUM Z 14.53 over 37 targets; best-model view 19.03, rank 1",
+        "score_unit": null,
+        "metric": {
+          "zh": "CASP16 寡聚体官方组排名：评估方公式为 ICS、IPS、QSbest、DockQ_wave、LDDT、TM 六项 z 分之和，只计 z>-2",
+          "en": "Official CASP16 multimer group ranking: the assessors' sum of z-scores over ICS, IPS, QSbest, DockQ_wave, LDDT and TM, counting z>-2"
+        },
+        "eval_set": "CASP16 (2024) multimer targets, all difficulty classes, CASP groups",
+        "source_type": "board",
+        "date": {
+          "date": "2026-12-13",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "官方结果页快照日（赛后静态结果）",
+            "en": "Snapshot date of the official results page (static post-season results)"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://predictioncenter.org/casp16/zscores_multimer.cgi",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://predictioncenter.org/casp16/zscores_multimer.cgi",
+        "note": {
+          "zh": "CASP16 寡聚体类别的官方组排名（评估方公式为六项结构与界面指标 z 分之和，只计 z>-2）中，参赛组 Yang-Multimer 在 37 个靶上按各组指定的第一模型计总 z 分 14.53，在 86 个组中列第 2；按每靶最佳模型计 19.03，列第 1。该组未公开代码或权重，不单独建页。",
+          "en": "In the official CASP16 multimer group ranking (the assessors' sum of z-scores over six structure and interface measures, counting z>-2), the group Yang-Multimer scored 14.53 over 37 targets using each group's first-designated models, 2nd of 86 groups, and 19.03 using the best model per target, 1st. The group released no code or weights, so it has no page of its own."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "CASP 无单一总榜，CASP17 尚未出结果。",
+      "en": "CASP has no single overall board and CASP17 results are not out yet."
+    },
+    "caveat": {
+      "zh": "CASP17 结果预计 2026-11-30 上线，尚无排名；CASP16 无单一总榜；其他本站模型多为对 CASP15/16 靶的回顾性自报，不可比。",
+      "en": "CASP17 results due 2026-11-30, no ranking yet. CASP16 has no single overall board; other site models mostly report retrospective numbers on CASP15/16 targets, not comparable."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-massivefold",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "参加 CASP16 的组",
+        "en": "Group took part in CASP16"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-opencomplex2",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://predictioncenter.org/casp16/index.cgi",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "CASP16 参赛并在 CASP16 研讨会报告；未找到官方名次",
+        "en": "CASP16 participant with a talk at the CASP16 meeting; official ranks not found"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-rna-structure-models",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://www.nature.com/articles/s41592-024-02487-0",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "家族条目：trRosettaRNA2（服务器）参加 CASP16；RhoFold+ 为 CASP15 回顾性评测",
+        "en": "Family entry: trRosettaRNA2 (server) took part in CASP16; RhoFold+ is a CASP15 retrospective evaluation"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-alphafold3",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "AF3 论文事后使用 CASP15 RNA 靶；CASP16 中 AF3 仅为其他组管线的组件，无自有条目",
+        "en": "AF3 paper used CASP15 RNA targets post hoc; in CASP16 AF3 is only a component of other groups, no own entry"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-aqaffinity",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "事后使用 CASP16 L1000/L3000，只有图；L3000 与训练集重叠",
+        "en": "CASP16 L1000/L3000 post hoc, figure only, L3000 overlaps training"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-boltz-2",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "回顾性使用 CASP16 亲和力数据（2 个靶点、140 对），非盲测参赛",
+        "en": "Retrospective CASP16 affinity data (2 targets, 140 pairs); not a blind participation"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-chai-1",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": null,
+      "evidence_site_page_only": true,
+      "confidence": "medium",
+      "verification": "unverified",
+      "note": {
+        "zh": "CASP15 单体 lDDT，仅二手转述；事后评测",
+        "en": "CASP15 monomer LDDT, second-hand quote only; post hoc"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-esm3",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "CASP14/15 时间切分的事后评测",
+        "en": "CASP14/15 time-split post hoc"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-isodde",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://zenodo.org/records/18606681",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "事后使用 CASP16 盲测亲和力数据，只有图",
+        "en": "CASP16 blind affinity data used post hoc, figure only"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-nesso-1",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "第七轮补入的遗漏候选，审阅确认。",
+        "en": "Added as a missing candidate in round 7 and confirmed in review."
+      },
+      "resolution": {
+        "zh": "事后使用已公开的亲和力集（140 个复合物、2 个靶点），不是盲测参赛；与 [[m:model-dplm-2|DPLM-2]] × [[b:bench-15-cameo|CAMEO]] 采用同一规则。",
+        "en": "Post-hoc use of the released affinity set (140 complexes, 2 targets), not participation in the blind round; the same rule applies to [[m:model-dplm-2|DPLM-2]] × [[b:bench-15-cameo|CAMEO]]."
+      }
+    },
+    {
+      "model_id": "model-neuralplexer3",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2412.10743v2",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "矩阵标为自报，但页面证据只有 CASP15 RNA，与 [[b:bench-25-rnapuzzles|RNA-Puzzles]] 列重复",
+        "en": "Matrix marks a self-report, but page evidence is only CASP15 RNA, duplicated from the [[b:bench-25-rnapuzzles|RNA-Puzzles]] column"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-openfold3",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://github.com/aqlaboratory/openfold-3",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "CASP16 蛋白/RNA 单体，仅 README 图示，事后评测",
+        "en": "CASP16 protein/RNA monomers, README figure only, post hoc"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-profluent-e1",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.11.12.688125v1.full",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "CASP15 接触图评测，数值未取到",
+        "en": "CASP15 contact maps, numbers not retrieved"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-terrabind",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2602.07735",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "CASP16 亲和力回顾性评测",
+        "en": "Retrospective CASP16 affinity evaluation"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-xtrimopglm",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/abs/2401.06199",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "CASP15（n=56）事后评测",
+        "en": "Post hoc on CASP15 (n=56)"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-enchant-v1-v2",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://www.iambic.ai/news/enchant-3",
+      "evidence_site_page_only": false,
+      "confidence": "low",
+      "verification": "disputed",
+      "note": {
+        "zh": "v3 页面称用本赛留出结构，只有图、无协议；从合并候选拆出，保持未证实。",
+        "en": "v3 page claims held-out structures from this round, figure only, no protocol; split from a combined candidate and kept unconfirmed."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-rfaa",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "论文明言该计算未在盲测条件下进行，结果不能视为真正的 CASP 结果",
+        "en": "The paper states the calculations were not blinded and cannot be viewed as true CASP results"
+      },
+      "resolution": {
+        "zh": "不是参赛组；评估方事后运行的对照基线",
+        "en": "Not a participating group; a baseline the assessors ran after the round"
+      }
+    },
+    {
+      "model_id": "model-cluspro",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "评估论文说明两个组名为同一方法、不同参数；分数未在此转引",
+        "en": "The assessment paper says the two group names are one method with different parameters; no score is quoted here"
+      },
+      "resolution": {
+        "zh": "两个 CASP 组名合并为一个模型",
+        "en": "Two CASP group names merged into one model"
+      }
+    },
+    {
+      "model_id": "model-multicom4",
+      "relation_type": "official-participation",
+      "source_type": "self",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "同一论文称阶段 1 中 MULTICOM_human 位列 88 个预测组第 4（总 Z 分 82.15）",
+        "en": "The same paper reports MULTICOM_human 4th of 88 predictors in Phase 1 (total Z 82.15)"
+      },
+      "resolution": {
+        "zh": "CASP 登记的组名是 MULTICOM_human、MULTICOM_AI 等，MULTICOM4 是这些组背后的系统",
+        "en": "CASP lists the groups MULTICOM_human, MULTICOM_AI and others; MULTICOM4 is the system behind them"
+      }
+    },
+    {
+      "model_id": "model-colabfold",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://predictioncenter.org/casp16/zscores_final.cgi",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "排名第 42；同表另有 colabfold 组排名第 52，得分 16.1454；榜首 Yang-Server 为 40.8978（74 个域）",
+        "en": "Rank 42; the group colabfold in the same table ranks 52 with 16.1454; the leader Yang-Server has 40.8978 (74 domains)"
+      },
+      "resolution": {
+        "zh": "CASP15 有 ColabFold 的提交；CASP16 的 colabfold_baseline 是由评估方运行的基线，另要求 Model 6 统一使用其 MSA；CASP14 数字是论文自报的回溯",
+        "en": "ColabFold submitted in CASP15; in CASP16 colabfold_baseline is a baseline run by the assessors and its MSAs were required for Model 6; the CASP14 figures are a self-reported retrospective run"
+      }
+    },
+    {
+      "model_id": "model-vfold",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://predictioncenter.org/casp16/zscores_rna.cgi",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "排名第 1；平均 z 0.8262（第 3）；同表第 2 名 GuangzhouRNA-human 为 23.1442",
+        "en": "Rank 1; average z 0.8262 (3rd); the second-placed GuangzhouRNA-human has 23.1442"
+      },
+      "resolution": {
+        "zh": "榜上的 Vfold 是人工参与的 CASP16 组（组码 481，含 AlphaFold3），不等于 Vfold-Pipeline 服务器单独的成绩",
+        "en": "The Vfold on the board is the human-in-the-loop CASP16 group (code 481, including AlphaFold3), not the Vfold-Pipeline server alone"
+      }
+    }
   ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "两年一届的蛋白结构预测盲测；增量价值已转向复合物、RNA、配体与构象系综。",
-  "en": "Biennial blind test of protein structure prediction; remaining gains lie in complexes, RNA, ligands and ensembles."
- },
- "first_release": {
-  "date": "1994",
-  "precision": "year",
-  "year_hint": null,
-  "basis": {
-   "zh": "首届 CASP（CASP1）于 1994 年举行，仅有年份证据；会议月份无出处，会议结束日不作首发。",
-   "en": "First CASP round (CASP1), 1994; year-only evidence. The meeting month is not sourced and a conference end date is never used as first release."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 20,
+    "by_relation": {
+      "official-participation": 7,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 13,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 1
+    }
   },
-  "event_kind": "challenge-open",
-  "timestamp_utc": null,
-  "source_url": "https://predictioncenter.org/casp1-9/index.cgi",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": {
-   "date": "1994",
-   "precision": "year",
-   "year_hint": null,
-   "basis": {
-    "zh": "首届 CASP（CASP1）于 1994 年举行，仅有年份证据；会议月份无出处，会议结束日不作首发。",
-    "en": "First CASP round (CASP1), 1994; year-only evidence. The meeting month is not sourced and a conference end date is never used as first release."
-   },
-   "event_kind": "challenge-open",
-   "timestamp_utc": null,
-   "source_url": "https://predictioncenter.org/casp1-9/index.cgi",
-   "verification": "verified",
-   "note": null
+  "how_to_use": {
+    "zh": "CASP17 预测季已结束，下一届预计 2028 年（未公告）。已揭盲的 CASP14–16 靶点可作回顾集，前提是训练截止早于靶点释放日；可用官方 LGA、lDDT 与 OpenStructure 自评。报告须写明届次、赛道、靶点数、取 model 1 还是 best-of-5，以及训练截止。",
+    "en": "CASP17's prediction season is closed; the next round is presumably 2028 (not announced). Released CASP14–16 targets can serve as a retrospective set if the training cutoff predates target release; score with the official LGA, lDDT and OpenStructure tools. Report round, track, number of targets, model 1 versus best-of-5, and training cutoff."
   },
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-09-11",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "CASP17 预测季结束（官方页）",
-   "en": "CASP17 prediction season ended (official page)"
-  },
-  "event_kind": "new-round",
-  "timestamp_utc": null,
-  "source_url": "https://predictioncenter.org/casp17/index.cgi",
-  "verification": "verified",
-  "note": {
-   "zh": "会议日期说法不一：官方页称结果 11-30 上线、会议 12-01 至 05",
-   "en": "Dates differ across sources: official page says results online 11-30, meeting 12-01 to 12-05"
-  },
-  "description": {
-   "zh": "CASP17 预测季于 2026-09-11 结束，评估进行中；结果预计 2026-11-30 上线，现场会议 2026-12-01 至 05（罗马）。",
-   "en": "CASP17 prediction season ended 2026-09-11; assessment under way; results due online 2026-11-30, meeting in Rome 2026-12-01 to 05."
-  }
- },
- "next_expected": {
-  "date": "2026-11-30",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "组织方公告：CASP17 结果上线日",
-   "en": "Organizer announcement: CASP17 results go online"
-  },
-  "event_kind": "results-published",
-  "timestamp_utc": null,
-  "source_url": "https://predictioncenter.org/casp17/index.cgi",
-  "verification": "partial",
-  "note": {
-   "zh": "CASP18 预计 2028 年，尚未公告",
-   "en": "CASP18 presumably 2028, not announced"
-  }
- },
- "next_expected_null_reason": null,
- "status": "active",
- "status_note": {
-  "zh": "活跃：CASP17 结果待公布；资金依赖少数资助方",
-  "en": "Active; CASP17 results pending; funding depends on few sponsors"
- },
- "scale": {
-  "summary": {
-   "zh": "CASP16：210 个注册组（162 专家 + 48 服务器）；药企配体赛道 233 个姿态靶、140 个亲和力靶。",
-   "en": "CASP16: 210 registered groups (162 expert + 48 server); pharma ligand track 233 pose and 140 affinity targets."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "注册组",
-     "en": "Registered groups"
-    },
-    "value": "210",
-    "unit": "groups",
-    "version": "CASP16"
-   },
-   {
-    "label": {
-     "zh": "专家组 / 服务器",
-     "en": "Expert / server groups"
-    },
-    "value": "162 / 48",
-    "unit": "groups",
-    "version": "CASP16"
-   },
-   {
-    "label": {
-     "zh": "蛋白三级结构靶",
-     "en": "Protein tertiary targets"
-    },
-    "value": "156",
-    "unit": "targets",
-    "version": "CASP16"
-   },
-   {
-    "label": {
-     "zh": "寡聚体靶",
-     "en": "Multimer targets"
-    },
-    "value": "108",
-    "unit": "targets",
-    "version": "CASP16"
-   },
-   {
-    "label": {
-     "zh": "RNA 靶",
-     "en": "RNA targets"
-    },
-    "value": "52",
-    "unit": "targets",
-    "version": "CASP16"
-   },
-   {
-    "label": {
-     "zh": "药企配体姿态靶",
-     "en": "Pharma ligand pose targets"
-    },
-    "value": "233",
-    "unit": "targets",
-    "version": "CASP16"
-   },
-   {
-    "label": {
-     "zh": "药企亲和力靶（第二阶段）",
-     "en": "Pharma affinity targets (stage 2)"
-    },
-    "value": "140 (110)",
-    "unit": "targets",
-    "version": "CASP16"
-   }
-  ]
- },
- "wetlab_refresh": "new",
- "wetlab_note": {
-  "zh": "每两年一届，真值为结构生物学家提供的未公开实验结构；新真值只能通过参加下一届获得。",
-  "en": "Biennial; truth comes from unpublished experimental structures donated by structural biologists; new truth only by entering the next round."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "在实验结构公开前，从序列盲测预测蛋白、复合物、RNA、配体姿态与亲和力及构象系综。",
-   "en": "Blind prediction, before release, of protein, complex, RNA, ligand pose and affinity, and ensemble structures from sequence."
-  },
-  "truth": {
-   "zh": "X 射线、冷冻电镜、NMR 解出但评估前保密的实验结构。",
-   "en": "X-ray, cryo-EM and NMR structures held unpublished until assessment."
-  },
-  "metric_primary": {
-   "zh": "按类别的官方 z-score 累加排名",
-   "en": "Official per-category z-score ranking"
-  },
-  "metric_secondary": [
-   {
-    "zh": "单体 GDT_TS、lDDT",
-    "en": "Monomers: GDT_TS, lDDT"
-   },
-   {
-    "zh": "复合物 QS、DockQ、ICS",
-    "en": "Complexes: QS, DockQ, ICS"
-   },
-   {
-    "zh": "RNA TM-score、INF",
-    "en": "RNA: TM-score, INF"
-   },
-   {
-    "zh": "配体 LDDT-PLI 与亲和力排序",
-    "en": "Ligands: LDDT-PLI and affinity ranking"
-   }
+  "pairs_with": [
+    "bench-15-cameo",
+    "bench-22-capri",
+    "bench-05-posebusters",
+    "bench-25-rnapuzzles",
+    "bench-02-proteingym"
   ],
-  "version_traps": {
-   "zh": "赛道随届变化、assessor 每届更换，跨届不严格可比；训练截止晚于某届的模型对该届不再盲。",
-   "en": "Tracks change by round and assessors rotate, so rounds are not strictly comparable; models trained after a round are not blind to it."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "no-ranking",
-  "metric": {
-   "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
-   "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
-  },
-  "eval_set": "CASP16 (2024); CASP17 results pending",
-  "snapshot_date": {
-   "date": "2025-08-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日；自报或第三方排名取最新条目日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://predictioncenter.org/casp17/index.cgi",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://predictioncenter.org/casp17/index.cgi",
-  "entries": [
-   {
-    "rank": 13,
-    "model_label": "AF3-server",
-    "model_id": "model-alphafold3",
-    "site_model": true,
-    "score": "rank 13 of 110 (protein domains, all); avg GDT_TS 87.1 (top-ranked models)",
-    "score_unit": null,
-    "metric": {
-     "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
-     "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
+  "caveats": [
+    {
+      "zh": "复合物、RNA、配体赛道靶数少，排名对少数靶点敏感，多数结果无置信区间。",
+      "en": "Complex, RNA and ligand tracks have few targets, so rankings hinge on a handful of targets and rarely carry confidence intervals."
     },
-    "eval_set": "CASP16 (2024); CASP17 results pending",
-    "source_type": "third",
-    "date": {
-     "date": "2025-08-25",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-     "verification": "verified",
-     "note": null
+    {
+      "zh": "单体精度已接近实验不确定性，增量转向复合物、RNA、配体与系综。",
+      "en": "Single-chain accuracy is near experimental uncertainty; remaining headroom is in complexes, RNA, ligands and ensembles."
     },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-    "note": {
-     "zh": "CASP16 中 AF3 的评估论文（Proteins 2026）表 2；AF2 类方法约 85.5",
-     "en": "CASP16 AF3 assessment paper (Proteins 2026), Table 2; AF2-based methods about 85.5"
+    {
+      "zh": "训练截止晚于某届的模型对该届靶点不再盲；事后评估须核对训练截止与靶点释放日。",
+      "en": "Models trained after a round are not blind to its targets; post hoc use must check training cutoff against target release dates."
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 10,
-    "model_label": "AF3-server",
-    "model_id": "model-alphafold3",
-    "site_model": true,
-    "score": "rank 10 of 81 (protein multimers, all); avg DockQ 0.53 (first-ranked models)",
-    "score_unit": null,
-    "metric": {
-     "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
-     "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
+    {
+      "zh": "资金脆弱：NIH 资助 2025-07 到期后，由被评估领域的一家头部开发方一次性捐赠续命（媒体报道，金额未披露）。",
+      "en": "Funding is fragile: after the NIH grant lapsed in 2025-07, a one-off donation from a leading developer in the field filled the gap (press report; amount undisclosed)."
     },
-    "eval_set": "CASP16 (2024); CASP17 results pending",
-    "source_type": "third",
-    "date": {
-     "date": "2025-08-25",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-    "note": {
-     "zh": "同一论文表 2；中等难度寡聚体排第 2",
-     "en": "Same paper, Table 2; ranks 2nd on medium-difficulty oligomers"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 8,
-    "model_label": "AF3-server",
-    "model_id": "model-alphafold3",
-    "site_model": true,
-    "score": "rank 8 of 32 (RNA/DNA multimers)",
-    "score_unit": null,
-    "metric": {
-     "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
-     "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
-    },
-    "eval_set": "CASP16 (2024); CASP17 results pending",
-    "source_type": "third",
-    "date": {
-     "date": "2025-08-25",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-    "note": {
-     "zh": "同一论文表 2；RNA 单体名次无法清晰提取",
-     "en": "Same paper, Table 2; RNA monomer rank not cleanly extractable"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 40,
-    "model_label": "MassiveFold",
-    "model_id": "model-massivefold",
-    "site_model": true,
-    "score": "rank 40 of 110 (domains); rank 30 of 81 (multimers)",
-    "score_unit": null,
-    "metric": {
-     "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
-     "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
-    },
-    "eval_set": "CASP16 (2024); CASP17 results pending",
-    "source_type": "third",
-    "date": {
-     "date": "2025-08-25",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-    "note": {
-     "zh": "同一论文表 2",
-     "en": "Same paper, Table 2"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 1,
-    "model_label": "trRosettaRNA-family server (academic group)",
-    "model_id": "model-rna-structure-models",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "CASP16 各类别官方 z-score（Z>-2）排名；结构域 GDT_TS、寡聚体 DockQ、RNA TM-score",
-     "en": "CASP16 rank by official z-score (Z>-2) per category; GDT_TS (domains), DockQ (oligomers), TM-score (RNA)"
-    },
-    "eval_set": "CASP16 (2024); CASP17 results pending",
-    "source_type": "third",
-    "date": {
-     "date": "2025-08-25",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-    "note": {
-     "zh": "结构域类（GDT_TS）点名第一的组；据本站笔记为 trRosettaRNA 系服务器，属组非模型；RNA 与寡聚体类第一为其他学术组",
-     "en": "Named top group for domains (GDT_TS); a trRosettaRNA-family server per site note, a group not a model; RNA and oligomer tops are other academic groups"
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "Yang-Multimer",
-    "model_id": null,
-    "site_model": false,
-    "score": "rank 2 of 86 (protein multimers, first-designated models), SUM Z 14.53 over 37 targets; best-model view 19.03, rank 1",
-    "score_unit": null,
-    "metric": {
-     "zh": "CASP16 寡聚体官方组排名：评估方公式为 ICS、IPS、QSbest、DockQ_wave、LDDT、TM 六项 z 分之和，只计 z>-2",
-     "en": "Official CASP16 multimer group ranking: the assessors' sum of z-scores over ICS, IPS, QSbest, DockQ_wave, LDDT and TM, counting z>-2"
-    },
-    "eval_set": "CASP16 (2024) multimer targets, all difficulty classes, CASP groups",
-    "source_type": "board",
-    "date": {
-     "date": "2026-12-13",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "官方结果页快照日（赛后静态结果）",
-      "en": "Snapshot date of the official results page (static post-season results)"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://predictioncenter.org/casp16/zscores_multimer.cgi",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://predictioncenter.org/casp16/zscores_multimer.cgi",
-    "note": {
-     "zh": "CASP16 寡聚体类别的官方组排名（评估方公式为六项结构与界面指标 z 分之和，只计 z>-2）中，参赛组 Yang-Multimer 在 37 个靶上按各组指定的第一模型计总 z 分 14.53，在 86 个组中列第 2；按每靶最佳模型计 19.03，列第 1。该组未公开代码或权重，不单独建页。",
-     "en": "In the official CASP16 multimer group ranking (the assessors' sum of z-scores over six structure and interface measures, counting z>-2), the group Yang-Multimer scored 14.53 over 37 targets using each group's first-designated models, 2nd of 86 groups, and 19.03 using the best model per target, 1st. The group released no code or weights, so it has no page of its own."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "zh": "不测湿实验命中率；结构精度到药物发现命中率的因果证据弱。",
+      "en": "Does not measure wet-lab hit rates; causal evidence from structure accuracy to discovery hit rates is weak."
+    }
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "CASP 无单一总榜，CASP17 尚未出结果。",
-   "en": "CASP has no single overall board and CASP17 results are not out yet."
-  },
-  "caveat": {
-   "zh": "CASP17 结果预计 2026-11-30 上线，尚无排名；CASP16 无单一总榜；其他本站模型多为对 CASP15/16 靶的回顾性自报，不可比。",
-   "en": "CASP17 results due 2026-11-30, no ranking yet. CASP16 has no single overall board; other site models mostly report retrospective numbers on CASP15/16 targets, not comparable."
-  },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-massivefold",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "参加 CASP16 的组",
-    "en": "Group took part in CASP16"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-opencomplex2",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://predictioncenter.org/casp16/index.cgi",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "CASP16 参赛并在 CASP16 研讨会报告；未找到官方名次",
-    "en": "CASP16 participant with a talk at the CASP16 meeting; official ranks not found"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-rna-structure-models",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://www.nature.com/articles/s41592-024-02487-0",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "家族条目：trRosettaRNA2（服务器）参加 CASP16；RhoFold+ 为 CASP15 回顾性评测",
-    "en": "Family entry: trRosettaRNA2 (server) took part in CASP16; RhoFold+ is a CASP15 retrospective evaluation"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-alphafold3",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168924/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "AF3 论文事后使用 CASP15 RNA 靶；CASP16 中 AF3 仅为其他组管线的组件，无自有条目",
-    "en": "AF3 paper used CASP15 RNA targets post hoc; in CASP16 AF3 is only a component of other groups, no own entry"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-aqaffinity",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "事后使用 CASP16 L1000/L3000，只有图；L3000 与训练集重叠",
-    "en": "CASP16 L1000/L3000 post hoc, figure only, L3000 overlaps training"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-boltz-2",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "回顾性使用 CASP16 亲和力数据（2 个靶点、140 对），非盲测参赛",
-    "en": "Retrospective CASP16 affinity data (2 targets, 140 pairs); not a blind participation"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-chai-1",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": null,
-   "evidence_site_page_only": true,
-   "confidence": "medium",
-   "verification": "unverified",
-   "note": {
-    "zh": "CASP15 单体 lDDT，仅二手转述；事后评测",
-    "en": "CASP15 monomer LDDT, second-hand quote only; post hoc"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-esm3",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583v2.full",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "CASP14/15 时间切分的事后评测",
-    "en": "CASP14/15 time-split post hoc"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-isodde",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://zenodo.org/records/18606681",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "事后使用 CASP16 盲测亲和力数据，只有图",
-    "en": "CASP16 blind affinity data used post hoc, figure only"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-nesso-1",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "第七轮补入的遗漏候选，审阅确认。",
-    "en": "Added as a missing candidate in round 7 and confirmed in review."
-   },
-   "resolution": {
-    "zh": "事后使用已公开的亲和力集（140 个复合物、2 个靶点），不是盲测参赛；与 [[m:model-dplm-2|DPLM-2]] × [[b:bench-15-cameo|CAMEO]] 采用同一规则。",
-    "en": "Post-hoc use of the released affinity set (140 complexes, 2 targets), not participation in the blind round; the same rule applies to [[m:model-dplm-2|DPLM-2]] × [[b:bench-15-cameo|CAMEO]]."
-   }
-  },
-  {
-   "model_id": "model-neuralplexer3",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2412.10743v2",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "矩阵标为自报，但页面证据只有 CASP15 RNA，与 [[b:bench-25-rnapuzzles|RNA-Puzzles]] 列重复",
-    "en": "Matrix marks a self-report, but page evidence is only CASP15 RNA, duplicated from the [[b:bench-25-rnapuzzles|RNA-Puzzles]] column"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-openfold3",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://github.com/aqlaboratory/openfold-3",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "CASP16 蛋白/RNA 单体，仅 README 图示，事后评测",
-    "en": "CASP16 protein/RNA monomers, README figure only, post hoc"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-profluent-e1",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.1101/2025.11.12.688125v1.full",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "CASP15 接触图评测，数值未取到",
-    "en": "CASP15 contact maps, numbers not retrieved"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-terrabind",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2602.07735",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "CASP16 亲和力回顾性评测",
-    "en": "Retrospective CASP16 affinity evaluation"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-xtrimopglm",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/abs/2401.06199",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "CASP15（n=56）事后评测",
-    "en": "Post hoc on CASP15 (n=56)"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-enchant-v1-v2",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://www.iambic.ai/news/enchant-3",
-   "evidence_site_page_only": false,
-   "confidence": "low",
-   "verification": "disputed",
-   "note": {
-    "zh": "v3 页面称用本赛留出结构，只有图、无协议；从合并候选拆出，保持未证实。",
-    "en": "v3 page claims held-out structures from this round, figure only, no protocol; split from a combined candidate and kept unconfirmed."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-rfaa",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "论文明言该计算未在盲测条件下进行，结果不能视为真正的 CASP 结果",
-    "en": "The paper states the calculations were not blinded and cannot be viewed as true CASP results"
-   },
-   "resolution": {
-    "zh": "不是参赛组；评估方事后运行的对照基线",
-    "en": "Not a participating group; a baseline the assessors ran after the round"
-   }
-  },
-  {
-   "model_id": "model-cluspro",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "评估论文说明两个组名为同一方法、不同参数；分数未在此转引",
-    "en": "The assessment paper says the two group names are one method with different parameters; no score is quoted here"
-   },
-   "resolution": {
-    "zh": "两个 CASP 组名合并为一个模型",
-    "en": "Two CASP group names merged into one model"
-   }
-  },
-  {
-   "model_id": "model-multicom4",
-   "relation_type": "official-participation",
-   "source_type": "self",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354153/",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "同一论文称阶段 1 中 MULTICOM_human 位列 88 个预测组第 4（总 Z 分 82.15）",
-    "en": "The same paper reports MULTICOM_human 4th of 88 predictors in Phase 1 (total Z 82.15)"
-   },
-   "resolution": {
-    "zh": "CASP 登记的组名是 MULTICOM_human、MULTICOM_AI 等，MULTICOM4 是这些组背后的系统",
-    "en": "CASP lists the groups MULTICOM_human, MULTICOM_AI and others; MULTICOM4 is the system behind them"
-   }
-  },
-  {
-   "model_id": "model-colabfold",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://predictioncenter.org/casp16/zscores_final.cgi",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "排名第 42；同表另有 colabfold 组排名第 52，得分 16.1454；榜首 Yang-Server 为 40.8978（74 个域）",
-    "en": "Rank 42; the group colabfold in the same table ranks 52 with 16.1454; the leader Yang-Server has 40.8978 (74 domains)"
-   },
-   "resolution": {
-    "zh": "CASP15 有 ColabFold 的提交；CASP16 的 colabfold_baseline 是由评估方运行的基线，另要求 Model 6 统一使用其 MSA；CASP14 数字是论文自报的回溯",
-    "en": "ColabFold submitted in CASP15; in CASP16 colabfold_baseline is a baseline run by the assessors and its MSAs were required for Model 6; the CASP14 figures are a self-reported retrospective run"
-   }
-  },
-  {
-   "model_id": "model-vfold",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://predictioncenter.org/casp16/zscores_rna.cgi",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "排名第 1；平均 z 0.8262（第 3）；同表第 2 名 GuangzhouRNA-human 为 23.1442",
-    "en": "Rank 1; average z 0.8262 (3rd); the second-placed GuangzhouRNA-human has 23.1442"
-   },
-   "resolution": {
-    "zh": "榜上的 Vfold 是人工参与的 CASP16 组（组码 481，含 AlphaFold3），不等于 Vfold-Pipeline 服务器单独的成绩",
-    "en": "The Vfold on the board is the human-in-the-loop CASP16 group (code 481, including AlphaFold3), not the Vfold-Pipeline server alone"
-   }
+  "sources": [
+    {
+      "url": "https://predictioncenter.org/casp17/index.cgi",
+      "title": {
+        "zh": "CASP17 官网",
+        "en": "CASP17 official page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://predictioncenter.org/casp16/numbers.cgi",
+      "title": {
+        "zh": "CASP16 官方统计页",
+        "en": "CASP16 official numbers page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://predictioncenter.org/casp1-9/index.cgi",
+      "title": {
+        "zh": "CASP1–9 历届列表",
+        "en": "CASP1–9 round list"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41178755/",
+      "title": {
+        "zh": "CASP16 总览（Proteins 2026）",
+        "en": "CASP16 overview (Proteins 2026)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
+      "title": {
+        "zh": "CASP16 药物类配体评估（Proteins）",
+        "en": "CASP16 pharma ligand assessment (Proteins)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+      "title": {
+        "zh": "CASP16 中 AlphaFold 3 的评估（Proteins 2026）",
+        "en": "AlphaFold 3 in CASP16 (Proteins 2026)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9299164/",
+      "title": {
+        "zh": "CASP14 结构域评估（Proteins 2021）",
+        "en": "CASP14 domain assessment (Proteins 2021)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://www.statnews.com/2025/07/21/casp-new-funding-from-alphafold-developer-google-deepmind-after-nih-grant-runs-out/",
+      "title": {
+        "zh": "STAT：CASP 资金报道",
+        "en": "STAT: CASP funding report"
+      },
+      "kind": "press",
+      "date": null
+    },
+    {
+      "url": "https://events.humanitix.com/casp17",
+      "title": {
+        "zh": "CASP17 会议报名页",
+        "en": "CASP17 meeting registration page"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": "1994-12",
+      "now": "1994",
+      "reason": {
+        "zh": "只有 CASP1 的年份有出处；12 月会议月份无出处，会议结束日也不是首发。",
+        "en": "Only the year of CASP1 is sourced; the December Asilomar meeting month is not, and a meeting end date is not a first release (DATE_AUDIT, FIX_LIST B)."
+      },
+      "source_url": "https://predictioncenter.org/casp1-9/index.cgi",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release_basis",
+      "was": "first CASP (CASP1) meeting at Asilomar, December 1994 (prediction season earlier in 1994)",
+      "now": "first CASP round, 1994 (year-only evidence; prediction season 1994). Meeting month not sourced; conference end date never used as first release.",
+      "reason": {
+        "zh": "依据改为仅年份口径。",
+        "en": "Basis realigned to the year-only value."
+      },
+      "source_url": "https://predictioncenter.org/casp1-9/index.cgi",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "scale",
+      "was": "209 groups registered, ~300 targets, 200+ pharma co-crystals, ~160 affinity data",
+      "now": "210 groups registered (162 expert + 48 server); 233 pharma pose ligand targets; 140 pharma affinity targets (110 at stage 2); 156 tertiary + 108 multimer + 52 RNA targets; no single ~300-target figure",
+      "reason": {
+        "zh": "官方统计页给出 210 个注册组、233 个姿态靶与 140 个亲和力靶；\"约 300 靶\"在官方页不存在。",
+        "en": "The official numbers page gives 210 registered groups, 233 pose targets and 140 affinity targets; no \"~300 targets\" figure exists there."
+      },
+      "source_url": "https://predictioncenter.org/casp16/numbers.cgi",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "models_reported.model-nesso-1",
+      "was": "not listed (zero-pairing list)",
+      "now": "retrospective-dataset-use",
+      "reason": {
+        "zh": "使用已公开的 CASP16 亲和力集属赛后数据复用，不是参赛。",
+        "en": "Use of the released CASP16 affinity set is post-hoc data reuse, not participation."
+      },
+      "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "next_expected",
+    "models_reported[0]",
+    "models_reported[6]",
+    "models_reported[15]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/casp/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 20,
-  "by_relation": {
-   "official-participation": 7,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 13,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 1
-  }
- },
- "how_to_use": {
-  "zh": "CASP17 预测季已结束，下一届预计 2028 年（未公告）。已揭盲的 CASP14–16 靶点可作回顾集，前提是训练截止早于靶点释放日；可用官方 LGA、lDDT 与 OpenStructure 自评。报告须写明届次、赛道、靶点数、取 model 1 还是 best-of-5，以及训练截止。",
-  "en": "CASP17's prediction season is closed; the next round is presumably 2028 (not announced). Released CASP14–16 targets can serve as a retrospective set if the training cutoff predates target release; score with the official LGA, lDDT and OpenStructure tools. Report round, track, number of targets, model 1 versus best-of-5, and training cutoff."
- },
- "pairs_with": [
-  "bench-15-cameo",
-  "bench-22-capri",
-  "bench-05-posebusters",
-  "bench-25-rnapuzzles",
-  "bench-02-proteingym"
- ],
- "caveats": [
-  {
-   "zh": "复合物、RNA、配体赛道靶数少，排名对少数靶点敏感，多数结果无置信区间。",
-   "en": "Complex, RNA and ligand tracks have few targets, so rankings hinge on a handful of targets and rarely carry confidence intervals."
-  },
-  {
-   "zh": "单体精度已接近实验不确定性，增量转向复合物、RNA、配体与系综。",
-   "en": "Single-chain accuracy is near experimental uncertainty; remaining headroom is in complexes, RNA, ligands and ensembles."
-  },
-  {
-   "zh": "训练截止晚于某届的模型对该届靶点不再盲；事后评估须核对训练截止与靶点释放日。",
-   "en": "Models trained after a round are not blind to its targets; post hoc use must check training cutoff against target release dates."
-  },
-  {
-   "zh": "资金脆弱：NIH 资助 2025-07 到期后，由被评估领域的一家头部开发方一次性捐赠续命（媒体报道，金额未披露）。",
-   "en": "Funding is fragile: after the NIH grant lapsed in 2025-07, a one-off donation from a leading developer in the field filled the gap (press report; amount undisclosed)."
-  },
-  {
-   "zh": "不测湿实验命中率；结构精度到药物发现命中率的因果证据弱。",
-   "en": "Does not measure wet-lab hit rates; causal evidence from structure accuracy to discovery hit rates is weak."
-  }
- ],
- "sources": [
-  {
-   "url": "https://predictioncenter.org/casp17/index.cgi",
-   "title": {
-    "zh": "CASP17 官网",
-    "en": "CASP17 official page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://predictioncenter.org/casp16/numbers.cgi",
-   "title": {
-    "zh": "CASP16 官方统计页",
-    "en": "CASP16 official numbers page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://predictioncenter.org/casp1-9/index.cgi",
-   "title": {
-    "zh": "CASP1–9 历届列表",
-    "en": "CASP1–9 round list"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41178755/",
-   "title": {
-    "zh": "CASP16 总览（Proteins 2026）",
-    "en": "CASP16 overview (Proteins 2026)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750038/",
-   "title": {
-    "zh": "CASP16 药物类配体评估（Proteins）",
-    "en": "CASP16 pharma ligand assessment (Proteins)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-   "title": {
-    "zh": "CASP16 中 AlphaFold 3 的评估（Proteins 2026）",
-    "en": "AlphaFold 3 in CASP16 (Proteins 2026)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9299164/",
-   "title": {
-    "zh": "CASP14 结构域评估（Proteins 2021）",
-    "en": "CASP14 domain assessment (Proteins 2021)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://www.statnews.com/2025/07/21/casp-new-funding-from-alphafold-developer-google-deepmind-after-nih-grant-runs-out/",
-   "title": {
-    "zh": "STAT：CASP 资金报道",
-    "en": "STAT: CASP funding report"
-   },
-   "kind": "press",
-   "date": null
-  },
-  {
-   "url": "https://events.humanitix.com/casp17",
-   "title": {
-    "zh": "CASP17 会议报名页",
-    "en": "CASP17 meeting registration page"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": "1994-12",
-   "now": "1994",
-   "reason": {
-    "zh": "只有 CASP1 的年份有出处；12 月会议月份无出处，会议结束日也不是首发。",
-    "en": "Only the year of CASP1 is sourced; the December Asilomar meeting month is not, and a meeting end date is not a first release (DATE_AUDIT, FIX_LIST B)."
-   },
-   "source_url": "https://predictioncenter.org/casp1-9/index.cgi",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release_basis",
-   "was": "first CASP (CASP1) meeting at Asilomar, December 1994 (prediction season earlier in 1994)",
-   "now": "first CASP round, 1994 (year-only evidence; prediction season 1994). Meeting month not sourced; conference end date never used as first release.",
-   "reason": {
-    "zh": "依据改为仅年份口径。",
-    "en": "Basis realigned to the year-only value."
-   },
-   "source_url": "https://predictioncenter.org/casp1-9/index.cgi",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "scale",
-   "was": "209 groups registered, ~300 targets, 200+ pharma co-crystals, ~160 affinity data",
-   "now": "210 groups registered (162 expert + 48 server); 233 pharma pose ligand targets; 140 pharma affinity targets (110 at stage 2); 156 tertiary + 108 multimer + 52 RNA targets; no single ~300-target figure",
-   "reason": {
-    "zh": "官方统计页给出 210 个注册组、233 个姿态靶与 140 个亲和力靶；\"约 300 靶\"在官方页不存在。",
-    "en": "The official numbers page gives 210 registered groups, 233 pose targets and 140 affinity targets; no \"~300 targets\" figure exists there."
-   },
-   "source_url": "https://predictioncenter.org/casp16/numbers.cgi",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "models_reported.model-nesso-1",
-   "was": "not listed (zero-pairing list)",
-   "now": "retrospective-dataset-use",
-   "reason": {
-    "zh": "使用已公开的 CASP16 亲和力集属赛后数据复用，不是参赛。",
-    "en": "Use of the released CASP16 affinity set is post-hoc data reuse, not participation."
-   },
-   "source_url": "https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "next_expected",
-  "models_reported[0]",
-  "models_reported[6]",
-  "models_reported[15]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-01-casp/",
-  "en": "/bio/benchmark/benchmarks/casp/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

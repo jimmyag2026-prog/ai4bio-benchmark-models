@@ -1,436 +1,429 @@
 {
- "id": "model-harmony",
- "kind": "model",
- "short_slug": "harmony",
- "names": {
-  "display": {
-   "zh": "Harmony",
-   "en": "Harmony"
+  "id": "model-harmony",
+  "kind": "model",
+  "short_slug": "harmony",
+  "names": {
+    "display": {
+      "zh": "Harmony",
+      "en": "Harmony"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文与仓库只用 Harmony 这一名称，未给展开",
+      "en": "Papers and repository use only the name Harmony and give no expansion"
+    },
+    "aliases": [
+      "Harmony",
+      "harmony",
+      "Harmony2",
+      "RunHarmony"
+    ],
+    "ambiguous_aliases": [
+      "harmonypy"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文与仓库只用 Harmony 这一名称，未给展开",
-   "en": "Papers and repository use only the name Harmony and give no expansion"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "Harmony v1 (2019 algorithm; R package 0.1 to 1.2)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2018-11-04",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "bioRxiv 预印本 v1",
+            "en": "bioRxiv preprint v1"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/461954",
+          "verification": "verified",
+          "note": {
+            "zh": "v1 题名为 flexible，v2 起改为 accurate",
+            "en": "The v1 title says flexible; accurate appears from v2"
+          }
+        }
+      },
+      {
+        "name": "Harmony2 (2026 algorithm update; R package 2.x)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-03-18",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "Harmony2 的 bioRxiv 预印本 v1",
+            "en": "Harmony2 bioRxiv preprint v1"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.16.711825",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "一条记录覆盖 v1 与 Harmony2；二者算法有改动，引用数字须写明版本",
+      "en": "One record covers v1 and Harmony2; the algorithm changed between them, so cite numbers with the version"
+    }
   },
-  "aliases": [
-   "Harmony",
-   "harmony",
-   "Harmony2",
-   "RunHarmony"
+  "family_null_reason": null,
+  "domain": "single-cell",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "把单细胞数据投影到共同嵌入空间、去除批次与数据集差异的 R 包",
+    "en": "R package that projects single-cell data into a shared embedding to remove batch and dataset differences"
+  },
+  "org": {
+    "names": [
+      "Brigham and Women's Hospital (Division of Genetics; Center for Data Sciences)",
+      "Harvard Medical School (Department of Biomedical Informatics)",
+      "Broad Institute of MIT and Harvard",
+      "Gene Lay Institute of Immunology and Inflammation (Brigham and Women's Hospital and Massachusetts General Hospital)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": [
-   "harmonypy"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "Harmony v1 (2019 algorithm; R package 0.1 to 1.2)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2018-11-04",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "model_class": {
+    "zh": "单细胞批次整合算法（R 包）",
+    "en": "Single-cell batch-integration algorithm"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "GPL-3 (DESCRIPTION and CRAN; the repository has no LICENSE file, so GitHub reports NOASSERTION)",
+    "license_changed": null,
+    "note": {
+      "zh": "许可来自 DESCRIPTION 的 GPL-3；这是算法而非预训练模型，没有权重",
+      "en": "The licence comes from the GPL-3 field in DESCRIPTION; this is an algorithm, not a pre-trained model, so there are no weights"
+    }
+  },
+  "first_release": {
+    "date": "2018-11-04",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "bioRxiv 预印本 v1",
       "en": "bioRxiv preprint v1"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/461954",
-     "verification": "verified",
-     "note": {
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/461954",
+    "verification": "verified",
+    "note": {
       "zh": "v1 题名为 flexible，v2 起改为 accurate",
       "en": "The v1 title says flexible; accurate appears from v2"
-     }
     }
-   },
-   {
-    "name": "Harmony2 (2026 algorithm update; R package 2.x)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-03-18",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "Harmony2 的 bioRxiv 预印本 v1",
-      "en": "Harmony2 bioRxiv preprint v1"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.16.711825",
-     "verification": "verified",
-     "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2018-11-04",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/461954",
+      "verification": "verified",
+      "note": {
+        "zh": "v1 题名为 flexible，v2 起改为 accurate",
+        "en": "The v1 title says flexible; accurate appears from v2"
+      }
+    },
+    "journal_online": {
+      "date": "2019-11-18",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Methods 在线发表（Crossref）",
+        "en": "Nature Methods online (Crossref)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41592-019-0619-0",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2020-02-19",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 首个发布 0.1",
+        "en": "First GitHub release 0.1"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2020-02-19T19:03:11Z",
+      "source_url": "https://github.com/immunogenomics/harmony/releases",
+      "verification": "verified",
+      "note": {
+        "zh": "CRAN 首版 0.1.0 为 2021-06-02",
+        "en": "The first CRAN version, 0.1.0, is 2021-06-02"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-10-15",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 标签 v2.1.0（NEWS 登记）",
+      "en": "GitHub tag v2.1.0 (recorded in NEWS)"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": "2026-10-15T18:50:09Z",
+    "source_url": "https://github.com/immunogenomics/harmony/commits/v2.1.0",
+    "verification": "partial",
+    "description": {
+      "zh": "v2.1.0 只修复多协变量时的簇分配；算法层面的大改动在 2026-03 的 Harmony2 预印本与 2.0.x",
+      "en": "v2.1.0 only fixes cluster assignment with several covariates; the larger algorithm update is the 2026-03 Harmony2 preprint and 2.0.x"
+    },
+    "note": {
+      "zh": "未见 GitHub Release；CRAN 最新为 2.0.5（2026-06-12）",
+      "en": "No GitHub Release; the latest CRAN version is 2.0.5 (2026-06-12)"
     }
-   }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "2026-10 仍有新标签，CRAN 2.0.5 发于 2026-06",
+    "en": "A new tag in 2026-10; CRAN 2.0.5 came out in 2026-06"
+  },
+  "what_it_does": {
+    "zh": "单细胞数据批次整合的算法与 R 包：把来自不同批次、供体或数据集的细胞投影到共同嵌入，使细胞按类型而不是按数据集条件聚在一起。可独立运行，也提供 Seurat 与 SingleCellExperiment 接口；2.x（Harmony2）称可扩展到上亿个细胞。",
+    "en": "An algorithm and R package for batch integration of single-cell data: it projects cells from different batches, donors or datasets into a shared embedding in which cells group by cell type rather than dataset-specific conditions. It runs standalone and has Seurat and SingleCellExperiment interfaces; 2.x (Harmony2) is described as scaling to over 100 million cells."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "no",
+      "detail": {
+        "zh": "无训练数据：对使用者的数据直接运行的算法",
+        "en": "No training data: an algorithm run directly on the user's data"
+      },
+      "source_url": "https://doi.org/10.1038/s41592-019-0619-0"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://doi.org/10.1038/s41592-019-0619-0"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://doi.org/10.1038/s41592-019-0619-0"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://doi.org/10.1038/s41592-019-0619-0"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-09-scib",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "Open Problems batch_integration v2.0.0, 6 CELLxGENE Census datasets, all runs succeeded; method 'harmony' (R package immunogenomics/harmony); scIB-derived metrics, e.g. dkd: asw_batch 0.9066, asw_label 0.6466, ari 0.7867, nmi 0.8322, graph_connectivity 0.977, kbet 0.4251, ilisi 0.333, clisi 1, pcr 0.6805",
+      "source_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "网页是图表，数值读自结果仓库 JSON；结果标注构建标签 build_main，未写包版本，无法判断对应 v1 还是 Harmony2",
+        "en": "The page is chart-only and values come from the results repository JSON; the entry is tagged build_main with no package version, so it cannot be tied to v1 or Harmony2"
+      }
+    }
   ],
-  "boundary": {
-   "zh": "一条记录覆盖 v1 与 Harmony2；二者算法有改动，引用数字须写明版本",
-   "en": "One record covers v1 and Harmony2; the algorithm changed between them, so cite numbers with the version"
-  }
- },
- "family_null_reason": null,
- "domain": "single-cell",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "把单细胞数据投影到共同嵌入空间、去除批次与数据集差异的 R 包",
-  "en": "R package that projects single-cell data into a shared embedding to remove batch and dataset differences"
- },
- "org": {
-  "names": [
-   "Brigham and Women's Hospital (Division of Genetics; Center for Data Sciences)",
-   "Harvard Medical School (Department of Biomedical Informatics)",
-   "Broad Institute of MIT and Harvard",
-   "Gene Lay Institute of Immunology and Inflammation (Brigham and Women's Hospital and Massachusetts General Hospital)"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "scIB 原论文（2022）的整合基准",
+        "en": "Original scIB integration benchmark (2022)"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "论文称 Harmony 在更复杂的真实数据任务上排在方法前三分之一之外；数值在图中，未转引",
+        "en": "The paper says Harmony ranked outside the top third of methods on more complex real-data tasks; values are in figures and not quoted"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "Harmony2 预印本的规模声明",
+        "en": "Harmony2 preprint scale claim"
+      },
+      "category": "capability-claim",
+      "detail": {
+        "zh": "摘要称可扩展到超过 1 亿个细胞与 1,000 多个数据集，无需专用硬件；正文未读",
+        "en": "The abstract says it scales to over 100 million cells and over 1,000 datasets without specialized hardware; the full text was not read"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "单细胞批次整合算法（R 包）",
-  "en": "Single-cell batch-integration algorithm"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "GPL-3 (DESCRIPTION and CRAN; the repository has no LICENSE file, so GitHub reports NOASSERTION)",
-  "license_changed": null,
-  "note": {
-   "zh": "许可来自 DESCRIPTION 的 GPL-3；这是算法而非预训练模型，没有权重",
-   "en": "The licence comes from the GPL-3 field in DESCRIPTION; this is an algorithm, not a pre-trained model, so there are no weights"
-  }
- },
- "first_release": {
-  "date": "2018-11-04",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1",
-   "en": "bioRxiv preprint v1"
+  "claimed_advantage": {
+    "zh": "开发方称（Harmony2 预印本）：可扩展到超过 1 亿个细胞，并减少异质数据中的过度整合。",
+    "en": "Developers report (Harmony2 preprint): scales to over 100 million cells and helps prevent overintegration in heterogeneous data."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/461954",
-  "verification": "verified",
-  "note": {
-   "zh": "v1 题名为 flexible，v2 起改为 accurate",
-   "en": "The v1 title says flexible; accurate appears from v2"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2018-11-04",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/461954",
-   "verification": "verified",
-   "note": {
-    "zh": "v1 题名为 flexible，v2 起改为 accurate",
-    "en": "The v1 title says flexible; accurate appears from v2"
-   }
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "scIB 原论文称 Harmony 在复杂真实数据任务上排在前三分之一之外；Open Problems 批次整合榜 6 个数据集全部运行成功。",
+    "en": "The original scIB paper says Harmony ranked outside the top third on complex real-data tasks; on the Open Problems batch-integration board all 6 datasets ran successfully."
   },
-  "journal_online": {
-   "date": "2019-11-18",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Methods 在线发表（Crossref）",
-    "en": "Nature Methods online (Crossref)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41592-019-0619-0",
-   "verification": "verified",
-   "note": null
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "哈佛医学院与布莱根妇女医院的学术团队，署名单位还含 Broad 研究所与 Gene Lay 免疫与炎症研究所（后者见于 2026 年 Harmony2 预印本）；GitHub 组织为 immunogenomics。",
+      "en": "An academic team at Harvard Medical School and Brigham and Women's Hospital, with the Broad Institute and the Gene Lay Institute of Immunology and Inflammation also listed (the latter on the 2026 Harmony2 preprint); GitHub organisation immunogenomics."
+    },
+    "funding": {
+      "zh": "Harmony2 预印本经 Crossref 登记 NIH 的 K01AR078355、R03LM015261、R03OD039974、OT2OD033759；2019 论文登记 NIH 与罗氏资助。",
+      "en": "Crossref lists NIH grants K01AR078355, R03LM015261, R03OD039974 and OT2OD033759 for the Harmony2 preprint, and NIH and Roche funding for the 2019 paper."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "README 推荐第三方 Python 移植 harmonypy；Open Problems 榜单把它当作另一个方法单独列出。",
+      "en": "The README points to the third-party Python port harmonypy, which the Open Problems board lists as a separate method."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": []
   },
-  "code_release": {
-   "date": "2020-02-19",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 首个发布 0.1",
-    "en": "First GitHub release 0.1"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2020-02-19T19:03:11Z",
-   "source_url": "https://github.com/immunogenomics/harmony/releases",
-   "verification": "verified",
-   "note": {
-    "zh": "CRAN 首版 0.1.0 为 2021-06-02",
-    "en": "The first CRAN version, 0.1.0, is 2021-06-02"
-   }
+  "reading_notes": [
+    {
+      "zh": "榜单条目是 R 版 harmony；Python 移植 harmonypy 在榜上另列，不能合并。",
+      "en": "The board entry is the R package harmony; the Python port harmonypy is listed separately and must not be merged."
+    },
+    {
+      "zh": "Open Problems 结果只写构建标签，不写包版本，不能当作 Harmony2 的成绩。",
+      "en": "Open Problems results carry only a build tag and no package version, so they cannot be read as Harmony2 scores."
+    },
+    {
+      "zh": "scIB 原论文只给文字名次，数值在图中；批次整合榜的 v2.1.0 候选版（2026-11）也含 Harmony，本记录未登记。",
+      "en": "The original scIB paper gives ranks in words with values in figures; the v2.1.0 candidate board (2026-11) also holds Harmony and is not registered here."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "仓库没有 LICENSE 文件，GPL-3 取自 DESCRIPTION；GitHub 标为 NOASSERTION。",
+      "en": "The repository has no LICENSE file; GPL-3 comes from DESCRIPTION and GitHub reports NOASSERTION."
+    },
+    {
+      "zh": "标签 v2.1.0（2026-10-15）既无 GitHub Release，也不在 CRAN（最新 2.0.5）。",
+      "en": "Tag v2.1.0 (2026-10-15) has no GitHub Release and is not on CRAN, whose latest is 2.0.5."
+    },
+    {
+      "zh": "Harmony2 的规模与过度整合结论只读到摘要，正文与独立评测未核。",
+      "en": "The Harmony2 scale and overintegration claims were read only from the abstract; the full text and independent evaluations were not checked."
+    },
+    {
+      "zh": "首发取 bioRxiv v1（2018-11-04）；仓库 2018-06 创建，不作依据；首个 GitHub 发布为 2020-02。",
+      "en": "First release uses bioRxiv v1 (2018-11-04); the repository was created in 2018-06 and is not used; the first GitHub release is 2020-02."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/461954",
+      "title": {
+        "zh": "bioRxiv 版本记录（API，v1 日期）",
+        "en": "bioRxiv version record (API, v1 date)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1038/s41592-019-0619-0",
+      "title": {
+        "zh": "Harmony 论文（Nature Methods 2019，DOI，经 Crossref 核对）",
+        "en": "Harmony paper (Nature Methods 2019, DOI, checked via Crossref)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.64898/2026.03.16.711825",
+      "title": {
+        "zh": "Harmony2 预印本（DOI，经 Crossref 与 bioRxiv API 核对）",
+        "en": "Harmony2 preprint (DOI, checked via Crossref and the bioRxiv API)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/immunogenomics/harmony",
+      "title": {
+        "zh": "官方仓库（README、DESCRIPTION、NEWS）",
+        "en": "Official repository (README, DESCRIPTION, NEWS)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://cran.r-project.org/package=harmony",
+      "title": {
+        "zh": "CRAN 包页面（版本记录经 crandb 核对）",
+        "en": "CRAN package page (version history checked via crandb)"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "title": {
+        "zh": "Open Problems 批次整合结果 JSON（v2.0.0）",
+        "en": "Open Problems batch-integration results JSON (v2.0.0)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/method_info.json",
+      "title": {
+        "zh": "Open Problems 方法登记（harmony 指向本仓库）",
+        "en": "Open Problems method registry (harmony points to this repository)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748196",
+      "title": {
+        "zh": "scIB 原论文（第三方基准）",
+        "en": "Original scIB paper (third-party benchmark)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "release_milestones.code_release (code before the first GitHub release)",
+    "benchmarks_reported[0] (package version behind the board entry)",
+    "claimed_advantage (read from the abstract only)",
+    "latest_update (v2.1.0 is a tag without a GitHub Release or CRAN version)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/harmony/"
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-10-15",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 标签 v2.1.0（NEWS 登记）",
-   "en": "GitHub tag v2.1.0 (recorded in NEWS)"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "event_kind": "new-version",
-  "timestamp_utc": "2026-10-15T18:50:09Z",
-  "source_url": "https://github.com/immunogenomics/harmony/commits/v2.1.0",
-  "verification": "partial",
-  "description": {
-   "zh": "v2.1.0 只修复多协变量时的簇分配；算法层面的大改动在 2026-03 的 Harmony2 预印本与 2.0.x",
-   "en": "v2.1.0 only fixes cluster assignment with several covariates; the larger algorithm update is the 2026-03 Harmony2 preprint and 2.0.x"
-  },
-  "note": {
-   "zh": "未见 GitHub Release；CRAN 最新为 2.0.5（2026-06-12）",
-   "en": "No GitHub Release; the latest CRAN version is 2.0.5 (2026-06-12)"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "2026-10 仍有新标签，CRAN 2.0.5 发于 2026-06",
-  "en": "A new tag in 2026-10; CRAN 2.0.5 came out in 2026-06"
- },
- "what_it_does": {
-  "zh": "单细胞数据批次整合的算法与 R 包：把来自不同批次、供体或数据集的细胞投影到共同嵌入，使细胞按类型而不是按数据集条件聚在一起。可独立运行，也提供 Seurat 与 SingleCellExperiment 接口；2.x（Harmony2）称可扩展到上亿个细胞。",
-  "en": "An algorithm and R package for batch integration of single-cell data: it projects cells from different batches, donors or datasets into a shared embedding in which cells group by cell type rather than dataset-specific conditions. It runs standalone and has Seurat and SingleCellExperiment interfaces; 2.x (Harmony2) is described as scaling to over 100 million cells."
- },
- "training_data": {
-  "a_public": {
-   "value": "no",
-   "detail": {
-    "zh": "无训练数据：对使用者的数据直接运行的算法",
-    "en": "No training data: an algorithm run directly on the user's data"
-   },
-   "source_url": "https://doi.org/10.1038/s41592-019-0619-0"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://doi.org/10.1038/s41592-019-0619-0"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://doi.org/10.1038/s41592-019-0619-0"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://doi.org/10.1038/s41592-019-0619-0"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-09-scib",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "Open Problems batch_integration v2.0.0, 6 CELLxGENE Census datasets, all runs succeeded; method 'harmony' (R package immunogenomics/harmony); scIB-derived metrics, e.g. dkd: asw_batch 0.9066, asw_label 0.6466, ari 0.7867, nmi 0.8322, graph_connectivity 0.977, kbet 0.4251, ilisi 0.333, clisi 1, pcr 0.6805",
-   "source_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "网页是图表，数值读自结果仓库 JSON；结果标注构建标签 build_main，未写包版本，无法判断对应 v1 还是 Harmony2",
-    "en": "The page is chart-only and values come from the results repository JSON; the entry is tagged build_main with no package version, so it cannot be tied to v1 or Harmony2"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "scIB 原论文（2022）的整合基准",
-    "en": "Original scIB integration benchmark (2022)"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "论文称 Harmony 在更复杂的真实数据任务上排在方法前三分之一之外；数值在图中，未转引",
-    "en": "The paper says Harmony ranked outside the top third of methods on more complex real-data tasks; values are in figures and not quoted"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "Harmony2 预印本的规模声明",
-    "en": "Harmony2 preprint scale claim"
-   },
-   "category": "capability-claim",
-   "detail": {
-    "zh": "摘要称可扩展到超过 1 亿个细胞与 1,000 多个数据集，无需专用硬件；正文未读",
-    "en": "The abstract says it scales to over 100 million cells and over 1,000 datasets without specialized hardware; the full text was not read"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称（Harmony2 预印本）：可扩展到超过 1 亿个细胞，并减少异质数据中的过度整合。",
-  "en": "Developers report (Harmony2 preprint): scales to over 100 million cells and helps prevent overintegration in heterogeneous data."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "scIB 原论文称 Harmony 在复杂真实数据任务上排在前三分之一之外；Open Problems 批次整合榜 6 个数据集全部运行成功。",
-  "en": "The original scIB paper says Harmony ranked outside the top third on complex real-data tasks; on the Open Problems batch-integration board all 6 datasets ran successfully."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "哈佛医学院与布莱根妇女医院的学术团队，署名单位还含 Broad 研究所与 Gene Lay 免疫与炎症研究所（后者见于 2026 年 Harmony2 预印本）；GitHub 组织为 immunogenomics。",
-   "en": "An academic team at Harvard Medical School and Brigham and Women's Hospital, with the Broad Institute and the Gene Lay Institute of Immunology and Inflammation also listed (the latter on the 2026 Harmony2 preprint); GitHub organisation immunogenomics."
-  },
-  "funding": {
-   "zh": "Harmony2 预印本经 Crossref 登记 NIH 的 K01AR078355、R03LM015261、R03OD039974、OT2OD033759；2019 论文登记 NIH 与罗氏资助。",
-   "en": "Crossref lists NIH grants K01AR078355, R03LM015261, R03OD039974 and OT2OD033759 for the Harmony2 preprint, and NIH and Roche funding for the 2019 paper."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "README 推荐第三方 Python 移植 harmonypy；Open Problems 榜单把它当作另一个方法单独列出。",
-   "en": "The README points to the third-party Python port harmonypy, which the Open Problems board lists as a separate method."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": []
- },
- "reading_notes": [
-  {
-   "zh": "榜单条目是 R 版 harmony；Python 移植 harmonypy 在榜上另列，不能合并。",
-   "en": "The board entry is the R package harmony; the Python port harmonypy is listed separately and must not be merged."
-  },
-  {
-   "zh": "Open Problems 结果只写构建标签，不写包版本，不能当作 Harmony2 的成绩。",
-   "en": "Open Problems results carry only a build tag and no package version, so they cannot be read as Harmony2 scores."
-  },
-  {
-   "zh": "scIB 原论文只给文字名次，数值在图中；批次整合榜的 v2.1.0 候选版（2026-11）也含 Harmony，本记录未登记。",
-   "en": "The original scIB paper gives ranks in words with values in figures; the v2.1.0 candidate board (2026-11) also holds Harmony and is not registered here."
-  }
- ],
- "caveats": [
-  {
-   "zh": "仓库没有 LICENSE 文件，GPL-3 取自 DESCRIPTION；GitHub 标为 NOASSERTION。",
-   "en": "The repository has no LICENSE file; GPL-3 comes from DESCRIPTION and GitHub reports NOASSERTION."
-  },
-  {
-   "zh": "标签 v2.1.0（2026-10-15）既无 GitHub Release，也不在 CRAN（最新 2.0.5）。",
-   "en": "Tag v2.1.0 (2026-10-15) has no GitHub Release and is not on CRAN, whose latest is 2.0.5."
-  },
-  {
-   "zh": "Harmony2 的规模与过度整合结论只读到摘要，正文与独立评测未核。",
-   "en": "The Harmony2 scale and overintegration claims were read only from the abstract; the full text and independent evaluations were not checked."
-  },
-  {
-   "zh": "首发取 bioRxiv v1（2018-11-04）；仓库 2018-06 创建，不作依据；首个 GitHub 发布为 2020-02。",
-   "en": "First release uses bioRxiv v1 (2018-11-04); the repository was created in 2018-06 and is not used; the first GitHub release is 2020-02."
-  }
- ],
- "sources": [
-  {
-   "url": "https://api.biorxiv.org/details/biorxiv/10.1101/461954",
-   "title": {
-    "zh": "bioRxiv 版本记录（API，v1 日期）",
-    "en": "bioRxiv version record (API, v1 date)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1038/s41592-019-0619-0",
-   "title": {
-    "zh": "Harmony 论文（Nature Methods 2019，DOI，经 Crossref 核对）",
-    "en": "Harmony paper (Nature Methods 2019, DOI, checked via Crossref)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.64898/2026.03.16.711825",
-   "title": {
-    "zh": "Harmony2 预印本（DOI，经 Crossref 与 bioRxiv API 核对）",
-    "en": "Harmony2 preprint (DOI, checked via Crossref and the bioRxiv API)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/immunogenomics/harmony",
-   "title": {
-    "zh": "官方仓库（README、DESCRIPTION、NEWS）",
-    "en": "Official repository (README, DESCRIPTION, NEWS)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://cran.r-project.org/package=harmony",
-   "title": {
-    "zh": "CRAN 包页面（版本记录经 crandb 核对）",
-    "en": "CRAN package page (version history checked via crandb)"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "title": {
-    "zh": "Open Problems 批次整合结果 JSON（v2.0.0）",
-    "en": "Open Problems batch-integration results JSON (v2.0.0)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/method_info.json",
-   "title": {
-    "zh": "Open Problems 方法登记（harmony 指向本仓库）",
-    "en": "Open Problems method registry (harmony points to this repository)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748196",
-   "title": {
-    "zh": "scIB 原论文（第三方基准）",
-    "en": "Original scIB paper (third-party benchmark)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "release_milestones.code_release (code before the first GitHub release)",
-  "benchmarks_reported[0] (package version behind the board entry)",
-  "claimed_advantage (read from the abstract only)",
-  "latest_update (v2.1.0 is a tag without a GitHub Release or CRAN version)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-harmony/",
-  "en": "/bio/benchmark/models/harmony/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

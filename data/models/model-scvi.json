@@ -1,431 +1,424 @@
 {
- "id": "model-scvi",
- "kind": "model",
- "short_slug": "scvi",
- "names": {
-  "display": {
-   "zh": "scVI",
-   "en": "scVI"
+  "id": "model-scvi",
+  "kind": "model",
+  "short_slug": "scvi",
+  "names": {
+    "display": {
+      "zh": "scVI",
+      "en": "scVI"
+    },
+    "full": {
+      "zh": "单细胞变分推断（single-cell Variational Inference）",
+      "en": "single-cell Variational Inference"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "scVI",
+      "SCVI",
+      "scvi.model.SCVI"
+    ],
+    "ambiguous_aliases": [
+      "scvi-tools",
+      "scVI-hub",
+      "CondSCVI"
+    ]
   },
-  "full": {
-   "zh": "单细胞变分推断（single-cell Variational Inference）",
-   "en": "single-cell Variational Inference"
+  "family": null,
+  "family_null_reason": {
+    "zh": "scANVI、totalVI 等是 scvi-tools 里各自独立的模型；scVI 在站上单列",
+    "en": "scANVI, totalVI and the others are separate models in scvi-tools; scVI has its own entry on the site"
   },
-  "full_null_reason": null,
-  "aliases": [
-   "scVI",
-   "SCVI",
-   "scvi.model.SCVI"
+  "domain": "single-cell",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "用变分自编码器对单细胞 RNA 测序计数建模，做降维与批次校正的概率模型",
+    "en": "Probabilistic model that fits single-cell RNA-seq counts with a variational autoencoder for dimensionality reduction and batch correction"
+  },
+  "org": {
+    "names": [
+      "University of California, Berkeley (Center for Computational Biology; Electrical Engineering and Computer Sciences)",
+      "Weizmann Institute of Science (copyright holder of scvi-tools)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US",
+    "IL"
   ],
-  "ambiguous_aliases": [
-   "scvi-tools",
-   "scVI-hub",
-   "CondSCVI"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "scANVI、totalVI 等是 scvi-tools 里各自独立的模型；scVI 在站上单列",
-  "en": "scANVI, totalVI and the others are separate models in scvi-tools; scVI has its own entry on the site"
- },
- "domain": "single-cell",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "用变分自编码器对单细胞 RNA 测序计数建模，做降维与批次校正的概率模型",
-  "en": "Probabilistic model that fits single-cell RNA-seq counts with a variational autoencoder for dimensionality reduction and batch correction"
- },
- "org": {
-  "names": [
-   "University of California, Berkeley (Center for Computational Biology; Electrical Engineering and Computer Sciences)",
-   "Weizmann Institute of Science (copyright holder of scvi-tools)"
+  "model_class": {
+    "zh": "单细胞变分自编码器",
+    "en": "Single-cell variational autoencoder"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "CC-BY-4.0 (licence tag of the scvi-tools Hugging Face organisation models; all 121 models listed on 2026-12-13 carry it)",
+    "code_license": "BSD-3-Clause (scvi-tools, confirmed by the GitHub API and PyPI)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 BSD-3-Clause；通常在各数据集上现训，scvi-hub 另提供按数据集预训练的模型，标 CC-BY-4.0",
+      "en": "Code is BSD-3-Clause; models are usually trained per dataset, and scvi-hub also offers per-dataset pre-trained models tagged CC-BY-4.0"
+    }
+  },
+  "first_release": {
+    "date": "2017-09-07",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv v1（题名为 A deep generative model for gene expression profiles from single-cell RNA sequencing）",
+      "en": "arXiv v1 (titled A deep generative model for gene expression profiles from single-cell RNA sequencing)"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": "2017-09-07T05:59:49Z",
+    "source_url": "https://arxiv.org/abs/1709.02082",
+    "verification": "verified",
+    "note": {
+      "zh": "bioRxiv 版 v1 为 2018-03-30，题名不同",
+      "en": "The bioRxiv version is v1 2018-03-30 under a different title"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2017-09-07",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1（题名为 A deep generative model for gene expression profiles from single-cell RNA sequencing）",
+        "en": "arXiv v1 (titled A deep generative model for gene expression profiles from single-cell RNA sequencing)"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": "2017-09-07T05:59:49Z",
+      "source_url": "https://arxiv.org/abs/1709.02082",
+      "verification": "verified",
+      "note": {
+        "zh": "bioRxiv 版 v1 为 2018-03-30，题名不同",
+        "en": "The bioRxiv version is v1 2018-03-30 under a different title"
+      }
+    },
+    "journal_online": {
+      "date": "2018-11-30",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Nature Methods 在线发表（Crossref 与 Europe PMC）",
+        "en": "Nature Methods online (Crossref and Europe PMC)"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1038/s41592-018-0229-2",
+      "verification": "verified",
+      "note": null
+    },
+    "code_release": {
+      "date": "2018-06-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "PyPI 包 scvi 0.1.0（scvi-tools 的前身）",
+        "en": "PyPI package scvi 0.1.0 (the predecessor of scvi-tools)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://pypi.org/project/scvi/",
+      "verification": "verified",
+      "note": {
+        "zh": "scvi-tools 的 PyPI 首个版本为 2020-09-17",
+        "en": "The first scvi-tools version on PyPI is 2020-09-17"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-12-08",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "scvi-tools 1.5.3 发布（承载 scVI 的软件包）",
+      "en": "scvi-tools 1.5.3 release (the package that hosts scVI)"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": "2026-12-08T11:44:49Z",
+    "source_url": "https://docs.scvi-tools.org/en/stable/changelog.html",
+    "verification": "partial",
+    "description": {
+      "zh": "这是软件包发布，不是模型新版本：1.5 系列日志里与 SCVI 相关的只有新增外部变体 JointEmbeddingSCVI 与移除 Jax 支持",
+      "en": "A package release, not a new model version: the 1.5 changelog touches SCVI only by adding the external variant JointEmbeddingSCVI and removing Jax support"
+    },
+    "note": {
+      "zh": "方法本身自 2018 年论文后未见新版",
+      "en": "No new version of the method itself since the 2018 paper"
+    }
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "所在软件包 2026 年多次发布，最近 2026-12-08",
+    "en": "The host package released several times in 2026, latest 2026-12-08"
+  },
+  "what_it_does": {
+    "zh": "用变分自编码器加层次贝叶斯模型描述单细胞 RNA-seq 的原始计数，学习每个细胞的低维表示，同时考虑批次效应与检测灵敏度有限；可用于批次校正、可视化、聚类与差异表达。在 scvi-tools 中实现，需在各数据集上训练。",
+    "en": "Describes raw single-cell RNA-seq counts with a variational autoencoder inside a hierarchical Bayesian model and learns a low-dimensional representation per cell while accounting for batch effects and limited sensitivity; used for batch correction, visualization, clustering and differential expression. Implemented in scvi-tools and trained per dataset."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "论文在公开数据集（如 BRAIN-LARGE、CORTEX、PBMC、RETINA、HEMATO）上训练与评估",
+        "en": "The paper trains and evaluates on public datasets such as BRAIN-LARGE, CORTEX, PBMC, RETINA and HEMATO"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文称所有分析数据均为公开数据",
+        "en": "The paper says all analysed datasets are public"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-09-scib",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "Open Problems batch_integration v2.0.0, 6 CELLxGENE Census datasets, all runs succeeded; scIB-derived metrics, e.g. dkd: asw_batch 0.9166, asw_label 0.5754, ari 0.8284, nmi 0.8495, graph_connectivity 0.9812, kbet 0.2538, ilisi 0.303, clisi 0.9992, pcr 0.6671",
+      "source_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "网页是图表，数值读自结果仓库 JSON；同仓库 v2.1.0-rc3 候选版里 scVI 在 6 个数据集上运行均失败",
+        "en": "The page is chart-only and values come from the results repository JSON; in the v2.1.0-rc3 candidate release of the same repository the scVI runs failed on all 6 datasets"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US",
-  "IL"
- ],
- "model_class": {
-  "zh": "单细胞变分自编码器",
-  "en": "Single-cell variational autoencoder"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "CC-BY-4.0 (licence tag of the scvi-tools Hugging Face organisation models; all 121 models listed on 2026-12-13 carry it)",
-  "code_license": "BSD-3-Clause (scvi-tools, confirmed by the GitHub API and PyPI)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 BSD-3-Clause；通常在各数据集上现训，scvi-hub 另提供按数据集预训练的模型，标 CC-BY-4.0",
-   "en": "Code is BSD-3-Clause; models are usually trained per dataset, and scvi-hub also offers per-dataset pre-trained models tagged CC-BY-4.0"
-  }
- },
- "first_release": {
-  "date": "2017-09-07",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv v1（题名为 A deep generative model for gene expression profiles from single-cell RNA sequencing）",
-   "en": "arXiv v1 (titled A deep generative model for gene expression profiles from single-cell RNA sequencing)"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "scIB 原论文（2022）的整合基准",
+        "en": "Original scIB integration benchmark (2022)"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "论文称 scANVI、Scanorama、scVI 的嵌入整体表现最好；数值在图中，未转引",
+        "en": "The paper says the embeddings from Scanorama, scANVI and scVI perform best overall; values are in figures and not quoted"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "零样本评估中的对照（Genome Biology 2025）",
+        "en": "Baseline in a zero-shot evaluation (Genome Biology 2025)"
+      },
+      "category": "third-party-evaluation",
+      "detail": {
+        "zh": "scGPT 与 Geneformer 的零样本嵌入不及在各数据集上训练的 scVI 与 Harmony；数值在补充表，未取得",
+        "en": "Zero-shot embeddings from scGPT and Geneformer fall below scVI and Harmony trained per dataset; values sit in supplementary tables and were not obtained"
+      },
+      "source_type": "third"
+    },
+    {
+      "label": {
+        "zh": "论文自评：插补、聚类与差异表达",
+        "en": "Paper self-evaluation: imputation, clustering and differential expression"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "在 5 个公开数据集（约 3 千至 2.7 万个细胞）上与同类方法比较；数值在图中，未转引",
+        "en": "Compared with other methods on five public datasets (about 3k to 27k cells); values are in figures and not quoted"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在批次校正、可视化、聚类与差异表达上，准确性与可扩展性相对最先进方法表现良好。",
+    "en": "Developers report: accuracy and scalability compare favourably with state-of-the-art methods in batch correction, visualization, clustering and differential expression."
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": "2017-09-07T05:59:49Z",
-  "source_url": "https://arxiv.org/abs/1709.02082",
-  "verification": "verified",
-  "note": {
-   "zh": "bioRxiv 版 v1 为 2018-03-30，题名不同",
-   "en": "The bioRxiv version is v1 2018-03-30 under a different title"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2017-09-07",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1（题名为 A deep generative model for gene expression profiles from single-cell RNA sequencing）",
-    "en": "arXiv v1 (titled A deep generative model for gene expression profiles from single-cell RNA sequencing)"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": "2017-09-07T05:59:49Z",
-   "source_url": "https://arxiv.org/abs/1709.02082",
-   "verification": "verified",
-   "note": {
-    "zh": "bioRxiv 版 v1 为 2018-03-30，题名不同",
-    "en": "The bioRxiv version is v1 2018-03-30 under a different title"
-   }
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "scIB 原论文称 scVI 的嵌入整体表现最好之列；Open Problems 批次整合榜 v2.0.0 上 6 个数据集全部运行成功。",
+    "en": "The original scIB paper counts scVI embeddings among the best overall; on Open Problems batch integration v2.0.0 all 6 datasets ran successfully."
   },
-  "journal_online": {
-   "date": "2018-11-30",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Nature Methods 在线发表（Crossref 与 Europe PMC）",
-    "en": "Nature Methods online (Crossref and Europe PMC)"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1038/s41592-018-0229-2",
-   "verification": "verified",
-   "note": null
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "论文作者来自加州大学伯克利分校电气工程与计算机科学系、计算生物学中心等；scvi-tools 版权归魏茨曼科学研究所的一个实验室，现挂在 scverse 下。",
+      "en": "Authors come from UC Berkeley's Department of Electrical Engineering and Computer Sciences and Center for Computational Biology among others; scvi-tools is copyrighted by a lab at the Weizmann Institute of Science and now sits under scverse."
+    },
+    "funding": {
+      "zh": "论文致谢：美国 NIH 的 NIAID 资助 U19 AI090023；Europe PMC 另登记 R38 AI140299。",
+      "en": "The paper acknowledges NIH-NIAID grant U19 AI090023; Europe PMC also lists R38 AI140299."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "随 scvi-tools 分发，与 scANVI、totalVI 等同包；Hugging Face 的 scvi-tools 组织托管 scvi-hub 预训练模型。",
+      "en": "Distributed with scvi-tools alongside scANVI, totalVI and others; the scvi-tools organisation on Hugging Face hosts the scvi-hub pre-trained models."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-scanvi"
+    ]
   },
-  "code_release": {
-   "date": "2018-06-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "PyPI 包 scvi 0.1.0（scvi-tools 的前身）",
-    "en": "PyPI package scvi 0.1.0 (the predecessor of scvi-tools)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://pypi.org/project/scvi/",
-   "verification": "verified",
-   "note": {
-    "zh": "scvi-tools 的 PyPI 首个版本为 2020-09-17",
-    "en": "The first scvi-tools version on PyPI is 2020-09-17"
-   }
+  "reading_notes": [
+    {
+      "zh": "scVI 通常在使用者自己的数据上现训；榜单成绩来自榜单自带的数据集与参数。",
+      "en": "scVI is usually trained on the user's own data; board scores come from the board's own datasets and parameters."
+    },
+    {
+      "zh": "scIB 原论文与零样本评估论文只给文字名次或补充表，本记录未转引数值。",
+      "en": "The original scIB paper and the zero-shot evaluation give only ranks in words or supplementary tables, so no values are quoted."
+    },
+    {
+      "zh": "批次整合榜用 scIB 衍生指标，不同数据集的指标数不同；候选版 v2.1.0-rc3 里 scVI 未跑成。",
+      "en": "The batch-integration board uses scIB-derived metrics and the metric count differs by dataset; scVI did not run in the v2.1.0-rc3 candidate."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "最近更新日期是软件包发布，不代表 scVI 方法本身有新版本。",
+      "en": "The latest-update date is a package release and does not mean the scVI method changed."
+    },
+    {
+      "zh": "首发取 arXiv v1（题名与后来的 Nature Methods 版不同）；PyPI 首个包 scvi 0.1.0 为 2018-06。",
+      "en": "First release uses arXiv v1, whose title differs from the later Nature Methods version; the first PyPI package, scvi 0.1.0, is 2018-06."
+    },
+    {
+      "zh": "scvi-hub 模型的许可只核对了 Hugging Face 上列出的 121 个模型（截至 2026-12-13）的标签，未逐个读模型卡。",
+      "en": "The licence of scvi-hub models was checked only through the tags of the 121 Hugging Face models listed as of 2026-12-13, not model card by model card."
+    },
+    {
+      "zh": "Open Problems 数值取自稳定版 v2.0.0；候选版 v2.1.0-rc3 中 scVI 6 个数据集均失败，未登记。",
+      "en": "Open Problems values come from stable v2.0.0; in candidate v2.1.0-rc3 scVI failed on all 6 datasets and is not registered."
+    },
+    {
+      "zh": "2018 年的 PyPI 包 scvi 0.1.0 元数据写 MIT 许可，现 scvi-tools 仓库为 BSD-3-Clause；早期仓库是否换过许可未见官方说明。",
+      "en": "The 2018 PyPI package scvi 0.1.0 declares an MIT licence in its metadata, while the scvi-tools repository is now BSD-3-Clause; no official note says whether the early repository changed licence."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41592-018-0229-2",
+      "title": {
+        "zh": "scVI 论文（Nature Methods 2018，DOI）",
+        "en": "scVI paper (Nature Methods 2018, DOI)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068",
+      "title": {
+        "zh": "scVI 论文全文（公共存档）",
+        "en": "scVI paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.02082",
+      "title": {
+        "zh": "scVI 预印本（arXiv v1 日期）",
+        "en": "scVI preprint (arXiv v1 date)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/scverse/scvi-tools",
+      "title": {
+        "zh": "scvi-tools 仓库",
+        "en": "scvi-tools repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/scvi-tools/",
+      "title": {
+        "zh": "scvi-tools PyPI 页（含 BSD-3-Clause 许可文本）",
+        "en": "scvi-tools PyPI page (with BSD-3-Clause text)"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://docs.scvi-tools.org/en/stable/changelog.html",
+      "title": {
+        "zh": "scvi-tools 更新日志",
+        "en": "scvi-tools changelog"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/scvi-tools",
+      "title": {
+        "zh": "Hugging Face 上的 scvi-tools 组织（scvi-hub 模型）",
+        "en": "scvi-tools organisation on Hugging Face (scvi-hub models)"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
+      "title": {
+        "zh": "Open Problems 批次整合结果 JSON（v2.0.0）",
+        "en": "Open Problems batch-integration results JSON (v2.0.0)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748196",
+      "title": {
+        "zh": "scIB 原论文（第三方基准）",
+        "en": "Original scIB paper (third-party benchmark)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12007350",
+      "title": {
+        "zh": "零样本评估论文（Genome Biology 2025，第三方）",
+        "en": "Zero-shot evaluation paper (Genome Biology 2025, third party)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "release_milestones.weights_release (no dated weights release found)",
+    "latest_update (package release, not a model change)",
+    "open_status.weights_license (tags of listed models only)",
+    "other_evaluations[0..2] (values in figures or supplementary tables)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/scvi/"
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-12-08",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "scvi-tools 1.5.3 发布（承载 scVI 的软件包）",
-   "en": "scvi-tools 1.5.3 release (the package that hosts scVI)"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "event_kind": "new-version",
-  "timestamp_utc": "2026-12-08T11:44:49Z",
-  "source_url": "https://docs.scvi-tools.org/en/stable/changelog.html",
-  "verification": "partial",
-  "description": {
-   "zh": "这是软件包发布，不是模型新版本：1.5 系列日志里与 SCVI 相关的只有新增外部变体 JointEmbeddingSCVI 与移除 Jax 支持",
-   "en": "A package release, not a new model version: the 1.5 changelog touches SCVI only by adding the external variant JointEmbeddingSCVI and removing Jax support"
-  },
-  "note": {
-   "zh": "方法本身自 2018 年论文后未见新版",
-   "en": "No new version of the method itself since the 2018 paper"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "所在软件包 2026 年多次发布，最近 2026-12-08",
-  "en": "The host package released several times in 2026, latest 2026-12-08"
- },
- "what_it_does": {
-  "zh": "用变分自编码器加层次贝叶斯模型描述单细胞 RNA-seq 的原始计数，学习每个细胞的低维表示，同时考虑批次效应与检测灵敏度有限；可用于批次校正、可视化、聚类与差异表达。在 scvi-tools 中实现，需在各数据集上训练。",
-  "en": "Describes raw single-cell RNA-seq counts with a variational autoencoder inside a hierarchical Bayesian model and learns a low-dimensional representation per cell while accounting for batch effects and limited sensitivity; used for batch correction, visualization, clustering and differential expression. Implemented in scvi-tools and trained per dataset."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "论文在公开数据集（如 BRAIN-LARGE、CORTEX、PBMC、RETINA、HEMATO）上训练与评估",
-    "en": "The paper trains and evaluates on public datasets such as BRAIN-LARGE, CORTEX, PBMC, RETINA and HEMATO"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文称所有分析数据均为公开数据",
-    "en": "The paper says all analysed datasets are public"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-09-scib",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "Open Problems batch_integration v2.0.0, 6 CELLxGENE Census datasets, all runs succeeded; scIB-derived metrics, e.g. dkd: asw_batch 0.9166, asw_label 0.5754, ari 0.8284, nmi 0.8495, graph_connectivity 0.9812, kbet 0.2538, ilisi 0.303, clisi 0.9992, pcr 0.6671",
-   "source_url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "网页是图表，数值读自结果仓库 JSON；同仓库 v2.1.0-rc3 候选版里 scVI 在 6 个数据集上运行均失败",
-    "en": "The page is chart-only and values come from the results repository JSON; in the v2.1.0-rc3 candidate release of the same repository the scVI runs failed on all 6 datasets"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "scIB 原论文（2022）的整合基准",
-    "en": "Original scIB integration benchmark (2022)"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "论文称 scANVI、Scanorama、scVI 的嵌入整体表现最好；数值在图中，未转引",
-    "en": "The paper says the embeddings from Scanorama, scANVI and scVI perform best overall; values are in figures and not quoted"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "零样本评估中的对照（Genome Biology 2025）",
-    "en": "Baseline in a zero-shot evaluation (Genome Biology 2025)"
-   },
-   "category": "third-party-evaluation",
-   "detail": {
-    "zh": "scGPT 与 Geneformer 的零样本嵌入不及在各数据集上训练的 scVI 与 Harmony；数值在补充表，未取得",
-    "en": "Zero-shot embeddings from scGPT and Geneformer fall below scVI and Harmony trained per dataset; values sit in supplementary tables and were not obtained"
-   },
-   "source_type": "third"
-  },
-  {
-   "label": {
-    "zh": "论文自评：插补、聚类与差异表达",
-    "en": "Paper self-evaluation: imputation, clustering and differential expression"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "在 5 个公开数据集（约 3 千至 2.7 万个细胞）上与同类方法比较；数值在图中，未转引",
-    "en": "Compared with other methods on five public datasets (about 3k to 27k cells); values are in figures and not quoted"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在批次校正、可视化、聚类与差异表达上，准确性与可扩展性相对最先进方法表现良好。",
-  "en": "Developers report: accuracy and scalability compare favourably with state-of-the-art methods in batch correction, visualization, clustering and differential expression."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "scIB 原论文称 scVI 的嵌入整体表现最好之列；Open Problems 批次整合榜 v2.0.0 上 6 个数据集全部运行成功。",
-  "en": "The original scIB paper counts scVI embeddings among the best overall; on Open Problems batch integration v2.0.0 all 6 datasets ran successfully."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "论文作者来自加州大学伯克利分校电气工程与计算机科学系、计算生物学中心等；scvi-tools 版权归魏茨曼科学研究所的一个实验室，现挂在 scverse 下。",
-   "en": "Authors come from UC Berkeley's Department of Electrical Engineering and Computer Sciences and Center for Computational Biology among others; scvi-tools is copyrighted by a lab at the Weizmann Institute of Science and now sits under scverse."
-  },
-  "funding": {
-   "zh": "论文致谢：美国 NIH 的 NIAID 资助 U19 AI090023；Europe PMC 另登记 R38 AI140299。",
-   "en": "The paper acknowledges NIH-NIAID grant U19 AI090023; Europe PMC also lists R38 AI140299."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "随 scvi-tools 分发，与 scANVI、totalVI 等同包；Hugging Face 的 scvi-tools 组织托管 scvi-hub 预训练模型。",
-   "en": "Distributed with scvi-tools alongside scANVI, totalVI and others; the scvi-tools organisation on Hugging Face hosts the scvi-hub pre-trained models."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-scanvi"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "scVI 通常在使用者自己的数据上现训；榜单成绩来自榜单自带的数据集与参数。",
-   "en": "scVI is usually trained on the user's own data; board scores come from the board's own datasets and parameters."
-  },
-  {
-   "zh": "scIB 原论文与零样本评估论文只给文字名次或补充表，本记录未转引数值。",
-   "en": "The original scIB paper and the zero-shot evaluation give only ranks in words or supplementary tables, so no values are quoted."
-  },
-  {
-   "zh": "批次整合榜用 scIB 衍生指标，不同数据集的指标数不同；候选版 v2.1.0-rc3 里 scVI 未跑成。",
-   "en": "The batch-integration board uses scIB-derived metrics and the metric count differs by dataset; scVI did not run in the v2.1.0-rc3 candidate."
-  }
- ],
- "caveats": [
-  {
-   "zh": "最近更新日期是软件包发布，不代表 scVI 方法本身有新版本。",
-   "en": "The latest-update date is a package release and does not mean the scVI method changed."
-  },
-  {
-   "zh": "首发取 arXiv v1（题名与后来的 Nature Methods 版不同）；PyPI 首个包 scvi 0.1.0 为 2018-06。",
-   "en": "First release uses arXiv v1, whose title differs from the later Nature Methods version; the first PyPI package, scvi 0.1.0, is 2018-06."
-  },
-  {
-   "zh": "scvi-hub 模型的许可只核对了 Hugging Face 上列出的 121 个模型（截至 2026-12-13）的标签，未逐个读模型卡。",
-   "en": "The licence of scvi-hub models was checked only through the tags of the 121 Hugging Face models listed as of 2026-12-13, not model card by model card."
-  },
-  {
-   "zh": "Open Problems 数值取自稳定版 v2.0.0；候选版 v2.1.0-rc3 中 scVI 6 个数据集均失败，未登记。",
-   "en": "Open Problems values come from stable v2.0.0; in candidate v2.1.0-rc3 scVI failed on all 6 datasets and is not registered."
-  },
-  {
-   "zh": "2018 年的 PyPI 包 scvi 0.1.0 元数据写 MIT 许可，现 scvi-tools 仓库为 BSD-3-Clause；早期仓库是否换过许可未见官方说明。",
-   "en": "The 2018 PyPI package scvi 0.1.0 declares an MIT licence in its metadata, while the scvi-tools repository is now BSD-3-Clause; no official note says whether the early repository changed licence."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1038/s41592-018-0229-2",
-   "title": {
-    "zh": "scVI 论文（Nature Methods 2018，DOI）",
-    "en": "scVI paper (Nature Methods 2018, DOI)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068",
-   "title": {
-    "zh": "scVI 论文全文（公共存档）",
-    "en": "scVI paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/1709.02082",
-   "title": {
-    "zh": "scVI 预印本（arXiv v1 日期）",
-    "en": "scVI preprint (arXiv v1 date)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/scverse/scvi-tools",
-   "title": {
-    "zh": "scvi-tools 仓库",
-    "en": "scvi-tools repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/scvi-tools/",
-   "title": {
-    "zh": "scvi-tools PyPI 页（含 BSD-3-Clause 许可文本）",
-    "en": "scvi-tools PyPI page (with BSD-3-Clause text)"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://docs.scvi-tools.org/en/stable/changelog.html",
-   "title": {
-    "zh": "scvi-tools 更新日志",
-    "en": "scvi-tools changelog"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/scvi-tools",
-   "title": {
-    "zh": "Hugging Face 上的 scvi-tools 组织（scvi-hub 模型）",
-    "en": "scvi-tools organisation on Hugging Face (scvi-hub models)"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://github.com/openproblems-bio/results/blob/main/batch_integration/v2.0.0/results.json",
-   "title": {
-    "zh": "Open Problems 批次整合结果 JSON（v2.0.0）",
-    "en": "Open Problems batch-integration results JSON (v2.0.0)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748196",
-   "title": {
-    "zh": "scIB 原论文（第三方基准）",
-    "en": "Original scIB paper (third-party benchmark)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12007350",
-   "title": {
-    "zh": "零样本评估论文（Genome Biology 2025，第三方）",
-    "en": "Zero-shot evaluation paper (Genome Biology 2025, third party)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "release_milestones.weights_release (no dated weights release found)",
-  "latest_update (package release, not a model change)",
-  "open_status.weights_license (tags of listed models only)",
-  "other_evaluations[0..2] (values in figures or supplementary tables)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-scvi/",
-  "en": "/bio/benchmark/models/scvi/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

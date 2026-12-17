@@ -1,538 +1,532 @@
 {
- "id": "bench-67-venusx",
- "kind": "benchmark",
- "nn": "67",
- "short_slug": "venusx",
- "names": {
-  "display": {
-   "zh": "VenusX",
-   "en": "VenusX"
+  "id": "bench-67-venusx",
+  "kind": "benchmark",
+  "nn": "67",
+  "short_slug": "venusx",
+  "names": {
+    "display": {
+      "zh": "VenusX",
+      "en": "VenusX"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文只用 VenusX 这一名称，未给展开全称。",
+      "en": "The paper uses only the name VenusX and gives no expanded form."
+    },
+    "aliases": [
+      "VenusX"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文只用 VenusX 这一名称，未给展开全称。",
-   "en": "The paper uses only the name VenusX and gives no expanded form."
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一基准，发布至今没有版本家族。",
+    "en": "A single benchmark with no version family since release."
   },
-  "aliases": [
-   "VenusX"
+  "domain": "protein",
+  "domains_secondary": [
+    "antibody"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一基准，发布至今没有版本家族。",
-  "en": "A single benchmark with no version family since release."
- },
- "domain": "protein",
- "domains_secondary": [
-  "antibody"
- ],
- "inclusion": "added-2026-11",
- "type": "B",
- "type_note": {
-  "zh": "静态数据集套件，含家族级切分",
-  "en": "Static dataset suite with family-level splits"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "真值为数据库注释，部分由计算推导",
-   "en": "Truth is database annotation, partly computationally derived"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Shanghai Jiao Tong University",
-   "East China University of Science and Technology"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "细粒度功能注释基准：残基、片段与配对三个粒度，含跨家族切分",
-  "en": "Fine-grained function-annotation benchmark at residue, fragment and pairwise level, with cross-family splits"
- },
- "first_release": {
-  "date": "2025-05-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "该基准论文的 arXiv v1 投稿日",
-   "en": "arXiv v1 submission date of the benchmark's paper"
+  "inclusion": "added-2026-11",
+  "type": "B",
+  "type_note": {
+    "zh": "静态数据集套件，含家族级切分",
+    "en": "Static dataset suite with family-level splits"
   },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2505.11812",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2025-05-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "该基准论文的 arXiv v1 投稿日",
-    "en": "arXiv v1 submission date of the benchmark's paper"
-   },
-   "event_kind": "data-release",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2505.11812",
-   "verification": "verified",
-   "note": null
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "真值为数据库注释，部分由计算推导",
+      "en": "Truth is database annotation, partly computationally derived"
+    }
   },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-04-10",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方仓库的最近一次推送时间",
-   "en": "Most recent push time of the official repository"
+  "publisher": {
+    "orgs": [
+      "Shanghai Jiao Tong University",
+      "East China University of Science and Technology"
+    ],
+    "org_type": "academic-lab"
   },
-  "event_kind": "code-maintenance-only",
-  "timestamp_utc": "2026-04-10T06:17:02Z",
-  "source_url": "https://github.com/ai4protein/VenusX",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "官方仓库的代码推送；数据集与切分未变，仓库简介另称论文被 ICLR 2026 收录，未核到收录页。",
-   "en": "A code push in the official repository; the datasets and splits are unchanged, and the repository blurb also claims ICLR 2026 acceptance, which no venue page confirmed."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "维护方未公告新版本数据集或新一轮评测。",
-  "en": "The maintainers have announced no new dataset version or evaluation round."
- },
- "status": "frozen",
- "status_note": {
-  "zh": "数据集静态，仓库仍有代码提交",
-  "en": "The datasets are static while the repository still gets code commits"
- },
- "scale": {
-  "summary": {
-   "zh": "逾 878,000 个样本、56 个数据集；6 类注释 × 2 种切分 × 3 个同一性阈值。",
-   "en": "Over 878,000 samples in 56 datasets: six annotation types, two split types and three identity thresholds."
+  "one_liner": {
+    "zh": "细粒度功能注释基准：残基、片段与配对三个粒度，含跨家族切分",
+    "en": "Fine-grained function-annotation benchmark at residue, fragment and pairwise level, with cross-family splits"
   },
-  "items": [
-   {
-    "label": {
-     "zh": "样本数",
-     "en": "Samples"
-    },
-    "value": "878,000+",
-    "unit": null,
-    "version": "paper v1"
-   },
-   {
-    "label": {
-     "zh": "数据集数",
-     "en": "Datasets"
-    },
-    "value": "56",
-    "unit": null,
-    "version": "paper v1"
-   },
-   {
-    "label": {
-     "zh": "注释类别（活性位点、结合位点、保守位点、motif、结构域、表位）",
-     "en": "Annotation types (active site, binding site, conserved site, motif, domain, epitope)"
-    },
-    "value": "6",
-    "unit": null,
-    "version": "paper v1"
-   },
-   {
-    "label": {
-     "zh": "同一性阈值（50/70/90%）",
-     "en": "Identity thresholds (50/70/90%)"
-    },
-    "value": "3",
-    "unit": null,
-    "version": "paper v1"
-   },
-   {
-    "label": {
-     "zh": "学习型基线模型数",
-     "en": "Learned baseline models"
-    },
-    "value": "15",
-    "unit": null,
-    "version": "paper v1"
-   },
-   {
-    "label": {
-     "zh": "对齐类基线（Foldseek、TM-align、BLASTP）",
-     "en": "Alignment baselines (Foldseek, TM-align, BLASTP)"
-    },
-    "value": "3",
-    "unit": null,
-    "version": "paper v1"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "不做新实验；标注取自 InterPro、BioLiP 与 SAbDab。",
-  "en": "No new experiments; annotations come from InterPro, BioLiP and SAbDab."
- },
- "needs_own_wetlab": "yes-for-real-generalization",
- "what_it_measures": {
-  "task": {
-   "zh": "在残基、片段与配对三个粒度上判定功能注释：标位点、分片段类别、给功能相似度打分。",
-   "en": "Judge functional annotation at residue, fragment and pairwise level: label sites, classify fragments and score functional similarity."
-  },
-  "truth": {
-   "zh": "InterPro、BioLiP 与 SAbDab 的注释，其中不少由家族传播或计算推导。",
-   "en": "Annotations from InterPro, BioLiP and SAbDab, many of them propagated within families or computationally derived."
-  },
-  "metric_primary": {
-   "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
-   "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
-  },
-  "metric_secondary": [
-   {
-    "zh": "片段级 MCC 与宏平均精确率/召回率",
-    "en": "Fragment-level MCC with macro precision and recall"
-   },
-   {
-    "zh": "跨家族相对混合家族的掉分幅度",
-    "en": "Drop from mixed-family to cross-family splits"
-   }
-  ],
-  "version_traps": {
-   "zh": "混合家族与跨家族两套数字不可横向比较，引用必须写明切分与同一性阈值。",
-   "en": "Mixed-family and cross-family numbers are not comparable, so any citation must state the split and the identity threshold."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "not-comparable",
-  "metric": {
-   "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
-   "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
-  },
-  "eval_set": "VenusX: six annotation types x mixed-family / cross-family x 50/70/90% identity",
-  "snapshot_date": {
-   "date": "2025-05-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "该基准论文的 arXiv v1 投稿日",
-    "en": "arXiv v1 submission date of the benchmark's paper"
-   },
-   "event_kind": "data-release",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2505.11812",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": null,
-  "entries": [
-   {
-    "rank": null,
-    "model_label": "Ankh-base",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
-     "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
-    },
-    "eval_set": "VenusX: six annotation types x mixed-family / cross-family x 50/70/90% identity",
-    "source_type": "board",
-    "date": {
-     "date": "2025-05-17",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "first_release": {
+    "date": "2025-05-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "该基准论文的 arXiv v1 投稿日",
       "en": "arXiv v1 submission date of the benchmark's paper"
-     },
-     "event_kind": "data-release",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2505.11812",
-     "verification": "verified",
-     "note": null
     },
-    "url": "https://arxiv.org/html/2505.11812v1",
-    "note": {
-     "zh": "混合家族的 15 项 InterPro 任务中 7 项 AUPR 居首，但不通吃",
-     "en": "Top AUPR on seven of fifteen mixed-family InterPro tasks, but not across the board"
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2505.11812",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2025-05-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "该基准论文的 arXiv v1 投稿日",
+        "en": "arXiv v1 submission date of the benchmark's paper"
+      },
+      "event_kind": "data-release",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2505.11812",
+      "verification": "verified",
+      "note": null
     },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：注释类别、切分与同一性阈值各异，排名行不显示分数。",
-     "en": "Not comparable: annotation types, splits and identity thresholds differ, so no score is shown in the ranking row."
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-04-10",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "官方仓库的最近一次推送时间",
+      "en": "Most recent push time of the official repository"
+    },
+    "event_kind": "code-maintenance-only",
+    "timestamp_utc": "2026-04-10T06:17:02Z",
+    "source_url": "https://github.com/ai4protein/VenusX",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "官方仓库的代码推送；数据集与切分未变，仓库简介另称论文被 ICLR 2026 收录，未核到收录页。",
+      "en": "A code push in the official repository; the datasets and splits are unchanged, and the repository blurb also claims ICLR 2026 acceptance, which no venue page confirmed."
     }
-   },
-   {
-    "rank": null,
-    "model_label": "SaProt-650M",
-    "model_id": "model-saprot",
-    "site_model": true,
-    "score": null,
-    "score_unit": null,
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "维护方未公告新版本数据集或新一轮评测。",
+    "en": "The maintainers have announced no new dataset version or evaluation round."
+  },
+  "status": "frozen",
+  "status_note": {
+    "zh": "数据集静态，仓库仍有代码提交",
+    "en": "The datasets are static while the repository still gets code commits"
+  },
+  "scale": {
+    "summary": {
+      "zh": "逾 878,000 个样本、56 个数据集；6 类注释 × 2 种切分 × 3 个同一性阈值。",
+      "en": "Over 878,000 samples in 56 datasets: six annotation types, two split types and three identity thresholds."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "样本数",
+          "en": "Samples"
+        },
+        "value": "878,000+",
+        "unit": null,
+        "version": "paper v1"
+      },
+      {
+        "label": {
+          "zh": "数据集数",
+          "en": "Datasets"
+        },
+        "value": "56",
+        "unit": null,
+        "version": "paper v1"
+      },
+      {
+        "label": {
+          "zh": "注释类别（活性位点、结合位点、保守位点、motif、结构域、表位）",
+          "en": "Annotation types (active site, binding site, conserved site, motif, domain, epitope)"
+        },
+        "value": "6",
+        "unit": null,
+        "version": "paper v1"
+      },
+      {
+        "label": {
+          "zh": "同一性阈值（50/70/90%）",
+          "en": "Identity thresholds (50/70/90%)"
+        },
+        "value": "3",
+        "unit": null,
+        "version": "paper v1"
+      },
+      {
+        "label": {
+          "zh": "学习型基线模型数",
+          "en": "Learned baseline models"
+        },
+        "value": "15",
+        "unit": null,
+        "version": "paper v1"
+      },
+      {
+        "label": {
+          "zh": "对齐类基线（Foldseek、TM-align、BLASTP）",
+          "en": "Alignment baselines (Foldseek, TM-align, BLASTP)"
+        },
+        "value": "3",
+        "unit": null,
+        "version": "paper v1"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "不做新实验；标注取自 InterPro、BioLiP 与 SAbDab。",
+    "en": "No new experiments; annotations come from InterPro, BioLiP and SAbDab."
+  },
+  "needs_own_wetlab": "yes-for-real-generalization",
+  "what_it_measures": {
+    "task": {
+      "zh": "在残基、片段与配对三个粒度上判定功能注释：标位点、分片段类别、给功能相似度打分。",
+      "en": "Judge functional annotation at residue, fragment and pairwise level: label sites, classify fragments and score functional similarity."
+    },
+    "truth": {
+      "zh": "InterPro、BioLiP 与 SAbDab 的注释，其中不少由家族传播或计算推导。",
+      "en": "Annotations from InterPro, BioLiP and SAbDab, many of them propagated within families or computationally derived."
+    },
+    "metric_primary": {
+      "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
+      "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
+    },
+    "metric_secondary": [
+      {
+        "zh": "片段级 MCC 与宏平均精确率/召回率",
+        "en": "Fragment-level MCC with macro precision and recall"
+      },
+      {
+        "zh": "跨家族相对混合家族的掉分幅度",
+        "en": "Drop from mixed-family to cross-family splits"
+      }
+    ],
+    "version_traps": {
+      "zh": "混合家族与跨家族两套数字不可横向比较，引用必须写明切分与同一性阈值。",
+      "en": "Mixed-family and cross-family numbers are not comparable, so any citation must state the split and the identity threshold."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "not-comparable",
     "metric": {
-     "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
-     "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
+      "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
+      "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
     },
     "eval_set": "VenusX: six annotation types x mixed-family / cross-family x 50/70/90% identity",
-    "source_type": "board",
-    "date": {
-     "date": "2025-05-17",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "该基准论文的 arXiv v1 投稿日",
-      "en": "arXiv v1 submission date of the benchmark's paper"
-     },
-     "event_kind": "data-release",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2505.11812",
-     "verification": "verified",
-     "note": null
+    "snapshot_date": {
+      "date": "2025-05-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "该基准论文的 arXiv v1 投稿日",
+        "en": "arXiv v1 submission date of the benchmark's paper"
+      },
+      "event_kind": "data-release",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2505.11812",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://arxiv.org/html/2505.11812v1",
-    "note": {
-     "zh": "跨家族 InterPro 任务上最佳或次佳，由基准作者复跑",
-     "en": "Best or second best on cross-family InterPro tasks, as rerun by the benchmark's authors"
+    "board_url": null,
+    "entries": [
+      {
+        "rank": null,
+        "model_label": "Ankh-base",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
+          "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
+        },
+        "eval_set": "VenusX: six annotation types x mixed-family / cross-family x 50/70/90% identity",
+        "source_type": "board",
+        "date": {
+          "date": "2025-05-17",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "该基准论文的 arXiv v1 投稿日",
+            "en": "arXiv v1 submission date of the benchmark's paper"
+          },
+          "event_kind": "data-release",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2505.11812",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/html/2505.11812v1",
+        "note": {
+          "zh": "混合家族的 15 项 InterPro 任务中 7 项 AUPR 居首，但不通吃",
+          "en": "Top AUPR on seven of fifteen mixed-family InterPro tasks, but not across the board"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：注释类别、切分与同一性阈值各异，排名行不显示分数。",
+          "en": "Not comparable: annotation types, splits and identity thresholds differ, so no score is shown in the ranking row."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "SaProt-650M",
+        "model_id": "model-saprot",
+        "site_model": true,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
+          "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
+        },
+        "eval_set": "VenusX: six annotation types x mixed-family / cross-family x 50/70/90% identity",
+        "source_type": "board",
+        "date": {
+          "date": "2025-05-17",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "该基准论文的 arXiv v1 投稿日",
+            "en": "arXiv v1 submission date of the benchmark's paper"
+          },
+          "event_kind": "data-release",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2505.11812",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/html/2505.11812v1",
+        "note": {
+          "zh": "跨家族 InterPro 任务上最佳或次佳，由基准作者复跑",
+          "en": "Best or second best on cross-family InterPro tasks, as rerun by the benchmark's authors"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：注释类别、切分与同一性阈值各异，排名行不显示分数。",
+          "en": "Not comparable: annotation types, splits and identity thresholds differ, so no score is shown in the ranking row."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "Foldseek",
+        "model_id": null,
+        "site_model": false,
+        "score": "99.0%",
+        "score_unit": null,
+        "metric": {
+          "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
+          "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
+        },
+        "eval_set": "VenusX: six annotation types x mixed-family / cross-family x 50/70/90% identity",
+        "source_type": "board",
+        "date": {
+          "date": "2025-05-17",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "该基准论文的 arXiv v1 投稿日",
+            "en": "arXiv v1 submission date of the benchmark's paper"
+          },
+          "event_kind": "data-release",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2505.11812",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/html/2505.11812v1",
+        "note": {
+          "zh": "成对任务 8 个设置中 3 个居首，最高 AUC 99.0%，是结构对齐基线",
+          "en": "First in three of eight pairwise settings with a top AUC of 99.0%, as a structural alignment baseline"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：注释类别、切分与同一性阈值各异，排名行不显示分数。",
+          "en": "Not comparable: annotation types, splits and identity thresholds differ, so no score is shown in the ranking row."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "BLASTP",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
+          "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
+        },
+        "eval_set": "VenusX: six annotation types x mixed-family / cross-family x 50/70/90% identity",
+        "source_type": "board",
+        "date": {
+          "date": "2025-05-17",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "该基准论文的 arXiv v1 投稿日",
+            "en": "arXiv v1 submission date of the benchmark's paper"
+          },
+          "event_kind": "data-release",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2505.11812",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/html/2505.11812v1",
+        "note": {
+          "zh": "序列对齐基线，每项任务落后 40 个 AUC 点以上",
+          "en": "The sequence alignment baseline, trailing by more than 40 AUC points on every task"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：注释类别、切分与同一性阈值各异，排名行不显示分数。",
+          "en": "Not comparable: annotation types, splits and identity thresholds differ, so no score is shown in the ranking row."
+        }
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "没有总分：六类注释、两种切分与三个阈值各自成表，无单一排名。",
+      "en": "There is no overall score: six annotation types, two splits and three thresholds each form their own table."
     },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：注释类别、切分与同一性阈值各异，排名行不显示分数。",
-     "en": "Not comparable: annotation types, splits and identity thresholds differ, so no score is shown in the ranking row."
+    "caveat": {
+      "zh": "无官方榜单与总分；数字全部出自基准论文，混合家族与跨家族两套不可横比。",
+      "en": "No official board and no overall score; all numbers come from the benchmark's paper, and mixed-family and cross-family results cannot be compared."
+    },
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-saprot",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.11812v1",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "由基准作者复跑 35M 与 650M 两档；650M 在跨家族切分上最佳或次佳",
+        "en": "The benchmark's authors reran the 35M and 650M versions; the 650M is best or second best on cross-family splits"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-foldseek",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://arxiv.org/html/2505.11812v1",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "正文称 Foldseek 在 8 个设置中 3 个居首，最高 99.0%；对齐类基线还有 TM-align 与 BLAST",
+        "en": "The text says Foldseek tops 3 of 8 settings with a peak of 99.0%; TM-align and BLAST are the other alignment baselines"
+      },
+      "resolution": null
     }
-   },
-   {
-    "rank": null,
-    "model_label": "Foldseek",
-    "model_id": null,
-    "site_model": false,
-    "score": "99.0%",
-    "score_unit": null,
-    "metric": {
-     "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
-     "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
-    },
-    "eval_set": "VenusX: six annotation types x mixed-family / cross-family x 50/70/90% identity",
-    "source_type": "board",
-    "date": {
-     "date": "2025-05-17",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "该基准论文的 arXiv v1 投稿日",
-      "en": "arXiv v1 submission date of the benchmark's paper"
-     },
-     "event_kind": "data-release",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2505.11812",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://arxiv.org/html/2505.11812v1",
-    "note": {
-     "zh": "成对任务 8 个设置中 3 个居首，最高 AUC 99.0%，是结构对齐基线",
-     "en": "First in three of eight pairwise settings with a top AUC of 99.0%, as a structural alignment baseline"
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：注释类别、切分与同一性阈值各异，排名行不显示分数。",
-     "en": "Not comparable: annotation types, splits and identity thresholds differ, so no score is shown in the ranking row."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "BLASTP",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "残基级 AUPR、片段级 macro-F1、成对 AUC",
-     "en": "Residue-level AUPR, fragment-level accuracy and macro-F1, pairwise AUC"
-    },
-    "eval_set": "VenusX: six annotation types x mixed-family / cross-family x 50/70/90% identity",
-    "source_type": "board",
-    "date": {
-     "date": "2025-05-17",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "该基准论文的 arXiv v1 投稿日",
-      "en": "arXiv v1 submission date of the benchmark's paper"
-     },
-     "event_kind": "data-release",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2505.11812",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://arxiv.org/html/2505.11812v1",
-    "note": {
-     "zh": "序列对齐基线，每项任务落后 40 个 AUC 点以上",
-     "en": "The sequence alignment baseline, trailing by more than 40 AUC points on every task"
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：注释类别、切分与同一性阈值各异，排名行不显示分数。",
-     "en": "Not comparable: annotation types, splits and identity thresholds differ, so no score is shown in the ranking row."
-    }
-   }
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "没有总分：六类注释、两种切分与三个阈值各自成表，无单一排名。",
-   "en": "There is no overall score: six annotation types, two splits and three thresholds each form their own table."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 2,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 2,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "caveat": {
-   "zh": "无官方榜单与总分；数字全部出自基准论文，混合家族与跨家族两套不可横比。",
-   "en": "No official board and no overall score; all numbers come from the benchmark's paper, and mixed-family and cross-family results cannot be compared."
+  "how_to_use": {
+    "zh": "从官方仓库取数据，按给定的混合家族与跨家族切分在 50%、70%、90% 三个同一性阈值上各跑一遍，逐注释类别报分，并必须带上 Foldseek 等对齐基线作对照。只报混合家族的数字会高估跨家族能力，表位一类所有模型都不超过 0.3 AUPR。",
+    "en": "Take the data from the official repository, run the given mixed-family and cross-family splits at 50, 70 and 90 percent identity, report per annotation type, and always include alignment baselines such as Foldseek. Mixed-family numbers alone overstate cross-family ability, and on epitopes no model exceeds 0.3 AUPR."
   },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-saprot",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.11812v1",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "由基准作者复跑 35M 与 650M 两档；650M 在跨家族切分上最佳或次佳",
-    "en": "The benchmark's authors reran the 35M and 650M versions; the 650M is best or second best on cross-family splits"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-foldseek",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://arxiv.org/html/2505.11812v1",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "正文称 Foldseek 在 8 个设置中 3 个居首，最高 99.0%；对齐类基线还有 TM-align 与 BLAST",
-    "en": "The text says Foldseek tops 3 of 8 settings with a peak of 99.0%; TM-align and BLAST are the other alignment baselines"
-   },
-   "resolution": null
+  "pairs_with": [
+    "bench-17-cafa",
+    "bench-26-flip",
+    "bench-02-proteingym"
+  ],
+  "caveats": [
+    {
+      "zh": "真值是数据库注释，不少由家族传播或计算推导，不是逐条实验测定。",
+      "en": "The truth is database annotation, much of it propagated within families or computationally derived rather than measured."
+    },
+    {
+      "zh": "跨家族切分下活性位点与结合位点的最佳 AUPR 比混合家族掉 70%–80%。",
+      "en": "Under cross-family splits the best AUPR on active and binding sites falls by 70 to 80 percent."
+    },
+    {
+      "zh": "表位一类在所有切分下都没有模型超过 0.3 AUPR，与结构域一类混在同一张表里。",
+      "en": "No model exceeds 0.3 AUPR on epitopes under any split, yet they sit in the same table as domain tasks."
+    },
+    {
+      "zh": "对齐基线强弱取决于用结构还是序列：结构对齐接近天花板，序列对齐大幅落后。",
+      "en": "Whether the alignment baseline is strong depends on structure versus sequence: structural alignment nears the ceiling while sequence alignment lags far behind."
+    },
+    {
+      "zh": "被评模型的预训练语料覆盖这些家族，官方未做预训练暴露审计。",
+      "en": "The evaluated models' pretraining corpora cover these families, and no pretraining-exposure audit was published."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2505.11812",
+      "title": {
+        "zh": "原论文预印本",
+        "en": "Original preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2505.11812v1",
+      "title": {
+        "zh": "原论文全文（含基线表）",
+        "en": "Full text of the paper, with the baseline tables"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ai4protein/VenusX",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "scale / ranking.entries",
+      "was": "baseline list and numbers not verified",
+      "now": "Fifteen learned baselines plus three alignment baselines, with the reported leaders verified in the paper",
+      "reason": {
+        "zh": "本轮回原文核到逐模型名单与关键数值。",
+        "en": "The per-model list and the key numbers were checked against the paper in this round."
+      },
+      "source_url": "https://arxiv.org/html/2505.11812v1",
+      "date_found": "2026-11-18"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update.description"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/venusx/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 2,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 2,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "从官方仓库取数据，按给定的混合家族与跨家族切分在 50%、70%、90% 三个同一性阈值上各跑一遍，逐注释类别报分，并必须带上 Foldseek 等对齐基线作对照。只报混合家族的数字会高估跨家族能力，表位一类所有模型都不超过 0.3 AUPR。",
-  "en": "Take the data from the official repository, run the given mixed-family and cross-family splits at 50, 70 and 90 percent identity, report per annotation type, and always include alignment baselines such as Foldseek. Mixed-family numbers alone overstate cross-family ability, and on epitopes no model exceeds 0.3 AUPR."
- },
- "pairs_with": [
-  "bench-17-cafa",
-  "bench-26-flip",
-  "bench-02-proteingym"
- ],
- "caveats": [
-  {
-   "zh": "真值是数据库注释，不少由家族传播或计算推导，不是逐条实验测定。",
-   "en": "The truth is database annotation, much of it propagated within families or computationally derived rather than measured."
-  },
-  {
-   "zh": "跨家族切分下活性位点与结合位点的最佳 AUPR 比混合家族掉 70%–80%。",
-   "en": "Under cross-family splits the best AUPR on active and binding sites falls by 70 to 80 percent."
-  },
-  {
-   "zh": "表位一类在所有切分下都没有模型超过 0.3 AUPR，与结构域一类混在同一张表里。",
-   "en": "No model exceeds 0.3 AUPR on epitopes under any split, yet they sit in the same table as domain tasks."
-  },
-  {
-   "zh": "对齐基线强弱取决于用结构还是序列：结构对齐接近天花板，序列对齐大幅落后。",
-   "en": "Whether the alignment baseline is strong depends on structure versus sequence: structural alignment nears the ceiling while sequence alignment lags far behind."
-  },
-  {
-   "zh": "被评模型的预训练语料覆盖这些家族，官方未做预训练暴露审计。",
-   "en": "The evaluated models' pretraining corpora cover these families, and no pretraining-exposure audit was published."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2505.11812",
-   "title": {
-    "zh": "原论文预印本",
-    "en": "Original preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2505.11812v1",
-   "title": {
-    "zh": "原论文全文（含基线表）",
-    "en": "Full text of the paper, with the baseline tables"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ai4protein/VenusX",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "scale / ranking.entries",
-   "was": "baseline list and numbers not verified",
-   "now": "Fifteen learned baselines plus three alignment baselines, with the reported leaders verified in the paper",
-   "reason": {
-    "zh": "本轮回原文核到逐模型名单与关键数值。",
-    "en": "The per-model list and the key numbers were checked against the paper in this round."
-   },
-   "source_url": "https://arxiv.org/html/2505.11812v1",
-   "date_found": "2026-11-18"
-  }
- ],
- "unverified_fields": [
-  "latest_update.description"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-67-venusx/",
-  "en": "/bio/benchmark/benchmarks/venusx/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

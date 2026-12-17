@@ -1,656 +1,650 @@
 {
- "id": "bench-22-capri",
- "kind": "benchmark",
- "nn": "22",
- "short_slug": "capri",
- "names": {
-  "display": {
-   "zh": "CAPRI",
-   "en": "CAPRI"
+  "id": "bench-22-capri",
+  "kind": "benchmark",
+  "nn": "22",
+  "short_slug": "capri",
+  "names": {
+    "display": {
+      "zh": "CAPRI",
+      "en": "CAPRI"
+    },
+    "full": {
+      "zh": "Critical Assessment of PRedicted Interactions",
+      "en": "Critical Assessment of PRedicted Interactions"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "CAPRI",
+      "CAPRI Round 57",
+      "CAPRI Round 65",
+      "CASP16-CAPRI",
+      "CASP15-CAPRI"
+    ],
+    "ambiguous_aliases": [
+      "DockQ"
+    ]
   },
-  "full": {
-   "zh": "Critical Assessment of PRedicted Interactions",
-   "en": "Critical Assessment of PRedicted Interactions"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一挑战的历届轮次，不是家族条目；与 [[b:bench-01-casp|CASP]] 的联合轮次共用靶点但各自评估。",
+    "en": "Successive rounds of one challenge rather than a family entry; joint rounds with [[b:bench-01-casp|CASP]] share targets but are assessed separately."
   },
-  "full_null_reason": null,
-  "aliases": [
-   "CAPRI",
-   "CAPRI Round 57",
-   "CAPRI Round 65",
-   "CASP16-CAPRI",
-   "CASP15-CAPRI"
+  "domain": "structure",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": [
-   "DockQ"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一挑战的历届轮次，不是家族条目；与 [[b:bench-01-casp|CASP]] 的联合轮次共用靶点但各自评估。",
-  "en": "Successive rounds of one challenge rather than a family entry; joint rounds with [[b:bench-01-casp|CASP]] share targets but are assessed separately."
- },
- "domain": "structure",
- "domains_secondary": [
-  "protein"
- ],
- "inclusion": "original-30",
- "type": "A",
- "type_note": {
-  "zh": "周期盲测，含评分（scorer）赛道",
-  "en": "Periodic blind test with a scorer track"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L4",
-  "range": null,
-  "qualifier": {
-   "zh": "提交时真值未公开；无湿实验功能验证",
-   "en": "Truth unpublished at submission; no wet-lab functional validation"
-  }
- },
- "publisher": {
-  "orgs": [
-   "CAPRI management group",
-   "EMBL-EBI Protein Data Bank in Europe"
-  ],
-  "org_type": "mixed"
- },
- "one_liner": {
-  "zh": "蛋白复合物预测最早的前瞻盲测，其分级与 DockQ 是通用口径",
-  "en": "The oldest prospective blind test for protein complexes; its classes and DockQ are the common protocol"
- },
- "first_release": {
-  "date": "2001",
-  "precision": "year",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方站只能证实首轮年份；月份不可证（二手论文写 2001-07，设计会议在 2001-06）",
-   "en": "The official site confirms only the year of the first round; the month is unverifiable, with a secondary paper saying July 2001 and the design meeting held in June 2001"
+  "inclusion": "original-30",
+  "type": "A",
+  "type_note": {
+    "zh": "周期盲测，含评分（scorer）赛道",
+    "en": "Periodic blind test with a scorer track"
   },
-  "event_kind": "challenge-open",
-  "timestamp_utc": null,
-  "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
-  "verification": "partial",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2001",
-   "precision": "year",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方站轮次列表未给早期轮次日期",
-    "en": "The official round list gives no dates for the early rounds"
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/1",
-   "verification": "unverified",
-   "note": null
-  },
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": {
-   "date": "2001",
-   "precision": "year",
-   "year_hint": null,
-   "basis": {
-    "zh": "首轮年份（官方站）",
-    "en": "Year of the first round, per the official site"
-   },
-   "event_kind": "challenge-open",
-   "timestamp_utc": null,
-   "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
-   "verification": "partial",
-   "note": null
-  },
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-11-02",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方轮次页：Round 66 开放预测（报名 2026-10-20 至 11-19）",
-   "en": "Official round page: Round 66 opened for predictions, with registration from 2026-10-20 to 11-19"
-  },
-  "event_kind": "new-round",
-  "timestamp_utc": null,
-  "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "Round 66 开放预测（报名至 2026-11-19，提交截止 11-20，评分 11-23 至 11-27），三个纳米抗体靶点，与一场 2026 年会议联合举办。",
-   "en": "Round 66 opened for predictions, with registration to 2026-11-19, submissions closing 11-20 and scoring on 11-23 to 11-27; three nanobody targets, co-organized with a 2026 meeting."
-  }
- },
- "next_expected": {
-  "date": "2026-11-23",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方轮次页公布的 Round 66 评分窗口起始日",
-   "en": "Start of the Round 66 scoring window as published on the official round page"
-  },
-  "event_kind": "new-round",
-  "timestamp_utc": null,
-  "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
-  "verification": "verified",
-  "note": null
- },
- "next_expected_null_reason": null,
- "status": "round-in-progress",
- "status_note": {
-  "zh": "本轮进行中：Round 65 已截止待公布，Round 66 预测开放",
-  "en": "Round in progress: Round 65 is closed pending publication and Round 66 is open for predictions"
- },
- "scale": {
-  "summary": {
-   "zh": "累计 60 多轮、160 多个靶点；CASP16-CAPRI（Round 57）34 个靶点，Round 65 为 54 个靶点。",
-   "en": "Over 60 rounds and 160+ targets cumulatively; Round 57 (CASP16-CAPRI) had 34 targets and Round 65 has 54."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "累计轮次",
-     "en": "Rounds cumulatively"
-    },
-    "value": "60+",
-    "unit": null,
-    "version": null
-   },
-   {
-    "label": {
-     "zh": "累计靶点（组织方 2020 年自述）",
-     "en": "Targets cumulatively, per a 2020 organizer statement"
-    },
-    "value": "160+",
-    "unit": null,
-    "version": null
-   },
-   {
-    "label": {
-     "zh": "靶点数",
-     "en": "Targets"
-    },
-    "value": "37",
-    "unit": null,
-    "version": "Round 54 (CASP15-CAPRI)"
-   },
-   {
-    "label": {
-     "zh": "提交模型数",
-     "en": "Models submitted"
-    },
-    "value": "21941",
-    "unit": null,
-    "version": "Round 54 (CASP15-CAPRI)"
-   },
-   {
-    "label": {
-     "zh": "靶点数",
-     "en": "Targets"
-    },
-    "value": "34",
-    "unit": null,
-    "version": "Round 57 (CASP16-CAPRI)"
-   },
-   {
-    "label": {
-     "zh": "靶点数",
-     "en": "Targets"
-    },
-    "value": "54",
-    "unit": null,
-    "version": "Round 65 (CASP17-CAPRI)"
-   }
-  ]
- },
- "wetlab_refresh": "new",
- "wetlab_note": {
-  "zh": "随联合轮次约每两年一轮，每轮 30–40 个靶点；真值是结构生物学家发表前提供的实验结构，非专门测定。",
-  "en": "About one joint round every two years with 30-40 targets; truth comes from experimental structures supplied before publication, not measured for the benchmark."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "两条赛道：给组分序列预测复合物结构；或从所有提交的模型池中挑出近天然模型（评分赛道）。",
-   "en": "Two tracks: predict complex structures from component sequences, or pick near-native models out of the pool of all submissions in the scorer track."
-  },
-  "truth": {
-   "zh": "预测时未公开的 X 射线或冷冻电镜结构，由结构生物学家提供。",
-   "en": "X-ray or cryo-EM structures, supplied by structural biologists and unpublished at prediction time."
-  },
-  "metric_primary": {
-   "zh": "CAPRI 四级分级（Fnat、L-RMSD、i-RMSD）",
-   "en": "The four CAPRI quality classes from Fnat, L-RMSD and i-RMSD"
-  },
-  "metric_secondary": [
-   {
-    "zh": "DockQ（0–1 连续分）",
-    "en": "DockQ, a continuous 0-1 score"
-   },
-   {
-    "zh": "每轮各级模型的靶点计数",
-    "en": "Per-round counts of targets by quality class"
-   }
-  ],
-  "version_traps": {
-   "zh": "必须写明轮次、靶点类别与提交模型数；协议不限外部 MSA、模板与算力，名次混有采样量因素。",
-   "en": "State the round, target class and number of submitted models: the protocol allows external MSAs, templates and unlimited compute, so rankings mix in sampling effort."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "no-ranking",
-  "metric": {
-   "zh": "CAPRI 分级与 DockQ",
-   "en": "CAPRI quality classes and DockQ"
-  },
-  "eval_set": "Round 65 (CASP17-CAPRI) closed in Aug 2026 with results unpublished; Round 66 open with scoring 2026-11-23 to 11-27; entries come from Round 57 (CASP16-CAPRI, 2024)",
-  "snapshot_date": {
-   "date": "2025-08-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期；自报或第三方排名取最新条目日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/65/",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/65/",
-  "entries": [
-   {
-    "rank": 10,
-    "model_label": "AF3-server",
-    "model_id": "model-alphafold3",
-    "site_model": true,
-    "score": "rank 10 of 81 (CASP16 protein multimers); avg DockQ 0.53 first-ranked",
-    "score_unit": null,
-    "metric": {
-     "zh": "CAPRI 分级与 DockQ",
-     "en": "CAPRI quality classes and DockQ"
-    },
-    "eval_set": "Round 65 (CASP17-CAPRI) closed in Aug 2026 with results unpublished; Round 66 open with scoring 2026-11-23 to 11-27; entries come from Round 57 (CASP16-CAPRI, 2024)",
-    "source_type": "third",
-    "date": {
-     "date": "2025-08-25",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "第三方评估论文的在线日",
-      "en": "Online date of the third-party assessment paper"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-    "note": {
-     "zh": "来自与 CAPRI 联合评估的 CASP16 寡聚体排名，不是 CAPRI 自身排名。",
-     "en": "From the CASP16 oligomer ranking assessed jointly with CAPRI, not a CAPRI-own ranking."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 30,
-    "model_label": "MassiveFold",
-    "model_id": "model-massivefold",
-    "site_model": true,
-    "score": "rank 30 of 81 (CASP16 protein multimers)",
-    "score_unit": null,
-    "metric": {
-     "zh": "CAPRI 分级与 DockQ",
-     "en": "CAPRI quality classes and DockQ"
-    },
-    "eval_set": "Round 65 (CASP17-CAPRI) closed in Aug 2026 with results unpublished; Round 66 open with scoring 2026-11-23 to 11-27; entries come from Round 57 (CASP16-CAPRI, 2024)",
-    "source_type": "third",
-    "date": {
-     "date": "2025-08-25",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "第三方评估论文的在线日",
-      "en": "Online date of the third-party assessment paper"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-    "note": {
-     "zh": "同一第三方评估表；[[m:model-massivefold|MassiveFold]] 自己的 CASP16-CAPRI 论文（31 靶点、65 个界面）不给名次。",
-     "en": "Same third-party assessment table; the [[m:model-massivefold|MassiveFold]] paper on CASP16-CAPRI (31 targets, 65 interfaces) gives no rank."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "Top-performing academic group (CASP16 oligomers)",
-    "model_id": null,
-    "site_model": false,
-    "score": null,
-    "score_unit": null,
-    "metric": {
-     "zh": "CAPRI 分级与 DockQ",
-     "en": "CAPRI quality classes and DockQ"
-    },
-    "eval_set": "Round 65 (CASP17-CAPRI) closed in Aug 2026 with results unpublished; Round 66 open with scoring 2026-11-23 to 11-27; entries come from Round 57 (CASP16-CAPRI, 2024)",
-    "source_type": "third",
-    "date": {
-     "date": "2025",
-     "precision": "year",
-     "year_hint": null,
-     "basis": {
-      "zh": "二手摘要只给年份",
-      "en": "The secondary summary gives a year only"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-     "verification": "unverified",
-     "note": null
-    },
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-    "note": {
-     "zh": "非本站模型；官方评估称复合物预测仍未解决，超过 30% 的靶点（尤其抗体-抗原）高度困难。",
-     "en": "Not a site model; the official assessment calls complex prediction unsolved, with over 30% of targets, especially antibody-antigen, highly difficult."
-    },
-    "second_hand": true,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "数值只见二手摘要，未在一手材料复核，不显示。",
-     "en": "The figure appears only in a secondary summary and was not re-verified in primary material, so it is not shown."
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L4",
+    "range": null,
+    "qualifier": {
+      "zh": "提交时真值未公开；无湿实验功能验证",
+      "en": "Truth unpublished at submission; no wet-lab functional validation"
     }
-   }
-  ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "本轮无排名；现有条目来自联合轮次的 CASP16 评估，不是 CAPRI 自己的名次。",
-   "en": "There is no ranking this round, and the entries come from the CASP16 assessment of the joint round rather than a CAPRI-own standing."
   },
-  "caveat": {
-   "zh": "Round 65 的评估结果将随 CASP17 专刊发表，目前尚无排名；CAPRI 公布的是逐靶点分级计数，不是单一榜单。",
-   "en": "Round 65 results are to appear in the CASP17 special issue and no ranking exists yet; CAPRI publishes per-target class counts rather than one board."
+  "publisher": {
+    "orgs": [
+      "CAPRI management group",
+      "EMBL-EBI Protein Data Bank in Europe"
+    ],
+    "org_type": "mixed"
   },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-af2-multimer",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "官方轮次评估把它列为评估者标尺基线，计为官方条目；无逐项数值。",
-    "en": "The official round assessment lists it as the assessors' yardstick baseline, counted as an official entry; no per-target numbers."
-   },
-   "resolution": null
+  "one_liner": {
+    "zh": "蛋白复合物预测最早的前瞻盲测，其分级与 DockQ 是通用口径",
+    "en": "The oldest prospective blind test for protein complexes; its classes and DockQ are the common protocol"
   },
-  {
-   "model_id": "model-massivefold",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://doi.org/10.1101/2025.05.26.653955",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "参加 CASP16-CAPRI（Round 57）；自报 31 个靶点、65 个界面，无名次。",
-    "en": "Took part in Round 57 (CASP16-CAPRI); self-reports 31 targets and 65 interfaces, with no rank."
-   },
-   "resolution": null
+  "first_release": {
+    "date": "2001",
+    "precision": "year",
+    "year_hint": null,
+    "basis": {
+      "zh": "官方站只能证实首轮年份；月份不可证（二手论文写 2001-07，设计会议在 2001-06）",
+      "en": "The official site confirms only the year of the first round; the month is unverifiable, with a secondary paper saying July 2001 and the design meeting held in June 2001"
+    },
+    "event_kind": "challenge-open",
+    "timestamp_utc": null,
+    "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
+    "verification": "partial",
+    "note": null
   },
-  {
-   "model_id": "model-alphafold3",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "disputed",
-   "note": {
-    "zh": "官方 CAPRI 评估材料中未见独立条目，仅二手称其为多数管线的组成部分。",
-    "en": "No standalone entry appears in the official CAPRI assessment material; only secondary sources call it a component of most pipelines."
-   },
-   "resolution": null
-  }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 2,
-  "by_relation": {
-   "official-participation": 2,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 1
-  }
- },
- "how_to_use": {
-  "zh": "真盲测只能参加下一轮。历史靶点可静态回放：选训练截止后释放的联合轮次靶点，出 5 个模型，用 DockQ 打分，按靶点报告而不只报均值，抗体-抗原单列。训练集含完整 PDB 的模型在旧靶点上有泄漏风险，去泄漏的静态补充见 [[b:bench-30-plinder|PLINDER 家族]]。",
-  "en": "A real blind test means entering the next round. Historical targets can be replayed statically: take joint-round targets released after the training cutoff, submit 5 models, score with DockQ, report per target rather than only a mean, and keep antibody-antigen separate. Models trained on the full PDB risk leakage on old targets; for a de-leaked static complement see the [[b:bench-30-plinder|PLINDER family]]."
- },
- "pairs_with": [
-  "bench-01-casp",
-  "bench-30-plinder",
-  "bench-31-foldbench",
-  "bench-15-cameo"
- ],
- "caveats": [
-  {
-   "zh": "每轮只有数十个靶点，类别分布不受控制，单靶点易主导聚合分，通常无置信区间。",
-   "en": "Each round has only tens of targets with an uncontrolled class mix, so a single target can dominate aggregate scores and confidence intervals are usually absent."
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2001",
+      "precision": "year",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方站轮次列表未给早期轮次日期",
+        "en": "The official round list gives no dates for the early rounds"
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/1",
+      "verification": "unverified",
+      "note": null
+    },
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": {
+      "date": "2001",
+      "precision": "year",
+      "year_hint": null,
+      "basis": {
+        "zh": "首轮年份（官方站）",
+        "en": "Year of the first round, per the official site"
+      },
+      "event_kind": "challenge-open",
+      "timestamp_utc": null,
+      "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
+      "verification": "partial",
+      "note": null
+    },
+    "official_announcement": null
   },
-  {
-   "zh": "与 [[b:bench-01-casp|CASP]] 复合物赛道共享靶点与提交，不能视为独立证据。",
-   "en": "It shares targets and submissions with the [[b:bench-01-casp|CASP]] complex track, so it is not independent evidence."
-  },
-  {
-   "zh": "协议不限外部 MSA、模板与算力，名次混有采样量与算力因素，无统一简单基线。",
-   "en": "The protocol allows external MSAs, templates and unlimited compute, so rankings mix in sampling and compute, and there is no common baseline suite."
-  },
-  {
-   "zh": "易类同/异二聚体接近饱和；抗体-抗原、柔性复合物与大组装体长期未解。",
-   "en": "Easy homo- and heterodimers are near saturation while antibody-antigen, flexible complexes and large assemblies remain unsolved."
-  },
-  {
-   "zh": "分数与亲和力、特异性、设计命中率的关联未被研究；靶点与提交数据分散，无统一版本化数据集。",
-   "en": "No study links the scores to affinity, specificity or design hit rates, and targets and submissions are scattered with no versioned dataset."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
-   "title": {
-    "zh": "CAPRI 官方页（轮次列表）",
-    "en": "Official CAPRI site with the round list"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/65/",
-   "title": {
-    "zh": "Round 65 轮次页",
-    "en": "Round 65 page"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
-   "title": {
-    "zh": "CASP15-CAPRI（Round 54）评估论文",
-    "en": "Assessment paper for Round 54, CASP15-CAPRI"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-   "title": {
-    "zh": "CASP16 结构预测评估论文（第三方）",
-    "en": "Third-party assessment paper on CASP16 structure prediction"
-   },
-   "kind": "third-party-paper",
-   "date": {
-    "date": "2025-08-25",
+  "latest_update": {
+    "date": "2026-11-02",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "期刊在线",
-     "en": "Journal online"
+      "zh": "官方轮次页：Round 66 开放预测（报名 2026-10-20 至 11-19）",
+      "en": "Official round page: Round 66 opened for predictions, with registration from 2026-10-20 to 11-19"
     },
-    "event_kind": "journal-online",
+    "event_kind": "new-round",
     "timestamp_utc": null,
-    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+    "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "Round 66 开放预测（报名至 2026-11-19，提交截止 11-20，评分 11-23 至 11-27），三个纳米抗体靶点，与一场 2026 年会议联合举办。",
+      "en": "Round 66 opened for predictions, with registration to 2026-11-19, submissions closing 11-20 and scoring on 11-23 to 11-27; three nanobody targets, co-organized with a 2026 meeting."
+    }
+  },
+  "next_expected": {
+    "date": "2026-11-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "官方轮次页公布的 Round 66 评分窗口起始日",
+      "en": "Start of the Round 66 scoring window as published on the official round page"
+    },
+    "event_kind": "new-round",
+    "timestamp_utc": null,
+    "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
     "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4999177",
-   "title": {
-    "zh": "DockQ 论文",
-    "en": "DockQ paper"
-   },
-   "kind": "journal",
-   "date": null
+  "next_expected_null_reason": null,
+  "status": "round-in-progress",
+  "status_note": {
+    "zh": "本轮进行中：Round 65 已截止待公布，Round 66 预测开放",
+    "en": "Round in progress: Round 65 is closed pending publication and Round 66 is open for predictions"
   },
-  {
-   "url": "https://arxiv.org/pdf/2407.16580v2",
-   "title": {
-    "zh": "DockQ v2",
-    "en": "DockQ v2"
-   },
-   "kind": "preprint",
-   "date": null
+  "scale": {
+    "summary": {
+      "zh": "累计 60 多轮、160 多个靶点；CASP16-CAPRI（Round 57）34 个靶点，Round 65 为 54 个靶点。",
+      "en": "Over 60 rounds and 160+ targets cumulatively; Round 57 (CASP16-CAPRI) had 34 targets and Round 65 has 54."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "累计轮次",
+          "en": "Rounds cumulatively"
+        },
+        "value": "60+",
+        "unit": null,
+        "version": null
+      },
+      {
+        "label": {
+          "zh": "累计靶点（组织方 2020 年自述）",
+          "en": "Targets cumulatively, per a 2020 organizer statement"
+        },
+        "value": "160+",
+        "unit": null,
+        "version": null
+      },
+      {
+        "label": {
+          "zh": "靶点数",
+          "en": "Targets"
+        },
+        "value": "37",
+        "unit": null,
+        "version": "Round 54 (CASP15-CAPRI)"
+      },
+      {
+        "label": {
+          "zh": "提交模型数",
+          "en": "Models submitted"
+        },
+        "value": "21941",
+        "unit": null,
+        "version": "Round 54 (CASP15-CAPRI)"
+      },
+      {
+        "label": {
+          "zh": "靶点数",
+          "en": "Targets"
+        },
+        "value": "34",
+        "unit": null,
+        "version": "Round 57 (CASP16-CAPRI)"
+      },
+      {
+        "label": {
+          "zh": "靶点数",
+          "en": "Targets"
+        },
+        "value": "54",
+        "unit": null,
+        "version": "Round 65 (CASP17-CAPRI)"
+      }
+    ]
   },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/12784359/",
-   "title": {
-    "zh": "CAPRI 起源综述",
-    "en": "Review on the origins of CAPRI"
-   },
-   "kind": "journal",
-   "date": null
+  "wetlab_refresh": "new",
+  "wetlab_note": {
+    "zh": "随联合轮次约每两年一轮，每轮 30–40 个靶点；真值是结构生物学家发表前提供的实验结构，非专门测定。",
+    "en": "About one joint round every two years with 30-40 targets; truth comes from experimental structures supplied before publication, not measured for the benchmark."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "两条赛道：给组分序列预测复合物结构；或从所有提交的模型池中挑出近天然模型（评分赛道）。",
+      "en": "Two tracks: predict complex structures from component sequences, or pick near-native models out of the pool of all submissions in the scorer track."
+    },
+    "truth": {
+      "zh": "预测时未公开的 X 射线或冷冻电镜结构，由结构生物学家提供。",
+      "en": "X-ray or cryo-EM structures, supplied by structural biologists and unpublished at prediction time."
+    },
+    "metric_primary": {
+      "zh": "CAPRI 四级分级（Fnat、L-RMSD、i-RMSD）",
+      "en": "The four CAPRI quality classes from Fnat, L-RMSD and i-RMSD"
+    },
+    "metric_secondary": [
+      {
+        "zh": "DockQ（0–1 连续分）",
+        "en": "DockQ, a continuous 0-1 score"
+      },
+      {
+        "zh": "每轮各级模型的靶点计数",
+        "en": "Per-round counts of targets by quality class"
+      }
+    ],
+    "version_traps": {
+      "zh": "必须写明轮次、靶点类别与提交模型数；协议不限外部 MSA、模板与算力，名次混有采样量因素。",
+      "en": "State the round, target class and number of submitted models: the protocol allows external MSAs, templates and unlimited compute, so rankings mix in sampling effort."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "no-ranking",
+    "metric": {
+      "zh": "CAPRI 分级与 DockQ",
+      "en": "CAPRI quality classes and DockQ"
+    },
+    "eval_set": "Round 65 (CASP17-CAPRI) closed in Aug 2026 with results unpublished; Round 66 open with scoring 2026-11-23 to 11-27; entries come from Round 57 (CASP16-CAPRI, 2024)",
+    "snapshot_date": {
+      "date": "2025-08-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期；自报或第三方排名取最新条目日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/65/",
+      "verification": "verified",
+      "note": null
+    },
+    "board_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/65/",
+    "entries": [
+      {
+        "rank": 10,
+        "model_label": "AF3-server",
+        "model_id": "model-alphafold3",
+        "site_model": true,
+        "score": "rank 10 of 81 (CASP16 protein multimers); avg DockQ 0.53 first-ranked",
+        "score_unit": null,
+        "metric": {
+          "zh": "CAPRI 分级与 DockQ",
+          "en": "CAPRI quality classes and DockQ"
+        },
+        "eval_set": "Round 65 (CASP17-CAPRI) closed in Aug 2026 with results unpublished; Round 66 open with scoring 2026-11-23 to 11-27; entries come from Round 57 (CASP16-CAPRI, 2024)",
+        "source_type": "third",
+        "date": {
+          "date": "2025-08-25",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "第三方评估论文的在线日",
+            "en": "Online date of the third-party assessment paper"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+        "note": {
+          "zh": "来自与 CAPRI 联合评估的 CASP16 寡聚体排名，不是 CAPRI 自身排名。",
+          "en": "From the CASP16 oligomer ranking assessed jointly with CAPRI, not a CAPRI-own ranking."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 30,
+        "model_label": "MassiveFold",
+        "model_id": "model-massivefold",
+        "site_model": true,
+        "score": "rank 30 of 81 (CASP16 protein multimers)",
+        "score_unit": null,
+        "metric": {
+          "zh": "CAPRI 分级与 DockQ",
+          "en": "CAPRI quality classes and DockQ"
+        },
+        "eval_set": "Round 65 (CASP17-CAPRI) closed in Aug 2026 with results unpublished; Round 66 open with scoring 2026-11-23 to 11-27; entries come from Round 57 (CASP16-CAPRI, 2024)",
+        "source_type": "third",
+        "date": {
+          "date": "2025-08-25",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "第三方评估论文的在线日",
+            "en": "Online date of the third-party assessment paper"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+        "note": {
+          "zh": "同一第三方评估表；[[m:model-massivefold|MassiveFold]] 自己的 CASP16-CAPRI 论文（31 靶点、65 个界面）不给名次。",
+          "en": "Same third-party assessment table; the [[m:model-massivefold|MassiveFold]] paper on CASP16-CAPRI (31 targets, 65 interfaces) gives no rank."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "Top-performing academic group (CASP16 oligomers)",
+        "model_id": null,
+        "site_model": false,
+        "score": null,
+        "score_unit": null,
+        "metric": {
+          "zh": "CAPRI 分级与 DockQ",
+          "en": "CAPRI quality classes and DockQ"
+        },
+        "eval_set": "Round 65 (CASP17-CAPRI) closed in Aug 2026 with results unpublished; Round 66 open with scoring 2026-11-23 to 11-27; entries come from Round 57 (CASP16-CAPRI, 2024)",
+        "source_type": "third",
+        "date": {
+          "date": "2025",
+          "precision": "year",
+          "year_hint": null,
+          "basis": {
+            "zh": "二手摘要只给年份",
+            "en": "The secondary summary gives a year only"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+          "verification": "unverified",
+          "note": null
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+        "note": {
+          "zh": "非本站模型；官方评估称复合物预测仍未解决，超过 30% 的靶点（尤其抗体-抗原）高度困难。",
+          "en": "Not a site model; the official assessment calls complex prediction unsolved, with over 30% of targets, especially antibody-antigen, highly difficult."
+        },
+        "second_hand": true,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "数值只见二手摘要，未在一手材料复核，不显示。",
+          "en": "The figure appears only in a secondary summary and was not re-verified in primary material, so it is not shown."
+        }
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "本轮无排名；现有条目来自联合轮次的 CASP16 评估，不是 CAPRI 自己的名次。",
+      "en": "There is no ranking this round, and the entries come from the CASP16 assessment of the joint round rather than a CAPRI-own standing."
+    },
+    "caveat": {
+      "zh": "Round 65 的评估结果将随 CASP17 专刊发表，目前尚无排名；CAPRI 公布的是逐靶点分级计数，不是单一榜单。",
+      "en": "Round 65 results are to appear in the CASP17 special issue and no ranking exists yet; CAPRI publishes per-target class counts rather than one board."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-af2-multimer",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "官方轮次评估把它列为评估者标尺基线，计为官方条目；无逐项数值。",
+        "en": "The official round assessment lists it as the assessors' yardstick baseline, counted as an official entry; no per-target numbers."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-massivefold",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://doi.org/10.1101/2025.05.26.653955",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "参加 CASP16-CAPRI（Round 57）；自报 31 个靶点、65 个界面，无名次。",
+        "en": "Took part in Round 57 (CASP16-CAPRI); self-reports 31 targets and 65 interfaces, with no rank."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-alphafold3",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "disputed",
+      "note": {
+        "zh": "官方 CAPRI 评估材料中未见独立条目，仅二手称其为多数管线的组成部分。",
+        "en": "No standalone entry appears in the official CAPRI assessment material; only secondary sources call it a component of most pipelines."
+      },
+      "resolution": null
+    }
+  ],
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 2,
+    "by_relation": {
+      "official-participation": 2,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 1
+    }
+  },
+  "how_to_use": {
+    "zh": "真盲测只能参加下一轮。历史靶点可静态回放：选训练截止后释放的联合轮次靶点，出 5 个模型，用 DockQ 打分，按靶点报告而不只报均值，抗体-抗原单列。训练集含完整 PDB 的模型在旧靶点上有泄漏风险，去泄漏的静态补充见 [[b:bench-30-plinder|PLINDER 家族]]。",
+    "en": "A real blind test means entering the next round. Historical targets can be replayed statically: take joint-round targets released after the training cutoff, submit 5 models, score with DockQ, report per target rather than only a mean, and keep antibody-antigen separate. Models trained on the full PDB risk leakage on old targets; for a de-leaked static complement see the [[b:bench-30-plinder|PLINDER family]]."
+  },
+  "pairs_with": [
+    "bench-01-casp",
+    "bench-30-plinder",
+    "bench-31-foldbench",
+    "bench-15-cameo"
+  ],
+  "caveats": [
+    {
+      "zh": "每轮只有数十个靶点，类别分布不受控制，单靶点易主导聚合分，通常无置信区间。",
+      "en": "Each round has only tens of targets with an uncontrolled class mix, so a single target can dominate aggregate scores and confidence intervals are usually absent."
+    },
+    {
+      "zh": "与 [[b:bench-01-casp|CASP]] 复合物赛道共享靶点与提交，不能视为独立证据。",
+      "en": "It shares targets and submissions with the [[b:bench-01-casp|CASP]] complex track, so it is not independent evidence."
+    },
+    {
+      "zh": "协议不限外部 MSA、模板与算力，名次混有采样量与算力因素，无统一简单基线。",
+      "en": "The protocol allows external MSAs, templates and unlimited compute, so rankings mix in sampling and compute, and there is no common baseline suite."
+    },
+    {
+      "zh": "易类同/异二聚体接近饱和；抗体-抗原、柔性复合物与大组装体长期未解。",
+      "en": "Easy homo- and heterodimers are near saturation while antibody-antigen, flexible complexes and large assemblies remain unsolved."
+    },
+    {
+      "zh": "分数与亲和力、特异性、设计命中率的关联未被研究；靶点与提交数据分散，无统一版本化数据集。",
+      "en": "No study links the scores to affinity, specificity or design hit rates, and targets and submissions are scattered with no versioned dataset."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
+      "title": {
+        "zh": "CAPRI 官方页（轮次列表）",
+        "en": "Official CAPRI site with the round list"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/65/",
+      "title": {
+        "zh": "Round 65 轮次页",
+        "en": "Round 65 page"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
+      "title": {
+        "zh": "CASP15-CAPRI（Round 54）评估论文",
+        "en": "Assessment paper for Round 54, CASP15-CAPRI"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+      "title": {
+        "zh": "CASP16 结构预测评估论文（第三方）",
+        "en": "Third-party assessment paper on CASP16 structure prediction"
+      },
+      "kind": "third-party-paper",
+      "date": {
+        "date": "2025-08-25",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "期刊在线",
+          "en": "Journal online"
+        },
+        "event_kind": "journal-online",
+        "timestamp_utc": null,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4999177",
+      "title": {
+        "zh": "DockQ 论文",
+        "en": "DockQ paper"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.16580v2",
+      "title": {
+        "zh": "DockQ v2",
+        "en": "DockQ v2"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12784359/",
+      "title": {
+        "zh": "CAPRI 起源综述",
+        "en": "Review on the origins of CAPRI"
+      },
+      "kind": "journal",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": "2001-07",
+      "now": "2001",
+      "reason": {
+        "zh": "官方站只能证实首轮年份；月份（2001-06 与 2001-07 两说）不可证，不得按可信度升格。",
+        "en": "The official site confirms only the year of the first round; the month is unverifiable between June and July 2001 and must not be upgraded on plausibility."
+      },
+      "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release_basis",
+      "was": "Round 1 began soon after Charleston meeting (2001-06-16..19) per CAPRI site; a paper says July 2001; EBI round page shows odd 2000-11-29 registration, unreconciled",
+      "now": "first CAPRI round, 2001 (year-only evidence on the official site). Month unverifiable: a secondary paper says July 2001, the Charleston design meeting was 2001-06-16..19, and the EBI round-1 page shows placeholder 2000 dates.",
+      "reason": {
+        "zh": "依据随之降精度，并写明三处相互矛盾的线索。",
+        "en": "The basis was reduced to match, naming the three conflicting clues."
+      },
+      "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "2001-06",
+      "now": "2001-07",
+      "reason": {
+        "zh": "上一轮曾把首发从 2001-06 改为 2001-07；本轮进一步降为年份。",
+        "en": "An earlier round moved the first release from 2001-06 to 2001-07; this round reduces it further to the year."
+      },
+      "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/1",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update",
+      "was": "Round 57 (CASP16-CAPRI, 2024) described as the latest round",
+      "now": "2026-11-02: Round 66 opened for predictions; Round 65 (54 targets) closed in Aug 2026 with results unpublished",
+      "reason": {
+        "zh": "站上把 2024 年的联合轮次当作最近事件，实际已进行到 Round 65 与 66。",
+        "en": "The site treated the 2024 joint round as the latest event, while Rounds 65 and 66 have since run."
+      },
+      "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "models_reported",
+      "was": "AF2-Multimer listed as having no CAPRI pairing",
+      "now": "official-participation: the assessors' baseline in the official round assessment",
+      "reason": {
+        "zh": "该模型因此离开零配对名单；评估者运行的标尺基线按组织方确认计为官方条目。",
+        "en": "This takes the model off the zero-pairing list, since an assessor-run yardstick baseline counts as an organizer-confirmed entry."
+      },
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "ranking.entries",
+      "was": "a top group's success rate above 60% shown as a number",
+      "now": "withheld: the figure appears only in a secondary summary",
+      "reason": {
+        "zh": "二手数值不得作为排名格显示，且组织方未公布该名次。",
+        "en": "A second-hand figure cannot be displayed in a ranking cell, and the organizers published no such rank."
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "status",
+      "was": "active",
+      "now": "round-in-progress (Round 66 predictions open, scoring 2026-11-23 to 11-27)",
+      "reason": {
+        "zh": "状态按本轮进行中的事实改写。",
+        "en": "The status was realigned with the round currently under way."
+      },
+      "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "first_release",
+    "release_milestones.challenge_open",
+    "release_milestones.first_public_evidence",
+    "ranking.entries[2]",
+    "scale.items[1]"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/capri/"
   }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": "2001-07",
-   "now": "2001",
-   "reason": {
-    "zh": "官方站只能证实首轮年份；月份（2001-06 与 2001-07 两说）不可证，不得按可信度升格。",
-    "en": "The official site confirms only the year of the first round; the month is unverifiable between June and July 2001 and must not be upgraded on plausibility."
-   },
-   "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release_basis",
-   "was": "Round 1 began soon after Charleston meeting (2001-06-16..19) per CAPRI site; a paper says July 2001; EBI round page shows odd 2000-11-29 registration, unreconciled",
-   "now": "first CAPRI round, 2001 (year-only evidence on the official site). Month unverifiable: a secondary paper says July 2001, the Charleston design meeting was 2001-06-16..19, and the EBI round-1 page shows placeholder 2000 dates.",
-   "reason": {
-    "zh": "依据随之降精度，并写明三处相互矛盾的线索。",
-    "en": "The basis was reduced to match, naming the three conflicting clues."
-   },
-   "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "2001-06",
-   "now": "2001-07",
-   "reason": {
-    "zh": "上一轮曾把首发从 2001-06 改为 2001-07；本轮进一步降为年份。",
-    "en": "An earlier round moved the first release from 2001-06 to 2001-07; this round reduces it further to the year."
-   },
-   "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/round/1",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update",
-   "was": "Round 57 (CASP16-CAPRI, 2024) described as the latest round",
-   "now": "2026-11-02: Round 66 opened for predictions; Round 65 (54 targets) closed in Aug 2026 with results unpublished",
-   "reason": {
-    "zh": "站上把 2024 年的联合轮次当作最近事件，实际已进行到 Round 65 与 66。",
-    "en": "The site treated the 2024 joint round as the latest event, while Rounds 65 and 66 have since run."
-   },
-   "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "models_reported",
-   "was": "AF2-Multimer listed as having no CAPRI pairing",
-   "now": "official-participation: the assessors' baseline in the official round assessment",
-   "reason": {
-    "zh": "该模型因此离开零配对名单；评估者运行的标尺基线按组织方确认计为官方条目。",
-    "en": "This takes the model off the zero-pairing list, since an assessor-run yardstick baseline counts as an organizer-confirmed entry."
-   },
-   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37905971/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "ranking.entries",
-   "was": "a top group's success rate above 60% shown as a number",
-   "now": "withheld: the figure appears only in a secondary summary",
-   "reason": {
-    "zh": "二手数值不得作为排名格显示，且组织方未公布该名次。",
-    "en": "A second-hand figure cannot be displayed in a ranking cell, and the organizers published no such rank."
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12750027/",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "status",
-   "was": "active",
-   "now": "round-in-progress (Round 66 predictions open, scoring 2026-11-23 to 11-27)",
-   "reason": {
-    "zh": "状态按本轮进行中的事实改写。",
-    "en": "The status was realigned with the round currently under way."
-   },
-   "source_url": "https://www.ebi.ac.uk/pdbe/complex-pred/capri/",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "first_release",
-  "release_milestones.challenge_open",
-  "release_milestones.first_public_evidence",
-  "ranking.entries[2]",
-  "scale.items[1]"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-22-capri/",
-  "en": "/bio/benchmark/benchmarks/capri/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

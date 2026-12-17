@@ -1,436 +1,429 @@
 {
- "id": "model-retrodfm-r",
- "kind": "model",
- "short_slug": "retrodfm-r",
- "names": {
-  "display": {
-   "zh": "RetroDFM-R",
-   "en": "RetroDFM-R"
+  "id": "model-retrodfm-r",
+  "kind": "model",
+  "short_slug": "retrodfm-r",
+  "names": {
+    "display": {
+      "zh": "RetroDFM-R",
+      "en": "RetroDFM-R"
+    },
+    "full": null,
+    "aliases": [
+      "RetroDFM-R",
+      "RetroDFM-R-8B"
+    ],
+    "ambiguous_aliases": [
+      "ChemDFM"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "RetroDFM-R",
-   "RetroDFM-R-8B"
+  "family": null,
+  "family_null_reason": {
+    "zh": "同门化学大模型（ChemDFM 系）无站内实体记录，不建家族条目",
+    "en": "The sibling chemistry LLM line has no site entity record, so no family entry"
+  },
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "text-agents"
   ],
-  "ambiguous_aliases": [
-   "ChemDFM"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "同门化学大模型（ChemDFM 系）无站内实体记录，不建家族条目",
-  "en": "The sibling chemistry LLM line has no site entity record, so no family entry"
- },
- "domain": "small-molecule",
- "domains_secondary": [
-  "text-agents"
- ],
- "one_liner": {
-  "zh": "推理式逆合成大模型，用可验证化学奖励做强化学习，输出带推理过程的前体",
-  "en": "Reasoning-style retrosynthesis LLM trained with verifiable chemistry rewards, emitting precursors with a reasoning trace"
- },
- "org": {
-  "names": [
-   "Shanghai Jiao Tong University (X-LANCE Lab)",
-   "Shanghai Jiao Tong University (School of Chemistry and Chemical Engineering)",
-   "Suzhou Laboratory"
+  "one_liner": {
+    "zh": "推理式逆合成大模型，用可验证化学奖励做强化学习，输出带推理过程的前体",
+    "en": "Reasoning-style retrosynthesis LLM trained with verifiable chemistry rewards, emitting precursors with a reasoning trace"
+  },
+  "org": {
+    "names": [
+      "Shanghai Jiao Tong University (X-LANCE Lab)",
+      "Shanghai Jiao Tong University (School of Chemistry and Chemical Engineering)",
+      "Suzhou Laboratory"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "CN"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "CN"
- ],
- "model_class": {
-  "zh": "逆合成（化学 LLM + 强化学习推理）",
-  "en": "Retrosynthesis (chemistry LLM + reinforcement-learning reasoning)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "RetroDFM-R-8B (current): Apache-2.0 (Hugging Face tag; base model Qwen3-8B is Apache-2.0); RetroDFM-R-v0-8B (earlier release): GPL-3.0 (Hugging Face tag)",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 MIT；当前 8B 权重 Apache-2.0，早期 v0-8B 权重为 GPL-3.0",
-   "en": "Code is MIT; the current 8B weights are Apache-2.0 while the earlier v0-8B weights are GPL-3.0"
-  }
- },
- "first_release": {
-  "date": "2025-07-23",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 2507.17448 v1 提交",
-   "en": "arXiv 2507.17448 v1 submitted"
+  "model_class": {
+    "zh": "逆合成（化学 LLM + 强化学习推理）",
+    "en": "Retrosynthesis (chemistry LLM + reinforcement-learning reasoning)"
   },
-  "event_kind": "paper-revision",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2507.17448",
-  "verification": "verified",
-  "note": {
-   "zh": "站上曾引用另一篇论文的编号（2510.16588），已订正",
-   "en": "The site previously cited another paper's identifier (2510.16588); corrected"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-07-23",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1",
-    "en": "arXiv v1"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2507.17448",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "RetroDFM-R-8B (current): Apache-2.0 (Hugging Face tag; base model Qwen3-8B is Apache-2.0); RetroDFM-R-v0-8B (earlier release): GPL-3.0 (Hugging Face tag)",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 MIT；当前 8B 权重 Apache-2.0，早期 v0-8B 权重为 GPL-3.0",
+      "en": "Code is MIT; the current 8B weights are Apache-2.0 while the earlier v0-8B weights are GPL-3.0"
+    }
   },
-  "paper_v1": {
-   "date": "2025-07-23",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv v1（v2 为 2026-08-24）",
-    "en": "arXiv v1 (v2 on 2026-08-24)"
-   },
-   "event_kind": "paper-revision",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2507.17448",
-   "verification": "verified",
-   "note": null
+  "first_release": {
+    "date": "2025-07-23",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 2507.17448 v1 提交",
+      "en": "arXiv 2507.17448 v1 submitted"
+    },
+    "event_kind": "paper-revision",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2507.17448",
+    "verification": "verified",
+    "note": {
+      "zh": "站上曾引用另一篇论文的编号（2510.16588），已订正",
+      "en": "The site previously cited another paper's identifier (2510.16588); corrected"
+    }
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-08-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "代码仓库提交（含许可证），无 release 对象",
-    "en": "Code repository commits including the licence; no release object exists"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/OpenDFM/RetroDFM-R",
-   "verification": "partial",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-07-23",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1",
+        "en": "arXiv v1"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2507.17448",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-07-23",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv v1（v2 为 2026-08-24）",
+        "en": "arXiv v1 (v2 on 2026-08-24)"
+      },
+      "event_kind": "paper-revision",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2507.17448",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-08-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "代码仓库提交（含许可证），无 release 对象",
+        "en": "Code repository commits including the licence; no release object exists"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/OpenDFM/RetroDFM-R",
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2025-11-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "首个 8B 权重仓库创建（README 公告 2025-11-22）",
+        "en": "First 8B weights repository created (README announcement 2025-11-22)"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/OpenDFM/RetroDFM-R-v0-8B",
+      "verification": "partial",
+      "note": {
+        "zh": "依赖托管站创建日；站上写的 2026-01-12 只是 README 编辑；另一个 8B 仓库 2026-08-20 创建",
+        "en": "Relies on a host-side creation date; the site's 2026-01-12 is only a README edit, and a second 8B repository was created 2026-08-20"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "weights_release": {
-   "date": "2025-11-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "首个 8B 权重仓库创建（README 公告 2025-11-22）",
-    "en": "First 8B weights repository created (README announcement 2025-11-22)"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/OpenDFM/RetroDFM-R-v0-8B",
-   "verification": "partial",
-   "note": {
-    "zh": "依赖托管站创建日；站上写的 2026-01-12 只是 README 编辑；另一个 8B 仓库 2026-08-20 创建",
-    "en": "Relies on a host-side creation date; the site's 2026-01-12 is only a README edit, and a second 8B repository was created 2026-08-20"
-   }
+  "latest_update": {
+    "date": "2026-08-25",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "代码仓库提交（无 release 对象）",
+      "en": "Code repository commits (no release object)"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/OpenDFM/RetroDFM-R",
+    "verification": "partial",
+    "description": {
+      "zh": "代码仓库提交；同期事件为论文 v2（2026-08-24）与新的 8B 权重仓库创建（2026-08-20）。未检出期刊版本；新旧权重的结果是否不同未核实。这是最近一次有出处的事件",
+      "en": "Code repository commits, alongside the paper's v2 (2026-08-24) and the creation of a new 8B weights repository (2026-08-20). No journal version was found and whether the newer weights change results is unverified. This is the latest sourced event"
+    },
+    "note": {
+      "zh": "原记 2026-08-24，按仓库提交日订正为 2026-08-25",
+      "en": "Previously 2026-08-24; corrected to 2026-08-25 per the repository commits"
+    }
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-08-25",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "代码仓库提交（无 release 对象）",
-   "en": "Code repository commits (no release object)"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有论文修订、权重与代码事件",
+    "en": "Paper revision, weights and code events within 12 months"
   },
-  "event_kind": "new-version",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/OpenDFM/RetroDFM-R",
-  "verification": "partial",
-  "description": {
-   "zh": "代码仓库提交；同期事件为论文 v2（2026-08-24）与新的 8B 权重仓库创建（2026-08-20）。未检出期刊版本；新旧权重的结果是否不同未核实。这是最近一次有出处的事件",
-   "en": "Code repository commits, alongside the paper's v2 (2026-08-24) and the creation of a new 8B weights repository (2026-08-20). No journal version was found and whether the newer weights change results is unverified. This is the latest sourced event"
+  "what_it_does": {
+    "zh": "以同门化学大模型为底座，先用逆合成语料继续预训练，再用蒸馏思维链冷启动，最后以反应是否合理、产物是否匹配等可验证信号做强化学习，输出带推理过程的前体分子。与 [[m:model-uni-mol3|Uni-Mol3]] 的分子预训练路线、[[m:model-chemformer|Chemformer]] 的序列到序列路线不同，它把推理文本当作输出的一部分，强调可解释性。",
+    "en": "Starts from the group's chemistry LLM, continues pretraining on retrosynthesis text, cold-starts with distilled chain-of-thought and then applies reinforcement learning with verifiable signals such as reaction plausibility and product match, emitting precursors together with a reasoning trace. Unlike the pretraining route of [[m:model-uni-mol3|Uni-Mol3]] or the sequence-to-sequence route of [[m:model-chemformer|Chemformer]], the reasoning text is part of the output, which is its interpretability claim."
   },
-  "note": {
-   "zh": "原记 2026-08-24，按仓库提交日订正为 2026-08-25",
-   "en": "Previously 2026-08-24; corrected to 2026-08-25 per the repository commits"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有论文修订、权重与代码事件",
-  "en": "Paper revision, weights and code events within 12 months"
- },
- "what_it_does": {
-  "zh": "以同门化学大模型为底座，先用逆合成语料继续预训练，再用蒸馏思维链冷启动，最后以反应是否合理、产物是否匹配等可验证信号做强化学习，输出带推理过程的前体分子。与 [[m:model-uni-mol3|Uni-Mol3]] 的分子预训练路线、[[m:model-chemformer|Chemformer]] 的序列到序列路线不同，它把推理文本当作输出的一部分，强调可解释性。",
-  "en": "Starts from the group's chemistry LLM, continues pretraining on retrosynthesis text, cold-starts with distilled chain-of-thought and then applies reinforcement learning with verifiable signals such as reaction plausibility and product match, emitting precursors together with a reasoning trace. Unlike the pretraining route of [[m:model-uni-mol3|Uni-Mol3]] or the sequence-to-sequence route of [[m:model-chemformer|Chemformer]], the reasoning text is part of the output, which is its interpretability claim."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "逆合成相关化学数据继续预训练，含取自公开化合物库的结构式与名称对，以及公开逆合成预测数据",
-    "en": "Continued pretraining on retrosynthesis chemistry data, including structure-name pairs from a public compound library and public retrosynthesis prediction data"
-   },
-   "source_url": "https://arxiv.org/html/2507.17448v1"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "逆合成相关化学数据继续预训练，含取自公开化合物库的结构式与名称对，以及公开逆合成预测数据",
+        "en": "Continued pretraining on retrosynthesis chemistry data, including structure-name pairs from a public compound library and public retrosynthesis prediction data"
+      },
+      "source_url": "https://arxiv.org/html/2507.17448v1"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "论文无湿实验验证",
+        "en": "The paper reports no wet-lab validation"
+      },
+      "source_url": "https://arxiv.org/html/2507.17448v1"
+    }
   },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": null
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "论文无湿实验验证",
-    "en": "The paper reports no wet-lab validation"
-   },
-   "source_url": "https://arxiv.org/html/2507.17448v1"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-07-uspto",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/html/2507.17448v1",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "两个官方划分（小集与全集）、反应类别未知设置；含与不含测试时增强两种设定必须分别引用，同表基线为作者自己的运行",
-    "en": "Two official splits (the small and full sets) in the reaction-class-unknown setting; the settings with and without test-time augmentation must be cited separately, and the baselines in the same table are the authors' own runs"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "双盲对比评价",
-    "en": "Double-blind preference study"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "把模型给出的反应物与真值反应物做双盲比较，多数回答认为模型输出更好或同样好；分歧多为卤素取代基互换，评价由作者组织",
-    "en": "A double-blind comparison of the model's precursors against ground-truth reactants, with most responses rating the model output as better or equal; disagreements cluster on halogen substituent swaps, and the study was run by the authors"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "多步路线规划案例",
-    "en": "Multi-step route planning case studies"
-   },
-   "category": "case-study",
-   "detail": {
-    "zh": "若干多步合成路线的案例展示，无统一指标",
-    "en": "Several multi-step synthesis route case studies with no common metric"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：可验证化学奖励的强化学习让模型在官方逆合成划分上优于既有序列与编辑类方法，同时给出可读的推理过程。",
-  "en": "Developers report: reinforcement learning with verifiable chemistry rewards beats existing sequence and edit-based methods on the official retrosynthesis splits while producing a readable reasoning trace."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方复算或独立评测",
-  "en": "No third-party re-run or independent evaluation was found"
- },
- "background": {
-  "org_profile": {
-   "zh": "论文 9 位作者中 6 位属上海交通大学计算机学院 X-LANCE 实验室（跨媒体语言智能实验室），1 位属该校化学化工学院，5 位署名苏州实验室（含 2 位仅署该单位）。苏州实验室是经中央批准、位于苏州工业园区的新型科研事业单位，以新材料为主，2022 年获批。",
-   "en": "Of the paper's nine authors, six are from the X-LANCE Lab (Cross-media Language Intelligence) in Shanghai Jiao Tong University's School of Computer Science, one from its School of Chemistry and Chemical Engineering, and five list Suzhou Laboratory (two solely). Suzhou Laboratory is a centrally approved public research institution in Suzhou Industrial Park focused on new materials, approved in 2022."
-  },
-  "funding": {
-   "zh": "论文致谢国家科技重大专项、国家自然科学基金三项与上海市科技项目两项（政府科研资助）；训练使用 8 张数据中心级 GPU。",
-   "en": "Acknowledgements list China's National Science and Technology Major Project, three National Natural Science Foundation of China grants and two Shanghai municipal science projects (government research funding); training used eight datacentre-class GPUs."
-  },
-  "products_partnerships": {
-   "zh": "同门有化学大模型 ChemDFM 及其多模态与推理变体（公开论文三篇）；站内对手为 [[m:model-chemformer|Chemformer]] 与 [[m:model-uni-mol3|Uni-Mol3]]。部分作者另署名江苏省语言计算及应用重点实验室；未披露企业合作。",
-   "en": "Sibling work includes the chemistry LLM ChemDFM with multimodal and reasoning variants (three public papers); on-site competitors are [[m:model-chemformer|Chemformer]] and [[m:model-uni-mol3|Uni-Mol3]]. Some authors also list the Jiangsu Key Lab of Language Computing; no company partnerships are disclosed."
-  },
-  "related_models": [
-   "model-chemformer",
-   "model-uni-mol3"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-07-uspto",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/html/2507.17448v1",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "两个官方划分（小集与全集）、反应类别未知设置；含与不含测试时增强两种设定必须分别引用，同表基线为作者自己的运行",
+        "en": "Two official splits (the small and full sets) in the reaction-class-unknown setting; the settings with and without test-time augmentation must be cited separately, and the baselines in the same table are the authors' own runs"
+      }
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "站上曾引用错误的论文编号，正确出处是 arXiv 2507.17448；另一个编号是别的论文。",
-   "en": "The site cited the wrong paper identifier; the correct source is arXiv 2507.17448 and the other identifier belongs to a different paper."
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "双盲对比评价",
+        "en": "Double-blind preference study"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "把模型给出的反应物与真值反应物做双盲比较，多数回答认为模型输出更好或同样好；分歧多为卤素取代基互换，评价由作者组织",
+        "en": "A double-blind comparison of the model's precursors against ground-truth reactants, with most responses rating the model output as better or equal; disagreements cluster on halogen substituent swaps, and the study was run by the authors"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "多步路线规划案例",
+        "en": "Multi-step route planning case studies"
+      },
+      "category": "case-study",
+      "detail": {
+        "zh": "若干多步合成路线的案例展示，无统一指标",
+        "en": "Several multi-step synthesis route case studies with no common metric"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：可验证化学奖励的强化学习让模型在官方逆合成划分上优于既有序列与编辑类方法，同时给出可读的推理过程。",
+    "en": "Developers report: reinforcement learning with verifiable chemistry rewards beats existing sequence and edit-based methods on the official retrosynthesis splits while producing a readable reasoning trace."
   },
-  {
-   "zh": "站上「未知类」的那个数值未获证实，摘要给的是另一个值，引用前必须回到摘要口径。",
-   "en": "The site's unknown-class figure is unverified and the abstract gives a different value, so always go back to the abstract's framing."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方复算或独立评测",
+    "en": "No third-party re-run or independent evaluation was found"
   },
-  {
-   "zh": "含测试时增强与不含增强是两种设置，差距明显；曾被记为「摘要与正文冲突」的那组数字其实是单一反应类的结果，不是总体口径。",
-   "en": "With and without test-time augmentation are two settings with a visible gap; the figures once recorded as an abstract-versus-text conflict were a single reaction class, not the overall framing."
+  "background": {
+    "org_profile": {
+      "zh": "论文 9 位作者中 6 位属上海交通大学计算机学院 X-LANCE 实验室（跨媒体语言智能实验室），1 位属该校化学化工学院，5 位署名苏州实验室（含 2 位仅署该单位）。苏州实验室是经中央批准、位于苏州工业园区的新型科研事业单位，以新材料为主，2022 年获批。",
+      "en": "Of the paper's nine authors, six are from the X-LANCE Lab (Cross-media Language Intelligence) in Shanghai Jiao Tong University's School of Computer Science, one from its School of Chemistry and Chemical Engineering, and five list Suzhou Laboratory (two solely). Suzhou Laboratory is a centrally approved public research institution in Suzhou Industrial Park focused on new materials, approved in 2022."
+    },
+    "funding": {
+      "zh": "论文致谢国家科技重大专项、国家自然科学基金三项与上海市科技项目两项（政府科研资助）；训练使用 8 张数据中心级 GPU。",
+      "en": "Acknowledgements list China's National Science and Technology Major Project, three National Natural Science Foundation of China grants and two Shanghai municipal science projects (government research funding); training used eight datacentre-class GPUs."
+    },
+    "products_partnerships": {
+      "zh": "同门有化学大模型 ChemDFM 及其多模态与推理变体（公开论文三篇）；站内对手为 [[m:model-chemformer|Chemformer]] 与 [[m:model-uni-mol3|Uni-Mol3]]。部分作者另署名江苏省语言计算及应用重点实验室；未披露企业合作。",
+      "en": "Sibling work includes the chemistry LLM ChemDFM with multimodal and reasoning variants (three public papers); on-site competitors are [[m:model-chemformer|Chemformer]] and [[m:model-uni-mol3|Uni-Mol3]]. Some authors also list the Jiangsu Key Lab of Language Computing; no company partnerships are disclosed."
+    },
+    "related_models": [
+      "model-chemformer",
+      "model-uni-mol3"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "[[b:bench-07-uspto|USPTO]] 数据冻结且存在模板泄漏，高分不等于真实合成可行性；无湿实验或路线级独立验证。",
-   "en": "[[b:bench-07-uspto|USPTO]] data are frozen and leak templates, so high scores are not synthetic feasibility; there is no wet-lab or route-level independent validation."
-  }
- ],
- "caveats": [
-  {
-   "zh": "全部 benchmark 结果为作者自报，无榜单条目。",
-   "en": "All benchmark results are author-reported with no board entry."
+  "reading_notes": [
+    {
+      "zh": "站上曾引用错误的论文编号，正确出处是 arXiv 2507.17448；另一个编号是别的论文。",
+      "en": "The site cited the wrong paper identifier; the correct source is arXiv 2507.17448 and the other identifier belongs to a different paper."
+    },
+    {
+      "zh": "站上「未知类」的那个数值未获证实，摘要给的是另一个值，引用前必须回到摘要口径。",
+      "en": "The site's unknown-class figure is unverified and the abstract gives a different value, so always go back to the abstract's framing."
+    },
+    {
+      "zh": "含测试时增强与不含增强是两种设置，差距明显；曾被记为「摘要与正文冲突」的那组数字其实是单一反应类的结果，不是总体口径。",
+      "en": "With and without test-time augmentation are two settings with a visible gap; the figures once recorded as an abstract-versus-text conflict were a single reaction class, not the overall framing."
+    },
+    {
+      "zh": "[[b:bench-07-uspto|USPTO]] 数据冻结且存在模板泄漏，高分不等于真实合成可行性；无湿实验或路线级独立验证。",
+      "en": "[[b:bench-07-uspto|USPTO]] data are frozen and leak templates, so high scores are not synthetic feasibility; there is no wet-lab or route-level independent validation."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "全部 benchmark 结果为作者自报，无榜单条目。",
+      "en": "All benchmark results are author-reported with no board entry."
+    },
+    {
+      "zh": "权重日期依赖托管站仓库创建日；新旧 8B 权重的结果差异未核实。",
+      "en": "Weight dates rely on host-side repository creation; whether the two 8B weight releases differ in results is unverified."
+    },
+    {
+      "zh": "推理链提高可读性，但正确性仍只有自评证据。",
+      "en": "The reasoning trace aids readability, but its correctness rests on self-assessment only."
+    },
+    {
+      "zh": "代码仓库无 release 对象，版本轴只能看提交。",
+      "en": "The code repository has no release objects, so versioning can only be read from commits."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2507.17448",
+      "title": {
+        "zh": "模型论文 arXiv 2507.17448（正确出处）",
+        "en": "Model paper, arXiv 2507.17448 (correct source)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2507.17448v1",
+      "title": {
+        "zh": "论文 v1 全文",
+        "en": "Paper v1 full text"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OpenDFM/RetroDFM-R",
+      "title": {
+        "zh": "代码仓库",
+        "en": "Code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/OpenDFM/RetroDFM-R-v0-8B",
+      "title": {
+        "zh": "首个 8B 权重仓库",
+        "en": "First 8B weights repository"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/OpenDFM/RetroDFM-R-8B",
+      "title": {
+        "zh": "新 8B 权重仓库",
+        "en": "Newer 8B weights repository"
+      },
+      "kind": "package-registry",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "sources",
+      "was": "引用 arXiv 2510.16588 作为本模型论文",
+      "now": "正确编号为 arXiv 2507.17448；原编号属另一篇论文",
+      "source_url": "https://arxiv.org/html/2507.17448v1",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "benchmarks_reported",
+      "was": "站上给出的「未知类」逆合成数值",
+      "now": "该数值未获证实；按摘要口径记录，本页不转录分数",
+      "source_url": "https://arxiv.org/html/2507.17448v1",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "release_milestones.weights_release",
+      "was": "8B 权重 2026-01-12 发布",
+      "now": "首个 8B 权重仓库 2025-11-20 创建（公告 2025-11-22）；2026-01-12 只是 README 编辑；另一个 8B 仓库 2026-08-20 创建",
+      "source_url": "https://huggingface.co/OpenDFM/RetroDFM-R-v0-8B",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update",
+      "was": "2026-08-24（论文 v2）",
+      "now": "2026-08-25（代码仓库提交，无 release 对象）",
+      "source_url": "https://github.com/OpenDFM/RetroDFM-R",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 1 处错误或过时",
+        "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://www.nbd.com.cn/articles/2023-09-07/3010622.html",
+      "date_found": "2026-12-09"
+    },
+    {
+      "field": "open_status.code_license",
+      "was": {
+        "zh": "代码与权重均为 GPL-3.0",
+        "en": "Code and weights both GPL-3.0"
+      },
+      "now": {
+        "zh": "代码 MIT；当前 8B 权重 Apache-2.0，仅早期 v0-8B 权重为 GPL-3.0",
+        "en": "Code is MIT; the current 8B weights are Apache-2.0 and only the earlier v0-8B weights are GPL-3.0"
+      },
+      "source_url": "https://github.com/OpenDFM/RetroDFM-R/blob/main/LICENSE",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "benchmarks_reported[0]",
+    "release_milestones.weights_release",
+    "release_milestones.code_release",
+    "latest_update"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/retrodfm-r/"
   },
-  {
-   "zh": "权重日期依赖托管站仓库创建日；新旧 8B 权重的结果差异未核实。",
-   "en": "Weight dates rely on host-side repository creation; whether the two 8B weight releases differ in results is unverified."
+  "names_full_null_reason": {
+    "zh": "论文只用模型名，无展开全名",
+    "en": "The paper uses the model name only; no expanded name"
   },
-  {
-   "zh": "推理链提高可读性，但正确性仍只有自评证据。",
-   "en": "The reasoning trace aids readability, but its correctness rests on self-assessment only."
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "self-reported-official-protocol": 1
+    }
   },
-  {
-   "zh": "代码仓库无 release 对象，版本轴只能看提交。",
-   "en": "The code repository has no release objects, so versioning can only be read from commits."
-  }
- ],
- "sources": [
-  {
-   "url": "https://arxiv.org/abs/2507.17448",
-   "title": {
-    "zh": "模型论文 arXiv 2507.17448（正确出处）",
-    "en": "Model paper, arXiv 2507.17448 (correct source)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2507.17448v1",
-   "title": {
-    "zh": "论文 v1 全文",
-    "en": "Paper v1 full text"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OpenDFM/RetroDFM-R",
-   "title": {
-    "zh": "代码仓库",
-    "en": "Code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/OpenDFM/RetroDFM-R-v0-8B",
-   "title": {
-    "zh": "首个 8B 权重仓库",
-    "en": "First 8B weights repository"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/OpenDFM/RetroDFM-R-8B",
-   "title": {
-    "zh": "新 8B 权重仓库",
-    "en": "Newer 8B weights repository"
-   },
-   "kind": "package-registry",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "sources",
-   "was": "引用 arXiv 2510.16588 作为本模型论文",
-   "now": "正确编号为 arXiv 2507.17448；原编号属另一篇论文",
-   "source_url": "https://arxiv.org/html/2507.17448v1",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "benchmarks_reported",
-   "was": "站上给出的「未知类」逆合成数值",
-   "now": "该数值未获证实；按摘要口径记录，本页不转录分数",
-   "source_url": "https://arxiv.org/html/2507.17448v1",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "release_milestones.weights_release",
-   "was": "8B 权重 2026-01-12 发布",
-   "now": "首个 8B 权重仓库 2025-11-20 创建（公告 2025-11-22）；2026-01-12 只是 README 编辑；另一个 8B 仓库 2026-08-20 创建",
-   "source_url": "https://huggingface.co/OpenDFM/RetroDFM-R-v0-8B",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update",
-   "was": "2026-08-24（论文 v2）",
-   "now": "2026-08-25（代码仓库提交，无 release 对象）",
-   "source_url": "https://github.com/OpenDFM/RetroDFM-R",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 1 处错误或过时",
-    "en": "1 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://www.nbd.com.cn/articles/2023-09-07/3010622.html",
-   "date_found": "2026-12-09"
-  },
-  {
-   "field": "open_status.code_license",
-   "was": {
-    "zh": "代码与权重均为 GPL-3.0",
-    "en": "Code and weights both GPL-3.0"
-   },
-   "now": {
-    "zh": "代码 MIT；当前 8B 权重 Apache-2.0，仅早期 v0-8B 权重为 GPL-3.0",
-    "en": "Code is MIT; the current 8B weights are Apache-2.0 and only the earlier v0-8B weights are GPL-3.0"
-   },
-   "source_url": "https://github.com/OpenDFM/RetroDFM-R/blob/main/LICENSE",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "benchmarks_reported[0]",
-  "release_milestones.weights_release",
-  "release_milestones.code_release",
-  "latest_update"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-retrodfm-r/",
-  "en": "/bio/benchmark/models/retrodfm-r/"
- },
- "names_full_null_reason": {
-  "zh": "论文只用模型名，无展开全名",
-  "en": "The paper uses the model name only; no expanded name"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "self-reported-official-protocol": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

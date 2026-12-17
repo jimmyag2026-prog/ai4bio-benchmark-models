@@ -1,622 +1,616 @@
 {
- "id": "bench-39-rnagym",
- "kind": "benchmark",
- "nn": "39",
- "short_slug": "rnagym",
- "names": {
-  "display": {
-   "zh": "RNAGym",
-   "en": "RNAGym"
+  "id": "bench-39-rnagym",
+  "kind": "benchmark",
+  "nn": "39",
+  "short_slug": "rnagym",
+  "names": {
+    "display": {
+      "zh": "RNAGym",
+      "en": "RNAGym"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "作者只用 RNAGym 这一名称，无全称。",
+      "en": "The authors use only the name RNAGym; no expanded form exists."
+    },
+    "aliases": [
+      "RNAGym",
+      "RNAgym"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "作者只用 RNAGym 这一名称，无全称。",
-   "en": "The authors use only the name RNAGym; no expanded form exists."
+  "family": null,
+  "family_null_reason": {
+    "zh": "三个任务属同一套评测框架，不构成家族。",
+    "en": "The three tasks belong to one evaluation framework, not a family."
   },
-  "aliases": [
-   "RNAGym",
-   "RNAgym"
+  "domain": "genomics-rna",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "三个任务属同一套评测框架，不构成家族。",
-  "en": "The three tasks belong to one evaluation framework, not a family."
- },
- "domain": "genomics-rna",
- "domains_secondary": [
-  "structure"
- ],
- "inclusion": "supplementary",
- "type": "B",
- "type_note": {
-  "zh": "固定数据集，适应度部分为零样本。",
-  "en": "Fixed datasets, with the fitness part scored zero-shot."
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "回顾性零样本，无盲测、无前瞻。",
-   "en": "Retrospective and zero-shot, with nothing blind or prospective."
-  }
- },
- "publisher": {
-  "orgs": [
-   "Harvard Medical School"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "RNA 适应度与结构的零样本评测框架。",
-  "en": "Zero-shot evaluation framework for RNA fitness and structure."
- },
- "first_release": {
-  "date": "2025-06-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "bioRxiv 预印本 v1（10.1101/2025.06.16.660049）；HF 数据集创建日不作首发证据",
-   "en": "bioRxiv preprint v1 (10.1101/2025.06.16.660049); the Hugging Face dataset creation date is not used as first-release evidence"
+  "inclusion": "supplementary",
+  "type": "B",
+  "type_note": {
+    "zh": "固定数据集，适应度部分为零样本。",
+    "en": "Fixed datasets, with the fitness part scored zero-shot."
   },
-  "event_kind": "paper-v1",
-  "timestamp_utc": null,
-  "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.16.660049",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": null,
-   "precision": null,
-   "year_hint": null,
-   "basis": {
-    "zh": "HF 数据集 2025-05-15 创建、研讨会论文无可证发布日，均不作首发证据。",
-    "en": "The Hugging Face dataset was created 2025-05-15 and the workshop paper has no sourced posting date, so neither is used as first-release evidence."
-   },
-   "event_kind": "first-public-evidence",
-   "timestamp_utc": null,
-   "source_url": "https://rnagym.org",
-   "verification": "unverified",
-   "note": null
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "回顾性零样本，无盲测、无前瞻。",
+      "en": "Retrospective and zero-shot, with nothing blind or prospective."
+    }
   },
-  "paper_v1": {
-   "date": "2025-06-17",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.16.660049",
-   "verification": "verified",
-   "note": null
+  "publisher": {
+    "orgs": [
+      "Harvard Medical School"
+    ],
+    "org_type": "academic-lab"
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-11-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方仓库 release v0.1.0（仓库 URL 不收录，见说明）",
-    "en": "release v0.1.0 in the official repository (repository URL not recorded; see note)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": null,
-   "verification": "partial",
-   "note": null
+  "one_liner": {
+    "zh": "RNA 适应度与结构的零样本评测框架。",
+    "en": "Zero-shot evaluation framework for RNA fitness and structure."
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-08-14",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方仓库榜单文件的提交（适应度榜更新）",
-   "en": "commits to the leaderboard file in the official repository (fitness board update)"
-  },
-  "event_kind": "leaderboard-entry",
-  "timestamp_utc": null,
-  "source_url": "https://rnagym.org",
-  "verification": "partial",
-  "note": null,
-  "description": {
-   "zh": "适应度榜新增两个模型条目，过期的 mRNA 榜被移除；2026-07-20 改用带符号 Spearman 指标；v0.2 分支仍在推进。",
-   "en": "The fitness board gained two model entries and an outdated mRNA board was removed; a signed-Spearman metric arrived 2026-07-20, and v0.2 branches remain active."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "v0.2 分支在推进，但作者未公告发布日期。",
-  "en": "The v0.2 branches are active but the authors have announced no release date."
- },
- "status": "active",
- "status_note": {
-  "zh": "适应度榜 2026-08 更新；官网仓库自述尚未同步；论文仍为预印本。",
-  "en": "The fitness board was updated in 2026-08, the project website is noted as not yet synced, and the paper is still a preprint."
- },
- "scale": {
-  "summary": {
-   "zh": "70 个 DMS assay（超 100 万突变）；90.1 万条化学探测反应性谱；215 个 PDB 三级结构。",
-   "en": "70 DMS assays (over 1M mutations); 901k chemical-probing reactivity profiles; 215 PDB tertiary structures."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "DMS assay 数",
-     "en": "DMS assays"
-    },
-    "value": "70",
-    "unit": null,
-    "version": "paper v1"
-   },
-   {
-    "label": {
-     "zh": "变体数",
-     "en": "Variants"
-    },
-    "value": "1,117,295",
-    "unit": null,
-    "version": "third-party tabulation"
-   },
-   {
-    "label": {
-     "zh": "化学探测反应性谱",
-     "en": "Chemical-probing profiles"
-    },
-    "value": "901,000",
-    "unit": null,
-    "version": "paper v1"
-   },
-   {
-    "label": {
-     "zh": "三级结构",
-     "en": "Tertiary structures"
-    },
-    "value": "215",
-    "unit": null,
-    "version": "paper v1"
-   },
-   {
-    "label": {
-     "zh": "适应度榜 assay 数",
-     "en": "Assays on the fitness board"
-    },
-    "value": "31",
-    "unit": null,
-    "version": "board, ncRNA only"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "复用已发表的 DMS 与化学探测实验，不新增。",
-  "en": "Reuses published DMS and chemical-probing experiments; nothing is added."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "三项任务放在同一框架：RNA 适应度零样本打分、二级结构反应性预测、三级结构预测。",
-   "en": "Three tasks in one framework: zero-shot RNA fitness scoring, secondary-structure reactivity prediction and tertiary-structure prediction."
-  },
-  "truth": {
-   "zh": "已发表的 DMS 适应度测量、化学探测反应性谱与 PDB 结构。",
-   "en": "Published DMS fitness measurements, chemical-probing reactivity profiles and PDB structures."
-  },
-  "metric_primary": {
-   "zh": "与实测适应度的 Spearman 相关。",
-   "en": "Spearman correlation against measured fitness."
-  },
-  "metric_secondary": [
-   {
-    "zh": "AUROC 与 MCC。",
-    "en": "AUROC and MCC."
-   },
-   {
-    "zh": "结构任务另有指标。",
-    "en": "Separate metrics for the structure tasks."
-   }
-  ],
-  "version_traps": {
-   "zh": "v0.1.1 起改用带符号 Spearman 且只计 ncRNA，与早前数字不可比；须按 RNA 类别聚合后等权平均，并标明是否含 mRNA assay。",
-   "en": "From v0.1.1 the metric is signed Spearman over ncRNA only, so earlier numbers are not comparable; aggregate within RNA category before equal-weight averaging and state whether mRNA assays are included."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "带符号 Spearman 相关，按三类 ncRNA 宏平均、类别等权（v0.1.1 起）",
-   "en": "Signed Spearman correlation, macro-averaged over three ncRNA categories with equal category weight (from v0.1.1)"
-  },
-  "eval_set": "RNAGym fitness board, ncRNA only (31 assays); mRNA coding and splicing assays excluded",
-  "snapshot_date": {
-   "date": "2026-08-14",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://rnagym.org",
-   "verification": "partial",
-   "note": null
-  },
-  "board_url": "https://rnagym.org",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "Evo 2 (40B)",
-    "model_id": "model-evo-2",
-    "site_model": true,
-    "score": "0.2120 (Ribozyme 0.1081 / tRNA 0.4310 / Aptamer 0.0970)",
-    "score_unit": null,
-    "metric": {
-     "zh": "带符号 Spearman 相关，按三类 ncRNA 宏平均、类别等权（v0.1.1 起）",
-     "en": "Signed Spearman correlation, macro-averaged over three ncRNA categories with equal category weight (from v0.1.1)"
-    },
-    "eval_set": "RNAGym fitness leaderboard, ncRNA only (31 assays); mRNA coding/splicing assays excluded",
-    "source_type": "board",
-    "date": {
-     "date": "2026-08-14",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://rnagym.org",
-     "verification": "partial",
-     "note": null
-    },
-    "url": "https://rnagym.org",
-    "note": {
-     "zh": "榜上总体第 1，且为站内模型。",
-     "en": "First overall on the board and a site model."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 2,
-    "model_label": "RNA-ERNIE",
-    "model_id": null,
-    "site_model": false,
-    "score": "0.1937",
-    "score_unit": null,
-    "metric": {
-     "zh": "带符号 Spearman 相关，按三类 ncRNA 宏平均、类别等权（v0.1.1 起）",
-     "en": "Signed Spearman correlation, macro-averaged over three ncRNA categories with equal category weight (from v0.1.1)"
-    },
-    "eval_set": "RNAGym fitness leaderboard, ncRNA only (31 assays); mRNA coding/splicing assays excluded",
-    "source_type": "board",
-    "date": {
-     "date": "2026-08-14",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://rnagym.org",
-     "verification": "partial",
-     "note": null
-    },
-    "url": "https://rnagym.org",
-    "note": {
-     "zh": "非站内模型。",
-     "en": "Not a site model."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 3,
-    "model_label": "Evo 2 (7B)",
-    "model_id": "model-evo-2",
-    "site_model": true,
-    "score": "0.1904 (Ribozyme 0.0651 / tRNA 0.3867 / Aptamer 0.1192)",
-    "score_unit": null,
-    "metric": {
-     "zh": "带符号 Spearman 相关，按三类 ncRNA 宏平均、类别等权（v0.1.1 起）",
-     "en": "Signed Spearman correlation, macro-averaged over three ncRNA categories with equal category weight (from v0.1.1)"
-    },
-    "eval_set": "RNAGym fitness leaderboard, ncRNA only (31 assays); mRNA coding/splicing assays excluded",
-    "source_type": "board",
-    "date": {
-     "date": "2026-08-14",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://rnagym.org",
-     "verification": "partial",
-     "note": null
-    },
-    "url": "https://rnagym.org",
-    "note": {
-     "zh": "同一模型的另一检查点；更早的两代分列第 7 与第 11。",
-     "en": "A second checkpoint of the same model; two earlier generations rank seventh and eleventh."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "RIBOSPAN (1K-40 checkpoint)",
-    "model_id": "model-ribospan",
-    "site_model": true,
-    "score": "Spearman 0.2524, AUROC 0.6280, MCC 0.1904",
-    "score_unit": null,
-    "metric": {
-     "zh": "开发方自报口径下的 Spearman、AUROC 与 MCC",
-     "en": "Spearman, AUROC and MCC under the developer's own aggregation"
-    },
-    "eval_set": "RNAGym fitness assays under the developer paper's own aggregation (not the current board protocol)",
-    "source_type": "self",
-    "date": {
-     "date": "2026-08-01",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/pdf/2608.22849",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://arxiv.org/pdf/2608.22849",
-    "note": {
-     "zh": "不在官方榜上；开发方按自己的聚合口径自报，与现行榜指标和 assay 范围不同，故不给名次。",
-     "en": "Not on the official board; developer-reported under the paper's own aggregation with a different metric and assay scope, so no rank is given."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
-  ],
-  "headline": 0,
-  "best_site_model": null,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "数值读自官方仓库的榜单文件（项目官网当时未同步）；v0.1.1 改指标后与早前数字不可比；仓库自述宏平均过度加权两个极小类，差距小于约 0.01 无意义；只有适应度有榜。",
-   "en": "Values are read from the leaderboard file in the official repository, which the project site had not yet synced; the v0.1.1 metric change breaks comparability with earlier figures; the repository warns the macro-mean over-weights two tiny categories and gaps under about 0.01 are meaningless; only fitness has a board."
-  },
-  "retrieved": "2026-11-16"
- },
- "models_reported": [
-  {
-   "model_id": "model-ribospan",
-   "relation_type": "self-reported-official-protocol",
-   "source_type": "self",
-   "evidence_url": "https://arxiv.org/pdf/2608.22849",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "开发方在本集适应度任务上自报零样本结果，用自己的聚合口径。",
-    "en": "The developer self-reports zero-shot results on this set's fitness task under its own aggregation."
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-evo-2",
-   "relation_type": "disputed-or-unconfirmed",
-   "source_type": "unknown",
-   "evidence_url": "https://arxiv.org/pdf/2608.22849",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "disputed",
-   "note": {
-    "zh": "站上矩阵记为榜单条目，但本页数字经第三方论文转引；榜单条目待复核。",
-    "en": "The site matrix records a board entry while this page's figure is quoted via a third-party paper; the board entry awaits re-checking."
-   },
-   "resolution": null
-  }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 1,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 1
-  }
- },
- "how_to_use": {
-  "zh": "下载数据与基线脚本，对每个 assay 做零样本打分：自回归模型用序列对数似然差，掩码模型用 masked-marginal。按 RNA 类别聚合后等权平均，不要跨所有 assay 直接取平均；同时报 Spearman、AUROC 与 MCC，写明序列窗口处理、是否含 mRNA assay 与指标版本。结构任务另需对应流程；规模对照可同时报更大的核酸适应度套件。",
-  "en": "Download the data and baseline scripts and score each assay zero-shot: log-likelihood differences for autoregressive models, masked-marginals for masked ones. Aggregate within RNA category before equal-weight averaging rather than averaging over all assays; report Spearman, AUROC and MCC, and state the sequence-window handling, whether mRNA assays are included and the metric version. Structure tasks need their own pipeline, and a larger nucleic-acid fitness suite makes a useful scale comparison."
- },
- "pairs_with": [
-  "bench-02-proteingym",
-  "bench-25-rnapuzzles",
-  "bench-26-flip",
-  "bench-16-nt_gue"
- ],
- "caveats": [
-  {
-   "zh": "适应度部分只有零样本设定，独立团队认为该口径对适应度预测过窄。",
-   "en": "The fitness part is zero-shot only, which an independent team argues is too narrow for fitness prediction."
-  },
-  {
-   "zh": "数据来自已发表 DMS，可能与模型预训练语料重叠，原文无去重审计。",
-   "en": "Data come from published DMS studies that may overlap model pretraining corpora, with no deduplication audit."
-  },
-  {
-   "zh": "只有适应度有榜，结构任务有基线脚本但无榜单；榜只计 ncRNA。",
-   "en": "Only fitness has a board; the structure tasks have baseline scripts but no board, and the board covers ncRNA only."
-  },
-  {
-   "zh": "宏平均口径下 tRNA 与 aptamer 两类只有个位数 assay，权重被放大。",
-   "en": "Under the macro-mean, the tRNA and aptamer categories hold only single-digit assay counts yet carry full weight."
-  },
-  {
-   "zh": "命名与协议沿用 [[b:bench-02-proteingym|ProteinGym]]，但覆盖面已被更大的核酸套件追赶，两者统计口径不同。",
-   "en": "Naming and protocol follow [[b:bench-02-proteingym|ProteinGym]], but a larger nucleic-acid suite has overtaken its coverage and counts data differently."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.biorxiv.org/content/10.1101/2025.06.16.660049",
-   "title": {
-    "zh": "RNAGym 预印本（bioRxiv 10.1101/2025.06.16.660049）",
-    "en": "RNAGym preprint (bioRxiv 10.1101/2025.06.16.660049)"
-   },
-   "kind": "preprint",
-   "date": {
+  "first_release": {
     "date": "2025-06-17",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "bioRxiv v1",
-     "en": "bioRxiv v1"
+      "zh": "bioRxiv 预印本 v1（10.1101/2025.06.16.660049）；HF 数据集创建日不作首发证据",
+      "en": "bioRxiv preprint v1 (10.1101/2025.06.16.660049); the Hugging Face dataset creation date is not used as first-release evidence"
     },
     "event_kind": "paper-v1",
     "timestamp_utc": null,
     "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.16.660049",
     "verification": "verified",
     "note": null
-   }
   },
-  {
-   "url": "https://rnagym.org",
-   "title": {
-    "zh": "项目官网 rnagym.org（含官方仓库入口）",
-    "en": "Project site rnagym.org, which links the official repository"
-   },
-   "kind": "official-site",
-   "date": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": null,
+      "precision": null,
+      "year_hint": null,
+      "basis": {
+        "zh": "HF 数据集 2025-05-15 创建、研讨会论文无可证发布日，均不作首发证据。",
+        "en": "The Hugging Face dataset was created 2025-05-15 and the workshop paper has no sourced posting date, so neither is used as first-release evidence."
+      },
+      "event_kind": "first-public-evidence",
+      "timestamp_utc": null,
+      "source_url": "https://rnagym.org",
+      "verification": "unverified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-06-17",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.16.660049",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-11-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方仓库 release v0.1.0（仓库 URL 不收录，见说明）",
+        "en": "release v0.1.0 in the official repository (repository URL not recorded; see note)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": null,
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
   },
-  {
-   "url": "https://rnagym.org",
-   "title": {
-    "zh": "官方仓库内的适应度榜单文件（经官网入口）",
-    "en": "Fitness leaderboard file in the official repository, reached via the project site"
-   },
-   "kind": "leaderboard",
-   "date": {
+  "latest_update": {
     "date": "2026-08-14",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "榜单文件最后提交日",
-     "en": "last commit to the leaderboard file"
+      "zh": "官方仓库榜单文件的提交（适应度榜更新）",
+      "en": "commits to the leaderboard file in the official repository (fitness board update)"
     },
     "event_kind": "leaderboard-entry",
     "timestamp_utc": null,
     "source_url": "https://rnagym.org",
     "verification": "partial",
-    "note": null
-   }
+    "note": null,
+    "description": {
+      "zh": "适应度榜新增两个模型条目，过期的 mRNA 榜被移除；2026-07-20 改用带符号 Spearman 指标；v0.2 分支仍在推进。",
+      "en": "The fitness board gained two model entries and an outdated mRNA board was removed; a signed-Spearman metric arrived 2026-07-20, and v0.2 branches remain active."
+    }
   },
-  {
-   "url": "https://iclr.cc/virtual/2025/32594",
-   "title": {
-    "zh": "ICLR 2025 研讨会条目",
-    "en": "ICLR 2025 workshop entry"
-   },
-   "kind": "official-site",
-   "date": null
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "v0.2 分支在推进，但作者未公告发布日期。",
+    "en": "The v0.2 branches are active but the authors have announced no release date."
   },
-  {
-   "url": "https://arxiv.org/pdf/2608.22849",
-   "title": {
-    "zh": "第三方使用：RIBOSPAN 论文",
-    "en": "Third-party use: the RIBOSPAN paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
+  "status": "active",
+  "status_note": {
+    "zh": "适应度榜 2026-08 更新；官网仓库自述尚未同步；论文仍为预印本。",
+    "en": "The fitness board was updated in 2026-08, the project website is noted as not yet synced, and the paper is still a preprint."
   },
-  {
-   "url": "https://arxiv.org/abs/2511.02888",
-   "title": {
-    "zh": "第三方对照：NABench 论文",
-    "en": "Third-party comparison: the NABench paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
+  "scale": {
+    "summary": {
+      "zh": "70 个 DMS assay（超 100 万突变）；90.1 万条化学探测反应性谱；215 个 PDB 三级结构。",
+      "en": "70 DMS assays (over 1M mutations); 901k chemical-probing reactivity profiles; 215 PDB tertiary structures."
+    },
+    "items": [
+      {
+        "label": {
+          "zh": "DMS assay 数",
+          "en": "DMS assays"
+        },
+        "value": "70",
+        "unit": null,
+        "version": "paper v1"
+      },
+      {
+        "label": {
+          "zh": "变体数",
+          "en": "Variants"
+        },
+        "value": "1,117,295",
+        "unit": null,
+        "version": "third-party tabulation"
+      },
+      {
+        "label": {
+          "zh": "化学探测反应性谱",
+          "en": "Chemical-probing profiles"
+        },
+        "value": "901,000",
+        "unit": null,
+        "version": "paper v1"
+      },
+      {
+        "label": {
+          "zh": "三级结构",
+          "en": "Tertiary structures"
+        },
+        "value": "215",
+        "unit": null,
+        "version": "paper v1"
+      },
+      {
+        "label": {
+          "zh": "适应度榜 assay 数",
+          "en": "Assays on the fitness board"
+        },
+        "value": "31",
+        "unit": null,
+        "version": "board, ncRNA only"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "复用已发表的 DMS 与化学探测实验，不新增。",
+    "en": "Reuses published DMS and chemical-probing experiments; nothing is added."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "三项任务放在同一框架：RNA 适应度零样本打分、二级结构反应性预测、三级结构预测。",
+      "en": "Three tasks in one framework: zero-shot RNA fitness scoring, secondary-structure reactivity prediction and tertiary-structure prediction."
+    },
+    "truth": {
+      "zh": "已发表的 DMS 适应度测量、化学探测反应性谱与 PDB 结构。",
+      "en": "Published DMS fitness measurements, chemical-probing reactivity profiles and PDB structures."
+    },
+    "metric_primary": {
+      "zh": "与实测适应度的 Spearman 相关。",
+      "en": "Spearman correlation against measured fitness."
+    },
+    "metric_secondary": [
+      {
+        "zh": "AUROC 与 MCC。",
+        "en": "AUROC and MCC."
+      },
+      {
+        "zh": "结构任务另有指标。",
+        "en": "Separate metrics for the structure tasks."
+      }
+    ],
+    "version_traps": {
+      "zh": "v0.1.1 起改用带符号 Spearman 且只计 ncRNA，与早前数字不可比；须按 RNA 类别聚合后等权平均，并标明是否含 mRNA assay。",
+      "en": "From v0.1.1 the metric is signed Spearman over ncRNA only, so earlier numbers are not comparable; aggregate within RNA category before equal-weight averaging and state whether mRNA assays are included."
+    },
+    "version_traps_null_reason": null
+  },
+  "ranking": {
+    "status": "board",
+    "metric": {
+      "zh": "带符号 Spearman 相关，按三类 ncRNA 宏平均、类别等权（v0.1.1 起）",
+      "en": "Signed Spearman correlation, macro-averaged over three ncRNA categories with equal category weight (from v0.1.1)"
+    },
+    "eval_set": "RNAGym fitness board, ncRNA only (31 assays); mRNA coding and splicing assays excluded",
+    "snapshot_date": {
+      "date": "2026-08-14",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://rnagym.org",
+      "verification": "partial",
+      "note": null
+    },
+    "board_url": "https://rnagym.org",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "Evo 2 (40B)",
+        "model_id": "model-evo-2",
+        "site_model": true,
+        "score": "0.2120 (Ribozyme 0.1081 / tRNA 0.4310 / Aptamer 0.0970)",
+        "score_unit": null,
+        "metric": {
+          "zh": "带符号 Spearman 相关，按三类 ncRNA 宏平均、类别等权（v0.1.1 起）",
+          "en": "Signed Spearman correlation, macro-averaged over three ncRNA categories with equal category weight (from v0.1.1)"
+        },
+        "eval_set": "RNAGym fitness leaderboard, ncRNA only (31 assays); mRNA coding/splicing assays excluded",
+        "source_type": "board",
+        "date": {
+          "date": "2026-08-14",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://rnagym.org",
+          "verification": "partial",
+          "note": null
+        },
+        "url": "https://rnagym.org",
+        "note": {
+          "zh": "榜上总体第 1，且为站内模型。",
+          "en": "First overall on the board and a site model."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 2,
+        "model_label": "RNA-ERNIE",
+        "model_id": null,
+        "site_model": false,
+        "score": "0.1937",
+        "score_unit": null,
+        "metric": {
+          "zh": "带符号 Spearman 相关，按三类 ncRNA 宏平均、类别等权（v0.1.1 起）",
+          "en": "Signed Spearman correlation, macro-averaged over three ncRNA categories with equal category weight (from v0.1.1)"
+        },
+        "eval_set": "RNAGym fitness leaderboard, ncRNA only (31 assays); mRNA coding/splicing assays excluded",
+        "source_type": "board",
+        "date": {
+          "date": "2026-08-14",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://rnagym.org",
+          "verification": "partial",
+          "note": null
+        },
+        "url": "https://rnagym.org",
+        "note": {
+          "zh": "非站内模型。",
+          "en": "Not a site model."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 3,
+        "model_label": "Evo 2 (7B)",
+        "model_id": "model-evo-2",
+        "site_model": true,
+        "score": "0.1904 (Ribozyme 0.0651 / tRNA 0.3867 / Aptamer 0.1192)",
+        "score_unit": null,
+        "metric": {
+          "zh": "带符号 Spearman 相关，按三类 ncRNA 宏平均、类别等权（v0.1.1 起）",
+          "en": "Signed Spearman correlation, macro-averaged over three ncRNA categories with equal category weight (from v0.1.1)"
+        },
+        "eval_set": "RNAGym fitness leaderboard, ncRNA only (31 assays); mRNA coding/splicing assays excluded",
+        "source_type": "board",
+        "date": {
+          "date": "2026-08-14",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://rnagym.org",
+          "verification": "partial",
+          "note": null
+        },
+        "url": "https://rnagym.org",
+        "note": {
+          "zh": "同一模型的另一检查点；更早的两代分列第 7 与第 11。",
+          "en": "A second checkpoint of the same model; two earlier generations rank seventh and eleventh."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "RIBOSPAN (1K-40 checkpoint)",
+        "model_id": "model-ribospan",
+        "site_model": true,
+        "score": "Spearman 0.2524, AUROC 0.6280, MCC 0.1904",
+        "score_unit": null,
+        "metric": {
+          "zh": "开发方自报口径下的 Spearman、AUROC 与 MCC",
+          "en": "Spearman, AUROC and MCC under the developer's own aggregation"
+        },
+        "eval_set": "RNAGym fitness assays under the developer paper's own aggregation (not the current board protocol)",
+        "source_type": "self",
+        "date": {
+          "date": "2026-08-01",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/pdf/2608.22849",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://arxiv.org/pdf/2608.22849",
+        "note": {
+          "zh": "不在官方榜上；开发方按自己的聚合口径自报，与现行榜指标和 assay 范围不同，故不给名次。",
+          "en": "Not on the official board; developer-reported under the paper's own aggregation with a different metric and assay scope, so no rank is given."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": null,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "数值读自官方仓库的榜单文件（项目官网当时未同步）；v0.1.1 改指标后与早前数字不可比；仓库自述宏平均过度加权两个极小类，差距小于约 0.01 无意义；只有适应度有榜。",
+      "en": "Values are read from the leaderboard file in the official repository, which the project site had not yet synced; the v0.1.1 metric change breaks comparability with earlier figures; the repository warns the macro-mean over-weights two tiny categories and gaps under about 0.01 are meaningless; only fitness has a board."
+    },
+    "retrieved": "2026-11-16"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-ribospan",
+      "relation_type": "self-reported-official-protocol",
+      "source_type": "self",
+      "evidence_url": "https://arxiv.org/pdf/2608.22849",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "开发方在本集适应度任务上自报零样本结果，用自己的聚合口径。",
+        "en": "The developer self-reports zero-shot results on this set's fitness task under its own aggregation."
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-evo-2",
+      "relation_type": "disputed-or-unconfirmed",
+      "source_type": "unknown",
+      "evidence_url": "https://arxiv.org/pdf/2608.22849",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "disputed",
+      "note": {
+        "zh": "站上矩阵记为榜单条目，但本页数字经第三方论文转引；榜单条目待复核。",
+        "en": "The site matrix records a board entry while this page's figure is quoted via a third-party paper; the board entry awaits re-checking."
+      },
+      "resolution": null
+    }
+  ],
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 1,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 1
+    }
+  },
+  "how_to_use": {
+    "zh": "下载数据与基线脚本，对每个 assay 做零样本打分：自回归模型用序列对数似然差，掩码模型用 masked-marginal。按 RNA 类别聚合后等权平均，不要跨所有 assay 直接取平均；同时报 Spearman、AUROC 与 MCC，写明序列窗口处理、是否含 mRNA assay 与指标版本。结构任务另需对应流程；规模对照可同时报更大的核酸适应度套件。",
+    "en": "Download the data and baseline scripts and score each assay zero-shot: log-likelihood differences for autoregressive models, masked-marginals for masked ones. Aggregate within RNA category before equal-weight averaging rather than averaging over all assays; report Spearman, AUROC and MCC, and state the sequence-window handling, whether mRNA assays are included and the metric version. Structure tasks need their own pipeline, and a larger nucleic-acid fitness suite makes a useful scale comparison."
+  },
+  "pairs_with": [
+    "bench-02-proteingym",
+    "bench-25-rnapuzzles",
+    "bench-26-flip",
+    "bench-16-nt_gue"
+  ],
+  "caveats": [
+    {
+      "zh": "适应度部分只有零样本设定，独立团队认为该口径对适应度预测过窄。",
+      "en": "The fitness part is zero-shot only, which an independent team argues is too narrow for fitness prediction."
+    },
+    {
+      "zh": "数据来自已发表 DMS，可能与模型预训练语料重叠，原文无去重审计。",
+      "en": "Data come from published DMS studies that may overlap model pretraining corpora, with no deduplication audit."
+    },
+    {
+      "zh": "只有适应度有榜，结构任务有基线脚本但无榜单；榜只计 ncRNA。",
+      "en": "Only fitness has a board; the structure tasks have baseline scripts but no board, and the board covers ncRNA only."
+    },
+    {
+      "zh": "宏平均口径下 tRNA 与 aptamer 两类只有个位数 assay，权重被放大。",
+      "en": "Under the macro-mean, the tRNA and aptamer categories hold only single-digit assay counts yet carry full weight."
+    },
+    {
+      "zh": "命名与协议沿用 [[b:bench-02-proteingym|ProteinGym]]，但覆盖面已被更大的核酸套件追赶，两者统计口径不同。",
+      "en": "Naming and protocol follow [[b:bench-02-proteingym|ProteinGym]], but a larger nucleic-acid suite has overtaken its coverage and counts data differently."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.06.16.660049",
+      "title": {
+        "zh": "RNAGym 预印本（bioRxiv 10.1101/2025.06.16.660049）",
+        "en": "RNAGym preprint (bioRxiv 10.1101/2025.06.16.660049)"
+      },
+      "kind": "preprint",
+      "date": {
+        "date": "2025-06-17",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "bioRxiv v1",
+          "en": "bioRxiv v1"
+        },
+        "event_kind": "paper-v1",
+        "timestamp_utc": null,
+        "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.16.660049",
+        "verification": "verified",
+        "note": null
+      }
+    },
+    {
+      "url": "https://rnagym.org",
+      "title": {
+        "zh": "项目官网 rnagym.org（含官方仓库入口）",
+        "en": "Project site rnagym.org, which links the official repository"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://rnagym.org",
+      "title": {
+        "zh": "官方仓库内的适应度榜单文件（经官网入口）",
+        "en": "Fitness leaderboard file in the official repository, reached via the project site"
+      },
+      "kind": "leaderboard",
+      "date": {
+        "date": "2026-08-14",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "榜单文件最后提交日",
+          "en": "last commit to the leaderboard file"
+        },
+        "event_kind": "leaderboard-entry",
+        "timestamp_utc": null,
+        "source_url": "https://rnagym.org",
+        "verification": "partial",
+        "note": null
+      }
+    },
+    {
+      "url": "https://iclr.cc/virtual/2025/32594",
+      "title": {
+        "zh": "ICLR 2025 研讨会条目",
+        "en": "ICLR 2025 workshop entry"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.22849",
+      "title": {
+        "zh": "第三方使用：RIBOSPAN 论文",
+        "en": "Third-party use: the RIBOSPAN paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.02888",
+      "title": {
+        "zh": "第三方对照：NABench 论文",
+        "en": "Third-party comparison: the NABench paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "first_release",
+      "was": "2025-05-15",
+      "now": "2025-06-17",
+      "reason": {
+        "zh": "原值是 Hugging Face 数据集创建日；仓库与 HF 创建日不作首发证据，改用预印本 v1。",
+        "en": "The recorded value was the Hugging Face dataset creation date; repository and Hugging Face creation dates are excluded, so preprint v1 is used."
+      },
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.16.660049",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release_basis",
+      "was": "Hugging Face dataset created (public data release); ICLR 2025 workshop paper same spring; bioRxiv v1 2025-06-17",
+      "now": "bioRxiv preprint v1, 2025-06-17; the dataset creation date and the undated workshop paper are notes only",
+      "reason": {
+        "zh": "依据与口径对齐，原值降为注。",
+        "en": "The basis is realigned with the policy and the earlier value is kept as a note."
+      },
+      "source_url": "https://rnagym.org",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "status_note",
+      "was": "no official leaderboard page found",
+      "now": "a fitness leaderboard is published in the repository and was updated 2026-08-14",
+      "reason": {
+        "zh": "站上漏记仓库内的适应度榜、release v0.1.0 与项目官网。",
+        "en": "The site missed the repository's fitness board, release v0.1.0 and the project website."
+      },
+      "source_url": "https://rnagym.org",
+      "date_found": "2026-11-16"
+    }
+  ],
+  "unverified_fields": [
+    "release_milestones.first_public_evidence",
+    "release_milestones.code_release",
+    "latest_update",
+    "models_reported[1]",
+    "scale.items[1]",
+    "ranking.entries",
+    "ranking.board_url"
+  ],
+  "as_of": "2026-11-16",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/rnagym/"
   }
- ],
- "corrections": [
-  {
-   "field": "first_release",
-   "was": "2025-05-15",
-   "now": "2025-06-17",
-   "reason": {
-    "zh": "原值是 Hugging Face 数据集创建日；仓库与 HF 创建日不作首发证据，改用预印本 v1。",
-    "en": "The recorded value was the Hugging Face dataset creation date; repository and Hugging Face creation dates are excluded, so preprint v1 is used."
-   },
-   "source_url": "https://www.biorxiv.org/content/10.1101/2025.06.16.660049",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release_basis",
-   "was": "Hugging Face dataset created (public data release); ICLR 2025 workshop paper same spring; bioRxiv v1 2025-06-17",
-   "now": "bioRxiv preprint v1, 2025-06-17; the dataset creation date and the undated workshop paper are notes only",
-   "reason": {
-    "zh": "依据与口径对齐，原值降为注。",
-    "en": "The basis is realigned with the policy and the earlier value is kept as a note."
-   },
-   "source_url": "https://rnagym.org",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "status_note",
-   "was": "no official leaderboard page found",
-   "now": "a fitness leaderboard is published in the repository and was updated 2026-08-14",
-   "reason": {
-    "zh": "站上漏记仓库内的适应度榜、release v0.1.0 与项目官网。",
-    "en": "The site missed the repository's fitness board, release v0.1.0 and the project website."
-   },
-   "source_url": "https://rnagym.org",
-   "date_found": "2026-11-16"
-  }
- ],
- "unverified_fields": [
-  "release_milestones.first_public_evidence",
-  "release_milestones.code_release",
-  "latest_update",
-  "models_reported[1]",
-  "scale.items[1]",
-  "ranking.entries",
-  "ranking.board_url"
- ],
- "as_of": "2026-11-16",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-39-rnagym/",
-  "en": "/bio/benchmark/benchmarks/rnagym/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

@@ -1,631 +1,625 @@
 {
- "id": "bench-61-biomnibench",
- "kind": "benchmark",
- "nn": "61",
- "short_slug": "biomnibench",
- "names": {
-  "display": {
-   "zh": "BiomniBench / Biomni-Eval1",
-   "en": "BiomniBench / Biomni-Eval1"
+  "id": "bench-61-biomnibench",
+  "kind": "benchmark",
+  "nn": "61",
+  "short_slug": "biomnibench",
+  "names": {
+    "display": {
+      "zh": "BiomniBench / Biomni-Eval1",
+      "en": "BiomniBench / Biomni-Eval1"
+    },
+    "full": {
+      "zh": "BiomniBench-DA（数据分析）与 Biomni-Eval1",
+      "en": "BiomniBench-DA (data analysis) and Biomni-Eval1"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "BiomniBench",
+      "BiomniBench-DA",
+      "Biomni-Eval1",
+      "Biomni Eval1"
+    ],
+    "ambiguous_aliases": [
+      "Biomni"
+    ]
   },
-  "full": {
-   "zh": "BiomniBench-DA（数据分析）与 Biomni-Eval1",
-   "en": "BiomniBench-DA (data analysis) and Biomni-Eval1"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "Biomni-Eval1",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-10-12",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "Biomni-Eval1 数据集在 Hugging Face 创建",
+            "en": "Biomni-Eval1 dataset created on Hugging Face"
+          },
+          "event_kind": "data-release",
+          "timestamp_utc": "2025-10-12T21:13:54Z",
+          "source_url": "https://huggingface.co/datasets/biomni/Eval1",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "BiomniBench-DA",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-05-14",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "BiomniBench（DA）bioRxiv v1",
+            "en": "BiomniBench (DA) bioRxiv v1"
+          },
+          "event_kind": "paper-v1",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.64898/2026.05.12.724604",
+          "verification": "verified",
+          "note": null
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "家族条目：Eval1 为 10 类任务、确定性判分；DA 为 100 道分析任务、过程级 rubric 加 LLM 评分；两者分数不可同列。",
+      "en": "Family entry: Eval1 has 10 task types with deterministic grading; DA has 100 analysis tasks with process rubrics and an LLM judge. Scores are not comparable."
+    }
   },
-  "full_null_reason": null,
-  "aliases": [
-   "BiomniBench",
-   "BiomniBench-DA",
-   "Biomni-Eval1",
-   "Biomni Eval1"
+  "family_null_reason": null,
+  "domain": "text-agents",
+  "domains_secondary": [
+    "genomics-rna"
   ],
-  "ambiguous_aliases": [
-   "Biomni"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "Biomni-Eval1",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-10-12",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
+  "inclusion": "added-2026-11",
+  "type": "E",
+  "type_note": {
+    "zh": "可执行的 agent 题集：一套确定性判分，一套 rubric 评分",
+    "en": "Executable agent task sets: one deterministic, one rubric-graded"
+  },
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L2",
+    "range": null,
+    "qualifier": {
+      "zh": "真值为已发表结论或公开数据库答案",
+      "en": "Truth is published findings or database answers"
+    }
+  },
+  "publisher": {
+    "orgs": [
+      "Phylo",
+      "Stanford University (Biomni project)"
+    ],
+    "org_type": "mixed"
+  },
+  "one_liner": {
+    "zh": "生物医学 agent 评测家族：Eval1 确定性判分，DA 用过程级 rubric 评整条分析轨迹",
+    "en": "Biomedical agent benchmark family: Eval1 is graded deterministically; DA scores whole analysis traces on process rubrics."
+  },
+  "first_release": {
+    "date": "2025-10-12",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
       "zh": "Biomni-Eval1 数据集在 Hugging Face 创建",
       "en": "Biomni-Eval1 dataset created on Hugging Face"
-     },
-     "event_kind": "data-release",
-     "timestamp_utc": "2025-10-12T21:13:54Z",
-     "source_url": "https://huggingface.co/datasets/biomni/Eval1",
-     "verification": "verified",
-     "note": null
+    },
+    "event_kind": "data-release",
+    "timestamp_utc": "2025-10-12T21:13:54Z",
+    "source_url": "https://huggingface.co/datasets/biomni/Eval1",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-10-12",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Biomni-Eval1 数据集在 Hugging Face 创建",
+        "en": "Biomni-Eval1 dataset created on Hugging Face"
+      },
+      "event_kind": "data-release",
+      "timestamp_utc": "2025-10-12T21:13:54Z",
+      "source_url": "https://huggingface.co/datasets/biomni/Eval1",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2026-05-14",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "BiomniBench（DA）bioRxiv v1",
+        "en": "BiomniBench (DA) bioRxiv v1"
+      },
+      "event_kind": "paper-v1",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.64898/2026.05.12.724604",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2026-08-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Biomni 论文在 Science 发表（含 Eval1 结果）",
+        "en": "Biomni paper in Science, including Eval1 results"
+      },
+      "event_kind": "journal-online",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1126/science.adz4351",
+      "verification": "partial",
+      "note": {
+        "zh": "日期取自 Crossref 元数据，正文未能打开",
+        "en": "Date from Crossref metadata; the article text could not be opened"
+      }
+    },
+    "code_release": null,
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-10-01",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "第三方自报页面更新（BiomniBench-DA 公开 50 题）",
+      "en": "Update of a third-party self-report page (BiomniBench-DA public 50 tasks)"
+    },
+    "event_kind": "leaderboard-entry",
+    "timestamp_utc": null,
+    "source_url": "https://www.openscience.sh/benchmark",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "第三方在 DA 公开 50 题上自报 82.2，并于当日声明评测设置有问题、将重跑。",
+      "en": "A third party self-reported 82.2 on the 50 public DA tasks and on this date said its setup had issues and would re-run."
     }
-   },
-   {
-    "name": "BiomniBench-DA",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-05-14",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "BiomniBench（DA）bioRxiv v1",
-      "en": "BiomniBench (DA) bioRxiv v1"
-     },
-     "event_kind": "paper-v1",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.64898/2026.05.12.724604",
-     "verification": "verified",
-     "note": null
-    }
-   }
-  ],
-  "boundary": {
-   "zh": "家族条目：Eval1 为 10 类任务、确定性判分；DA 为 100 道分析任务、过程级 rubric 加 LLM 评分；两者分数不可同列。",
-   "en": "Family entry: Eval1 has 10 task types with deterministic grading; DA has 100 analysis tasks with process rubrics and an LLM judge. Scores are not comparable."
-  }
- },
- "family_null_reason": null,
- "domain": "text-agents",
- "domains_secondary": [
-  "genomics-rna"
- ],
- "inclusion": "added-2026-11",
- "type": "E",
- "type_note": {
-  "zh": "可执行的 agent 题集：一套确定性判分，一套 rubric 评分",
-  "en": "Executable agent task sets: one deterministic, one rubric-graded"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L2",
-  "range": null,
-  "qualifier": {
-   "zh": "真值为已发表结论或公开数据库答案",
-   "en": "Truth is published findings or database answers"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Phylo",
-   "Stanford University (Biomni project)"
-  ],
-  "org_type": "mixed"
- },
- "one_liner": {
-  "zh": "生物医学 agent 评测家族：Eval1 确定性判分，DA 用过程级 rubric 评整条分析轨迹",
-  "en": "Biomedical agent benchmark family: Eval1 is graded deterministically; DA scores whole analysis traces on process rubrics."
- },
- "first_release": {
-  "date": "2025-10-12",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "Biomni-Eval1 数据集在 Hugging Face 创建",
-   "en": "Biomni-Eval1 dataset created on Hugging Face"
   },
-  "event_kind": "data-release",
-  "timestamp_utc": "2025-10-12T21:13:54Z",
-  "source_url": "https://huggingface.co/datasets/biomni/Eval1",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-10-12",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Biomni-Eval1 数据集在 Hugging Face 创建",
-    "en": "Biomni-Eval1 dataset created on Hugging Face"
-   },
-   "event_kind": "data-release",
-   "timestamp_utc": "2025-10-12T21:13:54Z",
-   "source_url": "https://huggingface.co/datasets/biomni/Eval1",
-   "verification": "verified",
-   "note": null
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "维护方未公告新版本或新一轮评测的日期。",
+    "en": "The maintainers have not announced a date for a new version or round."
   },
-  "paper_v1": {
-   "date": "2026-05-14",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "BiomniBench（DA）bioRxiv v1",
-    "en": "BiomniBench (DA) bioRxiv v1"
-   },
-   "event_kind": "paper-v1",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.64898/2026.05.12.724604",
-   "verification": "verified",
-   "note": null
+  "status": "active",
+  "status_note": {
+    "zh": "DA 有第三方横评与自报；Eval1 数据集保持不变",
+    "en": "DA draws third-party comparisons and self-reports; Eval1 is unchanged"
   },
-  "journal_online": {
-   "date": "2026-08-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Biomni 论文在 Science 发表（含 Eval1 结果）",
-    "en": "Biomni paper in Science, including Eval1 results"
-   },
-   "event_kind": "journal-online",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1126/science.adz4351",
-   "verification": "partial",
-   "note": {
-    "zh": "日期取自 Crossref 元数据，正文未能打开",
-    "en": "Date from Crossref metadata; the article text could not be opened"
-   }
-  },
-  "code_release": null,
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-10-01",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "第三方自报页面更新（BiomniBench-DA 公开 50 题）",
-   "en": "Update of a third-party self-report page (BiomniBench-DA public 50 tasks)"
-  },
-  "event_kind": "leaderboard-entry",
-  "timestamp_utc": null,
-  "source_url": "https://www.openscience.sh/benchmark",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "第三方在 DA 公开 50 题上自报 82.2，并于当日声明评测设置有问题、将重跑。",
-   "en": "A third party self-reported 82.2 on the 50 public DA tasks and on this date said its setup had issues and would re-run."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "维护方未公告新版本或新一轮评测的日期。",
-  "en": "The maintainers have not announced a date for a new version or round."
- },
- "status": "active",
- "status_note": {
-  "zh": "DA 有第三方横评与自报；Eval1 数据集保持不变",
-  "en": "DA draws third-party comparisons and self-reports; Eval1 is unchanged"
- },
- "scale": {
-  "summary": {
-   "zh": "DA 100 题（50 公开、50 保留）；Eval1 公开数据集 433 题、10 类任务。",
-   "en": "DA has 100 tasks (50 public, 50 held out); the public Eval1 dataset has 433 items in 10 task types."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "任务数",
-     "en": "Tasks"
+  "scale": {
+    "summary": {
+      "zh": "DA 100 题（50 公开、50 保留）；Eval1 公开数据集 433 题、10 类任务。",
+      "en": "DA has 100 tasks (50 public, 50 held out); the public Eval1 dataset has 433 items in 10 task types."
     },
-    "value": "100",
-    "unit": null,
-    "version": "BiomniBench-DA"
-   },
-   {
-    "label": {
-     "zh": "公开任务数",
-     "en": "Public tasks"
+    "items": [
+      {
+        "label": {
+          "zh": "任务数",
+          "en": "Tasks"
+        },
+        "value": "100",
+        "unit": null,
+        "version": "BiomniBench-DA"
+      },
+      {
+        "label": {
+          "zh": "公开任务数",
+          "en": "Public tasks"
+        },
+        "value": "50",
+        "unit": null,
+        "version": "BiomniBench-DA (HF, gated)"
+      },
+      {
+        "label": {
+          "zh": "题目数（公开数据集）",
+          "en": "Items in the public dataset"
+        },
+        "value": "433",
+        "unit": null,
+        "version": "Biomni-Eval1 (HF)"
+      },
+      {
+        "label": {
+          "zh": "任务类别",
+          "en": "Task types"
+        },
+        "value": "10",
+        "unit": null,
+        "version": "Biomni-Eval1"
+      }
+    ]
+  },
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "不做新实验；DA 任务改编自已发表论文，Eval1 答案来自公开数据库与已有基准。",
+    "en": "No new experiments; DA tasks adapt published papers and Eval1 answers come from public databases and earlier benchmarks."
+  },
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "DA：智能体用真实数据复现论文分析，按全轨迹评分；Eval1：GWAS 致病基因、罕见病诊断等短答题。",
+      "en": "DA: an agent reproduces a paper's analysis on real data, scored on the whole trace. Eval1: short answers such as GWAS causal genes and rare-disease diagnosis."
     },
-    "value": "50",
-    "unit": null,
-    "version": "BiomniBench-DA (HF, gated)"
-   },
-   {
-    "label": {
-     "zh": "题目数（公开数据集）",
-     "en": "Items in the public dataset"
+    "truth": {
+      "zh": "DA 为作者共建的 rubric；Eval1 为基因名、变异号等标准答案。",
+      "en": "DA uses author-built rubrics; Eval1 uses reference answers such as gene symbols and variant IDs."
     },
-    "value": "433",
-    "unit": null,
-    "version": "Biomni-Eval1 (HF)"
-   },
-   {
-    "label": {
-     "zh": "任务类别",
-     "en": "Task types"
+    "metric_primary": {
+      "zh": "DA rubric 均分；Eval1 准确率",
+      "en": "DA rubric mean; Eval1 accuracy"
     },
-    "value": "10",
-    "unit": null,
-    "version": "Biomni-Eval1"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "不做新实验；DA 任务改编自已发表论文，Eval1 答案来自公开数据库与已有基准。",
-  "en": "No new experiments; DA tasks adapt published papers and Eval1 answers come from public databases and earlier benchmarks."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "DA：智能体用真实数据复现论文分析，按全轨迹评分；Eval1：GWAS 致病基因、罕见病诊断等短答题。",
-   "en": "DA: an agent reproduces a paper's analysis on real data, scored on the whole trace. Eval1: short answers such as GWAS causal genes and rare-disease diagnosis."
+    "metric_secondary": [
+      {
+        "zh": "DA 通过率（≥0.70）",
+        "en": "DA pass rate (0.70 or above)"
+      }
+    ],
+    "version_traps": {
+      "zh": "DA 全集 100 题与公开 50 题分数不可比；评分器（Gemini 或 DeepSeek）和底座模型须写明；Eval1 题数有 433 与 443 两说。",
+      "en": "DA full-set (100) and public-set (50) scores differ; name the judge and base model. Eval1 counts differ: 433 vs 443."
+    },
+    "version_traps_null_reason": null
   },
-  "truth": {
-   "zh": "DA 为作者共建的 rubric；Eval1 为基因名、变异号等标准答案。",
-   "en": "DA uses author-built rubrics; Eval1 uses reference answers such as gene symbols and variant IDs."
-  },
-  "metric_primary": {
-   "zh": "DA rubric 均分；Eval1 准确率",
-   "en": "DA rubric mean; Eval1 accuracy"
-  },
-  "metric_secondary": [
-   {
-    "zh": "DA 通过率（≥0.70）",
-    "en": "DA pass rate (0.70 or above)"
-   }
-  ],
-  "version_traps": {
-   "zh": "DA 全集 100 题与公开 50 题分数不可比；评分器（Gemini 或 DeepSeek）和底座模型须写明；Eval1 题数有 433 与 443 两说。",
-   "en": "DA full-set (100) and public-set (50) scores differ; name the judge and base model. Eval1 counts differ: 433 vs 443."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "not-comparable",
-  "metric": {
-   "zh": "各口径分数不同：DA 为 rubric 均分，Eval1 为确定性判分准确率",
-   "en": "Metrics differ: rubric mean for DA, deterministic accuracy for Eval1"
-  },
-  "eval_set": "Mixed: BiomniBench-DA full 100 tasks vs public 50 tasks with other judges vs Biomni-Eval1",
-  "snapshot_date": {
-   "date": "2026-10-01",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://www.openscience.sh/benchmark",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": null,
-  "entries": [
-   {
-    "rank": null,
-    "model_label": "Claude Code + Claude Opus 4.7",
-    "model_id": "model-frontier-llms",
-    "site_model": true,
-    "score": "73.34",
-    "score_unit": null,
+  "ranking": {
+    "status": "not-comparable",
     "metric": {
-     "zh": "DA rubric 均分（全集 100 题，3 次）",
-     "en": "DA rubric mean, full 100 tasks, three runs"
+      "zh": "各口径分数不同：DA 为 rubric 均分，Eval1 为确定性判分准确率",
+      "en": "Metrics differ: rubric mean for DA, deterministic accuracy for Eval1"
     },
-    "eval_set": "BiomniBench-DA full set, Gemini 3.1 Pro judge",
-    "source_type": "third",
-    "date": {
-     "date": "2026-05-18",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "论文 v2 日期",
-      "en": "Paper v2 date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.64898/2026.05.12.724604",
-     "verification": "verified",
-     "note": null
+    "eval_set": "Mixed: BiomniBench-DA full 100 tasks vs public 50 tasks with other judges vs Biomni-Eval1",
+    "snapshot_date": {
+      "date": "2026-10-01",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://www.openscience.sh/benchmark",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://www.biorxiv.org/content/10.64898/2026.05.12.724604v2.full",
-    "note": {
-     "zh": "出题方运行；同一模型在 Terminus-2 外壳下为 63.94",
-     "en": "Run by the publisher; the same model scores 63.94 in the Terminus-2 harness"
+    "board_url": null,
+    "entries": [
+      {
+        "rank": null,
+        "model_label": "Claude Code + Claude Opus 4.7",
+        "model_id": "model-frontier-llms",
+        "site_model": true,
+        "score": "73.34",
+        "score_unit": null,
+        "metric": {
+          "zh": "DA rubric 均分（全集 100 题，3 次）",
+          "en": "DA rubric mean, full 100 tasks, three runs"
+        },
+        "eval_set": "BiomniBench-DA full set, Gemini 3.1 Pro judge",
+        "source_type": "third",
+        "date": {
+          "date": "2026-05-18",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "论文 v2 日期",
+            "en": "Paper v2 date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.64898/2026.05.12.724604",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://www.biorxiv.org/content/10.64898/2026.05.12.724604v2.full",
+        "note": {
+          "zh": "出题方运行；同一模型在 Terminus-2 外壳下为 63.94",
+          "en": "Run by the publisher; the same model scores 63.94 in the Terminus-2 harness"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：题集、底座模型与评分器不同，排名行不显示分数。",
+          "en": "Not comparable: task sets, base models and judges differ, so the ranking row shows no score."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "Biomni (DeepSeek V4 Pro)",
+        "model_id": "model-biomni",
+        "site_model": true,
+        "score": "0.635",
+        "score_unit": null,
+        "metric": {
+          "zh": "DA rubric 均分（公开 50 题）",
+          "en": "DA rubric mean, public 50 tasks"
+        },
+        "eval_set": "BiomniBench-DA public 50, DeepSeek v4-pro judge",
+        "source_type": "third",
+        "date": {
+          "date": "2026-07-19",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "第三方横评仓库发布日期",
+            "en": "Publication date of the third-party comparison repository"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/omicverse/BiomniBench-AI4S",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/omicverse/BiomniBench-AI4S",
+        "note": {
+          "zh": "第三方横评，运营方自家智能体居首",
+          "en": "Third-party comparison whose operator's own agent ranks first"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：题集、底座模型与评分器不同，排名行不显示分数。",
+          "en": "Not comparable: task sets, base models and judges differ, so the ranking row shows no score."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "Biomni",
+        "model_id": "model-biomni",
+        "site_model": true,
+        "score": "56.6%",
+        "score_unit": null,
+        "metric": {
+          "zh": "Eval1 准确率",
+          "en": "Eval1 accuracy"
+        },
+        "eval_set": "Biomni-Eval1",
+        "source_type": "self",
+        "date": {
+          "date": "2026-08-20",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "期刊发表日期",
+            "en": "Journal publication date"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://doi.org/10.1126/science.adz4351",
+          "verification": "unverified",
+          "note": null
+        },
+        "url": "https://doi.org/10.1126/science.adz4351",
+        "note": {
+          "zh": "开发方自报；数字仅见摘要转述，未回原文核实",
+          "en": "Developer self-report; seen only in summaries, not checked against the paper"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：题集、底座模型与评分器不同，排名行不显示分数。",
+          "en": "Not comparable: task sets, base models and judges differ, so the ranking row shows no score."
+        }
+      },
+      {
+        "rank": null,
+        "model_label": "OpenScience (GPT-6 Sol)",
+        "model_id": null,
+        "site_model": false,
+        "score": "82.2",
+        "score_unit": null,
+        "metric": {
+          "zh": "DA rubric 均分（公开 50 题）",
+          "en": "DA rubric mean, public 50 tasks"
+        },
+        "eval_set": "BiomniBench-DA public 50, Gemini 3.1 Pro judge",
+        "source_type": "self",
+        "date": {
+          "date": "2026-10-01",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "自报页面的更新日期",
+            "en": "Update date on the self-report page"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://www.openscience.sh/benchmark",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://www.openscience.sh/benchmark",
+        "note": {
+          "zh": "自报；作者声明评测设置有问题、将重跑",
+          "en": "Self-report; the authors say the setup had issues and will re-run"
+        },
+        "second_hand": false,
+        "withheld": true,
+        "withheld_reason": {
+          "zh": "口径不可比：题集、底座模型与评分器不同，排名行不显示分数。",
+          "en": "Not comparable: task sets, base models and judges differ, so the ranking row shows no score."
+        }
+      }
+    ],
+    "headline": null,
+    "best_site_model": null,
+    "headline_null_reason": {
+      "zh": "两套基准与多种题集、评分器混在一起，不给头条数字。",
+      "en": "Two benchmarks plus several task sets and judges are mixed, so no headline number is given."
     },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：题集、底座模型与评分器不同，排名行不显示分数。",
-     "en": "Not comparable: task sets, base models and judges differ, so the ranking row shows no score."
+    "caveat": {
+      "zh": "没有官方榜单；DA 全集、公开 50 题与 Eval1 的分数口径各不相同，且出题方与 Biomni 同属一方。",
+      "en": "No official board; DA full set, DA public 50 and Eval1 use different protocols, and the publisher is affiliated with Biomni."
+    },
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-biomni",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://github.com/omicverse/BiomniBench-AI4S",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "verified",
+      "note": {
+        "zh": "DA 公开 50 题由第三方运行；原论文未测 Biomni；Eval1 自报未核",
+        "en": "DA public 50 run by a third party; the original paper did not test Biomni; Eval1 self-report unverified"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-frontier-llms",
+      "relation_type": "third-party-evaluation",
+      "source_type": "third",
+      "evidence_url": "https://www.biorxiv.org/content/10.64898/2026.05.12.724604v2.full",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "DA 全集上由出题方运行多个前沿模型与外壳",
+        "en": "The publisher ran several frontier models and harnesses on the full DA set"
+      },
+      "resolution": null
+    },
+    {
+      "model_id": "model-openscience",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "evidence_url": "https://www.openscience.sh/benchmark",
+      "evidence_site_page_only": false,
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "页面写明只用公开 50 题，智能体不得读原论文",
+        "en": "The page says only the public 50 tasks were used and the agent may not read the source paper"
+      },
+      "resolution": null
     }
-   },
-   {
-    "rank": null,
-    "model_label": "Biomni (DeepSeek V4 Pro)",
-    "model_id": "model-biomni",
-    "site_model": true,
-    "score": "0.635",
-    "score_unit": null,
-    "metric": {
-     "zh": "DA rubric 均分（公开 50 题）",
-     "en": "DA rubric mean, public 50 tasks"
-    },
-    "eval_set": "BiomniBench-DA public 50, DeepSeek v4-pro judge",
-    "source_type": "third",
-    "date": {
-     "date": "2026-07-19",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "第三方横评仓库发布日期",
-      "en": "Publication date of the third-party comparison repository"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/omicverse/BiomniBench-AI4S",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://github.com/omicverse/BiomniBench-AI4S",
-    "note": {
-     "zh": "第三方横评，运营方自家智能体居首",
-     "en": "Third-party comparison whose operator's own agent ranks first"
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：题集、底座模型与评分器不同，排名行不显示分数。",
-     "en": "Not comparable: task sets, base models and judges differ, so the ranking row shows no score."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "Biomni",
-    "model_id": "model-biomni",
-    "site_model": true,
-    "score": "56.6%",
-    "score_unit": null,
-    "metric": {
-     "zh": "Eval1 准确率",
-     "en": "Eval1 accuracy"
-    },
-    "eval_set": "Biomni-Eval1",
-    "source_type": "self",
-    "date": {
-     "date": "2026-08-20",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "期刊发表日期",
-      "en": "Journal publication date"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://doi.org/10.1126/science.adz4351",
-     "verification": "unverified",
-     "note": null
-    },
-    "url": "https://doi.org/10.1126/science.adz4351",
-    "note": {
-     "zh": "开发方自报；数字仅见摘要转述，未回原文核实",
-     "en": "Developer self-report; seen only in summaries, not checked against the paper"
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：题集、底座模型与评分器不同，排名行不显示分数。",
-     "en": "Not comparable: task sets, base models and judges differ, so the ranking row shows no score."
-    }
-   },
-   {
-    "rank": null,
-    "model_label": "OpenScience (GPT-6 Sol)",
-    "model_id": null,
-    "site_model": false,
-    "score": "82.2",
-    "score_unit": null,
-    "metric": {
-     "zh": "DA rubric 均分（公开 50 题）",
-     "en": "DA rubric mean, public 50 tasks"
-    },
-    "eval_set": "BiomniBench-DA public 50, Gemini 3.1 Pro judge",
-    "source_type": "self",
-    "date": {
-     "date": "2026-10-01",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "自报页面的更新日期",
-      "en": "Update date on the self-report page"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://www.openscience.sh/benchmark",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://www.openscience.sh/benchmark",
-    "note": {
-     "zh": "自报；作者声明评测设置有问题、将重跑",
-     "en": "Self-report; the authors say the setup had issues and will re-run"
-    },
-    "second_hand": false,
-    "withheld": true,
-    "withheld_reason": {
-     "zh": "口径不可比：题集、底座模型与评分器不同，排名行不显示分数。",
-     "en": "Not comparable: task sets, base models and judges differ, so the ranking row shows no score."
-    }
-   }
   ],
-  "headline": null,
-  "best_site_model": null,
-  "headline_null_reason": {
-   "zh": "两套基准与多种题集、评分器混在一起，不给头条数字。",
-   "en": "Two benchmarks plus several task sets and judges are mixed, so no headline number is given."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 3,
+    "by_relation": {
+      "official-participation": 0,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 1,
+      "third-party-evaluation": 2,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "caveat": {
-   "zh": "没有官方榜单；DA 全集、公开 50 题与 Eval1 的分数口径各不相同，且出题方与 Biomni 同属一方。",
-   "en": "No official board; DA full set, DA public 50 and Eval1 use different protocols, and the publisher is affiliated with Biomni."
+  "how_to_use": {
+    "zh": "Eval1 通过 biomni 包加载并自动判分；DA 公开 50 题在 Hugging Face 申请访问，用论文的 rubric 与评分器评整条轨迹。报告须写明是哪一套、题集（全集或公开 50）、底座模型、智能体外壳、评分器与运行次数。可搭配 [[b:bench-29-bixbench|BixBench]] 与 [[b:bench-18-labbench|LAB-Bench]]。",
+    "en": "Load Eval1 through the biomni package with automatic grading; request access to the 50 public DA tasks on Hugging Face and grade whole traces with the paper's rubric and judge. Report which benchmark, the task set (full or public 50), base model, harness, judge and number of runs. Pair with [[b:bench-29-bixbench|BixBench]] and [[b:bench-18-labbench|LAB-Bench]]."
   },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-biomni",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://github.com/omicverse/BiomniBench-AI4S",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "verified",
-   "note": {
-    "zh": "DA 公开 50 题由第三方运行；原论文未测 Biomni；Eval1 自报未核",
-    "en": "DA public 50 run by a third party; the original paper did not test Biomni; Eval1 self-report unverified"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-frontier-llms",
-   "relation_type": "third-party-evaluation",
-   "source_type": "third",
-   "evidence_url": "https://www.biorxiv.org/content/10.64898/2026.05.12.724604v2.full",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "DA 全集上由出题方运行多个前沿模型与外壳",
-    "en": "The publisher ran several frontier models and harnesses on the full DA set"
-   },
-   "resolution": null
-  },
-  {
-   "model_id": "model-openscience",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "evidence_url": "https://www.openscience.sh/benchmark",
-   "evidence_site_page_only": false,
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "页面写明只用公开 50 题，智能体不得读原论文",
-    "en": "The page says only the public 50 tasks were used and the agent may not read the source paper"
-   },
-   "resolution": null
+  "pairs_with": [
+    "bench-29-bixbench",
+    "bench-18-labbench",
+    "bench-62-heurekabench"
+  ],
+  "caveats": [
+    {
+      "zh": "出题方 Phylo 同时开发被测系统 Biomni，两篇论文中未见利益声明。",
+      "en": "The publisher, Phylo, also develops the tested system Biomni, and no conflict-of-interest statement was found in either paper."
+    },
+    {
+      "zh": "两套基准口径完全不同：DA 是过程级 rubric 加 LLM 评分，Eval1 是确定性判分，分数不能并列。",
+      "en": "The two benchmarks differ: DA uses process rubrics with an LLM judge and Eval1 uses deterministic grading, so their scores cannot be listed together."
+    },
+    {
+      "zh": "DA 原论文没有测 Biomni 本体；现有 Biomni 的 DA 分数来自运营方自家居首的第三方横评。",
+      "en": "The DA paper did not test Biomni itself; its DA score comes from a third-party comparison whose operator ranks first."
+    },
+    {
+      "zh": "DA 由 LLM 评分（与人工一致率 82%、κ 0.70），头部差距常不到 1 分，落在噪声内。",
+      "en": "DA is LLM-graded (82% agreement with humans, kappa 0.70), and top entries are often under one point apart, within noise."
+    },
+    {
+      "zh": "Eval1 题目与答案全部公开，且部分来自既有基准，训练泄漏风险高；题数有 433 与 443 两说。",
+      "en": "Eval1 questions and answers are fully public, partly drawn from earlier benchmarks, so leakage risk is high; its count is reported as both 433 and 443."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.05.12.724604v2.full",
+      "title": {
+        "zh": "BiomniBench（DA）预印本 v2",
+        "en": "BiomniBench (DA) preprint v2"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA",
+      "title": {
+        "zh": "DA 公开任务数据集（需申请）",
+        "en": "DA public task dataset (gated)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/biomni/Eval1",
+      "title": {
+        "zh": "Biomni-Eval1 数据集",
+        "en": "Biomni-Eval1 dataset"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1126/science.adz4351",
+      "title": {
+        "zh": "Biomni 期刊论文（Science）",
+        "en": "Biomni journal paper (Science)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://github.com/snap-stanford/Biomni",
+      "title": {
+        "zh": "Biomni 官方仓库",
+        "en": "Biomni official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/omicverse/BiomniBench-AI4S",
+      "title": {
+        "zh": "第三方横评仓库（DA 公开 50 题）",
+        "en": "Third-party comparison repository (DA public 50)"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://www.openscience.sh/benchmark",
+      "title": {
+        "zh": "第三方自报页面",
+        "en": "Third-party self-report page"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "release_milestones.journal_online",
+    "ranking.entries[2]",
+    "scale.items[2] (paper reports 443)"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/biomnibench/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 3,
-  "by_relation": {
-   "official-participation": 0,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 1,
-   "third-party-evaluation": 2,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "Eval1 通过 biomni 包加载并自动判分；DA 公开 50 题在 Hugging Face 申请访问，用论文的 rubric 与评分器评整条轨迹。报告须写明是哪一套、题集（全集或公开 50）、底座模型、智能体外壳、评分器与运行次数。可搭配 [[b:bench-29-bixbench|BixBench]] 与 [[b:bench-18-labbench|LAB-Bench]]。",
-  "en": "Load Eval1 through the biomni package with automatic grading; request access to the 50 public DA tasks on Hugging Face and grade whole traces with the paper's rubric and judge. Report which benchmark, the task set (full or public 50), base model, harness, judge and number of runs. Pair with [[b:bench-29-bixbench|BixBench]] and [[b:bench-18-labbench|LAB-Bench]]."
- },
- "pairs_with": [
-  "bench-29-bixbench",
-  "bench-18-labbench",
-  "bench-62-heurekabench"
- ],
- "caveats": [
-  {
-   "zh": "出题方 Phylo 同时开发被测系统 Biomni，两篇论文中未见利益声明。",
-   "en": "The publisher, Phylo, also develops the tested system Biomni, and no conflict-of-interest statement was found in either paper."
-  },
-  {
-   "zh": "两套基准口径完全不同：DA 是过程级 rubric 加 LLM 评分，Eval1 是确定性判分，分数不能并列。",
-   "en": "The two benchmarks differ: DA uses process rubrics with an LLM judge and Eval1 uses deterministic grading, so their scores cannot be listed together."
-  },
-  {
-   "zh": "DA 原论文没有测 Biomni 本体；现有 Biomni 的 DA 分数来自运营方自家居首的第三方横评。",
-   "en": "The DA paper did not test Biomni itself; its DA score comes from a third-party comparison whose operator ranks first."
-  },
-  {
-   "zh": "DA 由 LLM 评分（与人工一致率 82%、κ 0.70），头部差距常不到 1 分，落在噪声内。",
-   "en": "DA is LLM-graded (82% agreement with humans, kappa 0.70), and top entries are often under one point apart, within noise."
-  },
-  {
-   "zh": "Eval1 题目与答案全部公开，且部分来自既有基准，训练泄漏风险高；题数有 433 与 443 两说。",
-   "en": "Eval1 questions and answers are fully public, partly drawn from earlier benchmarks, so leakage risk is high; its count is reported as both 433 and 443."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.biorxiv.org/content/10.64898/2026.05.12.724604v2.full",
-   "title": {
-    "zh": "BiomniBench（DA）预印本 v2",
-    "en": "BiomniBench (DA) preprint v2"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA",
-   "title": {
-    "zh": "DA 公开任务数据集（需申请）",
-    "en": "DA public task dataset (gated)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/datasets/biomni/Eval1",
-   "title": {
-    "zh": "Biomni-Eval1 数据集",
-    "en": "Biomni-Eval1 dataset"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1126/science.adz4351",
-   "title": {
-    "zh": "Biomni 期刊论文（Science）",
-    "en": "Biomni journal paper (Science)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://github.com/snap-stanford/Biomni",
-   "title": {
-    "zh": "Biomni 官方仓库",
-    "en": "Biomni official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/omicverse/BiomniBench-AI4S",
-   "title": {
-    "zh": "第三方横评仓库（DA 公开 50 题）",
-    "en": "Third-party comparison repository (DA public 50)"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://www.openscience.sh/benchmark",
-   "title": {
-    "zh": "第三方自报页面",
-    "en": "Third-party self-report page"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "release_milestones.journal_online",
-  "ranking.entries[2]",
-  "scale.items[2] (paper reports 443)"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-61-biomnibench/",
-  "en": "/bio/benchmark/benchmarks/biomnibench/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

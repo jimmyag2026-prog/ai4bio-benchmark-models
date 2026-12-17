@@ -1,415 +1,408 @@
 {
- "id": "model-flashzoi",
- "kind": "model",
- "short_slug": "flashzoi",
- "names": {
-  "display": {
-   "zh": "Flashzoi",
-   "en": "Flashzoi"
+  "id": "model-flashzoi",
+  "kind": "model",
+  "short_slug": "flashzoi",
+  "names": {
+    "display": {
+      "zh": "Flashzoi",
+      "en": "Flashzoi"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文标题称其为“增强版 Borzoi”，名称本身无展开",
+      "en": "The paper title calls it an enhanced Borzoi; the name itself has no expansion"
+    },
+    "aliases": [
+      "Flashzoi",
+      "flashzoi-replicate-0",
+      "flashzoi-replicate-1",
+      "flashzoi-replicate-2",
+      "flashzoi-replicate-3"
+    ],
+    "ambiguous_aliases": [
+      "Borzoi Prime"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文标题称其为“增强版 Borzoi”，名称本身无展开",
-   "en": "The paper title calls it an enhanced Borzoi; the name itself has no expansion"
+  "family": null,
+  "family_null_reason": {
+    "zh": "四个权重是同一模型的重复训练副本（replicate 0 至 3），不拆成独立模型",
+    "en": "The four weight sets are replicate trainings of one model (replicate 0 to 3) and are not split into separate models"
   },
-  "aliases": [
-   "Flashzoi",
-   "flashzoi-replicate-0",
-   "flashzoi-replicate-1",
-   "flashzoi-replicate-2",
-   "flashzoi-replicate-3"
+  "domain": "genomics-rna",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "用 FlashAttention-2 与旋转位置编码重写 Borzoi，训练与推理快 3 倍以上",
+    "en": "Borzoi rebuilt with FlashAttention-2 and rotary encodings, over 3 times faster to train and run"
+  },
+  "org": {
+    "names": [
+      "Technical University of Munich (School of Computation, Information and Technology; School of Medicine, Institute of Human Genetics)",
+      "Munich Center for Machine Learning",
+      "Helmholtz Center Munich (Computational Health Center)"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "DE"
   ],
-  "ambiguous_aliases": [
-   "Borzoi Prime"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "四个权重是同一模型的重复训练副本（replicate 0 至 3），不拆成独立模型",
-  "en": "The four weight sets are replicate trainings of one model (replicate 0 to 3) and are not split into separate models"
- },
- "domain": "genomics-rna",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "用 FlashAttention-2 与旋转位置编码重写 Borzoi，训练与推理快 3 倍以上",
-  "en": "Borzoi rebuilt with FlashAttention-2 and rotary encodings, over 3 times faster to train and run"
- },
- "org": {
-  "names": [
-   "Technical University of Munich (School of Computation, Information and Technology; School of Medicine, Institute of Human Genetics)",
-   "Munich Center for Machine Learning",
-   "Helmholtz Center Munich (Computational Health Center)"
+  "model_class": {
+    "zh": "Borzoi 的 FlashAttention 增强版",
+    "en": "FlashAttention-based Borzoi variant"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "MIT (licence tag on the Hugging Face model cards; the paper also says MIT)",
+    "code_license": "Apache-2.0 (LICENSE file of borzoi-pytorch, which governs the code; the Bioinformatics paper calls the package MIT-licensed)",
+    "license_changed": null,
+    "note": {
+      "zh": "代码以仓库 LICENSE 为准，为 Apache-2.0（论文称 MIT）；权重 MIT（模型卡与论文一致），Hugging Face 免登录",
+      "en": "Code follows the repository LICENSE, Apache-2.0 (the paper says MIT); weights are MIT (cards and paper agree) and need no login"
+    }
+  },
+  "first_release": {
+    "date": "2024-12-16",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "borzoi-pytorch 首个标签与 PyPI 版本 v0.4.0（代码含 FlashAttention 模块）",
+      "en": "First borzoi-pytorch tag and PyPI release v0.4.0 (code includes the FlashAttention module)"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": "2024-12-16T21:51:14Z",
+    "source_url": "https://github.com/johahi/borzoi-pytorch/releases",
+    "verification": "verified",
+    "note": {
+      "zh": "该版本 README 尚未提 Flashzoi 之名",
+      "en": "The README of that release does not yet name Flashzoi"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2024-10-25",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Hugging Face flashzoi 权重仓库创建日（GitHub 提交 “added flashzoi” 为 2024-10-24）",
+        "en": "Hugging Face flashzoi weight repository created (GitHub commit 'added flashzoi' on 2024-10-24)"
+      },
+      "event_kind": "weights-release",
+      "timestamp_utc": "2024-10-25T13:16:06Z",
+      "source_url": "https://huggingface.co/api/models/johahi/flashzoi-replicate-0",
+      "verification": "partial",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2024-12-21",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "bioRxiv 预印本 v1",
+        "en": "bioRxiv preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.18.629121",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": {
+      "date": "2025-09-04",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Bioinformatics 在线发表",
+        "en": "Bioinformatics online"
+      },
+      "event_kind": "journal-publication",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1093/bioinformatics/btaf467",
+      "verification": "verified",
+      "note": {
+        "zh": "Crossref 在线日；Europe PMC 首发日为 2025-09-01",
+        "en": "Crossref online date; Europe PMC first publication date is 2025-09-01"
+      }
+    },
+    "code_release": {
+      "date": "2024-12-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "borzoi-pytorch 首个标签与 PyPI 版本 v0.4.0（代码含 FlashAttention 模块）",
+        "en": "First borzoi-pytorch tag and PyPI release v0.4.0 (code includes the FlashAttention module)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": "2024-12-16T21:51:14Z",
+      "source_url": "https://github.com/johahi/borzoi-pytorch/releases",
+      "verification": "verified",
+      "note": {
+        "zh": "该版本 README 尚未提 Flashzoi 之名",
+        "en": "The README of that release does not yet name Flashzoi"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-06-10",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "borzoi-pytorch v0.5.1（同日 v0.5.0）",
+      "en": "borzoi-pytorch v0.5.1 (v0.5.0 the same day)"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": "2026-06-10T13:02:19Z",
+    "source_url": "https://github.com/johahi/borzoi-pytorch/releases",
+    "verification": "verified",
+    "description": {
+      "zh": "软件包加入 Borzoi Prime 并更新 transformers 兼容；Flashzoi 权重卡最后改动为 2025-01-03",
+      "en": "The package added Borzoi Prime and updated transformers compatibility; the Flashzoi weight card was last modified on 2025-01-03"
+    },
+    "note": null
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "软件包 2026-06 仍发版；Flashzoi 本身无新权重",
+    "en": "The package still released in 2026-06; Flashzoi itself has no new weights"
+  },
+  "what_it_does": {
+    "zh": "Borzoi 的增强版：把原相对位置编码的 Transformer 块换成旋转位置编码与 FlashAttention-2，以 Borzoi 对应副本的权重初始化后继续训练。输入超过半兆碱基的 DNA 序列，预测上万条基因组轨迹（含 RNA-seq 覆盖度），也用于变异效应打分。",
+    "en": "An enhanced Borzoi: the transformer blocks with relative positional encodings are replaced by rotary encodings and FlashAttention-2, and training starts from the matching Borzoi replicate's weights. It reads DNA sequence of over half a megabase, predicts over ten thousand genomic tracks including RNA-seq coverage, and is also used to score variant effects."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "沿用 Borzoi 训练数据（hg38，GENCODE v32，Borzoi 数据划分），无新数据",
+        "en": "Reuses the Borzoi training data (hg38, GENCODE v32, Borzoi folds); no new data"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文未描述私有数据",
+        "en": "The paper describes no private data"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "论文称未产生新数据",
+        "en": "The paper says no new data were generated"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "全为计算评估",
+        "en": "Computational evaluation only"
+      },
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "测试折 3 的轨迹预测",
+        "en": "Test-fold 3 track prediction"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "四模型集成略优于 Borzoi 集成；Pearson 数值只在图 1b",
+        "en": "A four-model ensemble is slightly better than the Borzoi ensemble; Pearson values only in Fig. 1b"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "GTEx eQTL 变异效应",
+        "en": "GTEx eQTL variant effects"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "48 个组织的 Spearman 显著高于 Borzoi（P=0.01）；优先级 AUROC 与 Borzoi 相当（数值只在图）",
+        "en": "Spearman across 48 tissues significantly above Borzoi (P=0.01); prioritisation AUROC on par (values only in figures)"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "ENCODE-E2G CRISPRi 增强子-基因连接",
+        "en": "ENCODE-E2G CRISPRi enhancer-gene linking"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "各距离段 AUPRC 与 Borzoi 相当（数值只在图 2d）",
+        "en": "AUPRC on par with Borzoi across distances (values only in Fig. 2d)"
+      },
+      "source_type": "self"
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "DE"
- ],
- "model_class": {
-  "zh": "Borzoi 的 FlashAttention 增强版",
-  "en": "FlashAttention-based Borzoi variant"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "MIT (licence tag on the Hugging Face model cards; the paper also says MIT)",
-  "code_license": "Apache-2.0 (LICENSE file of borzoi-pytorch, which governs the code; the Bioinformatics paper calls the package MIT-licensed)",
-  "license_changed": null,
-  "note": {
-   "zh": "代码以仓库 LICENSE 为准，为 Apache-2.0（论文称 MIT）；权重 MIT（模型卡与论文一致），Hugging Face 免登录",
-   "en": "Code follows the repository LICENSE, Apache-2.0 (the paper says MIT); weights are MIT (cards and paper agree) and need no login"
-  }
- },
- "first_release": {
-  "date": "2024-12-16",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "borzoi-pytorch 首个标签与 PyPI 版本 v0.4.0（代码含 FlashAttention 模块）",
-   "en": "First borzoi-pytorch tag and PyPI release v0.4.0 (code includes the FlashAttention module)"
+  "claimed_advantage": {
+    "zh": "开发方称：训练与推理最多快 3.2 倍，前向加反向显存最多降 2.4 倍；轨迹预测略优于 Borzoi，变异效应相当或更好。",
+    "en": "Developers report: up to 3.2 times faster training and inference and up to 2.4 times less forward-plus-backward memory, with slightly better track prediction and on-par or better variant effects than Borzoi."
   },
-  "event_kind": "code-release",
-  "timestamp_utc": "2024-12-16T21:51:14Z",
-  "source_url": "https://github.com/johahi/borzoi-pytorch/releases",
-  "verification": "verified",
-  "note": {
-   "zh": "该版本 README 尚未提 Flashzoi 之名",
-   "en": "The README of that release does not yet name Flashzoi"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2024-10-25",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Hugging Face flashzoi 权重仓库创建日（GitHub 提交 “added flashzoi” 为 2024-10-24）",
-    "en": "Hugging Face flashzoi weight repository created (GitHub commit 'added flashzoi' on 2024-10-24)"
-   },
-   "event_kind": "weights-release",
-   "timestamp_utc": "2024-10-25T13:16:06Z",
-   "source_url": "https://huggingface.co/api/models/johahi/flashzoi-replicate-0",
-   "verification": "partial",
-   "note": null
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "检索未发现第三方对 Flashzoi 的独立评测",
+    "en": "No independent third-party evaluation of Flashzoi was found in the searches"
   },
-  "paper_v1": {
-   "date": "2024-12-21",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "bioRxiv 预印本 v1",
-    "en": "bioRxiv preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.12.18.629121",
-   "verification": "verified",
-   "note": null
+  "background": {
+    "org_profile": {
+      "zh": "德国慕尼黑工业大学（计算、信息与技术学院；医学院人类遗传学研究所）、慕尼黑机器学习中心与亥姆霍兹慕尼黑中心计算健康中心的学术团队。",
+      "en": "An academic team at the Technical University of Munich (School of Computation, Information and Technology; Institute of Human Genetics), the Munich Center for Machine Learning and Helmholtz Munich's Computational Health Center."
+    },
+    "funding": {
+      "zh": "论文致谢：欧洲研究理事会 EPIC 项目（101118521）、德国研究基金会 TRIUMPH 项目（535971044）及两个德国研究基金会基础设施项目。",
+      "en": "Acknowledgements: the European Research Council project EPIC (101118521), the German Research Foundation project TRIUMPH (535971044) and two German Research Foundation infrastructure grants."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "并入 borzoi-pytorch 软件包（PyPI），同包提供 Borzoi 与 Borzoi Prime 的 PyTorch 移植；代码存档于 Zenodo。",
+      "en": "Part of the borzoi-pytorch package on PyPI, which also ports Borzoi and Borzoi Prime to PyTorch; code is archived on Zenodo."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-borzoi"
+    ]
   },
-  "journal_online": {
-   "date": "2025-09-04",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Bioinformatics 在线发表",
-    "en": "Bioinformatics online"
-   },
-   "event_kind": "journal-publication",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1093/bioinformatics/btaf467",
-   "verification": "verified",
-   "note": {
-    "zh": "Crossref 在线日；Europe PMC 首发日为 2025-09-01",
-    "en": "Crossref online date; Europe PMC first publication date is 2025-09-01"
-   }
+  "reading_notes": [
+    {
+      "zh": "Flashzoi 以 Borzoi 副本权重初始化后继续训练，与 Calico 的 Borzoi 权重不同、团队不同。",
+      "en": "Flashzoi starts from Borzoi replicate weights and is trained further; its weights and team differ from Calico's Borzoi."
+    },
+    {
+      "zh": "正文多以“略优”“相当”表述，轨迹与变异效应的具体数值多在图中。",
+      "en": "The text mostly says 'slightly better' or 'on par'; most numeric values for tracks and variant effects sit in figures."
+    },
+    {
+      "zh": "站内 TraitGym 与 NTv3 基准榜上只有 Borzoi 条目，没有 Flashzoi。",
+      "en": "The site's TraitGym and NTv3 boards list Borzoi only, not Flashzoi."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "代码许可：LICENSE 为 Apache-2.0，论文称 MIT；以 LICENSE 为准。Flashzoi 权重卡标 MIT；同一账号下移植的 Borzoi 权重卡标 CC BY 4.0（论文称 MIT），并非 Calico 原版权重。",
+      "en": "Code licence: LICENSE is Apache-2.0 while the paper says MIT; the LICENSE governs. Flashzoi cards say MIT; the ported Borzoi cards on the same account say CC BY 4.0 (the paper says MIT) and are not Calico's originals."
+    },
+    {
+      "zh": "Flashzoi 由 Borzoi 权重初始化，并非独立训练；论文称从零训练效果更差。",
+      "en": "Flashzoi is initialised from Borzoi weights, not trained independently; the paper says training from scratch did worse."
+    },
+    {
+      "zh": "运行需 FlashAttention-2 与较新的 NVIDIA GPU，并须在 autocast 下运行（README）。",
+      "en": "Running needs FlashAttention-2, a recent NVIDIA GPU and autocast (README)."
+    },
+    {
+      "zh": "站内 Borzoi 页把 Flashzoi 列为易混别名，本条另立；它与 Borzoi Prime 也不同。",
+      "en": "The site's Borzoi page lists Flashzoi as an ambiguous alias; it is a separate entry here and also differs from Borzoi Prime."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1093/bioinformatics/btaf467",
+      "title": {
+        "zh": "Flashzoi 论文（Bioinformatics）",
+        "en": "Flashzoi paper (Bioinformatics)"
+      },
+      "kind": "journal",
+      "date": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/",
+      "title": {
+        "zh": "Flashzoi 论文全文（公共存档）",
+        "en": "Flashzoi paper full text (public archive)"
+      },
+      "kind": "paper",
+      "date": null
+    },
+    {
+      "url": "https://doi.org/10.1101/2024.12.18.629121",
+      "title": {
+        "zh": "Flashzoi 预印本（bioRxiv）",
+        "en": "Flashzoi preprint (bioRxiv)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/johahi/borzoi-pytorch",
+      "title": {
+        "zh": "官方仓库 borzoi-pytorch（Apache-2.0 LICENSE）",
+        "en": "Official repository borzoi-pytorch (Apache-2.0 LICENSE)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/johahi/borzoi-pytorch/releases",
+      "title": {
+        "zh": "仓库发布页（v0.4.0 起）",
+        "en": "Repository releases (from v0.4.0)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://pypi.org/project/borzoi-pytorch/",
+      "title": {
+        "zh": "PyPI 软件包页",
+        "en": "PyPI package page"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/johahi/flashzoi-replicate-0",
+      "title": {
+        "zh": "Hugging Face 模型页 flashzoi-replicate-0",
+        "en": "Hugging Face model page flashzoi-replicate-0"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://zenodo.org/records/15669913",
+      "title": {
+        "zh": "Zenodo 代码存档",
+        "en": "Zenodo code archive"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
+      "title": {
+        "zh": "TraitGym 榜单（核对无 Flashzoi 条目）",
+        "en": "TraitGym board (checked for a Flashzoi entry)"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "other_evaluations[0..2] (numeric values appear only in figures)",
+    "release_milestones.first_public_evidence (repository creation date, visibility unknown)"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/flashzoi/"
   },
-  "code_release": {
-   "date": "2024-12-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "borzoi-pytorch 首个标签与 PyPI 版本 v0.4.0（代码含 FlashAttention 模块）",
-    "en": "First borzoi-pytorch tag and PyPI release v0.4.0 (code includes the FlashAttention module)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": "2024-12-16T21:51:14Z",
-   "source_url": "https://github.com/johahi/borzoi-pytorch/releases",
-   "verification": "verified",
-   "note": {
-    "zh": "该版本 README 尚未提 Flashzoi 之名",
-    "en": "The README of that release does not yet name Flashzoi"
-   }
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {}
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-06-10",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "borzoi-pytorch v0.5.1（同日 v0.5.0）",
-   "en": "borzoi-pytorch v0.5.1 (v0.5.0 the same day)"
-  },
-  "event_kind": "new-version",
-  "timestamp_utc": "2026-06-10T13:02:19Z",
-  "source_url": "https://github.com/johahi/borzoi-pytorch/releases",
-  "verification": "verified",
-  "description": {
-   "zh": "软件包加入 Borzoi Prime 并更新 transformers 兼容；Flashzoi 权重卡最后改动为 2025-01-03",
-   "en": "The package added Borzoi Prime and updated transformers compatibility; the Flashzoi weight card was last modified on 2025-01-03"
-  },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "软件包 2026-06 仍发版；Flashzoi 本身无新权重",
-  "en": "The package still released in 2026-06; Flashzoi itself has no new weights"
- },
- "what_it_does": {
-  "zh": "Borzoi 的增强版：把原相对位置编码的 Transformer 块换成旋转位置编码与 FlashAttention-2，以 Borzoi 对应副本的权重初始化后继续训练。输入超过半兆碱基的 DNA 序列，预测上万条基因组轨迹（含 RNA-seq 覆盖度），也用于变异效应打分。",
-  "en": "An enhanced Borzoi: the transformer blocks with relative positional encodings are replaced by rotary encodings and FlashAttention-2, and training starts from the matching Borzoi replicate's weights. It reads DNA sequence of over half a megabase, predicts over ten thousand genomic tracks including RNA-seq coverage, and is also used to score variant effects."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "沿用 Borzoi 训练数据（hg38，GENCODE v32，Borzoi 数据划分），无新数据",
-    "en": "Reuses the Borzoi training data (hg38, GENCODE v32, Borzoi folds); no new data"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文未描述私有数据",
-    "en": "The paper describes no private data"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "论文称未产生新数据",
-    "en": "The paper says no new data were generated"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "全为计算评估",
-    "en": "Computational evaluation only"
-   },
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "测试折 3 的轨迹预测",
-    "en": "Test-fold 3 track prediction"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "四模型集成略优于 Borzoi 集成；Pearson 数值只在图 1b",
-    "en": "A four-model ensemble is slightly better than the Borzoi ensemble; Pearson values only in Fig. 1b"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "GTEx eQTL 变异效应",
-    "en": "GTEx eQTL variant effects"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "48 个组织的 Spearman 显著高于 Borzoi（P=0.01）；优先级 AUROC 与 Borzoi 相当（数值只在图）",
-    "en": "Spearman across 48 tissues significantly above Borzoi (P=0.01); prioritisation AUROC on par (values only in figures)"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "ENCODE-E2G CRISPRi 增强子-基因连接",
-    "en": "ENCODE-E2G CRISPRi enhancer-gene linking"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "各距离段 AUPRC 与 Borzoi 相当（数值只在图 2d）",
-    "en": "AUPRC on par with Borzoi across distances (values only in Fig. 2d)"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：训练与推理最多快 3.2 倍，前向加反向显存最多降 2.4 倍；轨迹预测略优于 Borzoi，变异效应相当或更好。",
-  "en": "Developers report: up to 3.2 times faster training and inference and up to 2.4 times less forward-plus-backward memory, with slightly better track prediction and on-par or better variant effects than Borzoi."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "检索未发现第三方对 Flashzoi 的独立评测",
-  "en": "No independent third-party evaluation of Flashzoi was found in the searches"
- },
- "background": {
-  "org_profile": {
-   "zh": "德国慕尼黑工业大学（计算、信息与技术学院；医学院人类遗传学研究所）、慕尼黑机器学习中心与亥姆霍兹慕尼黑中心计算健康中心的学术团队。",
-   "en": "An academic team at the Technical University of Munich (School of Computation, Information and Technology; Institute of Human Genetics), the Munich Center for Machine Learning and Helmholtz Munich's Computational Health Center."
-  },
-  "funding": {
-   "zh": "论文致谢：欧洲研究理事会 EPIC 项目（101118521）、德国研究基金会 TRIUMPH 项目（535971044）及两个德国研究基金会基础设施项目。",
-   "en": "Acknowledgements: the European Research Council project EPIC (101118521), the German Research Foundation project TRIUMPH (535971044) and two German Research Foundation infrastructure grants."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "并入 borzoi-pytorch 软件包（PyPI），同包提供 Borzoi 与 Borzoi Prime 的 PyTorch 移植；代码存档于 Zenodo。",
-   "en": "Part of the borzoi-pytorch package on PyPI, which also ports Borzoi and Borzoi Prime to PyTorch; code is archived on Zenodo."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-borzoi"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "Flashzoi 以 Borzoi 副本权重初始化后继续训练，与 Calico 的 Borzoi 权重不同、团队不同。",
-   "en": "Flashzoi starts from Borzoi replicate weights and is trained further; its weights and team differ from Calico's Borzoi."
-  },
-  {
-   "zh": "正文多以“略优”“相当”表述，轨迹与变异效应的具体数值多在图中。",
-   "en": "The text mostly says 'slightly better' or 'on par'; most numeric values for tracks and variant effects sit in figures."
-  },
-  {
-   "zh": "站内 TraitGym 与 NTv3 基准榜上只有 Borzoi 条目，没有 Flashzoi。",
-   "en": "The site's TraitGym and NTv3 boards list Borzoi only, not Flashzoi."
-  }
- ],
- "caveats": [
-  {
-   "zh": "代码许可：LICENSE 为 Apache-2.0，论文称 MIT；以 LICENSE 为准。Flashzoi 权重卡标 MIT；同一账号下移植的 Borzoi 权重卡标 CC BY 4.0（论文称 MIT），并非 Calico 原版权重。",
-   "en": "Code licence: LICENSE is Apache-2.0 while the paper says MIT; the LICENSE governs. Flashzoi cards say MIT; the ported Borzoi cards on the same account say CC BY 4.0 (the paper says MIT) and are not Calico's originals."
-  },
-  {
-   "zh": "Flashzoi 由 Borzoi 权重初始化，并非独立训练；论文称从零训练效果更差。",
-   "en": "Flashzoi is initialised from Borzoi weights, not trained independently; the paper says training from scratch did worse."
-  },
-  {
-   "zh": "运行需 FlashAttention-2 与较新的 NVIDIA GPU，并须在 autocast 下运行（README）。",
-   "en": "Running needs FlashAttention-2, a recent NVIDIA GPU and autocast (README)."
-  },
-  {
-   "zh": "站内 Borzoi 页把 Flashzoi 列为易混别名，本条另立；它与 Borzoi Prime 也不同。",
-   "en": "The site's Borzoi page lists Flashzoi as an ambiguous alias; it is a separate entry here and also differs from Borzoi Prime."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1093/bioinformatics/btaf467",
-   "title": {
-    "zh": "Flashzoi 论文（Bioinformatics）",
-    "en": "Flashzoi paper (Bioinformatics)"
-   },
-   "kind": "journal",
-   "date": null
-  },
-  {
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457734/",
-   "title": {
-    "zh": "Flashzoi 论文全文（公共存档）",
-    "en": "Flashzoi paper full text (public archive)"
-   },
-   "kind": "paper",
-   "date": null
-  },
-  {
-   "url": "https://doi.org/10.1101/2024.12.18.629121",
-   "title": {
-    "zh": "Flashzoi 预印本（bioRxiv）",
-    "en": "Flashzoi preprint (bioRxiv)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/johahi/borzoi-pytorch",
-   "title": {
-    "zh": "官方仓库 borzoi-pytorch（Apache-2.0 LICENSE）",
-    "en": "Official repository borzoi-pytorch (Apache-2.0 LICENSE)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/johahi/borzoi-pytorch/releases",
-   "title": {
-    "zh": "仓库发布页（v0.4.0 起）",
-    "en": "Repository releases (from v0.4.0)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://pypi.org/project/borzoi-pytorch/",
-   "title": {
-    "zh": "PyPI 软件包页",
-    "en": "PyPI package page"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/johahi/flashzoi-replicate-0",
-   "title": {
-    "zh": "Hugging Face 模型页 flashzoi-replicate-0",
-    "en": "Hugging Face model page flashzoi-replicate-0"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://zenodo.org/records/15669913",
-   "title": {
-    "zh": "Zenodo 代码存档",
-    "en": "Zenodo code archive"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/spaces/songlab/TraitGym-leaderboard",
-   "title": {
-    "zh": "TraitGym 榜单（核对无 Flashzoi 条目）",
-    "en": "TraitGym board (checked for a Flashzoi entry)"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "other_evaluations[0..2] (numeric values appear only in figures)",
-  "release_milestones.first_public_evidence (repository creation date, visibility unknown)"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-flashzoi/",
-  "en": "/bio/benchmark/models/flashzoi/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {}
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

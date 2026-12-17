@@ -1,384 +1,377 @@
 {
- "id": "model-openscience",
- "kind": "model",
- "short_slug": "openscience",
- "names": {
-  "display": {
-   "zh": "OpenScience",
-   "en": "OpenScience"
+  "id": "model-openscience",
+  "kind": "model",
+  "short_slug": "openscience",
+  "names": {
+    "display": {
+      "zh": "OpenScience",
+      "en": "OpenScience"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "产品名 OpenScience，无展开全名",
+      "en": "Product name OpenScience with no expanded form"
+    },
+    "aliases": [
+      "OpenScience",
+      "openscience.sh",
+      "@synsci/openscience"
+    ],
+    "ambiguous_aliases": [
+      "Open Science",
+      "OpenScientist"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "产品名 OpenScience，无展开全名",
-   "en": "Product name OpenScience with no expanded form"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一产品；它是智能体工作台，底层模型来自第三方，没有自训练的模型系列",
+    "en": "A single product; it is an agent workbench built on third-party models, with no model family of its own"
   },
-  "aliases": [
-   "OpenScience",
-   "openscience.sh",
-   "@synsci/openscience"
+  "domain": "text-agents",
+  "domains_secondary": [],
+  "one_liner": {
+    "zh": "开源的科研智能体工作台：主智能体分派任务给工作单元，接入技能库与科学数据库",
+    "en": "Open-source scientific-research agent workbench: a lead agent delegates to workers, with skill libraries and science-database connectors"
+  },
+  "org": {
+    "names": [
+      "Synthetic Sciences (InkVell Inc.)"
+    ]
+  },
+  "org_type": "platform-company",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "ambiguous_aliases": [
-   "Open Science",
-   "OpenScientist"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一产品；它是智能体工作台，底层模型来自第三方，没有自训练的模型系列",
-  "en": "A single product; it is an agent workbench built on third-party models, with no model family of its own"
- },
- "domain": "text-agents",
- "domains_secondary": [],
- "one_liner": {
-  "zh": "开源的科研智能体工作台：主智能体分派任务给工作单元，接入技能库与科学数据库",
-  "en": "Open-source scientific-research agent workbench: a lead agent delegates to workers, with skill libraries and science-database connectors"
- },
- "org": {
-  "names": [
-   "Synthetic Sciences (InkVell Inc.)"
+  "model_class": {
+    "zh": "科研智能体工作台（非自训练模型）",
+    "en": "Scientific agent workbench (no own model)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "unclear",
+    "weights_license": null,
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0；无自有权重，可用自带密钥、本地模型或其托管服务 Ace 调用第三方模型",
+      "en": "Code is Apache-2.0; it ships no weights of its own and calls third-party models via the user's keys, local models or the company's hosted service Ace"
+    }
+  },
+  "first_release": {
+    "date": "2026-07-04",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 最早的发布 v1.2.3",
+      "en": "Earliest GitHub release, v1.2.3"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/synthetic-sciences/OpenScience/blob/main/CHANGELOG.md",
+    "verification": "verified",
+    "note": {
+      "zh": "仓库创建于 2026-07-03，不作首发依据；公开发布活动在 2026-09",
+      "en": "The repository was created 2026-07-03, which is not used; the public launch push was in 2026-09"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-07-04",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 最早的发布 v1.2.3",
+        "en": "Earliest GitHub release, v1.2.3"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/synthetic-sciences/OpenScience/blob/main/CHANGELOG.md",
+      "verification": "verified",
+      "note": {
+        "zh": "共 151 个发布，最早为 v1.2.3",
+        "en": "151 releases in total; the earliest is v1.2.3"
+      }
+    },
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2026-09",
+      "precision": "month",
+      "year_hint": null,
+      "basis": {
+        "zh": "评测页称发布稿于 2026 年 9 月",
+        "en": "The benchmark page places its launch post in 2026-09"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://www.openscience.sh/benchmark",
+      "verification": "partial",
+      "note": {
+        "zh": "只给月份；Product Hunt 日期来自二手资料",
+        "en": "Month only; the Product Hunt date comes from second-hand sources"
+      }
+    }
+  },
+  "latest_update": {
+    "date": "2026-11-28",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 发布 v2.0.154",
+      "en": "GitHub release v2.0.154"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/synthetic-sciences/OpenScience/releases",
+    "verification": "verified",
+    "description": {
+      "zh": "此前每月多次发布；2026-12-01 至 12-03 仍有功能提交（技能度量、GitHub 应用审阅、Slack 触发等）",
+      "en": "Releases came several times a month before; feature commits continued from 2026-12-01 to 12-03 (skill metrics, GitHub App review, Slack triggers and more)"
+    },
+    "note": null
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内持续发布，最近一次为 2026-11-28",
+    "en": "Frequent releases within 12 months, the latest on 2026-11-28"
+  },
+  "what_it_does": {
+    "zh": "主智能体把有边界的任务分派给七个工作单元，带 371 个技能与 42 个科学数据库连接器；可读文献、写并运行代码、在 notebook 与终端中做实验，并支持 NVIDIA BioNeMo 适配器。能力取决于所接入的第三方基础模型。",
+    "en": "A lead agent delegates bounded tasks to seven workers, with 371 skills and 42 science-database connectors; it reads papers, writes and runs code, experiments in notebooks and a terminal, and supports NVIDIA BioNeMo adapters. Capability depends on the third-party base model plugged in."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "no",
+      "detail": {
+        "zh": "没有自训练的模型；能力来自第三方基础模型与技能库",
+        "en": "No model of its own is trained; capability comes from third-party base models and skill libraries"
+      },
+      "source_url": "https://github.com/synthetic-sciences/OpenScience"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://github.com/synthetic-sciences/OpenScience"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://github.com/synthetic-sciences/OpenScience"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://www.openscience.sh/benchmark"
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-60-terminal-bench-science",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "Terminal-Bench-Science 0.1, 70 tasks, one counted trial per task (60a)",
+      "source_url": "https://www.openscience.sh/benchmark",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "页面写明榜单条目每题平均 3 次试验，而本条目每题只计 1 次；不是官方榜单条目",
+        "en": "The page says leaderboard entries average 3 trials per task while this entry counts one per task; it is not an official leaderboard entry"
+      }
+    },
+    {
+      "benchmark_id": "bench-61-biomnibench",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "BiomniBench-DA public 50 tasks of the full set; Gemini 3.1 Pro judge (61a)",
+      "source_url": "https://www.openscience.sh/benchmark",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "只用公开 50 题；另有一行由 BiomniBench-AI4S 作者用另一底座运行，页面标明为他方所跑",
+        "en": "Uses the public 50 tasks only; another row was run by the BiomniBench-AI4S authors on a different base model and is labelled as such on the page"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "platform-company",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "科研智能体工作台（非自训练模型）",
-  "en": "Scientific agent workbench (no own model)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "unclear",
-  "weights_license": null,
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0；无自有权重，可用自带密钥、本地模型或其托管服务 Ace 调用第三方模型",
-   "en": "Code is Apache-2.0; it ships no weights of its own and calls third-party models via the user's keys, local models or the company's hosted service Ace"
-  }
- },
- "first_release": {
-  "date": "2026-07-04",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 最早的发布 v1.2.3",
-   "en": "Earliest GitHub release, v1.2.3"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "Terminal-Bench 4.0 科学子集",
+        "en": "Terminal-Bench 4.0 science subset"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "评测页称在 14 个科学任务上以 GPT-6 Astra 为首领，每题计 1 次试验",
+        "en": "The page reports 14 science tasks with GPT-6 Astra as lead and one counted trial per task"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "开发方内部评测 OpenScience Bench",
+        "en": "The developers' internal OpenScience Bench"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "开发方自建的端到端评测，按 pass@3 计，无外部复现",
+        "en": "The developers' own end-to-end benchmark scored by pass@3, with no external reproduction"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在 Terminal-Bench-Science、BiomniBench-DA 等科研智能体评测上位居第一。",
+    "en": "Developers report: first place on scientific-agent benchmarks such as Terminal-Bench-Science and BiomniBench-DA."
   },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/synthetic-sciences/OpenScience/blob/main/CHANGELOG.md",
-  "verification": "verified",
-  "note": {
-   "zh": "仓库创建于 2026-07-03，不作首发依据；公开发布活动在 2026-09",
-   "en": "The repository was created 2026-07-03, which is not used; the public launch push was in 2026-09"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-07-04",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 最早的发布 v1.2.3",
-    "en": "Earliest GitHub release, v1.2.3"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/synthetic-sciences/OpenScience/blob/main/CHANGELOG.md",
-   "verification": "verified",
-   "note": {
-    "zh": "共 151 个发布，最早为 v1.2.3",
-    "en": "151 releases in total; the earliest is v1.2.3"
-   }
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "BiomniBench-AI4S 的作者另行运行过一行（DeepSeek V4 Pro 底座），页面标注为他方所跑；未检出独立复现 Terminal-Bench-Science 成绩。",
+    "en": "The BiomniBench-AI4S authors ran one row on a DeepSeek V4 Pro base, labelled as run by others on the page; no independent reproduction of the Terminal-Bench-Science result was found."
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2026-09",
-   "precision": "month",
-   "year_hint": null,
-   "basis": {
-    "zh": "评测页称发布稿于 2026 年 9 月",
-    "en": "The benchmark page places its launch post in 2026-09"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://www.openscience.sh/benchmark",
-   "verification": "partial",
-   "note": {
-    "zh": "只给月份；Product Hunt 日期来自二手资料",
-    "en": "Month only; the Product Hunt date comes from second-hand sources"
-   }
-  }
- },
- "latest_update": {
-  "date": "2026-11-28",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 v2.0.154",
-   "en": "GitHub release v2.0.154"
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "官网页脚署名 InkVell Inc.（商号 Synthetic Sciences），自述获 Y Combinator 支持；产品含开源工作台与自营托管服务 Ace。",
+      "en": "The site footer credits InkVell Inc. (trading as Synthetic Sciences), which says it is backed by Y Combinator; products are the open-source workbench and its own hosted service Ace."
+    },
+    "funding": {
+      "zh": "官网自述获 Y Combinator 支持，金额未披露；一份二手资料另称更早有约 140 万美元预种子融资（未核实）。",
+      "en": "The site says it is backed by Y Combinator with no amount given; one second-hand source adds an earlier pre-seed round of about $1.4M (unverified)."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "提供桌面应用、命令行与托管服务；十个英伟达 BioNeMo NIM 适配器为实验性，需用户自带英伟达密钥。",
+      "en": "Offers a desktop app, command line and a hosted service; ten NVIDIA BioNeMo NIM adapters are experimental and need the user's own NVIDIA key."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-biomni"
+    ]
   },
-  "event_kind": "new-version",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/synthetic-sciences/OpenScience/releases",
-  "verification": "verified",
-  "description": {
-   "zh": "此前每月多次发布；2026-12-01 至 12-03 仍有功能提交（技能度量、GitHub 应用审阅、Slack 触发等）",
-   "en": "Releases came several times a month before; feature commits continued from 2026-12-01 to 12-03 (skill metrics, GitHub App review, Slack triggers and more)"
+  "reading_notes": [
+    {
+      "zh": "它是智能体外壳，榜上成绩取决于所接入的第三方底座模型与评测设置，不是自训练模型的成绩。",
+      "en": "It is an agent shell, so board results depend on the third-party base model and evaluation setup, not on a model it trained."
+    },
+    {
+      "zh": "评测页写明榜单条目每题平均 3 次试验而本条目只计 1 次，二者口径不同。",
+      "en": "The page states leaderboard entries average 3 trials per task while this entry counts one, so the settings differ."
+    },
+    {
+      "zh": "BiomniBench-DA 只用公开 50 题，不是 100 题全集。",
+      "en": "BiomniBench-DA uses the public 50 tasks, not the full set of 100."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "评测数字全部来自开发方评测页，页面标注的榜单快照日为 2026-09-26，之后榜单可能已变。",
+      "en": "All benchmark figures come from the developers' benchmark page, whose leaderboard snapshots are dated 2026-09-26, and the boards may have changed since."
+    },
+    {
+      "zh": "发布日期以 GitHub 发布记录为准；公开发布活动的日期来自二手资料，各来源不一。",
+      "en": "Dates follow the GitHub release record; the public launch date comes from second-hand sources that disagree."
+    },
+    {
+      "zh": "融资信息只见二手资料，未核实。",
+      "en": "Funding information appears only in second-hand sources and is unverified."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.openscience.sh/benchmark",
+      "title": {
+        "zh": "开发方评测页",
+        "en": "Developers' benchmark page"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://www.openscience.sh/",
+      "title": {
+        "zh": "官网",
+        "en": "Official website"
+      },
+      "kind": "official-site",
+      "date": null
+    },
+    {
+      "url": "https://github.com/synthetic-sciences/OpenScience",
+      "title": {
+        "zh": "官方仓库（Apache-2.0）",
+        "en": "Official repository (Apache-2.0)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/synthetic-sciences/OpenScience/releases",
+      "title": {
+        "zh": "官方仓库发布页",
+        "en": "Official repository releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/synthetic-sciences/OpenScience/blob/main/CHANGELOG.md",
+      "title": {
+        "zh": "更新日志",
+        "en": "Changelog"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://www.producthunt.com/products/openscience",
+      "title": {
+        "zh": "Product Hunt 页面",
+        "en": "Product Hunt page"
+      },
+      "kind": "second-hand",
+      "date": null
+    },
+    {
+      "url": "https://digg.com/ai/f7froz2f",
+      "title": {
+        "zh": "社交媒体汇总（含评测转述）",
+        "en": "Social-media roundup (with benchmark retellings)"
+      },
+      "kind": "second-hand",
+      "date": null
+    },
+    {
+      "url": "https://yespress.io/synthetic-sciences-yc-w26",
+      "title": {
+        "zh": "公司概况（二手）",
+        "en": "Company profile (second-hand)"
+      },
+      "kind": "second-hand",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "country",
+    "background.funding",
+    "release_milestones.official_announcement"
+  ],
+  "as_of": "2026-12-08",
+  "site_urls": {
+    "en": "/bio/benchmark/models/openscience/"
   },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内持续发布，最近一次为 2026-11-28",
-  "en": "Frequent releases within 12 months, the latest on 2026-11-28"
- },
- "what_it_does": {
-  "zh": "主智能体把有边界的任务分派给七个工作单元，带 371 个技能与 42 个科学数据库连接器；可读文献、写并运行代码、在 notebook 与终端中做实验，并支持 NVIDIA BioNeMo 适配器。能力取决于所接入的第三方基础模型。",
-  "en": "A lead agent delegates bounded tasks to seven workers, with 371 skills and 42 science-database connectors; it reads papers, writes and runs code, experiments in notebooks and a terminal, and supports NVIDIA BioNeMo adapters. Capability depends on the third-party base model plugged in."
- },
- "training_data": {
-  "a_public": {
-   "value": "no",
-   "detail": {
-    "zh": "没有自训练的模型；能力来自第三方基础模型与技能库",
-    "en": "No model of its own is trained; capability comes from third-party base models and skill libraries"
-   },
-   "source_url": "https://github.com/synthetic-sciences/OpenScience"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 2,
+    "by_relation": {
+      "self-reported-modified-protocol": 2
+    }
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://github.com/synthetic-sciences/OpenScience"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://github.com/synthetic-sciences/OpenScience"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://www.openscience.sh/benchmark"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-60-terminal-bench-science",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "Terminal-Bench-Science 0.1, 70 tasks, one counted trial per task (60a)",
-   "source_url": "https://www.openscience.sh/benchmark",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "页面写明榜单条目每题平均 3 次试验，而本条目每题只计 1 次；不是官方榜单条目",
-    "en": "The page says leaderboard entries average 3 trials per task while this entry counts one per task; it is not an official leaderboard entry"
-   }
-  },
-  {
-   "benchmark_id": "bench-61-biomnibench",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "BiomniBench-DA public 50 tasks of the full set; Gemini 3.1 Pro judge (61a)",
-   "source_url": "https://www.openscience.sh/benchmark",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "只用公开 50 题；另有一行由 BiomniBench-AI4S 作者用另一底座运行，页面标明为他方所跑",
-    "en": "Uses the public 50 tasks only; another row was run by the BiomniBench-AI4S authors on a different base model and is labelled as such on the page"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "Terminal-Bench 4.0 科学子集",
-    "en": "Terminal-Bench 4.0 science subset"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "评测页称在 14 个科学任务上以 GPT-6 Astra 为首领，每题计 1 次试验",
-    "en": "The page reports 14 science tasks with GPT-6 Astra as lead and one counted trial per task"
-   },
-   "source_type": "self"
-  },
-  {
-   "label": {
-    "zh": "开发方内部评测 OpenScience Bench",
-    "en": "The developers' internal OpenScience Bench"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "开发方自建的端到端评测，按 pass@3 计，无外部复现",
-    "en": "The developers' own end-to-end benchmark scored by pass@3, with no external reproduction"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在 Terminal-Bench-Science、BiomniBench-DA 等科研智能体评测上位居第一。",
-  "en": "Developers report: first place on scientific-agent benchmarks such as Terminal-Bench-Science and BiomniBench-DA."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "BiomniBench-AI4S 的作者另行运行过一行（DeepSeek V4 Pro 底座），页面标注为他方所跑；未检出独立复现 Terminal-Bench-Science 成绩。",
-  "en": "The BiomniBench-AI4S authors ran one row on a DeepSeek V4 Pro base, labelled as run by others on the page; no independent reproduction of the Terminal-Bench-Science result was found."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "官网页脚署名 InkVell Inc.（商号 Synthetic Sciences），自述获 Y Combinator 支持；产品含开源工作台与自营托管服务 Ace。",
-   "en": "The site footer credits InkVell Inc. (trading as Synthetic Sciences), which says it is backed by Y Combinator; products are the open-source workbench and its own hosted service Ace."
-  },
-  "funding": {
-   "zh": "官网自述获 Y Combinator 支持，金额未披露；一份二手资料另称更早有约 140 万美元预种子融资（未核实）。",
-   "en": "The site says it is backed by Y Combinator with no amount given; one second-hand source adds an earlier pre-seed round of about $1.4M (unverified)."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "提供桌面应用、命令行与托管服务；十个英伟达 BioNeMo NIM 适配器为实验性，需用户自带英伟达密钥。",
-   "en": "Offers a desktop app, command line and a hosted service; ten NVIDIA BioNeMo NIM adapters are experimental and need the user's own NVIDIA key."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-biomni"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "它是智能体外壳，榜上成绩取决于所接入的第三方底座模型与评测设置，不是自训练模型的成绩。",
-   "en": "It is an agent shell, so board results depend on the third-party base model and evaluation setup, not on a model it trained."
-  },
-  {
-   "zh": "评测页写明榜单条目每题平均 3 次试验而本条目只计 1 次，二者口径不同。",
-   "en": "The page states leaderboard entries average 3 trials per task while this entry counts one, so the settings differ."
-  },
-  {
-   "zh": "BiomniBench-DA 只用公开 50 题，不是 100 题全集。",
-   "en": "BiomniBench-DA uses the public 50 tasks, not the full set of 100."
-  }
- ],
- "caveats": [
-  {
-   "zh": "评测数字全部来自开发方评测页，页面标注的榜单快照日为 2026-09-26，之后榜单可能已变。",
-   "en": "All benchmark figures come from the developers' benchmark page, whose leaderboard snapshots are dated 2026-09-26, and the boards may have changed since."
-  },
-  {
-   "zh": "发布日期以 GitHub 发布记录为准；公开发布活动的日期来自二手资料，各来源不一。",
-   "en": "Dates follow the GitHub release record; the public launch date comes from second-hand sources that disagree."
-  },
-  {
-   "zh": "融资信息只见二手资料，未核实。",
-   "en": "Funding information appears only in second-hand sources and is unverified."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.openscience.sh/benchmark",
-   "title": {
-    "zh": "开发方评测页",
-    "en": "Developers' benchmark page"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://www.openscience.sh/",
-   "title": {
-    "zh": "官网",
-    "en": "Official website"
-   },
-   "kind": "official-site",
-   "date": null
-  },
-  {
-   "url": "https://github.com/synthetic-sciences/OpenScience",
-   "title": {
-    "zh": "官方仓库（Apache-2.0）",
-    "en": "Official repository (Apache-2.0)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/synthetic-sciences/OpenScience/releases",
-   "title": {
-    "zh": "官方仓库发布页",
-    "en": "Official repository releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/synthetic-sciences/OpenScience/blob/main/CHANGELOG.md",
-   "title": {
-    "zh": "更新日志",
-    "en": "Changelog"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://www.producthunt.com/products/openscience",
-   "title": {
-    "zh": "Product Hunt 页面",
-    "en": "Product Hunt page"
-   },
-   "kind": "second-hand",
-   "date": null
-  },
-  {
-   "url": "https://digg.com/ai/f7froz2f",
-   "title": {
-    "zh": "社交媒体汇总（含评测转述）",
-    "en": "Social-media roundup (with benchmark retellings)"
-   },
-   "kind": "second-hand",
-   "date": null
-  },
-  {
-   "url": "https://yespress.io/synthetic-sciences-yc-w26",
-   "title": {
-    "zh": "公司概况（二手）",
-    "en": "Company profile (second-hand)"
-   },
-   "kind": "second-hand",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "country",
-  "background.funding",
-  "release_milestones.official_announcement"
- ],
- "as_of": "2026-12-08",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-openscience/",
-  "en": "/bio/benchmark/models/openscience/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 2,
-  "by_relation": {
-   "self-reported-modified-protocol": 2
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

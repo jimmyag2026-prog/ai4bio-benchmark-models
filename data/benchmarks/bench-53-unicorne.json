@@ -1,590 +1,584 @@
 {
- "id": "bench-53-unicorne",
- "kind": "benchmark",
- "nn": "53",
- "short_slug": "unicorne",
- "names": {
-  "display": {
-   "zh": "UNICORNE-BENCH",
-   "en": "UNICORNE-BENCH"
+  "id": "bench-53-unicorne",
+  "kind": "benchmark",
+  "nn": "53",
+  "short_slug": "unicorne",
+  "names": {
+    "display": {
+      "zh": "UNICORNE-BENCH",
+      "en": "UNICORNE-BENCH"
+    },
+    "full": {
+      "zh": "UNICORNE 蛋白构象数据库的系综预测基准",
+      "en": "Ensemble-prediction benchmark of the UNICORNE protein conformation database"
+    },
+    "full_null_reason": null,
+    "aliases": [
+      "UNICORNE-BENCH",
+      "UNICORNE-BENCH-1",
+      "UNICORNE_BENCH"
+    ],
+    "ambiguous_aliases": [
+      "UNICORNE",
+      "UNICORNEdb"
+    ]
   },
-  "full": {
-   "zh": "UNICORNE 蛋白构象数据库的系综预测基准",
-   "en": "Ensemble-prediction benchmark of the UNICORNE protein conformation database"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只有首个发行版，后续版本将随结构数据库增长另行编号。",
+    "en": "Only the first release exists; later releases will be numbered as the structure database grows."
   },
-  "full_null_reason": null,
-  "aliases": [
-   "UNICORNE-BENCH",
-   "UNICORNE-BENCH-1",
-   "UNICORNE_BENCH"
+  "domain": "structure",
+  "domains_secondary": [
+    "protein"
   ],
-  "ambiguous_aliases": [
-   "UNICORNE",
-   "UNICORNEdb"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只有首个发行版，后续版本将随结构数据库增长另行编号。",
-  "en": "Only the first release exists; later releases will be numbered as the structure database grows."
- },
- "domain": "structure",
- "domains_secondary": [
-  "protein"
- ],
- "inclusion": "added-2026-11",
- "type": "B",
- "type_note": {
-  "zh": "冻结的多构象系综题库，由组织方统一跑分",
-  "en": "Frozen set of multi-conformation ensembles, scored centrally by the organizers"
- },
- "type_note_null_reason": null,
- "evidence_level": {
-  "primary": "L3",
-  "range": null,
-  "qualifier": {
-   "zh": "实验解析构象为真值，隔离设计仅部分披露",
-   "en": "Experimentally resolved conformations as truth, with isolation only partly documented"
-  }
- },
- "publisher": {
-  "orgs": [
-   "Vanderbilt University, Center for AI in Protein Dynamics"
-  ],
-  "org_type": "academic-lab"
- },
- "one_liner": {
-  "zh": "一条序列要给出多个构象：八个工具在 829 组实验系综上的恢复率",
-  "en": "One sequence, many conformations: eight tools scored on recovering 829 experimental ensembles"
- },
- "first_release": {
-  "date": "2026-11-03",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "基准数据首个版本在 Zenodo 发布（代码仓库同日建立）",
-   "en": "First version of the benchmark data published on Zenodo, with the code repository created the same day"
+  "inclusion": "added-2026-11",
+  "type": "B",
+  "type_note": {
+    "zh": "冻结的多构象系综题库，由组织方统一跑分",
+    "en": "Frozen set of multi-conformation ensembles, scored centrally by the organizers"
   },
-  "event_kind": "data-release",
-  "timestamp_utc": null,
-  "source_url": "https://zenodo.org/records/23928693",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2026-11-03",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Zenodo 首个版本发布日",
-    "en": "Publication date of the first Zenodo version"
-   },
-   "event_kind": "data-release",
-   "timestamp_utc": null,
-   "source_url": "https://zenodo.org/records/23928693",
-   "verification": "verified",
-   "note": null
+  "type_note_null_reason": null,
+  "evidence_level": {
+    "primary": "L3",
+    "range": null,
+    "qualifier": {
+      "zh": "实验解析构象为真值，隔离设计仅部分披露",
+      "en": "Experimentally resolved conformations as truth, with isolation only partly documented"
+    }
   },
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-11-03",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "复现代码仓库建立",
-    "en": "Creation of the reproduction code repository"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-   "verification": "verified",
-   "note": null
+  "publisher": {
+    "orgs": [
+      "Vanderbilt University, Center for AI in Protein Dynamics"
+    ],
+    "org_type": "academic-lab"
   },
-  "weights_release": null,
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2026-11-06",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "Zenodo 1.1 版（修正位移矩阵并更新论文标题）",
-    "en": "Zenodo version 1.1, fixing the displacement matrices and updating the paper title"
-   },
-   "event_kind": "new-version",
-   "timestamp_utc": null,
-   "source_url": "https://zenodo.org/records/24026394",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-11-17",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "官方代码仓库主分支最新提交",
-   "en": "Latest commit on the official code repository's main branch"
+  "one_liner": {
+    "zh": "一条序列要给出多个构象：八个工具在 829 组实验系综上的恢复率",
+    "en": "One sequence, many conformations: eight tools scored on recovering 829 experimental ensembles"
   },
-  "event_kind": "code-maintenance-only",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/commits",
-  "verification": "verified",
-  "note": null,
-  "description": {
-   "zh": "仓库补入数据集元数据与数据库映射表；基准数据仍是 1.1 版，被评工具与分数未变。",
-   "en": "The repository added dataset metadata and database mapping tables; the benchmark data is still version 1.1 and neither the tools nor the scores changed."
-  }
- },
- "next_expected": null,
- "next_expected_null_reason": {
-  "zh": "官方只说后续版本随结构数据库增长编号，未给日期。",
-  "en": "The organizers only say later releases will be numbered as the structure database grows; no date is given."
- },
- "status": "active",
- "status_note": {
-  "zh": "首个发行版，工具分数与复现脚本齐备，接受外部模型加入",
-  "en": "First release, with per-tool scores and reproduction scripts published and outside models welcome"
- },
- "scale": {
-  "summary": {
-   "zh": "839 组多构象蛋白（质检后 829），2122 个真值结构，八个工具每组各采样 1000 个结构。",
-   "en": "839 multi-conformation proteins, 829 after quality review, with 2,122 ground-truth structures and 1,000 samples per tool per ensemble."
-  },
-  "items": [
-   {
-    "label": {
-     "zh": "过滤后的多构象系综数",
-     "en": "Ensembles kept by the filters"
+  "first_release": {
+    "date": "2026-11-03",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "基准数据首个版本在 Zenodo 发布（代码仓库同日建立）",
+      "en": "First version of the benchmark data published on Zenodo, with the code repository created the same day"
     },
-    "value": "839",
-    "unit": null,
-    "version": "UNICORNE-BENCH-1"
-   },
-   {
-    "label": {
-     "zh": "人工折叠质检后评测的系综数",
-     "en": "Ensembles evaluated after manual fold-quality review"
+    "event_kind": "data-release",
+    "timestamp_utc": null,
+    "source_url": "https://zenodo.org/records/23928693",
+    "verification": "verified",
+    "note": null
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2026-11-03",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Zenodo 首个版本发布日",
+        "en": "Publication date of the first Zenodo version"
+      },
+      "event_kind": "data-release",
+      "timestamp_utc": null,
+      "source_url": "https://zenodo.org/records/23928693",
+      "verification": "verified",
+      "note": null
     },
-    "value": "829",
-    "unit": null,
-    "version": "UNICORNE-BENCH-1"
-   },
-   {
-    "label": {
-     "zh": "叠合后的真值结构数",
-     "en": "Superposed ground-truth structures"
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-11-03",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "复现代码仓库建立",
+        "en": "Creation of the reproduction code repository"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+      "verification": "verified",
+      "note": null
     },
-    "value": "2122",
-    "unit": null,
-    "version": "UNICORNE-BENCH-1"
-   },
-   {
-    "label": {
-     "zh": "被评预测器数（四个生成式、四个 MSA 扰动式）",
-     "en": "Predictors scored: four generative, four MSA-perturbation"
+    "weights_release": null,
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2026-11-06",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "Zenodo 1.1 版（修正位移矩阵并更新论文标题）",
+        "en": "Zenodo version 1.1, fixing the displacement matrices and updating the paper title"
+      },
+      "event_kind": "new-version",
+      "timestamp_utc": null,
+      "source_url": "https://zenodo.org/records/24026394",
+      "verification": "verified",
+      "note": null
+    }
+  },
+  "latest_update": {
+    "date": "2026-11-17",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "官方代码仓库主分支最新提交",
+      "en": "Latest commit on the official code repository's main branch"
     },
-    "value": "8",
-    "unit": null,
-    "version": "UNICORNE-BENCH-1"
-   },
-   {
-    "label": {
-     "zh": "每个系综每个工具的采样结构数",
-     "en": "Samples per tool per ensemble"
+    "event_kind": "code-maintenance-only",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/commits",
+    "verification": "verified",
+    "note": null,
+    "description": {
+      "zh": "仓库补入数据集元数据与数据库映射表；基准数据仍是 1.1 版，被评工具与分数未变。",
+      "en": "The repository added dataset metadata and database mapping tables; the benchmark data is still version 1.1 and neither the tools nor the scores changed."
+    }
+  },
+  "next_expected": null,
+  "next_expected_null_reason": {
+    "zh": "官方只说后续版本随结构数据库增长编号，未给日期。",
+    "en": "The organizers only say later releases will be numbered as the structure database grows; no date is given."
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "首个发行版，工具分数与复现脚本齐备，接受外部模型加入",
+    "en": "First release, with per-tool scores and reproduction scripts published and outside models welcome"
+  },
+  "scale": {
+    "summary": {
+      "zh": "839 组多构象蛋白（质检后 829），2122 个真值结构，八个工具每组各采样 1000 个结构。",
+      "en": "839 multi-conformation proteins, 829 after quality review, with 2,122 ground-truth structures and 1,000 samples per tool per ensemble."
     },
-    "value": "1000",
-    "unit": null,
-    "version": "UNICORNE-BENCH-1"
-   }
-  ]
- },
- "wetlab_refresh": "static",
- "wetlab_note": {
-  "zh": "不做新实验；真值全部取自已公开的实验解析结构。",
-  "en": "No new experiments; all ground truth comes from already public experimental structures."
- },
- "needs_own_wetlab": "no",
- "what_it_measures": {
-  "task": {
-   "zh": "只给序列，要求生成一组结构，覆盖该蛋白全部已实验解析的构象。",
-   "en": "From sequence alone, generate a set of structures covering every experimentally resolved conformation of that protein."
+    "items": [
+      {
+        "label": {
+          "zh": "过滤后的多构象系综数",
+          "en": "Ensembles kept by the filters"
+        },
+        "value": "839",
+        "unit": null,
+        "version": "UNICORNE-BENCH-1"
+      },
+      {
+        "label": {
+          "zh": "人工折叠质检后评测的系综数",
+          "en": "Ensembles evaluated after manual fold-quality review"
+        },
+        "value": "829",
+        "unit": null,
+        "version": "UNICORNE-BENCH-1"
+      },
+      {
+        "label": {
+          "zh": "叠合后的真值结构数",
+          "en": "Superposed ground-truth structures"
+        },
+        "value": "2122",
+        "unit": null,
+        "version": "UNICORNE-BENCH-1"
+      },
+      {
+        "label": {
+          "zh": "被评预测器数（四个生成式、四个 MSA 扰动式）",
+          "en": "Predictors scored: four generative, four MSA-perturbation"
+        },
+        "value": "8",
+        "unit": null,
+        "version": "UNICORNE-BENCH-1"
+      },
+      {
+        "label": {
+          "zh": "每个系综每个工具的采样结构数",
+          "en": "Samples per tool per ensemble"
+        },
+        "value": "1000",
+        "unit": null,
+        "version": "UNICORNE-BENCH-1"
+      }
+    ]
   },
-  "truth": {
-   "zh": "同一条目下至少两个实验解析构象，按统一规则叠合。",
-   "en": "At least two experimentally resolved conformations per entry, superposed under one rule."
+  "wetlab_refresh": "static",
+  "wetlab_note": {
+    "zh": "不做新实验；真值全部取自已公开的实验解析结构。",
+    "en": "No new experiments; all ground truth comes from already public experimental structures."
   },
-  "metric_primary": {
-   "zh": "全部构象都被恢复的系综占比（完全恢复率）",
-   "en": "Share of ensembles whose conformations are all recovered"
+  "needs_own_wetlab": "no",
+  "what_it_measures": {
+    "task": {
+      "zh": "只给序列，要求生成一组结构，覆盖该蛋白全部已实验解析的构象。",
+      "en": "From sequence alone, generate a set of structures covering every experimentally resolved conformation of that protein."
+    },
+    "truth": {
+      "zh": "同一条目下至少两个实验解析构象，按统一规则叠合。",
+      "en": "At least two experimentally resolved conformations per entry, superposed under one rule."
+    },
+    "metric_primary": {
+      "zh": "全部构象都被恢复的系综占比（完全恢复率）",
+      "en": "Share of ensembles whose conformations are all recovered"
+    },
+    "metric_secondary": [
+      {
+        "zh": "单个构象的恢复率 Recall@0.9",
+        "en": "Per-conformation recall at a 0.9 threshold"
+      },
+      {
+        "zh": "最佳匹配结构相似度均值与分布距离",
+        "en": "Mean best-match structural similarity and distribution distance"
+      }
+    ],
+    "version_traps": {
+      "zh": "官网只列七个工具，数据与代码仓库列八个（多一个 AlphaFold3 系）；分数文件的列名与论文的指标名不同；1.0 版位移矩阵有误，须用 1.1 版。",
+      "en": "The website lists seven tools while the data and code list eight (one more AlphaFold3-based); the score files' column names differ from the paper's metric names; version 1.0's displacement matrices are wrong, so use 1.1."
+    },
+    "version_traps_null_reason": null
   },
-  "metric_secondary": [
-   {
-    "zh": "单个构象的恢复率 Recall@0.9",
-    "en": "Per-conformation recall at a 0.9 threshold"
-   },
-   {
-    "zh": "最佳匹配结构相似度均值与分布距离",
-    "en": "Mean best-match structural similarity and distribution distance"
-   }
-  ],
-  "version_traps": {
-   "zh": "官网只列七个工具，数据与代码仓库列八个（多一个 AlphaFold3 系）；分数文件的列名与论文的指标名不同；1.0 版位移矩阵有误，须用 1.1 版。",
-   "en": "The website lists seven tools while the data and code list eight (one more AlphaFold3-based); the score files' column names differ from the paper's metric names; version 1.0's displacement matrices are wrong, so use 1.1."
-  },
-  "version_traps_null_reason": null
- },
- "ranking": {
-  "status": "board",
-  "metric": {
-   "zh": "完全恢复率：系综内全部构象都被恢复的占比",
-   "en": "Full-recovery rate: share of ensembles whose conformations are all recovered"
-  },
-  "eval_set": "UNICORNE-BENCH-1 (829 evaluated ensembles, 1,000 samples per tool)",
-  "snapshot_date": {
-   "date": "2026-11-18",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
-    "en": "board snapshot date, or the newest entry date for self/third-party standings"
-   },
-   "event_kind": "leaderboard-entry",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-   "verification": "verified",
-   "note": null
-  },
-  "board_url": "https://unicornedb.org/leaderboard",
-  "entries": [
-   {
-    "rank": 1,
-    "model_label": "AFsample3",
-    "model_id": null,
-    "site_model": false,
-    "score": "FRR 8.2%; Recall@0.9 34.0 +/- 30.0; TM-bar 0.819 +/- 0.101",
-    "score_unit": null,
+  "ranking": {
+    "status": "board",
     "metric": {
-     "zh": "完全恢复率，附单构象恢复率与最佳匹配相似度",
-     "en": "Full-recovery rate, with per-conformation recall and mean best-match similarity"
+      "zh": "完全恢复率：系综内全部构象都被恢复的占比",
+      "en": "Full-recovery rate: share of ensembles whose conformations are all recovered"
     },
-    "eval_set": "UNICORNE-BENCH-1, 828 ensembles scored for this tool",
-    "source_type": "board",
-    "date": {
-     "date": "2026-11-18",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-     "verification": "verified",
-     "note": null
+    "eval_set": "UNICORNE-BENCH-1 (829 evaluated ensembles, 1,000 samples per tool)",
+    "snapshot_date": {
+      "date": "2026-11-18",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "榜单快照日期，或自报/第三方排名中最新条目的日期",
+        "en": "board snapshot date, or the newest entry date for self/third-party standings"
+      },
+      "event_kind": "leaderboard-entry",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+      "verification": "verified",
+      "note": null
     },
-    "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-    "note": {
-     "zh": "非本站模型；官方汇总表数值，68/828 个系综被完全恢复",
-     "en": "Not a site model; values from the official summary table, 68 of 828 ensembles fully recovered"
+    "board_url": "https://unicornedb.org/leaderboard",
+    "entries": [
+      {
+        "rank": 1,
+        "model_label": "AFsample3",
+        "model_id": null,
+        "site_model": false,
+        "score": "FRR 8.2%; Recall@0.9 34.0 +/- 30.0; TM-bar 0.819 +/- 0.101",
+        "score_unit": null,
+        "metric": {
+          "zh": "完全恢复率，附单构象恢复率与最佳匹配相似度",
+          "en": "Full-recovery rate, with per-conformation recall and mean best-match similarity"
+        },
+        "eval_set": "UNICORNE-BENCH-1, 828 ensembles scored for this tool",
+        "source_type": "board",
+        "date": {
+          "date": "2026-11-18",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+        "note": {
+          "zh": "非本站模型；官方汇总表数值，68/828 个系综被完全恢复",
+          "en": "Not a site model; values from the official summary table, 68 of 828 ensembles fully recovered"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": 1,
+        "model_label": "AFsample2",
+        "model_id": "model-afsample2",
+        "site_model": true,
+        "score": "FRR 8.2%",
+        "score_unit": null,
+        "metric": {
+          "zh": "完全恢复率",
+          "en": "Full-recovery rate"
+        },
+        "eval_set": "UNICORNE-BENCH-1, 828 ensembles",
+        "source_type": "board",
+        "date": {
+          "date": "2026-11-18",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+        "note": {
+          "zh": "与上一条并列，同为 68/828",
+          "en": "Tied with the entry above at 68 of 828"
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      },
+      {
+        "rank": null,
+        "model_label": "BioEmu 1.x",
+        "model_id": null,
+        "site_model": false,
+        "score": "FRR 6.1%; Recall@0.9 30.1 +/- 29.2; TM-bar 0.814 +/- 0.099",
+        "score_unit": null,
+        "metric": {
+          "zh": "完全恢复率，附单构象恢复率与最佳匹配相似度",
+          "en": "Full-recovery rate, with per-conformation recall and mean best-match similarity"
+        },
+        "eval_set": "UNICORNE-BENCH-1, 823 ensembles scored for this tool",
+        "source_type": "board",
+        "date": {
+          "date": "2026-11-18",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "排名来源给出的条目日期",
+            "en": "entry date as given by the ranking source"
+          },
+          "event_kind": "leaderboard-entry",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+          "verification": "verified",
+          "note": null
+        },
+        "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+        "note": {
+          "zh": "基准作者用一代 bioemu 软件包运行，配置注明引用 2025 年一代论文，未指定检查点，按软件包默认检查点运行；官方未写明具体版本。这不是 [[m:model-bioemu-2|BioEmu-2]] 的成绩。",
+          "en": "The benchmark authors ran the first-generation bioemu package; the config cites the 2025 first-generation paper and sets no checkpoint, so the package default was used, and the exact version is not stated. This is not a [[m:model-bioemu-2|BioEmu-2]] result."
+        },
+        "second_hand": false,
+        "withheld": false,
+        "withheld_reason": null
+      }
+    ],
+    "headline": 0,
+    "best_site_model": 1,
+    "headline_null_reason": null,
+    "caveat": {
+      "zh": "最强工具也只完全恢复 8.2% 的系综，两家并列第一。",
+      "en": "Even the strongest tools fully recover only 8.2% of ensembles, and two are tied at the top."
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": 1,
-    "model_label": "AFsample2",
-    "model_id": "model-afsample2",
-    "site_model": true,
-    "score": "FRR 8.2%",
-    "score_unit": null,
-    "metric": {
-     "zh": "完全恢复率",
-     "en": "Full-recovery rate"
+    "retrieved": "2026-11-18"
+  },
+  "models_reported": [
+    {
+      "model_id": "model-alphaflow",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/alphaflow_pdb/results.csv",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。结果文件夹名为 alphaflow_pdb，官方配置用 af_pdb_distilled（PDB 蒸馏权重）。",
+        "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The results folder is alphaflow_pdb and the organizers' config uses af_pdb_distilled (PDB-distilled weights)."
+      },
+      "resolution": {
+        "zh": "榜单上的两个条目 alphaflow_pdb 与 esmflow_pdb 均为 PDB 训练版，由基准作者统一运行；数值取自官方仓库的逐系综结果文件",
+        "en": "The two board entries alphaflow_pdb and esmflow_pdb are the PDB-trained versions, run by the benchmark authors; values come from the per-ensemble results files in the official repository"
+      }
     },
-    "eval_set": "UNICORNE-BENCH-1, 828 ensembles",
-    "source_type": "board",
-    "date": {
-     "date": "2026-11-18",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-     "verification": "verified",
-     "note": null
+    {
+      "model_id": "model-cf-random",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/cfrandom/results.csv",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。该工具在官方结果文件中只有 818 个评测系综，其余 11 个缺失，按官方做法不计入均值，故 N 小于 829。",
+        "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. This tool has 818 of the 829 evaluated ensembles in the official results file; the other 11 are missing and, as in the official method, are left out of the means, so N is below 829."
+      },
+      "resolution": {
+        "zh": "榜单条目 cfrandom 由基准作者统一运行；数值取自官方仓库的逐系综结果文件",
+        "en": "The board entry cfrandom was run by the benchmark authors; values come from the per-ensemble results file in the official repository"
+      }
     },
-    "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-    "note": {
-     "zh": "与上一条并列，同为 68/828",
-     "en": "Tied with the entry above at 68 of 828"
+    {
+      "model_id": "model-esmdiff",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmdiff/results.csv",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。条目名 ESMDiff 对应仓库发布的 release_v0.pt 检查点。",
+        "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The ESMDiff entry uses the repository's released release_v0.pt checkpoint."
+      },
+      "resolution": {
+        "zh": "榜上七个工具由基准作者统一运行，条目名 ESMDiff 对应仓库发布的 release_v0.pt 检查点（据官方运行脚本）",
+        "en": "The seven tools were run by the benchmark authors; the entry named ESMDiff uses the repository's released release_v0.pt checkpoint, according to the organizers' runner"
+      }
     },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   },
-   {
-    "rank": null,
-    "model_label": "BioEmu 1.x",
-    "model_id": null,
-    "site_model": false,
-    "score": "FRR 6.1%; Recall@0.9 30.1 +/- 29.2; TM-bar 0.814 +/- 0.099",
-    "score_unit": null,
-    "metric": {
-     "zh": "完全恢复率，附单构象恢复率与最佳匹配相似度",
-     "en": "Full-recovery rate, with per-conformation recall and mean best-match similarity"
+    {
+      "model_id": "model-speach-af",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/speach_af/results.csv",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。官方说明文件称 2026-07-06 修正过其移植的遮盖逻辑，此结果文件对应修正前还是后未经核实。",
+        "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The organizers' note says the port's masking was fixed on 2026-07-06; whether this results file predates or follows the fix is unverified."
+      },
+      "resolution": {
+        "zh": "榜上七个工具由基准作者统一运行；SPEACH_AF 用的是基准作者按原仓库移植的脚本，不是原作者提交的运行；该基准数据集的创建者之一是本模型的通讯作者，此成绩不是独立第三方评测",
+        "en": "The seven tools were run by the benchmark authors; SPEACH_AF was run with the organizers' own port of the original repository, not a run submitted by its authors; one of the benchmark dataset's creators is this model's corresponding author, so this is not an independent third-party evaluation"
+      }
     },
-    "eval_set": "UNICORNE-BENCH-1, 823 ensembles scored for this tool",
-    "source_type": "board",
-    "date": {
-     "date": "2026-11-18",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "排名来源给出的条目日期",
-      "en": "entry date as given by the ranking source"
-     },
-     "event_kind": "leaderboard-entry",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-     "verification": "verified",
-     "note": null
-    },
-    "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-    "note": {
-     "zh": "基准作者用一代 bioemu 软件包运行，配置注明引用 2025 年一代论文，未指定检查点，按软件包默认检查点运行；官方未写明具体版本。这不是 [[m:model-bioemu-2|BioEmu-2]] 的成绩。",
-     "en": "The benchmark authors ran the first-generation bioemu package; the config cites the 2025 first-generation paper and sets no checkpoint, so the package default was used, and the exact version is not stated. This is not a [[m:model-bioemu-2|BioEmu-2]] result."
-    },
-    "second_hand": false,
-    "withheld": false,
-    "withheld_reason": null
-   }
+    {
+      "model_id": "model-afsample2",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/afsample2/results.csv",
+      "evidence_site_page_only": false,
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。一个评测系综缺失，不计入均值，故 N=828；官方测试说明也写明 AFsample2 与 AFsample3 的完全恢复率同为 8.2%（828 个中 68 个），与此处计数一致。",
+        "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. One evaluated ensemble is missing and left out of the means, so N is 828; the organizers' test notes also state a full-recovery rate of 8.2% (68 of 828) for both AFsample2 and AFsample3, matching the count here."
+      },
+      "resolution": {
+        "zh": "榜单与 Zenodo 记录都把 AFsample2 列为被评预测器，由基准作者统一运行；数值取自官方仓库的逐系综结果文件",
+        "en": "Both the board and the Zenodo record list AFsample2 as a scored predictor, run by the benchmark authors; values come from the per-ensemble results file in the official repository"
+      }
+    }
   ],
-  "headline": 0,
-  "best_site_model": 1,
-  "headline_null_reason": null,
-  "caveat": {
-   "zh": "最强工具也只完全恢复 8.2% 的系综，两家并列第一。",
-   "en": "Even the strongest tools fully recover only 8.2% of ensembles, and two are tied at the top."
+  "non_pairings": [],
+  "n_models_reported": {
+    "counted": 5,
+    "by_relation": {
+      "official-participation": 5,
+      "self-reported-official-protocol": 0,
+      "self-reported-modified-protocol": 0,
+      "third-party-evaluation": 0,
+      "retrospective-dataset-use": 0,
+      "cited-as-comparison-only": 0,
+      "disputed-or-unconfirmed": 0
+    }
   },
-  "retrieved": "2026-11-18"
- },
- "models_reported": [
-  {
-   "model_id": "model-alphaflow",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/alphaflow_pdb/results.csv",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。结果文件夹名为 alphaflow_pdb，官方配置用 af_pdb_distilled（PDB 蒸馏权重）。",
-    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The results folder is alphaflow_pdb and the organizers' config uses af_pdb_distilled (PDB-distilled weights)."
-   },
-   "resolution": {
-    "zh": "榜单上的两个条目 alphaflow_pdb 与 esmflow_pdb 均为 PDB 训练版，由基准作者统一运行；数值取自官方仓库的逐系综结果文件",
-    "en": "The two board entries alphaflow_pdb and esmflow_pdb are the PDB-trained versions, run by the benchmark authors; values come from the per-ensemble results files in the official repository"
-   }
+  "how_to_use": {
+    "zh": "从公开存档取基准定义与真值结构，对 829 条序列各采样一组结构，用官方脚本做结构比对与指标计算，再与已公布的八个工具并表；不需要自做湿实验。报告须写明被计分的系综数（缺失的系综不计入均值）、采样数与工具版本，并说明自家训练集与这些公开结构的重叠。可搭配 [[b:bench-15-cameo|CAMEO]]。",
+    "en": "Take the benchmark definition and ground-truth structures from the public archive, sample a structure set for each of the 829 sequences, run the official alignment and metric scripts, then table your model next to the eight published tools; no wet lab is needed. Report how many ensembles were scored (missing ones are left out of the averages), the sample count and the tool version, and state the overlap between your training set and these public structures. Pair with [[b:bench-15-cameo|CAMEO]]."
   },
-  {
-   "model_id": "model-cf-random",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/cfrandom/results.csv",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。该工具在官方结果文件中只有 818 个评测系综，其余 11 个缺失，按官方做法不计入均值，故 N 小于 829。",
-    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. This tool has 818 of the 829 evaluated ensembles in the official results file; the other 11 are missing and, as in the official method, are left out of the means, so N is below 829."
-   },
-   "resolution": {
-    "zh": "榜单条目 cfrandom 由基准作者统一运行；数值取自官方仓库的逐系综结果文件",
-    "en": "The board entry cfrandom was run by the benchmark authors; values come from the per-ensemble results file in the official repository"
-   }
-  },
-  {
-   "model_id": "model-esmdiff",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/esmdiff/results.csv",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。条目名 ESMDiff 对应仓库发布的 release_v0.pt 检查点。",
-    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The ESMDiff entry uses the repository's released release_v0.pt checkpoint."
-   },
-   "resolution": {
-    "zh": "榜上七个工具由基准作者统一运行，条目名 ESMDiff 对应仓库发布的 release_v0.pt 检查点（据官方运行脚本）",
-    "en": "The seven tools were run by the benchmark authors; the entry named ESMDiff uses the repository's released release_v0.pt checkpoint, according to the organizers' runner"
-   }
-  },
-  {
-   "model_id": "model-speach-af",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/speach_af/results.csv",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。官方说明文件称 2026-07-06 修正过其移植的遮盖逻辑，此结果文件对应修正前还是后未经核实。",
-    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. The organizers' note says the port's masking was fixed on 2026-07-06; whether this results file predates or follows the fix is unverified."
-   },
-   "resolution": {
-    "zh": "榜上七个工具由基准作者统一运行；SPEACH_AF 用的是基准作者按原仓库移植的脚本，不是原作者提交的运行；该基准数据集的创建者之一是本模型的通讯作者，此成绩不是独立第三方评测",
-    "en": "The seven tools were run by the benchmark authors; SPEACH_AF was run with the organizers' own port of the original repository, not a run submitted by its authors; one of the benchmark dataset's creators is this model's corresponding author, so this is not an independent third-party evaluation"
-   }
-  },
-  {
-   "model_id": "model-afsample2",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/results/UNICORNE_BENCH/afsample2/results.csv",
-   "evidence_site_page_only": false,
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "由官方仓库公开的逐系综结果文件，按官方汇总脚本（summarize_tools.py / tab_overall_performance.py，对应论文表 5）的同一口径计算：官方过滤清单 839 个减折叠质检黑名单 10 个，逐系综平均，标准差取 n-1；同一方法可逐位复现 README 印出的 BioEmu 与 AFsample3 两行。README 与榜站页面未直接印出此行，论文全文尚未公开。一个评测系综缺失，不计入均值，故 N=828；官方测试说明也写明 AFsample2 与 AFsample3 的完全恢复率同为 8.2%（828 个中 68 个），与此处计数一致。",
-    "en": "Computed from the per-ensemble results file in the official repository with the same method as the official summary scripts (summarize_tools.py / tab_overall_performance.py, which correspond to the paper's Table 5): the official filter list of 839 minus the 10-entry fold-quality blacklist, per-ensemble means, SD with n-1; the same method reproduces the BioEmu and AFsample3 rows printed in the README exactly. The README and the leaderboard page do not print this row, and the full paper is not yet public. One evaluated ensemble is missing and left out of the means, so N is 828; the organizers' test notes also state a full-recovery rate of 8.2% (68 of 828) for both AFsample2 and AFsample3, matching the count here."
-   },
-   "resolution": {
-    "zh": "榜单与 Zenodo 记录都把 AFsample2 列为被评预测器，由基准作者统一运行；数值取自官方仓库的逐系综结果文件",
-    "en": "Both the board and the Zenodo record list AFsample2 as a scored predictor, run by the benchmark authors; values come from the per-ensemble results file in the official repository"
-   }
+  "pairs_with": [
+    "bench-15-cameo",
+    "bench-01-casp",
+    "bench-31-foldbench"
+  ],
+  "caveats": [
+    {
+      "zh": "最强工具只完全恢复 8.2% 的系综，构象多样性越大越差，各工具失败的靶重叠而非互补。",
+      "en": "The strongest tools fully recover only 8.2% of ensembles, do worse as conformational diversity grows, and fail on overlapping rather than complementary targets."
+    },
+    {
+      "zh": "真值全部来自公开结构库，被评工具的训练集通常也包含同一批结构。",
+      "en": "The ground truth comes entirely from the public structure archive, which the scored tools' training sets usually include as well."
+    },
+    {
+      "zh": "把多个实验构象等权当作真值，不含占据度或能量权重。",
+      "en": "Every experimental conformation counts equally as truth, with no occupancy or energy weighting."
+    },
+    {
+      "zh": "论文全文尚未公开，指标聚合与阈值细节只能从代码与分数文件反推。",
+      "en": "The full paper is not public, so metric aggregation and thresholds can only be inferred from the code and score files."
+    },
+    {
+      "zh": "官网与数据存档对被评工具数量的说法不一致（七个与八个）。",
+      "en": "The website and the data archive disagree on how many tools were scored, seven versus eight."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
+      "title": {
+        "zh": "官方复现代码仓库（指标定义与工具汇总表）",
+        "en": "Official reproduction repository with metric definitions and the tool summary table"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://zenodo.org/records/24026394",
+      "title": {
+        "zh": "基准数据存档 1.1 版",
+        "en": "Benchmark data archive, version 1.1"
+      },
+      "kind": "archive",
+      "date": null
+    },
+    {
+      "url": "https://unicornedb.org/leaderboard",
+      "title": {
+        "zh": "官方榜单页面",
+        "en": "Official leaderboard page"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://neurips.cc/virtual/2026/loc/paris/poster/138904",
+      "title": {
+        "zh": "会议海报页（公开摘要）",
+        "en": "Conference poster page with the public abstract"
+      },
+      "kind": "official-site",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "models_reported.1.note.zh",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "五个用计算值的模型条目统一改为官方汇总口径说明，删去英文说明中的格式占位残留与“未加权自算”旧说法，证据链接改为官方仓库结果文件，置信度统一为 medium；SPEACH_AF 条补充基准作者与模型作者重叠的说明。",
+        "en": "The five entries with computed values now share one description of the official summary method, stray format placeholders and the old unweighted-mean wording are removed, evidence links point to the official results files, confidence is medium, and the SPEACH_AF entry notes the overlap between benchmark and model authors."
+      },
+      "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/pipeline/03_compute_results/summarize_tools.py",
+      "date_found": "2026-12-13"
+    },
+    {
+      "field": "ranking.entries.2.model_label",
+      "was": {
+        "zh": "此前写法与一手来源不符",
+        "en": "The earlier wording did not match the primary source"
+      },
+      "now": {
+        "zh": "BioEmu 一行与 BioEmu-2 页解绑：基准作者运行的是一代 bioemu 软件包的默认检查点，不是 BioEmu-2",
+        "en": "The BioEmu row is unlinked from the BioEmu-2 page: the benchmark authors ran the default checkpoint of the first-generation bioemu package, not BioEmu-2"
+      },
+      "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/pipeline/02_compute_predictions/configs/bioemu.yaml",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "ranking.entries[1].score",
+    "evidence_level.qualifier"
+  ],
+  "as_of": "2026-11-18",
+  "site_urls": {
+    "en": "/bio/benchmark/benchmarks/unicorne/"
   }
- ],
- "non_pairings": [],
- "n_models_reported": {
-  "counted": 5,
-  "by_relation": {
-   "official-participation": 5,
-   "self-reported-official-protocol": 0,
-   "self-reported-modified-protocol": 0,
-   "third-party-evaluation": 0,
-   "retrospective-dataset-use": 0,
-   "cited-as-comparison-only": 0,
-   "disputed-or-unconfirmed": 0
-  }
- },
- "how_to_use": {
-  "zh": "从公开存档取基准定义与真值结构，对 829 条序列各采样一组结构，用官方脚本做结构比对与指标计算，再与已公布的八个工具并表；不需要自做湿实验。报告须写明被计分的系综数（缺失的系综不计入均值）、采样数与工具版本，并说明自家训练集与这些公开结构的重叠。可搭配 [[b:bench-15-cameo|CAMEO]]。",
-  "en": "Take the benchmark definition and ground-truth structures from the public archive, sample a structure set for each of the 829 sequences, run the official alignment and metric scripts, then table your model next to the eight published tools; no wet lab is needed. Report how many ensembles were scored (missing ones are left out of the averages), the sample count and the tool version, and state the overlap between your training set and these public structures. Pair with [[b:bench-15-cameo|CAMEO]]."
- },
- "pairs_with": [
-  "bench-15-cameo",
-  "bench-01-casp",
-  "bench-31-foldbench"
- ],
- "caveats": [
-  {
-   "zh": "最强工具只完全恢复 8.2% 的系综，构象多样性越大越差，各工具失败的靶重叠而非互补。",
-   "en": "The strongest tools fully recover only 8.2% of ensembles, do worse as conformational diversity grows, and fail on overlapping rather than complementary targets."
-  },
-  {
-   "zh": "真值全部来自公开结构库，被评工具的训练集通常也包含同一批结构。",
-   "en": "The ground truth comes entirely from the public structure archive, which the scored tools' training sets usually include as well."
-  },
-  {
-   "zh": "把多个实验构象等权当作真值，不含占据度或能量权重。",
-   "en": "Every experimental conformation counts equally as truth, with no occupancy or energy weighting."
-  },
-  {
-   "zh": "论文全文尚未公开，指标聚合与阈值细节只能从代码与分数文件反推。",
-   "en": "The full paper is not public, so metric aggregation and thresholds can only be inferred from the code and score files."
-  },
-  {
-   "zh": "官网与数据存档对被评工具数量的说法不一致（七个与八个）。",
-   "en": "The website and the data archive disagree on how many tools were scored, seven versus eight."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/OliverLaboratory/UNICORNE-BENCH",
-   "title": {
-    "zh": "官方复现代码仓库（指标定义与工具汇总表）",
-    "en": "Official reproduction repository with metric definitions and the tool summary table"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://zenodo.org/records/24026394",
-   "title": {
-    "zh": "基准数据存档 1.1 版",
-    "en": "Benchmark data archive, version 1.1"
-   },
-   "kind": "archive",
-   "date": null
-  },
-  {
-   "url": "https://unicornedb.org/leaderboard",
-   "title": {
-    "zh": "官方榜单页面",
-    "en": "Official leaderboard page"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://neurips.cc/virtual/2026/loc/paris/poster/138904",
-   "title": {
-    "zh": "会议海报页（公开摘要）",
-    "en": "Conference poster page with the public abstract"
-   },
-   "kind": "official-site",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "models_reported.1.note.zh",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "五个用计算值的模型条目统一改为官方汇总口径说明，删去英文说明中的格式占位残留与“未加权自算”旧说法，证据链接改为官方仓库结果文件，置信度统一为 medium；SPEACH_AF 条补充基准作者与模型作者重叠的说明。",
-    "en": "The five entries with computed values now share one description of the official summary method, stray format placeholders and the old unweighted-mean wording are removed, evidence links point to the official results files, confidence is medium, and the SPEACH_AF entry notes the overlap between benchmark and model authors."
-   },
-   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/pipeline/03_compute_results/summarize_tools.py",
-   "date_found": "2026-12-13"
-  },
-  {
-   "field": "ranking.entries.2.model_label",
-   "was": {
-    "zh": "此前写法与一手来源不符",
-    "en": "The earlier wording did not match the primary source"
-   },
-   "now": {
-    "zh": "BioEmu 一行与 BioEmu-2 页解绑：基准作者运行的是一代 bioemu 软件包的默认检查点，不是 BioEmu-2",
-    "en": "The BioEmu row is unlinked from the BioEmu-2 page: the benchmark authors ran the default checkpoint of the first-generation bioemu package, not BioEmu-2"
-   },
-   "source_url": "https://github.com/OliverLaboratory/UNICORNE-BENCH/blob/main/pipeline/02_compute_predictions/configs/bioemu.yaml",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "ranking.entries[1].score",
-  "evidence_level.qualifier"
- ],
- "as_of": "2026-11-18",
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/bench-53-unicorne/",
-  "en": "/bio/benchmark/benchmarks/unicorne/"
- },
- "global_entity": null,
- "global_entity_null_reason": {
-  "zh": "全站 /entities/ 体系中没有该 benchmark 的页面。",
-  "en": "No site-wide /entities/ page exists for this benchmark."
- }
 }

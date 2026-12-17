@@ -1,378 +1,371 @@
 {
- "id": "model-genie2",
- "kind": "model",
- "short_slug": "genie2",
- "names": {
-  "display": {
-   "zh": "Genie2",
-   "en": "Genie2"
+  "id": "model-genie2",
+  "kind": "model",
+  "short_slug": "genie2",
+  "names": {
+    "display": {
+      "zh": "Genie2",
+      "en": "Genie2"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "论文题名含 Genie 2；无展开全名",
+      "en": "The paper title includes Genie 2; there is no expanded name"
+    },
+    "aliases": [
+      "Genie2",
+      "Genie 2"
+    ],
+    "ambiguous_aliases": [
+      "Genie",
+      "Genie3",
+      "GENIE3"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "论文题名含 Genie 2；无展开全名",
-   "en": "The paper title includes Genie 2; there is no expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "只覆盖 Genie2（蛋白结构扩散模型）；初代 Genie（2023）与后继 Genie3 是不同模型，GENIE3 则是基因调控网络方法",
+    "en": "Covers Genie2 (a protein-structure diffusion model) only; the first Genie (2023) and successor Genie3 are separate models, and GENIE3 is a gene-regulatory-network method"
   },
-  "aliases": [
-   "Genie2",
-   "Genie 2"
+  "domain": "protein",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "Genie",
-   "Genie3",
-   "GENIE3"
-  ]
- },
- "family": null,
- "family_null_reason": {
-  "zh": "只覆盖 Genie2（蛋白结构扩散模型）；初代 Genie（2023）与后继 Genie3 是不同模型，GENIE3 则是基因调控网络方法",
-  "en": "Covers Genie2 (a protein-structure diffusion model) only; the first Genie (2023) and successor Genie3 are separate models, and GENIE3 is a gene-regulatory-network method"
- },
- "domain": "protein",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "哥伦比亚大学的蛋白骨架扩散模型，支持无条件生成与多基序支架设计",
-  "en": "Columbia University's protein backbone diffusion model for unconditional generation and multi-motif scaffolding"
- },
- "org": {
-  "names": [
-   "Columbia University",
-   "Rutgers University"
+  "one_liner": {
+    "zh": "哥伦比亚大学的蛋白骨架扩散模型，支持无条件生成与多基序支架设计",
+    "en": "Columbia University's protein backbone diffusion model for unconditional generation and multi-motif scaffolding"
+  },
+  "org": {
+    "names": [
+      "Columbia University",
+      "Rutgers University"
+    ]
+  },
+  "org_type": "academic-lab",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "academic-lab",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "蛋白骨架扩散生成",
-  "en": "Protein backbone diffusion"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0 (repository licence; weights not separately licensed)",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0；检查点作为 v1.0.0 发布附件提供，未见单独的权重许可",
-   "en": "Code is Apache-2.0; checkpoints are release assets for v1.0.0 and no separate weights licence was seen"
-  }
- },
- "first_release": {
-  "date": "2024-05-24",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "arXiv 预印本 v1 提交",
-   "en": "arXiv preprint v1 submitted"
+  "model_class": {
+    "zh": "蛋白骨架扩散生成",
+    "en": "Protein backbone diffusion"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://arxiv.org/abs/2405.15489",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": {
-   "date": "2024-05-24",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "arXiv 预印本 v1 提交",
-    "en": "arXiv preprint v1 submitted"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2405.15489",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0 (repository licence; weights not separately licensed)",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0；检查点作为 v1.0.0 发布附件提供，未见单独的权重许可",
+      "en": "Code is Apache-2.0; checkpoints are release assets for v1.0.0 and no separate weights licence was seen"
+    }
   },
-  "journal_online": null,
-  "code_release": {
-   "date": "2024-06-03",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 发布 v1.0.0（附 epoch 30 与 40 检查点）",
-    "en": "GitHub release v1.0.0 with the epoch-30 and epoch-40 checkpoints"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/aqlaboratory/genie2/releases/tag/v1.0.0",
-   "verification": "verified",
-   "note": {
-    "zh": "仓库创建日 2024-05-23 不作依据",
-    "en": "The 2024-05-23 repository creation date is not used"
-   }
+  "first_release": {
+    "date": "2024-05-24",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "arXiv 预印本 v1 提交",
+      "en": "arXiv preprint v1 submitted"
+    },
+    "event_kind": "preprint-posted",
+    "timestamp_utc": null,
+    "source_url": "https://arxiv.org/abs/2405.15489",
+    "verification": "verified",
+    "note": null
   },
-  "weights_release": {
-   "date": "2024-06-03",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 发布 v1.0.0（附 epoch 30 与 40 检查点）",
-    "en": "GitHub release v1.0.0 with the epoch-30 and epoch-40 checkpoints"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/aqlaboratory/genie2/releases/tag/v1.0.0",
-   "verification": "verified",
-   "note": {
-    "zh": "仓库创建日 2024-05-23 不作依据",
-    "en": "The 2024-05-23 repository creation date is not used"
-   }
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": {
+      "date": "2024-05-24",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "arXiv 预印本 v1 提交",
+        "en": "arXiv preprint v1 submitted"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2405.15489",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": {
+      "date": "2024-06-03",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 发布 v1.0.0（附 epoch 30 与 40 检查点）",
+        "en": "GitHub release v1.0.0 with the epoch-30 and epoch-40 checkpoints"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/aqlaboratory/genie2/releases/tag/v1.0.0",
+      "verification": "verified",
+      "note": {
+        "zh": "仓库创建日 2024-05-23 不作依据",
+        "en": "The 2024-05-23 repository creation date is not used"
+      }
+    },
+    "weights_release": {
+      "date": "2024-06-03",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 发布 v1.0.0（附 epoch 30 与 40 检查点）",
+        "en": "GitHub release v1.0.0 with the epoch-30 and epoch-40 checkpoints"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/aqlaboratory/genie2/releases/tag/v1.0.0",
+      "verification": "verified",
+      "note": {
+        "zh": "仓库创建日 2024-05-23 不作依据",
+        "en": "The 2024-05-23 repository creation date is not used"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2024-06-03",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 v1.0.0（附 epoch 30 与 40 检查点）",
-   "en": "GitHub release v1.0.0 with the epoch-30 and epoch-40 checkpoints"
+  "latest_update": {
+    "date": "2024-06-03",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 发布 v1.0.0（附 epoch 30 与 40 检查点）",
+      "en": "GitHub release v1.0.0 with the epoch-30 and epoch-40 checkpoints"
+    },
+    "event_kind": "code-release",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/aqlaboratory/genie2/releases/tag/v1.0.0",
+    "verification": "verified",
+    "description": {
+      "zh": "此后只有 README 与 Docker 说明改动（至 2024-06-18）；后继 Genie3 称可直接加载其检查点",
+      "en": "Only README and Docker notes changed afterwards (to 2024-06-18); the successor Genie3 says it can load its checkpoints"
+    },
+    "note": {
+      "zh": "仓库创建日 2024-05-23 不作依据",
+      "en": "The 2024-05-23 repository creation date is not used"
+    }
   },
-  "event_kind": "code-release",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/aqlaboratory/genie2/releases/tag/v1.0.0",
-  "verification": "verified",
-  "description": {
-   "zh": "此后只有 README 与 Docker 说明改动（至 2024-06-18）；后继 Genie3 称可直接加载其检查点",
-   "en": "Only README and Docker notes changed afterwards (to 2024-06-18); the successor Genie3 says it can load its checkpoints"
+  "status": "superseded",
+  "status_note": {
+    "zh": "后继 Genie3 已发布（2026-05）；本体 2024-06 后无更新",
+    "en": "Successor Genie3 was released in 2026-05; no updates to this model after 2024-06"
   },
-  "note": {
-   "zh": "仓库创建日 2024-05-23 不作依据",
-   "en": "The 2024-05-23 repository creation date is not used"
-  }
- },
- "status": "superseded",
- "status_note": {
-  "zh": "后继 Genie3 已发布（2026-05）；本体 2024-06 后无更新",
-  "en": "Successor Genie3 was released in 2026-05; no updates to this model after 2024-06"
- },
- "what_it_does": {
-  "zh": "在 Cα 骨架上做 SE(3) 等变扩散的蛋白结构生成模型，训练于 AlphaFold 数据库的代表结构；除无条件生成外，提出多基序框架，可设计多个基序共存、相对位置与朝向未指定的支架。",
-  "en": "An SE(3)-equivariant diffusion model on C-alpha backbones trained on representative AlphaFold Database structures; besides unconditional generation it adds a multi-motif framework for scaffolds holding several motifs with unspecified relative positions and orientations."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "AFDB 经 Foldseek 聚类的代表结构，长度不超过 256、pLDDT 高于 80，共 588,570 个",
-    "en": "Foldseek-clustered AFDB representatives, length at most 256 and pLDDT above 80, 588,570 structures"
-   },
-   "source_url": "https://arxiv.org/html/2405.15489"
+  "what_it_does": {
+    "zh": "在 Cα 骨架上做 SE(3) 等变扩散的蛋白结构生成模型，训练于 AlphaFold 数据库的代表结构；除无条件生成外，提出多基序框架，可设计多个基序共存、相对位置与朝向未指定的支架。",
+    "en": "An SE(3)-equivariant diffusion model on C-alpha backbones trained on representative AlphaFold Database structures; besides unconditional generation it adds a multi-motif framework for scaffolds holding several motifs with unspecified relative positions and orientations."
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "论文未提及私有数据",
-    "en": "The paper mentions no private data"
-   },
-   "source_url": "https://arxiv.org/html/2405.15489"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "AFDB 经 Foldseek 聚类的代表结构，长度不超过 256、pLDDT 高于 80，共 588,570 个",
+        "en": "Foldseek-clustered AFDB representatives, length at most 256 and pLDDT above 80, 588,570 structures"
+      },
+      "source_url": "https://arxiv.org/html/2405.15489"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "论文未提及私有数据",
+        "en": "The paper mentions no private data"
+      },
+      "source_url": "https://arxiv.org/html/2405.15489"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": "https://arxiv.org/html/2405.15489"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "评测为计算自洽，无湿实验",
+        "en": "Evaluation is in-silico self-consistency with no wet-lab work"
+      },
+      "source_url": "https://arxiv.org/html/2405.15489"
+    }
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": "https://arxiv.org/html/2405.15489"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-40-motifbench",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "MotifBench 30 problems, leaderboard entry \"Genie2\" (40a)",
+      "source_url": "https://github.com/blt2114/MotifBench",
+      "confidence": "high",
+      "verification": "verified",
+      "note": {
+        "zh": "榜单分数 20.83（2025-07）；条目由开发方与合作者提交",
+        "en": "Board score 20.83 (2025-07); submitted by the developers with a collaborator"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "RFdiffusion 基序支架基准",
+        "en": "RFdiffusion motif-scaffolding benchmark"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "论文称解题数与多样性超过 RFdiffusion；Proteina 论文的复测中其独特成功数为 1,445",
+        "en": "The paper claims more solved problems and diversity than RFdiffusion; Proteina's paper reports 1,445 unique successes for it"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "Protein-SE(3) 第三方基准",
+        "en": "Protein-SE(3) third-party benchmark"
+      },
+      "category": "public-benchmark-not-on-site",
+      "detail": {
+        "zh": "第三方团队用自己的数据重训 Genie2 并与 FrameFlow、RFdiffusion 等比较",
+        "en": "A third-party team retrained Genie2 on its own dataset and compared it with FrameFlow, RFdiffusion and others"
+      },
+      "source_type": "third"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：在基序支架任务上，解出的问题数与设计多样性均超过 RFdiffusion，并能设计多基序支架。",
+    "en": "Developers report: more solved motif-scaffolding problems and greater design diversity than RFdiffusion, and support for multi-motif scaffolds."
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "评测为计算自洽，无湿实验",
-    "en": "Evaluation is in-silico self-consistency with no wet-lab work"
-   },
-   "source_url": "https://arxiv.org/html/2405.15489"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-40-motifbench",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "MotifBench 30 problems, leaderboard entry \"Genie2\" (40a)",
-   "source_url": "https://github.com/blt2114/MotifBench",
-   "confidence": "high",
-   "verification": "verified",
-   "note": {
-    "zh": "榜单分数 20.83（2025-07）；条目由开发方与合作者提交",
-    "en": "Board score 20.83 (2025-07); submitted by the developers with a collaborator"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "RFdiffusion 基序支架基准",
-    "en": "RFdiffusion motif-scaffolding benchmark"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "论文称解题数与多样性超过 RFdiffusion；Proteina 论文的复测中其独特成功数为 1,445",
-    "en": "The paper claims more solved problems and diversity than RFdiffusion; Proteina's paper reports 1,445 unique successes for it"
-   },
-   "source_type": "self"
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "MotifBench 榜上条目为开发方提交；Protein-SE(3) 论文（第三方，arXiv 2025-07）重训后评测了它，结论随指标而异。",
+    "en": "The MotifBench entry was submitted by the developers; the third-party Protein-SE(3) paper (arXiv 2025-07) retrained and evaluated it, with conclusions varying by metric."
   },
-  {
-   "label": {
-    "zh": "Protein-SE(3) 第三方基准",
-    "en": "Protein-SE(3) third-party benchmark"
-   },
-   "category": "public-benchmark-not-on-site",
-   "detail": {
-    "zh": "第三方团队用自己的数据重训 Genie2 并与 FrameFlow、RFdiffusion 等比较",
-    "en": "A third-party team retrained Genie2 on its own dataset and compared it with FrameFlow, RFdiffusion and others"
-   },
-   "source_type": "third"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：在基序支架任务上，解出的问题数与设计多样性均超过 RFdiffusion，并能设计多基序支架。",
-  "en": "Developers report: more solved motif-scaffolding problems and greater design diversity than RFdiffusion, and support for multi-motif scaffolds."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "MotifBench 榜上条目为开发方提交；Protein-SE(3) 论文（第三方，arXiv 2025-07）重训后评测了它，结论随指标而异。",
-  "en": "The MotifBench entry was submitted by the developers; the third-party Protein-SE(3) paper (arXiv 2025-07) retrained and evaluated it, with conclusions varying by metric."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "美国哥伦比亚大学系统生物学系与计算机科学系的研究团队，另有罗格斯大学电气与计算机工程系作者。",
-   "en": "A team in the Departments of Systems Biology and Computer Science at Columbia University, USA, with an author from Rutgers University's electrical and computer engineering department."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "美国哥伦比亚大学系统生物学系与计算机科学系的研究团队，另有罗格斯大学电气与计算机工程系作者。",
+      "en": "A team in the Departments of Systems Biology and Computer Science at Columbia University, USA, with an author from Rutgers University's electrical and computer engineering department."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "已读的论文页面无致谢或资助声明",
+      "en": "The paper page read has no acknowledgments or funding statement"
+    },
+    "products_partnerships": {
+      "zh": "GitHub 组织 aqlaboratory 同时维护后继 Genie3 与评估管线仓库 insilico_design_pipeline。",
+      "en": "The GitHub organisation aqlaboratory also maintains the successor Genie3 and the evaluation-pipeline repository insilico_design_pipeline."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-genie3"
+    ]
   },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "已读的论文页面无致谢或资助声明",
-   "en": "The paper page read has no acknowledgments or funding statement"
+  "reading_notes": [
+    {
+      "zh": "Genie2 与基因调控网络方法 GENIE3 无关，别和后者混淆。",
+      "en": "Genie2 is unrelated to the gene-regulatory-network method GENIE3; do not confuse them."
+    },
+    {
+      "zh": "论文评测为计算自洽（ProteinMPNN 加 ESMFold），不是湿实验结果。",
+      "en": "The paper evaluates in-silico self-consistency with ProteinMPNN and ESMFold, not wet-lab results."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "Genie2 是蛋白设计模型；GENIE3 是基因调控网络推断方法，二者无关，另有 Genie3 蛋白模型。",
+      "en": "Genie2 is a protein-design model; GENIE3 is a gene-regulatory-network method, and the protein model Genie3 is separate."
+    },
+    {
+      "zh": "同行评审状态：已读页面未标注会议或期刊，Crossref 未检出，记为预印本。",
+      "en": "Peer review: no venue is stated on the pages read and Crossref shows none, so it is recorded as a preprint."
+    },
+    {
+      "zh": "MotifBench 榜单 07/2025 的条目运行于 NVIDIA A6000，约 48 秒每个骨架。",
+      "en": "The 07/2025 MotifBench entry ran on an NVIDIA A6000 at about 48 s per scaffold."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/aqlaboratory/genie2",
+      "title": {
+        "zh": "官方仓库",
+        "en": "Official repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/aqlaboratory/genie2/releases/tag/v1.0.0",
+      "title": {
+        "zh": "v1.0.0 发布页（检查点）",
+        "en": "v1.0.0 release page (checkpoints)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.15489",
+      "title": {
+        "zh": "Genie 2 论文（arXiv 摘要页）",
+        "en": "Genie 2 paper (arXiv abstract)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2405.15489",
+      "title": {
+        "zh": "Genie 2 论文（arXiv 全文）",
+        "en": "Genie 2 paper (arXiv full text)"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/blt2114/MotifBench",
+      "title": {
+        "zh": "MotifBench 官方榜单",
+        "en": "MotifBench official leaderboard"
+      },
+      "kind": "leaderboard",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.20243",
+      "title": {
+        "zh": "Protein-SE(3) 第三方基准论文",
+        "en": "Protein-SE(3) third-party benchmark paper"
+      },
+      "kind": "third-party-paper",
+      "date": null
+    },
+    {
+      "url": "https://github.com/aqlaboratory/genie3",
+      "title": {
+        "zh": "后继 Genie3 仓库",
+        "en": "Successor Genie3 repository"
+      },
+      "kind": "repository",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "background.funding",
+    "peer-reviewed publication status"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/genie2/"
   },
-  "products_partnerships": {
-   "zh": "GitHub 组织 aqlaboratory 同时维护后继 Genie3 与评估管线仓库 insilico_design_pipeline。",
-   "en": "The GitHub organisation aqlaboratory also maintains the successor Genie3 and the evaluation-pipeline repository insilico_design_pipeline."
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-genie3"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "Genie2 与基因调控网络方法 GENIE3 无关，别和后者混淆。",
-   "en": "Genie2 is unrelated to the gene-regulatory-network method GENIE3; do not confuse them."
-  },
-  {
-   "zh": "论文评测为计算自洽（ProteinMPNN 加 ESMFold），不是湿实验结果。",
-   "en": "The paper evaluates in-silico self-consistency with ProteinMPNN and ESMFold, not wet-lab results."
-  }
- ],
- "caveats": [
-  {
-   "zh": "Genie2 是蛋白设计模型；GENIE3 是基因调控网络推断方法，二者无关，另有 Genie3 蛋白模型。",
-   "en": "Genie2 is a protein-design model; GENIE3 is a gene-regulatory-network method, and the protein model Genie3 is separate."
-  },
-  {
-   "zh": "同行评审状态：已读页面未标注会议或期刊，Crossref 未检出，记为预印本。",
-   "en": "Peer review: no venue is stated on the pages read and Crossref shows none, so it is recorded as a preprint."
-  },
-  {
-   "zh": "MotifBench 榜单 07/2025 的条目运行于 NVIDIA A6000，约 48 秒每个骨架。",
-   "en": "The 07/2025 MotifBench entry ran on an NVIDIA A6000 at about 48 s per scaffold."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/aqlaboratory/genie2",
-   "title": {
-    "zh": "官方仓库",
-    "en": "Official repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/aqlaboratory/genie2/releases/tag/v1.0.0",
-   "title": {
-    "zh": "v1.0.0 发布页（检查点）",
-    "en": "v1.0.0 release page (checkpoints)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2405.15489",
-   "title": {
-    "zh": "Genie 2 论文（arXiv 摘要页）",
-    "en": "Genie 2 paper (arXiv abstract)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2405.15489",
-   "title": {
-    "zh": "Genie 2 论文（arXiv 全文）",
-    "en": "Genie 2 paper (arXiv full text)"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/blt2114/MotifBench",
-   "title": {
-    "zh": "MotifBench 官方榜单",
-    "en": "MotifBench official leaderboard"
-   },
-   "kind": "leaderboard",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/abs/2507.20243",
-   "title": {
-    "zh": "Protein-SE(3) 第三方基准论文",
-    "en": "Protein-SE(3) third-party benchmark paper"
-   },
-   "kind": "third-party-paper",
-   "date": null
-  },
-  {
-   "url": "https://github.com/aqlaboratory/genie3",
-   "title": {
-    "zh": "后继 Genie3 仓库",
-    "en": "Successor Genie3 repository"
-   },
-   "kind": "repository",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "background.funding",
-  "peer-reviewed publication status"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-genie2/",
-  "en": "/bio/benchmark/models/genie2/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

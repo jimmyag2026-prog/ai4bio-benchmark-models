@@ -1,483 +1,476 @@
 {
- "id": "model-mace",
- "kind": "model",
- "short_slug": "mace",
- "names": {
-  "display": {
-   "zh": "MACE (incl. MACE-OMOL)",
-   "en": "MACE (incl. MACE-OMOL)"
+  "id": "model-mace",
+  "kind": "model",
+  "short_slug": "mace",
+  "names": {
+    "display": {
+      "zh": "MACE (incl. MACE-OMOL)",
+      "en": "MACE (incl. MACE-OMOL)"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "官方只用 MACE，无展开全名",
+      "en": "Official materials use MACE only; no expanded name"
+    },
+    "aliases": [
+      "MACE",
+      "MACE-OMOL",
+      "MACE-OMOL-0",
+      "MACE-OMOL-L-0",
+      "MACE-MH-1",
+      "MACE-MP-0",
+      "MACE-OFF23",
+      "MACE-Polar-1"
+    ],
+    "ambiguous_aliases": [
+      "MACE-MP"
+    ]
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "官方只用 MACE，无展开全名",
-   "en": "Official materials use MACE only; no expanded name"
+  "family": {
+    "is_family": true,
+    "members": [
+      {
+        "name": "MACE architecture and MACE-MP-0 / MACE-OFF foundation models",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2022-06-15",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "MACE 论文 arXiv v1",
+            "en": "MACE paper arXiv v1"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2206.07697",
+          "verification": "partial",
+          "note": {
+            "zh": "日期取自 arXiv 版本 API",
+            "en": "Date from the arXiv version API"
+          }
+        }
+      },
+      {
+        "name": "MACE-OMOL-0 (OMol25-trained)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-07-01",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "GitHub 发布 mace_omol_0",
+            "en": "GitHub release mace_omol_0"
+          },
+          "event_kind": "new-weights",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/ACEsuit/mace-foundations/releases/tag/mace_omol_0",
+          "verification": "verified",
+          "note": null
+        }
+      },
+      {
+        "name": "MACE-MH-1 (multi-head)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2025-10-29",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "arXiv 预印本 v1",
+            "en": "arXiv preprint v1"
+          },
+          "event_kind": "preprint-posted",
+          "timestamp_utc": null,
+          "source_url": "https://arxiv.org/abs/2510.25380",
+          "verification": "partial",
+          "note": {
+            "zh": "日期取自 arXiv 版本 API；GitHub 发布同日",
+            "en": "Date from the arXiv version API; the GitHub release is the same day"
+          }
+        }
+      },
+      {
+        "name": "MACE-Polar-1 (electrostatics)",
+        "id_or_null": null,
+        "first_release": {
+          "date": "2026-02-23",
+          "precision": "day",
+          "year_hint": null,
+          "basis": {
+            "zh": "GitHub 发布 mace_polar_1",
+            "en": "GitHub release mace_polar_1"
+          },
+          "event_kind": "new-weights",
+          "timestamp_utc": null,
+          "source_url": "https://github.com/ACEsuit/mace-foundations",
+          "verification": "partial",
+          "note": {
+            "zh": "日期取自发布列表",
+            "en": "Date from the releases list"
+          }
+        }
+      }
+    ],
+    "boundary": {
+      "zh": "本条以与站内配对的 MACE-OMOL 检查点为主，列出同一框架下的其他基础模型",
+      "en": "Centres on the MACE-OMOL checkpoint paired on the site and lists other foundation models of the same framework"
+    }
   },
-  "aliases": [
-   "MACE",
-   "MACE-OMOL",
-   "MACE-OMOL-0",
-   "MACE-OMOL-L-0",
-   "MACE-MH-1",
-   "MACE-MP-0",
-   "MACE-OFF23",
-   "MACE-Polar-1"
+  "family_null_reason": null,
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": [
-   "MACE-MP"
-  ]
- },
- "family": {
-  "is_family": true,
-  "members": [
-   {
-    "name": "MACE architecture and MACE-MP-0 / MACE-OFF foundation models",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2022-06-15",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "MACE 论文 arXiv v1",
-      "en": "MACE paper arXiv v1"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2206.07697",
-     "verification": "partial",
-     "note": {
-      "zh": "日期取自 arXiv 版本 API",
-      "en": "Date from the arXiv version API"
-     }
-    }
-   },
-   {
-    "name": "MACE-OMOL-0 (OMol25-trained)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-07-01",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "GitHub 发布 mace_omol_0",
-      "en": "GitHub release mace_omol_0"
-     },
-     "event_kind": "new-weights",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/ACEsuit/mace-foundations/releases/tag/mace_omol_0",
-     "verification": "verified",
-     "note": null
-    }
-   },
-   {
-    "name": "MACE-MH-1 (multi-head)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2025-10-29",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "arXiv 预印本 v1",
-      "en": "arXiv preprint v1"
-     },
-     "event_kind": "preprint-posted",
-     "timestamp_utc": null,
-     "source_url": "https://arxiv.org/abs/2510.25380",
-     "verification": "partial",
-     "note": {
-      "zh": "日期取自 arXiv 版本 API；GitHub 发布同日",
-      "en": "Date from the arXiv version API; the GitHub release is the same day"
-     }
-    }
-   },
-   {
-    "name": "MACE-Polar-1 (electrostatics)",
-    "id_or_null": null,
-    "first_release": {
-     "date": "2026-02-23",
-     "precision": "day",
-     "year_hint": null,
-     "basis": {
-      "zh": "GitHub 发布 mace_polar_1",
-      "en": "GitHub release mace_polar_1"
-     },
-     "event_kind": "new-weights",
-     "timestamp_utc": null,
-     "source_url": "https://github.com/ACEsuit/mace-foundations",
-     "verification": "partial",
-     "note": {
-      "zh": "日期取自发布列表",
-      "en": "Date from the releases list"
-     }
-    }
-   }
+  "one_liner": {
+    "zh": "基于高阶等变消息传递的机器学习原子间势框架，含面向分子的 MACE-OMOL 等基础模型",
+    "en": "Machine-learned interatomic-potential framework based on higher-order equivariant message passing, with foundation models such as MACE-OMOL for molecules"
+  },
+  "org": {
+    "names": [
+      "University of Cambridge",
+      "University of Oxford",
+      "STFC Daresbury Laboratory",
+      "Mirror Physics",
+      "Hugging Face"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "以剑桥大学研究组为核心，MH-1 论文另有高校、国家实验室与两家公司署名",
+    "en": "Centred on a Cambridge research group, with the MH-1 paper adding universities, a national laboratory and two companies"
+  },
+  "country": [
+    "GB"
   ],
-  "boundary": {
-   "zh": "本条以与站内配对的 MACE-OMOL 检查点为主，列出同一框架下的其他基础模型",
-   "en": "Centres on the MACE-OMOL checkpoint paired on the site and lists other foundation models of the same framework"
-  }
- },
- "family_null_reason": null,
- "domain": "small-molecule",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "基于高阶等变消息传递的机器学习原子间势框架，含面向分子的 MACE-OMOL 等基础模型",
-  "en": "Machine-learned interatomic-potential framework based on higher-order equivariant message passing, with foundation models such as MACE-OMOL for molecules"
- },
- "org": {
-  "names": [
-   "University of Cambridge",
-   "University of Oxford",
-   "STFC Daresbury Laboratory",
-   "Mirror Physics",
-   "Hugging Face"
+  "model_class": {
+    "zh": "机器学习原子间势（基础模型家族）",
+    "en": "ML interatomic potential (foundation models)"
+  },
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "ASL (Academic Software License) for MACE-OMOL-0; other checkpoints vary (MIT for MP-0 variants, ASL for OMAT, OFF and MH)",
+    "code_license": "MIT",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 MIT；MACE-OMOL-0 发布页写明 ASL，仅限学术非商业，商用需另行授权",
+      "en": "Code is MIT; the MACE-OMOL-0 release states ASL, which is academic non-commercial only, with commercial use needing a separate licence"
+    }
+  },
+  "first_release": {
+    "date": "2025-07-01",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "GitHub 发布 mace_omol_0（MACE-OMOL-0 权重）",
+      "en": "GitHub release mace_omol_0 (MACE-OMOL-0 weights)"
+    },
+    "event_kind": "new-weights",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/ACEsuit/mace-foundations/releases/tag/mace_omol_0",
+    "verification": "verified",
+    "note": {
+      "zh": "MACE 架构论文为 2022-06-15，属家族最早成员，不作首发依据",
+      "en": "The MACE architecture paper of 2022-06-15 is the family's earliest member and is not used"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-05-13",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "OMol25 论文 arXiv v1 的结果表出现 MACE-OMOL-L-0",
+        "en": "MACE-OMOL-L-0 appears in the OMol25 paper's results tables (arXiv v1)"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://arxiv.org/abs/2505.08762",
+      "verification": "partial",
+      "note": {
+        "zh": "v1 是否含该基线未逐版核对，取自 v2 表格",
+        "en": "Whether v1 itself holds the baseline was not checked per version; taken from the v2 tables"
+      }
+    },
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": {
+      "date": "2025-08-05",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "MACE v0.3.14（README 标注 MACE-OMOL-0 所需最低版本）",
+        "en": "MACE v0.3.14 (the minimum version the README lists for MACE-OMOL-0)"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/ACEsuit/mace/releases",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2025-07-01",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "GitHub 发布 mace_omol_0",
+        "en": "GitHub release mace_omol_0"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://github.com/ACEsuit/mace-foundations/releases/tag/mace_omol_0",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2026-10-27",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "MACE 库发布 v0.3.17",
+      "en": "MACE library release v0.3.17"
+    },
+    "event_kind": "new-version",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/ACEsuit/mace/releases",
+    "verification": "verified",
+    "description": {
+      "zh": "基础模型最近发布为 MACE-Polar-1（2026-02-23）；MACE-OMOL-0 发布页为 2025-07-01，此后仅见配置提交与 README 表更新",
+      "en": "The latest foundation model release is MACE-Polar-1 (2026-02-23); MACE-OMOL-0's release page is 2025-07-01, with only configuration commits and README table updates since"
+    },
+    "note": null
+  },
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有库发布与新基础模型",
+    "en": "A library release and a new foundation model fall within 12 months"
+  },
+  "what_it_does": {
+    "zh": "MACE 是基于高阶等变消息传递的原子间势框架；基础模型含材料用的 MP-0/OMAT、有机分子用的 OFF、在 OMol25 上训练且带电荷与自旋嵌入的 MACE-OMOL-0、跨域的 MH-1 与带静电的 Polar-1。",
+    "en": "MACE is an interatomic-potential framework built on higher-order equivariant message passing; its foundation models include MP-0 and OMAT for materials, OFF for organic molecules, MACE-OMOL-0 trained on OMol25 with charge and spin embeddings, the cross-domain MH-1 and the electrostatics-aware Polar-1."
+  },
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "MACE-OMOL-0 用 OMol25 的 1 亿条 DFT 计算；家族其他模型用 MPTrj、OMAT、SPICE、OC20 等公开数据",
+        "en": "MACE-OMOL-0 uses 100 million DFT calculations from OMol25; other family models use public data such as MPTrj, OMAT, SPICE and OC20"
+      },
+      "source_url": "https://github.com/ACEsuit/mace-foundations"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "已读材料只列公开数据集",
+        "en": "The materials read list only public datasets"
+      },
+      "source_url": "https://arxiv.org/html/2510.25380v1"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": {
+        "zh": "标签为 DFT 计算，不是实验",
+        "en": "Labels are DFT calculations, not experiments"
+      },
+      "source_url": "https://github.com/ACEsuit/mace-foundations"
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    }
+  },
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-54-omol25",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "counted": true,
+      "eval_set": "OMol25 S2EF and evaluations: MACE-OMOL-L-0 in the OMol25 paper, MACE-MH-1 in the fairchem OMol benchmark (54a)",
+      "source_url": "https://arxiv.org/html/2505.08762v2",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "OMol25 论文未说明该 MACE 基线由谁训练；官方基准里的 MACE-MH-1 只支持中性单重态",
+        "en": "The OMol25 paper does not say who trained this MACE baseline; MACE-MH-1 in the official benchmark supports only neutral singlets"
+      }
+    }
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "以剑桥大学研究组为核心，MH-1 论文另有高校、国家实验室与两家公司署名",
-  "en": "Centred on a Cambridge research group, with the MH-1 paper adding universities, a national laboratory and two companies"
- },
- "country": [
-  "GB"
- ],
- "model_class": {
-  "zh": "机器学习原子间势（基础模型家族）",
-  "en": "ML interatomic potential (foundation models)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "ASL (Academic Software License) for MACE-OMOL-0; other checkpoints vary (MIT for MP-0 variants, ASL for OMAT, OFF and MH)",
-  "code_license": "MIT",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 MIT；MACE-OMOL-0 发布页写明 ASL，仅限学术非商业，商用需另行授权",
-   "en": "Code is MIT; the MACE-OMOL-0 release states ASL, which is academic non-commercial only, with commercial use needing a separate licence"
-  }
- },
- "first_release": {
-  "date": "2025-07-01",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "GitHub 发布 mace_omol_0（MACE-OMOL-0 权重）",
-   "en": "GitHub release mace_omol_0 (MACE-OMOL-0 weights)"
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "MH-1 跨域评测",
+        "en": "MH-1 cross-domain evaluation"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "MH-1 论文在分子、表面与无机晶体任务上评测多头回放训练，数值此处不转引",
+        "en": "The MH-1 paper evaluates multi-head replay training on molecular, surface and crystal tasks, with values not quoted here"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：MACE-OMOL-0 带电荷与自旋嵌入、分子精度很好；MACE-MH-1 在表面、体相与分子上跨域表现很好。",
+    "en": "Developers report: MACE-OMOL-0 has charge and spin embeddings and very good molecular accuracy, and MACE-MH-1 performs very well across surfaces, bulk and molecules."
   },
-  "event_kind": "new-weights",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/ACEsuit/mace-foundations/releases/tag/mace_omol_0",
-  "verification": "verified",
-  "note": {
-   "zh": "MACE 架构论文为 2022-06-15，属家族最早成员，不作首发依据",
-   "en": "The MACE architecture paper of 2022-06-15 is the family's earliest member and is not used"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-05-13",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "OMol25 论文 arXiv v1 的结果表出现 MACE-OMOL-L-0",
-    "en": "MACE-OMOL-L-0 appears in the OMol25 paper's results tables (arXiv v1)"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://arxiv.org/abs/2505.08762",
-   "verification": "partial",
-   "note": {
-    "zh": "v1 是否含该基线未逐版核对，取自 v2 表格",
-    "en": "Whether v1 itself holds the baseline was not checked per version; taken from the v2 tables"
-   }
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "fairchem 官方 OMol 基准由另一团队运行，纳入 MACE-MH-1 并说明其只支持中性单重态、能量基线不同。",
+    "en": "The fairchem official OMol benchmark, run by another team, includes MACE-MH-1 and notes it supports only neutral singlets and uses a different energy baseline."
   },
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": {
-   "date": "2025-08-05",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "MACE v0.3.14（README 标注 MACE-OMOL-0 所需最低版本）",
-    "en": "MACE v0.3.14 (the minimum version the README lists for MACE-OMOL-0)"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/ACEsuit/mace/releases",
-   "verification": "verified",
-   "note": null
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "以剑桥大学研究组为核心的开源项目（GitHub 组织 ACEsuit）；MH-1 论文作者来自剑桥大学工程系与卡文迪许实验室、牛津大学、STFC Daresbury 实验室、Mirror Physics 与 Hugging Face。",
+      "en": "An open-source project centred on a University of Cambridge group (GitHub organisation ACEsuit); the MH-1 paper's authors come from Cambridge's engineering and Cavendish laboratories, Oxford, STFC Daresbury Laboratory, Mirror Physics and Hugging Face."
+    },
+    "funding": {
+      "zh": "MH-1 论文致谢 GENCI/Jean Zay、马普计算中心、Sovereign AI、Isambard-AI、ARCHER2 与多项英国 EPSRC 资助等。",
+      "en": "The MH-1 paper acknowledges GENCI/Jean Zay, the Max Planck computing centre, Sovereign AI, Isambard-AI, ARCHER2 and several UK EPSRC grants."
+    },
+    "funding_null_reason": null,
+    "products_partnerships": {
+      "zh": "基础模型在 GitHub 的 mace-foundations 仓库与 Hugging Face 同名组织发布；MACE-MH-1 经 Hugging Face 提供。",
+      "en": "Foundation models are released in the mace-foundations GitHub repository and a same-named Hugging Face organisation; MACE-MH-1 is offered via Hugging Face."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-uma-esen"
+    ]
   },
-  "weights_release": {
-   "date": "2025-07-01",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "GitHub 发布 mace_omol_0",
-    "en": "GitHub release mace_omol_0"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://github.com/ACEsuit/mace-foundations/releases/tag/mace_omol_0",
-   "verification": "verified",
-   "note": null
+  "reading_notes": [
+    {
+      "zh": "MACE 的许可因检查点而异：代码与 MP-0 系列为 MIT，OMOL、OMAT、OFF、MH 等为仅限学术的 ASL。",
+      "en": "MACE licences vary by checkpoint: code and the MP-0 variants are MIT, while OMOL, OMAT, OFF and MH are under the academic-only ASL."
+    },
+    {
+      "zh": "官方基准说明 MACE-MH-1 与其他模型的能量基线不同，能量指标不可直接横比。",
+      "en": "The official benchmark notes MACE-MH-1 uses different energy baselines from other models, so energy metrics cannot be compared directly."
+    },
+    {
+      "zh": "OMol25 论文未说明其中 MACE 基线由谁训练，也未给规模。",
+      "en": "The OMol25 paper names neither the trainer nor the size of its MACE baseline."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "本条属材料与分子原子间势，站内领域归类（小分子，次要结构）是近似的。",
+      "en": "This entry covers materials and molecular interatomic potentials, so the site's domain assignment (small molecule, secondary structure) is approximate."
+    },
+    {
+      "zh": "MACE-OMOL-0 没有专门论文，早期证据只来自 OMol25 论文的结果表。",
+      "en": "MACE-OMOL-0 has no dedicated paper, and its earliest evidence is the OMol25 paper's results tables."
+    },
+    {
+      "zh": "机构与国家取自 MH-1 论文作者署名，其他家族成员的作者单位更多，未逐一核对。",
+      "en": "Organisations and country come from the MH-1 paper's author list; other family members have more author affiliations that were not checked one by one."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/ACEsuit/mace",
+      "title": {
+        "zh": "MACE 官方仓库（MIT）",
+        "en": "MACE official repository (MIT)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ACEsuit/mace/releases",
+      "title": {
+        "zh": "MACE 发布页",
+        "en": "MACE releases"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ACEsuit/mace-foundations",
+      "title": {
+        "zh": "基础模型仓库",
+        "en": "Foundation-models repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/ACEsuit/mace-foundations/releases/tag/mace_omol_0",
+      "title": {
+        "zh": "MACE-OMOL-0 发布页（含许可说明）",
+        "en": "MACE-OMOL-0 release page (with licence note)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/gabor1/ASL",
+      "title": {
+        "zh": "学术软件许可 ASL",
+        "en": "Academic Software License (ASL)"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2510.25380v1",
+      "title": {
+        "zh": "MACE-MH-1 论文",
+        "en": "MACE-MH-1 paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://arxiv.org/html/2505.08762v2",
+      "title": {
+        "zh": "OMol25 论文",
+        "en": "OMol25 paper"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md",
+      "title": {
+        "zh": "fairchem 官方 OMol 基准说明",
+        "en": "fairchem official OMol benchmark README"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/mace-foundations/mace-mh-1",
+      "title": {
+        "zh": "MACE-MH-1 模型库页",
+        "en": "MACE-MH-1 model hub page"
+      },
+      "kind": "model-hub",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [
+    "release_milestones.first_public_evidence",
+    "family.members[0].first_release",
+    "family.members[2].first_release",
+    "benchmarks_reported[0]"
+  ],
+  "as_of": "2026-12-08",
+  "site_urls": {
+    "en": "/bio/benchmark/models/mace/"
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-10-27",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "MACE 库发布 v0.3.17",
-   "en": "MACE library release v0.3.17"
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  "event_kind": "new-version",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/ACEsuit/mace/releases",
-  "verification": "verified",
-  "description": {
-   "zh": "基础模型最近发布为 MACE-Polar-1（2026-02-23）；MACE-OMOL-0 发布页为 2025-07-01，此后仅见配置提交与 README 表更新",
-   "en": "The latest foundation model release is MACE-Polar-1 (2026-02-23); MACE-OMOL-0's release page is 2025-07-01, with only configuration commits and README table updates since"
-  },
-  "note": null
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有库发布与新基础模型",
-  "en": "A library release and a new foundation model fall within 12 months"
- },
- "what_it_does": {
-  "zh": "MACE 是基于高阶等变消息传递的原子间势框架；基础模型含材料用的 MP-0/OMAT、有机分子用的 OFF、在 OMol25 上训练且带电荷与自旋嵌入的 MACE-OMOL-0、跨域的 MH-1 与带静电的 Polar-1。",
-  "en": "MACE is an interatomic-potential framework built on higher-order equivariant message passing; its foundation models include MP-0 and OMAT for materials, OFF for organic molecules, MACE-OMOL-0 trained on OMol25 with charge and spin embeddings, the cross-domain MH-1 and the electrostatics-aware Polar-1."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "MACE-OMOL-0 用 OMol25 的 1 亿条 DFT 计算；家族其他模型用 MPTrj、OMAT、SPICE、OC20 等公开数据",
-    "en": "MACE-OMOL-0 uses 100 million DFT calculations from OMol25; other family models use public data such as MPTrj, OMAT, SPICE and OC20"
-   },
-   "source_url": "https://github.com/ACEsuit/mace-foundations"
-  },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "已读材料只列公开数据集",
-    "en": "The materials read list only public datasets"
-   },
-   "source_url": "https://arxiv.org/html/2510.25380v1"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": {
-    "zh": "标签为 DFT 计算，不是实验",
-    "en": "Labels are DFT calculations, not experiments"
-   },
-   "source_url": "https://github.com/ACEsuit/mace-foundations"
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-54-omol25",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "counted": true,
-   "eval_set": "OMol25 S2EF and evaluations: MACE-OMOL-L-0 in the OMol25 paper, MACE-MH-1 in the fairchem OMol benchmark (54a)",
-   "source_url": "https://arxiv.org/html/2505.08762v2",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "OMol25 论文未说明该 MACE 基线由谁训练；官方基准里的 MACE-MH-1 只支持中性单重态",
-    "en": "The OMol25 paper does not say who trained this MACE baseline; MACE-MH-1 in the official benchmark supports only neutral singlets"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "MH-1 跨域评测",
-    "en": "MH-1 cross-domain evaluation"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "MH-1 论文在分子、表面与无机晶体任务上评测多头回放训练，数值此处不转引",
-    "en": "The MH-1 paper evaluates multi-head replay training on molecular, surface and crystal tasks, with values not quoted here"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：MACE-OMOL-0 带电荷与自旋嵌入、分子精度很好；MACE-MH-1 在表面、体相与分子上跨域表现很好。",
-  "en": "Developers report: MACE-OMOL-0 has charge and spin embeddings and very good molecular accuracy, and MACE-MH-1 performs very well across surfaces, bulk and molecules."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "fairchem 官方 OMol 基准由另一团队运行，纳入 MACE-MH-1 并说明其只支持中性单重态、能量基线不同。",
-  "en": "The fairchem official OMol benchmark, run by another team, includes MACE-MH-1 and notes it supports only neutral singlets and uses a different energy baseline."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "以剑桥大学研究组为核心的开源项目（GitHub 组织 ACEsuit）；MH-1 论文作者来自剑桥大学工程系与卡文迪许实验室、牛津大学、STFC Daresbury 实验室、Mirror Physics 与 Hugging Face。",
-   "en": "An open-source project centred on a University of Cambridge group (GitHub organisation ACEsuit); the MH-1 paper's authors come from Cambridge's engineering and Cavendish laboratories, Oxford, STFC Daresbury Laboratory, Mirror Physics and Hugging Face."
-  },
-  "funding": {
-   "zh": "MH-1 论文致谢 GENCI/Jean Zay、马普计算中心、Sovereign AI、Isambard-AI、ARCHER2 与多项英国 EPSRC 资助等。",
-   "en": "The MH-1 paper acknowledges GENCI/Jean Zay, the Max Planck computing centre, Sovereign AI, Isambard-AI, ARCHER2 and several UK EPSRC grants."
-  },
-  "funding_null_reason": null,
-  "products_partnerships": {
-   "zh": "基础模型在 GitHub 的 mace-foundations 仓库与 Hugging Face 同名组织发布；MACE-MH-1 经 Hugging Face 提供。",
-   "en": "Foundation models are released in the mace-foundations GitHub repository and a same-named Hugging Face organisation; MACE-MH-1 is offered via Hugging Face."
-  },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-uma-esen"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "MACE 的许可因检查点而异：代码与 MP-0 系列为 MIT，OMOL、OMAT、OFF、MH 等为仅限学术的 ASL。",
-   "en": "MACE licences vary by checkpoint: code and the MP-0 variants are MIT, while OMOL, OMAT, OFF and MH are under the academic-only ASL."
-  },
-  {
-   "zh": "官方基准说明 MACE-MH-1 与其他模型的能量基线不同，能量指标不可直接横比。",
-   "en": "The official benchmark notes MACE-MH-1 uses different energy baselines from other models, so energy metrics cannot be compared directly."
-  },
-  {
-   "zh": "OMol25 论文未说明其中 MACE 基线由谁训练，也未给规模。",
-   "en": "The OMol25 paper names neither the trainer nor the size of its MACE baseline."
-  }
- ],
- "caveats": [
-  {
-   "zh": "本条属材料与分子原子间势，站内领域归类（小分子，次要结构）是近似的。",
-   "en": "This entry covers materials and molecular interatomic potentials, so the site's domain assignment (small molecule, secondary structure) is approximate."
-  },
-  {
-   "zh": "MACE-OMOL-0 没有专门论文，早期证据只来自 OMol25 论文的结果表。",
-   "en": "MACE-OMOL-0 has no dedicated paper, and its earliest evidence is the OMol25 paper's results tables."
-  },
-  {
-   "zh": "机构与国家取自 MH-1 论文作者署名，其他家族成员的作者单位更多，未逐一核对。",
-   "en": "Organisations and country come from the MH-1 paper's author list; other family members have more author affiliations that were not checked one by one."
-  }
- ],
- "sources": [
-  {
-   "url": "https://github.com/ACEsuit/mace",
-   "title": {
-    "zh": "MACE 官方仓库（MIT）",
-    "en": "MACE official repository (MIT)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ACEsuit/mace/releases",
-   "title": {
-    "zh": "MACE 发布页",
-    "en": "MACE releases"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ACEsuit/mace-foundations",
-   "title": {
-    "zh": "基础模型仓库",
-    "en": "Foundation-models repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/ACEsuit/mace-foundations/releases/tag/mace_omol_0",
-   "title": {
-    "zh": "MACE-OMOL-0 发布页（含许可说明）",
-    "en": "MACE-OMOL-0 release page (with licence note)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/gabor1/ASL",
-   "title": {
-    "zh": "学术软件许可 ASL",
-    "en": "Academic Software License (ASL)"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2510.25380v1",
-   "title": {
-    "zh": "MACE-MH-1 论文",
-    "en": "MACE-MH-1 paper"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://arxiv.org/html/2505.08762v2",
-   "title": {
-    "zh": "OMol25 论文",
-    "en": "OMol25 paper"
-   },
-   "kind": "preprint",
-   "date": null
-  },
-  {
-   "url": "https://github.com/facebookresearch/fairchem/blob/main/packages/fairchem-core/scripts/benchmarks/omol/README.md",
-   "title": {
-    "zh": "fairchem 官方 OMol 基准说明",
-    "en": "fairchem official OMol benchmark README"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/mace-foundations/mace-mh-1",
-   "title": {
-    "zh": "MACE-MH-1 模型库页",
-    "en": "MACE-MH-1 model hub page"
-   },
-   "kind": "model-hub",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [
-  "release_milestones.first_public_evidence",
-  "family.members[0].first_release",
-  "family.members[2].first_release",
-  "benchmarks_reported[0]"
- ],
- "as_of": "2026-12-08",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-mace/",
-  "en": "/bio/benchmark/models/mace/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

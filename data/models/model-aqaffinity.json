@@ -1,382 +1,375 @@
 {
- "id": "model-aqaffinity",
- "kind": "model",
- "short_slug": "aqaffinity",
- "names": {
-  "display": {
-   "zh": "AQAffinity",
-   "en": "AQAffinity"
+  "id": "model-aqaffinity",
+  "kind": "model",
+  "short_slug": "aqaffinity",
+  "names": {
+    "display": {
+      "zh": "AQAffinity",
+      "en": "AQAffinity"
+    },
+    "full": null,
+    "aliases": [
+      "AQAffinity"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "aliases": [
-   "AQAffinity"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一版本，无家族成员",
+    "en": "A single version with no family members"
+  },
+  "domain": "small-molecule",
+  "domains_secondary": [
+    "structure"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一版本，无家族成员",
-  "en": "A single version with no family members"
- },
- "domain": "small-molecule",
- "domains_secondary": [
-  "structure"
- ],
- "one_liner": {
-  "zh": "开源蛋白-配体亲和力模型，把亲和力头接在开源共折叠骨干上",
-  "en": "Open protein-ligand affinity model adding an affinity head to an open co-folding backbone"
- },
- "org": {
-  "names": [
-   "SandboxAQ"
+  "one_liner": {
+    "zh": "开源蛋白-配体亲和力模型，把亲和力头接在开源共折叠骨干上",
+    "en": "Open protein-ligand affinity model adding an affinity head to an open co-folding backbone"
+  },
+  "org": {
+    "names": [
+      "SandboxAQ"
+    ]
+  },
+  "org_type": "platform-company",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "platform-company",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "共折叠 / 亲和力预测（亲和力头）",
-  "en": "Co-folding / affinity prediction (affinity head)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "Apache-2.0",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "权重与训练、推理代码均开放，定位是许可证干净、可商用的亲和力基线；权重托管页需点击审批",
-   "en": "Weights plus training and inference code are open, positioned as a licence-clean commercially usable affinity baseline; the weights host page requires click-through approval"
-  }
- },
- "first_release": {
-  "date": "2026-01-20",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "开发方官方博文发布日（权重仓库 2025-12-05 创建，但按口径仓库创建日不作首发）",
-   "en": "Developer blog post date (the weights repository was created 2025-12-05, but repository creation is inadmissible as a first release)"
+  "model_class": {
+    "zh": "共折叠 / 亲和力预测（亲和力头）",
+    "en": "Co-folding / affinity prediction (affinity head)"
   },
-  "event_kind": "official-announcement",
-  "timestamp_utc": null,
-  "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2026-01-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方博文",
-    "en": "Official blog post"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "Apache-2.0",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "权重与训练、推理代码均开放，定位是许可证干净、可商用的亲和力基线；权重托管页需点击审批",
+      "en": "Weights plus training and inference code are open, positioned as a licence-clean commercially usable affinity baseline; the weights host page requires click-through approval"
+    }
   },
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-01-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "随博文公开训练与推理代码",
-    "en": "Training and inference code released with the blog post"
-   },
-   "event_kind": "code-release",
-   "timestamp_utc": null,
-   "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
-   "verification": "partial",
-   "note": null
+  "first_release": {
+    "date": "2026-01-20",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "开发方官方博文发布日（权重仓库 2025-12-05 创建，但按口径仓库创建日不作首发）",
+      "en": "Developer blog post date (the weights repository was created 2025-12-05, but repository creation is inadmissible as a first release)"
+    },
+    "event_kind": "official-announcement",
+    "timestamp_utc": null,
+    "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
+    "verification": "verified",
+    "note": null
   },
-  "weights_release": {
-   "date": "2026-01-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "权重公开（托管页需审批，自动通过）",
-    "en": "Weights public (the host page is gated with automatic approval)"
-   },
-   "event_kind": "new-weights",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/SandboxAQ/AQAffinity",
-   "verification": "partial",
-   "note": null
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2026-01-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方博文",
+        "en": "Official blog post"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-01-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "随博文公开训练与推理代码",
+        "en": "Training and inference code released with the blog post"
+      },
+      "event_kind": "code-release",
+      "timestamp_utc": null,
+      "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
+      "verification": "partial",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2026-01-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "权重公开（托管页需审批，自动通过）",
+        "en": "Weights public (the host page is gated with automatic approval)"
+      },
+      "event_kind": "new-weights",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/SandboxAQ/AQAffinity",
+      "verification": "partial",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": {
+      "date": "2026-01-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "官方博文",
+        "en": "Official blog post"
+      },
+      "event_kind": "official-announcement",
+      "timestamp_utc": null,
+      "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
+      "verification": "verified",
+      "note": null
+    }
   },
-  "challenge_open": null,
-  "official_announcement": {
-   "date": "2026-01-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "官方博文",
-    "en": "Official blog post"
-   },
-   "event_kind": "official-announcement",
-   "timestamp_utc": null,
-   "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
-   "verification": "verified",
-   "note": null
-  }
- },
- "latest_update": {
-  "date": "2026-02-10",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "权重托管仓库的最后修改时间",
-   "en": "Last modified time of the weights repository"
+  "latest_update": {
+    "date": "2026-02-10",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "权重托管仓库的最后修改时间",
+      "en": "Last modified time of the weights repository"
+    },
+    "event_kind": "patch",
+    "timestamp_utc": null,
+    "source_url": "https://huggingface.co/api/models/SandboxAQ/AQAffinity",
+    "verification": "unverified",
+    "description": {
+      "zh": "最近一次有出处的事件是权重仓库的最后修改；提交历史需审批无法查看，改动性质不可核实，未检出新权重或新版本",
+      "en": "The latest sourced event is the weights repository's last modification; the commit history is gated so the nature of the change cannot be verified, and no new weights or version were found"
+    },
+    "note": {
+      "zh": "不得写成仅维护：对权重仓库而言该判断无依据，须标未核实",
+      "en": "Must not be recorded as maintenance only: for a weights repository that reading is unsupported and the field displays as unverified"
+    }
   },
-  "event_kind": "patch",
-  "timestamp_utc": null,
-  "source_url": "https://huggingface.co/api/models/SandboxAQ/AQAffinity",
-  "verification": "unverified",
-  "description": {
-   "zh": "最近一次有出处的事件是权重仓库的最后修改；提交历史需审批无法查看，改动性质不可核实，未检出新权重或新版本",
-   "en": "The latest sourced event is the weights repository's last modification; the commit history is gated so the nature of the change cannot be verified, and no new weights or version were found"
+  "status": "active",
+  "status_note": {
+    "zh": "12 个月内有权重与代码发布",
+    "en": "Weights and code released within 12 months"
   },
-  "note": {
-   "zh": "不得写成仅维护：对权重仓库而言该判断无依据，须标未核实",
-   "en": "Must not be recorded as maintenance only: for a weights repository that reading is unsupported and the field displays as unverified"
-  }
- },
- "status": "active",
- "status_note": {
-  "zh": "12 个月内有权重与代码发布",
-  "en": "Weights and code released within 12 months"
- },
- "what_it_does": {
-  "zh": "把一套复刻的亲和力头接到开源共折叠骨干 [[m:model-openfold3|OpenFold3]] 上，输出蛋白-配体亲和力预测；与 [[m:model-boltz-2|Boltz-2]] 的差别主要在骨干与许可，而不是新的建模思路，同方向的 [[m:model-terrabind|TerraBind]] 走的是闭源、自带内部数据的路线。",
-  "en": "Attaches a reimplemented affinity head to the open co-folding backbone [[m:model-openfold3|OpenFold3]] to predict protein-ligand affinity; it differs from [[m:model-boltz-2|Boltz-2]] mainly in backbone and licence rather than modelling idea, while [[m:model-terrabind|TerraBind]] in the same direction is closed and relies on internal data."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "三个公开活性与化合物库",
-    "en": "Three public activity and compound databases"
-   },
-   "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq"
+  "what_it_does": {
+    "zh": "把一套复刻的亲和力头接到开源共折叠骨干 [[m:model-openfold3|OpenFold3]] 上，输出蛋白-配体亲和力预测；与 [[m:model-boltz-2|Boltz-2]] 的差别主要在骨干与许可，而不是新的建模思路，同方向的 [[m:model-terrabind|TerraBind]] 走的是闭源、自带内部数据的路线。",
+    "en": "Attaches a reimplemented affinity head to the open co-folding backbone [[m:model-openfold3|OpenFold3]] to predict protein-ligand affinity; it differs from [[m:model-boltz-2|Boltz-2]] mainly in backbone and licence rather than modelling idea, while [[m:model-terrabind|TerraBind]] in the same direction is closed and relies on internal data."
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": {
-    "zh": "一个授权商业活性库仅用于评测，不用于训练",
-    "en": "A licensed commercial activity database was used only for evaluation, not training"
-   },
-   "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq"
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "三个公开活性与化合物库",
+        "en": "Three public activity and compound databases"
+      },
+      "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq"
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": {
+        "zh": "一个授权商业活性库仅用于评测，不用于训练",
+        "en": "A licensed commercial activity database was used only for evaluation, not training"
+      },
+      "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "未报告湿实验验证",
+        "en": "No wet-lab validation reported"
+      },
+      "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq"
+    }
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
-  },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "未报告湿实验验证",
-    "en": "No wet-lab validation reported"
-   },
-   "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq"
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-01-casp",
-   "relation_type": "retrospective-dataset-use",
-   "source_type": "third",
-   "evidence_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
-   "confidence": "medium",
-   "second_hand": false,
-   "note": {
-    "zh": "对已发布赛季两个亲和力子集的事后使用，只有图、无数值，其中一个子集与训练靶点高度相似",
-    "en": "Post-hoc use of two affinity subsets from a released round, shown only as a figure with no values, and one subset closely resembles the training targets"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "授权库上的分布外 assay 对比",
-    "en": "Out-of-distribution assay comparison on a licensed database"
-   },
-   "category": "comparison-vs-baseline-only",
-   "detail": {
-    "zh": "仓库自述在两个分布外 assay 上明显弱于被复刻的对照模型",
-    "en": "The repository itself states it is clearly weaker than the model it reimplements on two out-of-distribution assays"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：提供一个许可证干净、含训练代码、可商用的结构到亲和力开源基线，而不是精度上的突破。",
-  "en": "Developers report: a licence-clean, commercially usable open structure-to-affinity baseline shipped with training code, rather than an accuracy breakthrough."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出第三方评测；现有对比均出自开发方材料",
-  "en": "No third-party evaluation found; all existing comparisons come from developer materials"
- },
- "background": {
-  "org_profile": {
-   "zh": "SandboxAQ 是 AI 与量子技术公司，前身是 2016 年起在 Alphabet 内部组建的团队，2022-03-22 独立运营，总部加州帕洛阿尔托。AQAffinity 是其与 OpenFold 联盟合作、构建在 [[m:model-openfold3|OpenFold3]] 骨干上的蛋白-配体亲和力预测模型。",
-   "en": "SandboxAQ is an AI and quantum technology company that grew out of a team formed inside Alphabet from 2016 and began operating independently on 2022-03-22; it is headquartered in Palo Alto, California. AQAffinity is its protein-ligand affinity model, built on the [[m:model-openfold3|OpenFold3]] backbone in collaboration with the OpenFold Consortium."
-  },
-  "funding": {
-   "zh": "风投支持。独立时首轮金额未披露，2023-02 路透社报道累计融资 5 亿美元；2025-04-04 公司称 E 轮合计超 4.5 亿美元、独立以来累计超 9.5 亿美元，Google 与 NVIDIA 为新投资方（57.5 亿美元估值为路透社口径）。2026-06-17 与美国商务部签订 5 亿美元 CHIPS 研发奖励协议，商务部获少数股权。",
-   "en": "Venture-backed. The launch round's size was not disclosed; Reuters reported $500M raised in 2023-02. On 2025-04-04 the company said its Series E exceeded $450M and total funding since spin-out exceeded $950M, with Google and NVIDIA as new investors (the $5.75B valuation is Reuters' figure). On 2026-06-17 it signed a $500M CHIPS R&D award with the US Department of Commerce, which receives a minority equity stake."
-  },
-  "products_partnerships": {
-   "zh": "2023-06-22 设立生物制药模拟部门 AQBioSim，首批客户含 AstraZeneca 与 Sanofi；2024-07-23 公布与 NVIDIA 的 CUDA 加速 DMRG 量子化学计算合作；2025-06-18 发布 SAIR 数据集（约 520 万个带 IC50 标注的合成蛋白-配体结构，用 NVIDIA DGX Cloud 生成；许可条款各页写法不一）。",
-   "en": "On 2023-06-22 it launched AQBioSim, a biopharma simulation division whose first customers included AstraZeneca and Sanofi; on 2024-07-23 it announced CUDA-accelerated DMRG quantum-chemistry work with NVIDIA; on 2025-06-18 it released SAIR, about 5.2 million synthetic protein-ligand structures labelled with IC50 values, generated on NVIDIA DGX Cloud (licence wording differs across pages)."
-  },
-  "related_models": [
-   "model-openfold3",
-   "model-boltz-2",
-   "model-terrabind",
-   "model-nesso-1"
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-01-casp",
+      "relation_type": "retrospective-dataset-use",
+      "source_type": "third",
+      "evidence_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
+      "confidence": "medium",
+      "second_hand": false,
+      "note": {
+        "zh": "对已发布赛季两个亲和力子集的事后使用，只有图、无数值，其中一个子集与训练靶点高度相似",
+        "en": "Post-hoc use of two affinity subsets from a released round, shown only as a figure with no values, and one subset closely resembles the training targets"
+      }
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "价值在开源许可与训练代码，不是精度领先。",
-   "en": "The value lies in the open licence and training code, not in leading accuracy."
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "授权库上的分布外 assay 对比",
+        "en": "Out-of-distribution assay comparison on a licensed database"
+      },
+      "category": "comparison-vs-baseline-only",
+      "detail": {
+        "zh": "仓库自述在两个分布外 assay 上明显弱于被复刻的对照模型",
+        "en": "The repository itself states it is clearly weaker than the model it reimplements on two out-of-distribution assays"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：提供一个许可证干净、含训练代码、可商用的结构到亲和力开源基线，而不是精度上的突破。",
+    "en": "Developers report: a licence-clean, commercially usable open structure-to-affinity baseline shipped with training code, rather than an accuracy breakthrough."
   },
-  {
-   "zh": "开发方自己的对比里它弱于被复刻的对照模型，不应当作最优。",
-   "en": "In the developers' own comparison it trails the model it reimplements, so it should not be treated as state of the art."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出第三方评测；现有对比均出自开发方材料",
+    "en": "No third-party evaluation found; all existing comparisons come from developer materials"
   },
-  {
-   "zh": "[[b:bench-01-casp|CASP]] 的一个子集与训练靶点高度相似，该图不能代表泛化，且只有图无数值。",
-   "en": "One [[b:bench-01-casp|CASP]] subset closely resembles the training targets, so the figure cannot stand for generalisation, and it gives no values."
+  "background": {
+    "org_profile": {
+      "zh": "SandboxAQ 是 AI 与量子技术公司，前身是 2016 年起在 Alphabet 内部组建的团队，2022-03-22 独立运营，总部加州帕洛阿尔托。AQAffinity 是其与 OpenFold 联盟合作、构建在 [[m:model-openfold3|OpenFold3]] 骨干上的蛋白-配体亲和力预测模型。",
+      "en": "SandboxAQ is an AI and quantum technology company that grew out of a team formed inside Alphabet from 2016 and began operating independently on 2022-03-22; it is headquartered in Palo Alto, California. AQAffinity is its protein-ligand affinity model, built on the [[m:model-openfold3|OpenFold3]] backbone in collaboration with the OpenFold Consortium."
+    },
+    "funding": {
+      "zh": "风投支持。独立时首轮金额未披露，2023-02 路透社报道累计融资 5 亿美元；2025-04-04 公司称 E 轮合计超 4.5 亿美元、独立以来累计超 9.5 亿美元，Google 与 NVIDIA 为新投资方（57.5 亿美元估值为路透社口径）。2026-06-17 与美国商务部签订 5 亿美元 CHIPS 研发奖励协议，商务部获少数股权。",
+      "en": "Venture-backed. The launch round's size was not disclosed; Reuters reported $500M raised in 2023-02. On 2025-04-04 the company said its Series E exceeded $450M and total funding since spin-out exceeded $950M, with Google and NVIDIA as new investors (the $5.75B valuation is Reuters' figure). On 2026-06-17 it signed a $500M CHIPS R&D award with the US Department of Commerce, which receives a minority equity stake."
+    },
+    "products_partnerships": {
+      "zh": "2023-06-22 设立生物制药模拟部门 AQBioSim，首批客户含 AstraZeneca 与 Sanofi；2024-07-23 公布与 NVIDIA 的 CUDA 加速 DMRG 量子化学计算合作；2025-06-18 发布 SAIR 数据集（约 520 万个带 IC50 标注的合成蛋白-配体结构，用 NVIDIA DGX Cloud 生成；许可条款各页写法不一）。",
+      "en": "On 2023-06-22 it launched AQBioSim, a biopharma simulation division whose first customers included AstraZeneca and Sanofi; on 2024-07-23 it announced CUDA-accelerated DMRG quantum-chemistry work with NVIDIA; on 2025-06-18 it released SAIR, about 5.2 million synthetic protein-ligand structures labelled with IC50 values, generated on NVIDIA DGX Cloud (licence wording differs across pages)."
+    },
+    "related_models": [
+      "model-openfold3",
+      "model-boltz-2",
+      "model-terrabind",
+      "model-nesso-1"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "最近更新的性质不可核实（仓库提交历史需审批），不要写成仅维护。",
-   "en": "The nature of the latest change is unverifiable (the commit history is gated), so do not record it as maintenance only."
-  }
- ],
- "caveats": [
-  {
-   "zh": "最近更新性质未核实，仓库提交历史不可见。",
-   "en": "The nature of the latest update is unverified; the repository commit history is not visible."
+  "reading_notes": [
+    {
+      "zh": "价值在开源许可与训练代码，不是精度领先。",
+      "en": "The value lies in the open licence and training code, not in leading accuracy."
+    },
+    {
+      "zh": "开发方自己的对比里它弱于被复刻的对照模型，不应当作最优。",
+      "en": "In the developers' own comparison it trails the model it reimplements, so it should not be treated as state of the art."
+    },
+    {
+      "zh": "[[b:bench-01-casp|CASP]] 的一个子集与训练靶点高度相似，该图不能代表泛化，且只有图无数值。",
+      "en": "One [[b:bench-01-casp|CASP]] subset closely resembles the training targets, so the figure cannot stand for generalisation, and it gives no values."
+    },
+    {
+      "zh": "最近更新的性质不可核实（仓库提交历史需审批），不要写成仅维护。",
+      "en": "The nature of the latest change is unverifiable (the commit history is gated), so do not record it as maintenance only."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "最近更新性质未核实，仓库提交历史不可见。",
+      "en": "The nature of the latest update is unverified; the repository commit history is not visible."
+    },
+    {
+      "zh": "无任何已核实的站内 benchmark 数值，唯一条目是赛后数据复用。",
+      "en": "No verified site benchmark value exists; the only entry is retrospective dataset use."
+    },
+    {
+      "zh": "无湿实验验证。",
+      "en": "No wet-lab validation."
+    },
+    {
+      "zh": "暂无第三方评测。",
+      "en": "No third-party evaluation yet."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
+      "title": {
+        "zh": "官方发布博文",
+        "en": "Official release blog post"
+      },
+      "kind": "company-blog",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/SandboxAQ/AQAffinity",
+      "title": {
+        "zh": "权重与模型卡",
+        "en": "Weights and model card"
+      },
+      "kind": "package-registry",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/api/models/SandboxAQ/AQAffinity",
+      "title": {
+        "zh": "权重仓库元数据接口",
+        "en": "Weights repository metadata API"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://www.sandboxaq.com/press/sandboxaq-unveils-sair-structurally-augmented-ic50-repository-a-novel-open-dataset-of-protein-ligand-structures-labelled-by-binding-affinities",
+      "title": {
+        "zh": "数据集发布新闻稿",
+        "en": "Dataset release press release"
+      },
+      "kind": "press",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "latest_update_kind",
+      "was": "仅维护（code-maintenance-only）",
+      "now": "改为补丁类事件并标未核实：权重仓库提交历史需审批，改动性质无依据",
+      "source_url": "https://huggingface.co/api/models/SandboxAQ/AQAffinity",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "first_release",
+      "was": "依据含权重仓库创建日（2025-12-05）",
+      "now": "2026-01-20，依据为官方博文",
+      "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "background",
+      "was": {
+        "zh": "机构、融资或合作信息有 3 处错误或过时",
+        "en": "3 organization, funding or partnership detail(s) were wrong or out of date"
+      },
+      "now": {
+        "zh": "按一手来源改正，机构改为直接点名",
+        "en": "Corrected against primary sources; organizations are now named"
+      },
+      "source_url": "https://news.crunchbase.com/cybersecurity/alphabet-spinoff-sandbox-aq-quantum/",
+      "date_found": "2026-12-09"
+    }
+  ],
+  "unverified_fields": [
+    "latest_update",
+    "release_milestones.code_release",
+    "release_milestones.weights_release",
+    "background.funding"
+  ],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/aqaffinity/"
   },
-  {
-   "zh": "无任何已核实的站内 benchmark 数值，唯一条目是赛后数据复用。",
-   "en": "No verified site benchmark value exists; the only entry is retrospective dataset use."
+  "names_full_null_reason": {
+    "zh": "官方材料未给展开全名",
+    "en": "Official materials give no expanded name"
   },
-  {
-   "zh": "无湿实验验证。",
-   "en": "No wet-lab validation."
+  "n_benchmarks_reported": {
+    "counted": 0,
+    "by_relation": {
+      "retrospective-dataset-use": 1
+    }
   },
-  {
-   "zh": "暂无第三方评测。",
-   "en": "No third-party evaluation yet."
-  }
- ],
- "sources": [
-  {
-   "url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
-   "title": {
-    "zh": "官方发布博文",
-    "en": "Official release blog post"
-   },
-   "kind": "company-blog",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/SandboxAQ/AQAffinity",
-   "title": {
-    "zh": "权重与模型卡",
-    "en": "Weights and model card"
-   },
-   "kind": "package-registry",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/api/models/SandboxAQ/AQAffinity",
-   "title": {
-    "zh": "权重仓库元数据接口",
-    "en": "Weights repository metadata API"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://www.sandboxaq.com/press/sandboxaq-unveils-sair-structurally-augmented-ic50-repository-a-novel-open-dataset-of-protein-ligand-structures-labelled-by-binding-affinities",
-   "title": {
-    "zh": "数据集发布新闻稿",
-    "en": "Dataset release press release"
-   },
-   "kind": "press",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "latest_update_kind",
-   "was": "仅维护（code-maintenance-only）",
-   "now": "改为补丁类事件并标未核实：权重仓库提交历史需审批，改动性质无依据",
-   "source_url": "https://huggingface.co/api/models/SandboxAQ/AQAffinity",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "first_release",
-   "was": "依据含权重仓库创建日（2025-12-05）",
-   "now": "2026-01-20，依据为官方博文",
-   "source_url": "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "background",
-   "was": {
-    "zh": "机构、融资或合作信息有 3 处错误或过时",
-    "en": "3 organization, funding or partnership detail(s) were wrong or out of date"
-   },
-   "now": {
-    "zh": "按一手来源改正，机构改为直接点名",
-    "en": "Corrected against primary sources; organizations are now named"
-   },
-   "source_url": "https://news.crunchbase.com/cybersecurity/alphabet-spinoff-sandbox-aq-quantum/",
-   "date_found": "2026-12-09"
-  }
- ],
- "unverified_fields": [
-  "latest_update",
-  "release_milestones.code_release",
-  "release_milestones.weights_release",
-  "background.funding"
- ],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-aqaffinity/",
-  "en": "/bio/benchmark/models/aqaffinity/"
- },
- "names_full_null_reason": {
-  "zh": "官方材料未给展开全名",
-  "en": "Official materials give no expanded name"
- },
- "n_benchmarks_reported": {
-  "counted": 0,
-  "by_relation": {
-   "retrospective-dataset-use": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应页面",
-  "en": "No matching page found in the site-wide entity library"
- },
- "status_head": null
+  "status_head": null
 }

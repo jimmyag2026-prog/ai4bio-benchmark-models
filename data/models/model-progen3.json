@@ -1,434 +1,425 @@
 {
- "id": "model-progen3",
- "kind": "model",
- "short_slug": "progen3",
- "names": {
-  "display": {
-   "zh": "ProGen3",
-   "en": "ProGen3"
+  "id": "model-progen3",
+  "kind": "model",
+  "short_slug": "progen3",
+  "names": {
+    "display": {
+      "zh": "ProGen3",
+      "en": "ProGen3"
+    },
+    "full": null,
+    "aliases": [
+      "ProGen3",
+      "progen3-3b"
+    ],
+    "ambiguous_aliases": [
+      "ProGen"
+    ]
   },
-  "full": null,
-  "aliases": [
-   "ProGen3",
-   "progen3-3b"
+  "family": "ProGen",
+  "family_null_reason": null,
+  "domain": "protein",
+  "domains_secondary": [
+    "generation"
   ],
-  "ambiguous_aliases": [
-   "ProGen"
-  ]
- },
- "family": "ProGen",
- "family_null_reason": null,
- "domain": "protein",
- "domains_secondary": [
-  "generation"
- ],
- "one_liner": {
-  "zh": "稀疏 MoE 自回归蛋白语言模型，主打规模律与用实验数据做对齐",
-  "en": "Sparse mixture-of-experts autoregressive protein language model focused on scaling laws and alignment with laboratory data"
- },
- "org": {
-  "names": [
-   "Profluent"
+  "one_liner": {
+    "zh": "稀疏 MoE 自回归蛋白语言模型，主打规模律与用实验数据做对齐",
+    "en": "Sparse mixture-of-experts autoregressive protein language model focused on scaling laws and alignment with laboratory data"
+  },
+  "org": {
+    "names": [
+      "Profluent"
+    ]
+  },
+  "org_type": "ai-native-biotech",
+  "org_type_note": null,
+  "country": [
+    "US"
   ],
-  "global_entity_ids": [
-   "profluent"
-  ]
- },
- "org_type": "ai-native-biotech",
- "org_type_note": null,
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "蛋白语言模型（自回归生成）",
-  "en": "Protein language model (autoregressive)"
- },
- "open_status": {
-  "code": "open",
-  "weights": "non-commercial",
-  "weights_license": "CC-BY-NC-SA-4.0",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0；112M–3B 六档权重无门槛下载，CC BY-NC-SA 4.0；最大一档未公开",
-   "en": "Code is Apache-2.0; six weight sizes from 112M to 3B download without a gate under CC BY-NC-SA 4.0; the largest size is unreleased"
-  }
- },
- "first_release": {
-  "date": "2025-04-16",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "预印本 v1",
-   "en": "Preprint v1"
+  "model_class": {
+    "zh": "蛋白语言模型（自回归生成）",
+    "en": "Protein language model (autoregressive)"
   },
-  "event_kind": "preprint-posted",
-  "timestamp_utc": null,
-  "source_url": "https://doi.org/10.1101/2025.04.15.649055",
-  "verification": "verified",
-  "note": {
-   "zh": "权重于 2025-03-20 上传模型托管站，按本轮口径仓库/托管站创建日不作首发",
-   "en": "Weights were uploaded to the model hub on 2025-03-20; per this round's rule a repository or hub creation date is not used as first release"
-  }
- },
- "release_milestones": {
-  "first_public_evidence": {
-   "date": "2025-04-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2025.04.15.649055",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "non-commercial",
+    "weights_license": "CC-BY-NC-SA-4.0",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0；112M–3B 六档权重无门槛下载，CC BY-NC-SA 4.0；最大一档未公开",
+      "en": "Code is Apache-2.0; six weight sizes from 112M to 3B download without a gate under CC BY-NC-SA 4.0; the largest size is unreleased"
+    }
   },
-  "paper_v1": {
-   "date": "2025-04-16",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "预印本 v1",
-    "en": "Preprint v1"
-   },
-   "event_kind": "preprint-posted",
-   "timestamp_utc": null,
-   "source_url": "https://doi.org/10.1101/2025.04.15.649055",
-   "verification": "verified",
-   "note": null
-  },
-  "journal_online": null,
-  "code_release": null,
-  "weights_release": {
-   "date": "2025-03-20",
-   "precision": "day",
-   "year_hint": null,
-   "basis": {
-    "zh": "模型托管站权重上传（112M–3B）",
-    "en": "Weights (112M-3B) uploaded to the model hub"
-   },
-   "event_kind": "weights-release",
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/Profluent-Bio/progen3-3b",
-   "verification": "partial",
-   "note": {
-    "zh": "最大一档未发布",
-    "en": "The largest size was not released"
-   }
-  },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2025-04-16",
-  "precision": "day",
-  "year_hint": null,
-  "basis": {
-   "zh": "预印本发布后未检出新版本",
-   "en": "No new version found after the preprint"
-  },
-  "event_kind": "none-since-release",
-  "timestamp_utc": null,
-  "source_url": "https://github.com/Profluent-AI/progen3",
-  "verification": "verified",
-  "description": {
-   "zh": "代码仓库最后一次提交为 2025-07-21 的构建文件修改，不构成新版本；未检出期刊发表或新一代模型（截至 2026-11-16）",
-   "en": "The last repository commit, on 2025-07-21, changed a build file and is not a new version; no journal publication or successor model was found (as of 2026-11-16)"
-  },
-  "note": null
- },
- "status": "maintained",
- "status_note": {
-  "zh": "12 个月内只有构建文件级改动，无新版本",
-  "en": "Only build-file level changes in the last 12 months, no new version"
- },
- "what_it_does": {
-  "zh": "自回归生成蛋白序列，改用稀疏 MoE 架构并系统研究参数与数据的规模律，再用有限实验数据做对齐，目标是生成可表达、有功能的蛋白。与同机构的 [[m:model-profluent-e1|Profluent-E1]] 分工不同：后者偏编码与打分，本模型偏生成；与 [[m:model-esm3|ESM3]] 等生成式 pLM 属同一类路线。",
-  "en": "Generates protein sequences autoregressively with a sparse mixture-of-experts architecture, studies parameter and data scaling systematically, and then aligns on limited laboratory data, aiming at expressible and functional proteins. It divides work with the same developer's [[m:model-profluent-e1|Profluent-E1]], which encodes and scores rather than generates, and sits on the same line as generative protein language models such as [[m:model-esm3|ESM3]]."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "自建的蛋白图谱 v1：34 亿条全长蛋白、1.1 万亿氨基酸 token，来自基因组与宏基因组并经自家清洗",
-    "en": "An in-house protein atlas v1: 3.4 billion full-length proteins and 1.1 trillion amino-acid tokens from genomes and metagenomes, cleaned in house"
-   },
-   "source_url": "https://doi.org/10.1101/2025.04.15.649055"
-  },
-  "b_private_licensed": {
-   "value": "not-disclosed",
-   "detail": null,
-   "source_url": "https://doi.org/10.1101/2025.04.15.649055"
-  },
-  "c_own_wetlab_for_training": {
-   "value": "yes",
-   "detail": {
-    "zh": "对齐阶段用了「有限的实验室数据」（活性、表达、稳定性、结合），规模与来源未披露",
-    "en": "Alignment used \"limited laboratory data\" on activity, expression, stability and binding; its size and provenance are undisclosed"
-   },
-   "source_url": "https://www.profluent.bio/showcase/progen3"
-  },
-  "d_wetlab_validation_only": {
-   "value": "yes",
-   "detail": {
-    "zh": "另做了合成表达与抗体候选的结合与可开发性测试，数量未披露",
-    "en": "Separate synthesis, expression and antibody-candidate binding and developability tests were run; counts undisclosed"
-   },
-   "source_url": "https://www.profluent.bio/showcase/progen3"
-  }
- },
- "wetlab_validation": [
-  {
-   "campaign": {
-    "zh": "生成序列的表达与抗体候选测试",
-    "en": "Expression and antibody-candidate tests on generated sequences"
-   },
-   "targets": null,
-   "designs_tested": null,
-   "hits": null,
-   "denominator_basis": {
-    "zh": "展示页未给设计数与分母",
-    "en": "The showcase page gives no design count or denominator"
-   },
-   "success_rate": null,
-   "affinity_best": null,
-   "version": "showcase page",
-   "source_type": "self",
-   "source_url": "https://www.profluent.bio/showcase/progen3",
-   "date": {
+  "first_release": {
     "date": "2025-04-16",
     "precision": "day",
     "year_hint": null,
     "basis": {
-     "zh": "与预印本同期",
-     "en": "Contemporaneous with the preprint"
+      "zh": "预印本 v1",
+      "en": "Preprint v1"
     },
     "event_kind": "preprint-posted",
     "timestamp_utc": null,
     "source_url": "https://doi.org/10.1101/2025.04.15.649055",
-    "verification": "partial",
+    "verification": "verified",
+    "note": {
+      "zh": "权重于 2025-03-20 上传模型托管站，按本轮口径仓库/托管站创建日不作首发",
+      "en": "Weights were uploaded to the model hub on 2025-03-20; per this round's rule a repository or hub creation date is not used as first release"
+    }
+  },
+  "release_milestones": {
+    "first_public_evidence": {
+      "date": "2025-04-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2025.04.15.649055",
+      "verification": "verified",
+      "note": null
+    },
+    "paper_v1": {
+      "date": "2025-04-16",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "event_kind": "preprint-posted",
+      "timestamp_utc": null,
+      "source_url": "https://doi.org/10.1101/2025.04.15.649055",
+      "verification": "verified",
+      "note": null
+    },
+    "journal_online": null,
+    "code_release": null,
+    "weights_release": {
+      "date": "2025-03-20",
+      "precision": "day",
+      "year_hint": null,
+      "basis": {
+        "zh": "模型托管站权重上传（112M–3B）",
+        "en": "Weights (112M-3B) uploaded to the model hub"
+      },
+      "event_kind": "weights-release",
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/Profluent-Bio/progen3-3b",
+      "verification": "partial",
+      "note": {
+        "zh": "最大一档未发布",
+        "en": "The largest size was not released"
+      }
+    },
+    "challenge_open": null,
+    "official_announcement": null
+  },
+  "latest_update": {
+    "date": "2025-04-16",
+    "precision": "day",
+    "year_hint": null,
+    "basis": {
+      "zh": "预印本发布后未检出新版本",
+      "en": "No new version found after the preprint"
+    },
+    "event_kind": "none-since-release",
+    "timestamp_utc": null,
+    "source_url": "https://github.com/Profluent-AI/progen3",
+    "verification": "verified",
+    "description": {
+      "zh": "代码仓库最后一次提交为 2025-07-21 的构建文件修改，不构成新版本；未检出期刊发表或新一代模型（截至 2026-11-16）",
+      "en": "The last repository commit, on 2025-07-21, changed a build file and is not a new version; no journal publication or successor model was found (as of 2026-11-16)"
+    },
     "note": null
-   },
-   "verification": "unverified",
-   "executor": {
-    "zh": "执行方未披露",
-    "en": "Executor undisclosed"
-   },
-   "unverified_marker": {
-    "zh": "规模未披露，不给数字",
-    "en": "Scale undisclosed; no figures given"
-   },
-   "note": {
-    "zh": "开发方另称对齐后预测与实测适应度的相关度上升，属自报且无逐条数据，不作为独立证据",
-    "en": "The developer also reports a rise in correlation between predictions and measured fitness after alignment; it is self-reported with no per-item data and is not independent evidence"
-   }
-  }
- ],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-02-proteingym",
-   "relation_type": "official-participation",
-   "source_type": "board",
-   "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "confidence": "high",
-   "second_hand": false,
-   "note": {
-    "zh": "零样本替换 DMS 官方汇总表收录多个尺寸档；最大一档未收录",
-    "en": "The official zero-shot substitution summary table lists several sizes; the largest size is absent"
-   }
-  }
- ],
- "other_evaluations": [
-  {
-   "label": {
-    "zh": "规模律自测",
-    "en": "Own scaling study"
-   },
-   "category": "own-task-set",
-   "detail": {
-    "zh": "在自建数据上比较不同参数档的生成多样性与可表达性，属开发方自设任务",
-    "en": "Compares generation diversity and expressibility across sizes on in-house data; a developer-defined task set"
-   },
-   "source_type": "self"
   },
-  {
-   "label": {
-    "zh": "实验数据对齐评测",
-    "en": "Alignment against laboratory data"
-   },
-   "category": "wet-lab-validation",
-   "detail": {
-    "zh": "用实测适应度检验对齐效果，数据与规模未公开，外部无法复核",
-    "en": "Checks alignment against measured fitness; the data and its scale are not public, so it cannot be re-checked externally"
-   },
-   "source_type": "self"
-  }
- ],
- "claimed_advantage": {
-  "zh": "开发方称：模型越大，可生成的可表达、有功能蛋白越多样，并可用少量实验数据对齐。",
-  "en": "Developers report that larger models generate a wider range of expressible, functional proteins and can be aligned with a small amount of laboratory data."
- },
- "claimed_advantage_null_reason": null,
- "independent_evidence": {
-  "zh": "官方零样本榜收录了它的多个尺寸档，属组织方维护的第三方口径。",
-  "en": "The official zero-shot board lists several of its sizes, an organiser-maintained third-party record."
- },
- "independent_evidence_null_reason": null,
- "background": {
-  "org_profile": {
-   "zh": "Profluent（Profluent Bio Inc.）是 2022 年成立、总部加州 Emeryville 的 AI 原生蛋白与基因编辑公司，自研 [[m:model-progen3|ProGen3]]、[[m:model-profluent-e1|Profluent-E1]] 与 AI 设计的基因编辑器 OpenCRISPR-1。",
-   "en": "Profluent (Profluent Bio Inc.) is an AI-native protein and gene-editing company founded in 2022 and headquartered in Emeryville, California. It builds [[m:model-progen3|ProGen3]], [[m:model-profluent-e1|Profluent-E1]] and the AI-designed gene editor OpenCRISPR-1 in house."
+  "status": "maintained",
+  "status_note": {
+    "zh": "12 个月内只有构建文件级改动，无新版本",
+    "en": "Only build-file level changes in the last 12 months, no new version"
   },
-  "funding": {
-   "zh": "2025-11-19 公告 1.06 亿美元融资，Altimeter Capital 与 Bezos Expeditions 联合领投，Spark Capital、Insight Partners、Air Street Capital 参投，公司称累计 1.5 亿美元，均为风投；估值未官方披露，据媒体报道接近 10 亿美元。",
-   "en": "On 2025-11-19 it announced US$106M co-led by Altimeter Capital and Bezos Expeditions, with Spark Capital, Insight Partners and Air Street Capital, bringing its stated total to US$150M, all venture capital. No valuation is officially disclosed; media reports put it near US$1B."
+  "what_it_does": {
+    "zh": "自回归生成蛋白序列，改用稀疏 MoE 架构并系统研究参数与数据的规模律，再用有限实验数据做对齐，目标是生成可表达、有功能的蛋白。与同机构的 [[m:model-profluent-e1|Profluent-E1]] 分工不同：后者偏编码与打分，本模型偏生成；与 [[m:model-esm3|ESM3]] 等生成式 pLM 属同一类路线。",
+    "en": "Generates protein sequences autoregressively with a sparse mixture-of-experts architecture, studies parameter and data scaling systematically, and then aligns on limited laboratory data, aiming at expressible and functional proteins. It divides work with the same developer's [[m:model-profluent-e1|Profluent-E1]], which encodes and scores rather than generates, and sits on the same line as generative protein language models such as [[m:model-esm3|ESM3]]."
   },
-  "products_partnerships": {
-   "zh": "2026-04-28 与 Eli Lilly 就 AI 设计的位点特异性重组酶签署多项目研究合作：Lilly 获独家许可，Profluent 获首付与研发资金（金额未披露），里程碑最高 22.5 亿美元并含分层特许权使用费；2026-09-30 与 BioMarin 合作设计酶疗法（条款未披露）；2026-12-01 发布蛋白工程自动化产品 Design Studio。",
-   "en": "On 2026-04-28 it signed a multi-programme research collaboration with Eli Lilly on AI-designed site-specific recombinases: Lilly gets exclusive licences; Profluent gets an undisclosed upfront and research funding, up to US$2.25B in milestones and tiered royalties. A BioMarin enzyme-therapy collaboration followed on 2026-09-30 (terms undisclosed), and the Design Studio protein-engineering product launched on 2026-12-01."
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "自建的蛋白图谱 v1：34 亿条全长蛋白、1.1 万亿氨基酸 token，来自基因组与宏基因组并经自家清洗",
+        "en": "An in-house protein atlas v1: 3.4 billion full-length proteins and 1.1 trillion amino-acid tokens from genomes and metagenomes, cleaned in house"
+      },
+      "source_url": "https://doi.org/10.1101/2025.04.15.649055"
+    },
+    "b_private_licensed": {
+      "value": "not-disclosed",
+      "detail": null,
+      "source_url": "https://doi.org/10.1101/2025.04.15.649055"
+    },
+    "c_own_wetlab_for_training": {
+      "value": "yes",
+      "detail": {
+        "zh": "对齐阶段用了「有限的实验室数据」（活性、表达、稳定性、结合），规模与来源未披露",
+        "en": "Alignment used \"limited laboratory data\" on activity, expression, stability and binding; its size and provenance are undisclosed"
+      },
+      "source_url": "https://www.profluent.bio/showcase/progen3"
+    },
+    "d_wetlab_validation_only": {
+      "value": "yes",
+      "detail": {
+        "zh": "另做了合成表达与抗体候选的结合与可开发性测试，数量未披露",
+        "en": "Separate synthesis, expression and antibody-candidate binding and developability tests were run; counts undisclosed"
+      },
+      "source_url": "https://www.profluent.bio/showcase/progen3"
+    }
   },
-  "related_models": [
-   "model-profluent-e1",
-   "model-esm3"
+  "wetlab_validation": [
+    {
+      "campaign": {
+        "zh": "生成序列的表达与抗体候选测试",
+        "en": "Expression and antibody-candidate tests on generated sequences"
+      },
+      "targets": null,
+      "designs_tested": null,
+      "hits": null,
+      "denominator_basis": {
+        "zh": "展示页未给设计数与分母",
+        "en": "The showcase page gives no design count or denominator"
+      },
+      "success_rate": null,
+      "affinity_best": null,
+      "version": "showcase page",
+      "source_type": "self",
+      "source_url": "https://www.profluent.bio/showcase/progen3",
+      "date": {
+        "date": "2025-04-16",
+        "precision": "day",
+        "year_hint": null,
+        "basis": {
+          "zh": "与预印本同期",
+          "en": "Contemporaneous with the preprint"
+        },
+        "event_kind": "preprint-posted",
+        "timestamp_utc": null,
+        "source_url": "https://doi.org/10.1101/2025.04.15.649055",
+        "verification": "partial",
+        "note": null
+      },
+      "verification": "unverified",
+      "executor": {
+        "zh": "执行方未披露",
+        "en": "Executor undisclosed"
+      },
+      "unverified_marker": {
+        "zh": "规模未披露，不给数字",
+        "en": "Scale undisclosed; no figures given"
+      },
+      "note": {
+        "zh": "开发方另称对齐后预测与实测适应度的相关度上升，属自报且无逐条数据，不作为独立证据",
+        "en": "The developer also reports a rise in correlation between predictions and measured fitness after alignment; it is self-reported with no per-item data and is not independent evidence"
+      }
+    }
   ],
-  "funding_null_reason": null,
-  "products_partnerships_null_reason": null
- },
- "reading_notes": [
-  {
-   "zh": "它的主力是生成，而被收录的官方榜测的是零样本打分，两者不是一回事。",
-   "en": "Its focus is generation while the board that lists it measures zero-shot scoring; the two are not the same thing."
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-02-proteingym",
+      "relation_type": "official-participation",
+      "source_type": "board",
+      "evidence_url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "confidence": "high",
+      "second_hand": false,
+      "note": {
+        "zh": "零样本替换 DMS 官方汇总表收录多个尺寸档；最大一档未收录",
+        "en": "The official zero-shot substitution summary table lists several sizes; the largest size is absent"
+      }
+    }
+  ],
+  "other_evaluations": [
+    {
+      "label": {
+        "zh": "规模律自测",
+        "en": "Own scaling study"
+      },
+      "category": "own-task-set",
+      "detail": {
+        "zh": "在自建数据上比较不同参数档的生成多样性与可表达性，属开发方自设任务",
+        "en": "Compares generation diversity and expressibility across sizes on in-house data; a developer-defined task set"
+      },
+      "source_type": "self"
+    },
+    {
+      "label": {
+        "zh": "实验数据对齐评测",
+        "en": "Alignment against laboratory data"
+      },
+      "category": "wet-lab-validation",
+      "detail": {
+        "zh": "用实测适应度检验对齐效果，数据与规模未公开，外部无法复核",
+        "en": "Checks alignment against measured fitness; the data and its scale are not public, so it cannot be re-checked externally"
+      },
+      "source_type": "self"
+    }
+  ],
+  "claimed_advantage": {
+    "zh": "开发方称：模型越大，可生成的可表达、有功能蛋白越多样，并可用少量实验数据对齐。",
+    "en": "Developers report that larger models generate a wider range of expressible, functional proteins and can be aligned with a small amount of laboratory data."
   },
-  {
-   "zh": "相邻两档参数在该榜上的差距很小，论文的规模结论无法在这个榜上验证。",
-   "en": "Adjacent sizes sit close together on that board, so the paper's scaling conclusion cannot be checked there."
+  "claimed_advantage_null_reason": null,
+  "independent_evidence": {
+    "zh": "官方零样本榜收录了它的多个尺寸档，属组织方维护的第三方口径。",
+    "en": "The official zero-shot board lists several of its sizes, an organiser-maintained third-party record."
   },
-  {
-   "zh": "对齐用的实验数据规模未披露，提升幅度无法独立复现。",
-   "en": "The scale of the alignment data is undisclosed, so the reported gain cannot be reproduced independently."
+  "independent_evidence_null_reason": null,
+  "background": {
+    "org_profile": {
+      "zh": "Profluent（Profluent Bio Inc.）是 2022 年成立、总部加州 Emeryville 的 AI 原生蛋白与基因编辑公司，自研 [[m:model-progen3|ProGen3]]、[[m:model-profluent-e1|Profluent-E1]] 与 AI 设计的基因编辑器 OpenCRISPR-1。",
+      "en": "Profluent (Profluent Bio Inc.) is an AI-native protein and gene-editing company founded in 2022 and headquartered in Emeryville, California. It builds [[m:model-progen3|ProGen3]], [[m:model-profluent-e1|Profluent-E1]] and the AI-designed gene editor OpenCRISPR-1 in house."
+    },
+    "funding": {
+      "zh": "2025-11-19 公告 1.06 亿美元融资，Altimeter Capital 与 Bezos Expeditions 联合领投，Spark Capital、Insight Partners、Air Street Capital 参投，公司称累计 1.5 亿美元，均为风投；估值未官方披露，据媒体报道接近 10 亿美元。",
+      "en": "On 2025-11-19 it announced US$106M co-led by Altimeter Capital and Bezos Expeditions, with Spark Capital, Insight Partners and Air Street Capital, bringing its stated total to US$150M, all venture capital. No valuation is officially disclosed; media reports put it near US$1B."
+    },
+    "products_partnerships": {
+      "zh": "2026-04-28 与 Eli Lilly 就 AI 设计的位点特异性重组酶签署多项目研究合作：Lilly 获独家许可，Profluent 获首付与研发资金（金额未披露），里程碑最高 22.5 亿美元并含分层特许权使用费；2026-09-30 与 BioMarin 合作设计酶疗法（条款未披露）；2026-12-01 发布蛋白工程自动化产品 Design Studio。",
+      "en": "On 2026-04-28 it signed a multi-programme research collaboration with Eli Lilly on AI-designed site-specific recombinases: Lilly gets exclusive licences; Profluent gets an undisclosed upfront and research funding, up to US$2.25B in milestones and tiered royalties. A BioMarin enzyme-therapy collaboration followed on 2026-09-30 (terms undisclosed), and the Design Studio protein-engineering product launched on 2026-12-01."
+    },
+    "related_models": [
+      "model-profluent-e1",
+      "model-esm3"
+    ],
+    "funding_null_reason": null,
+    "products_partnerships_null_reason": null
   },
-  {
-   "zh": "训练集为私有整理的大规模集合，外界无法核对它与评测集的重叠。",
-   "en": "Training used a privately curated large corpus, so overlap with evaluation sets cannot be checked externally."
-  }
- ],
- "caveats": [
-  {
-   "zh": "站上原写「权重未开放」，实际中小档权重可下载、最大一档未发布，须分档陈述。",
-   "en": "The site stated weights were not open; in fact small and mid sizes are downloadable and only the largest is unreleased, so the statement must be split by size."
+  "reading_notes": [
+    {
+      "zh": "它的主力是生成，而被收录的官方榜测的是零样本打分，两者不是一回事。",
+      "en": "Its focus is generation while the board that lists it measures zero-shot scoring; the two are not the same thing."
+    },
+    {
+      "zh": "相邻两档参数在该榜上的差距很小，论文的规模结论无法在这个榜上验证。",
+      "en": "Adjacent sizes sit close together on that board, so the paper's scaling conclusion cannot be checked there."
+    },
+    {
+      "zh": "对齐用的实验数据规模未披露，提升幅度无法独立复现。",
+      "en": "The scale of the alignment data is undisclosed, so the reported gain cannot be reproduced independently."
+    },
+    {
+      "zh": "训练集为私有整理的大规模集合，外界无法核对它与评测集的重叠。",
+      "en": "Training used a privately curated large corpus, so overlap with evaluation sets cannot be checked externally."
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "站上原写「权重未开放」，实际中小档权重可下载、最大一档未发布，须分档陈述。",
+      "en": "The site stated weights were not open; in fact small and mid sizes are downloadable and only the largest is unreleased, so the statement must be split by size."
+    },
+    {
+      "zh": "湿实验只有展示页描述、无数量，按未核实处理，不给数字。",
+      "en": "The wet-lab work is described only on the showcase page without counts; it is treated as unverified and no figures are given."
+    },
+    {
+      "zh": "最大一档未进入官方榜，关于它的任何位次说法都无出处。",
+      "en": "The largest size is not on the official board, so any standing claimed for it has no source."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1101/2025.04.15.649055",
+      "title": {
+        "zh": "预印本",
+        "en": "Preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    },
+    {
+      "url": "https://www.profluent.bio/showcase/progen3",
+      "title": {
+        "zh": "开发方展示页",
+        "en": "Developer showcase page"
+      },
+      "kind": "official-page",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/Profluent-Bio/progen3-3b",
+      "title": {
+        "zh": "模型托管站权重页",
+        "en": "Model hub weights page"
+      },
+      "kind": "model-hub",
+      "date": null
+    },
+    {
+      "url": "https://github.com/Profluent-AI/progen3",
+      "title": {
+        "zh": "代码仓库",
+        "en": "Code repository"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+      "title": {
+        "zh": "官方零样本汇总表",
+        "en": "Official zero-shot summary table"
+      },
+      "kind": "leaderboard",
+      "date": null
+    }
+  ],
+  "corrections": [
+    {
+      "field": "open_status.weights",
+      "was": "权重未开放（授权 / 早期 API）",
+      "now": "中小档权重在模型托管站公开可下载（非商用类条款），最大一档未发布",
+      "source_url": "https://huggingface.co/Profluent-Bio/progen3-3b",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "latest_update",
+      "was": "无后续事件的表述",
+      "now": "改为「未检出发布后更新（截至 2026-11-16）」，并说明 2025-07-21 的提交只是构建文件修改",
+      "source_url": "https://github.com/Profluent-AI/progen3",
+      "date_found": "2026-11-16"
+    },
+    {
+      "field": "open_status.code",
+      "was": {
+        "zh": "代码记为部分开放，代码与权重许可均留空，备注称许可文本未复核",
+        "en": "Code was listed as partial, both licences were blank, and the note said the licence text was not re-checked"
+      },
+      "now": {
+        "zh": "代码完整公开、Apache-2.0；六档公开权重为 CC BY-NC-SA 4.0，无下载门槛",
+        "en": "Code is fully public under Apache-2.0; the six public weight sizes are CC BY-NC-SA 4.0 with no download gate"
+      },
+      "source_url": "https://github.com/Profluent-AI/progen3#license",
+      "date_found": "2026-12-13"
+    }
+  ],
+  "unverified_fields": [
+    "open_status.code_license",
+    "wetlab_validation",
+    "training_data.c_own_wetlab_for_training.detail"
+  ],
+  "as_of": "2026-12-13",
+  "site_urls": {
+    "en": "/bio/benchmark/models/progen3/"
   },
-  {
-   "zh": "湿实验只有展示页描述、无数量，按未核实处理，不给数字。",
-   "en": "The wet-lab work is described only on the showcase page without counts; it is treated as unverified and no figures are given."
+  "names_full_null_reason": {
+    "zh": "名称即产品名，论文未给展开全名",
+    "en": "The name is the product name; the paper gives no expanded form"
   },
-  {
-   "zh": "最大一档未进入官方榜，关于它的任何位次说法都无出处。",
-   "en": "The largest size is not on the official board, so any standing claimed for it has no source."
-  }
- ],
- "sources": [
-  {
-   "url": "https://doi.org/10.1101/2025.04.15.649055",
-   "title": {
-    "zh": "预印本",
-    "en": "Preprint"
-   },
-   "kind": "preprint",
-   "date": null
+  "n_benchmarks_reported": {
+    "counted": 1,
+    "by_relation": {
+      "official-participation": 1
+    }
   },
-  {
-   "url": "https://www.profluent.bio/showcase/progen3",
-   "title": {
-    "zh": "开发方展示页",
-    "en": "Developer showcase page"
-   },
-   "kind": "official-page",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/Profluent-Bio/progen3-3b",
-   "title": {
-    "zh": "模型托管站权重页",
-    "en": "Model hub weights page"
-   },
-   "kind": "model-hub",
-   "date": null
-  },
-  {
-   "url": "https://github.com/Profluent-AI/progen3",
-   "title": {
-    "zh": "代码仓库",
-    "en": "Code repository"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
-   "title": {
-    "zh": "官方零样本汇总表",
-    "en": "Official zero-shot summary table"
-   },
-   "kind": "leaderboard",
-   "date": null
-  }
- ],
- "corrections": [
-  {
-   "field": "open_status.weights",
-   "was": "权重未开放（授权 / 早期 API）",
-   "now": "中小档权重在模型托管站公开可下载（非商用类条款），最大一档未发布",
-   "source_url": "https://huggingface.co/Profluent-Bio/progen3-3b",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "latest_update",
-   "was": "无后续事件的表述",
-   "now": "改为「未检出发布后更新（截至 2026-11-16）」，并说明 2025-07-21 的提交只是构建文件修改",
-   "source_url": "https://github.com/Profluent-AI/progen3",
-   "date_found": "2026-11-16"
-  },
-  {
-   "field": "open_status.code",
-   "was": {
-    "zh": "代码记为部分开放，代码与权重许可均留空，备注称许可文本未复核",
-    "en": "Code was listed as partial, both licences were blank, and the note said the licence text was not re-checked"
-   },
-   "now": {
-    "zh": "代码完整公开、Apache-2.0；六档公开权重为 CC BY-NC-SA 4.0，无下载门槛",
-    "en": "Code is fully public under Apache-2.0; the six public weight sizes are CC BY-NC-SA 4.0 with no download gate"
-   },
-   "source_url": "https://github.com/Profluent-AI/progen3#license",
-   "date_found": "2026-12-13"
-  }
- ],
- "unverified_fields": [
-  "open_status.code_license",
-  "wetlab_validation",
-  "training_data.c_own_wetlab_for_training.detail"
- ],
- "as_of": "2026-12-13",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-progen3/",
-  "en": "/bio/benchmark/models/progen3/"
- },
- "names_full_null_reason": {
-  "zh": "名称即产品名，论文未给展开全名",
-  "en": "The name is the product name; the paper gives no expanded form"
- },
- "n_benchmarks_reported": {
-  "counted": 1,
-  "by_relation": {
-   "official-participation": 1
-  }
- },
- "global_entity_null_reason": {
-  "zh": "全站实体库未检出对应模型页面，只有开发方机构页",
-  "en": "No model page in the site-wide entity library; only the developer organisation has one"
- },
- "status_head": null
+  "status_head": null
 }

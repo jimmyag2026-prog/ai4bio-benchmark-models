@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
-"""Flatten data/*.json into tables/*.csv. Run from the repo root: python3 scripts/build_tables.py"""
+"""Flatten data/*.json into tables/*.csv.
+
+Usage: python3 scripts/build_tables.py [output_dir]
+"""
 import csv
 import glob
 import json
 import os
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-OUT = os.path.join(ROOT, "tables")
+OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "tables")
 
 
 def load(name):
@@ -73,7 +77,7 @@ def main():
             (td.get("c_own_wetlab_for_training") or {}).get("value"), (td.get("d_wetlab_validation_only") or {}).get("value"),
             npair.get(m["id"], 0),
             bi(m.get("one_liner"), "en"), bi(m.get("one_liner"), "zh"),
-            (m.get("site_urls") or {}).get("en"), (m.get("site_urls") or {}).get("zh"), m.get("as_of"),
+            (m.get("site_urls") or {}).get("en"), m.get("as_of"),
         ])
     write("models.csv", [
         "model_id", "name_en", "name_zh", "aliases", "domain", "domains_secondary",
@@ -82,7 +86,7 @@ def main():
         "open_status", "weights_terms", "code_license", "weights_license",
         "access_type", "access_gating",
         "train_public_data", "train_private_or_licensed", "train_own_wetlab", "wetlab_validation_only",
-        "n_pairings", "one_liner_en", "one_liner_zh", "site_path_en", "site_path_zh", "as_of",
+        "n_pairings", "one_liner_en", "one_liner_zh", "site_path", "as_of",
     ], rows)
 
     # benchmarks.csv
@@ -105,7 +109,7 @@ def main():
             rk.get("status"), bi(rk.get("metric"), "en"), rk.get("eval_set"),
             n.get("counted") if isinstance(n, dict) else n,
             bi(b.get("one_liner"), "en"), bi(b.get("one_liner"), "zh"),
-            (b.get("site_urls") or {}).get("en"), (b.get("site_urls") or {}).get("zh"), b.get("as_of"),
+            (b.get("site_urls") or {}).get("en"), b.get("as_of"),
         ])
     write("benchmarks.csv", [
         "benchmark_id", "nn", "name_en", "name_zh", "aliases", "domain", "domains_secondary",
@@ -115,7 +119,7 @@ def main():
         "first_release", "latest_update", "next_expected",
         "wetlab_refresh", "needs_own_wetlab",
         "ranking_status", "ranking_metric_en", "ranking_eval_set", "n_models_counted",
-        "one_liner_en", "one_liner_zh", "site_path_en", "site_path_zh", "as_of",
+        "one_liner_en", "one_liner_zh", "site_path", "as_of",
     ], rows)
 
     # protocols.csv + protocol_users.csv

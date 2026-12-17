@@ -1,281 +1,277 @@
 {
- "id": "model-rnapro",
- "kind": "model",
- "short_slug": "rnapro",
- "names": {
-  "display": {
-   "zh": "RNAPro",
-   "en": "RNAPro"
+  "id": "model-rnapro",
+  "kind": "model",
+  "short_slug": "rnapro",
+  "names": {
+    "display": {
+      "zh": "RNAPro",
+      "en": "RNAPro"
+    },
+    "full": null,
+    "full_null_reason": {
+      "zh": "无单独全称",
+      "en": "No separate expanded name"
+    },
+    "aliases": [
+      "RNAPro"
+    ],
+    "ambiguous_aliases": []
   },
-  "full": null,
-  "full_null_reason": {
-   "zh": "无单独全称",
-   "en": "No separate expanded name"
+  "family": null,
+  "family_null_reason": {
+    "zh": "单一模型条目，非家族",
+    "en": "Single-model entry, not a family"
   },
-  "aliases": [
-   "RNAPro"
+  "domain": "structure",
+  "domains_secondary": [
+    "genomics-rna"
   ],
-  "ambiguous_aliases": []
- },
- "family": null,
- "family_null_reason": {
-  "zh": "单一模型条目，非家族",
-  "en": "Single-model entry, not a family"
- },
- "domain": "structure",
- "domains_secondary": [
-  "genomics-rna"
- ],
- "one_liner": {
-  "zh": "预测 RNA 全原子三维结构的开放模型，约 4.9 亿参数",
-  "en": "Open model predicting all-atom RNA 3D structure, about 488M parameters"
- },
- "org": {
-  "names": [
-   "NVIDIA",
-   "Stanford University (School of Medicine)"
+  "one_liner": {
+    "zh": "预测 RNA 全原子三维结构的开放模型，约 4.9 亿参数",
+    "en": "Open model predicting all-atom RNA 3D structure, about 488M parameters"
+  },
+  "org": {
+    "names": [
+      "NVIDIA",
+      "Stanford University (School of Medicine)"
+    ]
+  },
+  "org_type": "mixed",
+  "org_type_note": {
+    "zh": "NVIDIA 与 Stanford University Das Lab 联合",
+    "en": "Joint work by NVIDIA and the Das Lab at Stanford University"
+  },
+  "country": [
+    "US"
   ],
-  "global_entity_ids": []
- },
- "org_type": "mixed",
- "org_type_note": {
-  "zh": "NVIDIA 与 Stanford University Das Lab 联合",
-  "en": "Joint work by NVIDIA and the Das Lab at Stanford University"
- },
- "country": [
-  "US"
- ],
- "model_class": {
-  "zh": "RNA 结构预测",
-  "en": "RNA structure prediction"
- },
- "open_status": {
-  "code": "open",
-  "weights": "open",
-  "weights_license": "NVIDIA Open Model License",
-  "code_license": "Apache-2.0",
-  "license_changed": null,
-  "note": {
-   "zh": "代码 Apache-2.0；权重按 NVIDIA 开放模型许可，允许商用",
-   "en": "Code Apache-2.0; weights under the NVIDIA Open Model License, commercial use allowed"
-  }
- },
- "first_release": {
-  "date": "2026-01-09",
-  "precision": "day",
-  "event_kind": "code-release",
-  "basis": {
-   "zh": "GitHub 与 Hugging Face 首次提交同日",
-   "en": "First commits on GitHub and Hugging Face on the same day"
+  "model_class": {
+    "zh": "RNA 结构预测",
+    "en": "RNA structure prediction"
   },
-  "timestamp_utc": null,
-  "source_url": "https://github.com/NVIDIA-Digital-Bio/RNAPro",
-  "verification": "verified",
-  "note": null
- },
- "release_milestones": {
-  "first_public_evidence": null,
-  "paper_v1": null,
-  "journal_online": null,
-  "code_release": {
-   "date": "2026-01-09",
-   "precision": "day",
-   "event_kind": "code-release",
-   "basis": {
-    "zh": "GitHub 首次提交",
-    "en": "First GitHub commit"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://github.com/NVIDIA-Digital-Bio/RNAPro",
-   "verification": "verified",
-   "note": null
+  "open_status": {
+    "code": "open",
+    "weights": "open",
+    "weights_license": "NVIDIA Open Model License",
+    "code_license": "Apache-2.0",
+    "license_changed": null,
+    "note": {
+      "zh": "代码 Apache-2.0；权重按 NVIDIA 开放模型许可，允许商用",
+      "en": "Code Apache-2.0; weights under the NVIDIA Open Model License, commercial use allowed"
+    }
   },
-  "weights_release": {
-   "date": "2026-01-09",
-   "precision": "day",
-   "event_kind": "new-weights",
-   "basis": {
-    "zh": "Hugging Face 首次提交",
-    "en": "First Hugging Face commit"
-   },
-   "timestamp_utc": null,
-   "source_url": "https://huggingface.co/nvidia/RNAPro-Public-Best-500M/commits/main",
-   "verification": "verified",
-   "note": null
+  "first_release": {
+    "date": "2026-01-09",
+    "precision": "day",
+    "event_kind": "code-release",
+    "basis": {
+      "zh": "GitHub 与 Hugging Face 首次提交同日",
+      "en": "First commits on GitHub and Hugging Face on the same day"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://github.com/NVIDIA-Digital-Bio/RNAPro",
+    "verification": "verified",
+    "note": null
   },
-  "challenge_open": null,
-  "official_announcement": null
- },
- "latest_update": {
-  "date": "2026-06-05",
-  "precision": "day",
-  "event_kind": "code-maintenance-only",
-  "basis": {
-   "zh": "README 文档更新（后处理指南、引用、数据来源说明）",
-   "en": "README documentation update (post-processing guide, citation, data provenance)"
+  "release_milestones": {
+    "first_public_evidence": null,
+    "paper_v1": null,
+    "journal_online": null,
+    "code_release": {
+      "date": "2026-01-09",
+      "precision": "day",
+      "event_kind": "code-release",
+      "basis": {
+        "zh": "GitHub 首次提交",
+        "en": "First GitHub commit"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://github.com/NVIDIA-Digital-Bio/RNAPro",
+      "verification": "verified",
+      "note": null
+    },
+    "weights_release": {
+      "date": "2026-01-09",
+      "precision": "day",
+      "event_kind": "new-weights",
+      "basis": {
+        "zh": "Hugging Face 首次提交",
+        "en": "First Hugging Face commit"
+      },
+      "timestamp_utc": null,
+      "source_url": "https://huggingface.co/nvidia/RNAPro-Public-Best-500M/commits/main",
+      "verification": "verified",
+      "note": null
+    },
+    "challenge_open": null,
+    "official_announcement": null
   },
-  "description": {
-   "zh": "仅文档更新，无新权重或新版本",
-   "en": "Documentation only; no new weights or version"
+  "latest_update": {
+    "date": "2026-06-05",
+    "precision": "day",
+    "event_kind": "code-maintenance-only",
+    "basis": {
+      "zh": "README 文档更新（后处理指南、引用、数据来源说明）",
+      "en": "README documentation update (post-processing guide, citation, data provenance)"
+    },
+    "description": {
+      "zh": "仅文档更新，无新权重或新版本",
+      "en": "Documentation only; no new weights or version"
+    },
+    "timestamp_utc": null,
+    "source_url": "https://api.github.com/repos/NVIDIA-Digital-Bio/RNAPro/commits?per_page=8",
+    "verification": "verified",
+    "note": null
   },
-  "timestamp_utc": null,
-  "source_url": "https://api.github.com/repos/NVIDIA-Digital-Bio/RNAPro/commits?per_page=8",
-  "verification": "verified",
-  "note": null
- },
- "status": "maintained",
- "status_note": {
-  "zh": "发布后仅文档维护",
-  "en": "Documentation maintenance only since release"
- },
- "what_it_does": {
-  "zh": "预测 RNA 的全原子三维结构，把共折叠架构、RibonanzaNet2、MSA 与模板建模结合起来，约 4.9 亿参数；源于一场公开盲测代码竞赛的方案。",
-  "en": "Predicts all-atom RNA 3D structure by combining a co-folding architecture, RibonanzaNet2, MSA and template modeling at about 488M parameters; grew out of a public blind code competition entry."
- },
- "training_data": {
-  "a_public": {
-   "value": "yes",
-   "detail": {
-    "zh": "[[m:model-protenix|Protenix]] 训练集加公开 RNA 折叠竞赛数据（5,135 条序列，含全原子标注）",
-    "en": "[[m:model-protenix|Protenix]] training set plus public RNA folding competition data (5,135 sequences with all-atom labels)"
-   },
-   "source_url": null
+  "status": "maintained",
+  "status_note": {
+    "zh": "发布后仅文档维护",
+    "en": "Documentation maintenance only since release"
   },
-  "b_private_licensed": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
+  "what_it_does": {
+    "zh": "预测 RNA 的全原子三维结构，把共折叠架构、RibonanzaNet2、MSA 与模板建模结合起来，约 4.9 亿参数；源于一场公开盲测代码竞赛的方案。",
+    "en": "Predicts all-atom RNA 3D structure by combining a co-folding architecture, RibonanzaNet2, MSA and template modeling at about 488M parameters; grew out of a public blind code competition entry."
   },
-  "c_own_wetlab_for_training": {
-   "value": "no",
-   "detail": null,
-   "source_url": null
+  "training_data": {
+    "a_public": {
+      "value": "yes",
+      "detail": {
+        "zh": "[[m:model-protenix|Protenix]] 训练集加公开 RNA 折叠竞赛数据（5,135 条序列，含全原子标注）",
+        "en": "[[m:model-protenix|Protenix]] training set plus public RNA folding competition data (5,135 sequences with all-atom labels)"
+      },
+      "source_url": null
+    },
+    "b_private_licensed": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "c_own_wetlab_for_training": {
+      "value": "no",
+      "detail": null,
+      "source_url": null
+    },
+    "d_wetlab_validation_only": {
+      "value": "no",
+      "detail": {
+        "zh": "评测用一组新解析结构的私有集合",
+        "en": "Evaluation used a private set of newly solved structures"
+      },
+      "source_url": null
+    }
   },
-  "d_wetlab_validation_only": {
-   "value": "no",
-   "detail": {
-    "zh": "评测用一组新解析结构的私有集合",
-    "en": "Evaluation used a private set of newly solved structures"
-   },
-   "source_url": null
-  }
- },
- "wetlab_validation": [],
- "benchmarks_reported": [
-  {
-   "benchmark_id": "bench-25-rnapuzzles",
-   "relation_type": "self-reported-modified-protocol",
-   "source_type": "self",
-   "counted": true,
-   "eval_set": "RNA-Puzzles subset within a competition private leaderboard",
-   "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696949.full.pdf",
-   "confidence": "medium",
-   "verification": "partial",
-   "note": {
-    "zh": "开发方自报，口径为竞赛私有榜内的 RNA-Puzzles 子集，与官方赛制不同",
-    "en": "Developer-reported on an RNA-Puzzles subset inside a competition private leaderboard; protocol differs from the official one"
-   }
-  }
- ],
- "other_evaluations": [],
- "claimed_advantage": null,
- "claimed_advantage_null_reason": {
-  "zh": "来源未给出开发方优势表述",
-  "en": "Source states no developer claim"
- },
- "independent_evidence": null,
- "independent_evidence_null_reason": {
-  "zh": "未检出独立证据",
-  "en": "No independent evidence found"
- },
- "background": {
-  "org_profile": {
-   "zh": "NVIDIA（Nasdaq: NVDA）为上市 GPU 与 AI 公司，RNAPro 列在其 BioNeMo 开放模型系列，2026-01-09 在 GitHub、Hugging Face 与 NGC 发布，使用 NVIDIA Open Model License，NVIDIA 侧为内部资助；学术一方为 Stanford University 医学院的一个课题组。",
-   "en": "NVIDIA (Nasdaq: NVDA) is a listed GPU and AI company; RNAPro is part of its BioNeMo open model family, released on 2026-01-09 on GitHub, Hugging Face and NGC under the NVIDIA Open Model License and funded internally on NVIDIA's side; the academic partner is a group at the Stanford University School of Medicine."
+  "wetlab_validation": [],
+  "benchmarks_reported": [
+    {
+      "benchmark_id": "bench-25-rnapuzzles",
+      "relation_type": "self-reported-modified-protocol",
+      "source_type": "self",
+      "counted": true,
+      "eval_set": "RNA-Puzzles subset within a competition private leaderboard",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696949.full.pdf",
+      "confidence": "medium",
+      "verification": "partial",
+      "note": {
+        "zh": "开发方自报，口径为竞赛私有榜内的 RNA-Puzzles 子集，与官方赛制不同",
+        "en": "Developer-reported on an RNA-Puzzles subset inside a competition private leaderboard; protocol differs from the official one"
+      }
+    }
+  ],
+  "other_evaluations": [],
+  "claimed_advantage": null,
+  "claimed_advantage_null_reason": {
+    "zh": "来源未给出开发方优势表述",
+    "en": "Source states no developer claim"
   },
-  "funding": null,
-  "funding_null_reason": {
-   "zh": "未披露或不适用",
-   "en": "Not disclosed or not applicable"
+  "independent_evidence": null,
+  "independent_evidence_null_reason": {
+    "zh": "未检出独立证据",
+    "en": "No independent evidence found"
   },
-  "products_partnerships": {
-   "zh": "建立在 [[m:model-protenix|Protenix]] 与 RibonanzaNet2 之上；源于该 Stanford 课题组主办的 Stanford RNA 3D Folding Kaggle 竞赛（2025-02-26 启动，奖金 7.5 万美元，主办方论文称 1,700 余支队伍），三个检查点分别对应该竞赛 private、public 与 RNA-Puzzles 测试集。",
-   "en": "Builds on [[m:model-protenix|Protenix]] and RibonanzaNet2; grew out of the Stanford RNA 3D Folding Kaggle competition hosted by that Stanford group (launched 2025-02-26, $75K in prizes, 1,700+ teams per the organisers' paper), with three checkpoints matching its private, public and RNA-Puzzles test sets."
+  "background": {
+    "org_profile": {
+      "zh": "NVIDIA（Nasdaq: NVDA）为上市 GPU 与 AI 公司，RNAPro 列在其 BioNeMo 开放模型系列，2026-01-09 在 GitHub、Hugging Face 与 NGC 发布，使用 NVIDIA Open Model License，NVIDIA 侧为内部资助；学术一方为 Stanford University 医学院的一个课题组。",
+      "en": "NVIDIA (Nasdaq: NVDA) is a listed GPU and AI company; RNAPro is part of its BioNeMo open model family, released on 2026-01-09 on GitHub, Hugging Face and NGC under the NVIDIA Open Model License and funded internally on NVIDIA's side; the academic partner is a group at the Stanford University School of Medicine."
+    },
+    "funding": null,
+    "funding_null_reason": {
+      "zh": "未披露或不适用",
+      "en": "Not disclosed or not applicable"
+    },
+    "products_partnerships": {
+      "zh": "建立在 [[m:model-protenix|Protenix]] 与 RibonanzaNet2 之上；源于该 Stanford 课题组主办的 Stanford RNA 3D Folding Kaggle 竞赛（2025-02-26 启动，奖金 7.5 万美元，主办方论文称 1,700 余支队伍），三个检查点分别对应该竞赛 private、public 与 RNA-Puzzles 测试集。",
+      "en": "Builds on [[m:model-protenix|Protenix]] and RibonanzaNet2; grew out of the Stanford RNA 3D Folding Kaggle competition hosted by that Stanford group (launched 2025-02-26, $75K in prizes, 1,700+ teams per the organisers' paper), with three checkpoints matching its private, public and RNA-Puzzles test sets."
+    },
+    "products_partnerships_null_reason": null,
+    "related_models": [
+      "model-protenix",
+      "model-rna-structure-models"
+    ]
   },
-  "products_partnerships_null_reason": null,
-  "related_models": [
-   "model-protenix",
-   "model-rna-structure-models"
-  ]
- },
- "reading_notes": [
-  {
-   "zh": "唯一配对来自竞赛私有榜内的子集，与 RNA-Puzzles 官方赛制不可直接比较",
-   "en": "Its only pairing is a subset inside a competition private leaderboard, not comparable with the official contest"
+  "reading_notes": [
+    {
+      "zh": "唯一配对来自竞赛私有榜内的子集，与 RNA-Puzzles 官方赛制不可直接比较",
+      "en": "Its only pairing is a subset inside a competition private leaderboard, not comparable with the official contest"
+    },
+    {
+      "zh": "权重许可允许商用，是同类 RNA 结构模型中较少见的",
+      "en": "The weights licence allows commercial use, which is uncommon among comparable RNA structure models"
+    }
+  ],
+  "caveats": [
+    {
+      "zh": "预印本发布日期未核实",
+      "en": "Preprint posting date not verified"
+    },
+    {
+      "zh": "评测集为私有新解析结构，外部无法复现",
+      "en": "The evaluation set is private newly solved structures and cannot be reproduced externally"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.github.com/repos/NVIDIA-Digital-Bio/RNAPro/commits?per_page=8",
+      "title": {
+        "zh": "GitHub 仓库 repos/NVIDIA-Digital-Bio",
+        "en": "GitHub repository repos/NVIDIA-Digital-Bio"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://huggingface.co/nvidia/RNAPro-Public-Best-500M/commits/main",
+      "title": {
+        "zh": "Hugging Face 页面 nvidia/RNAPro-Public-Best-500M",
+        "en": "Hugging Face page nvidia/RNAPro-Public-Best-500M"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://github.com/NVIDIA-Digital-Bio/RNAPro",
+      "title": {
+        "zh": "GitHub 仓库 NVIDIA-Digital-Bio/RNAPro",
+        "en": "GitHub repository NVIDIA-Digital-Bio/RNAPro"
+      },
+      "kind": "repository",
+      "date": null
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696949.full.pdf",
+      "title": {
+        "zh": "bioRxiv 预印本",
+        "en": "bioRxiv preprint"
+      },
+      "kind": "preprint",
+      "date": null
+    }
+  ],
+  "corrections": [],
+  "unverified_fields": [],
+  "as_of": "2026-12-09",
+  "site_urls": {
+    "en": "/bio/benchmark/models/rnapro/"
   },
-  {
-   "zh": "权重许可允许商用，是同类 RNA 结构模型中较少见的",
-   "en": "The weights licence allows commercial use, which is uncommon among comparable RNA structure models"
-  }
- ],
- "caveats": [
-  {
-   "zh": "预印本发布日期未核实",
-   "en": "Preprint posting date not verified"
-  },
-  {
-   "zh": "评测集为私有新解析结构，外部无法复现",
-   "en": "The evaluation set is private newly solved structures and cannot be reproduced externally"
-  }
- ],
- "sources": [
-  {
-   "url": "https://api.github.com/repos/NVIDIA-Digital-Bio/RNAPro/commits?per_page=8",
-   "title": {
-    "zh": "GitHub 仓库 repos/NVIDIA-Digital-Bio",
-    "en": "GitHub repository repos/NVIDIA-Digital-Bio"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://huggingface.co/nvidia/RNAPro-Public-Best-500M/commits/main",
-   "title": {
-    "zh": "Hugging Face 页面 nvidia/RNAPro-Public-Best-500M",
-    "en": "Hugging Face page nvidia/RNAPro-Public-Best-500M"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://github.com/NVIDIA-Digital-Bio/RNAPro",
-   "title": {
-    "zh": "GitHub 仓库 NVIDIA-Digital-Bio/RNAPro",
-    "en": "GitHub repository NVIDIA-Digital-Bio/RNAPro"
-   },
-   "kind": "repository",
-   "date": null
-  },
-  {
-   "url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696949.full.pdf",
-   "title": {
-    "zh": "bioRxiv 预印本",
-    "en": "bioRxiv preprint"
-   },
-   "kind": "preprint",
-   "date": null
-  }
- ],
- "corrections": [],
- "unverified_fields": [],
- "as_of": "2026-12-09",
- "global_entity": null,
- "site_urls": {
-  "zh": "/AI4S/bio/benchmarks/model-rnapro/",
-  "en": "/bio/benchmark/models/rnapro/"
- },
- "names_full_null_reason": null,
- "n_benchmarks_reported": null,
- "global_entity_null_reason": null,
- "status_head": null
+  "names_full_null_reason": null,
+  "n_benchmarks_reported": null,
+  "status_head": null
 }
